@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,34 @@ Within the duration, Mathilda can select an area to dash to. At the end of the d
 
 Mathilda gains Control Immunity and a 400 (+180% Total Magic Power) shield for the skill duration.
 
+## Mathilda patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#mathilda)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/mathilda-1.webp)Skill 1_▲_
+
+-   Base damage275–500→365–665
+-   Decay ratio40%→30%
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#mathilda)June 17, 2026_▲_Buff
+
+Boosted the hero's mid-to-late game damage and optimized skill mana costs.
+
+#### ![](/images/mlbb/skills/mathilda-1.webp)Skill 1_▲_
+
+-   Magic Bonus80%→125%
+
+#### ![](/images/mlbb/skills/mathilda-3.webp)Ultimate_▲_
+
+-   Impact Damage of Dash320-400→320-480
+-   Base Damage per Wisp40 at all levels→40-60
+-   Shield's Magic Bonus160%→180%
+-   Mana Cost150-210→120-160
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Mathilda counters
 
 ### Who counters Mathilda
@@ -382,3 +410,7 @@ Tier D, #128 of 133 heroes and #28 among assassins. The tier counts how often th
 What is the best build for Mathilda?
 
 The most popular ranked build: Flask of the Oasis, Enchanted Talisman and Blood Wings as core items, the Support emblem with Agility, Wilderness Blessing and Impure Rage, and Revitalize. It wins 52.44% of matches.
+
+When was Mathilda last changed?
+
+In patch 2.1.88 (June 17, 2026) Mathilda was buffed. The test server (2.2.36) already has another buff coming.

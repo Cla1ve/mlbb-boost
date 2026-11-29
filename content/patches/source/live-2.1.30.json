@@ -1,0 +1,732 @@
+{
+ "server": "live",
+ "version": "2.1.30",
+ "slug": "2-1-30-original",
+ "title": "Patch Notes 2.1.30 — Original Server",
+ "summary": "",
+ "released": "2025-11-04",
+ "sourceUpdated": "2026-10-30T10:02:44.122Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on November 04, 2025",
+     "type": "new",
+     "summary": "Original server update released on November 04, 2025",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We will continue optimizing the experience for roaming tank heroes. In previous patches, we increased the Gold income fo",
+     "type": "buff",
+     "summary": "We will continue optimizing the experience for roaming tank heroes. In previous patches, we increased the Gold income for roaming heroes. In upcoming patches, we will enhance certain tank heroes' Gold efficiency and optimize their equipment.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Freya",
+     "type": "adjust",
+     "summary": null,
+     "body": "A female warrior who infuses weapons with the Power of Einherjar for sustained combat. In this revamp design for Freya, we aim to resolve the following issues and make optimizations: 1- We've noticed that Freya has to cast her Skill 2 to increase Attack Speed when jungling or clearing minions, which leaves her unprepared for sudden teamfights, so we aim to lower the cast condition for her Skill 2. 2- Freya's dominance in the early to mid-game was too powerful. Once she gained momentum, enemies found it difficult to counter her. Therefore, we will reduce the Attack Speed provided by her passive, making certain Attack Speed equipment more beneficial for Freya. 3- Gave her Ultimate the capability to enter teamfights. This should allow her to quickly enter the Valkyrie state and enter combat when allies initiate teamfights.\n[Passive] (~)\nPower of Einherjar: Freya can store up to 6 Sacred Orbs. Each Basic Attack grants 1 Sacred Orb, and they gradually recover when out of combat. Consuming 1 Sacred Orb grants Freya 100% Attack Speed Bonus for her next Basic Attack.\n[Skill 1] (~)\nValkyrie Shieldbind: Freya leaps to the target area and strikes the ground with her shield, gaining a shield and dealing Physical Damage to enemies within and knocking them airborne.\n[Skill 2] (~)\nValkyrie Slash: Freya charges forward and slashes, dealing Physical Damage. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.\n[Ultimate] (~)\nValkyrie Descent: Freya selects a target area and dives down, dealing Physical Damage and slowing enemies along the path and at the landing point. Upon landing, Freya enters the Valkyrie state, during which her Basic Attacks deal increased damage, recover HP, and deal splash damage.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": null,
+     "body": "Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane. So this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boost, reducing her dependence on bushes. We've also optimized the control experience of Basic Attacks after Skill 2, improving passive stacking efficiency and combo smoothness. To balance this, we've reduced how much the Passive Wilderness Mark reduces Physical & Magic Defense.\n[Passive] (~)\nNote: When entering a Bush, Hilda enhances her next Basic Attack to deal 140 (+ 70% Total Physical Attack) (+ 9*hero level) Physical Damage and slow the target by 40% for 3s. Enemies behind the target take 70 (+50% Total Physical Attack) (+ 7*hero level) Physical Damage. After using this enhanced Basic Attack, it enters a 6s cooldown.\nPursuit Speed of Enhanced Basic Attack: 10 >> 13\nEach stack reduces the target's Physical Defense and Magic Defense by: 4% >> 3%\n[Skill 1] (~)\nNote: Hilda activates the runic power of her giant axe, increasing her Movement Speed by 60% and gaining a shield equal to 10-20% of her Max HP for 3s.\n[Skill 2] (↑)\nNote: Reduced the foreswing of Skill 2's third attack by 33%.\n[Ultimate] (↑)\nNote: Optimized the Ultimate's pursuit range and increased its hit rate after locking on.",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": null,
+     "body": "Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations. Therefore, we've increased the width of all skills, changed Stage I to a permanent passive, and removed the original Stage II effect, allowing Xavier to enter the Transcendence state more quickly. To balance this change, we've reduced the duration of Skill 2's immobilization.\n[Passive] (~)\nNote: When Xavier hits an enemy hero with his skills, he gains 50% Movement Speed that decays over 1.2s. Each enemy hero hit by Xavier's skills generates one Energy charge. Upon reaching three charges, his next skill cast will enter the Transcendence state.\n[Skill 1] (↑)\nSkill Width in Normal State: 0.6 >> 0.9\nMana Cost: 50-75 >> 30-55\n[Skill 2] (~)\nImmobilizing Time: 1.2s >> 0.8s\nSkill Width in Normal State: 3.5 >> 4.3\nSkill Width in Transcendence State: 5.0 >> 4.3\n[Ultimate] (~)\nSkill Width in Normal State: 2.2 >> 3.0\nSkill Width in Transcendence State: 3.8 >> 3.0",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Minotaur",
+     "type": "buff",
+     "summary": null,
+     "body": "As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character. We've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat. We've also added Slow Effects to the first 2 hits of his Ultimate to improve the hit rate of the final hit's Airborne effect. For balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability to heal teammates.\n[Passive] (~)\nNote: Minotaur motivates for 3s after using the skill. When Enraged, the Regen effect is doubled.\n[Motivation]: Recover HP equal to 5% of damage taken from enemy heroes (+ 1%*hero level).\n[Skill 2] (~)\nHealing Range: Minotaur recovers himself and all surrounding allies >> Minotaur recovers himself and the ally with the lowest HP nearby\nAdditional Lost HP Recovery: 5% >> 8%\nEnraged: Remove previous Enraged effects. Now Minotaur recovers himself and all surrounding allies\n[Ultimate] (~)\nSlow Effect: 40% >> 60%\nAirborne Duration: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": null,
+     "body": "Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies. So we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's first-stage slow effect to be completely consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate. Additionally, the Physical & Magic Defense boost from Atlas's Passive cannot scale with his economic growth, so we've adjusted its numerical structure to scale based on his Extra HP. To balance this change, we've slightly reduced the stun duration after Atlas returns to Mecha in Skill 2.\n[Passive] (↑)\nFrigid Breath Range: 2 >> 3\nPhysical & Magic Defense Boost: 16-30 >> 20+0.5% Extra HP\n[Skill 2] (~)\nDamage and Stun Range after Atlas Returns to Mecha: 2.5 >> 3\nStun Duration after Atlas Returns to Mecha: 1s >> 0.8s\n[Ultimate] (↓)\nSlow Range of the First Stage: 3.5 >> 3",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Benedetta",
+     "type": "buff",
+     "summary": null,
+     "body": "When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash. Therefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly and improving control fluidity and responsiveness. Additionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the controls of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage. It now only takes 3 hits from Basic Attacks or skills to fully charge her Sword Intent. We've also fixed an issue where Benedetta would continue charging Swordout Slash after being interrupted by control effects, which could cause her to cast it unintentionally once the control effect ended.\n[Passive] (↑)\nSword Intent Gained from Dealing Damage: 30 >> 34 The detection time for entering the Swordout state when holding the Basic Attack button has been reduced by 40%.\nNote: When Benedetta is interrupted by control effects while charging Swordout Slash, the charge state will be interrupted, and her current Sword Intent will be retained. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state. When Benedetta is in Swordout state and gets controlled while Sword Intent decays, her Swordout state will be interrupted and restored to full Sword Intent. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state.",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-7",
+     "title": "Martis",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased Martis's damage in the mid-to-late game.\n[Passive] (↑)\nExtra Attack at Full Stacks: 6* Hero Level >> 8* Hero Level\n[Ultimate] (↑)\nDamage: 800-1000 (+100% Total Physical Attack) >> 700-1100 (+120% Total Physical Attack) Improved the visibility of the target indicator for his Ultimate.\nNew Effect: Sky Piercer's damage will contribute to the activation of indicator effects on the target.",
+     "link": {
+      "type": "hero",
+      "slug": "martis",
+      "name": "Martis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1ff48b9d-ee3f-43da-a4d3-bdc4068377b4-martis-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-8",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": null,
+     "body": "We aim to slightly raise Balmond's control ceiling in high-level matches.\n[Skill 1] (↑)\nNew Effect: Hitting an enemy hero reduces their Physical Defense by 40% for 3s.\nSlow Effect: 60% for 2s >> 40% for 3s\nCooldown: 8-5s >> 8-6s",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-9",
+     "title": "Harley",
+     "type": "buff",
+     "summary": null,
+     "body": "Enhanced his mobility and the controls of his Ultimate.\n[Skill 2] (↑)\nCooldown: 11-8s >> 8-6s\nNew Effect: Returning to the hat's location with Skill 2 no longer cancels the Movement Speed boost.\n[Ultimate] (↑)\nNew Effect: The ring of fire will no longer be blocked by enemy heroes.\nForeswing: 0.4s >> 0.33s\nSlow Effect: Slow enemy heroes by 40% for 1.5s >> Slow enemy heroes by 40% for 1.5s, decaying to 15% after 1.5s",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-10",
+     "title": "Faramis",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP support for allies more timely.\n[Skill 2] (↑)\nMana Cost: 75-125 >> 45-70\n[Ultimate] (↑)\nNote: Removed the foreswing.",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-11",
+     "title": "Thamuz",
+     "type": "buff",
+     "summary": null,
+     "body": "Thamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability.\n[Ultimate] (↑)\nExtra Max HP: 600 >> 800-1200\nExtra Max HP Bonus: 30%-50% Extra Max HP >> 50% Extra Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-12",
+     "title": "Layla",
+     "type": "buff",
+     "summary": null,
+     "body": "As a late-game Marksman, Layla's farming speed was greatly affected by the decrease in Gold from Minions. Therefore, we've slightly increased her damage in the mid to late game.\n[Attribute] (↑)\nPhysical Attack Growth: 8.5 >> 10",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-13",
+     "title": "Chang'e",
+     "type": "adjust",
+     "summary": null,
+     "body": "Chang'e's tower pushing efficiency in the early-mid game is too high compared to other Mages, so we reduced her enhanced Basic Attack Damage and balanced it by reducing Skill 1's mid-late game cooldown.\n[Skill 1] (↑)\nCooldown: 7s at all levels >> 7-5s\n[Skill 2] (↓)\nCrescent Moon Damage: 20 (+ 35% Total Physical Attack) (+35% Total Magic Power) >> 20 (+35% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "chang-e",
+      "name": "Chang'e"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/056029cb-f861-49c5-a592-8f0d644ed7d0-chang-e-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-14",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": null,
+     "body": "We aim to improve Obsidia's fighting capability when her Ultimate hits in the early game, while reducing her damage output in the late game.\n[Attribute] (↓)\nPhysical Attack Growth: 7.5 >> 5\n[Ultimate] (↑)\nNew Effect: Increases Attack Speed by 30% after the Ultimate hits.",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-15",
+     "title": "Alucard",
+     "type": "nerf",
+     "summary": null,
+     "body": "Alucard's scaling ability is too strong in the current patch, so we've reduced his mid to late-game damage to restore balance.\n[Passive] (↓)\nEnhanced Basic Attack's Total Physical Attack Bonus: 140% >> 125%\n[Skill 1] (↓)\nTotal Physical Attack Bonus: 110% >> 85%",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-16",
+     "title": "Yi Sun-shin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Yi Sun-shin can trigger his Control Immunity too often and for too long, making him hard to counter. And we aim to reduce its duration while preserving his mobility.\n[Skill 1] (↓)\nControl Immunity Duration: 1s >> 0.4s (matching the dash duration)\n[Ultimate] (↓)\nMap Vision Duration: 5s >> 2s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-17",
+     "title": "Arlott",
+     "type": "nerf",
+     "summary": null,
+     "body": "Arlott's damage was too high with the defense build, so we've slightly reduced his Base Damage.\n[Skill 2] (↓)\nBase Damage: 135-335 >> 135-285",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-18",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": null,
+     "body": "Cici's Delight stacks decay gradually when not dealing damage, granting her Movement Speed and Spell Vamp boost most of the time, making it difficult for enemies to counter. Therefore, we have increased the decay speed.\n[Passive] (↓)\nStack Removal: 1 stack reduced every 1s >> 1 stack reduced every 0.3s",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-19",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Decreased the hero's mid-to-late game damage potential.\n[Passive] (↓)\nMagic Power Bonus: 65% >> 60%\nAttack Effect Inherited: 65% >> 60%\nNote: Movement Speed Boost per Stack of Entanglement: 7.5% >> 5%\n[Skill 1] (↓)\nNote: Magic Power Bonus: 130% >> 120%\n[Skill 2] (↓)\nMagic Power Bonus of Launching Gravitational Attractor: 65% >> 60%\nMagic Power Bonus of Attractor Detonation: 13% >> 12%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-20",
+     "title": "Irithel",
+     "type": "nerf",
+     "summary": null,
+     "body": "Decreased Irithel's mid-to-late game damage potential.\n[Ultimate] (↓)\nBase Damage of Empowered Crossbow Shot: 120-200 >> 100-160",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-21",
+     "title": "Bane",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in Magic builds and is difficult to counter. To address this, we've reduced its Magic Power Bonus when fully charged.\n[Skill 2] (↓)\nMagic Power Bonus When Fully Charged: 250% >> 200%",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-1",
+     "title": "Dominance Ice",
+     "type": "adjust",
+     "summary": null,
+     "body": "We aim to enhance this equipment's versatility, allowing tank players to choose this equipment against all heroes to reduce enemy healing effectiveness, rather than targeting only Attack Speed based heroes.",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-3",
+     "title": "Guardian Helmet",
+     "type": "buff",
+     "summary": null,
+     "body": "Moved the excess damage reduction effect from Twilight Armor to Guardian Helmet and removed the in-combat HP Regen effect for balance.\n[Unique Passive - Recovery] (↓)\nNote: Removed in-combat HP Regen effect.",
+     "link": {
+      "type": "item",
+      "slug": "guardian-helmet",
+      "name": "Guardian Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a20aeb60-9532-487a-ac4b-cd081c980028-guardian-helmet-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-attributes",
+   "title": "Attributes",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-attributes-1",
+     "title": "Max HP",
+     "type": "info",
+     "summary": "250 >> 0",
+     "body": "250 >> 0",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "55 >> 40",
+     "body": "55 >> 40",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-3",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "0 >> 40",
+     "body": "0 >> 40",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "Max HP",
+     "type": "info",
+     "summary": "250 >> 0",
+     "body": "250 >> 0",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "18 >> 20",
+     "body": "18 >> 20",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-3",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "0 >> 20",
+     "body": "0 >> 20",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "HP",
+     "type": "info",
+     "summary": "1200 >> 900",
+     "body": "1200 >> 900",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "15 >> 40",
+     "body": "15 >> 40",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-frost-shield-new",
+   "title": "Unique Passive - Frost Shield (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-frost-shield-new-1",
+     "title": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 8, up to 40.",
+     "type": "buff",
+     "summary": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 8, up to 40.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-unique-passive-frost-shield-new-1",
+     "title": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 4, up to 20.",
+     "type": "buff",
+     "summary": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 4, up to 20.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-defender-new",
+   "title": "Unique Passive - Defender (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-defender-new-1",
+     "title": "Upon taking more than 500 damage in a single instance, the excess damage beyond that amount is reduced by (20 + 0.3% Max",
+     "type": "info",
+     "summary": "Upon taking more than 500 damage in a single instance, the excess damage beyond that amount is reduced by (20 + 0.3% Max HP)%.",
+     "body": "Twilight Armor replaced by Chastise Pauldron (↑)\nEnhanced the Attack Speed reduction effect and moved it from Dominance Ice to Chastise Pauldron.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-redemption",
+   "title": "Unique Passive - Redemption (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-redemption-1",
+     "title": "HP Regen Time",
+     "type": "info",
+     "summary": "3s >> 2s",
+     "body": "3s >> 2s",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-chastise-new",
+   "title": "Unique Passive - Chastise (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-chastise-new-1",
+     "title": "Taking damage will reduce the Attack Speed and Attack Speed cap of the attacker to 75% of normal for 2s.",
+     "type": "info",
+     "summary": "Taking damage will reduce the Attack Speed and Attack Speed cap of the attacker to 75% of normal for 2s.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fix",
+   "title": "Bug Fix",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fix-1",
+     "title": "Fixed an issue where Wanwan would still dash if her Basic Attack missed a target while Tiger Pace was active, but no sta",
+     "type": "fix",
+     "summary": "Fixed an issue where Wanwan would still dash if her Basic Attack missed a target while Tiger Pace was active, but no stacks were consumed.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-surprise-flip",
+   "title": "Surprise Flip",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-surprise-flip-1",
+     "title": "Adjusted the difficulty of some daily events. You can now earn rewards from fewer matches. Battle Chest, Free Chest, and",
+     "type": "adjust",
+     "summary": "Adjusted the difficulty of some daily events. You can now earn rewards from fewer matches. Battle Chest, Free Chest, and Daily Quest are now included in the Bang Bang Card system. You'll get a Bang Bang Card after each match and obtain a random reward from it. There are also chances to directly obtain a skin or a hero.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-main-interface",
+   "title": "Main Interface",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-main-interface-1",
+     "title": "Adjusted the Main Interface layout and visuals, improving art quality and text clarity. Adjusted the entry location for",
+     "type": "adjust",
+     "summary": "Adjusted the Main Interface layout and visuals, improving art quality and text clarity. Adjusted the entry location for some features to improve usability.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lane-matchmaking",
+   "title": "Lane Matchmaking",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lane-matchmaking-1",
+     "title": "In Lane Matchmaking, players can select only one lane when choosing [Needed Lane].",
+     "type": "info",
+     "summary": "In Lane Matchmaking, players can select only one lane when choosing [Needed Lane].",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-chaos-clash-now-available-for-a-limited-time",
+   "title": "Chaos Clash Now Available for a Limited Time",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-chaos-clash-now-available-for-a-limited-time-1",
+     "title": "The Chaos Clash mode will be available for a limited time from 11/21 to 12/16 (Server Time)!",
+     "type": "info",
+     "summary": "The Chaos Clash mode will be available for a limited time from 11/21 to 12/16 (Server Time)!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-chaos-clash-gameplay-introduction",
+   "title": "Chaos Clash - Gameplay Introduction",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-chaos-clash-gameplay-introduction-1",
+     "title": "Welcome to Chaos Clash! This is a fast",
+     "type": "info",
+     "summary": "paced, unpredictable 18-player elimination mode (6 teams of 3).",
+     "body": "paced, unpredictable 18-player elimination mode (6 teams of 3).\nThe battle is split into multiple rounds where teams are paired up to fight. A team loses a round when all its heroes are killed. The losing team's HP will be deducted, and they are eliminated once the team's HP reaches 0.\nWhen there's an odd number of surviving teams, a random team will sit out the round.\nBefore each round begins, you can customize your build by selecting a suitable Chaos Fragment (a global buff, such as increased Attack Speed or Cooldown Reduction).",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "martis": {
+   "passive": "Asura's Wrath",
+   "skill_1": "Asura Aura",
+   "skill_2": "Mortal Coil",
+   "ultimate": "Decimation"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "chang-e": {
+   "passive": "Trouble Maker",
+   "skill_1": "Starmoon Shockwave",
+   "skill_2": "Crescent Moon",
+   "ultimate": "Meteor Shower"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  }
+ }
+}

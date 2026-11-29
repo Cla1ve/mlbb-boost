@@ -1,0 +1,181 @@
+{
+ "server": "test",
+ "version": "2.1.48",
+ "slug": "2-1-48-advanced",
+ "title": "Patch Notes 2.1.48",
+ "summary": "Advanced Server update buffing Hanzo, Hilda and Phoveus while reducing Leomord and Marcel after earlier tests.",
+ "released": "2025-12-31",
+ "sourceUpdated": "2026-06-25T03:58:36.107Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved his Ultimate's sustainability in the mid-to-late game. New Energy Regen Mechanic in Hanekage Form: He gains a small amount of Energy when attacking a hero, the Turtle, or the Lord. We have also increased the Max Energy of Hanzo's Ultimate by 10 times, and proportionally increased his current Energy consumption and Energy Regen. [Ultimate] (↑)",
+     "body": "To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved his Ultimate's sustainability in the mid-to-late game. New Energy Regen Mechanic in Hanekage Form: He gains a small amount of Energy when attacking a hero, the Turtle, or the Lord.\nWe have also increased the Max Energy of Hanzo's Ultimate by 10 times, and proportionally increased his current Energy consumption and Energy Regen.\n[Ultimate] (↑)\nBasic Attacks against heroes, the Turtle, and the Lord grant 45 Energy. Hitting multiple units with a Basic Attack only grants Energy once.",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": "We've optimized the visual effects of Hilda's Passive Enhanced Basic Attack for better visibility. As this adjustment involves updates to skill effects and skin optimizations, all of Hilda's skins are temporarily unavailable. Please understand. [Passive] (↑)",
+     "body": "We've optimized the visual effects of Hilda's Passive Enhanced Basic Attack for better visibility.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Hilda's skins are temporarily unavailable. Please understand.\n[Passive] (↑)\nAdded visual effects to indicate when the Enhanced Basic Attack is active.",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "nerf",
+     "summary": "We're glad to see Leomord riding into battle again, but his early-game jungle control was too difficult to counter. Therefore, we've reduced Skill 1's extra damage against creeps. [Skill 1] (↓) Extra Damage Against Creeps: 200% >> 150%",
+     "body": "We're glad to see Leomord riding into battle again, but his early-game jungle control was too difficult to counter. Therefore, we've reduced Skill 1's extra damage against creeps.\n[Skill 1] (↓)\nExtra Damage Against Creeps: 200% >> 150%",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "nerf",
+     "summary": "Growth & Balance Adjustments [Attributes] (~) Base HP: 2500 >> 2650",
+     "body": "Growth & Balance Adjustments\n[Attributes] (~)\nBase HP: 2500 >> 2650\nBase Physical Defense: 20 >> 25\nBase Magic Defense: 12 >> 15\nPhysical Defense Growth: 3 >> 2\nMagic Defense Growth: 2 >> 1\nHP Growth: 243 >> 200\n[Passive] (↓)\nRemoved Effect: No longer grants shield to a nearby ally.\nExtra HP to Hybrid Defense Ratio: 2% >> 1.5%\n[Skill 1] (↓)\nBase Damage: 400-700 >> 300-500",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "phoveus",
+     "title": "Phoveus",
+     "type": "buff",
+     "summary": "Phoveus is strong in the early and mid game but struggles in the late game. We have increased his late-game potential. [Passive] (↑) Magic Damage based on target's Max HP: 4% >> 4-6%",
+     "body": "Phoveus is strong in the early and mid game but struggles in the late game. We have increased his late-game potential.\n[Passive] (↑)\nMagic Damage based on target's Max HP: 4% >> 4-6%\nShield based on Phoveus' Max HP: 8% >> 8-12%",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "new-battlefield-effects",
+     "title": "New Battlefield Effects",
+     "type": "info",
+     "summary": null,
+     "body": "New Battlefield Effects",
+     "link": {
+      "type": "system",
+      "slug": "new-battlefield-effects",
+      "name": "New Battlefield Effects"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "New battlefield effects are available again! Visuals related to this gameplay are in testing and do not represent final quality. We will continue to optimize gameplay, values, and visuals. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through [Layla's Workshop]. We tested Omni-Sentries and Fire Turtle in the last patch. We expect to roll out the following battlefield effects around 01/04. Battlefield effect details are as fo...",
+     "body": "New battlefield effects are available again! Visuals related to this gameplay are in testing and do not represent final quality. We will continue to optimize gameplay, values, and visuals. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through [Layla's Workshop].\nWe tested Omni-Sentries and Fire Turtle in the last patch. We expect to roll out the following battlefield effects around 01/04.\nBattlefield effect details are as follows:\n1- Concealing Mist: Upon death, the Lithowanderer creates a mist instead of spawning a Stone Roamer. This mist drifts from the River to the enemy Jungle, granting vision of a small area. Allied heroes inside the mist become Concealed.\n2- Concealment Time: Upon defeating the Turtle or Lord, all heroes gain the Concealment Time for 1 minute. During this period, heroes become Concealed after being out of combat for 5s.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "new-mode-available",
+     "title": "New Mode Available",
+     "type": "info",
+     "summary": null,
+     "body": "New Mode Available",
+     "link": {
+      "type": "other",
+      "slug": "new-mode-available",
+      "name": "New Mode Available"
+     },
+     "image": null
+    },
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "info",
+     "summary": "> To provide a better entertainment experience for you, we plan to launch the new mode [Frozen Sea Showdown] on 12/31. Frozen Sea Showdown - Guide",
+     "body": ">\nTo provide a better entertainment experience for you, we plan to launch the new mode [Frozen Sea Showdown] on 12/31.\nFrozen Sea Showdown - Guide\nWelcome to the Frozen Sea Showdown! This is a fast-paced 4VS4 Franco match. The first team to reach 30 kills wins. Every player has a longer Iron Hook, which can save allies and hook enemies while returning! Destroy chests to grant passives to the whole team, or kill crabs to gain a special skill from the Frozen Sea! Watch your positioning, grab your hook, and become the new Frozen King!",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  }
+ }
+}

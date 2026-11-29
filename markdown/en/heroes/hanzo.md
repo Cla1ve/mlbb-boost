@@ -27,7 +27,7 @@ Ban rate
 
 3.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,69 @@ While in Hanekage form, Hanzo's body is invincible, while Hanekage ignores obsta
 
 **Use Again or Upon Death:** Hanekage returns to Hanzo's body, recovering 360 (+100% Extra Physical Attack) HP and becoming untargetable during the return. If Hanekage is killed, Hanzo will be slowed by 50% and revealed for 6s, and the skill's cooldown will be doubled.
 
+## Hanzo patch history
+
+#### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#hanzo)August 25, 2026_◆_Adjusted
+
+Tanky Hanzo builds had excessive durability and HP Regen, deviating from our intended design. As a result, this adjustment makes his skill's HP Regen scale with Physical Attack, reducing the benefits of half-tank builds and encouraging players to build attack-focused equipment for stronger sustain.
+
+#### ![](/images/mlbb/skills/hanzo-1.webp)Skill 1_◆_
+
+-   HP Regen When Targeting the Turtle, Lord, or Enemy Heroes10%-20% HP→150-450 (+80% Total Physical Attack)
+-   Hanekage's Extra Damage at Max Passive Stacks15 (+2% Extra Physical Attack)→12 (+3% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/hanzo-3.webp)Ultimate_◆_
+
+-   HP Regen Upon Returning to Hanzo's Body16% HP at all levels→360-520 (+100% Extra Physical Attack)
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#hanzo)August 4, 2026_◆_Adjusted
+
+Tanky Hanzo builds had excessive durability and HP Regen, deviating from our intended design. As a result, this adjustment makes his skill's HP Regen scale with Physical Attack, reducing the benefits of half-tank builds and encouraging players to build attack-focused equipment for stronger sustain.
+
+#### ![](/images/mlbb/skills/hanzo-1.webp)Skill 1_◆_
+
+-   HP Regen When Targeting the Turtle, Lord, or Enemy Heroes10%-20% HP→150-450 (+80% Total Physical Attack)
+-   Hanekage's Extra Damage at Max Passive Stacks15 (+2% Extra Physical Attack)→12 (+3% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/hanzo-3.webp)Ultimate_◆_
+
+-   HP Regen Upon Returning to Hanzo's Body16% HP at all levels→360-520 (+100% Extra Physical Attack)
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#hanzo)June 17, 2026_▲_Buff
+
+As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage and improved his ability to contest the Turtle and Lord, while slightly weakening other aspects to keep him balanced.
+
+#### Attributes_▼_
+
+-   Base HP2594→2440
+-   Attack Speed Growth2%→1%
+
+#### Skill 1 (Hanekage)_◆_
+
+-   New Effect: This skill can be used on the Turtle or Lord.
+-   Removed damage to units around the locked target.
+
+#### Skill 2 (Hanekage)_▲_
+
+-   Initial Base Damage When Knocking Enemies Airborne135-210→405-630
+-   Can now choose the landing area within a certain range.
+
+#### ![](/images/mlbb/skills/hanzo-3.webp)Ultimate_▲_
+
+-   Cooldown24-16s→18-12s
+-   New Effect: If Hanekage is killed, the Ultimate's cooldown is doubled.
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#hanzo)January 28, 2026_▲_Buff
+
+To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved his Ultimate's sustainability in the mid-to-late game. New Energy Regen Mechanic in Hanekage Form: He gains a small amount of Energy when attacking a hero, the Turtle, or the Lord. We have also increased the Max Energy of Hanzo's Ultimate by 10 times, and proportionally increased his current Energy consumption and Energy Regen.
+
+#### ![](/images/mlbb/skills/hanzo-3.webp)Ultimate_▲_
+
+-   Note: Basic Attacks against heroes grant 15 Energy. Basic Attacks against the Turtle and Lord grant 45 Energy. Hitting multiple units with a Basic Attack only grants Energy once.
+-   Cooldown24-12s→24-16s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Hanzo counters
 
 ### Who counters Hanzo
@@ -378,3 +441,7 @@ Tier C, #90 of 133 heroes and #20 among assassins. The tier counts how often the
 What is the best build for Hanzo?
 
 The most popular ranked build: Thunder Belt, Golden Staff and Brute Force Breastplate as core items, the Support emblem with Inspire, Wilderness Blessing and Concussive Blast, and Retribution. It wins 53.80% of matches.
+
+When was Hanzo last changed?
+
+In patch 2.1.95a (August 25, 2026) Hanzo was adjusted.

@@ -1,0 +1,155 @@
+{
+ "server": "test",
+ "version": "2.1.54",
+ "slug": "2-1-54-advanced",
+ "title": "Patch Notes 2.1.54",
+ "summary": "Advanced server numerical test buffing Floryn, Hanzo, Suyou and Yu Zhong, nerfing Lukas and Sora, reverting several temporary hero tests, and reducing Demon Hunter Sword sustain.",
+ "released": "2026-01-22",
+ "sourceUpdated": "2026-06-25T04:40:12.668Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": "[Passive] (↑) Flower of Hope Damage: 60 (+4*Hero Level) (+40% Total Physical Attack) (+ 30% Total Magic Power) >> 120 (+40% Total Physical Attack) (+ 30% Total Magic Power)",
+     "body": "[Passive] (↑)\nFlower of Hope Damage: 60 (+4*Hero Level) (+40% Total Physical Attack) (+ 30% Total Magic Power) >> 120 (+40% Total Physical Attack) (+ 30% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "Reverted some nerfs made from the previous patch. [Ultimate] (↑) Cooldown: 24-16s >> 24-14s",
+     "body": "Reverted some nerfs made from the previous patch.\n[Ultimate] (↑)\nCooldown: 24-16s >> 24-14s",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) HP Regen Upon Hitting Hero/Minion: 8% Max HP >> 6% Max HP",
+     "body": "[Skill 1] (↓)\nHP Regen Upon Hitting Hero/Minion: 8% Max HP >> 6% Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "nerf",
+     "summary": "Reverted some adjustments made from the previous patch. [Ultimate] (↓) Thunder Form's Cooldown: 20-14s >> 24-16s",
+     "body": "Reverted some adjustments made from the previous patch.\n[Ultimate] (↓)\nThunder Form's Cooldown: 20-14s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "suyou",
+     "title": "Suyou",
+     "type": "buff",
+     "summary": "[Skill 1] (↑) Cooldown: 9-7s >> 8.5-7s [Skill 2] (↑)",
+     "body": "[Skill 1] (↑)\nCooldown: 9-7s >> 8.5-7s\n[Skill 2] (↑)\nCooldown: 9-7s >> 8.5-7s\n[Ultimate] (↑)\nCooldown: 9-7s >> 8.5-7s",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "yu-zhong",
+     "title": "Yu Zhong",
+     "type": "buff",
+     "summary": "[Passive] (↑) Base Damage per Sha Residue Stack: 10 >> 20 Temporarily reverted the adjustments for Revamped Aulus, Saber, Phoveus, Luo Yi, and Obsidia. These adjustments will return to the Advanced Server next week.",
+     "body": "[Passive] (↑)\nBase Damage per Sha Residue Stack: 10 >> 20\nTemporarily reverted the adjustments for Revamped Aulus, Saber, Phoveus, Luo Yi, and Obsidia. These adjustments will return to the Advanced Server next week.\nCancelled the adjustments for Zhuxin, Joy, and Mathilda.",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "demon-hunter-sword",
+     "title": "Demon Hunter Sword",
+     "type": "nerf",
+     "summary": "Slightly nerfed the equipment's HP recovery potential. [Unique Passive - Devour] (↓) HP Regen: 20 (+ 4* Hero Level) >> 10 (+4* Hero Level)",
+     "body": "Slightly nerfed the equipment's HP recovery potential.\n[Unique Passive - Devour] (↓)\nHP Regen: 20 (+ 4* Hero Level) >> 10 (+4* Hero Level)",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  }
+ }
+}

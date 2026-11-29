@@ -27,7 +27,7 @@ Ban rate
 
 1.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -323,6 +323,41 @@ Cooldown **62 Mana Cost: 110 s**
 
 Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over the duration, each time dealing 50 (+70% Total Physical Attack) Physical Damage.
 
+## Franco patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#franco)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/franco-0.webp)Passive_▲_
+
+-   After 5s without taking damage, Franco begins regenerating HP.
+-   Max HP restored per second1%→2%
+
+#### ![](/images/mlbb/skills/franco-1.webp)Skill 1_▲_
+
+-   Cooldown15–11s→14–10s
+-   Mana cost135–160→95–145
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#franco)June 17, 2026_▲_Buff
+
+-   RemovedDamage Dealt +8%. Damage Taken: -24%→\-20%. New: Reduces Skill 1 and Ultimate cooldown in Brawl
+
+#### Mechanics Balance Adjustments
+
+-   To optimize the mid-to-late game pacing in Brawl and improve minions' pushing ability against Magic heroes, we've adjusted the attributes of enhanced minions after 12 minutes.
+
+#### Enhanced Melee Minion_▲_
+
+-   Base Magic Defense30→40
+
+#### Enhanced Siege Minion_▲_
+
+-   Base Magic Defense30→50
+-   Magic Defense Growth5→6
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Franco counters
 
 ### Who counters Franco
@@ -374,3 +409,7 @@ Tier C, #130 of 133 heroes and #24 among tanks. The tier counts how often the he
 What is the best build for Franco?
 
 The most popular ranked build: Winter Crown, Fleeting Time and Antique Cuirass as core items, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast, and Flicker. It wins 44.25% of matches.
+
+When was Franco last changed?
+
+In patch 2.1.88 (June 17, 2026) Franco was buffed. The test server (2.2.36) already has another buff coming.

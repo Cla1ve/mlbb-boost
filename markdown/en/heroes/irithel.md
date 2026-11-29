@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,33 @@ Irithel commands Leo to leap in the target direction and empowers her crossbow f
 
 During this time, she gains 30 Movement Speed, generates Jungle Heart faster, and fires heavy bolts with her Basic Attacks, dealing 100 (+65% Total Physical Attack) Physical Damage to the target and nearby units.
 
+## Irithel patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#irithel)April 22, 2026_◆_Adjusted
+
+We have reduced Irithel's mid-to-late-game durability due to her high mobility as a late-game Marksman. To balance this change, we have increased her mid-to-late-game damage.
+
+#### Attributes_▼_
+
+-   Base HP2300→2260
+-   HP Growth160→140
+-   Base Physical Defense17→16
+-   Physical Attack Growth8.5→10
+
+#### ![](/images/mlbb/skills/irithel-1.webp)Skill 1_▲_
+
+-   Cooldown10s at all levels→10-7s
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#irithel)November 4, 2025_▼_Nerf
+
+Decreased Irithel's mid-to-late game damage potential.
+
+#### ![](/images/mlbb/skills/irithel-3.webp)Ultimate_▼_
+
+-   Base Damage of Empowered Crossbow Shot120-200→100-160
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Irithel counters
 
 ### Who counters Irithel
@@ -378,3 +405,7 @@ Tier C, #76 of 133 heroes and #15 among marksmen. The tier counts how often the 
 What is the best build for Irithel?
 
 The most popular ranked build: Windtalker, Haas's Claws and Berserker's Fury as core items, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge, and Sprint. It wins 58.86% of matches.
+
+When was Irithel last changed?
+
+In patch 2.1.67 (April 22, 2026) Irithel was adjusted.

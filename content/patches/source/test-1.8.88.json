@@ -1,0 +1,328 @@
+{
+ "server": "test",
+ "version": "1.8.88",
+ "slug": "1-8-88-advanced",
+ "title": "Patch Notes 1.8.88 — Advance Server",
+ "summary": "",
+ "released": "2024-05-30",
+ "sourceUpdated": "2026-11-02T13:46:24.820Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Phoveus",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have enhanced Phoveus' combat capabilities in his first 3 levels and improved the hit rate of Astaros Eye.\n[Skill 1] (↑)\nCooldown: 7-4.5s >> 6-4s\nCD Reduction on next cast Upon Hit: 50% >> 60%\n[Ultimate] (↓)\nPhysical Damage based on Max HP: 8-14% >> 6-10%",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": null,
+     "body": "Weakened her control capabilities while improving the experience of clearing Minions with Lantern Flare or being controlled by enemies.\n[Attributes] (↑)\nMax Mana: 1200 >> 1500\n[Skill 2] (~)\nNew Effect: Deals 20% extra damage to Minions.\nNew Effect: Now, when the skill is interrupted by control effects, the skill indicator will stop at its original position. After the control ends, you no longer need to \"drag\" out the skill indicator again.\nKnock Enemy Airborne up to: 1.5s >> 1s",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Zhask",
+     "type": "buff",
+     "summary": null,
+     "body": "Experimental Adjustments: We hope to increase the stability of Nightmaric Spawn (including damage and control) and unbind Zhask's connection to Inspire, allowing him to use other Battle Spells.\n[Skill 1] (↑)\nRemoved the first two Basic Attacks. Nightmaric Spawn will now continuously release Death Rays (considered as Basic Attacks, damage frequency no longer affected by Attack Speed).\nSlow Effect by Death Rays: up to 60% >> up to 30%\nDeath Rays Damage: 90 (+15% Total Magic Power) >> 60 (+20% Total Magic Power)\nMana Cost 100-160 >> 60-90\n[Skill 2] (↑)\nSkill Revamp: After Zhask deals damage to enemies in the specified direction, the Nightmaric Spawn will sequentially attack and stun enemy heroes hit by him.\nReduced the foreswing time by 40%.\n[Ultimate] (↑)\nEnhance Nightmaric Spawn on the spot >> Select an area to summon the enhanced Nightmaric Spawn\nMana Cost: 200-400 >> 100-200",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Chou",
+     "type": "buff",
+     "summary": null,
+     "body": "Further enhance Chou's performance in the mid game.\n[Passive] (↑)\nAdjusted the Physical Defense Reduction effect to be applied before increasing Basic Attack Damage.\n[Skill 1] (↑)\nIncreased the dash distance by 20%. Using any two casts of Skill 1 or Skill 2 will activate the enhanced Basic Attack by Passive (already effective in the previous patch).\nCooldown: 11-9s >> 9-7s",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Moskov",
+     "type": "adjust",
+     "summary": null,
+     "body": "After gathering feedback from various sources, we decided to reduce the cooldown of Moskov's Spear of Misery while maintaining his unique features.\n[Passive] (↑)\nRestored the effect of Basic Attacks can reduce the cooldown of Spear of Misery .\n[Skill 2] (↓)\nCooldown: 12-9.5s >> 12s at all levels\nStun Duration: 1.5s >> 1.2s",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Aulus",
+     "type": "adjust",
+     "summary": null,
+     "body": "Currently, the extra attack damage on Aulus' Basic Attack from his Fighting Spirit can affect Turrets and Base, causing him to push way too fast. In this patch, we fixed this issue and optimized the experience when Aulus casts his Undying Fury.\n[Passive] (↓)\nThe extra Physical Damage from Basic Attacks at max stacks of Fighting Spirit no longer works on Turrets and Base.\n[Ultimate] (↑)\nCannot be interrupted when casting his Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Nana",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the benefit gained from hitting with her Molina Smooch.\n[Skill 2] (↑)\nMagic Defense Reduction of Transformed Enemies: 25%-35% >> 30%-40%",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Decreased Natan's mid-late game damage potential.\n[Passive] (↓)\nMagic Power Bonus: 70% >> 65%\nAttack Effect Inherited: 70% >> 65%\n[Skill 1] (↓)\nMagic Power Bonus: 140% >> 130%\n[Skill 2] (↓)\nKnockback Damage Magic Power Bonus: 70% >> 65%\nExtra Total Magic Power Bonus: 14% >> 13%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Berserker's Fury",
+     "type": "buff",
+     "summary": null,
+     "body": "Make the total price of the ATK Crit set and the Attack Speed set equal.\n[Price] (↑)\n2500 >> 2390",
+     "link": {
+      "type": "item",
+      "slug": "berserkers-fury",
+      "name": "Berserker's Fury"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4fdd5962-72d3-46fc-83ce-721b0d4ca187-berserkers-fury-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Concentrated Energy",
+     "type": "buff",
+     "summary": null,
+     "body": "[Unique Passive - Recharge] (↑)\nDuration: 3s >> 5s",
+     "link": {
+      "type": "item",
+      "slug": "concentrated-energy",
+      "name": "Concentrated Energy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/d8288f54-218b-4e20-ab99-cfd8ae80f180-concentrated-energy-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Elegant Gem",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Unique Passive - Gift] (↓)\nCooldown: 40s >> 60s",
+     "link": {
+      "type": "item",
+      "slug": "elegant-gem",
+      "name": "Elegant Gem"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/d2a448e9-f976-4713-8434-bf597d62de90-elegant-gem-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-minion-and-creeps-adjustments",
+   "title": "Battlefield: Minion and Creeps Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-and-creeps-adjustments-1",
+     "title": "Currently, the Lord serves the dual purpose of providing team economy and increasing push pressure. We want to increase",
+     "type": "buff",
+     "summary": "Currently, the Lord serves the dual purpose of providing team economy and increasing push pressure. We want to increase the push pressure of the Lord while decreasing the team economy they provide to balance the advantage gained by the team that takes them.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-and-creeps-adjustments-2",
+     "title": "Lord",
+     "type": "adjust",
+     "summary": null,
+     "body": "Exp Provided: -37.5%\nGold Provided: -26 to -36% (scales with match time.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-and-creeps-adjustments-3",
+     "title": "Lord",
+     "type": "adjust",
+     "summary": null,
+     "body": "HP: +20%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-bounty-system-optimization",
+   "title": "Battlefield: Bounty System Optimization",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-bounty-system-optimization-1",
+     "title": "The Bounty system for ending kill streaks and the Team Bounty system have long helped the disadvantaged team catch up to",
+     "type": "info",
+     "summary": "The Bounty system for ending kill streaks and the Team Bounty system have long helped the disadvantaged team catch up to the advantaged team, providing more opportunities for a comeback. However, due to the lack of visuals, many players still do not understand these mechanisms, making it difficult to develop tactics targeting the enemy's high bounty targets.",
+     "body": "In this patch, we have added a display of the current bounty amount for each hero on the scoreboard (only displayed if the bounty is not less than 120 Gold), indicating the extra Gold the killer can get for eliminating that hero. We hope this will help players make better use of this mechanism to plan their tactics and ensure victory.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-bounty-system-optimization-2",
+     "title": "Additional Notes",
+     "type": "info",
+     "summary": "The Killing Spree Bounty increases with the number of consecutive kills the hero makes, but is only awarded to the player who ends the spree. The Team Bounty increases by the amount the hero is ahead of the opposing t...",
+     "body": "The Killing Spree Bounty increases with the number of consecutive kills the hero makes, but is only awarded to the player who ends the spree. The Team Bounty increases by the amount the hero is ahead of the opposing team's average economy. When a leading hero is killed, the Team Bounty is distributed to all players on the killer's team.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-adjustments-1",
+     "title": "Optimized the visuals of the War Cry and Temporal Reign talents in matches.",
+     "type": "adjust",
+     "summary": "Optimized the visuals of the War Cry and Temporal Reign talents in matches.",
+     "body": "Optimized the default Battle Setup for some heroes.\nOptimized the Mecha Suppression description of Jawhead to match the actual targets affected.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "Server Time 05/31/2024 05",
+     "type": "info",
+     "summary": "00:00 to 06/07/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "00:00 to 06/07/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Harith, Natalia, Gusion, Arlott, Benedetta, Beatrix, Yin, Novaria",
+     "body": "Harith, Natalia, Gusion, Arlott, Benedetta, Beatrix, Yin, Novaria",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Argus, Phoveus, Gloo, Cyclops, Minsitthar, Kadita",
+     "body": "Argus, Phoveus, Gloo, Cyclops, Minsitthar, Kadita",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  }
+ }
+}

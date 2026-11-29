@@ -1,0 +1,291 @@
+{
+ "server": "test",
+ "version": "1.9.98",
+ "slug": "1-9-98-advanced",
+ "title": "Patch Notes 1.9.98",
+ "summary": "Advanced Server update adding Revamped Alice and Revamped Thamuz, tuning several heroes, and testing Annual Battlefield Trials.",
+ "released": "2025-07-03",
+ "sourceUpdated": "2026-06-25T03:58:53.564Z",
+ "sections": [
+  {
+   "key": "revamped-hero",
+   "title": "* Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "alice",
+     "title": "Alice",
+     "type": "info",
+     "summary": "Hero Feature: A Powerful Abyss Queen Who Dominates the Late Game Alice, the Blood Demon Queen, awakens to new power! The Queen makes her move in advance, preparing for the upcoming conquest of the Abyss. [Passive: Crimson Banquet]",
+     "body": "Hero Feature: A Powerful Abyss Queen Who Dominates the Late Game\nAlice, the Blood Demon Queen, awakens to new power! The Queen makes her move in advance, preparing for the upcoming conquest of the Abyss.\n[Passive: Crimson Banquet]\nAlice gains stacks by dealing Skill Damage to heroes and creeps. When fully stacked, Blood Feast will be activated to continuously deal damage to all nearby enemies and recover HP.\n[Skill 1: Crimson Gleam/Scarlet Shadow]\nAlice casts a sphere of blood energy in the target direction to deal Magic Damage. Use it again to cast Scarlet Shadow to teleport to the blood sphere's location.\n[Skill 2: Doom Waltz]\nAlice deals damage and slows all enemies in range. When her Passive Crimson Banquet is active, she deals additional damage and recovers HP.\n[Ultimate: Throne of Ruin]\nAlice surrounds herself in blood, gaining significant Damage Reduction during the channeling. Upon completion, she descends with force, dealing Magic Damage and immobilizing enemies in a large range.",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "thamuz",
+     "title": "Thamuz",
+     "type": "info",
+     "summary": "Hero Feature: A Raging Fire Demon Who Tore Through Battlefields The King of Fire Demons, Thamuz, returns with newfound power! With his ambitions revealed, Thamuz leads his legion of demons in their quest to dominate the Abyss. [Passive: Grand Lord Lava]",
+     "body": "Hero Feature: A Raging Fire Demon Who Tore Through Battlefields\nThe King of Fire Demons, Thamuz, returns with newfound power! With his ambitions revealed, Thamuz leads his legion of demons in their quest to dominate the Abyss.\n[Passive: Grand Lord Lava]\nGreatly reduced the foreswing time when conjuring a burst of Lava Energy. Each Basic Attack that doesn't spout Lava Energy accumulates Thamuz's Rage, which increases the chance of triggering Lava Energy.\n[Skill 1: Molten Scythes]\nOptimized the collision detection of the Scythes. It now moves more quickly behind the target and drags them back.\n[Skill 2: Chasm Trample]\nOptimized both the casting experience and the visual effects of this skill.\n[Ultimate: Cauterant Inferno]\nGreatly reduced skill's foreswing time. Thamuz can now transform quickly, gaining extra Max HP and significant Attack Speed. Upon transformation, he gains full Rage.",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "* Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "wanwan",
+     "title": "Wanwan",
+     "type": "nerf",
+     "summary": "Slightly reduced Warwan's damage in the mid to late game. [Attributes] (↓) Physical Attack Growth: 9 >> 7",
+     "body": "Slightly reduced Warwan's damage in the mid to late game.\n[Attributes] (↓)\nPhysical Attack Growth: 9 >> 7",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "badang",
+     "title": "Badang",
+     "type": "nerf",
+     "summary": "Slightly reduced Badang's skill control frequency. [Skill 2] (↓) Cooldown: 9s >> 11s",
+     "body": "Slightly reduced Badang's skill control frequency.\n[Skill 2] (↓)\nCooldown: 9s >> 11s",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "nerf",
+     "summary": "Slightly reduced the efficiency of Obsidia's Passive stacking effect. [Passive] (↓) Energy Gained on Non-hero and Hero Hit: 3/6 >> 2/4",
+     "body": "Slightly reduced the efficiency of Obsidia's Passive stacking effect.\n[Passive] (↓)\nEnergy Gained on Non-hero and Hero Hit: 3/6 >> 2/4",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "buff",
+     "summary": "Reverted nerfs made from the previous patch. [Passive] (↑) Basic Attack Damage: 20% of Total Physical Attack + 25% of Total Magic Power > 21% of Total Physical Attack + 26% of Total Magic Power",
+     "body": "Reverted nerfs made from the previous patch.\n[Passive] (↑)\nBasic Attack Damage: 20% of Total Physical Attack + 25% of Total Magic Power > 21% of Total Physical Attack + 26% of Total Magic Power\nEnhanced Basic Attack Damage: 25% of Total Physical Attack + 30% of Total Magic Power >> 26% of Total Physical Attack + 31% of Total Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "nerf",
+     "summary": "While we're glad to see Magic builds for Bane returning to prominence, Skill 2's venom spit deals excessive damage with Magic builds. We've reduced its Magic Bonus accordingly. [Skill 2] (↓) Base Damage: 100-300 (+ 160% of Total Magic Power) >> 100-300 (+ 130% of Total Magic Power)",
+     "body": "While we're glad to see Magic builds for Bane returning to prominence, Skill 2's venom spit deals excessive damage with Magic builds. We've reduced its Magic Bonus accordingly.\n[Skill 2] (↓)\nBase Damage: 100-300 (+ 160% of Total Magic Power) >> 100-300 (+ 130% of Total Magic Power)\nFixed an issue where the charging progress bar didn't match the actual charging time. Now, 250% damage will only be dealt when the progress bar is full.\nIncreased the duration of both venom spitting and maximum charging time to 2.5 seconds.",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "lapu-lapu",
+     "title": "Lapu-Lapu",
+     "type": "buff",
+     "summary": "Reverted some nerfs made from the previous patch. [Skill 2 - Great Sword Stance] (↑) Damage Reduction on Hit: 20% + 4% per additional enemy hero hit >> 20% + 8% per additional enemy hero hit",
+     "body": "Reverted some nerfs made from the previous patch.\n[Skill 2 - Great Sword Stance] (↑)\nDamage Reduction on Hit: 20% + 4% per additional enemy hero hit >> 20% + 8% per additional enemy hero hit",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-effect-test",
+   "title": "* Battlefield Effect Test",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "annual-battlefield-trials",
+     "title": "Annual Battlefield Trials",
+     "type": "info",
+     "summary": "Annual Battlefield Trials return with adjusted visual effects for certain battlefield effects. We will continue to optimize both the visual elements and the gaming experience. This test is only available to selected players on the Advanced Server. You can access the feature once you've downloaded the required content.",
+     "body": "Annual Battlefield Trials return with adjusted visual effects for certain battlefield effects. We will continue to optimize both the visual elements and the gaming experience.\nThis test is only available to selected players on the Advanced Server. You can access the feature once you've downloaded the required content.",
+     "link": {
+      "type": "system",
+      "slug": "annual-battlefield-trials",
+      "name": "Annual Battlefield Trials"
+     },
+     "image": null
+    },
+    {
+     "id": "the-battlefield-effect-rules-are-as-follows",
+     "title": "The battlefield effect rules are as follows:",
+     "type": "info",
+     "summary": "1- The battlefield effect will be available in Classic and Ranked modes. The effect for each match is random. 2- After matchmaking is successful, you'll be notified of the battlefield effect for the current match. The battlefield effect description can still be viewed during the Pick & Ban phase. 3- The battlefield effect will activate immediately when the match starts and remain active until the end of the match.",
+     "body": "1- The battlefield effect will be available in Classic and Ranked modes. The effect for each match is random.\n2- After matchmaking is successful, you'll be notified of the battlefield effect for the current match. The battlefield effect description can still be viewed during the Pick & Ban phase.\n3- The battlefield effect will activate immediately when the match starts and remain active until the end of the match.",
+     "link": {
+      "type": "system",
+      "slug": "the-battlefield-effect-rules-are-as-follows",
+      "name": "The battlefield effect rules are as follows:"
+     },
+     "image": null
+    },
+    {
+     "id": "the-battlefield-effects-tested-in-this-patch-as-follows",
+     "title": "The Battlefield Effects tested in this patch as follows:",
+     "type": "info",
+     "summary": "1- Broken Walls: Multiple obstacles on the map become thinned or broken, making them easier to pass through. Heroes without movement skills can now move more freely. 2- Dangerous Grass: Existing bushes on the map are extended and new ones are added, providing more opportunities for ambush. 3- Swift Glider: Two rapid movement devices have been added near the Base, enabling quick returns to lanes or flanking enemies during Base defense.",
+     "body": "1- Broken Walls: Multiple obstacles on the map become thinned or broken, making them easier to pass through. Heroes without movement skills can now move more freely.\n2- Dangerous Grass: Existing bushes on the map are extended and new ones are added, providing more opportunities for ambush.\n3- Swift Glider: Two rapid movement devices have been added near the Base, enabling quick returns to lanes or flanking enemies during Base defense.\n4- Expanding Rivers: The River's speed-up effect now extends into parts of the Jungle Area. When the Lord is alive, the river will permanently flow toward its location, making it easier for heroes to participate in contests for the neutral map objectives.",
+     "link": {
+      "type": "system",
+      "slug": "the-battlefield-effects-tested-in-this-patch-as-follows",
+      "name": "The Battlefield Effects tested in this patch as follows:"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-battlefield-adjustments",
+   "title": "* Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-optimizations",
+     "title": "Battlefield Optimizations",
+     "type": "info",
+     "summary": "Optimized the skill indicator of Terizla's skill 2 on its third time of use.",
+     "body": "Optimized the skill indicator of Terizla's skill 2 on its third time of use.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-optimizations",
+      "name": "Battlefield Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "visual-optimization",
+     "title": "Visual Optimization",
+     "type": "info",
+     "summary": "[Revamped Hero: Prince of the Abyss - Dyrroth] We have optimized Dyrroth's visual effects. He will return to the battlefield with a brand-new look!",
+     "body": "[Revamped Hero: Prince of the Abyss - Dyrroth]\nWe have optimized Dyrroth's visual effects. He will return to the battlefield with a brand-new look!",
+     "link": {
+      "type": "system",
+      "slug": "visual-optimization",
+      "name": "Visual Optimization"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 07/04/2025 05:01:00 to 07/11/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Yve, Hayabusa, Wanwan, Khaleed, Jawhead, Hilda, Franco, Phoveus",
+     "body": "Server Time 07/04/2025 05:01:00 to 07/11/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Yve, Hayabusa, Wanwan, Khaleed, Jawhead, Hilda, Franco, Phoveus",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    },
+    {
+     "id": "starlight-recharge-gift",
+     "title": "StarLight Recharge Gift",
+     "type": "info",
+     "summary": "From 07/01 to 07/04 (Server Time), recharge specified amounts during the Starlight event to get amazing rewards, including the Elimination Effect - Roaming Ghost (30 Days) and Crystal of Aurora!",
+     "body": "From 07/01 to 07/04 (Server Time), recharge specified amounts during the Starlight event to get amazing rewards, including the Elimination Effect - Roaming Ghost (30 Days) and Crystal of Aurora!",
+     "link": {
+      "type": "event",
+      "slug": "starlight-recharge-gift",
+      "name": "StarLight Recharge Gift"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  }
+ }
+}

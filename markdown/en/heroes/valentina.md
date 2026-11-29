@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -334,6 +334,30 @@ The stolen Ultimate's level equals Valentina's own Ultimate level, and its coold
 
 If the target is a Physical Damage hero, Valentina gains (+100% Total Magic Power) for the duration. This cannot be used on an enemy Valentina.
 
+## Valentina patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#valentina)March 11, 2026_◆_Adjusted
+
+To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and increased the damage of Skill 1 to enhance early laning and wave-clearing capabilities.
+
+#### Attributes_▼_
+
+-   Base HP2580→2500
+-   HP Growth200→185
+-   Base Physical Defense21→20
+-   Physical Defense Growth4.3→4.5
+
+#### ![](/images/mlbb/skills/valentina-1.webp)Skill 1_▲_
+
+-   Damage300-600 (+165% Total Magic Power)→475-700 (+145% Total Magic Power)
+
+#### ![](/images/mlbb/skills/valentina-2.webp)Skill 2_▼_
+
+-   Base Damage125-225→90-180
+-   Mana Cost45-70→40-60
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Valentina counters
 
 ### Who counters Valentina
@@ -385,3 +409,7 @@ Tier B, #56 of 133 heroes and #13 among mages. The tier counts how often the her
 What is the best build for Valentina?
 
 The most popular ranked build: Glowing Wand, Lightning Truncheon and Divine Glaive as core items, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 50.85% of matches.
+
+When was Valentina last changed?
+
+In patch 2.1.61 (March 11, 2026) Valentina was adjusted.

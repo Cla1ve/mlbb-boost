@@ -27,7 +27,7 @@ Ban rate
 
 2.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,36 @@ Ultimate
 
 Suyou can be controlled while charging, but the skill cannot be interrupted.
 
+## Suyou patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#suyou)June 17, 2026_▼_Nerf
+
+Reduced the hero's early-to-mid-game damage output.
+
+#### ![](/images/mlbb/skills/suyou-2.webp)Skill 2_▼_
+
+-   Base Damage (Tap)300-492→280-440
+-   Base Damage of the First 2 Strikes (Hold)250-410→225-365
+-   Base Damage of the Final Strike (Hold)400-656→360-584
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#suyou)January 28, 2026_▲_Buff
+
+Improved the hero's skill casting flexibility in the mid to late game.
+
+#### ![](/images/mlbb/skills/suyou-1.webp)Skill 1_▲_
+
+-   Cooldown8s→8.5-7s
+
+#### ![](/images/mlbb/skills/suyou-2.webp)Skill 2_▲_
+
+-   Cooldown8s→8.5-7s
+
+#### ![](/images/mlbb/skills/suyou-3.webp)Ultimate_▲_
+
+-   Cooldown8s→8.5-7s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Suyou counters
 
 ### Who counters Suyou
@@ -384,3 +414,7 @@ Tier B, #27 of 133 heroes and #8 among fighters. The tier counts how often the h
 What is the best build for Suyou?
 
 The most popular ranked build: Hunter Strike, War Axe and Queen's Wings as core items, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage, and Retribution. It wins 53.46% of matches.
+
+When was Suyou last changed?
+
+In patch 2.1.88 (June 17, 2026) Suyou was nerfed.

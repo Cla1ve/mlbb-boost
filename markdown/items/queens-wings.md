@@ -73,6 +73,12 @@ Queen's Wings
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,6%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд53,2%](https://boostmlbb.ru/heroes/balmond.html#build)
 
+## Изменения в патчах
+
+#### [Патч 2.1.40](https://boostmlbb.ru/patches/2-1-40.html)25 декабря 2025_▲_Бафф
+
+Улучшен пассивный эффект «Демонизация» у «Крыльев королевы»: теперь он срабатывает только от урона вражеских героев.
+
 ## История
 
 > Королева отдала свою кровь обитателям Бездны, и дикое подземное царство расцвело под её крыльями.

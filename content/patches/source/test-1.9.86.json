@@ -1,0 +1,274 @@
+{
+ "server": "test",
+ "version": "1.9.86",
+ "slug": "1-9-86-advanced",
+ "title": "Patch Notes 1.9.86",
+ "summary": "Advanced Server update introducing Revamped Grock and tuning Paquito, Terizla, Minotaur and several mobility heroes.",
+ "released": "2025-05-23",
+ "sourceUpdated": "2026-06-25T03:58:57.900Z",
+ "sections": [
+  {
+   "key": "revamped-hero-fortress-titan-grock",
+   "title": "Revamped Hero: Fortress Titan - Grock",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "passive-bastion-of-stone",
+     "title": "Passive: Bastion of Stone",
+     "type": "new",
+     "summary": "Periodically gains a Shield and enhances the Basic Attack into a swinging strike. While the Shield exists, Grock gains a significant Physical Defense bonus. [Skill 1 - Mighty Swing] Deals damage and knocks back enemies in a fan-shaped area. If enemies collide with terrain, they take additional damage and are knocked airborne.",
+     "body": "Periodically gains a Shield and enhances the Basic Attack into a swinging strike. While the Shield exists, Grock gains a significant Physical Defense bonus.\n[Skill 1 - Mighty Swing]\nDeals damage and knocks back enemies in a fan-shaped area. If enemies collide with terrain, they take additional damage and are knocked airborne.\n[Skill 2 - Earthen Rampart]\nAfter a brief delay, Grock summons a stone wall in the target area, dealing damage and pushing enemies within range towards him.\n[Ultimate: Tectonic Charge]\nGrock charges forward, dealing minor damage to enemies in his path. Upon hitting terrain, he immediately stops and triggers a massive explosion that knocks enemies within range airborne and deals heavy damage.\nHero Adjustments\nThe following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.\n[Paquito] (↑)\nWe're glad to see Paquito back in the spotlight. To strengthen his early-game performance, we've decided to reduce his skill cooldowns during the early game.\nFor balance, we've adjusted the Ultimate cooldown reduction accordingly.\n[Skill 1] (↑)\nCooldown: Fixed 7s >> 7-6s\n[Skill 2] (↑)\nCooldown: 8.5-6s >> 8-6s\n[Ultimate] (~)\nCooldown: 18-12s >> 17-13s\n[Terizla] (↓)\nTerizla's performance has become too strong after the buffs, so we've decided to revert some of last week's enhancements.\n[Skill 1] (↓)\nCooldown: 9-7s >> 9-8s\n[Minotaur] (↑)\nMinotaur's physique now better matches his tough and rugged image.\n[Attributes] (↑)\nPhysical Defense Growth: 5.5 >> 6.7\nMagic Defense Growth: 2.5 >> 4\n[Fanny] (~)\nFanny should be a hero with high skill requirements and a high skill ceiling, but currently her mobility doesn't match her energy costs. We're adjusting the energy consumption of her different skills to better balance her risk and reward.\n[Skill 1] (↑)\nEnergy Cost: 15 >> 12\n[Skill 2] (↓)\nEnergy Cost: 16-11 >> 19-14\n[Ultimate] (↑)\nEnergy Cost: 15 >> 12\n[Kimmy] (↓)\nKimmy's Ultimate is a bit too powerful for initiating team fights, so we're reducing its frequency and range.\n[Ultimate] (↓)\nCooldown: 40-30s >> 55-45s\nRange reduced by 10%.\nOptimized the Ultimate's collision logic. The explosion center point will now be closer to the first target hit.\n[Jawhead] (↓)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Jawhead's creep-clearing speed is a bit too fast.\n[Passive] (↓)\nValid Targets: Heroes and Creeps >> Heroes only\n[Julian] (↓)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Julian's creep-clearing speed is a bit too fast.\n[Passive] (↓)\nNew Effect: Enhanced Basic Attacks only deal 75% damage to Creeps.\n[Karina] (↓)\nThe increase in Creep HP has indirectly boosted Karina's jungling speed (compared to other heroes), so we're reverting previous buffs to match the Official Server.\n[Passive] (↓)\nBase Damage: 150 >> 100\n[Gusion] (↓)\nSlightly reverted previous buffs.\n[Skill 2] (↓)\nCooldown: 9-6s >> 9s at all levels\n[Lancelot] (↓)\nSlightly reverted previous buffs.\n[Passive] (↓)\nDuration: 5s >> 4s\n[Alucard] (↓)\nSlightly reverted previous buffs.\n[Passive] (↓)\nExtra Damage to Creeps: 15% >> 10%\n[Natan] (↑)\nFollowing the previous optimization, Natan can maintain his Passive more easily, but the stack count still depends on skill hits. We've slightly reduced his Skill 1 cooldown to help him stack his Passive more effectively.\n[Skill 1] (↑)\nCooldown: 8-6s >> 8-5s\n[Bruno] (↑)\nMade it easier to stack Passive and optimized Mana Costs.\n[Passive] (↑)\nCrit Chance per Stack: 2% >> 3%\nMax Stacks: 10 >> 7\n[Skill 1] (↑)\nMana Cost: 75-125 >> 50-100\n[Estes] (↓)\nSlightly reverted previous buffs.\n[Skill 1] (↓)\nHybrid Defense: 20-45 >> 15-35\n[Ixia] (↑)\n[Passive] (↑)\nSiphon Starlium Slow Effect: 20% >> 30%\n[Skill 1] (↑)\nMovement Speed Gained Upon Hit: 40% >> 50%\n[X.Borg] (↓)\nSlightly reduced the damage of the Ultimate.\n[Ultimate] (↓)\nRotation Damage: 100-125 + 65% Extra Physical Attack + 45% Total Magic Power >> 90-110 + 60%\nExtra Physical Attack + 45% Total Magic Power\n[Uranus] (↑)\nImproved gaming experience and enhanced Uranus's solo-pushing capability.\n[Passive] (↑)\nNew Effect: Basic Attacks deal extra Magic Damage based on Passive stacks (increased damage against Turrets).\n[Skill 1) (↑)\nRemoved Effect: This skill no longer marks enemies hit or increases damage based on stack count.\nNew Effect: Upon hitting heroes or minions, this skill will stack Radiance.\nNew Effect: This skill deals extra damage based on current Radiance stacks.\n(Lapu-Lapu) (↑)\nEnhanced his durability in teamfights and sustained combat capability.\n[Skill 1 - Great Sword Stance] (↑)\nCooldown: 10s > 10-7s\n[Skill 2 - Great Sword Stance] (↑)\nCooldown: 4s >> 6-4s\nDamage Reduction Duration: 4s >> 3s\nEffect Changed: For each enemy hero hit, Lapu-Lapu gains 10% extra Damage Reduction. >> Lapu-Lapu gains 30% Damage Reduction upon hitting an enemy hero, plus 8% for each additional enemy hero hit.\n[Luo Yi] (↓)\nHer Ultimate was too unexpected, so we want to give her enemies some warning.\n[Ultimate] (↓)\nDuring the Ultimate casting, Luo Yi's position will be revealed (teleport destination remains hidden).\n[Chip] (↓)\nHis Skill 4 was too unexpected, so we want to give his enemies some warning.\n[Skill 4] (↓)\nSkill 4 now has a 1-sec foreswing and reveals Chip's position for 1.5 sec.\n[Lylia] (↑)\nThe condition for Lylia to restore Shadow Energy's Recharge Time is a bit too harsh, which is not suitable for the current fast-paced battles.\n[Skill 2] (↑)\nA max-level Gloom will restore 50% of Shadow Energy's Recharge Time when it hits an enemy hero.\n>> Gloom restores 20% of Shadow Energy's Recharge Time when it hits an enemy hero.",
+     "link": {
+      "type": "hero",
+      "slug": "passive-bastion-of-stone",
+      "name": "Passive: Bastion of Stone"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "This week, we will close the 2025 new battlefield effect test and continue testing the new Battlefield Draft effect: Roaring Assault. This is a limited-time Battlefield Draft effect designed for the ALLSTAR event. A brand-new themed map, Dino Planet, is also available for a limited time. In this new map, the Lord [Roar] and other dinosaur Creeps await your challenge. We recommend switching to the themed map for the best gameplay experience. But don't worry, you can still e...",
+     "body": "This week, we will close the 2025 new battlefield effect test and continue testing the new Battlefield Draft effect: Roaring Assault.\nThis is a limited-time Battlefield Draft effect designed for the ALLSTAR event. A brand-new themed map, Dino Planet, is also available for a limited time. In this new map, the Lord [Roar] and other dinosaur Creeps await your challenge.\nWe recommend switching to the themed map for the best gameplay experience. But don't worry, you can still enjoy all gameplay content on the default map as well.\nThe Battlefield Effect Test applies to both Ranked and Classic matches at Master rank and above.\nWhen entering a match, the system will inform you of the Battlefield Effects in effect for that match.\nAfter our previous test, we collected extensive player feedback. Our analysis showed that the Lord's retreat mechanism had an excessive impact on Lord contests and led to poor competitive gameplay experience. Therefore, we have decided to remove this mechanism.\nHowever, we’re attempting to preserve the special effects during the Lord’s retreat as a unique mechanism for the new Lord, Roar. We will continue collecting player feedback after this test to determine whether to keep this mechanism.\nAfter the previous adjustments, we noticed that the usage rate of the Summoned Lord’s special throwing ability has become too low. Therefore, we are reverting our previous changes to the Summoned Lord’s special throwing ability.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "adjustment-details",
+     "title": "Adjustment Details:",
+     "type": "info",
+     "summary": "a) Removed the retreat mechanism of the natural lord at low HP. b) New Lord mechanism: If the Lord remains out of combat for 60 consecutive seconds after spawning, it will move to another area of The River. During this process, the Lord becomes invulnerable and cannot deal damage. This can only be triggered once per spawn. (The Lord, desiring combat, decides to do something to attract everyone's attention.) c) Summoned Lord's special throwing skill range: 3 units >> 5 unit...",
+     "body": "a) Removed the retreat mechanism of the natural lord at low HP.\nb) New Lord mechanism: If the Lord remains out of combat for 60 consecutive seconds after spawning, it will move to another area of The River. During this process, the Lord becomes invulnerable and cannot deal damage. This can only be triggered once per spawn. (The Lord, desiring combat, decides to do something to attract everyone's attention.)\nc) Summoned Lord's special throwing skill range: 3 units >> 5 units; skill cooldown: 8s > 5s\nd) Skill Damage Adjustment for the Neutral Lord: 1 hit dealing 100% of the Lord's Attack >> 3 hits each dealing 25% of the Lord's Attack",
+     "link": {
+      "type": "system",
+      "slug": "adjustment-details",
+      "name": "Adjustment Details:"
+     },
+     "image": null
+    },
+    {
+     "id": "complete-battlefield-effect-details",
+     "title": "Complete Battlefield Effect Details:",
+     "type": "info",
+     "summary": "We aim to intensify the competition for the Lord and neutral Creeps in the River, making combat more exciting. The Lord is now more dangerous, and killing a Lithowanderer (Skywing) or a Scavenger Crab (Razorback and Razorshell) will grant additional bonus effects. a) New Damage Skill of the Neutral Lord: Every 3 seconds, the Lord locks onto nearby hero(es) and deals Extra Damage. b) New Special Ability of the Summoned Lord: Heroes near the Summoned Lord can use a special s...",
+     "body": "We aim to intensify the competition for the Lord and neutral Creeps in the River, making combat more exciting. The Lord is now more dangerous, and killing a Lithowanderer (Skywing) or a Scavenger Crab (Razorback and Razorshell) will grant additional bonus effects.\na) New Damage Skill of the Neutral Lord: Every 3 seconds, the Lord locks onto nearby hero(es) and deals Extra Damage.\nb) New Special Ability of the Summoned Lord: Heroes near the Summoned Lord can use a special skill to throw themselves to a designated position around the Lord.\nc) Lithowanderer Changes: Increased Movement Speed Bonus for the killer. During this time, heroes gain a passive skill to detect nearby hidden enemy heroes. However, Stone Roamers will no longer spawn.\nd) EXP Scavenger Crab Changes: Gains Damage Reduction when HP falls below 50%. The killer gains additional benefits: increased Max HP and a Shield when at low HP\ne) Gold Scavenger Crab Changes: Gains Extra Damage, Attack Speed, and Movement Speed Bonus when HP falls below 50%. The killer gains additional benefits: increased Adaptive Attack and Attack",
+     "link": {
+      "type": "system",
+      "slug": "complete-battlefield-effect-details",
+      "name": "Complete Battlefield Effect Details:"
+     },
+     "image": null
+    },
+    {
+     "id": "emblems",
+     "title": "Emblems",
+     "type": "info",
+     "summary": null,
+     "body": "Emblems",
+     "link": {
+      "type": "system",
+      "slug": "emblems",
+      "name": "Emblems"
+     },
+     "image": null
+    },
+    {
+     "id": "weapons-master",
+     "title": "Weapons Master",
+     "type": "buff",
+     "summary": "Attack Increase: 6% >> 8%",
+     "body": "Attack Increase: 6% >> 8%",
+     "link": {
+      "type": "system",
+      "slug": "weapons-master",
+      "name": "Weapons Master"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-vision-revealing-effect-rules",
+     "title": "Skill Vision-Revealing Effect Rules",
+     "type": "info",
+     "summary": "We've removed the effect to reveal the entire vision of a bush for the following skills; only skills with summons (such as Kagura's Skill 1 and Zhask's Skill 1) will retain this effect: Selena's Skill 2, Vale's Skill 2, Kimmy's Ultimate, Luo Yi's Skill 2, Barats's Skill 2, Yve's Skill 2, Phove us's Skill 1 (second phase), Xavier's Skill 2, Joy's Skill 1, and Kalea's Passive. Zhuxin's Skill 2 no longer reveals the entire vision of a bush. It now only reveals the vision of t...",
+     "body": "We've removed the effect to reveal the entire vision of a bush for the following skills; only skills with summons (such as Kagura's Skill 1 and Zhask's Skill 1) will retain this effect:\nSelena's Skill 2, Vale's Skill 2, Kimmy's Ultimate, Luo Yi's Skill 2, Barats's Skill 2, Yve's Skill 2, Phove us's Skill 1 (second phase), Xavier's Skill 2, Joy's Skill 1, and Kalea's Passive.\nZhuxin's Skill 2 no longer reveals the entire vision of a bush. It now only reveals the vision of targets hit by the skill.",
+     "link": {
+      "type": "system",
+      "slug": "skill-vision-revealing-effect-rules",
+      "name": "Skill Vision-Revealing Effect Rules"
+     },
+     "image": null
+    },
+    {
+     "id": "other",
+     "title": "Other",
+     "type": "fix",
+     "summary": "Adjusted the recommended lanes and corresponding Battle Setup for some heroes based on current Ranked data. Fixed an issue where certain skills that should count as Basic Attacks, such as Wanwan's and Claude's Ultimates, failed to trigger Inspire's effects. Fixed an issue where Zetian's Skill 1 could not be interrupted by control skills during cast.",
+     "body": "Adjusted the recommended lanes and corresponding Battle Setup for some heroes based on current Ranked data.\nFixed an issue where certain skills that should count as Basic Attacks, such as Wanwan's and Claude's Ultimates, failed to trigger Inspire's effects.\nFixed an issue where Zetian's Skill 1 could not be interrupted by control skills during cast.",
+     "link": {
+      "type": "system",
+      "slug": "other",
+      "name": "Other"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "killing-spree",
+     "title": "Killing Spree",
+     "type": "buff",
+     "summary": "Cooldown: 30s >> 15s Enemy HP Threshold: 30% >> 40%",
+     "body": "Cooldown: 30s >> 15s\nEnemy HP Threshold: 30% >> 40%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "killing-spree",
+      "name": "Killing Spree"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/808c721a-1676-4067-a86b-9975e4499391-killing-spree-icon-1242-1.png"
+    },
+    {
+     "id": "fatal",
+     "title": "Fatal",
+     "type": "nerf",
+     "summary": "Crit Damage: 8% >> 5%",
+     "body": "Crit Damage: 8% >> 5%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "fatal",
+      "name": "Fatal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/fd5c1ed9-4208-48c3-b278-d59aacb27895-fatal-icon-1242-1.png"
+    },
+    {
+     "id": "bargain-hunter",
+     "title": "Bargain Hunter",
+     "type": "adjust",
+     "summary": "Reverted previous adjustments.",
+     "body": "Reverted previous adjustments.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "bargain-hunter",
+      "name": "Bargain Hunter"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/26cb95a0-ef6d-49d2-ae46-6ce29339dfc0-bargain-hunter-icon-1242-1.png"
+    },
+    {
+     "id": "wilderness-blessing",
+     "title": "Wilderness Blessing",
+     "type": "adjust",
+     "summary": "Reverted previous adjustments.",
+     "body": "Reverted previous adjustments.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "wilderness-blessing",
+      "name": "Wilderness Blessing"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/d964ab76-20f9-4332-8d64-14aa36f6f2a0-wilderness-blessing-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "new-season-achievements",
+     "title": "New Season Achievements",
+     "type": "info",
+     "summary": "We're introducing the new Season Achievement system to enhance your experience. You can access this feature under Collection - Achievements. Each season, complete various Season Achievements while battling to increase your Style Level. There are five different lane styles waiting to be unlocked!",
+     "body": "We're introducing the new Season Achievement system to enhance your experience. You can access this feature under Collection - Achievements.\nEach season, complete various Season Achievements while battling to increase your Style Level.\nThere are five different lane styles waiting to be unlocked!\nLevel up your style to earn cool Style Plates. You can showcase your unique displays to other players in the following scenarios:\nOn your Profile and Friends' Namecards.\nYour Style Plate will be shown to all teammates at the start of each match (you can adjust this setting via Preparation > Customization > Season Title).\nWhen you achieve a highlight, your Style Plate will be shown to all teammates (you can adjust this setting via Preparation > Emote > Auto-Play Settings).\nSeason Achievement Levels reset at the beginning of each season.\nIn this Advanced Server patch, we're providing 4 Style Levels for you to experience. The level cap will be gradually increased in future updates.",
+     "link": {
+      "type": "system",
+      "slug": "new-season-achievements",
+      "name": "New Season Achievements"
+     },
+     "image": null
+    },
+    {
+     "id": "battle-emote-auto-play-revamped",
+     "title": "Battle Emote Auto-Play Revamped",
+     "type": "info",
+     "summary": "To enhance your battle experience, we've improved the auto-play Battle Emote feature. You can now set up automatic Battle Emote or Style Plate for five different scenarios: First Kill, First Assist, Triple Kill, Wiped Out, and Highlights.",
+     "body": "To enhance your battle experience, we've improved the auto-play Battle Emote feature. You can now set up automatic Battle Emote or Style Plate for five different scenarios: First Kill, First Assist, Triple Kill, Wiped Out, and Highlights.",
+     "link": {
+      "type": "system",
+      "slug": "battle-emote-auto-play-revamped",
+      "name": "Battle Emote Auto-Play Revamped"
+     },
+     "image": null
+    },
+    {
+     "id": "highlight-triggers-and-sound-effects-optimization",
+     "title": "Highlight Triggers and Sound Effects Optimization",
+     "type": "info",
+     "summary": "We've adjusted some highlight triggers to make highlight detection more precise. A unique voice notification will play when highlights are triggered. Added TikTok sharing feature. Now you can share your impressive battle stats on TikTok to show off to your friends!",
+     "body": "We've adjusted some highlight triggers to make highlight detection more precise.\nA unique voice notification will play when highlights are triggered.\nAdded TikTok sharing feature. Now you can share your impressive battle stats on TikTok to show off to your friends!\nOptimized sharing experience for WhatsApp, Facebook, and other platforms.",
+     "link": {
+      "type": "system",
+      "slug": "highlight-triggers-and-sound-effects-optimization",
+      "name": "Highlight Triggers and Sound Effects Optimization"
+     },
+     "image": null
+    },
+    {
+     "id": "squad-honor-system-available",
+     "title": "Squad Honor System Available",
+     "type": "info",
+     "summary": "Here are the updates for the Squad Honor system: Added MLBB Rising Open Squad Honor. Team up with 5 Squad members to win matches and earn corresponding Squad Honor Badges. Your Squad Badges can be displayed on the Squad Profile, Personal Profile, and Namecard. These badges will level up as you progress in tournaments.",
+     "body": "Here are the updates for the Squad Honor system:\nAdded MLBB Rising Open Squad Honor. Team up with 5 Squad members to win matches and earn corresponding Squad Honor Badges.\nYour Squad Badges can be displayed on the Squad Profile, Personal Profile, and Namecard. These badges will level up as you progress in tournaments.\nYour Squad's previous MCL Honors have been integrated into the Squad Honor page. You can view these historical MCL Honors under the dedicated MCL Honor tab.",
+     "link": {
+      "type": "system",
+      "slug": "squad-honor-system-available",
+      "name": "Squad Honor System Available"
+     },
+     "image": null
+    },
+    {
+     "id": "new-achievement-system",
+     "title": "New Achievement System",
+     "type": "info",
+     "summary": "The Achievement System has been completely revamped. Here are the main updates: Progress Tracking: The system now displays global completion rates for individual achievements, achievement categories, and overall completion. Limited Achievements: If you own any limited achievements, they will be displayed in a separate section of the achievement list.",
+     "body": "The Achievement System has been completely revamped. Here are the main updates:\nProgress Tracking: The system now displays global completion rates for individual achievements, achievement categories, and overall completion.\nLimited Achievements: If you own any limited achievements, they will be displayed in a separate section of the achievement list.\nLeaderboards Update: Achievement rankings have been expanded from server-specific to global leaderboards, allowing you to compete with players worldwide.\nAchievement Display: You can display or share up to 5 Achievement Medals. Other players can view them under \"Profile > Collectible > Career Achievements\". Once you've selected which medals to display, the system will show the percentage of global players who have earned the same medals. (note: this data may experience delays in updates).",
+     "link": {
+      "type": "system",
+      "slug": "new-achievement-system",
+      "name": "New Achievement System"
+     },
+     "image": null
+    },
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/23/2025 05:01:00 to 05/30/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Vexana, Selena, Karina, Phoveus, Hylos, Lancelot, Alucard, Xavier 6 Extra StarLight Member Heroes: Kimmy, Joy, Kagura, Natan, Yu Zhong, Valentina",
+     "body": "Server Time 05/23/2025 05:01:00 to 05/30/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Vexana, Selena, Karina, Phoveus, Hylos, Lancelot, Alucard, Xavier\n6 Extra StarLight Member Heroes: Kimmy, Joy, Kagura, Natan, Yu Zhong, Valentina",
+     "link": {
+      "type": "system",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

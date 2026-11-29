@@ -27,7 +27,7 @@ Ban rate
 
 2.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -342,6 +342,42 @@ When Power of Order is dominant, she can cast Brilliance to become invincible an
 
 When Power of Chaos is dominant, she can cast Darkening to blink in a target direction and greatly reduce the cooldown of Chaos Assault for a brief period.
 
+## Lunox patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#lunox)November 11, 2026_▲_Buff
+
+Lunox's Passive had little impact until the late game, and few equipment options worked well with its stat conversion. We've adjusted it accordingly.
+
+We've also increased the early-game damage of Lunox's Skill 2 and improved the control feel of her Ultimate. These changes aim to ensure she has enough damage output in the early-to-mid game.
+
+#### ![](/images/mlbb/skills/lunox-0.webp)Passive_▲_
+
+-   When the balance is shifted to the Power of Order, immediately gain 10% Spell Vamp.
+-   When the balance is shifted to the Power of Chaos, immediately gain 10% Magic Penetration.
+
+#### Skill 2 (Power of Chaos)_▲_
+
+-   Extra Percentage Damage2.5%-5%→3.5%-5%
+-   Percentage of Extra Damage to Creeps1.5%-3%→2.1%-3%
+
+#### Ultimate (Power of Chaos)_▼_
+
+-   Reduced the dash's foreswing time by 50%.
+-   Damage250-450 (+ 100% Total Magic Power)→150-300 (+135% Total Magic Power)
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#lunox)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2621→2440
+-   HP Growth151→165
+-   Base Physical Defense15→18
+-   Physical Defense Growth3.6→4
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lunox counters
 
 ### Who counters Lunox
@@ -393,3 +429,7 @@ Tier B, #52 of 133 heroes and #12 among mages. The tier counts how often the her
 What is the best build for Lunox?
 
 The most popular ranked build: Sky Piercer, Divine Glaive and Genius Wand as core items, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage, and Flicker. It wins 53.94% of matches.
+
+When was Lunox last changed?
+
+In patch 2.2.23 (November 11, 2026) Lunox was buffed.

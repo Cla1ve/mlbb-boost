@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,32 @@ Cooldown **55 s**
 
 Grock charges forward and gains Control Immunity, dealing 100 (+50% Total Physical Attack) Physical Damage to enemies in his path. Upon hitting terrain, he immediately stops and triggers a massive explosion that knocks nearby enemies airborne for 1s and deals 650 (+300% Total Physical Attack) Physical Damage. If this skill doesn't hit terrain, 50% of its cooldown is refunded.
 
+## Grock patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#grock)June 17, 2026_◆_Adjusted
+
+Slightly reduced the hero's early-to-mid game survivability but increased mid-to-late game survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2819→2700
+-   Physical Defense Growth5→6
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#grock)December 25, 2025_▼_Nerf
+
+Grock boasted incredible durability and could gain Control Immunity from his Passive. Therefore, we've slightly reduced his ability. Grock can still cast his skills uninterrupted, but he will be affected by control effects.
+
+#### ![](/images/mlbb/skills/grock-0.webp)Passive_▼_
+
+-   Removed Effect: Gains Control Immunity while casting skills.
+-   New Effect: The skill cannot be interrupted.
+
+#### ![](/images/mlbb/skills/grock-3.webp)Ultimate_▲_
+
+-   New Effect: Gains Control Immunity while charging.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Grock counters
 
 ### Who counters Grock
@@ -380,3 +406,7 @@ Tier C, #119 of 133 heroes and #21 among tanks. The tier counts how often the he
 What is the best build for Grock?
 
 The most popular ranked build: Thunder Belt, Radiant Armor and Chastise Pauldron as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 51.00% of matches.
+
+When was Grock last changed?
+
+In patch 2.1.88 (June 17, 2026) Grock was adjusted.

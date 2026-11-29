@@ -27,7 +27,7 @@ Ban rate
 
 0.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,35 @@ Ultimate
 
 **Active:** Luo Yi creates a Teleport Circle around herself and marks the target location (within 28 units) as its destination. After a 3s delay, allied heroes within the Circle will be teleported to the location.
 
+## Luo Yi patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#luo-yi)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and increased Skill 1 damage to improve wave clearing.
+
+#### Attributes_▼_
+
+-   Base HP2480→2440
+-   HP Growth195→175
+-   Base Physical Defense20→18
+-   Physical Defense Growth4.3→4
+
+#### ![](/images/mlbb/skills/luo-yi-0.webp)Passive_▼_
+
+-   Base Damage365 (+ 20\* Hero Level)→300 (+ 25\* Hero Level)
+
+#### ![](/images/mlbb/skills/luo-yi-1.webp)Skill 1_▲_
+
+-   Base Damage210-510→285-510
+-   Mana Cost50-90→50-80
+
+#### ![](/images/mlbb/skills/luo-yi-2.webp)Skill 2_▲_
+
+-   Mana Cost120-170→75-100
+-   Cooldown12s at all levels→12-10s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Luo Yi counters
 
 ### Who counters Luo Yi
@@ -382,3 +411,7 @@ Tier D, #131 of 133 heroes and #32 among mages. The tier counts how often the he
 What is the best build for Luo Yi?
 
 The most popular ranked build: Sky Piercer, Enchanted Talisman and Glowing Wand as core items, the Mage emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 49.01% of matches.
+
+When was Luo Yi last changed?
+
+In patch 2.1.61 (March 11, 2026) Luo Yi was buffed.

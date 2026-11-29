@@ -1,0 +1,400 @@
+{
+ "server": "live",
+ "version": "2.1.47",
+ "slug": "2-1-47-original",
+ "title": "Patch Notes 2.1.47 — Original Server",
+ "summary": "",
+ "released": "2026-01-28",
+ "sourceUpdated": "2026-10-30T10:02:04.283Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on January 28, 2026",
+     "type": "new",
+     "summary": "Original server update released on January 28, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we have adjusted some heroes based on their performance in the M7 and the new season's Ranked matches. As",
+     "type": "new",
+     "summary": "In this patch, we have adjusted some heroes based on their performance in the M7 and the new season's Ranked matches. As the M Championship has just concluded, more hero adjustments will undergo testing on the Advanced Server and be released in the next patch. Good luck ranking up on the battlefield!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Eudora",
+     "type": "adjust",
+     "summary": null,
+     "body": "A mentor of the Magic Academy who excels at mastering thunder power. For the Eudora revamp, we preserved her ability to instantly eliminate single targets while enabling AOE burst or sustained damage through different combos, making her adaptable to more battle scenarios.\n[Passive] (~)\nSuperconductor: Eudora's skills inflict Superconductor on heroes and creeps hit, and can trigger additional effects against those already affected by Superconductor.\n[Skill 1] (~)\nForked Lightning: Eudora casts forked lightning in a fan-shaped area in front, dealing damage to enemies within. If the target is affected by Superconductor, a lightning chain will connect the target to Eudora after dealing damage. The lightning chain deals damage over time and inflicts extra damage when it ends.\n[Skill 2] (~)\nBall Lightning: Eudora strikes the target with an orb of lightning, reducing their Magic Defense while dealing damage and stunning them. If the target is affected by Superconductor, the lightning orb will bounce to nearby enemies, dealing damage, stunning them, and reducing their Magic Defense.\n[Ultimate] (~)\nThunder's Wrath: Eudora calls down a blast of lightning on the target area, dealing damage to targets within. If the target is affected by Superconductor, the lightning orb will strike the target's location after a brief delay.",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Aamon",
+     "type": "nerf",
+     "summary": null,
+     "body": "Fixed some issues and reduced his damage against high-HP targets.\n[Ultimate] (↓)\nNote: Removed the damage reduction effect when multiple shards hit the same target. Fixed an issue where the actual damage and shard count of Aamon's Ultimate did not match the displayed values.\nMinimum Damage Per Shard: 45-55 (+12% Total Magic Power) >> 35-45 (+10% Total Magic Power)\nMaximum Damage Per Shard: 75-90 (+20% Total Magic Power) >> 70-90 (+20% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the bonus that Equipment [Flower of Hope] grants to teammates.\n[Passive] (↑)\nFlower of Hope: +5% Adaptive Attack >> +8% Adaptive Attack\nFlower of Hope Damage: 60 (+ 30% Total Physical Attack) (+ 30% Total Magic Power) >> 100 (+ 40% Total Physical Attack) (+ 30% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": null,
+     "body": "To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved his Ultimate's sustainability in the mid-to-late game. New Energy Regen Mechanic in Hanekage Form: He gains a small amount of Energy when attacking a hero, the Turtle, or the Lord. We have also increased the Max Energy of Hanzo's Ultimate by 10 times, and proportionally increased his current Energy consumption and Energy Regen.\n[Ultimate] (↑)\nNote: Basic Attacks against heroes grant 15 Energy. Basic Attacks against the Turtle and Lord grant 45 Energy. Hitting multiple units with a Basic Attack only grants Energy once.\nCooldown: 24-12s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Leomord",
+     "type": "nerf",
+     "summary": null,
+     "body": "We're glad to see Leomord riding into battle again. But his early-game jungle control was too difficult to counter. Therefore, we've reduced Skill 1's extra damage against creeps.\n[Skill 1] (↓)\nExtra Damage Against Creeps: 200% >> 160%",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": null,
+     "body": "Lukas's strength has improved significantly since the last buff, but his laning ability is still slightly weak, especially his HP Regen.\n[Skill 1] (↑)\nEffect Adjustment: Recover 8% Max HP when hitting a hero >> Recover 5% Max HP when hitting a hero or minion",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-7",
+     "title": "Miya",
+     "type": "buff",
+     "summary": null,
+     "body": "Further increased Miya's survivability.\n[Ultimate] (↑)\nCooldown: 46-26s >> 30-20s",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-8",
+     "title": "Sora",
+     "type": "nerf",
+     "summary": null,
+     "body": "Sora's Crowd Control should be decisive and used at key moments, while his entry capabilities should be frequent and fatal. Therefore, we've adjusted the cooldown of his Ultimate in different forms.\n[Ultimate] (↓)\nTorrent Form's Cooldown: 24-16s >> 32-24s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-9",
+     "title": "Suyou",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved the hero's skill casting flexibility in the mid to late game.\n[Skill 1] (↑)\nCooldown: 8s >> 8.5-7s\n[Skill 2] (↑)\nCooldown: 8s >> 8.5-7s\n[Ultimate] (↑)\nCooldown: 8s >> 8.5-7s",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-10",
+     "title": "Yu Zhong",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced his dominance in the early to mid game.\n[Passive] (↓)\nBase Damage per Sha Residue Stack: 30 >> 20",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-1",
+     "title": "Demon Hunter Sword",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly nerfed the equipment's HP recovery potential.\n[Unique Passive - Devour] (↓)\nHP Regen: 20 (+ 4* Hero Level) >> 10 (+ 4* Hero Level)",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-angela-visual-revamp",
+   "title": "Angela Visual Revamp",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-angela-visual-revamp-1",
+     "title": "Enriched the animations and visual effects of her puppet while attached.",
+     "type": "info",
+     "summary": "Enriched the animations and visual effects of her puppet while attached.",
+     "body": "Fixed the abnormal Movement Speed Bonus gained by Atlas when casting Skill 2 in the Base.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-recommended-lane-equipment-optimization",
+   "title": "Recommended Lane & Equipment Optimization",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-recommended-lane-equipment-optimization-1",
+     "title": "To adapt to the current laning meta, we have optimized the recommended lane and recommended equipment for certain heroes",
+     "type": "adjust",
+     "summary": "To adapt to the current laning meta, we have optimized the recommended lane and recommended equipment for certain heroes based on the latest match data and player feedback.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-art-style-revamp",
+   "title": "Art Style Revamp",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-art-style-revamp-1",
+     "title": "Ul style updated. Revamped visuals for the Lobby, Ban & Pick, Result Screen, and more. Check it out!",
+     "type": "info",
+     "summary": "Ul style updated. Revamped visuals for the Lobby, Ban & Pick, Result Screen, and more. Check it out!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mlbb-rising-open-optimizations",
+   "title": "MLBB Rising Open Optimizations",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mlbb-rising-open-optimizations-1",
+     "title": "Added a challenge attempt sharing feature to MLBB Rising Open. When a teammate has insufficient challenge attempts, you",
+     "type": "new",
+     "summary": "Added a challenge attempt sharing feature to MLBB Rising Open. When a teammate has insufficient challenge attempts, you can now share yours with them!",
+     "body": "Added Season Sprint to MLBB Rising Open. Towards the end of the season, MLBB Rising Open will enter the Season Sprint phase. As long as you have sufficient challenge attempts, you can try to increase your tournament level unlimited times until you qualify for the Championship!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-others",
+   "title": "Others",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-others-1",
+     "title": "Added a history record feature to the Surprise Flip interface, saving up to 20 records. From 01/29 (Server Time), the MP",
+     "type": "new",
+     "summary": "Added a history record feature to the Surprise Flip interface, saving up to 20 records. From 01/29 (Server Time), the MPL Team Recall Effect Lucky Draw will be moved to the Shop.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-overdrive-mode-returns",
+   "title": "Overdrive Mode Returns",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-overdrive-mode-returns-1",
+     "title": "To meet Summoners' expectations, Overdrive Mode will return soon with new heroes.",
+     "type": "new",
+     "summary": "To meet Summoners' expectations, Overdrive Mode will return soon with new heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-overdrive-mode-returns-2",
+     "title": "Available Time",
+     "type": "info",
+     "summary": "Limited full-day access starting 02/08/2026.",
+     "body": "Limited full-day access starting 02/08/2026.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-guide",
+   "title": "Guide",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-guide-1",
+     "title": "In the Overdrive Mode, the system will randomly assign two heroes to players. They are selected from owned heroes, mode-",
+     "type": "buff",
+     "summary": "In the Overdrive Mode, the system will randomly assign two heroes to players. They are selected from owned heroes, mode-specific free heroes, and heroes unlocked by trial cards. Heroes will be significantly enhanced, gaining high Cooldown Reduction, unlimited Mana and Energy Regen, 3 additional equipment slots, and a maximum level increase to 100! Unleash insane attack speed and limitless play!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-heroes",
+   "title": "New Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-heroes-1",
+     "title": "Added new random heroes",
+     "type": "new",
+     "summary": "Alice, Bane, Yi Sun-shin, Hilda, Lapu-Lapu, Karrie, Harley, Grock, Diggie, Zhask, Valir, Uranus, Kaja, Selena, Lunox, Kimmy, Minsitthar, Kadita, Faramis, Khufra, Terizla, Lylia, Baxia, Masha, Gloo, Aulus, Aamon, Valen...",
+     "body": "Alice, Bane, Yi Sun-shin, Hilda, Lapu-Lapu, Karrie, Harley, Grock, Diggie, Zhask, Valir, Uranus, Kaja, Selena, Lunox, Kimmy, Minsitthar, Kadita, Faramis, Khufra, Terizla, Lylia, Baxia, Masha, Gloo, Aulus, Aamon, Valentina, Fredrinn, Joy, Arlott, Ixia, Nolan, Chip, Kalea, and Obsidia.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  }
+ }
+}

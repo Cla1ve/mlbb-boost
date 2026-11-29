@@ -54,6 +54,16 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/zhask.webp)Zhask58.6%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/joy.webp)Joy54.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▼_Nerf
+
+The Magic Power provided by this equipment far exceeds its price. We have reduced its Magic Power and reallocated some of it to other Mage equipment.
+
+#### Attribute_▼_
+
+-   Magic Power185→165
+
 ## Story
 
 > A touchstone of the Magic Academy, the Holy Crystal tests each student’s talent for magic, though the very first scholar failed the test.

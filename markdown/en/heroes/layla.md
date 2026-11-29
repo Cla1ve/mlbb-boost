@@ -27,7 +27,7 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,38 @@ Cooldown **37 Mana Cost: 130 s**
 
 **Active:** Layla fires a blast of Malefic Energy in the target direction, dealing 500 (+150% Total Physical Attack) Physical Damage to enemies in a line.
 
+## Layla patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#layla)April 22, 2026_◆_Adjusted
+
+To balance Layla's relatively weak early-game laning as a Marksman, we've enhanced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her late-game physical attack growth and increased her low Mana Cost for balance.
+
+#### Attributes_▲_
+
+-   Movement Speed240→250
+-   Base HP2250→2320
+-   HP Growth152→150
+-   Base Physical Defense15→17
+-   Physical Attack Growth10→9
+
+#### ![](/images/mlbb/skills/layla-1.webp)Skill 1_▼_
+
+-   Mana Cost25-50→35-60
+
+#### ![](/images/mlbb/skills/layla-2.webp)Skill 2_▼_
+
+-   Mana Cost35-60→70 at all levels
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#layla)November 4, 2025_▲_Buff
+
+As a late-game Marksman, Layla's farming speed was greatly affected by the decrease in Gold from Minions. Therefore, we've slightly increased her damage in the mid to late game.
+
+#### Attribute_▲_
+
+-   Physical Attack Growth8.5→10
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Layla counters
 
 ### Who counters Layla
@@ -377,3 +409,7 @@ Tier C, #80 of 133 heroes and #16 among marksmen. The tier counts how often the 
 What is the best build for Layla?
 
 The most popular ranked build: Windtalker, Berserker's Fury and Haas's Claws as core items, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge, and Flicker. It wins 54.85% of matches.
+
+When was Layla last changed?
+
+In patch 2.1.67 (April 22, 2026) Layla was adjusted.

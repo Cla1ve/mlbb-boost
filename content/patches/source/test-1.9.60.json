@@ -1,0 +1,156 @@
+{
+ "server": "test",
+ "version": "1.9.60",
+ "slug": "1-9-60-advanced",
+ "title": "Patch Notes 1.9.60",
+ "summary": "Advanced Server update improving Revamped Gloo, adding Gord Ultimate control options, nerfing Revamped Kimmy and Fanny, and retuning Lord/battlefield economy.",
+ "released": "2025-02-21",
+ "sourceUpdated": "2026-06-25T03:59:06.860Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": "Optimized skill logic: The Skill 1-Skill 2 combo no longer interrupts the split state of Skill 2, allowing Gloo to better stack the Passive and cast Ultimate. [Skill 2] (↑) Skill logic adjustment: Now Gloo is still in the split state after dashing with the Skill 1-Skill 2 combo.",
+     "body": "Optimized skill logic: The Skill 1-Skill 2 combo no longer interrupts the split state of Skill 2, allowing Gloo to better stack the Passive and cast Ultimate.\n[Skill 2] (↑)\nSkill logic adjustment: Now Gloo is still in the split state after dashing with the Skill 1-Skill 2 combo.\n[Gord] (~)\nExperimental Adjustments: To better accommodate players with different control preferences, we've added the option to adjust the direction of Gord's Ultimate by dragging the Ultimate button, while retaining the current joystick control method. We've also optimized the camera panning when players are dragging the Ultimate.\n[Ultimate] (~)\nNew Control Method: After tapping the Ultimate button, press and hold it again to drag and adjust the direction. Releasing the drag will cancel the skill release and initiate its cooldown. When both joystick and Ultimate button are used for direction control, the Ultimate button takes priority.\nCamera Panning: Optimized camera panning when players are dragging and releasing the Ultimate to improve aiming precision.",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": "Reduced damage output in the early-to-mid game while stabilizing control abilities. [Basic Attack] (↓) Enhanced Basic Attack Base Damage: 20 >> 10",
+     "body": "Reduced damage output in the early-to-mid game while stabilizing control abilities.\n[Basic Attack] (↓)\nEnhanced Basic Attack Base Damage: 20 >> 10\nBasic Attack and Enhanced Basic Attack Radius: 1 >> 0.8\n[Skill 2] (~)\nReplaced knockback effect with immobilizing effect, and removed slow effect.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "fanny",
+     "title": "Fanny",
+     "type": "nerf",
+     "summary": "We underestimated Fanny's potential. Therefore, we've made some adjustments to weaken her, improving counterplay options against her. [Skill 1] (↓) Base Damage: 300-540 >> 275-525",
+     "body": "We underestimated Fanny's potential. Therefore, we've made some adjustments to weaken her, improving counterplay options against her.\n[Skill 1] (↓)\nBase Damage: 300-540 >> 275-525\n[Skill 2] (↓)\nEnergy Cost: 16-11 >> 17-12",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "lord",
+     "title": "Lord",
+     "type": "info",
+     "summary": "We've further adjusted the Lord's attributes based on data from the Advanced Server.",
+     "body": "We've further adjusted the Lord's attributes based on data from the Advanced Server.",
+     "link": {
+      "type": "system",
+      "slug": "lord",
+      "name": "Lord"
+     },
+     "image": null
+    },
+    {
+     "id": "lord-summoned",
+     "title": "Lord (Summoned)",
+     "type": "info",
+     "summary": "Summoned Lord's HP Growth decreased by 5%. Damage reduction for the awakened Lord when allied heroes are nearby (0-5 heroes): 10%-30% >> 15%-35%",
+     "body": "Summoned Lord's HP Growth decreased by 5%.\nDamage reduction for the awakened Lord when allied heroes are nearby (0-5 heroes): 10%-30% >> 15%-35%",
+     "link": {
+      "type": "system",
+      "slug": "lord-summoned",
+      "name": "Lord (Summoned)"
+     },
+     "image": null
+    },
+    {
+     "id": "base-turret",
+     "title": "Base Turret",
+     "type": "buff",
+     "summary": "[Holy Defense]: When triggered, now knocks back enemy Minions (except enemy Lord) and heroes in front of the Turret.",
+     "body": "[Holy Defense]: When triggered, now knocks back enemy Minions (except enemy Lord) and heroes in front of the Turret.",
+     "link": {
+      "type": "system",
+      "slug": "base-turret",
+      "name": "Base Turret"
+     },
+     "image": null
+    },
+    {
+     "id": "scavenger-crabs",
+     "title": "Scavenger Crabs",
+     "type": "nerf",
+     "summary": "In the current patch, Marksmen farm too quickly. We hope to adjust it so they take control of the game a bit later. Therefore, we've reduced the Gold reward from Scavenger Crabs by 20%.",
+     "body": "In the current patch, Marksmen farm too quickly. We hope to adjust it so they take control of the game a bit later. Therefore, we've reduced the Gold reward from Scavenger Crabs by 20%.",
+     "link": {
+      "type": "system",
+      "slug": "scavenger-crabs",
+      "name": "Scavenger Crabs"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/21/2025 05:01:00 to 02/28/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Hylos, Edith, Gloo, Lolita, Cyclops, Alucard, Clint, Freya 6 Extra StarLight Member Heroes: Paquito, Benedetta, Franco, Kimmy, Ruby, Brody",
+     "body": "Server Time 02/21/2025 05:01:00 to 02/28/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Hylos, Edith, Gloo, Lolita, Cyclops, Alucard, Clint, Freya\n6 Extra StarLight Member Heroes: Paquito, Benedetta, Franco, Kimmy, Ruby, Brody",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  }
+ }
+}

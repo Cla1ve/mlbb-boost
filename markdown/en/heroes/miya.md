@@ -27,7 +27,7 @@ Ban rate
 
 1.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -328,6 +328,62 @@ Miya removes all debuffs and enters the Conceal state, gaining 65% Movement Spee
 
 Upon exiting the Conceal state, Miya gains maximum stacks of Moon Blessing.
 
+## Miya patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#miya)September 16, 2026_▼_Nerf
+
+Miya's team fight damage and farming speed in the current patch exceeded expectations. We've fixed an issue where Moonlight Shadow's Split Arrow dealt abnormal damage and incorrectly triggered Attack Effects, and slightly reduced Miya's damage to single targets.
+
+#### ![](/images/mlbb/skills/miya-0.webp)Passive_▼_
+
+-   Moonlight Shadow Damage30 (+ 25% Total Physical Attack)→25 (+20% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/miya-1.webp)Skilll 1_▼_
+
+-   Fixed an issue where Miya's Split Arrow (Moonlight Shadow) dealt incorrect damage and incorrectly triggered Attack Effects.
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#miya)April 22, 2026_◆_Adjusted
+
+To balance Miya's relatively weak early-game laning as a Marksman, we've enhanced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her late-game attack speed growth for balance.
+
+#### Attributes_▲_
+
+-   Movement Speed240→250
+-   Base HP2225→2320
+-   HP Growth153→150
+-   Attack Speed Growth2.5%→1.5%
+
+#### ![](/images/mlbb/skills/miya-1.webp)Skill 1_▼_
+
+-   Mana Cost50-75→60-85
+
+#### ![](/images/mlbb/skills/miya-2.webp)Skill 2_▲_
+
+-   Mana Cost80-130→80 at all levels
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#miya)January 28, 2026_▲_Buff
+
+Further increased Miya's survivability.
+
+#### ![](/images/mlbb/skills/miya-3.webp)Ultimate_▲_
+
+-   Cooldown46-26s→30-20s
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#miya)December 25, 2025_▲_Buff
+
+Increased her early to mid game mobility and mid to late game damage.
+
+#### ![](/images/mlbb/skills/miya-0.webp)Passive_▲_
+
+-   Moonlight Shadow's Total Physical Attack Bonus20%→25%
+-   Moonlight Shadow's Inherited Portion of Attack Effects20%→25%
+
+#### ![](/images/mlbb/skills/miya-3.webp)Ultimate_▲_
+
+-   Movement Speed Bonus35%-65%→65% at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Miya counters
 
 ### Who counters Miya
@@ -379,3 +435,7 @@ Tier B, #54 of 133 heroes and #10 among marksmen. The tier counts how often the 
 What is the best build for Miya?
 
 The most popular ranked build: Windtalker, Berserker's Fury and Haas's Claws as core items, the Marksman emblem with Fatal, Bargain Hunter and Quantum Charge, and Inspire. It wins 55.75% of matches.
+
+When was Miya last changed?
+
+In patch 2.2.16 (September 16, 2026) Miya was nerfed.

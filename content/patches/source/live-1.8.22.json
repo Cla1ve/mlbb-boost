@@ -1,0 +1,109 @@
+{
+ "server": "live",
+ "version": "1.8.22",
+ "slug": "1-8-22-original",
+ "title": "Patch Notes 1.8.22 — Original Server",
+ "summary": "",
+ "released": "2023-10-19",
+ "sourceUpdated": "2026-11-02T13:31:08.291Z",
+ "sections": [
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Optimized the speed of the Resource Check process.",
+     "type": "adjust",
+     "summary": "Optimized the speed of the Resource Check process.",
+     "body": "Optimized the speed of the Resource Check process.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Fixed an issue where the new Main Interface was causing a black screen.",
+     "type": "new",
+     "summary": "Fixed an issue where the new Main Interface was causing a black screen.",
+     "body": "Fixed an issue where the new Main Interface was causing a black screen.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "Fixed an issue where the UI would occasionally disappear.",
+     "type": "fix",
+     "summary": "Fixed an issue where the UI would occasionally disappear.",
+     "body": "Fixed an issue where the UI would occasionally disappear.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "Fixed the issue with the Lock",
+     "type": "fix",
+     "summary": "on Targeting method. This option is now available again in the game.",
+     "body": "on Targeting method. This option is now available again in the game.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "Optimized certain in",
+     "type": "adjust",
+     "summary": "match system voice messages.",
+     "body": "match system voice messages.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "Fixed an issue where certain skins didn't have their Custom Action.",
+     "type": "fix",
+     "summary": "Fixed an issue where certain skins didn't have their Custom Action.",
+     "body": "Fixed an issue where certain skins didn't have their Custom Action.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-7",
+     "title": "Fixed an issue where the visual effect for Layla's Ultimate was missing when using Layla \"Miss Hikari\".",
+     "type": "fix",
+     "summary": "Fixed an issue where the visual effect for Layla's Ultimate was missing when using Layla \"Miss Hikari\".",
+     "body": "Fixed an issue where the visual effect for Layla's Ultimate was missing when using Layla \"Miss Hikari\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-8",
+     "title": "Fixed an issue where the match results highlights screen could not be saved.",
+     "type": "fix",
+     "summary": "Fixed an issue where the match results highlights screen could not be saved.",
+     "body": "Fixed an issue where the match results highlights screen could not be saved.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-9",
+     "title": "Fixed an issue where player Avatars on the Friend List would frequently flicker.",
+     "type": "fix",
+     "summary": "Fixed an issue where player Avatars on the Friend List would frequently flicker.",
+     "body": "Fixed an issue where player Avatars on the Friend List would frequently flicker.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-10",
+     "title": "Fixed an issue where the Main Interface would zoom out incorrectly.",
+     "type": "fix",
+     "summary": "Fixed an issue where the Main Interface would zoom out incorrectly.",
+     "body": "Fixed an issue where the Main Interface would zoom out incorrectly.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

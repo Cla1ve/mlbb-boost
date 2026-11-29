@@ -34,6 +34,22 @@ Parts cost 570, assembly adds 380 gold.
 
 [![](/images/mlbb/items/2106.webp)2 070Enchanted TalismanMana and cooldown](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_◆_Adjusted
+
+Adjusted its attributes and build path for smoother Mana Regen growth.
+
+#### Attributes_◆_
+
+-   Magic Power35→30
+-   Cooldown Reduction8%→10%
+-   Mana Regen4→2
+
+#### Build Path_◆_
+
+-   EffectMystery Codex + Book of Sages→Magic Necklace + Book of Sages
+
 ## More magic items
 
 [![](/images/mlbb/items/2105.webp)700Elegant Gem](https://boostmlbb.ru/en/items/elegant-gem.html)[![](/images/mlbb/items/2104.webp)600Exotic Veil](https://boostmlbb.ru/en/items/exotic-veil.html)[![](/images/mlbb/items/2103.webp)600Azure Blade](https://boostmlbb.ru/en/items/azure-blade.html)[![](/images/mlbb/items/2101.webp)820Magic Wand](https://boostmlbb.ru/en/items/magic-wand.html)[![](/images/mlbb/items/1105.webp)500Mystic Container](https://boostmlbb.ru/en/items/mystic-container.html)[![](/images/mlbb/items/1008.webp)500Expert Gloves](https://boostmlbb.ru/en/items/expert-gloves.html)[![](/images/mlbb/items/1104.webp)450Book of Sages](https://boostmlbb.ru/en/items/book-of-sages.html)[![](/images/mlbb/items/1103.webp)120Magic Necklace](https://boostmlbb.ru/en/items/magic-necklace.html)

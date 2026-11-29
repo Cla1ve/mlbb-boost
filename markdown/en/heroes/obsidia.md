@@ -27,7 +27,7 @@ Ban rate
 
 66.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,93 @@ Obsidia shoots Bones of Wrath in the target direction, dealing 125 (+60% Extra P
 
 While tethered, Obsidia can move through obstacles and use Basic Attacks while moving. Phantom Shadowmeld is also enhanced: its duration increases to 1s, and its cooldown is reduced to 33%.
 
+## Obsidia patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)November 26, 2026_▼_Nerf
+
+#### Attributes_▼_
+
+-   Base Attack120→112
+
+#### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
+
+-   Base damage325–500→275–450
+
+#### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)August 25, 2026_▲_Buff
+
+To improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking. We've also changed the Ultimate's on-hit bonus from Attack Speed to a shield to enhance her survivability.
+
+#### Attribute_▲_
+
+-   Attack Speed Growth1%→1.5%
+
+#### ![](/images/mlbb/skills/obsidia-0.webp)Passive_▲_
+
+-   New Effect: Obsidia also gains 2 Bone Energy when her Basic Attacks hit a Turret.
+
+#### ![](/images/mlbb/skills/obsidia-3.webp)Ultimate_◆_
+
+-   Removed Effect: Gains 30% Attack Speed after hitting an enemy.
+-   New Effect: Gains a shield after hitting an enemy. Shield: 200 (+25 per Bone Shard)
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#obsidia)August 4, 2026_▲_Buff
+
+To improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking. We've also changed the Ultimate's on-hit bonus from Attack Speed to a shield to enhance her survivability.
+
+#### Attribute_▲_
+
+-   Attack Speed Growth1%→1.5%
+
+#### ![](/images/mlbb/skills/obsidia-0.webp)Passive_▲_
+
+-   New Effect: Obsidia also gains 2 Bone Energy when her Basic Attacks hit a Turret.
+
+#### ![](/images/mlbb/skills/obsidia-3.webp)Ultimate_◆_
+
+-   Removed Effect: Gains 30% Attack Speed after hitting an enemy.
+-   New Effect: Gains a shield after hitting an enemy.
+-   Shield: 200 (+25 per Bone Shard)
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#obsidia)April 22, 2026_◆_Adjusted
+
+Adjusted the hero to align with Marksman Mana Cost adjustments.
+
+#### ![](/images/mlbb/skills/obsidia-2.webp)Skill 2_▲_
+
+-   Mana Cost35-60→40 at all levels
+
+#### ![](/images/mlbb/skills/obsidia-3.webp)Ultimate_▼_
+
+-   Mana Cost100-0→100 at all levels
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#obsidia)March 11, 2026_◆_Adjusted
+
+To improve the low pick rate of Obsidia's Attack Speed build, we've increased the growth of Bone Shard speed based on Attack Speed and Basic Attack effect damage, allowing Attack Speed to boost Bone Shard's performance. Meanwhile, to balance her late-game strength, we've reduced Basic Attack and Bone Shard Base Damage.
+
+#### ![](/images/mlbb/skills/obsidia-0.webp)Passive_◆_
+
+-   Bone Shard Speed18-22→15-45 (scales with Attack Speed, capped at 5.0)
+-   Bone Shard Speed GrowthEvery 10% Attack Speed increases Bone Shard speed by 0.1→Every 10% Attack Speed increases Bone Shard speed by 0.75
+-   Bone Shard Damage7% Total Physical Attack (inherits 7% Attack Effects)→6% Total Physical Attack (inherits 6% Attack Effects)
+-   Ratio of Attack Effects Inherited70%→100%
+-   Basic Attack Base Damage80→70
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#obsidia)November 4, 2025_◆_Adjusted
+
+We aim to improve Obsidia's fighting capability when her Ultimate hits in the early game, while reducing her damage output in the late game.
+
+#### Attribute_▼_
+
+-   Physical Attack Growth7.5→5
+
+#### ![](/images/mlbb/skills/obsidia-3.webp)Ultimate_▲_
+
+-   New Effect: Increases Attack Speed by 30% after the Ultimate hits.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Obsidia counters
 
 ### Who counters Obsidia
@@ -381,3 +468,7 @@ Tier S, #7 of 133 heroes and #1 among marksmen. The tier counts how often the he
 What is the best build for Obsidia?
 
 The most popular ranked build: Windtalker, Haas's Claws and Sky Piercer as core items, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder, and Flicker. It wins 55.14% of matches.
+
+When was Obsidia last changed?
+
+In patch 2.1.95a (August 25, 2026) Obsidia was buffed. The test server (2.2.36) already has another nerf coming.

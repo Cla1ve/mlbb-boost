@@ -1,0 +1,193 @@
+{
+ "server": "test",
+ "version": "2.2.30",
+ "slug": "2-2-30-advanced",
+ "title": "Patch Notes 2.2.30 — Advance Server",
+ "summary": "Revamped Natalia gets a Crit-to-Physical Attack Passive and a stronger Ultimate; Atlas and Aldous are buffed, Dori and Masha nerfed. Glowing Lantern gets new Lantern Bearer buffs, fixed camera offset arrives, and the new Bang Bang Mode launches.",
+ "released": "2026-10-30",
+ "sourceUpdated": "2026-11-19T15:08:58.157Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-natalia",
+     "title": "Natalia",
+     "type": "buff",
+     "summary": null,
+     "body": "Natalia relies heavily on Basic Attacks and enhanced Basic Attacks. Building just 1-2 Crit items made her damage highly inconsistent, so we've added a stat-conversion Passive.\n[Passive] (↑)\nNew Effect: Converts every 1% Crit Chance into 3 Physical Attack.\nNew Effect: Converts every 1% Crit Damage into 2 Physical Attack.\n[Ultimate] (↑)\nBase Damage: 660-900 >> 660-1320",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": null,
+     "body": "We previously reduced Atlas's crowd control capabilities. This time, we've moderately increased his durability to help him absorb damage after engaging.\n[Passive] (↑)\nPhysical & Magic Defense gained during Frigid Breath: 20 (+ 0.5% Extra HP) >> 25 (+ 0.8% Extra HP)",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-aldous",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly reduced Skill 2's cooldown.\n[Skill 2] (↑)\nCooldown: 9.5s >> 8s",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-dori",
+     "title": "Dori",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly increased the cooldowns of control skills.\n[Skill 1] (↓)\nCooldown: 12-10s >> 14-10s\n[Ultimate] (↓)\nCooldown: 12-10s >> 14-10s",
+     "link": {
+      "type": "hero",
+      "slug": "dori",
+      "name": "Dori"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a0dfeda4-8247-477f-99c0-2693c29ee0a4-dori-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "Masha's skill improvements made Wound easier to trigger, and her claw strikes more frequent. To compensate, we've slightly reduced her Wound damage and HP Regen.\n[Passive] (↓)\nPassive Damage: Extra Physical Damage equal to 3% >> 2% of Max HP\nPassive HP Regen: 4-10% Max HP >> 3-6% Max HP\n[Skill 2] (↓)\nDamage: 120-240 (+ 80% Extra Physical Attack) >> 60-240 (+ 40% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-glowing-lantern",
+     "title": "Glowing Lantern",
+     "type": "new",
+     "summary": null,
+     "body": "Added two new buffs for the Lantern Bearer:\n1. Quick Respawn: Respawn time is greatly reduced for the first death each round.\n2. Extra Bounty: Minion kills, creep kills, and enemy hero kills or assists grant substantial extra Gold.\nWield the Golden Lantern for a greater advantage in battle!\nThis mode is currently being tested and will be available from time to time during the testing period.\nPlease refer to the in-game information for its actual availability. Thank you for your understanding!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-control-optimization",
+     "title": "Control Optimization",
+     "type": "adjust",
+     "summary": null,
+     "body": "Enabled a directional aiming indicator for some heroes, even with Basic Attack Smart Targeting disabled. Hold and drag Basic Attack to display it.\nAdded a fixed camera offset option to keep the battlefield in view in a chosen direction. This should reduce the need to repeatedly drag the screen.\nTap the small camera button to offset the camera in the hero's movement direction. Tap again to recenter.\nHold the small camera button to open the direction wheel. Drag to choose the camera offset direction, then release to lock it in.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "mode-adjustments-bang-bang-mode",
+     "title": "Bang Bang Mode",
+     "type": "new",
+     "summary": null,
+     "body": "Dear Player, to bring you a more diverse and fast-paced 5VS5 experience, we plan to launch the new [Bang Bang Mode] on 10/30.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-mode-guide",
+     "title": "Bang Bang Mode Guide",
+     "type": "new",
+     "summary": null,
+     "body": "Welcome to Bang Bang Mode! This is a fast-paced 5VS5 mode with no restrictions on role selection. Gold and EXP from creeps and minions are granted in full to up to 2 players within range. At the 8-minute mark, both teams summon a Golem, and all players are confined to a small area in Mid Lane. Defeat the enemy Golem to win the match-and the final team fight! Bang Bang Mode will feature different gameplay variants over time. The current variant will be shown at the mode's entry point. We'll start with Bang Bang Overdrive, Bang Bang Skill Draft, and Bang Bang Physique. These variants will rotate every 3 days.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-overdrive-guide",
+     "title": "Bang Bang Overdrive Guide",
+     "type": "new",
+     "summary": null,
+     "body": "In Bang Bang Overdrive, all players start with increased Cooldown Reduction and Attack Speed, with higher caps for both. The level and Equipment caps are also increased. After the first kill, one random player gains Overdrive Core for 1 minute each minute! The Overdrive Core further increases their Cooldown Reduction, Attack Speed, and respective caps! After 6 minutes, all players gain Overdrive Core for nonstop action!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-skill-draft-guide",
+     "title": "Bang Bang Skill Draft Guide",
+     "type": "new",
+     "summary": null,
+     "body": "Heroes are learning from one another across the battlefield! In Bang Bang Skill Draft, heroes gain 1 skill from another hero at 1, 4, and 7 minutes. Skills are gained through a mix of random draws and player choice. Combine fun and powerful skills to create a one-of-a-kind hero with limitless potential! The skill level of skills gained increases each round!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-physique-guide",
+     "title": "Bang Bang Physique Guide",
+     "type": "new",
+     "summary": null,
+     "body": "Temper your body and grow ever stronger! In Bang Bang Physique, keep completing the task you chose at the start of the match to earn Physique Potions. Drink them for unlimited stat growth!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "dori": {
+   "passive": "Merry Mark",
+   "skill_1": "Timid Courage",
+   "skill_2": "Banner Twirl",
+   "skill_3": "Starlit Parade"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  }
+ }
+}

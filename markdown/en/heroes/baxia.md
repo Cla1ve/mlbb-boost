@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,19 @@ Baxia holds his shield to the front and begins sprinting frantically, gaining 30
 
 For the duration, the Damage Reduction effect from Baxia Mark is increased to 200%.
 
+## Baxia patch history
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#baxia)July 2, 2026_▼_Nerf
+
+Reduced Baxia's damage output and jungling speed.
+
+#### ![](/images/mlbb/skills/baxia-2.webp)Skill 2_▼_
+
+-   Damage140-265 (+ 120% Magic Power) (+ 6% target's Max HP)→120-220 (+ 100% Magic Power) (+ 5% target's Max HP)
+-   New EffectMax Damage to Creeps: 350-800→250-575
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Baxia counters
 
 ### Who counters Baxia
@@ -381,3 +394,7 @@ Tier D, #133 of 133 heroes and #25 among tanks. The tier counts how often the he
 What is the best build for Baxia?
 
 The most popular ranked build: Antique Cuirass, Radiant Armor and Immortality as core items, the Tank emblem with Thrill, Seasoned Hunter and Concussive Blast, and Retribution. It wins 51.76% of matches.
+
+When was Baxia last changed?
+
+In patch 2.1.90 (July 2, 2026) Baxia was nerfed.

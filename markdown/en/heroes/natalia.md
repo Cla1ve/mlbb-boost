@@ -27,7 +27,7 @@ Ban rate
 
 1.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -334,6 +334,69 @@ Cooldown **3 s**
 
 **Active:** Natalia immediately enters the Assassin Instinct state. She can store up to 2 Ultimate charges, and each charge has a recharge time of 30s. Killing creeps reduces the remaining recharge time by 50% of the full recharge time.
 
+## Natalia patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#natalia)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Passive_▼_
+
+-   Natalia loses the 15% Movement Speed bonus on entering Conceal. Her passive dash also loses its 125% damage modifier against creeps.
+
+#### ![](/images/mlbb/skills/natalia-1.webp)Skill 1_▲_
+
+-   Cooldown10–6s→8–6s
+
+#### ![](/images/mlbb/skills/natalia-3.webp)Ultimate_▲_
+
+-   The Ultimate hits a slightly larger area.
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#natalia)November 19, 2026_▲_Buff
+
+We've improved revamped Natalia's Conceal visuals, skill transitions, and smoke interactions.
+
+We've also adjusted how her state is displayed during her Ultimate to help her move more smoothly between stealth and ambushes.
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Passive_▲_
+
+-   Effect Optimization: Improved the visual transitions when entering and exiting Conceal.
+-   Dash Damage300 + 25 \* Hero Level (+ 80% Total Physical Attack)→360 + 30 \* Hero Level (+ 80% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/natalia-1.webp)Skill 1_▼_
+
+-   Skill Damage250-350 (+ 50% Total Physical Attack)→200-300 (+ 50% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/natalia-2.webp)Skill 2_▲_
+
+-   New Effect: The Ultimate can now expand the smoke area. Other skills now expand it significantly more.
+-   Cooldown12-8s→8s at all levels
+
+#### ![](/images/mlbb/skills/natalia-3.webp)Skill 3_▲_
+
+-   Effect Adjustment: Removed invincibility during the Ultimate. Natalia now remains in Conceal throughout the Ultimate and returns to her pre-cast state when it ends.
+-   Cooldown34-26s→28-16s
+
+#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#natalia)November 12, 2026_◆_Adjusted
+
+Reverted last week's changes to Natalia's Passive and adjusted its dash damage. Base damage now scales with level, and only the Physical Attack Bonus portion of the dash damage can crit. Also increased its damage against creeps. Skill 1 now deals extra damage to minions.
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Passive_◆_
+
+-   Removed Effect: Converts every 1% Crit Chance into 3 Physical Attack.
+-   Removed Effect: Converts every 1% Crit Damage into 2 Physical Attack.
+-   Dash Damage300 (+110% Total Physical Attack)→300 (+ 25\* Hero Level) (+ 80% Total Physical Attack)
+-   Only the Physical Attack Bonus portion can Crit.
+-   New Effect: Deals 125% dash damage to creeps.
+
+#### ![](/images/mlbb/skills/natalia-1.webp)Skill 1_▲_
+
+-   New Effect: Deals 150% extra damage to minions.
+
+Natalia has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Natalia counters
 
 ### Who counters Natalia
@@ -385,3 +448,7 @@ Tier D, #103 of 133 heroes and #23 among assassins. The tier counts how often th
 What is the best build for Natalia?
 
 The most popular ranked build: Blade of the Heptaseas, Berserker's Fury and Malefic Roar as core items, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition, and Retribution. It wins 60.65% of matches.
+
+When was Natalia last changed?
+
+The test server (2.2.36) already has another adjusted coming.

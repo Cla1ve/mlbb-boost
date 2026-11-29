@@ -61,6 +61,16 @@ Feather of Heaven
 -   [![](/images/heroes/julian.webp)Джулиан52,8%](https://boostmlbb.ru/heroes/julian.html#build)
 -   [![](/images/heroes/edith.webp)Эдит60,9%](https://boostmlbb.ru/heroes/edith.html#build)
 
+## Изменения в патчах
+
+#### [Патч 2.1.61](https://boostmlbb.ru/patches/2-1-61.html)11 марта 2026_▲_Бафф
+
+Немного увеличен бонус магической силы.
+
+#### Характеристики_▲_
+
+-   Магическая сила55→60
+
 ## История
 
 > Перо мягко упало на землю, когда служители Монастыря Света приветствовали сотворённого ангела именем Повелителя Света.

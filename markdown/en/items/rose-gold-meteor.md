@@ -60,6 +60,24 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/wanwan.webp)Wanwan57.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong53.0%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html)December 25, 2025_◆_Adjusted
+
+Adjusted the equipment scaling to make it easier to reach the max Hybrid Defense from equipment. Removed the dependency on Lifesteal from Basic Attacks to improve flexibility, and slightly reduced Physical Attack for balance.
+
+#### Attributes_▼_
+
+-   Physical Attack40→30
+
+#### Unique Passive - Dragon Scale_▲_
+
+-   Every 1% Lifesteal increases Hybrid Defense by 1 → Every 4 extra Physical Attack increases Hybrid Defense by 1
+
+#### Unique Passive - Lifeline_▲_
+
+-   This effect now requires taking damage from enemy heroes to trigger.
+
 ## Story
 
 > The scale that protected the White Dragon from a fatal blow was made into an artifact after the Battle of the Dragons. It now rests silently in the Dragon Altar.

@@ -27,7 +27,7 @@ Ban rate
 
 3.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -337,6 +337,22 @@ Cooldown **5.5 s**
 
 **Active:** Selena enters Abyssal Form and gains 20% Movement Speed for 0.8s. This also immediately resets the cooldown of Soul Eater and Garotte.
 
+## Selena patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#selena)March 11, 2026_▼_Nerf
+
+Adjusted the hero to align with Mage Mana Cost adjustments.
+
+#### ![](/images/mlbb/skills/selena-1.webp)Skill 1_▼_
+
+-   Mana Cost50-75→70-95
+
+#### ![](/images/mlbb/skills/selena-2.webp)Skill 2_▼_
+
+-   Mana Cost80-120→80-130
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Selena counters
 
 ### Who counters Selena
@@ -388,3 +404,7 @@ Tier A, #25 of 133 heroes and #4 among assassins. The tier counts how often the 
 What is the best build for Selena?
 
 The most popular ranked build: Starlium Scythe, Glowing Wand and Wishing Lantern as core items, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition, and Flicker. It wins 53.21% of matches.
+
+When was Selena last changed?
+
+In patch 2.1.61 (March 11, 2026) Selena was nerfed.

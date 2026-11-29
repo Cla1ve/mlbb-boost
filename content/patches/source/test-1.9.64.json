@@ -1,0 +1,284 @@
+{
+ "server": "test",
+ "version": "1.9.64",
+ "slug": "1-9-64-advanced",
+ "title": "Patch Notes 1.9.64",
+ "summary": "Advanced Server update tuning Hanzo, Revamped Kimmy, Melissa, Zhuxin, Badang, Miya, Lukas and Fanny.",
+ "released": "2025-03-07",
+ "sourceUpdated": "2026-06-25T03:59:05.158Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "nerf",
+     "summary": "Reduced Hanzo's ability to chase enemies in the air as Hanekage, while compensating with improved performance against the Turtle/Lord in his human form. [Skill 1] (↑) Damage dealt to the Turtle/Lord now matches the damage dealt to enemy heroes. When the target is the Turtle, Lord, or a hero, this skill's cooldown is reduced by 50%, and Hanzo restores 10% of Max HP.",
+     "body": "Reduced Hanzo's ability to chase enemies in the air as Hanekage, while compensating with improved performance against the Turtle/Lord in his human form.\n[Skill 1] (↑)\nDamage dealt to the Turtle/Lord now matches the damage dealt to enemy heroes. When the target is the Turtle, Lord, or a hero, this skill's cooldown is reduced by 50%, and Hanzo restores 10% of Max HP.\n[Skill 1 (Hanekage)] (↓)\nHP Recovery when used on a fully stacked target: 30% >> 20%\n[Skill 2 (Hanekage)] (↑)\nNew Effect: Recovers 20 Energy upon hitting a hero.\n[Ultimate] (↓)\nMovement Speed Boost: 35% >> 50% initially, decaying to 15%\nEnergy Cost per second: 12.5 >> 17\nCooldown: 24-18s >> 24-12s",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "buff",
+     "summary": "Fixed an issue where Basic Attack bullets would disappear and optimized energy restoration. [Attributes] (↑) Base Movement Speed: 245 >> 255",
+     "body": "Fixed an issue where Basic Attack bullets would disappear and optimized energy restoration.\n[Attributes] (↑)\nBase Movement Speed: 245 >> 255\n[Passive] (↑)\nEvery 1% of Attack Speed Converted to Magic Power: 0.5 >> 1\nStarlium Restored on Basic Attack Hit (Hero/Non-Hero): 8/2 >> 6/3\nFixed an issue where Basic Attack bullets would disappear. (This issue caused a significant decrease in output frequency.)\n[Skill 2] (↑)\nStarlium Restored when Hitting Heroes: 20 at all levels >> 20-40",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "melissa",
+     "title": "Melissa",
+     "type": "nerf",
+     "summary": "Reduced the burst damage of Melissa with Crit build in the mid-to-late game, but slightly decreased skill downtime. [Attributes] (↓) Movement Speed: 248 >> 240",
+     "body": "Reduced the burst damage of Melissa with Crit build in the mid-to-late game, but slightly decreased skill downtime.\n[Attributes] (↓)\nMovement Speed: 248 >> 240\n[Skill 2] (↓)\nDamage Transfer Ratio: 60%-80% >> 60% at all levels\nCooldown: 9-7s >> 9-6s",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": "[Skill 2] (~) Mana Cost: 110-160 >> 120-150",
+     "body": "[Skill 2] (~)\nMana Cost: 110-160 >> 120-150",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "badang",
+     "title": "Badang",
+     "type": "nerf",
+     "summary": "[Skill 2] (↓) Cooldown: 9-7s >> 9s at all levels",
+     "body": "[Skill 2] (↓)\nCooldown: 9-7s >> 9s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    },
+    {
+     "id": "miya",
+     "title": "Miya",
+     "type": "nerf",
+     "summary": "[Passive] (↓) Moonlight Shadow Basic Attack's Total Physical Bonus: 25% >> 20%",
+     "body": "[Passive] (↓)\nMoonlight Shadow Basic Attack's Total Physical Bonus: 25% >> 20%",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": "Reverted the previous nerf to the damage output of Lukas's Ultimate. [Ultimate] (↑) Explosion Damage: 400-1000 + 140% of Total Physical Attack >> 450-1100 + 155% of Total Physical Attack",
+     "body": "Reverted the previous nerf to the damage output of Lukas's Ultimate.\n[Ultimate] (↑)\nExplosion Damage: 400-1000 + 140% of Total Physical Attack >> 450-1100 + 155% of Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "sun",
+     "title": "Sun",
+     "type": "adjust",
+     "summary": "Optimized the visual effects of the Ultimate. Now during the Ultimate, the cannon shots will be fired from the Base. Bug Fix: Fixed an issue where Yi Sun-shin's Basic Attack indicator would occasionally display the incorrect attack type during lag spikes (note: the actual Basic Attack mechanics were not affected). The indicator will now update more promptly to show the correct type of the next Basic Attack.",
+     "body": "Optimized the visual effects of the Ultimate. Now during the Ultimate, the cannon shots will be fired from the Base.\nBug Fix: Fixed an issue where Yi Sun-shin's Basic Attack indicator would occasionally display the incorrect attack type during lag spikes (note: the actual Basic Attack mechanics were not affected). The indicator will now update more promptly to show the correct type of the next Basic Attack.",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "fanny",
+     "title": "Fanny",
+     "type": "info",
+     "summary": "We need to reconsider the adjustment plan for Fanny. For now, we have temporarily reverted all previous adjustments made to Fanny and keep her consistent with the Official Server.",
+     "body": "We need to reconsider the adjustment plan for Fanny. For now, we have temporarily reverted all previous adjustments made to Fanny and keep her consistent with the Official Server.",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "lord",
+     "title": "Lord",
+     "type": "info",
+     "summary": null,
+     "body": "Lord",
+     "link": {
+      "type": "system",
+      "slug": "lord",
+      "name": "Lord"
+     },
+     "image": null
+    },
+    {
+     "id": "lord-summoned",
+     "title": "Lord (Summoned)",
+     "type": "info",
+     "summary": "After several weeks of adjustments, the Summoned Lord's late-game strength is more in line with expectations. However, it was slightly too strong in the early-to-mid game, so we've made additional adjustments. Slightly decreased the Summoned Lord's HP Growth. Slightly decreased the Summoned Lord's base Physical Defense.",
+     "body": "After several weeks of adjustments, the Summoned Lord's late-game strength is more in line with expectations. However, it was slightly too strong in the early-to-mid game, so we've made additional adjustments.\nSlightly decreased the Summoned Lord's HP Growth.\nSlightly decreased the Summoned Lord's base Physical Defense.",
+     "link": {
+      "type": "system",
+      "slug": "lord-summoned",
+      "name": "Lord (Summoned)"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield",
+     "title": "Battlefield",
+     "type": "info",
+     "summary": "We've optimized the Evolved Lord icon after 18 minutes, making it more distinguishable from the Lord icon before evolution.",
+     "body": "We've optimized the Evolved Lord icon after 18 minutes, making it more distinguishable from the Lord icon before evolution.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield",
+      "name": "Battlefield"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-3-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "1- We previously added an internal cooldown display for Pharsa's Ultimate. However, we found this design affected players' control habits and gameplay experience, so we've temporarily reverted this change. 2- Fixed an issue where the number of Soul Steal stacks Aldous gained from killing summoned units with Skill 1 did not match the skill description.",
+     "body": "1- We previously added an internal cooldown display for Pharsa's Ultimate. However, we found this design affected players' control habits and gameplay experience, so we've temporarily reverted this change.\n2- Fixed an issue where the number of Soul Steal stacks Aldous gained from killing summoned units with Skill 1 did not match the skill description.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "mlbb-rising-open-championship-system-optimization",
+     "title": "MLBB Rising Open - Championship System Optimization",
+     "type": "info",
+     "summary": "We're introducing a Substitute Recruitment feature for the first match of the Championship! If your team is missing members when the match begins, you can initiate Substitute Recruitment after the preparation time ends! Successfully recruited substitute players will replace the absent players in your team and continue the Championship journey with you! Players who qualify for the Championship but haven't successfully registered can sign up as substitute players in the MLBB...",
+     "body": "We're introducing a Substitute Recruitment feature for the first match of the Championship! If your team is missing members when the match begins, you can initiate Substitute Recruitment after the preparation time ends! Successfully recruited substitute players will replace the absent players in your team and continue the Championship journey with you!\nPlayers who qualify for the Championship but haven't successfully registered can sign up as substitute players in the MLBB Rising Open interface after the Championship bracket is generated. When the first match begins, you can enter the substitute matching channel. Once matched, you can join a new team to start your Championship journey!\n(Note: You must leave your current team to register as a substitute player.)",
+     "link": {
+      "type": "system",
+      "slug": "mlbb-rising-open-championship-system-optimization",
+      "name": "MLBB Rising Open - Championship System Optimization"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/07/2025 05:01:00 to 03/14/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Angela, Xavier, Floryn, Hanabi, Zhuxin, Cici, Luo Vi, Jawhead 6 Extra StarLight Member Heroes: Melissa, Martis, Baxia, Argus, Phoveus, Pharsa",
+     "body": "Server Time 03/07/2025 05:01:00 to 03/14/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Angela, Xavier, Floryn, Hanabi, Zhuxin, Cici, Luo Vi, Jawhead\n6 Extra StarLight Member Heroes: Melissa, Martis, Baxia, Argus, Phoveus, Pharsa",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  }
+ }
+}

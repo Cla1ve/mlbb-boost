@@ -27,7 +27,7 @@ Ban rate
 
 10.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,40 @@ Minotaur enters Enraged state and smashes the ground 3 times. The first 2 hits d
 
 The Enraged state lasts 12s and enhances Minotaur's skills for the duration.
 
+## Minotaur patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#minotaur)June 17, 2026_▲_Buff
+
+Increased Minotaur's damage.
+
+#### ![](/images/mlbb/skills/minotaur-1.webp)Skill 1_▲_
+
+-   Base Damage280-355→325-500
+-   Enhanced Basic Attack Damage3% Total HP→25 (+5% Total HP)
+-   Bonus Damage in Enraged State3% Total HP→25 (+5% Total HP)
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#minotaur)November 4, 2025_▲_Buff
+
+As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character. We've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat. We've also added Slow Effects to the first 2 hits of his Ultimate to improve the hit rate of the final hit's Airborne effect. For balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability to heal teammates.
+
+#### ![](/images/mlbb/skills/minotaur-0.webp)Passive_◆_
+
+-   Note: Minotaur motivates for 3s after using the skill. When Enraged, the Regen effect is doubled.
+-   \[Motivation\]: Recover HP equal to 5% of damage taken from enemy heroes (+ 1%\*hero level).
+
+#### ![](/images/mlbb/skills/minotaur-2.webp)Skill 2_◆_
+
+-   Healing RangeMinotaur recovers himself and all surrounding allies→Minotaur recovers himself and the ally with the lowest HP nearby
+-   Additional Lost HP Recovery5%→8%
+-   Enraged: Remove previous Enraged effects. Now Minotaur recovers himself and all surrounding allies
+
+#### ![](/images/mlbb/skills/minotaur-3.webp)Ultimate_◆_
+
+-   Slow Effect40%→60%
+-   Airborne Duration1s→0.8s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Minotaur counters
 
 ### Who counters Minotaur
@@ -380,3 +414,7 @@ Tier A, #26 of 133 heroes and #9 among tanks. The tier counts how often the hero
 What is the best build for Minotaur?
 
 The most popular ranked build: Flask of the Oasis, Dominance Ice and Athena's Shield as core items, the Support emblem with Vitality, Wilderness Blessing and Concussive Blast, and Revitalize. It wins 60.54% of matches.
+
+When was Minotaur last changed?
+
+In patch 2.1.88 (June 17, 2026) Minotaur was buffed.

@@ -1,0 +1,137 @@
+{
+ "server": "test",
+ "version": "2.1.92",
+ "slug": "2-1-92-advanced",
+ "title": "Patch Notes 2.1.92",
+ "summary": "Advanced server update with Bruno, Kadita, Revamped Kaja, Masha, battlefield dash indicators, and Chaos Clash adjustments.",
+ "released": "2026-06-18",
+ "sourceUpdated": "2026-06-25T03:58:18.323Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "bruno",
+     "title": "Bruno",
+     "type": "nerf",
+     "summary": "Optimized the control feel and slightly reduced the damage of Enhanced Basic Attack and Ultimate. [Skill 1] (↓) Powerball's Duration on Ground: 2s >> 3s",
+     "body": "Optimized the control feel and slightly reduced the damage of Enhanced Basic Attack and Ultimate.\n[Skill 1] (↓)\nPowerball's Duration on Ground: 2s >> 3s\nEnhanced Basic Attack Damage: 100-225 (+ 100% Total Physical Attack) >> 100-175 (+100% Total Physical Attack)\n[Skill 2] (↑)\nCooldown: 7s at all levels >> 8-6s\nNew Effect: If Bruno slides while the powerball is about to bounce back, the powerball will tend to land near the end of his slide instead of his starting point.\n[Ultimate] (↓)\nStun Duration: 0.8s >> 0.5s\nFirst Hit Damage (Base Damage): 250-450 (+ 83% Total Physical Attack) >> 200-400 (+80% Total Physical Attack)\nBounce Damage (Extra Damage): 150-270 (+50% Total Physical Attack) >> 100-200 (+40% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "kadita",
+     "title": "Kadita",
+     "type": "adjust",
+     "summary": "We are giving Kadita a comprehensive visual upgrade. This patch introduces her brand-new model, portrait, animations, and visual effects. The remaining assets will be released once fully completed. Stay tuned! During this visual upgrade, we focused on optimizing the visual effects of her Passive, Thalassophobia, making it easier for players to understand and anticipate its effects in matches. [Attribute] (↓)",
+     "body": "We are giving Kadita a comprehensive visual upgrade. This patch introduces her brand-new model, portrait, animations, and visual effects. The remaining assets will be released once fully completed. Stay tuned!\nDuring this visual upgrade, we focused on optimizing the visual effects of her Passive, Thalassophobia, making it easier for players to understand and anticipate its effects in matches.\n[Attribute] (↓)\nMovement Speed: 250 >> 240\n[Passive] (↑)\nNew Effect: Gain 10% Movement Speed while in the River.",
+     "link": {
+      "type": "hero",
+      "slug": "kadita",
+      "name": "Kadita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7acef9fa-86b2-4157-8bc8-92b03b6670db-kadita-head-icon-1242-1.png"
+    },
+    {
+     "id": "kaja",
+     "title": "Kaja",
+     "type": "buff",
+     "summary": "[Ultimate] (↑) Slightly reduced the Ultimate's foreswing. New Effect: Deals Magic Damage and inflicts Paralysis on targets in the area when the lasso is created.",
+     "body": "[Ultimate] (↑)\nSlightly reduced the Ultimate's foreswing.\nNew Effect: Deals Magic Damage and inflicts Paralysis on targets in the area when the lasso is created.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": "Continued to optimize Masha's scaling and reduced her Ultimate's direct damage. We believe her Ultimate and Skill 2 already provide enough utility for reaching the enemy backline and supporting her Passive, so her Ultimate shouldn't deal excessive direct damage. [Passive] (↓) HP Regen: 10% of Max HP >> (4% + 0.4% * Hero Level) of Max HP",
+     "body": "Continued to optimize Masha's scaling and reduced her Ultimate's direct damage. We believe her Ultimate and Skill 2 already provide enough utility for reaching the enemy backline and supporting her Passive, so her Ultimate shouldn't deal excessive direct damage.\n[Passive] (↓)\nHP Regen: 10% of Max HP >> (4% + 0.4% * Hero Level) of Max HP\n[Skill 2] (↓)\nDamage: 240-440 (+100% Extra Physical Attack) >> 200-400 (+90% Extra Physical Attack)\n[Ultimate] (↓)\nDamage: 400-700 (+180% Extra Physical Attack) >> 300-600 (+140% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "match-adjustments",
+     "title": "Match Adjustments",
+     "type": "info",
+     "summary": "Added a landing indicator for all dash skills passing through obstacles.",
+     "body": "Added a landing indicator for all dash skills passing through obstacles.",
+     "link": {
+      "type": "system",
+      "slug": "match-adjustments",
+      "name": "Match Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "chaos-clash",
+     "title": "Chaos Clash",
+     "type": "fix",
+     "summary": "Thank you for your support! In this test patch, we've adjusted several buffs and guest heroes in Chaos Clash. The details are as follows: Rarity Upgrades The following buff has shown improved performance, and its rarity has been upgraded accordingly:",
+     "body": "Thank you for your support! In this test patch, we've adjusted several buffs and guest heroes in Chaos Clash. The details are as follows:\nRarity Upgrades\nThe following buff has shown improved performance, and its rarity has been upgraded accordingly:\n[Heal & Shield Crit] Premium (Blue) >> Epic (Purple): The hero's healing and shield effects can Crit.\nCrit Chance is increased to 40%\nMechanics Adjustments\n1. [Life Exchange] Adjusted the Energon Cubes' drop conditions. They now drop at regular intervals. Pick them up to recover HP.\n2. [Supreme Divine Power] Upgrade effect adjusted to double your Lethality stacks (previously granted +40 stacks). You will no longer lose Lethality stacks on death, and the stack limit is increased to 999.\n3. [Supreme Thunder Power] Trigger mechanism changed from channeling to time-based. Upgrade effect adjusted to double the Thunder stacks (previously +20 stacks). Trigger Cooldown is reduced to 2s, granting 3 stacks per trigger.\n4. [Midas Touch] Fixed an issue where the Gold cooldown buff was shared with the team. Dealing damage deals an extra 50 True Damage and grants 100 Gold. It triggers once every 10s per enemy hero.\n5. [Supreme Sorcery] Fixed an issue where Argus could use this effect without limit.\nStat Adjustments\n1. [New Money] Gold Obtained: 2000 2500\n2. [Assassin's Instinct] Gains 40 Adaptive Attack and 15 Adaptive Penetration. Gain 10 additional Adaptive Attack and 6 Adaptive Penetration with each hero kill or assist.\n3. [Agile Maneuver] Gains Conceal for 1s and 40% Adaptive Attack after using a mobility skill. Triggers up to once every 2s.\n4. [By Your Side] Blessing Duration: 5s. The Magic Missile deals 50 (+200% Healing Effect) True Damage.\n5. [Countergrowth: Spiked Retaliation] Extra damage per [C7Thorn] stack: 5 >> 3\n6. [Countergrowth: Bulwark Thorns] Hybrid Defense per [C7Thorn] stack: 1 >> 0.6\n7. [Super Purify] Control Immunity Duration: 5s >> 3s\n8. [Wind Dash] Buff duration after exiting Conceal: 2s >> 1.5s\n9. [Giant Slayer] Basic Attack's additional damage based on target's Max HP: 3% >> 2.5%\n10. [Jet Thruster] Movement Speed to Attack Speed conversion ratio: 1% >> 0.8%\n11. [Defensive Boost] Max HP to Hybrid Defense conversion ratio: 1% >> 0.8%\n12. [Encourage] Adaptive Attack boost for allies: 100 >> 60\n13. [Magic Web] Links' damage: 120 >> 90\n14. [Mage's Wisdom] HP per Magic Power: 8 >> 6\n15. [Dragon's Rage] Base damage of the auto-cast skill: 150 >> 120\nGuest Hero Adjustments\n[Guest Hero Estes] Optimized target selection to prioritize the team with fewer members, then heal the hero with the lowest HP on that team.\nAll the above adjustments are now live on the Advanced Server. Give them a try and share your feedback!",
+     "link": {
+      "type": "other",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "kadita": {
+   "passive": "Thalassophobia",
+   "skill_1": "Ocean Ode",
+   "skill_2": "Breath of the Ocean",
+   "ultimate": "Rough Waves"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  }
+ }
+}

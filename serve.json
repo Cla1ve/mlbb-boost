@@ -271,6 +271,38 @@
       "destination": "/en/items/index.html"
     },
     {
+      "source": "/patches/",
+      "destination": "/patches/index.html"
+    },
+    {
+      "source": "/patches",
+      "destination": "/patches/index.html"
+    },
+    {
+      "source": "/en/patches/",
+      "destination": "/en/patches/index.html"
+    },
+    {
+      "source": "/en/patches",
+      "destination": "/en/patches/index.html"
+    },
+    {
+      "source": "/patches/test/",
+      "destination": "/patches/test/index.html"
+    },
+    {
+      "source": "/patches/test",
+      "destination": "/patches/test/index.html"
+    },
+    {
+      "source": "/en/patches/test/",
+      "destination": "/en/patches/test/index.html"
+    },
+    {
+      "source": "/en/patches/test",
+      "destination": "/en/patches/test/index.html"
+    },
+    {
       "source": "/heroes/",
       "destination": "/heroes/index.html"
     },

@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,28 @@ Cooldown **36 s**
 
 Johnson's location is revealed to enemies for 3s when he casts this skill.
 
+## Johnson patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#johnson)June 17, 2026_▲_Buff
+
+Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attribute_▲_
+
+-   Base Physical Defense27→30
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#johnson)December 25, 2025_▲_Buff
+
+Adjusted Johnson's Damage Bonus. Damage dealt directly by his wrench and car form now scales with Physical Defense to improve damage output for defense-build Johnson.
+
+The Sustained Damage dealt by the electrified zones left behind by Skill 2 and the Ultimate's explosion continues to scale with Magic Power.
+
+#### ![](/images/mlbb/skills/johnson-3.webp)Ultimate_▲_
+
+-   Explosion Damage Bonus Upon Hitting Enemies160%-240% Total Magic Power→240%-360% Total Physical Defense
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Johnson counters
 
 ### Who counters Johnson
@@ -377,3 +399,7 @@ Tier C, #99 of 133 heroes and #16 among tanks. The tier counts how often the her
 What is the best build for Johnson?
 
 The most popular ranked build: Dominance Ice, Antique Cuirass and Blade Armor as core items, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast, and Sprint. It wins 55.93% of matches.
+
+When was Johnson last changed?
+
+In patch 2.1.88 (June 17, 2026) Johnson was buffed.

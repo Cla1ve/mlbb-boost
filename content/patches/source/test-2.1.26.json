@@ -1,0 +1,241 @@
+{
+ "server": "test",
+ "version": "2.1.26",
+ "slug": "2-1-26-advanced",
+ "title": "Patch Notes 2.1.26",
+ "summary": "Advanced Server update buffing Sora, Martis, Balmond and Harley while improving Twilight Armor against high Attack Speed heroes.",
+ "released": "2025-10-10",
+ "sourceUpdated": "2026-06-25T03:58:44.293Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "buff",
+     "summary": "Optimized the controls of Sora's skills and the hit rate of his Assassin Style skills.",
+     "body": "Optimized the controls of Sora's skills and the hit rate of his Assassin Style skills.",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "skill-1-all-styles",
+     "title": "Skill 1 - All Styles",
+     "type": "buff",
+     "summary": "Cooldown: 6-4s >> 5-4s",
+     "body": "Cooldown: 6-4s >> 5-4s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1-all-styles",
+      "name": "Skill 1 - All Styles"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2-all-styles",
+     "title": "Skill 2 - All Styles",
+     "type": "buff",
+     "summary": "Cooldown: 10-8s >> 8-7s",
+     "body": "Cooldown: 10-8s >> 8-7s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2-all-styles",
+      "name": "Skill 2 - All Styles"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2-assassin-style",
+     "title": "Skill 2 - Assassin Style",
+     "type": "adjust",
+     "summary": "Effect Adjusted: Sora leaps forward and stops upon hitting an enemy hero. Effect Adjusted: Hits can reduce cooldown by 2s >> Can be cast again within a short time on hit.",
+     "body": "Effect Adjusted: Sora leaps forward and stops upon hitting an enemy hero.\nEffect Adjusted: Hits can reduce cooldown by 2s >> Can be cast again within a short time on hit.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2-assassin-style",
+      "name": "Skill 2 - Assassin Style"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "HP-to-ATK Conversion Ratio: 10% >> 12%",
+     "body": "HP-to-ATK Conversion Ratio: 10% >> 12%",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate-second-phase",
+     "title": "Ultimate - Second Phase",
+     "type": "buff",
+     "summary": "New Effect: Sora can now move through terrain when striking. [Martis] (↑) Increased Martis's damage in the mid-to-late game.",
+     "body": "New Effect: Sora can now move through terrain when striking.\n[Martis] (↑)\nIncreased Martis's damage in the mid-to-late game.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate-second-phase",
+      "name": "Ultimate - Second Phase"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Extra Attack at Full Stacks: 6 * Hero Level >> 8 * Hero Level",
+     "body": "Extra Attack at Full Stacks: 6 * Hero Level >> 8 * Hero Level",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Damage: 800-1000 (+100% Total Physical Attack) >> 700-1100(+120% Total Physical Attack) Improved the visibility of the target indicator for his Ultimate. New Effect: Sky Piercer's damage will contribute to the activation of indicator effects on the target.",
+     "body": "Damage: 800-1000 (+100% Total Physical Attack) >> 700-1100(+120% Total Physical Attack)\nImproved the visibility of the target indicator for his Ultimate.\nNew Effect: Sky Piercer's damage will contribute to the activation of indicator effects on the target.\n[Balmond] (↑)\nWe aim to slightly raise Balmond's control ceiling in high-level matches.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "New Effect: Hitting an enemy hero reduces their Physical Defense by 15%-30% for 3s. Slow Effect: 60% for 2s >> 30% for 3s Cooldown: 8-5s >> 8-6s",
+     "body": "New Effect: Hitting an enemy hero reduces their Physical Defense by 15%-30% for 3s.\nSlow Effect: 60% for 2s >> 30% for 3s\nCooldown: 8-5s >> 8-6s\n[Harley] (↑)\nReverted the removal of the Attack Speed boost, and removed the extra damage from Skill 1 to creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "New Effect: Damaging enemies with Basic Attacks and skills increases Harley's Attack Speed by 5%-10% for 3s, up to 10 times.",
+     "body": "New Effect: Damaging enemies with Basic Attacks and skills increases Harley's Attack Speed by 5%-10% for 3s, up to 10 times.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "nerf",
+     "summary": "Removed Effect: The cards deal 30% extra damage to creeps. [Faramis] (↑) Reduced the Mana Cost of a skill.",
+     "body": "Removed Effect: The cards deal 30% extra damage to creeps.\n[Faramis] (↑)\nReduced the Mana Cost of a skill.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "buff",
+     "summary": "Mana Cost: 75-125 >> 45-70 [Natan] (↑) Reverted the previous nerf to Ultimate's cooldown.",
+     "body": "Mana Cost: 75-125 >> 45-70\n[Natan] (↑)\nReverted the previous nerf to Ultimate's cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Cooldown: 36-24s >> 24-16s",
+     "body": "Cooldown: 36-24s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-overview-0-0",
+     "title": "Battlefield Adjustments Overview",
+     "type": "info",
+     "summary": "Equipment Adjustment: Twilight Armor (↑)",
+     "body": "Equipment Adjustment: Twilight Armor (↑)",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments-overview",
+      "name": "Battlefield Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "twilight-armor",
+     "title": "Twilight Armor",
+     "type": "buff",
+     "summary": "We've noticed that Attack Speed reduction effects were less effective against heroes with high Attack Speed. To address this, we've introduced an effect that reduces their Attack Speed cap, ensuring it applies consistently to all heroes.",
+     "body": "We've noticed that Attack Speed reduction effects were less effective against heroes with high Attack Speed. To address this, we've introduced an effect that reduces their Attack Speed cap, ensuring it applies consistently to all heroes.",
+     "link": {
+      "type": "system",
+      "slug": "twilight-armor",
+      "name": "Twilight Armor"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-fearless",
+     "title": "Unique Passive - Fearless",
+     "type": "new",
+     "summary": "New Effect: Taking damage will reduce the attacker's Attack Speed cap to 80% of normal for 1s.",
+     "body": "New Effect: Taking damage will reduce the attacker's Attack Speed cap to 80% of normal for 1s.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-fearless",
+      "name": "Unique Passive - Fearless"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  }
+ }
+}

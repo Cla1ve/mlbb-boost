@@ -1,0 +1,331 @@
+{
+ "server": "test",
+ "version": "2.2.04",
+ "slug": "2-2-04-advanced",
+ "title": "Patch Notes 2.2.04 — Advance Server",
+ "summary": "",
+ "released": "2026-07-24",
+ "sourceUpdated": "2026-09-29T04:45:30.514Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on July 24, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHero with major changes in this patch: [Novaria] (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Aldous (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Temporarily reverted the related adjustments to Aldous.",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Gord (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly nerfed early-to-mid-game damage output.\n[Passive] (↓)\nBase Damage: 140 >> 120\n[Ultimate] (↓)\nBase Damage: 110-210 >> 100-180",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Novaria (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Skill 2's damage. The adjusted max-stack damage is now roughly the same as on the Official Server, while the damage at lower stacks is slightly higher.\n[Skill 2] (↑)\nMagic Power Bonus: 90% >> 95%",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Odette (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Temporarily reverted the adjustments to Odette.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "A. Highlights Notification",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Reverted the reduced trigger threshold for Highlights Notifications in matches below Epic rank.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "B. Custom Layouts Temporarily Reverted",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "In the Custom UI, we've temporarily reverted the recently added custom layouts for medium and large buttons. Please stay tuned for future announcements regarding their release.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "C. Collection Showcase Revamp",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "The brand-new Collection Showcase feature is now available. Besides skins, it supports displaying Battle Emotes, Sacred Statues, Hero Skin Collection Badges, and other resources.\nNew Collection Showcase Edit Mode: Tap and hold to drag, replace, and display resources.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "A. Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "Hero Balance Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Hero Balance Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-8",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed the issues with Yin, Lolita, and Atlas, and made these three heroes available in Brawl.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-008-2",
+     "title": "Aulus (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Dealt -4% >> -6%\nNew: Damage Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-008-3",
+     "title": "Barats (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-008-4",
+     "title": "Edith (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-008-5",
+     "title": "Esmeralda (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-008-6",
+     "title": "Luo Yi (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "luo-yi",
+      "name": "Luo Yi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c091443-f27b-46bc-8127-90b510b5143c-luo-yi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-008-7",
+     "title": "Mathilda (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: +10% >> +14%",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-009",
+   "title": "B. Other Adjustment",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-009-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Temporarily closed Survival Mode 2 and Card Brawl.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "luo-yi": {
+   "passive": "Duality",
+   "skill_1": "Dispersion",
+   "skill_2": "Rotation",
+   "ultimate": "Diversion"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  }
+ }
+}

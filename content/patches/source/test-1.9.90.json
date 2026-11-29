@@ -1,0 +1,248 @@
+{
+ "server": "test",
+ "version": "1.9.90",
+ "slug": "1-9-90-advanced",
+ "title": "Patch Notes 1.9.90",
+ "summary": "Advanced Server update tuning healing-reduction related heroes, assassin/mage picks, equipment, MLBB Rising Open and Collection systems.",
+ "released": "2025-06-05",
+ "sourceUpdated": "2026-06-25T04:40:16.969Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "nerf",
+     "summary": "Following adjustments to the equipment with Healing Reduction, the Shield granted by her Ultimate is reduced accordingly. [Ultimate] (↓) Shield: 1000-1600 + 200%-300% Magic Power >> 800-1300 + 250% Magic Power at all levels",
+     "body": "Following adjustments to the equipment with Healing Reduction, the Shield granted by her Ultimate is reduced accordingly.\n[Ultimate] (↓)\nShield: 1000-1600 + 200%-300% Magic Power >> 800-1300 + 250% Magic Power at all levels\n[Baxia] (↓)\nFollowing adjustments to the equipment with Healing Reduction, the Healing Reduction of his Passive is also reduced accordingly.\n[Passive] (↓)\nTarget Shield and HP Regen Reduction: 50% >> 40%\n[Zetian] (↑)\nSlightly increased the base damage of Skill 1.\n[Skill 1] (↑)\nBase Damage of First Two Phoenix Waves: 185-260 >> 200-275\nBase Damage of Third Phoenix Wave: 330-630 >> 385-660\n[Selena] (↑)\nFollowing the previous adjustments, we aim to strengthen Selena's effectiveness as a magical Assassin by adding a Magic Power bonus to her Ultimate.\n[Ultimate] (↑)\nNew Effect: Gain 10-40 Magic Power.\n[Uranus] (~)\nPartially reverted previous adjustments to Uranus's Passive and Skill 1.\n[Passive] (↑)\nRadiance Duration: 4s >> 10s\n[Skill 1] (↓)\nRemoved Effect: It can no longer stack Radiance upon hit.\n[Jawhead] (↑)\nReverted some of the previous adjustments.\n[Passive] (↑)\nIt can once again be stacked on Creeps, but is only 50% effective.\n[Kimmy] (↑)\nReverted some of the previous adjustments.\n[Ultimate] (↑)\nCooldown: 55-45s >> 50-40s\n[Arlott] (↓)\nReverted some of the previous adjustments.\n[Skill 2] (↓)\nHP Recovery: 70-350 >> 70-270\n[Esmeralda] (↑)\nImproved Esmeralda's sustained combat capability in the mid and late game.\n[Ultimate] (↑)\nMana Cost: 150 >> 100\nCooldown: 32-24s >> 30-20s\n[Lukas] (↓)\nSlightly reduced the damage of Lukas's Skill 1 at max stacks.\n[Skill 1] (↓)\nCombo Damage Bonus: 50% Total Physical Attack >> 45% Total Physical Attack\n[Kadita] (↑)\nImproved Kadita's roaming capability by increasing her Movement Speed.\n[Attributes] (↑)\nBase Movement Speed: 240 >> 255\n[Paquito] (~)\n[Skill 1] (~)\nTemporarily reverted previous adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "endless-battle",
+     "title": "Endless Battle",
+     "type": "nerf",
+     "summary": "Slightly reduced its HP Recovery in the mid and late game.",
+     "body": "Slightly reduced its HP Recovery in the mid and late game.",
+     "link": {
+      "type": "item",
+      "slug": "endless-battle",
+      "name": "Endless Battle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bc7815f5-3948-4c65-ae43-081fb0c1d363-endless-battle-icon-1242-1.png"
+    },
+    {
+     "id": "unique-passive-divine-justice",
+     "title": "Unique Passive - Divine Justice",
+     "type": "nerf",
+     "summary": "HP Recovery: 60 + 50% Total Physical Attack >> 80 + 40% Total Physical Attack",
+     "body": "HP Recovery: 60 + 50% Total Physical Attack >> 80 + 40% Total Physical Attack",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-divine-justice",
+      "name": "Unique Passive - Divine Justice"
+     },
+     "image": null
+    },
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "buff",
+     "summary": "Slightly reduced its price.",
+     "body": "Slightly reduced its price.",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "price",
+     "title": "Price",
+     "type": "buff",
+     "summary": "2220 >> 2120",
+     "body": "2220 >> 2120",
+     "link": {
+      "type": "item",
+      "slug": "price",
+      "name": "Price"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "To collect more test data, we will be testing the Dino Planet theme map and Roaring Strike mode on the Advanced Server for a portion of this week.",
+     "body": "To collect more test data, we will be testing the Dino Planet theme map and Roaring Strike mode on the Advanced Server for a portion of this week.",
+     "link": {
+      "type": "item",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where the indicator range of Natan's Skill 1 did not match its actual range.",
+     "body": "Fixed an issue where the indicator range of Natan's Skill 1 did not match its actual range.",
+     "link": {
+      "type": "item",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "season-achievement",
+     "title": "Season Achievement",
+     "type": "info",
+     "summary": "The requirements of some styles in the Season Achievement have been adjusted to ensure fairness.",
+     "body": "The requirements of some styles in the Season Achievement have been adjusted to ensure fairness.",
+     "link": {
+      "type": "system",
+      "slug": "season-achievement",
+      "name": "Season Achievement"
+     },
+     "image": null
+    },
+    {
+     "id": "mlbb-rising-open",
+     "title": "MLBB Rising Open",
+     "type": "info",
+     "summary": "Anti-cheat detection has been added to ensure fair competition. The highest honor trophies from each season of MLBB Rising Open are now permanently recorded. You can view trophy information from all historical seasons in your Profile. Added team information viewing feature to the championship records on the home page.",
+     "body": "Anti-cheat detection has been added to ensure fair competition.\nThe highest honor trophies from each season of MLBB Rising Open are now permanently recorded. You can view trophy information from all historical seasons in your Profile.\nAdded team information viewing feature to the championship records on the home page.\nTo improve the battle experience, matchmaking confirmation will be enabled in MLBB Rising Open. After finding your opponents, you must manually confirm to enter the match. Please note that failure to confirm in time will result in a temporary suspension penalty.\nOptimized the tournament rules pop-up window.\nOptimized the Championship title quality.\nSplit the Egypt Division to improve network experience.\nOptimized the Live Stream Feature:\na. Added a Division filter.\nb. Extended video storage duration.",
+     "link": {
+      "type": "system",
+      "slug": "mlbb-rising-open",
+      "name": "MLBB Rising Open"
+     },
+     "image": null
+    },
+    {
+     "id": "collection",
+     "title": "Collection",
+     "type": "info",
+     "summary": "Exclusive items are now included in the Collection and will accumulate Collection Points. However, for fairness, these points will not be counted in the Global Collection Leaderboard. Optimized the sorting order of tabs for various customization items. Added a \"Not Owned\" filter option for customization items.",
+     "body": "Exclusive items are now included in the Collection and will accumulate Collection Points. However, for fairness, these points will not be counted in the Global Collection Leaderboard.\nOptimized the sorting order of tabs for various customization items.\nAdded a \"Not Owned\" filter option for customization items.",
+     "link": {
+      "type": "system",
+      "slug": "collection",
+      "name": "Collection"
+     },
+     "image": null
+    },
+    {
+     "id": "hero-collection",
+     "title": "Hero Collection",
+     "type": "info",
+     "summary": "The Hero Collection feature is now live! Build your personalized hero roster in two simple steps. Pre-match Setup: Mark your favorite heroes as preferred on the Hero Display page or during the Hero Selection. Quick Pick: Your preferred heroes will be automatically pinned to the top during the Hero Selection. Mark your main hero now and be the first to carry in your next match!",
+     "body": "The Hero Collection feature is now live! Build your personalized hero roster in two simple steps.\nPre-match Setup: Mark your favorite heroes as preferred on the Hero Display page or during the Hero Selection.\nQuick Pick: Your preferred heroes will be automatically pinned to the top during the Hero Selection. Mark your main hero now and be the first to carry in your next match!",
+     "link": {
+      "type": "system",
+      "slug": "hero-collection",
+      "name": "Hero Collection"
+     },
+     "image": null
+    },
+    {
+     "id": "squad",
+     "title": "Squad",
+     "type": "info",
+     "summary": "Squad Task Adjustment: During the Breakout and Knockout phases of MLBB Rising Open, you can earn Squad Active Points and rewards by participating in MLBB Rising Open matches with your Squad members. Full Team Weekly Championship Certification: Season-Limited Honors:",
+     "body": "Squad Task Adjustment: During the Breakout and Knockout phases of MLBB Rising Open, you can earn Squad Active Points and rewards by participating in MLBB Rising Open matches with your Squad members.\nFull Team Weekly Championship Certification:\nSeason-Limited Honors:\nSquad Honor Display:\nChampionship badges are displayed in real-time on your Profile and Squad Honor Wall, showing your highest tournament achievement of the week.",
+     "link": {
+      "type": "system",
+      "slug": "squad",
+      "name": "Squad"
+     },
+     "image": null
+    },
+    {
+     "id": "in-game-highlights",
+     "title": "In-game Highlights",
+     "type": "info",
+     "summary": "The highlight notification system now includes more diverse highlight notifications, such as Huge AoE and Perfect Shots. We've also adjusted the trigger for certain highlight notifications to create better battle pacing.",
+     "body": "The highlight notification system now includes more diverse highlight notifications, such as Huge AoE and Perfect Shots. We've also adjusted the trigger for certain highlight notifications to create better battle pacing.",
+     "link": {
+      "type": "system",
+      "slug": "in-game-highlights",
+      "name": "In-game Highlights"
+     },
+     "image": null
+    },
+    {
+     "id": "other",
+     "title": "Other",
+     "type": "info",
+     "summary": "Optimized the auto-selection feature. Optimized the in-game skill board: You can now view more detailed skill information under the complete description. The battle effect preview feature has been fully implemented. You can now long-press icons to preview their actual effects in the match.",
+     "body": "Optimized the auto-selection feature.\nOptimized the in-game skill board: You can now view more detailed skill information under the complete description.\nThe battle effect preview feature has been fully implemented. You can now long-press icons to preview their actual effects in the match.\nTo optimize your gaming experience, we will temporarily close the Season Achievement system on the Advanced Server. The system will reopen once optimization is complete.",
+     "link": {
+      "type": "system",
+      "slug": "other",
+      "name": "Other"
+     },
+     "image": null
+    },
+    {
+     "id": "starlight-adjustment",
+     "title": "StarLight Adjustment",
+     "type": "info",
+     "summary": "To provide a better experience, adjustments will be made to certain items in the StarLight Shop at 00:00 (Server Time) on 06/06/2025.",
+     "body": "To provide a better experience, adjustments will be made to certain items in the StarLight Shop at 00:00 (Server Time) on 06/06/2025.",
+     "link": {
+      "type": "system",
+      "slug": "starlight-adjustment",
+      "name": "StarLight Adjustment"
+     },
+     "image": null
+    },
+    {
+     "id": "shop-adjustments",
+     "title": "Shop Adjustments",
+     "type": "info",
+     "summary": "Added: Angela \"Avatar of Time\" Returning Resources, available for direct exchange with StarLight Fragments To Be Removed: Angela \"Avatar of Time\" Return Pack (23:59:59, 06/30) Removal Cancelled: Lesley \"Hawk-eyed Sniper\" Returning Resources, Kagura \"Water Lily\" Returning Resources",
+     "body": "Added: Angela \"Avatar of Time\" Returning Resources, available for direct exchange with StarLight Fragments\nTo Be Removed: Angela \"Avatar of Time\" Return Pack (23:59:59, 06/30)\nRemoval Cancelled: Lesley \"Hawk-eyed Sniper\" Returning Resources, Kagura \"Water Lily\" Returning Resources",
+     "link": {
+      "type": "system",
+      "slug": "shop-adjustments",
+      "name": "Shop Adjustments"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  }
+ }
+}

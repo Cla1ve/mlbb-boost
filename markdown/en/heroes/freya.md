@@ -27,7 +27,7 @@ Ban rate
 
 11.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,98 @@ Freya dives toward the target area, gaining Control Immunity. She deals 300 (+75
 
 Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Speed. Her Basic Attacks deal 100 (+70% Total Physical Attack) Splash Damage (only the bonus Physical Damage can Crit).
 
+## Freya patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#freya)November 26, 2026_▲_Buff
+
+Freya clears creeps faster. The developers want to strengthen her EXP Lane and jungle play.
+
+#### ![](/images/mlbb/skills/freya-2.webp)Skill 2_▲_
+
+-   Damage against creeps50%→70%
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#freya)November 19, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/freya-2.webp)Skill 2_▼_
+
+-   Base Damage150/180/210/240/270/300→130/155/185/220/260/305
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▲_
+
+-   Base Damage300/425/550→300/425/600
+-   Enhanced Basic Attack Damage100/150/200 (+ 70% Total Physical Attack)→100/150/240 (+ 60% Total Physical Attack)
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#freya)November 11, 2026_▲_Buff
+
+To help Freya shine in the Exp Lane, we've increased her strength outside of her Ultimate while reducing how frequently she can use it.
+
+#### ![](/images/mlbb/skills/freya-0.webp)Passive_▲_
+
+-   Consuming a Sacred Orb causes the next Basic Attack to recover 20 (+ 3\* Hero Level) (+20% Total Physical Attack) HP.
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▼_
+
+-   Cooldown44-28s→60-44s
+-   Removed the HP Regen effect from Basic Attacks during the Ultimate.
+-   Damage of Enhanced Basic Attack (During Ultimate)30-60 (+ 100% Total Physical Attack)→100-200 (+70% Total Physical Attack)
+-   New Effect: Gains 30 Movement Speed while the Ultimate is active.
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#freya)June 17, 2026_▼_Nerf
+
+Reduced the duration and effectiveness of Freya's ranged attacks.
+
+#### ![](/images/mlbb/skills/freya-2.webp)Skill 2_▼_
+
+-   Range3.5→3.3
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▼_
+
+-   Cooldown34-26s→44-28s
+-   Enhanced Basic Attack Range3.5→3.3
+-   Ultimate Duration12s→10s
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#freya)March 11, 2026_▼_Nerf
+
+Freya's HP Regen in the early to mid game was a bit too high, so we have reduced the HP Regen during her Ultimate.
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▼_
+
+-   Base HP Regen per Basic Attack60-120→40-80
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#freya)December 25, 2025_▲_Buff
+
+Freya's combat effectiveness was relatively weak without her Ultimate. To improve balance while preserving her highlight performance during Ultimate, we've reduced its cooldown.
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▲_
+
+-   Cooldown54-46s (Starts on cast)→34-26s (Starts after cast)
+-   Gain 50% damage reduction while diving down.
+-   Slightly increased the speed when diving down.
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#freya)November 4, 2025_◆_Adjusted
+
+A female warrior who infuses weapons with the Power of Einherjar for sustained combat. In this revamp design for Freya, we aim to resolve the following issues and make optimizations: 1- We've noticed that Freya has to cast her Skill 2 to increase Attack Speed when jungling or clearing minions, which leaves her unprepared for sudden teamfights, so we aim to lower the cast condition for her Skill 2. 2- Freya's dominance in the early to mid-game was too powerful. Once she gained momentum, enemies found it difficult to counter her. Therefore, we will reduce the Attack Speed provided by her passive, making certain Attack Speed equipment more beneficial for Freya. 3- Gave her Ultimate the capability to enter teamfights. This should allow her to quickly enter the Valkyrie state and enter combat when allies initiate teamfights.
+
+#### ![](/images/mlbb/skills/freya-0.webp)Passive_◆_
+
+-   Power of Einherjar: Freya can store up to 6 Sacred Orbs. Each Basic Attack grants 1 Sacred Orb, and they gradually recover when out of combat. Consuming 1 Sacred Orb grants Freya 100% Attack Speed Bonus for her next Basic Attack.
+
+#### ![](/images/mlbb/skills/freya-1.webp)Skill 1_◆_
+
+-   Valkyrie Shieldbind: Freya leaps to the target area and strikes the ground with her shield, gaining a shield and dealing Physical Damage to enemies within and knocking them airborne.
+
+#### ![](/images/mlbb/skills/freya-2.webp)Skill 2_◆_
+
+-   Valkyrie Slash: Freya charges forward and slashes, dealing Physical Damage. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_◆_
+
+-   Valkyrie Descent: Freya selects a target area and dives down, dealing Physical Damage and slowing enemies along the path and at the landing point. Upon landing, Freya enters the Valkyrie state, during which her Basic Attacks deal increased damage, recover HP, and deal splash damage.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Freya counters
 
 ### Who counters Freya
@@ -382,3 +474,7 @@ Tier S, #5 of 133 heroes and #2 among fighters. The tier counts how often the he
 What is the best build for Freya?
 
 The most popular ranked build: Golden Staff, War Axe and Endless Battle as core items, the Fighter emblem with Thrill, Festival of Blood and War Cry, and Vengeance. It wins 60.00% of matches.
+
+When was Freya last changed?
+
+In patch 2.2.23 (November 11, 2026) Freya was buffed. The test server (2.2.36) already has another buff coming.

@@ -27,7 +27,7 @@ Ban rate
 
 57.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -328,6 +328,23 @@ Cooldown **50 Mana Cost: 150 s**
 
 Belerick conjures spreading vines around him, dealing 100 (+30% Total Magic Power) Magic Damage to enemies in the area 4 times, taunting and slowing them for 1.5s.
 
+## Belerick patch history
+
+#### [Patch 2.1.67a](https://boostmlbb.ru/en/patches/2-1-67a.html#belerick)May 14, 2026_▲_Buff
+
+Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly reduced its delay to improve the hit rate.
+
+#### Attributes_▲_
+
+-   Base HP2460→2600
+-   Base Physical Defense15→20
+
+#### ![](/images/mlbb/skills/belerick-1.webp)Skill 1_▲_
+
+-   Taunt Delay1s→0.8s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Belerick counters
 
 ### Who counters Belerick
@@ -379,3 +396,7 @@ Tier S, #10 of 133 heroes and #3 among tanks. The tier counts how often the hero
 What is the best build for Belerick?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Guardian Helmet as core items, the Tank emblem with Vitality, Wilderness Blessing and Brave Smite, and Vengeance. It wins 61.37% of matches.
+
+When was Belerick last changed?
+
+In patch 2.1.67a (May 14, 2026) Belerick was buffed.

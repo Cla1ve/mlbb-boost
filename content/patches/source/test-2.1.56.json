@@ -1,0 +1,969 @@
+{
+ "server": "test",
+ "version": "2.1.56",
+ "slug": "2-1-56-advanced",
+ "title": "Patch Notes 2.1.56",
+ "summary": "Advanced server update with a broad Mid Lane Mage attribute and mana-cost pass, major Aurora/Gord/Nana changes, and continued Revamped Aulus testing.",
+ "released": "2026-01-30",
+ "sourceUpdated": "2026-06-25T04:40:12.037Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we have adjusted the attributes and Mana Costs of most Mid Lane Mages to bring them closer to the average level. We have also made specific adjustments to certain strong and weak Mages. We hope to see more heroes picked in the Mid Lane.",
+     "body": "In this patch, we have adjusted the attributes and Mana Costs of most Mid Lane Mages to bring them closer to the average level. We have also made specific adjustments to certain strong and weak Mages. We hope to see more heroes picked in the Mid Lane.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "Revamped the trigger condition for enhanced Basic Attacks and optimized the controls of the Ultimate. [Passive] (~) Revamped: Aulus adds a stack of [C7Fighting Spirit] to his axe every second after dealing damage to any unit. Each stack will increase his Attack Speed. Last for 4s, up to 6 stacks. His Basic Attacks are enhanced at max [C7Fighting Spirit] stacks.",
+     "body": "Revamped the trigger condition for enhanced Basic Attacks and optimized the controls of the Ultimate.\n[Passive] (~)\nRevamped: Aulus adds a stack of [C7Fighting Spirit] to his axe every second after dealing damage to any unit. Each stack will increase his Attack Speed. Last for 4s, up to 6 stacks. His Basic Attacks are enhanced at max [C7Fighting Spirit] stacks.\n[Skill 1] (↑)\nNew Effect: Starts to gain Fighting Spirit stacks upon cast. The stacks apply to both his Passive and War Axe (if equipped).\n[Skill 2] (↓)\nRemoved HP Regen effect on the 2nd cast.\n[Ultimate] (↑)\nMovement Speed Boost: Continuous 20% Movement Speed boost >> Brief burst Movement Speed boost when swinging the axe.\nGreatly reduced the foreswing of the final hit.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of Skill 2. [Attribute] (↓) Physical Defense Growth: 4.1 >> 4",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of Skill 2.\n[Attribute] (↓)\nPhysical Defense Growth: 4.1 >> 4\n[Skill 1] (↓)\nCooldown: 6-4s >> 6-4.5s\nMana Cost: 45-70 >> 60-85\n[Skill 2] (↑)\nCooldown: 14-11s >> 12-9s\n[Ultimate] (↓)\nMana Cost: 120-160 >> 140-180",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "cecilion",
+     "title": "Cecilion",
+     "type": "adjust",
+     "summary": "Adjusted the hero to align with Mage Attributes adjustments. [Attributes] (~) Base HP: 2335 >> 2380",
+     "body": "Adjusted the hero to align with Mage Attributes adjustments.\n[Attributes] (~)\nBase HP: 2335 >> 2380\nBase Physical Defense: 18 >> 17\nPhysical Defense Growth: 4.1 >> 4\nMovement Speed: 255 >> 250",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "chang-e",
+     "title": "Chang'e",
+     "type": "adjust",
+     "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments. [Attributes] (↓) Base HP: 2380 >> 2320",
+     "body": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.\n[Attributes] (↓)\nBase HP: 2380 >> 2320\nHP Growth: 145.5 >> 145\nBase Physical Defense: 16 >> 17\nPhysical Defense Growth: 3.7 >> 4\nMovement Speed: 250 >> 240\n[Skill 1] (↑)\nMana Cost: 70-95 >> 60-85\n[Skill 2] (↑)\nMana Cost: 60-110 >> 60 at all levels\n[Ultimate] (↑)\nMana Cost: 150-250 >> 120-160",
+     "link": {
+      "type": "hero",
+      "slug": "chang-e",
+      "name": "Chang'e"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/056029cb-f861-49c5-a592-8f0d644ed7d0-chang-e-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "adjust",
+     "summary": "Fixed some issues and adjusted the damage structure of the Ultimate. [Ultimate] (~) Fixed an issue where the number of hits would be missing at certain Attack Speeds. The number of hits of the Ultimate now scales with Attack Speed.",
+     "body": "Fixed some issues and adjusted the damage structure of the Ultimate.\n[Ultimate] (~)\nFixed an issue where the number of hits would be missing at certain Attack Speeds. The number of hits of the Ultimate now scales with Attack Speed.\nAttack Effect: 50% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "cyclops",
+     "title": "Cyclops",
+     "type": "adjust",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1's cooldown and damage, and adjusted Skill 2's damage scaling ratio across the early and late game. [Attributes] (~) Base HP: 2400 >> 2440",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1's cooldown and damage, and adjusted Skill 2's damage scaling ratio across the early and late game.\n[Attributes] (~)\nBase HP: 2400 >> 2440\nHP Growth: 175.1 >> 175\nPhysical Defense Growth: 4.2 >> 4\n[Skill 1] (↑)\nCooldown: 8.5s >> 7.5s\nBase Damage: 275-400 >> 240-400\n[Skill 2] (↓)\nDecay Ratio: 60%-90% of original damage >> 60%-80% of original damage\nMagic Bonus: 40% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "cyclops",
+      "name": "Cyclops"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6764f6bf-d898-48ae-99a8-b57e5a69e8c9-cyclops-head-icon-1242-1.png"
+    },
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "nerf",
+     "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments. [Attributes] (~) Base HP: 2403 >> 2440",
+     "body": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.\n[Attributes] (~)\nBase HP: 2403 >> 2440\nHP Growth: 173 >> 175\nBase Physical Defense: 19 >> 18\nPhysical Defense Growth: 4.2 >> 4\n[Skill 1] (↓)\nMana Cost: 50-70 >> 70-95\n[Skill 2] (↓)\nMana Cost: 70-95 >> 80-105",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "faramis",
+     "title": "Faramis",
+     "type": "adjust",
+     "summary": "To align with the adjustments to Mage attributes and Mana Costs, we've adjusted the Ultimate's early and late game cooldown. [Attributes] (↑) Base HP: 2422 >> 2500",
+     "body": "To align with the adjustments to Mage attributes and Mana Costs, we've adjusted the Ultimate's early and late game cooldown.\n[Attributes] (↑)\nBase HP: 2422 >> 2500\nHP Growth: 181 >> 185\nPhysical Defense Growth: 4.2 >> 4.5\nMovement Speed: 245 >> 240\n[Skill 2] (↓)\nMana Cost: 45-70 >> 60-90\n[Ultimate] (~)\nCooldown: 80s at all levels >> 90-70s",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    },
+    {
+     "id": "gord",
+     "title": "Gord",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of Skill 1. [Attributes] (↑) Base HP: 2357 >> 2380",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of Skill 1.\n[Attributes] (↑)\nBase HP: 2357 >> 2380\nHP Growth: 142.5 >> 145\nBase Physical Defense: 13 >> 17\nMovement Speed: 240 >> 250\n[Passive] (↑)\nDamage: 140 (+ 60% Total Magic Power) >> 140 + (8* Hero Level) (+40% Total Magic Power)\n[Skill 1] (↑)\nCooldown: 10-7.5s >> 8-6s\nMana Cost: 90-115 >> 80-110\n[Skill 2] (↓)\nDamage: 30-80 (+14% Total Magic Power) >> 30-60 (+10% Total Magic Power)\nMana Cost: 60-85 >> 60-90",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "kadita",
+     "title": "Kadita",
+     "type": "adjust",
+     "summary": "Adjusted the hero to align with Mage Attributes adjustments. [Attributes] (~) Base HP: 2370 >> 2440",
+     "body": "Adjusted the hero to align with Mage Attributes adjustments.\n[Attributes] (~)\nBase HP: 2370 >> 2440\nHP Growth: 169.7 >> 165\nMovement Speed: 255 >> 250",
+     "link": {
+      "type": "hero",
+      "slug": "kadita",
+      "name": "Kadita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7acef9fa-86b2-4157-8bc8-92b03b6670db-kadita-head-icon-1242-1.png"
+    },
+    {
+     "id": "kagura",
+     "title": "Kagura",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of the Ultimate. [Attributes] (~) Base HP: 2375 >> 2380",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of the Ultimate.\n[Attributes] (~)\nBase HP: 2375 >> 2380\nHP Growth: 146.8 >> 145\nBase Physical Defense: 19 >> 18\nPhysical Defense Growth: 3.9 >> 4\n[Skill 1] (↑)\nBase Damage: 315-590 >> 365-590\nMana Cost: 50-80 >> 45-70\n[Ultimate (When Holding the Umbrella)] (~)\nBase Damage: 330-470 >> 280-470\nCooldown: 43-33s >> 36-30s\nMana Cost: 85-115 >> 60-90\n[Ultimate (Without Umbrella)] (~)\n1st Damage (Base Damage): 290-390 >> 260-390\n2nd Damage (Base Damage): 550-800 >> 530-800\nCooldown: 43-33s >> 36-30s\nMana Cost: 85-115 >> 60-90",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "adjust",
+     "summary": "Adjusted the hero to align with Mage Attributes adjustments. [Attributes] (~) Base HP: 2450 >> 2380",
+     "body": "Adjusted the hero to align with Mage Attributes adjustments.\n[Attributes] (~)\nBase HP: 2450 >> 2380\nHP Growth: 117.5 >> 145\nBase Physical Defense: 22 >> 17\nPhysical Defense Growth: 4.3 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "nerf",
+     "summary": "Reverted some of the previous adjustments. [Skill 1] (↓) Effect Adjustment: Recover 6% Max HP when hitting a hero or minion >> Recover 5% Max HP when hitting a hero or minion.",
+     "body": "Reverted some of the previous adjustments.\n[Skill 1] (↓)\nEffect Adjustment: Recover 6% Max HP when hitting a hero or minion >> Recover 5% Max HP when hitting a hero or minion.",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "lunox",
+     "title": "Lunox",
+     "type": "adjust",
+     "summary": "Adjusted the hero to align with Mage Attributes adjustments. [Attributes] (~) Base HP: 2621 >> 2440",
+     "body": "Adjusted the hero to align with Mage Attributes adjustments.\n[Attributes] (~)\nBase HP: 2621 >> 2440\nHP Growth: 151 >> 165\nBase Physical Defense: 15 >> 18\nPhysical Defense Growth: 3.6 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "luo-yi",
+     "title": "Luo Yi",
+     "type": "adjust",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution. [Attributes] (↓) Base HP: 2480 >> 2440",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution.\n[Attributes] (↓)\nBase HP: 2480 >> 2440\nHP Growth: 195 >> 175\nBase Physical Defense: 20 >> 18\nPhysical Defense Growth: 4.3 >> 4\n[Passive] (↓)\nBase Damage: 365 (+ 20* Hero Level) >> 300 (+ 25* Hero Level)\n[Skill 1] (↑)\nBase Damage: 210-510 >> 285-510\nMana Cost: 50-90 >> 50-80",
+     "link": {
+      "type": "hero",
+      "slug": "luo-yi",
+      "name": "Luo Yi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c091443-f27b-46bc-8127-90b510b5143c-luo-yi-head-icon-1242-1.png"
+    },
+    {
+     "id": "lylia",
+     "title": "Lylia",
+     "type": "buff",
+     "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments. [Attributes] (↓) HP Growth: 147 >> 145",
+     "body": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.\n[Attributes] (↓)\nHP Growth: 147 >> 145\nPhysical Defense Growth: 4.1 >> 4\n[Skill 1] (↑)\nMana Cost: 50-75 >> 40-70\n[Skill 2] (↑)\nMana Cost: 32-72 >> 30-60",
+     "link": {
+      "type": "hero",
+      "slug": "lylia",
+      "name": "Lylia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9d1b8919-c5e4-4f8f-a284-3900a94d8802-lylia-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "buff",
+     "summary": "We've noticed a significant gap between Marcel's early and late game strength. Therefore, we've balanced some of his base attributes. [Attribute] (↑) Base HP: 2650 >> 2740",
+     "body": "We've noticed a significant gap between Marcel's early and late game strength. Therefore, we've balanced some of his base attributes.\n[Attribute] (↑)\nBase HP: 2650 >> 2740\n[Passive] (↑)\nControl Duration: 0.3s >> 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "nana",
+     "title": "Nana",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have increased Skill 2's damage and cast frequency in the late game. [Attributes] (↑) HP Growth: 142.5 >> 155",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have increased Skill 2's damage and cast frequency in the late game.\n[Attributes] (↑)\nHP Growth: 142.5 >> 155\nPhysical Defense Growth: 3.9 >> 4\n[Skill 1] (↓)\nCooldown: 5.5-4s >> 6-4.5s\nMana Cost: 50-75 >> 55-80\n[Skill 2] (↑)\nCooldown: 14.5-12s >> 12-9s\nCooldown: 14.5-12s >> 12-9s\nDamage: 150-275 (+ 30% Total Magic Power) >> 250-375 (+50% Total Magic Power)\nMagic Defense Reduction: 30%-40% >> 30% at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "novaria",
+     "title": "Novaria",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have increased the slow effect of Skill 1 and the late-game damage of Skill 2. [Attributes] (↓) Base HP: 2280 >> 2260",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have increased the slow effect of Skill 1 and the late-game damage of Skill 2.\n[Attributes] (↓)\nBase HP: 2280 >> 2260\nHP Growth: 143 >> 135\nBase Physical Defense: 12 >> 15\nPhysical Defense Growth: 3.6 >> 3.5\n[Skill 1] (~)\nSlow Effect: 20% (base) / 50% (explosion) >> 20%-50% (increases over time)\nExplosion Damage Based on Target's Max HP: 4%-6% >> 4% at all levels\nMana Cost: 60-110 >> 60-100\n[Skill 2] (↑)\nDamage: 230-340 (+ 70% Total Magic Power) (+4%-6% of target's Max HP) >> 230-405 (+ 100% Total Magic Power) (+ 4% of target's Max HP)\nMana Cost: 100-200 >> 50-90",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": "To improve Obsidia's performance with Attack Speed builds, we have optimized her recommended Equipment.",
+     "body": "To improve Obsidia's performance with Attack Speed builds, we have optimized her recommended Equipment.",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "buff",
+     "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments. [Attributes] (↑) Base HP: 2370 >> 2440",
+     "body": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.\n[Attributes] (↑)\nBase HP: 2370 >> 2440\nHP Growth: 154.7 >> 175\nPhysical Defense Growth: 4.1 >> 4\nMovement Speed: 240 >> 250\n[Skill 1] (↑)\nMana Cost: 80-105 >> 70-100\n[Skill 2] (↓)\nMana Cost: 90-115 >> 90-120",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "pharsa",
+     "title": "Pharsa",
+     "type": "nerf",
+     "summary": "To align with the adjustments to Mage attributes, we have increased the cooldown of Skill 2 and reduced her burst potential in the early and mid game. [Attributes] (~) Base HP: 2300 >> 2320",
+     "body": "To align with the adjustments to Mage attributes, we have increased the cooldown of Skill 2 and reduced her burst potential in the early and mid game.\n[Attributes] (~)\nBase HP: 2300 >> 2320\nHP Growth: 143.5 >> 145\nBase Physical Defense: 17 >> 16\n[Skill 2] (↓)\nCooldown: 5s at all levels >> 6.5-5s\nBase Damage: 525-700 >> 475-700\n[Ultimate] (↓)\nBase Damage: 570-870 >> 530-870",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "selena",
+     "title": "Selena",
+     "type": "nerf",
+     "summary": "Adjusted the hero to align with Mage Mana Cost adjustments. [Skill 1] (↓) Mana Cost: 50-75 >> 60-85",
+     "body": "Adjusted the hero to align with Mage Mana Cost adjustments.\n[Skill 1] (↓)\nMana Cost: 50-75 >> 60-85\n[Skill 2] (↓)\nMana Cost: 80-120 >> 80-130",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "vale",
+     "title": "Vale",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Costs, we've increased the early-game cooldown of Skill 2 and reduced the Ultimate's cooldown. [Attributes] (↑) Base HP: 2280 >> 2380",
+     "body": "To align with the adjustments to Mage attributes and Mana Costs, we've increased the early-game cooldown of Skill 2 and reduced the Ultimate's cooldown.\n[Attributes] (↑)\nBase HP: 2280 >> 2380\nHP Growth: 145.5 >> 145\nBase Physical Defense: 15 >> 17\n[Skill 2] (↓)\nCooldown: 10-8s >> 12-8s\nMana Cost: 90-115 >> 75-100\n[Ultimate] (↑)\nCooldown: 44-36s >> 36-30s\nMana Cost: 150-250 >> 140-180",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "valentina",
+     "title": "Valentina",
+     "type": "adjust",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution. [Attributes] (↓) Base HP: 2580 >> 2500",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution.\n[Attributes] (↓)\nBase HP: 2580 >> 2500\nHP Growth: 200 >> 185\nBase Physical Defense: 21 >> 20\nPhysical Defense Growth: 4.3 >> 4.5\n[Skill 1] (↑)\nDamage: 300-600 (+165% Total Magic Power) >> 475-700 (+145% Total Magic Power)\n[Skill 2] (↓)\nBase Damage: 125-225 >> 90-180",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    },
+    {
+     "id": "valir",
+     "title": "Valir",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1 cooldown in the mid and late game. [Attributes] (↑) Base HP: 2395 >> 2440",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1 cooldown in the mid and late game.\n[Attributes] (↑)\nBase HP: 2395 >> 2440\nHP Growth: 155 >> 165\nBase Physical Defense: 20 >> 18\nPhysical Defense Growth: 4.1 >> 4\nMovement Speed: 245 >> 250\n[Skill 1] (↑)\nRecharge Interval: 9s at all levels >> 9-7s\nMana Cost: 50-90 >> 40-65\n[Skill 2] (↑)\nMana Cost: 80-110 >> 75-100",
+     "link": {
+      "type": "hero",
+      "slug": "valir",
+      "name": "Valir"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fc2516a8-675d-4f8b-bc49-dadafba20a29-valir-head-icon-1242-1.png"
+    },
+    {
+     "id": "vexana",
+     "title": "Vexana",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes, we have reduced the Ultimate cooldown. [Attributes] (↑) Base HP: 2360 >> 2380",
+     "body": "To align with the adjustments to Mage attributes, we have reduced the Ultimate cooldown.\n[Attributes] (↑)\nBase HP: 2360 >> 2380\nHP Growth: 150 >> 155\nPhysical Defense Growth: 4.2 >> 4\nMovement Speed: 245 >> 250\n[Ultimate] (↑)\nCooldown: 60-46s >> 50-40s",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "nerf",
+     "summary": "To align with the adjustments to Mage attributes, we have reduced the late-game cooldown of Skill 2. [Attributes] (↓) Base HP: 2495 >> 2380",
+     "body": "To align with the adjustments to Mage attributes, we have reduced the late-game cooldown of Skill 2.\n[Attributes] (↓)\nBase HP: 2495 >> 2380\nHP Growth: 155 >> 155\nBase Physical Defense: 15 >> 17\nPhysical Defense Growth: 4.1 >> 4\n[Skill 2] (↑)\nCooldown: 13s at all levels >> 13-11s",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "nerf",
+     "summary": "To align with the adjustments to Mage attributes, we've increased Skill 1's cooldown and reduced the slow effect. [Attributes] (↓) Base HP: 2530 >> 2320",
+     "body": "To align with the adjustments to Mage attributes, we've increased Skill 1's cooldown and reduced the slow effect.\n[Attributes] (↓)\nBase HP: 2530 >> 2320\nHP Growth: 185 >> 145\nBase Physical Defense: 19 >> 16\nPhysical Defense Growth: 4.3 >> 4\n[Passive] (↑)\nShield: 50 (+ 10* Hero Level) (+ 20% Total Magic Power) >> 120 (+ 10* Hero Level) (+50% Total Magic Power)\n[Skill 1] (↓)\nCooldown: 3-1.5s >> 3.5-2.5s\n[Skill 2] (~)\nCooldown: 14-12s >> 14-10s\nBase Slow Effect: 30% >> 20%\nMax Slow Effect: 60% >> 40%\n[Ultimate] (↓)\nSlow Effect: 60% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "zetian",
+     "title": "Zetian",
+     "type": "adjust",
+     "summary": "Adjusted the hero to align with Mage Attributes adjustments. [Attributes] (~) Base HP: 2550 >> 2380",
+     "body": "Adjusted the hero to align with Mage Attributes adjustments.\n[Attributes] (~)\nBase HP: 2550 >> 2380\nHP Growth: 135 >> 155\nBase Physical Defense: 18 >> 17\nPhysical Defense Growth: 3.9 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "zetian",
+      "name": "Zetian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc56ebc1-90cc-4171-9a80-ab15855e9910-zetian-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhask",
+     "title": "Zhask",
+     "type": "buff",
+     "summary": "To align with the adjustments to Mage attributes, we have reduced the Ultimate cooldown. [Attributes] (↑) Base HP: 2280 >> 2380",
+     "body": "To align with the adjustments to Mage attributes, we have reduced the Ultimate cooldown.\n[Attributes] (↑)\nBase HP: 2280 >> 2380\nBase Physical Defense: 15 >> 17\nPhysical Defense Growth: 3.5 >> 4\nMovement Speed: 240 >> 250\n[Ultimate] (↑)\nCooldown: 60s-50s >> 44s-36s",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced early and mid game damage and wave-clearing speed. [Attributes] (↑) Base HP: 2480 >> 2440",
+     "body": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced early and mid game damage and wave-clearing speed.\n[Attributes] (↑)\nBase HP: 2480 >> 2440\nHP Growth: 145 >> 165\nBase Physical Defense: 20 >> 18\nPhysical Defense Growth: 3.5 >> 4\n[Skill 2] (↓)\nBase Damage When Hold: 45-95 >> 35-70\nBase Damage When Release: 200-300 >> 200-400",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "dominance-ice",
+     "title": "Dominance Ice",
+     "type": "adjust",
+     "summary": "Increased the range of the equipment's Healing Reduction effect, and reduced the Hybrid Defense range to match it. [Unique Passive - Fortress Shield] (↓) Trigger Range: 5 units>> 3.5 units",
+     "body": "Increased the range of the equipment's Healing Reduction effect, and reduced the Hybrid Defense range to match it.\n[Unique Passive - Fortress Shield] (↓)\nTrigger Range: 5 units>> 3.5 units\n[Unique Passive - Lifebane] (↑)\nReduces attacker's HP Regen when taking damage >> Reduces HP Regen of enemies within 3.5 units",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "enchanted-talisman",
+     "title": "Enchanted Talisman",
+     "type": "adjust",
+     "summary": "After equipping 10% Cooldown Reduction from Talents, purchasing Enchanted Talisman often leads to a 5% excess in Cooldown Reduction. Therefore, the Cooldown Reduction has been reduced and replaced with equivalent Magic Power and Max HP. [Attributes] (~) Magic Power: 50 >> 60",
+     "body": "After equipping 10% Cooldown Reduction from Talents, purchasing Enchanted Talisman often leads to a 5% excess in Cooldown Reduction. Therefore, the Cooldown Reduction has been reduced and replaced with equivalent Magic Power and Max HP.\n[Attributes] (~)\nMagic Power: 50 >> 60\nMax HP: 250 >> 300\nCooldown Reduction: 20% >> 15%",
+     "link": {
+      "type": "item",
+      "slug": "enchanted-talisman",
+      "name": "Enchanted Talisman"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/83ccea13-073d-47de-a92a-0c02849e77df-enchanted-talisman-icon-1242-1.png"
+    },
+    {
+     "id": "glowing-wand",
+     "title": "Glowing Wand",
+     "type": "adjust",
+     "summary": "Slightly increased Magic Power and reduced HP. [Attributes] (~) Magic Power: 50 >> 60",
+     "body": "Slightly increased Magic Power and reduced HP.\n[Attributes] (~)\nMagic Power: 50 >> 60\nMax HP: 400 >> 300",
+     "link": {
+      "type": "item",
+      "slug": "glowing-wand",
+      "name": "Glowing Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/88e182bf-de1e-4079-99fe-8ca6f70cd1c4-glowing-wand-icon-1242-1.png"
+    },
+    {
+     "id": "ice-queen-wand",
+     "title": "Ice Queen Wand",
+     "type": "adjust",
+     "summary": "Increased control effects and reduced Magic Power. [Attribute] (↓) Magic Power: 75 >> 60",
+     "body": "Increased control effects and reduced Magic Power.\n[Attribute] (↓)\nMagic Power: 75 >> 60\n[Unique Passive - Ice Bound] (↑)\nInternal Cooldown per Stack: 1s >> 0.4s",
+     "link": {
+      "type": "item",
+      "slug": "ice-queen-wand",
+      "name": "Ice Queen Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/b0d9629a-f2ea-4d8a-bc51-05866bc7569c-ice-queen-wand-icon-1242-1.png"
+    },
+    {
+     "id": "battlefield-adjustments",
+     "title": "Battlefield Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Battlefield Adjustments",
+     "link": {
+      "type": "item",
+      "slug": "battlefield-adjustments",
+      "name": "Battlefield Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "stat-adjustments",
+     "title": "Stat Adjustments",
+     "type": "info",
+     "summary": "[Ranged Minion] Base HP: 1288 >> 1188",
+     "body": "[Ranged Minion]\nBase HP: 1288 >> 1188",
+     "link": {
+      "type": "item",
+      "slug": "stat-adjustments",
+      "name": "Stat Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-special-gameplay-test",
+     "title": "Battlefield Special Gameplay Test",
+     "type": "info",
+     "summary": null,
+     "body": "Battlefield Special Gameplay Test",
+     "link": {
+      "type": "item",
+      "slug": "battlefield-special-gameplay-test",
+      "name": "Battlefield Special Gameplay Test"
+     },
+     "image": null
+    },
+    {
+     "id": "special-gameplay-test",
+     "title": "Special Gameplay Test",
+     "type": "info",
+     "summary": "We are launching a special gameplay test this week. To align with related events on the Advanced Server, matches in Classic and Ranked modes will drop extra Chests and Treasure Hunt Coins, which can be exchanged for event rewards. Please note that we may adjust the drop rates based on player feedback and data. [How to Obtain Treasure Hunt Coins] 1- Team Rewards: [Treasure Hunt Coin amount varies by action]",
+     "body": "We are launching a special gameplay test this week. To align with related events on the Advanced Server, matches in Classic and Ranked modes will drop extra Chests and Treasure Hunt Coins, which can be exchanged for event rewards. Please note that we may adjust the drop rates based on player feedback and data.\n[How to Obtain Treasure Hunt Coins]\n1- Team Rewards: [Treasure Hunt Coin amount varies by action]\nEach time your team kills the Turtle.\nEach time your team kills the Lord (starting from the 2nd kill).\nEach time your team destroys a Turret.\nWhen your team picks up Treasure Hunt Coins dropped on the map.\nFor every 2,500 Gold increase in your team's total Gold.\n2- Individual Rewards: [Treasure Hunt Coin amount varies by action]\nEach time you kill an enemy hero.\nEach time you get an assist.\nEach time you trigger an in-match Highlight Notification.\n3- Winning the match grants 100% of the Treasure Hunt Coins, while losing grants only 40%\n[How to Obtain Chests]\nWhen your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.\n[Match Drop Limits]\nUp to 5 Chests per day, and up to 70 Chests during the event.\nUp to 300 Treasure Hunt Coins per match, 1,000 per day (excluding Treasure Hunt Coins from Chests), and 14,000 during the event (excluding Treasure Hunt Coins from Chests).",
+     "link": {
+      "type": "item",
+      "slug": "special-gameplay-test",
+      "name": "Special Gameplay Test"
+     },
+     "image": null
+    },
+    {
+     "id": "other-adjustments",
+     "title": "Other Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Other Adjustments",
+     "link": {
+      "type": "item",
+      "slug": "other-adjustments",
+      "name": "Other Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "visual-effects-optimization",
+     "title": "Visual Effects Optimization",
+     "type": "info",
+     "summary": "[Battle Spells] We have improved the clarity of the visual effects for the Battle Spells \"Execute\", \"Petrify\", and \"Retribution\".",
+     "body": "[Battle Spells]\nWe have improved the clarity of the visual effects for the Battle Spells \"Execute\", \"Petrify\", and \"Retribution\".",
+     "link": {
+      "type": "item",
+      "slug": "visual-effects-optimization",
+      "name": "Visual Effects Optimization"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "mode-adjustments-overview-0-0",
+     "title": "Mode Adjustments Overview",
+     "type": "info",
+     "summary": "New Mode: Tide Siege Welcome to the perilous Tidal Ruins! The new 3-player co-op PVE mode [Tide Siege] is now available on the Advanced Server! This time, you are no longer rivals, but guardians fighting side by side, defending against monsters together, and protecting the base! [Tide Siege - Guide]",
+     "body": "New Mode: Tide Siege\nWelcome to the perilous Tidal Ruins! The new 3-player co-op PVE mode [Tide Siege] is now available on the Advanced Server! This time, you are no longer rivals, but guardians fighting side by side, defending against monsters together, and protecting the base!\n[Tide Siege - Guide]\nIn [Tide Siege], you will form a team of guardians with two allies to battle enemies from the deep sea. The enemy will launch 18 waves of relentless attacks that intensify as the waves progress. You must eliminate all monsters before they reach and destroy the Base! Between enemy waves, take the initiative to defeat creeps in the Jungle Area to earn Gold for the entire team. This reward multiplies with the number of creep kills. Investing in the Jungle Area early on will yield massive returns in the mid to late game.\nFor every 3 waves successfully defended, each player can choose one of three buffs. These provide bonuses to Attack, Defense, Cooldown Reduction, or grant unique special effects.\nMechanics for respawning, earning Gold, and purchasing equipment have been optimized for the Co-op PVE gameplay, placing greater emphasis on teamwork and sustained combat.\n[Tide Siege - Hero Adjustments]\nOnly select heroes are available in this mode. All available heroes have received ability enhancements to adapt to the PVE combat pace.\nKey Adjustments:",
+     "link": {
+      "type": "other",
+      "slug": "mode-adjustments-overview",
+      "name": "Mode Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "mayhem-mode-returns",
+     "title": "Mayhem Mode Returns",
+     "type": "new",
+     "summary": "[Available Time] To meet Summoners' expectations, Mayhem Mode will return with new heroes in the upcoming Advanced Server update! Available Time: Limited full-day access starting 01/30/2026.",
+     "body": "[Available Time]\nTo meet Summoners' expectations, Mayhem Mode will return with new heroes in the upcoming Advanced Server update!\nAvailable Time: Limited full-day access starting 01/30/2026.\n[Guide]\nIn MAYHEM mode, players can freely choose their favorite heroes from owned heroes, mode-specific free heroes, and heroes unlocked by Trial Cards.\nHeroes will receive tailored super skill enhancements. Heroes start at Lv.4 with faster Gold gain and reduced Arrival cooldown. Let the mayhem begin!\n[New Heroes]\nNew available heroes: Freya, Eudora, Granger, Alpha, Layla, Yu Zhong, Cici, Leomord, Belerick, Badang, X.Borg, Nolan, Zetian, Obsidia, and Sora.",
+     "link": {
+      "type": "other",
+      "slug": "mayhem-mode-returns",
+      "name": "Mayhem Mode Returns"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aldous",
+     "title": "Aldous",
+     "type": "info",
+     "summary": "Removed the stack limit of his Passive. The Ultimate now deals massive damage to nearby enemies and knocks them airborne.",
+     "body": "Removed the stack limit of his Passive.\nThe Ultimate now deals massive damage to nearby enemies and knocks them airborne.",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "info",
+     "summary": "Skill 1 leaves a lava path after the charge, dealing sustained damage to enemies on it. Skill 2 Cyclone Sweep damage can stack indefinitely. Each kill with the Ultimate reduces its cooldown.",
+     "body": "Skill 1 leaves a lava path after the charge, dealing sustained damage to enemies on it.\nSkill 2 Cyclone Sweep damage can stack indefinitely.\nEach kill with the Ultimate reduces its cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "belerick",
+     "title": "Belerick",
+     "type": "info",
+     "summary": "Belerick's Passive is now guaranteed to shoot the nearest enemy after taking a set amount of damage. Casting a skill now grants Spell Vamp.",
+     "body": "Belerick's Passive is now guaranteed to shoot the nearest enemy after taking a set amount of damage. Casting a skill now grants Spell Vamp.",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "cecilion",
+     "title": "Cecilion",
+     "type": "info",
+     "summary": "Removed Mana cost increase for casting Skill 1 in succession. Each Ultimate hit deals AOE Damage to enemies around the target.",
+     "body": "Removed Mana cost increase for casting Skill 1 in succession. Each Ultimate hit deals AOE Damage to enemies around the target.",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanabi",
+     "title": "Hanabi",
+     "type": "info",
+     "summary": "Passive bounce count changed to 8. Skill 2 knocks back targets and marks them. Basic Attacks against marked targets consume the marks and deal AOE Damage to nearby enemies.",
+     "body": "Passive bounce count changed to 8.\nSkill 2 knocks back targets and marks them. Basic Attacks against marked targets consume the marks and deal AOE Damage to nearby enemies.",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "karrie",
+     "title": "Karrie",
+     "type": "info",
+     "summary": "Skill 1's sphere now stops immediately upon hitting an enemy and applies Passive marks to all targets hit. Skill 2 now attacks all nearby enemies after the dash and applies Passive marks.",
+     "body": "Skill 1's sphere now stops immediately upon hitting an enemy and applies Passive marks to all targets hit.\nSkill 2 now attacks all nearby enemies after the dash and applies Passive marks.",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "vexana",
+     "title": "Vexana",
+     "type": "info",
+     "summary": "Greatly improved the combat capability of the [Eternal Guard].",
+     "body": "Greatly improved the combat capability of the [Eternal Guard].",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "uranus",
+     "title": "Uranus",
+     "type": "info",
+     "summary": "Increased Passive's stack limit. Each stack now grants extra Attack Speed. Skill 2's shield explosion now pulls nearby enemies close and taunts them. Mode Update: [Frozen Sea Showdown]",
+     "body": "Increased Passive's stack limit. Each stack now grants extra Attack Speed.\nSkill 2's shield explosion now pulls nearby enemies close and taunts them.\nMode Update: [Frozen Sea Showdown]\n[Update Content]\n1- Moved the Crab skill and Ultimate buttons to the 3rd and 4th slots of the right wheel.\n2- The Ultimate is no longer automatically obtained. Destroying Chests grants passive effects to the whole team and unlocks the Ultimate for yourself.\n3- Skill 2's damage range is increased by 30%.\n4- Players start with 1 stack of [Glacial Hook], and their level will match the number of [Glacial Hook] stacks.\n5- Iron Hook's base launching speed is increased by 15%.\n6- Added a snowfall effect as the match nears its end, appearing alongside the kill count warning.",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "chang-e": {
+   "passive": "Trouble Maker",
+   "skill_1": "Starmoon Shockwave",
+   "skill_2": "Crescent Moon",
+   "ultimate": "Meteor Shower"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "cyclops": {
+   "passive": "Starlit Hourglass",
+   "skill_1": "Stardust Shock",
+   "skill_2": "Planets Attack",
+   "ultimate": "Star Power Lockdown"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "kadita": {
+   "passive": "Thalassophobia",
+   "skill_1": "Ocean Ode",
+   "skill_2": "Breath of the Ocean",
+   "ultimate": "Rough Waves"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "luo-yi": {
+   "passive": "Duality",
+   "skill_1": "Dispersion",
+   "skill_2": "Rotation",
+   "ultimate": "Diversion"
+  },
+  "lylia": {
+   "passive": "Angry Gloom",
+   "skill_1": "Magic Shockwave",
+   "skill_2": "Shadow Energy",
+   "ultimate": "Black Shoes"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  },
+  "valir": {
+   "passive": "Ashing",
+   "skill_1": "Burst Fireball",
+   "skill_2": "Searing Torrent",
+   "ultimate": "Vengeance Flame"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "zetian": {
+   "passive": "Celestial Armament",
+   "skill_1": "Phoenix Strike",
+   "skill_2": "Phoenix Descent",
+   "ultimate": "Fury of the Phoenix"
+  },
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  }
+ }
+}

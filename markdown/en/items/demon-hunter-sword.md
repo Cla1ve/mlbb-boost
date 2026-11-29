@@ -62,6 +62,26 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/karrie.webp)Karrie55.9%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt51.9%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html)January 28, 2026_▼_Nerf
+
+Slightly nerfed the equipment's HP recovery potential.
+
+#### Unique Passive - Devour_▼_
+
+-   HP Regen20 (+ 4\* Hero Level)→10 (+ 4\* Hero Level)
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html)December 25, 2025_▲_Buff
+
+Enhanced hero's sustainability provided by the three-piece Attack Speed equipment set.
+
+#### Attributes_▼_
+
+-   Removed 8% Lifesteal.
+-   \[Unique Passive - Devour\] (Rework)
+-   Basic Attacks grant 2% Lifesteal → Each Basic Attack recovers (20+4\*Hero Level) HP, and counts as an Attack Effect
+
 ## Story
 
 > Its core carved from the bones of an Iceland Golem, the blade seems to carry the fierce history of those giants from before they were slain.

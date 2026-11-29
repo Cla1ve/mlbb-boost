@@ -1,0 +1,259 @@
+{
+ "server": "test",
+ "version": "1.9.52",
+ "slug": "1-9-52-advanced",
+ "title": "Patch Notes 1.9.52",
+ "summary": "Advanced Server update improving Revamped Gloo, retuning Revamped Hanzo, Leomord, Kalea, Rafaela, Granger and Selena, plus Lord and Cursed Helmet changes.",
+ "released": "2025-01-09",
+ "sourceUpdated": "2026-06-25T03:59:09.586Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": "Revamped Gloo's in-game model, with new visual effects on the Advanced Server. Gameplay-wise, we've optimized the control experience of Gloo's combo, as well as the skill foreswing and overall maneuverability. [Skill 2] (↑)",
+     "body": "Revamped Gloo's in-game model, with new visual effects on the Advanced Server.\nGameplay-wise, we've optimized the control experience of Gloo's combo, as well as the skill foreswing and overall maneuverability.\n[Skill 2] (↑)\nChanged the skill shape to a fan area. If no target is hit, Goos will spread forward and deal Sustained Damage.\n[Ultimate] (↑)\nRemoved the splitting effect from Phase 1. Now, upon activating the Ultimate, Gloo will directly attach itself to the target enemy hero with maximum stacks of its passive.",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "adjust",
+     "summary": "Currently, Hanzo's strength with Attack Speed and Crit builds is too high and demands low control skills. We aim to balance his performance across different equipment builds. [Attributes] (↓) Physical Attack Growth: 11.45 >> 8",
+     "body": "Currently, Hanzo's strength with Attack Speed and Crit builds is too high and demands low control skills. We aim to balance his performance across different equipment builds.\n[Attributes] (↓)\nPhysical Attack Growth: 11.45 >> 8\n[Skill 1] (~)\nDamage: 540-840 + 120% of Extra Physical Attack >> 540-720 + 120%-160% of Extra Physical Attack\n[Skill 1 (Hanekage)] (~)\nDamage: 270-420 + 60% of Extra Physical Attack >> 270-360 + 60%-80% of Extra Physical Attack\nExtra Damage at Full Stacks: 1596 of target's Max HP >> (12+ 1% of Extra Physical Attack)% of target's Max HP\nNew Effect: Damage at max stacks ignores 30% of the target's Physical Defense.\n[Skill 2] (↑)\nExtra Physical Bonus: 30% >> 45%",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "Leomord struggles against targets with over 50% HP, so we've increased his Human Form Skill 1 damage against such targets. This will help him whittle down high-HP enemies faster and leverage his Passive to secure kills with Crit Basic Attacks. We've also increased Barbiel's movement speed in Ultimate to help Leomord enter Mounted State [Human Form - Skill 1] (↑)",
+     "body": "Leomord struggles against targets with over 50% HP, so we've increased his Human Form Skill 1 damage against such targets. This will help him whittle down high-HP enemies faster and leverage his Passive to secure kills with Crit Basic Attacks.\nWe've also increased Barbiel's movement speed in Ultimate to help Leomord enter Mounted State\n[Human Form - Skill 1] (↑)\nBase Damage: 500-800 (+ 180% of Total Physical Attack) >> 450-850 (+ 130% of Total Physical Attack) + 8%-10.5% of the target's current HP\nAdded Max Damage Against Lord and Turtle: 1000-2000\n[Ultimate] (↑)\nBarbiel Movement Speed: 6 >> 9",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "kalea",
+     "title": "Kalea",
+     "type": "buff",
+     "summary": "Improved Kalea's survivability in teamfights. [Passive] (↑) Healing Target: Heals the nearby allied hero with the lowest HP (including self) >> Heals self and the nearby allied hero with the lowest HP (excluding self)",
+     "body": "Improved Kalea's survivability in teamfights.\n[Passive] (↑)\nHealing Target: Heals the nearby allied hero with the lowest HP (including self) >> Heals self and the nearby allied hero with the lowest HP (excluding self)",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "nerf",
+     "summary": "Slightly reduced the resurrection frequency. [Passive] (↓) Base Cooldown: 45s >> 80s",
+     "body": "Slightly reduced the resurrection frequency.\n[Passive] (↓)\nBase Cooldown: 45s >> 80s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "granger",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": "Granger is too strong during the laning phase when reaching level 4, so we're nerfing him while increasing his gain on attack equipment. [Ultimate] (↓) Damage: 250-400 + 80% of Total Physical Attack >> 150-250 + 100% of Total Physical Attack",
+     "body": "Granger is too strong during the laning phase when reaching level 4, so we're nerfing him while increasing his gain on attack equipment.\n[Ultimate] (↓)\nDamage: 250-400 + 80% of Total Physical Attack >> 150-250 + 100% of Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "sun",
+     "title": "Sun",
+     "type": "nerf",
+     "summary": "[Attributes] (↓) Physical Attack Growth: 6.65 >> 5.5 HP Growth: 210 >> 180",
+     "body": "[Attributes] (↓)\nPhysical Attack Growth: 6.65 >> 5.5\nHP Growth: 210 >> 180",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "selena",
+     "title": "Selena",
+     "type": "nerf",
+     "summary": "Following the buff to her Skill 2 in Elven Form in the last patch, Selena's Skill 1 and Skill combination became overly powerful. Therefore, we've decided to revert some of the previous buffs. [Skill 2 (Elven Form)] (↓)",
+     "body": "Following the buff to her Skill 2 in Elven Form in the last patch, Selena's Skill 1 and Skill combination\nbecame overly powerful. Therefore, we've decided to revert some of the previous buffs.\n[Skill 2 (Elven Form)] (↓)\nMovement Speed Bonus Upon Hit: 60% >> 50%\nProjectile Speed: 9 >> 8.5\n[Skill 1 (Abyssal Form)] (↓)\nReverted all previous changes.",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "lord",
+     "title": "Lord",
+     "type": "info",
+     "summary": "In the previous Advanced Server adjustments, we shortened the Lord's respawn interval in the mid-to-late game. However, we noticed that the Lord in this game phase is relatively easy to take down. Therefore, we've made some additional adjustments.",
+     "body": "In the previous Advanced Server adjustments, we shortened the Lord's respawn interval in the mid-to-late game. However, we noticed that the Lord in this game phase is relatively easy to take down. Therefore, we've made some additional adjustments.",
+     "link": {
+      "type": "system",
+      "slug": "lord",
+      "name": "Lord"
+     },
+     "image": null
+    },
+    {
+     "id": "lord-summoned",
+     "title": "Lord (Summoned)",
+     "type": "adjust",
+     "summary": "Summoned Lord's HP Growth increased by 15%. Summoned Lord's Physical Defense Growth increased by 20%.",
+     "body": "Summoned Lord's HP Growth increased by 15%.\nSummoned Lord's Physical Defense Growth increased by 20%.",
+     "link": {
+      "type": "system",
+      "slug": "lord-summoned",
+      "name": "Lord (Summoned)"
+     },
+     "image": null
+    },
+    {
+     "id": "other-adjustments",
+     "title": "Other Adjustments",
+     "type": "info",
+     "summary": "1- Lane Pre-selection Update: Players must pre-select at least two preferred lanes before starting matchmaking. 2- Art Quality Improvements: We have enhanced the art quality for Gord, Odette, Angela, Wanwan, Aldous, Claude, Harley, and Natalia. 3- Optimized player avatar display on the map during matches.",
+     "body": "1- Lane Pre-selection Update: Players must pre-select at least two preferred lanes before starting matchmaking.\n2- Art Quality Improvements: We have enhanced the art quality for Gord, Odette, Angela, Wanwan, Aldous, Claude, Harley, and Natalia.\n3- Optimized player avatar display on the map during matches.\n4- Improved item descriptions: Added role information for hero items and Collection Points for skin items.",
+     "link": {
+      "type": "system",
+      "slug": "other-adjustments",
+      "name": "Other Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "cursed-helmet",
+     "title": "Cursed Helmet",
+     "type": "nerf",
+     "summary": "We don't want heroes with high burst damage to benefit too much from this equipment. [Unique Passive - Curse] (↓) Burning Soul reduces target's Hybrid Defense by 10 >> Burning Soul reduces Hybrid Defense by 3 per hit, stacking up to 3 times",
+     "body": "We don't want heroes with high burst damage to benefit too much from this equipment.\n[Unique Passive - Curse] (↓)\nBurning Soul reduces target's Hybrid Defense by 10 >> Burning Soul reduces Hybrid Defense by 3 per hit, stacking up to 3 times",
+     "link": {
+      "type": "item",
+      "slug": "cursed-helmet",
+      "name": "Cursed Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4a0c4dab-752f-4146-b5de-6226ff138f8b-cursed-helmet-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 01/10/2025 05:01:00 to 01/17/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Lylia, Grock, Hanabi, Uranus, Kadita, Pharsa, Minotaur, Kagura 6 Extra StarLight Member Heroes: Argus, Granger, Silvanna, Aulus, Angela, Rafaela",
+     "body": "Server Time 01/10/2025 05:01:00 to 01/17/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Lylia, Grock, Hanabi, Uranus, Kadita, Pharsa, Minotaur, Kagura\n6 Extra StarLight Member Heroes: Argus, Granger, Silvanna, Aulus, Angela, Rafaela",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  }
+ }
+}

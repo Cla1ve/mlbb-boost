@@ -27,7 +27,7 @@ Ban rate
 
 3.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,36 @@ Zetian calls upon her divine mandate and the hearts of her people, granting all 
 
 Zetian can cast other skills while channeling this skill.
 
+## Zetian patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#zetian)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2550→2380
+-   HP Growth135→155
+-   Base Physical Defense18→17
+-   Physical Defense Growth3.9→4
+
+#### ![](/images/mlbb/skills/zetian-1.webp)Skill 1_▼_
+
+-   Mana Cost50-75→60-85
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#zetian)December 25, 2025_▲_Buff
+
+Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage output.
+
+#### ![](/images/mlbb/skills/zetian-1.webp)Skill 1_▲_
+
+-   Damage for First Two Waves200-275 (+ 30% Total Magic Power)→150-275 (+ 50% Total Magic Power)
+-   Damage for the Third Wave385-660 (+ 120% Total Magic Power)→360-660 (+ 120% Total Magic Power)
+-   Mana Cost70-120→50-75
+-   Cooldown6s→5s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Zetian counters
 
 ### Who counters Zetian
@@ -378,3 +408,7 @@ Tier A, #21 of 133 heroes and #7 among mages. The tier counts how often the hero
 What is the best build for Zetian?
 
 The most popular ranked build: Glowing Wand, Lightning Truncheon and Divine Glaive as core items, the Mage emblem with Inspire, Bargain Hunter and Impure Rage, and Flicker. It wins 56.95% of matches.
+
+When was Zetian last changed?
+
+In patch 2.1.61 (March 11, 2026) Zetian was adjusted.

@@ -1,0 +1,229 @@
+{
+ "server": "test",
+ "version": "1.9.80",
+ "slug": "1-9-80-advanced",
+ "title": "Patch Notes 1.9.80",
+ "summary": "Advanced Server update shifting tempo toward EXP Lane fighters, slowing junglers, and retuning Retribution, Endless Battle and Starlium Scythe.",
+ "released": "2025-04-25",
+ "sourceUpdated": "2026-06-25T03:59:00.260Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "from-the-designers",
+     "title": "From the Designers",
+     "type": "info",
+     "summary": "In high-tier Ranked games and professional matches, Junglers have the biggest impact on early-to-mid game tempo, while Exp Lane heroes rarely have standout performances. Sometimes, Exp Lane heroes even have to purchase defensive equipment to take on the role of damage soaking and give up their resources to other teammates. We want to give Exp Lane Fighters more opportunities to take control of the battle in the mid-game while slightly reducing Junglers' tempo-setting capab...",
+     "body": "In high-tier Ranked games and professional matches, Junglers have the biggest impact on early-to-mid game tempo, while Exp Lane heroes rarely have standout performances.\nSometimes, Exp Lane heroes even have to purchase defensive equipment to take on the role of damage soaking and give up their resources to other teammates.\nWe want to give Exp Lane Fighters more opportunities to take control of the battle in the mid-game while slightly reducing Junglers' tempo-setting capabilities in the early game.\nIn the long run, we hope to create an environment where Junglers, Exp Laners, and Roamers can all choose Tank heroes based on the specific needs of each match. We will make some adjustments to the battlefield accordingly.",
+     "link": {
+      "type": "hero",
+      "slug": "from-the-designers",
+      "name": "From the Designers"
+     },
+     "image": null
+    },
+    {
+     "id": "exp-lane-siege-minion",
+     "title": "Exp Lane Siege Minion",
+     "type": "buff",
+     "summary": "Exp Reward: Significantly increased in mid-game. [Exp Lane Scavenger Crabs] (↑) Respawn Timer: 1min >> 45s",
+     "body": "Exp Reward: Significantly increased in mid-game.\n[Exp Lane Scavenger Crabs] (↑)\nRespawn Timer: 1min >> 45s\n[Gold Lane Scavenger Crabs] (~)\nRespawn Timer: 1min >> 45s\nGold Rewards: Reduced by 22%\n[Molten Fiend] (↑)\nFirst Spawn Time: 20s > 25s\nBase HP increased by 15%\n[Thunder Fenrir] (↑)\nFirst Spawn Time: 20s >> 25s\nBase HP increased by 15%\n[Fire Beetle] (↑)\nBase HP increased by 15%\n[Horned Lizard] (↑)\nBase HP increased by 15%\n[Lava Golem] (↑)\nBase HP increased by 15%\n[Killing Exp Reward) (↑)\nSignificantly increased the Exp gained from hero kills in the early game.\nHero Adjustments\nThe following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.\n[Aamon] (~)\nOn the Official Server, Aamon's sustained enhanced Basic Attacks provide excessive benefits, while on the Advanced Server, the advantages he gains from entering Camouflage state are too strong.\nBoth issues have somewhat limited Aamon's gameplay options.\nWe want to balance these two types of gameplay. When there's no immediate threat, Aamon can continuously use enhanced Basic Attacks to secure kills. In dangerous situations, he can quickly enter the Camouflage state to escape from enemies and gather shards.\nTherefore, we've reverted the damage adjustments to his sustained enhanced Basic Attacks from Passive, while maintaining the quick shard-gathering effect in Camouflage state. We've also reverted adjustments to the cooldown reduction effect of his enhanced Basic Attacks, focusing more on single enhanced Basic Attacks.\n[Passive] (↑)\nEnhanced Basic Attack Damage: 75 + 100% of Total Physical Attack + 75% of Total Magic Power >> 70 + 100% of Total Physical Attack + 115% of Total Magic Power\nFirst Damage after exiting the Camouflage state: 75 + 100% of Total Physical Attack + 150% of Total Magic Power >> 84 + 120% of Total Physical Attack + 138% of Total Magic Power\nNew Effect: The first damage dealt after exiting Camouflage state reduces all skill cooldowns by 1s.\n[Skill 1] (↓)\nCooldown: 5.5s > 7s\nMagic Bonus of shards at 5 charges: 20% >> 15%\n[Skill 2] (↓)\nCooldown: 11.5-9s >> 13-11s\n[Ultimate] (↓)\nCooldown: 45-39s >> 55-45s\n[Barats] (~)\nDue to Resilience enhancement, Barats became difficult to control when stacking too much Resilience. Therefore, we've reduced his Resilience value while compensating with other attributes.\n[Passive] (~)\nHybrid Defense Increase: 3-9 >> 4-10 Removed the 5% Resilience increase per stack.\nNew Effect: Gain 20% Resilience at max stacks.\n[Guinevere] (↑)\nResilience enhancement has affected Guinevere's combo effectiveness. Therefore. we've increased the Airborne Duration of her Skill 2.\n[Skill 2] (↑)\nAirborne Duration: 0.8s > 1s\n[Lylia] (↓)\nRemoved Ultimate adjustments, kept Skill 2 changes, and reduced Mana Cost.\n[Skill 2] (↑)\nMana Cost: 40-100 >> 32-80\n[Ultimate] (↓)\nRemoved the effect that clears debuffs on herself.\n[Joy] (↓)\nReduced damage output in mid-to-late game when Ultimate is unavailable.\n[Skill 2] (↓)\nMagic Bonus: 55% >> 40%\n[Lancelot] (↑)\nIncreased controls and maneuvering cap as well as error tolerance.\n[Skill 1] (↑)\nMark Duration: 5s >> 3s\nCooldown: 14-12s >> 10-8s\n[Gusion] (↑)\nReduced skill downtime.\n[Skill 2] (↑)\nCooldown: 11-9s > 9-6s\n[Ultimate] (↑)\nCooldown: 28-20s >> 20-12s\n[Karina] (↑)\nIncreased early-game damage output and reduced skill downtime in the mid-to-late game.\n[Passive] (↑)\nBase Damage: 100 >> 150\n[Skill 1] (↑)\nCooldown: 7s at all levels >> 7-5.5s\n[Nolan] (↑)\nSlightly increased sustained combat capability.\n[Passive] (↑)\nEnergy Regen: 15 > 20",
+     "link": {
+      "type": "hero",
+      "slug": "exp-lane-siege-minion",
+      "name": "Exp Lane Siege Minion"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battle-spell-adjustments",
+     "title": "Battle Spell Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Spell Adjustments",
+     "link": {
+      "type": "system",
+      "slug": "battle-spell-adjustments",
+      "name": "Battle Spell Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "nerf",
+     "summary": "Removed Effect: 8% Hybrid Lifesteal, Build Path adjusted accordingly.",
+     "body": "Removed Effect: 8% Hybrid Lifesteal, Build Path adjusted accordingly.",
+     "link": {
+      "type": "system",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-divine-justice",
+     "title": "Unique Passive - Divine Justice",
+     "type": "buff",
+     "summary": "New Effect: When triggered, restore (50 + 40% of Total Physical Attack) HP. Removed Effect: When triggered, gain 10% Movement Speed.",
+     "body": "New Effect: When triggered, restore (50 + 40% of Total Physical Attack) HP.\nRemoved Effect: When triggered, gain 10% Movement Speed.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-divine-justice",
+      "name": "Unique Passive - Divine Justice"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-crisis",
+     "title": "Unique Passive - Crisis",
+     "type": "adjust",
+     "summary": "Damage: 160 + 60% of Total Magic Power >> 100 + 100% of Total Magic Power Cooldown: 1.5s >> 5s New Effect: When triggered, reduce target's Movement Speed by 40%.",
+     "body": "Damage: 160 + 60% of Total Magic Power >> 100 + 100% of Total Magic Power\nCooldown: 1.5s >> 5s\nNew Effect: When triggered, reduce target's Movement Speed by 40%.\nRemoved Effect: When triggered, gain 10% Movement Speed.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-crisis",
+      "name": "Unique Passive - Crisis"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "retribution",
+     "title": "Retribution",
+     "type": "adjust",
+     "summary": "We aim to balance the effectiveness of different Retribution effects.",
+     "body": "We aim to balance the effectiveness of different Retribution effects.",
+     "link": {
+      "type": "spell",
+      "slug": "retribution",
+      "name": "Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/49c6222e-b634-41ed-8723-909e1da42baf-retribution-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "ice-retribution",
+     "title": "Ice Retribution",
+     "type": "nerf",
+     "summary": "Duration: 4s >> 3s",
+     "body": "Duration: 4s >> 3s",
+     "link": {
+      "type": "item",
+      "slug": "ice-retribution",
+      "name": "Ice Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/474b9089-1ddb-487d-9b16-9716e8aefff3-ice-retribution-icon.png"
+    },
+    {
+     "id": "flame-retribution",
+     "title": "Flame Retribution",
+     "type": "adjust",
+     "summary": "Duration: 4s > 3s Physical & Magic Power increase: 58-100 >> 71-120",
+     "body": "Duration: 4s > 3s\nPhysical & Magic Power increase: 58-100 >> 71-120",
+     "link": {
+      "type": "item",
+      "slug": "flame-retribution",
+      "name": "Flame Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ac84c849-76ce-414e-bce9-42cf0a829d13-flame-retribution-icon.png"
+    },
+    {
+     "id": "bloody-retribution",
+     "title": "Bloody Retribution",
+     "type": "buff",
+     "summary": "Duration: 4s > 3s HP Stolen: 250 + 20% of the caster's Extra HP >> 300 + 30% of the caster's Extra HP",
+     "body": "Duration: 4s > 3s\nHP Stolen: 250 + 20% of the caster's Extra HP >> 300 + 30% of the caster's Extra HP",
+     "link": {
+      "type": "item",
+      "slug": "bloody-retribution",
+      "name": "Bloody Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/b031dd26-2112-4f12-93cb-5560e91b6159-bloody-retribution-icon.png"
+    },
+    {
+     "id": "endless-battle",
+     "title": "Endless Battle",
+     "type": "buff",
+     "summary": "Heroes suited for this equipment generally have weaker sustain abilities (most of them are not ideal candidates for purchasing [Haas' Claws] or [War Axe]). We want to provide a more straightforward way to enhance their sustainability.",
+     "body": "Heroes suited for this equipment generally have weaker sustain abilities (most of them are not ideal candidates for purchasing [Haas' Claws] or [War Axe]). We want to provide a more straightforward way to enhance their sustainability.",
+     "link": {
+      "type": "item",
+      "slug": "endless-battle",
+      "name": "Endless Battle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bc7815f5-3948-4c65-ae43-081fb0c1d363-endless-battle-icon-1242-1.png"
+    },
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "adjust",
+     "summary": "Since most Assassins relying on Magic Damage are better suited for burst-oriented equipment, we've reverted some of the damage nerfs to this equipment, preserved its burst potential, but reduced its trigger frequency. \"The scientists of Eruditio have discovered that [Calamity Reaper]'s data model has become dominant for this equipment.\"",
+     "body": "Since most Assassins relying on Magic Damage are better suited for burst-oriented equipment, we've reverted some of the damage nerfs to this equipment, preserved its burst potential, but reduced its trigger frequency.\n\"The scientists of Eruditio have discovered that [Calamity Reaper]'s data model has become dominant for this equipment.\"",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "rock-potion",
+     "title": "Rock Potion",
+     "type": "nerf",
+     "summary": "Damage Reduction: 10% >> 5%",
+     "body": "Damage Reduction: 10% >> 5%",
+     "link": {
+      "type": "item",
+      "slug": "rock-potion",
+      "name": "Rock Potion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/641645b9-7c52-4a8b-9f4c-6df78bedea73-rock-potion-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/25/2025 05:01:00 to 05/02/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Kimmy, Gatotkaca, Natan, Zhuxin, Minsitthar, Lolita, Khufra, Faramis 6 Extra StarLight Member Heroes: Minotaur, Alucard, Ruby, Suyou, Paquito, Carmilla",
+     "body": "Server Time 04/25/2025 05:01:00 to 05/02/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Kimmy, Gatotkaca, Natan, Zhuxin, Minsitthar, Lolita, Khufra, Faramis\n6 Extra StarLight Member Heroes: Minotaur, Alucard, Ruby, Suyou, Paquito, Carmilla",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

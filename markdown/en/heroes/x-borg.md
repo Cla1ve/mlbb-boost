@@ -27,7 +27,7 @@ Ban rate
 
 0.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,34 @@ After 3s, his mecha suit detonates, dealing 300 (+ 15% target's ) True Damage. I
 
 **Use Again:** Immediately stop spraying fire and detonate early.
 
+## X.Borg patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#x-borg)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/x-borg-1.webp)Skill 1_▲_
+
+-   Base damage50/65/85/110/140/175→60/75/95/120/150/185
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#x-borg)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/x-borg-1.webp)Skill 1_▲_
+
+-   Base Damage25/40/55/70/85/100→50/65/85/110/140/175
+-   Physical Bonus60% Physical Attack→40% Physical Attack
+
+#### ![](/images/mlbb/skills/x-borg-3.webp)Ultimate_◆_
+
+-   Damage per Fire Slash90/100/110 (+ 60% Extra Physical Attack) (+ 45% Magic Power)→24/33/48 (+ 40% Total Physical Attack) (+ 40% Magic Power)
+-   Explosion Base True Damage300/500/700→300/500/800
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#x-borg)June 17, 2026_▲_Buff
+
+New: Damage Dealt +4%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## X.Borg counters
 
 ### Who counters X.Borg
@@ -381,3 +409,7 @@ Tier C, #92 of 133 heroes and #28 among fighters. The tier counts how often the 
 What is the best build for X.Borg?
 
 The most popular ranked build: War Axe, Dominance Ice and Brute Force Breastplate as core items, the Tank emblem with Agility, Festival of Blood and Impure Rage, and Flicker. It wins 55.02% of matches.
+
+When was X.Borg last changed?
+
+In patch 2.1.88 (June 17, 2026) X.Borg was buffed. The test server (2.2.36) already has another buff coming.

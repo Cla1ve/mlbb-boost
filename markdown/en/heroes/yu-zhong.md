@@ -27,7 +27,7 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -340,6 +340,30 @@ After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For u
 
 Upon exiting the Black Dragon Form, Yu Zhong enters Dragonoid Form, gaining increased range on all of his skills for 10s.
 
+## Yu Zhong patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#yu-zhong)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/yu-zhong-1.webp)Skill 1_◆_
+
+-   Inner Circle Base Damage220/280/340/400→200/260/340/440
+
+#### ![](/images/mlbb/skills/yu-zhong-4.webp)Ultimate_▲_
+
+-   Base Max HP Increase1,000/1,500/2,000→1,000/1,500/2,250
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#yu-zhong)January 28, 2026_▼_Nerf
+
+Slightly reduced his dominance in the early to mid game.
+
+#### ![](/images/mlbb/skills/yu-zhong-0.webp)Passive_▼_
+
+-   Base Damage per Sha Residue Stack30→20
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Yu Zhong counters
 
 ### Who counters Yu Zhong
@@ -387,3 +411,7 @@ Tier B, #39 of 133 heroes and #12 among fighters. The tier counts how often the 
 What is the best build for Yu Zhong?
 
 The most popular ranked build: War Axe, Hunter Strike and Queen's Wings as core items, the Fighter emblem with Rupture, Festival of Blood and War Cry, and Petrify. It wins 55.13% of matches.
+
+When was Yu Zhong last changed?
+
+In patch 2.1.47 (January 28, 2026) Yu Zhong was nerfed. The test server (2.2.34) already has another buff coming.

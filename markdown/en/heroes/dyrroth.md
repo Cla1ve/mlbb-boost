@@ -27,7 +27,7 @@ Ban rate
 
 1.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -339,6 +339,59 @@ This skill can only be interrupted by Suppression.
 
 Damage dealt to non-hero enemies is capped at 1500.
 
+## Dyrroth patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#dyrroth)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/dyrroth-0.webp)Passive_▲_
+
+-   HP restored when hitting heroes5.8%–10% of Dyrroth’s Max HP→5%–12% of Dyrroth’s Max HP
+-   The heal scales with hero level.
+
+#### ![](/images/mlbb/skills/dyrroth-1.webp)Skill 1_▼_
+
+-   Base damage and scaling220/270/325/385/450/520 (+60% Total Physical Attack)→200/270/315/365/420/480 (+70% Total Physical Attack)
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#dyrroth)November 19, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/dyrroth-0.webp)Passive_◆_
+
+-   Enhanced Basic Attack Circle Strike Damage152%-180% Total Physical Attack→100 (+ 25 \* Hero Level) (+ 75% Total Physical Attack)
+-   HP Recovery on Hitting Heroes7.2%-10% of Dyrroth's Max HP→5.8%-10% of Dyrroth's Max HP (scales with hero level)
+
+#### ![](/images/mlbb/skills/dyrroth-1.webp)Skill 1_▼_
+
+-   Base Damage240/296/352/408/464/520→220/270/325/385/450/520
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#dyrroth)June 17, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/dyrroth-2.webp)Skill 2_▲_
+
+-   Abyss Enhanced reduces the target's Physical Defense by60%→75%
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#dyrroth)April 22, 2026_▲_Buff
+
+Experience optimization: To save Dyrroth the trouble of intentionally accumulating Rage in mid-and-late-game. To improve Dyrroth's power curve during the laning phase, we've adjusted his main skill to Skill 1.
+
+#### ![](/images/mlbb/skills/dyrroth-0.webp)Passive_▲_
+
+-   New Effect: Recovers 2%-5% Rage per second (scales with level).
+-   Circle Strike Damage160% Total Physical Attack→150%-180% Total Physical Attack (scales with level)
+-   Regen Effect20 + 8% of Max HP→7%-10% of Max HP (scales with level)
+
+#### ![](/images/mlbb/skills/dyrroth-1.webp)Skill 1_▲_
+
+-   Cooldown5s→6-4s
+-   Base Damage200-450→240-520
+
+#### ![](/images/mlbb/skills/dyrroth-2.webp)Skill 2_◆_
+
+-   Cooldown8-4s→6s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Dyrroth counters
 
 ### Who counters Dyrroth
@@ -390,3 +443,7 @@ Tier B, #51 of 133 heroes and #15 among fighters. The tier counts how often the 
 What is the best build for Dyrroth?
 
 The most popular ranked build: War Axe, Hunter Strike and Brute Force Breastplate as core items, the Assassin emblem with Rupture, Master Assassin and Lethal Ignition, and Petrify. It wins 55.90% of matches.
+
+When was Dyrroth last changed?
+
+In patch 2.1.88 (June 17, 2026) Dyrroth was buffed. The test server (2.2.36) already has another adjusted coming.

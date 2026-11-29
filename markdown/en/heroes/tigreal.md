@@ -27,7 +27,7 @@ Ban rate
 
 5.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -328,6 +328,39 @@ Tigreal unleashes the power of his hammer, pulling nearby enemies to him, dealin
 
 The first half of the channeling can be interrupted by control effects, while the second half can only be interrupted by Suppression.
 
+## Tigreal patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#tigreal)September 16, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/tigreal-2.webp)Skilll 2_▲_
+
+-   Cooldown16-13s→13-10s
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#tigreal)June 17, 2026_◆_Adjusted
+
+Slightly increased the hero's early-to-mid game survivability but reduced mid-to-late game survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2581→2700
+-   HP Growth307→290
+-   Base Physical Defense20→25
+-   Physical Defense Growth8→7
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#tigreal)December 25, 2025_▲_Buff
+
+Slightly increased the hero's ability to secure kills and Ultimate damage.
+
+#### ![](/images/mlbb/skills/tigreal-2.webp)Skill 2_▲_
+
+-   Charge Speed6→8
+
+#### ![](/images/mlbb/skills/tigreal-3.webp)Ultimate_▲_
+
+-   Base Damage270-430→600-1000
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Tigreal counters
 
 ### Who counters Tigreal
@@ -379,3 +412,7 @@ Tier B, #67 of 133 heroes and #12 among tanks. The tier counts how often the her
 What is the best build for Tigreal?
 
 The most popular ranked build: Fleeting Time, Dominance Ice and Athena's Shield as core items, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast, and Flicker. It wins 48.38% of matches.
+
+When was Tigreal last changed?
+
+In patch 2.2.16 (September 16, 2026) Tigreal was buffed.

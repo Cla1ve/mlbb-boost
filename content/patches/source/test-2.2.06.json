@@ -1,0 +1,614 @@
+{
+ "server": "test",
+ "version": "2.2.06",
+ "slug": "2-2-06-advanced",
+ "title": "Patch Notes 2.2.06 — Advance Server",
+ "summary": "",
+ "released": "2026-07-31",
+ "sourceUpdated": "2026-09-29T04:45:30.465Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on July 31, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: Karrie (↑), Lukas (↑), and Sun (~).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Gord (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Ultimate] (↓)\nBase Damage: 100-180 >> 90-160",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Hayabusa (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "We've noticed that Hayabusa's pick rate is relatively low. To improve his performance in the jungle, we've increased his Skill 1 damage. However, to maintain balance, we've reduced the damage dealt by his Ultimate when it consumes Shadow Marks to offset this increase.\n[Skill 1] (↑)\nDamage: 220-280 (+ 75% Extra Physical Attack) >> 220-320 (+75%-90% Extra Physical Attack)\n[Ultimate] (↓)\nExtra Damage With Shadow Mark: 90-150 (+40%-60% Extra Physical Attack) >> 90-120 (+ 40%-50% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Hylos (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hylos's previous passive effects were underwhelming, so we've adjusted them to make his growth attributes more consistent.\n[Passive] (~)\nRemoved Effect: Hylos gains 1.5 extra Max HP for every 1 extra Max Mana gained from equipment or emblems.\nNew Effect: Hylos gains 1 extra Max Mana for every 2.5 Extra HP gained.",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Kalea (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "We've noticed that Kalea underperforms in the hands of average players but performs strongly for experienced players, while her damage output is lower than that of other Fighter Roamers. To improve her effectiveness for average players, we've increased her damage.\n[Skill 1] (↑)\nBase Damage: 200-350 >> 200-450\nCooldown: 4s >> 3.5s\n[Ultimate] (~)\nDamage Bonus: 80% Physical Attack >> 6% Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-6",
+     "title": "Karrie (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimized the clarity and trigger mechanics of some of Karrie's skills.\n[Skill 1] (~)\nOptimized the sphere's visual effects and collision detection frequency, making it easier for both allies and enemies to tell whether Skill 1 will hit them.\n[Skill 2] (↑)\nNow detects nearby enemy heroes throughout the dash. If no enemy heroes are detected, it detects creeps and minions at the end of the dash.",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-7",
+     "title": "Lukas (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Lukas was slightly weak in the Exp Lane but too strong as a jungler. To make him stronger in the Exp Lane while preserving his jungler playstyle, we've made some adjustments to him.\n[Attributes] (↑)\nBase HP: 2550 >> 2620\nHP Growth: 202 >> 210\nBase Physical Defense: 21 >> 23\n[Passive] (↑)\nResolve Gained from Attacking Enemies: 2 >> 3.5\n[Skill 1] (~)\nAdded a fan-shaped hitbox in front of Skill 1 when used in human form with 0 stacks.\nPulverize Base Damage: 220-520 >> 280-580\nSpin Damage's Physical Attack Bonus: 45% >> 40%\n[Skill 2] (~)\nLightning damage after Flash Strike now only triggers once.\nSacred Lightning Damage: 50-100 (+ 25% Physical Attack) >> 110-310 (+50% Physical Attack)\n[Ultimate] (↓)\nUltimate's Resolve Regen: 1-2 >> 0.5-2\nUltimate's Attribute Increase: 15%-20% >> 15%",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-8",
+     "title": "Obsidia (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "To improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking. We've also changed the Ultimate's on-hit bonus from Attack Speed to a shield to enhance her survivability.\n[Attribute] (↑)\nAttack Speed Growth: 1% >> 2%\n[Passive] (↑)\nNew Effect: Obsidia also gains 2 Bone Energy when her Basic Attacks hit a Turret.\n[Ultimate] (~)\nRemoved Effect: Gains 30% Attack Speed after hitting an enemy.\nNew Effect: Gains a shield after hitting an enemy.\nShield: 250-550 (+ 35 per Bone Shard)",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-9",
+     "title": "Odette (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Based on player feedback, we've decided to revert all previous damage reductions to Odette. For balance, some of her mechanic adjustments have been retained.\n[Ultimate] (↑)\nRemoved the second cast. Can now move freely while the Ultimate is active, but Movement Speed is reduced by 40%.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-10",
+     "title": "Sun (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "We've noticed that the large differences in the value of different equipment builds have led to the rise of an unintended Roam build for Sun. To address this, we've adjusted Sun to reduce the effectiveness of his Roam build without affecting his performance in other lanes.\n[Passive] (↓)\nHP Regen: 25% of Doppelganger's Physical Attack >> 12% of Doppelganger's Physical Attack\n[Skill 1 & 2] (~)\nThe Doppelganger inherits all of Sun's attributes, but the damage it deals is reduced, and it takes extra damage.\nDamage Dealt by Doppelganger: 40%\nDamage Taken by Doppelganger: 200%\nThe skill will not enter cooldown while the Doppelganger is present. For balance, we've reduced the skill's base cooldown.\nCooldown: 10-8s >> 6.5-5s\n[Ultimate] (~)\nThe Doppelganger inherits all of Sun's attributes, but the damage it deals is reduced, and it takes extra damage.\nDamage Dealt by Doppelganger: 50%-60%\nDamage Taken by Doppelganger: 125%\nThe skill will not enter cooldown while the Doppelganger is present. For balance, we've reduced the skill's base cooldown.\nCooldown: 36-28s >> 32-22s",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-003",
+   "title": "II. Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-003-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "* Control Settings Update",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-003-2",
+     "title": "Controls",
+     "type": "info",
+     "summary": null,
+     "body": "Added a \"Drag Back to Slip Protection Area\" skill cancellation option in Controls, which is now available on the Advanced Server.\n* Bug Fix",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-003-3",
+     "title": "Fixes",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed an issue where using Purify would grant immunity to Clint's skill 1 damage in certain situations.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "III. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "System Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-2",
+     "title": "Career Achievements",
+     "type": "info",
+     "summary": null,
+     "body": "Added the [Claim All] feature, allowing you to claim multiple achievement rewards at once.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-3",
+     "title": "TheMLabel Skin Label",
+     "type": "info",
+     "summary": null,
+     "body": "TheMLabel Skin Label",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-4",
+     "title": "The brand-new TheMLabel skin label is officially launched.",
+     "type": "new",
+     "summary": null,
+     "body": "The brand-new TheMLabel skin label is officially launched.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-5",
+     "title": "THE ASPIRANTS series is officially added to TheMLabel.",
+     "type": "info",
+     "summary": null,
+     "body": "THE ASPIRANTS series is officially added to TheMLabel.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-6",
+     "title": "Complete the full collection achievement to unlock multiple special privileges and showcase your collector status.",
+     "type": "info",
+     "summary": null,
+     "body": "Complete the full collection achievement to unlock multiple special privileges and showcase your collector status.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-7",
+     "title": "You can also switch to the series' customization item overview to plan your collection.",
+     "type": "info",
+     "summary": null,
+     "body": "You can also switch to the series' customization item overview to plan your collection.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-8",
+     "title": "Added the label story feature, allowing you to learn the lore behind the skin series.",
+     "type": "info",
+     "summary": null,
+     "body": "Added the label story feature, allowing you to learn the lore behind the skin series.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-9",
+     "title": "Season Achievements",
+     "type": "info",
+     "summary": null,
+     "body": "Added special season carryover effects and effective time to the Style Plate reward preview.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-10",
+     "title": "Mode Unlock Display Improvements",
+     "type": "info",
+     "summary": null,
+     "body": "Mode Unlock Display Improvements",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-11",
+     "title": "Mode entrances will no longer be displayed on the mode selection screen when the mode is locked.",
+     "type": "info",
+     "summary": null,
+     "body": "Mode entrances will no longer be displayed on the mode selection screen when the mode is locked.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-12",
+     "title": "The unlock conditions for some modes have also been adjusted.",
+     "type": "info",
+     "summary": null,
+     "body": "The unlock conditions for some modes have also been adjusted.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-13",
+     "title": "VS A.I. & Custom",
+     "type": "info",
+     "summary": null,
+     "body": "The unlock condition has been adjusted to reaching Elite rank.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-14",
+     "title": "Multiplayer Training Camp",
+     "type": "info",
+     "summary": null,
+     "body": "Added the Multiplayer Training Camp feature. Access it via [Mode] - [VS A.I. & Custom] - [Multiplayer Training Camp].",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test, we've added some cards to Card Brawl and adjusted the overall match pacing. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-2",
+     "title": "New Cards",
+     "type": "new",
+     "summary": null,
+     "body": "The following cards have been added this week. Try them out in the mode!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-3",
+     "title": "Rapid Healing",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Cooldown Reduction and Max Cooldown Reduction based on the healing effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-4",
+     "title": "Spread the Love",
+     "type": "info",
+     "summary": null,
+     "body": "When healing an ally, has a chance to heal another nearby ally.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-5",
+     "title": "Blood Tracking",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Movement Speed and Adaptive Attack for each nearby hero with HP below 50% (stacks per hero).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-6",
+     "title": "Eternal Evil",
+     "type": "info",
+     "summary": null,
+     "body": "Upon taking fatal damage, gains Death Immunity for 3s. After Death Immunity ends, recovers HP based on damage dealt. Cooldown: 60s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-7",
+     "title": "Blood Banquet",
+     "type": "info",
+     "summary": null,
+     "body": "Deals damage to nearby enemies and recovers HP every second.\n6 [Smart Missiles]\nWhen dealing or taking damage, has a chance to fire a missile at a random nearby target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-8",
+     "title": "Frigid Breath",
+     "type": "info",
+     "summary": null,
+     "body": "After casting a skill, generates Frigid Breath nearby to slow enemies. Targets continuously slowed for 2s will be frozen for 0.5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-9",
+     "title": "Friendly Interaction",
+     "type": "info",
+     "summary": null,
+     "body": "When casting the Ultimate, taunts nearby enemies and gains Damage Reduction.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-10",
+     "title": "Shark Bite",
+     "type": "info",
+     "summary": null,
+     "body": "After casting a skill, the next Basic Attack hits all nearby enemies and triggers Basic Attack effects.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-11",
+     "title": "Combat Medic",
+     "type": "info",
+     "summary": null,
+     "body": "When a skill hits an enemy, fires extra Magic Missiles that deal damage based on Healing Effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-12",
+     "title": "Hidden Blade",
+     "type": "info",
+     "summary": null,
+     "body": "Gains a damage bonus while in a bush. The bonus lasts for a short time after leaving the bush.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-13",
+     "title": "Unrivaled",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Penetration for a short time when a skill hits an enemy.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-14",
+     "title": "Parting Gift",
+     "type": "info",
+     "summary": null,
+     "body": "Upon death, summons the Eternal Guard at your location to avenge you.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-15",
+     "title": "Match-related Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Match-related Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-16",
+     "title": "Turrets",
+     "type": "info",
+     "summary": null,
+     "body": "Increased their durability. Increased the Inner Turret's protection duration.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-007",
+   "title": "B. Survival Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-007-1",
+     "title": "Revamped Survival Mode",
+     "type": "rework",
+     "summary": null,
+     "body": "Two weeks ago, we launched the revamped Survival Mode and received a lot of feedback. Players expressed nostalgia for and appreciation of certain mechanics from the original Survival Mode. Based on your feedback, we have decided to make the following changes:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-2",
+     "title": "Brought back the zone mechanic from the original Survival Mode as the Annihilation Tide. As the match progresses, the Annihilation Tide will gradually shrink to",
+     "type": "info",
+     "summary": null,
+     "body": "Brought back the zone mechanic from the original Survival Mode as the Annihilation Tide. As the match progresses, the Annihilation Tide will gradually shrink toward a high-level area. Players inside the Annihilation Tide will take continuous damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-3",
+     "title": "When only one team remains on the battlefield, an evacuation zone appears beneath a randomly selected surviving hero, allowing all team members to evacuate befo",
+     "type": "info",
+     "summary": null,
+     "body": "When only one team remains on the battlefield, an evacuation zone appears beneath a randomly selected surviving hero, allowing all team members to evacuate before time runs out.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-4",
+     "title": "Each piece of high-level equipment equipped increases the carrier's size by 10%.",
+     "type": "info",
+     "summary": null,
+     "body": "Each piece of high-level equipment equipped increases the carrier's size by 10%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-5",
+     "title": "Added a display for the number of surviving players during matches to help players better assess the situation.",
+     "type": "info",
+     "summary": null,
+     "body": "Added a display for the number of surviving players during matches to help players better assess the situation.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-6",
+     "title": "Adjusted the downed state to make it closer to the original Survival Mode.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the downed state to make it closer to the original Survival Mode.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-7",
+     "title": "Added a timeline to help players clearly see what will happen next.",
+     "type": "info",
+     "summary": null,
+     "body": "Added a timeline to help players clearly see what will happen next.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-8",
+     "title": "Players now directly enter the hero selection screen after successful matchmaking to reduce unnecessary waiting time.",
+     "type": "info",
+     "summary": null,
+     "body": "Players now directly enter the hero selection screen after successful matchmaking to reduce unnecessary waiting time.\nAll the above adjustments are now live on the Advanced Server. Give them a try and share your feedback!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  }
+ }
+}

@@ -27,7 +27,7 @@ Ban rate
 
 8.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -322,6 +322,59 @@ Cooldown **38 Mana Cost: 120 s**
 
 Rafaela unleashes the true power of Holy Light in the target direction, dealing 460 (+120% Total Magic Power) Magic Damage to enemies in a line and stunning them for 1.2s.
 
+## Rafaela patch history
+
+#### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#rafaela)October 14, 2026_▼_Nerf
+
+Rafaela's frequent skill casts provided excessive poke and team utility, so we've increased the cooldowns of Skills 1 and 2 at higher skill levels.
+
+#### ![](/images/mlbb/skills/rafaela-1.webp)Skill 1_▼_
+
+-   Cooldown5-3s→5s at all levels
+
+#### ![](/images/mlbb/skills/rafaela-2.webp)Skill 2_▼_
+
+-   Cooldown10.5-8.5s→10.5-9.5s
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#rafaela)June 17, 2026_▲_Buff
+
+Reduced the cooldown of the respawn skill in the early game, boosted early-game damage, and optimized skill mana costs.
+
+#### ![](/images/mlbb/skills/rafaela-0.webp)Passive_▲_
+
+-   Base Cooldown40s→10s
+-   Cooldown Increase Multiplier (based on target's respawn time)500%→600%
+-   The Resurrection skill can no longer be tapped when unavailable.
+-   Death info of other players is now displayed around the button when the Resurrection skill is available.
+-   Optimized the display of the pop-up when the Resurrection skill is tapped.
+
+#### ![](/images/mlbb/skills/rafaela-1.webp)Skill 1_▲_
+
+-   Base Damage225-400→350-600
+
+#### ![](/images/mlbb/skills/rafaela-2.webp)Skill 2_▲_
+
+-   Mana Cost80-120→75-100
+
+#### ![](/images/mlbb/skills/rafaela-3.webp)Ultimate_▲_
+
+-   Mana Cost150-200→120-160
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#rafaela)December 25, 2025_▲_Buff
+
+Increased Rafaela's healing and speed-up effects as a Support.
+
+#### ![](/images/mlbb/skills/rafaela-2.webp)Skill 2_▲_
+
+-   Magic Bonus on the Additional Healing for Self and the Most Injured Allied Hero: 45% → 65%
+-   The Movement Speed bonus increases by 1% for every 20 Magic Power → The Movement Speed bonus increases by 1% for every 10 Magic Power
+
+#### ![](/images/mlbb/skills/rafaela-3.webp)Ultimate_▲_
+
+-   Cooldown42-34s→38-30s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Rafaela counters
 
 ### Who counters Rafaela
@@ -373,3 +426,7 @@ Tier B, #34 of 133 heroes and #8 among supports. The tier counts how often the h
 What is the best build for Rafaela?
 
 The most popular ranked build: Flask of the Oasis, Enchanted Talisman and Ice Queen Wand as core items, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark, and Flicker. It wins 57.02% of matches.
+
+When was Rafaela last changed?
+
+In patch 2.2.16a (October 14, 2026) Rafaela was nerfed.

@@ -1,0 +1,433 @@
+{
+ "server": "test",
+ "version": "2.1.60",
+ "slug": "2-1-60-advanced",
+ "title": "Patch Notes 2.1.60",
+ "summary": "Advanced server update buffing Revamped Aulus, Eudora, Saber, Aurora and Marcel while nerfing Ixia, Kagura, Odette and Ruby, plus War Axe and battlefield-effect tests.",
+ "released": "2026-02-12",
+ "sourceUpdated": "2026-06-25T03:58:31.477Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "Optimized the control experience of Skill 2 and Enhanced Basic Attack. [Passive] (↑) Enhanced Basic Attack Range: 2.1 >> 2.4",
+     "body": "Optimized the control experience of Skill 2 and Enhanced Basic Attack.\n[Passive] (↑)\nEnhanced Basic Attack Range: 2.1 >> 2.4\n[Skill 2] (↑)\nGreatly reduced the foreswing and backswing time of the first cast of Skill 2.\nCooldown: 10s >> 5s. Cooldown starts after the second cast.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": "[Skill 1] (↑) Cooldown: 6-4.5s >> 6-4s [Skill 2] (↑)",
+     "body": "[Skill 1] (↑)\nCooldown: 6-4.5s >> 6-4s\n[Skill 2] (↑)\nCooldown: 12-9s >> 12-8s",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "buff",
+     "summary": "Improved the hero's combat ability in the early and mid game. [Skill 1] (↑) Cooldown: 7-5s >> 5s at all levels",
+     "body": "Improved the hero's combat ability in the early and mid game.\n[Skill 1] (↑)\nCooldown: 7-5s >> 5s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "ixia",
+     "title": "Ixia",
+     "type": "nerf",
+     "summary": "Further reduced the damage of Skill 1. [Skill 1] (↓) Damage: 50-300 (+ 80% Total Physical Attack) >> 50-250 (+ 70% Total Physical Attack)",
+     "body": "Further reduced the damage of Skill 1.\n[Skill 1] (↓)\nDamage: 50-300 (+ 80% Total Physical Attack) >> 50-250 (+ 70% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "kagura",
+     "title": "Kagura",
+     "type": "nerf",
+     "summary": "Skill 1's damage increase significantly boosted her farming speed, so we've slightly reduced the Ultimate damage. [Ultimate (When Holding the Umbrella)] (↓) Base Damage: 280-470 (+105% Total Magic Power) >> 250-420 (+95% Total Magic Power)",
+     "body": "Skill 1's damage increase significantly boosted her farming speed, so we've slightly reduced the Ultimate damage.\n[Ultimate (When Holding the Umbrella)] (↓)\nBase Damage: 280-470 (+105% Total Magic Power) >> 250-420 (+95% Total Magic Power)\n[Ultimate (Without Umbrella)] (↓)\nBase Damage: 260-390 (+70% Total Magic Power) >> 235-355 (+60% Total Magic Power)\nExtra Damage: 530-800 (+170% Total Magic Power) >> 480-720 (+155% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "buff",
+     "summary": "Increased the hero's early game damage. [Passive] (↑) True Damage: 5% target's Max HP >> 50 (+ 5% target's Max HP)",
+     "body": "Increased the hero's early game damage.\n[Passive] (↑)\nTrue Damage: 5% target's Max HP >> 50 (+ 5% target's Max HP)\n[Skill 1] (↑)\nBase Damage: 300-500 >> 400-550",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "nerf",
+     "summary": "Odette has a short damage range. Therefore, we've increased her HP growth but slightly reduced her Ultimate damage for balance. [Attribute] (↑) HP Growth: 165 >> 175",
+     "body": "Odette has a short damage range. Therefore, we've increased her HP growth but slightly reduced her Ultimate damage for balance.\n[Attribute] (↑)\nHP Growth: 165 >> 175\n[Ultimate] (↓)\nDamage: 2400-3200 (+900% Total Magic Power) >> 2000-3000 (+750% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Skill 1] (↓) Damage: 120-245 (+90% Total Physical Attack) >> 110-210 (+90% Total Physical Attack)",
+     "body": "Reverted some buffs from the previous patch.\n[Skill 1] (↓)\nDamage: 120-245 (+90% Total Physical Attack) >> 110-210 (+90% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "saber",
+     "title": "Saber",
+     "type": "buff",
+     "summary": "Increased Saber's survivability to help him sustain in fights, while adjusting his cooldown reduction mechanics. [Attributes] (↑) Base HP: 2440 >> 2500",
+     "body": "Increased Saber's survivability to help him sustain in fights, while adjusting his cooldown reduction mechanics.\n[Attributes] (↑)\nBase HP: 2440 >> 2500\nHP Growth: 180 >> 195\nPhysical Defense Growth: 4.1 >> 4.5\n[Skill 1] (↑)\nOrbiting sword attack reduces Skill 1 & 2 cooldowns by 0.5s >> Orbiting sword attack reduces Skill 1 cooldown by 0.5s and Skill 2 cooldown by 1s\n[Skill 2] (↓)\nRemoved Effect: Enhanced Basic Attacks reduce Skill 2's cooldown on hit.",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "a-equipment-adjustments",
+     "title": "A. Equipment Adjustments",
+     "type": "info",
+     "summary": "The revamped [War Axe] is still being forged, so we have temporarily reverted its changes.",
+     "body": "The revamped [War Axe] is still being forged, so we have temporarily reverted its changes.",
+     "link": {
+      "type": "system",
+      "slug": "a-equipment-adjustments",
+      "name": "A. Equipment Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "New battlefield effects are back! We have made some optimizations based on feedback from the last test. The art performance for this gameplay is a test version and does not represent the final quality. We will make the relevant gameplay available at a later time after this week's patch update.",
+     "body": "New battlefield effects are back! We have made some optimizations based on feedback from the last test.\nThe art performance for this gameplay is a test version and does not represent the final quality. We will make the relevant gameplay available at a later time after this week's patch update.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effects-tested-in-this-patch",
+     "title": "Battlefield Effects Tested in This Patch",
+     "type": "info",
+     "summary": null,
+     "body": "Battlefield Effects Tested in This Patch",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effects-tested-in-this-patch",
+      "name": "Battlefield Effects Tested in This Patch"
+     },
+     "image": null
+    },
+    {
+     "id": "nowhere-to-hide",
+     "title": "Nowhere to Hide",
+     "type": "info",
+     "summary": "Pickable Crystals are available across the map. Upon picking one up, its energy circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the energy will move to their location and grant vision of the area for several seconds. This gameplay is designed to reduce the pressure of checking vision for some Roamers and grant weaker heroes some self-protection capabilities.",
+     "body": "Pickable Crystals are available across the map. Upon picking one up, its energy circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the energy will move to their location and grant vision of the area for several seconds.\nThis gameplay is designed to reduce the pressure of checking vision for some Roamers and grant weaker heroes some self-protection capabilities.",
+     "link": {
+      "type": "system",
+      "slug": "nowhere-to-hide",
+      "name": "Nowhere to Hide"
+     },
+     "image": null
+    },
+    {
+     "id": "fire-turtle",
+     "title": "Fire Turtle",
+     "type": "info",
+     "summary": "Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's weakest lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly. Allied Turtle's HP slightly increased, and its size slightly reduced. Turret energy shields will also be calculated to prevent the allied Turtle from always spawning in the Mid Lane.",
+     "body": "Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's weakest lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly.\nAllied Turtle's HP slightly increased, and its size slightly reduced.\nTurret energy shields will also be calculated to prevent the allied Turtle from always spawning in the Mid Lane.",
+     "link": {
+      "type": "system",
+      "slug": "fire-turtle",
+      "name": "Fire Turtle"
+     },
+     "image": null
+    },
+    {
+     "id": "concealing-mist",
+     "title": "Concealing Mist",
+     "type": "info",
+     "summary": "Upon death, the Lithowanderer creates a mist instead of spawning a Stone Roamer. This mist drifts from the River to the enemy Jungle, granting vision of a small area. Allied heroes inside the mist become Concealed. Adjusted the path, range, and moving speed of the mist.",
+     "body": "Upon death, the Lithowanderer creates a mist instead of spawning a Stone Roamer. This mist drifts from the River to the enemy Jungle, granting vision of a small area. Allied heroes inside the mist become Concealed.\nAdjusted the path, range, and moving speed of the mist.",
+     "link": {
+      "type": "system",
+      "slug": "concealing-mist",
+      "name": "Concealing Mist"
+     },
+     "image": null
+    },
+    {
+     "id": "concealment-time",
+     "title": "Concealment Time",
+     "type": "info",
+     "summary": "Upon defeating the Turtle or Lord, all heroes gain the Concealment Time for 1 minute. During this period, heroes become Concealed after being out of combat for 5s. Due to some issues in the last test, Concealment Time only lasted 30s. It will now correctly last 1 minute. Optimized the visibility while Concealed.",
+     "body": "Upon defeating the Turtle or Lord, all heroes gain the Concealment Time for 1 minute. During this period, heroes become Concealed after being out of combat for 5s.\nDue to some issues in the last test, Concealment Time only lasted 30s. It will now correctly last 1 minute.\nOptimized the visibility while Concealed.\nThe team that kills the Turtle or Lord gains extra Movement Speed after entering the Conceal state.",
+     "link": {
+      "type": "system",
+      "slug": "concealment-time",
+      "name": "Concealment Time"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "a-battle-loading-adjustments",
+     "title": "A. Battle Loading Adjustments",
+     "type": "info",
+     "summary": "To bring you a better gaming experience, we have optimized the battle loading interface experience and revamped the art style.",
+     "body": "To bring you a better gaming experience, we have optimized the battle loading interface experience and revamped the art style.",
+     "link": {
+      "type": "system",
+      "slug": "a-battle-loading-adjustments",
+      "name": "A. Battle Loading Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "introduction-to-the-new-battle-loading-system",
+     "title": "Introduction to the New Battle Loading System",
+     "type": "info",
+     "summary": null,
+     "body": "Introduction to the New Battle Loading System",
+     "link": {
+      "type": "system",
+      "slug": "introduction-to-the-new-battle-loading-system",
+      "name": "Introduction to the New Battle Loading System"
+     },
+     "image": null
+    },
+    {
+     "id": "new-chat-system",
+     "title": "New Chat System",
+     "type": "info",
+     "summary": "During battle loading, you can chat with teammates to discuss tactics in real-time, and send Battle Emotes visible to all players.",
+     "body": "During battle loading, you can chat with teammates to discuss tactics in real-time, and send Battle Emotes visible to all players.",
+     "link": {
+      "type": "system",
+      "slug": "new-chat-system",
+      "name": "New Chat System"
+     },
+     "image": null
+    },
+    {
+     "id": "customizable-honor-badges",
+     "title": "Customizable Honor Badges",
+     "type": "info",
+     "summary": "During battle loading, you can customize and select multiple Honor Badges to display, showing off your various honors.",
+     "body": "During battle loading, you can customize and select multiple Honor Badges to display, showing off your various honors.",
+     "link": {
+      "type": "system",
+      "slug": "customizable-honor-badges",
+      "name": "Customizable Honor Badges"
+     },
+     "image": null
+    },
+    {
+     "id": "supreme-sacred-statue-portrait-display",
+     "title": "Supreme Sacred Statue Portrait Display",
+     "type": "info",
+     "summary": "Supreme Sacred Statues have been fully upgraded. After obtaining such a statue, you can enable the Portrait Rotation feature in [Preparation], allowing it to alternate with your hero skin portrait during battle loading.",
+     "body": "Supreme Sacred Statues have been fully upgraded. After obtaining such a statue, you can enable the Portrait Rotation feature in [Preparation], allowing it to alternate with your hero skin portrait during battle loading.",
+     "link": {
+      "type": "system",
+      "slug": "supreme-sacred-statue-portrait-display",
+      "name": "Supreme Sacred Statue Portrait Display"
+     },
+     "image": null
+    },
+    {
+     "id": "new-interface-style",
+     "title": "New Interface Style",
+     "type": "info",
+     "summary": "The art style of the battle loading interface has been fully revamped, with cool visual effects bringing a fresh battle experience.",
+     "body": "The art style of the battle loading interface has been fully revamped, with cool visual effects bringing a fresh battle experience.",
+     "link": {
+      "type": "system",
+      "slug": "new-interface-style",
+      "name": "New Interface Style"
+     },
+     "image": null
+    },
+    {
+     "id": "beginner-experience-optimization",
+     "title": "Beginner Experience Optimization",
+     "type": "info",
+     "summary": "Optimized the tip tutorials during battle loading: The new tips system will customize gameplay recommendations and strategies based on your hero and combat habits.",
+     "body": "Optimized the tip tutorials during battle loading: The new tips system will customize gameplay recommendations and strategies based on your hero and combat habits.",
+     "link": {
+      "type": "system",
+      "slug": "beginner-experience-optimization",
+      "name": "Beginner Experience Optimization"
+     },
+     "image": null
+    },
+    {
+     "id": "restrictions",
+     "title": "Restrictions",
+     "type": "info",
+     "summary": "To ensure a smooth gaming experience, this optimization is only available on devices with more than 2 GB of RAM.",
+     "body": "To ensure a smooth gaming experience, this optimization is only available on devices with more than 2 GB of RAM.",
+     "link": {
+      "type": "system",
+      "slug": "restrictions",
+      "name": "Restrictions"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "a-frozen-sea-showdown",
+     "title": "A. Frozen Sea Showdown",
+     "type": "info",
+     "summary": "1- The Results screen now displays Glacial Hook hit rate, destroyed Chests, revives, and Kill Streaks. 2- Chests can now be hit by Basic Attacks. 3- Added a countdown visual effect on the ground before a Chest spawns.",
+     "body": "1- The Results screen now displays Glacial Hook hit rate, destroyed Chests, revives, and Kill Streaks.\n2- Chests can now be hit by Basic Attacks.\n3- Added a countdown visual effect on the ground before a Chest spawns.\n4- Increased the respawn probability of Rare Crabs as the match progresses.\n5- Hooked targets will bleed continuously while moving.\n6- Rare Crab New Skill: Dark Night Falls- Reduces enemy sight range and removes vision of allies for 3s.",
+     "link": {
+      "type": "other",
+      "slug": "a-frozen-sea-showdown",
+      "name": "A. Frozen Sea Showdown"
+     },
+     "image": null
+    },
+    {
+     "id": "b-tide-siege",
+     "title": "B. Tide Siege",
+     "type": "new",
+     "summary": "New Heroes: Alpha and Kimmy New Endless Mode Boss: Saber Enraged Mechanics Updated:",
+     "body": "New Heroes: Alpha and Kimmy\nNew Endless Mode Boss: Saber\nEnraged Mechanics Updated:\n1- Boss waves enter the Enraged state 60s after spawning (damage increases over time).\n2- Non-Boss waves enter the Enraged state 30s after spawning.\n3- Adjusted the strength of some buffs. Purchasing Green buffs grants 2s of invincibility to prevent being killed by monsters due to mis-taps during combat.\n4- Picking up Attribute Fragments briefly increases Movement Speed.\n5- Added warning effects before Bane and the Turtle cast skills.\n6- Adjusted the size increase coefficient for creeps upon each respawn.",
+     "link": {
+      "type": "other",
+      "slug": "b-tide-siege",
+      "name": "B. Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  }
+ }
+}

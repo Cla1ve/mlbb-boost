@@ -27,7 +27,7 @@ Ban rate
 
 1.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,71 @@ Xavier unleashes a beam of Mystic magic in the target direction, dealing 600 (+1
 
 Once cast, he also directly enters the Transcendence state and resets the state's duration.
 
+## Xavier patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#xavier)November 11, 2026_▲_Buff
+
+To help Xavier deal more substantial AOE damage in team fights, we've shifted the damage of Skill 2 (Mystic Barrier) to the activation of Mystic Field. We've also smoothed out the feel of his skills to improve his mobility.
+
+#### ![](/images/mlbb/skills/xavier-0.webp)Passive_▲_
+
+-   Movement Speed Bonus50%→60%. The bonus now decays more slowly
+
+#### ![](/images/mlbb/skills/xavier-1.webp)Skill 1_▲_
+
+-   Reduced the backswing time by 50%.
+
+#### ![](/images/mlbb/skills/xavier-2.webp)Skill 2_▲_
+
+-   Reduced the backswing time by 50%.
+-   Removed Mystic Barrier's direct damage.
+-   Mystic Field Damage220-345 (+65% Total Magic Power)→440-690 (+130% Total Magic Power)
+-   Fixed an issue where Mystic Field Damage could not trigger the passive's Movement Speed bonus.
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#xavier)March 11, 2026_◆_Adjusted
+
+To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of Skill 2 in the late game.
+
+#### Attributes_▼_
+
+-   Base HP2495→2380
+-   Base Physical Defense15→17
+-   Physical Defense Growth4.1→4
+
+#### ![](/images/mlbb/skills/xavier-1.webp)Skill 1_▼_
+
+-   Mana Cost30-55→45-70
+
+#### ![](/images/mlbb/skills/xavier-2.webp)Skill 2_▲_
+
+-   Cooldown13s at all levels→13-11s
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#xavier)November 4, 2025_▲_Buff
+
+Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations. Therefore, we've increased the width of all skills, changed Stage I to a permanent passive, and removed the original Stage II effect, allowing Xavier to enter the Transcendence state more quickly. To balance this change, we've reduced the duration of Skill 2's immobilization.
+
+#### ![](/images/mlbb/skills/xavier-0.webp)Passive_◆_
+
+-   Note: When Xavier hits an enemy hero with his skills, he gains 50% Movement Speed that decays over 1.2s. Each enemy hero hit by Xavier's skills generates one Energy charge. Upon reaching three charges, his next skill cast will enter the Transcendence state.
+
+#### ![](/images/mlbb/skills/xavier-1.webp)Skill 1_▲_
+
+-   Skill Width in Normal State0.6→0.9
+-   Mana Cost50-75→30-55
+
+#### ![](/images/mlbb/skills/xavier-2.webp)Skill 2_◆_
+
+-   Immobilizing Time1.2s→0.8s
+-   Skill Width in Normal State3.5→4.3
+-   Skill Width in Transcendence State5.0→4.3
+
+#### ![](/images/mlbb/skills/xavier-3.webp)Ultimate_◆_
+
+-   Skill Width in Normal State2.2→3.0
+-   Skill Width in Transcendence State3.8→3.0
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Xavier counters
 
 ### Who counters Xavier
@@ -381,3 +446,7 @@ Tier B, #35 of 133 heroes and #9 among mages. The tier counts how often the hero
 What is the best build for Xavier?
 
 The most popular ranked build: Enchanted Talisman, Glowing Wand and Lightning Truncheon as core items, the Mage emblem with Inspire, Bargain Hunter and Impure Rage, and Flicker. It wins 59.38% of matches.
+
+When was Xavier last changed?
+
+In patch 2.2.23 (November 11, 2026) Xavier was buffed.

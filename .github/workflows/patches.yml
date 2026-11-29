@@ -1,0 +1,101 @@
+name: Patch notes
+
+# Every three hours: one request to the patch list; a new or changed patch of the live or test server is read,
+# translated (when a translation service is configured), built into /patches/ and the hero profiles, published,
+# and announced to Yandex and Bing through IndexNow.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: news-generated-freshness
+  cancel-in-progress: false
+
+jobs:
+  patches:
+    if: github.repository == 'Cla1ve/mlbb-boost'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # sharp makes the portrait of a hero that is only on the test server.
+      - name: Install dependencies
+        run: npm ci
+
+      # A failed read (the source is down or changed its layout) keeps the committed data; the log says why.
+      - name: Read the patch notes
+        continue-on-error: true
+        run: node scripts/patches-data.mjs
+
+      - name: Look for a change
+        id: change
+        shell: bash
+        run: |
+          if [ -z "$(git status --porcelain -- content/patches images/patches)" ]; then
+            echo "Nothing new."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git status --porcelain -- content/patches images/patches
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Optional: an OpenAI-compatible chat API (repository secrets PATCH_TRANSLATE_URL, PATCH_TRANSLATE_KEY,
+      # PATCH_TRANSLATE_MODEL). Without them new lines stay in English until content/patches/ru.json gets them.
+      - name: Translate new lines
+        if: steps.change.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          PATCH_TRANSLATE_URL: ${{ secrets.PATCH_TRANSLATE_URL }}
+          PATCH_TRANSLATE_KEY: ${{ secrets.PATCH_TRANSLATE_KEY }}
+          PATCH_TRANSLATE_MODEL: ${{ secrets.PATCH_TRANSLATE_MODEL }}
+        run: node scripts/patches-translate.mjs --llm
+
+      - name: Build and validate
+        if: steps.change.outputs.changed == 'true'
+        run: npm run site:prepare
+
+      - name: Publish
+        if: steps.change.outputs.changed == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Addresses that are new in this run, for IndexNow after the deploy.
+          git add -N patches en/patches
+          NEW_URLS=$(git diff --name-only --diff-filter=A -- patches | sed -e 's#^#https://boostmlbb.ru/#' -e 's#/index.html$#/#' | tr '\n' ' ')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- content/patches images/patches patches en/patches heroes en/heroes items en/items markdown sitemap.xml sitemap-google-en.xml news-sitemap.xml content/site-pages.json content/translation-gaps.json llms.txt llms-full.txt .well-known
+          if git diff --cached --quiet; then
+            echo "The build produced no change."
+            exit 0
+          fi
+          git commit -m "chore(patches): update patch notes"
+          git push origin HEAD:main
+          # GITHUB_TOKEN commits do not trigger the default Pages build.
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          echo "NEW_URLS=${NEW_URLS}" >> "$GITHUB_ENV"
+
+      - name: Announce to search engines
+        if: steps.change.outputs.changed == 'true'
+        continue-on-error: true
+        shell: bash
+        run: |
+          # Give GitHub Pages time to publish, then send the hub, the test server page and the new patch pages.
+          sleep 150
+          node scripts/indexnow.mjs https://boostmlbb.ru/patches/ https://boostmlbb.ru/patches/test/ ${NEW_URLS}

@@ -27,7 +27,7 @@ Ban rate
 
 59.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -341,6 +341,82 @@ Cooldown **32 s**
 
 Sun summons a Doppelganger that inherits his attributes, deals 80% damage, and takes 120% damage for 8s.
 
+## Sun patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#sun)November 26, 2026_◆_Adjusted
+
+#### Attributes_▲_
+
+-   Base Physical Attack114→121
+-   Max HP2500→2600
+
+#### Skill 1 & 2_▼_
+
+-   Damage taken by doppelgangers150%→170%
+
+#### ![](/images/mlbb/skills/sun-3.webp)Skill 3_▼_
+
+-   Damage270–300 (+100% Total Physical Attack)→270–320 (+60% Total Physical Attack)
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#sun)November 19, 2026_◆_Adjusted
+
+Adjusted Sun's skill level scaling to balance the benefits he gains from EXP.
+
+#### Skill 1 & 2_◆_
+
+-   Doppelganger Damage60%→35%/39%/44%/50%/57%/65%
+-   Cast Range5→4.5
+
+#### ![](/images/mlbb/skills/sun-3.webp)Skill 3_▲_
+
+-   Attack Bonus40%/43%/46%/49%/52%/55%→100%
+
+#### ![](/images/mlbb/skills/sun-4.webp)Ultimate_▼_
+
+-   Doppelganger Damage80%/90%/100%→50%/70%/100%
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#sun)September 16, 2026_◆_Adjusted
+
+We've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience. We've therefore made targeted adjustments to rein in his roaming build while minimizing the impact on his performance in other lanes.
+
+#### ![](/images/mlbb/skills/sun-0.webp)Passive_◆_
+
+-   To offset the changes to the Doppelganger's cooldown and attributes, we've adjusted some values of Sun's Passive to keep its overall effectiveness unchanged.
+-   HP Regen25% of Doppelganger's Physical Attack→15% of Doppelganger's Physical Attack
+-   Extra Damage to Creeps50→65
+
+#### Skilll 1 & 2_◆_
+
+-   The Doppelganger inherits all of Sun's attributes, but the damage it deals is reduced, and it takes extra damage.
+-   Damage Dealt by Doppelganger: 60%
+-   Damage Taken by Doppelganger: 150%
+-   The skill will not enter cooldown while the Doppelganger is present. For balance, we've reduced the skill's base cooldown.
+-   Cooldown10-8s→6.5-5s
+-   Base Damage200-400→280-480
+-   Experience OptimizationEnemy Gold Reward for Killing a Doppelganger: 26 (+ 1.5\* Game Time in minutes)→10 (+1.0\* Game Time in minutes)
+
+#### ![](/images/mlbb/skills/sun-4.webp)Ultimate_◆_
+
+-   Slow Effect20%→25%
+-   Base Damage270-320→270-300
+-   Cooldown6s→5s
+
+#### ![](/images/mlbb/skills/sun-4.webp)Skilll 4_◆_
+
+-   The Doppelganger inherits all of Sun's attributes, but the damage it deals is reduced, and it takes extra damage.
+-   Damage Dealt by Doppelganger: 80%-100%
+-   Damage Taken by Doppelganger: 120%
+-   The skill will not enter cooldown while the Doppelganger is present. For balance, we've reduced the skill's base cooldown.
+-   Cooldown36-28s→32-22s
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#sun)June 17, 2026_▼_Nerf
+
+-   Damage Taken\-6%→+2%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Sun counters
 
 ### Who counters Sun
@@ -392,3 +468,7 @@ Tier B, #17 of 133 heroes and #6 among fighters. The tier counts how often the h
 What is the best build for Sun?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Oracle as core items, the Support emblem with Agility, Wilderness Blessing and Quantum Charge, and Revitalize. It wins 59.62% of matches.
+
+When was Sun last changed?
+
+In patch 2.2.16 (September 16, 2026) Sun was adjusted. The test server (2.2.36) already has another adjusted coming.

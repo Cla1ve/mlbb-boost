@@ -1,0 +1,221 @@
+{
+ "server": "test",
+ "version": "2.1.32",
+ "slug": "2-1-32-advanced",
+ "title": "Patch Notes 2.1.32",
+ "summary": "Advanced Server update introducing Revamped Eudora, buffing Clint and Miya, nerfing Sora and Angela, and bringing back Hyper Blend and Overdrive.",
+ "released": "2025-11-06",
+ "sourceUpdated": "2026-06-25T03:58:41.745Z",
+ "sections": [
+  {
+   "key": "revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "info",
+     "summary": "Hero Features: A mentor of the Magic Academy who excels at mastering thunder power to deal burst damage. We believe her core gameplay centers on applying the Superconductor effect to enemies. In this revamp, we'll preserve this mechanic while making performance optimizations and quality improvements to her basic skills and Ultimate. The goal is to increase her control potential while allowing her to adapt to more battle scenarios. Additionally, we've refined Eudora's visua...",
+     "body": "Hero Features: A mentor of the Magic Academy who excels at mastering thunder power to deal burst damage.\nWe believe her core gameplay centers on applying the Superconductor effect to enemies. In this revamp, we'll preserve this mechanic while making performance optimizations and quality improvements to her basic skills and Ultimate. The goal is to increase her control potential while allowing her to adapt to more battle scenarios.\nAdditionally, we've refined Eudora's visual design, creating a more exquisite new model for Eudora in this update.\n[Passive - Superconductor]\nEudora's skills inflict Superconductor on hit and can trigger additional effects against enemies already affected by Superconductor.\n[Skill 1 - Forked Lightning]\nEudora casts forked lightning in a fan-shaped area in front, dealing damage to enemies within. If the target is affected by Superconductor, a lightning chain will connect the target to Eudora after dealing damage. The lightning chain deals damage over time and inflicts extra damage when it ends.\n[Skill 2 - Ball Lightning]\nEudora hurls an orb of lightning at the target enemy, stunning them and dealing AOE Damage. If the target is affected by Superconductor, all targets within the damage area will be stunned.\n[Ultimate - Thunder's Wrath]\nEudora calls down a blast of lightning on the target area, dealing damage to targets within. If the target is affected by Superconductor, the lightning orb will strike the target's location after a brief delay.",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "clint",
+     "title": "Clint",
+     "type": "buff",
+     "summary": "Attack Speed equipment provides low income for Clint. We aim to improve his sustained damage output in the mid-to-late game. [Passive] (↑) New Effect: Every 4% extra Attack Speed is converted to 1% Cooldown Reduction.",
+     "body": "Attack Speed equipment provides low income for Clint. We aim to improve his sustained damage output in the mid-to-late game.\n[Passive] (↑)\nNew Effect: Every 4% extra Attack Speed is converted to 1% Cooldown Reduction.",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "miya",
+     "title": "Miya",
+     "type": "buff",
+     "summary": "Increased her early to mid-game mobility and mid to late-game damage. [Passive] (↑) Moonlight Shadow's Total Physical Attack Bonus: 20% >> 25%",
+     "body": "Increased her early to mid-game mobility and mid to late-game damage.\n[Passive] (↑)\nMoonlight Shadow's Total Physical Attack Bonus: 20% >> 25%\nMoonlight Shadow's Inherited Portion of Attack Effects: 20% >> 25%\n[Ultimate] (↑)\nMovement Speed Bonus: 35%-65% >> 65% at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "nerf",
+     "summary": "Sora is currently too well-rounded. We've decided to slightly reduce his damage output in tank form and his early-game transformation cooldown. [Skill 2] (↓) Additional Slam Damage Bonus: 8% Total HP >> 6% Total HP",
+     "body": "Sora is currently too well-rounded. We've decided to slightly reduce his damage output in tank form and his early-game transformation cooldown.\n[Skill 2] (↓)\nAdditional Slam Damage Bonus: 8% Total HP >> 6% Total HP\n[Ultimate] (↓)\nCooldown: 24-16s >> 32-18s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "nerf",
+     "summary": "Angela's Ultimate cooldown is too short. Too much of her power is tied to it, which limits her impact when fighting with allies. This time's adjustment aims to optimize Angela's experience when fighting alongside teammates, allowing her to provide stronger support while attached. [Passive] (↓) Movement Speed Boost per Stack: 7.5% >> 5%",
+     "body": "Angela's Ultimate cooldown is too short. Too much of her power is tied to it, which limits her impact when fighting with allies. This time's adjustment aims to optimize Angela's experience when fighting alongside teammates, allowing her to provide stronger support while attached.\n[Passive] (↓)\nMovement Speed Boost per Stack: 7.5% >> 5%\n[Skill 1] (~)\nCooldown: 7s >> 8s\nNew Effect: When attached, this skill's cooldown is reduced by 50%.\n[Skill 2] (↓)\nDamage Increase per Lover's Mark Stack: 20% >> 10%\n[Ultimate] (~)\nShield: 600-1000 (+150% Total Magic Power) >> 800-1200 (+200% Total Magic Power)\nCooldown: 20s >> 40s\nAttaching State Duration: 12s >> 20s\nShield Duration: 6s >> the shield remains until detached",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "equipment-adjustment-queen-s-wings",
+     "title": "Equipment Adjustment: Queen's Wings",
+     "type": "info",
+     "summary": "Optimized Queen's Wings' Passive - Demonize. This effect now requires taking damage from heroes to trigger.",
+     "body": "Optimized Queen's Wings' Passive - Demonize. This effect now requires taking damage from heroes to trigger.",
+     "link": {
+      "type": "system",
+      "slug": "equipment-adjustment-queen-s-wings",
+      "name": "Equipment Adjustment: Queen's Wings"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fix",
+     "title": "Bug Fix",
+     "type": "fix",
+     "summary": "Fixed an issue where the Guardian Helmet would restore HP when taking damage from Turrets.",
+     "body": "Fixed an issue where the Guardian Helmet would restore HP when taking damage from Turrets.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fix",
+      "name": "Bug Fix"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustment",
+   "title": "System Adjustment",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "battle-achievement-video-sharing",
+     "title": "Battle Achievement Video Sharing",
+     "type": "info",
+     "summary": "Certain device models now support Battle Achievement Video Sharing. You can record videos in the Battle Achievement interface to share on social media or save to your device.",
+     "body": "Certain device models now support Battle Achievement Video Sharing. You can record videos in the Battle Achievement interface to share on social media or save to your device.",
+     "link": {
+      "type": "system",
+      "slug": "battle-achievement-video-sharing",
+      "name": "Battle Achievement Video Sharing"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustment",
+   "title": "Mode Adjustment",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "hyper-blend-and-overdrive-modes-are-back",
+     "title": "Hyper Blend and Overdrive Modes Are Back",
+     "type": "info",
+     "summary": "To meet Summoners' expectations, Hyper Blend and Overdrive Mode will return in the upcoming Advanced Server update!",
+     "body": "To meet Summoners' expectations, Hyper Blend and Overdrive Mode will return in the upcoming Advanced Server update!",
+     "link": {
+      "type": "other",
+      "slug": "hyper-blend-and-overdrive-modes-are-back",
+      "name": "Hyper Blend and Overdrive Modes Are Back"
+     },
+     "image": null
+    },
+    {
+     "id": "hyper-blend",
+     "title": "Hyper Blend",
+     "type": "info",
+     "summary": "Available Time: Limited full-day access starting 11/07/2025. [Guide] In Hyper Blend, the system will randomly assign two heroes to each player from the pool of heroes available for the mode.",
+     "body": "Available Time: Limited full-day access starting 11/07/2025.\n[Guide]\nIn Hyper Blend, the system will randomly assign two heroes to each player from the pool of heroes available for the mode.\nAfter selecting a hero, players can choose an Ultimate from another hero. Each chosen Ultimate grants a Physical or Magic Bonus. By combining different heroes and skills, you can create a unique and powerful hero and let your wildest ideas dominate the battlefield!",
+     "link": {
+      "type": "other",
+      "slug": "hyper-blend",
+      "name": "Hyper Blend"
+     },
+     "image": null
+    },
+    {
+     "id": "overdrive",
+     "title": "Overdrive",
+     "type": "info",
+     "summary": "Available Time: Limited full-day access starting 11/10/2025. [Guide] In the Overdrive Mode, the system will randomly assign two heroes to players. They are selected from owned heroes, mode-specific free heroes, and heroes unlocked by trial cards. Heroes will be significantly enhanced, gaining high Cooldown Reduction, unlimited Mana and Energy Regen, 3 additional equipment slots, and a maximum level increase to 100! Unleash insane attack speed and limitless play!",
+     "body": "Available Time: Limited full-day access starting 11/10/2025.\n[Guide]\nIn the Overdrive Mode, the system will randomly assign two heroes to players. They are selected from owned heroes, mode-specific free heroes, and heroes unlocked by trial cards. Heroes will be significantly enhanced, gaining high Cooldown Reduction, unlimited Mana and Energy Regen, 3 additional equipment slots, and a maximum level increase to 100! Unleash insane attack speed and limitless play!",
+     "link": {
+      "type": "other",
+      "slug": "overdrive",
+      "name": "Overdrive"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  }
+ }
+}

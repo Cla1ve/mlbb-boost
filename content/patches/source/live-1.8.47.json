@@ -1,0 +1,142 @@
+{
+ "server": "live",
+ "version": "1.8.47",
+ "slug": "1-8-47-original",
+ "title": "Patch Notes 1.8.47 — Original Server",
+ "summary": "",
+ "released": "2023-12-27",
+ "sourceUpdated": "2026-11-02T13:31:20.197Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-new-hero",
+   "title": "New Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-hero-1",
+     "title": "Cici",
+     "type": "adjust",
+     "summary": null,
+     "body": "She will be available on December 27 (Server Time). A cheerful performer who spreads fun and wonderment wherever she goes.\n[Passive]\nCici generates Delight after dealing damage, gaining Movement Speed and Spell Vamp which will be doubled at full stacks.\n[Skill 1]\nCici throws Yoyo at the nearest enemy within range and locks onto them. Cici can move and use other skills during this attack.\n[Skill 2]\nCici leaps to a target location. If she lands on an enemy, she deals Physical Damage to them and leaps again in the Joystick direction.\n[Ultimate]\nCici throws Yoyo at a target enemy hero and links them with another nearby enemy hero, slowing them and forcing them to stay within a certain distance of one another.\nDuring this time, Cici can use Yo-Yo Blitz to attack both linked targets at the same time. If only one target is within the range of Yo-Yo Blitz, Cici will attack the target twice.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Balmond",
+     "type": "adjust",
+     "summary": null,
+     "body": "We are glad to see Balmond has more chances to shine in battles. However, in recent data, Balmond's damage in team fights has become too high due to the increased Movement Speed and the uninterrupted effect of skill 2 along with the War Axe, leaving other Jungle Heroes less used in the higher Ranks. So we decided to revert the damage increase for his skill 2.\n[Skill 1]\nDamage increased with each subsequent hit: 12.5% >> 7.5%",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the hero model's position would instantly change when Fanny used her Skill",
+     "type": "fix",
+     "summary": "Fixed an issue where the hero model's position would instantly change when Fanny used her Skill",
+     "body": "Fixed an issue where the hero model's position would instantly change when Fanny used her Skill",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Fixed an issue where Lapu",
+     "type": "fix",
+     "summary": "Lapu's model would disappear when recalling back to the Base.",
+     "body": "Lapu's model would disappear when recalling back to the Base.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "Fixed an issue where Natalia's Mastery Code rewards were incorrect.",
+     "type": "fix",
+     "summary": "Fixed an issue where Natalia's Mastery Code rewards were incorrect.",
+     "body": "Fixed an issue where Natalia's Mastery Code rewards were incorrect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "Fixed an issue where the resource checking process would freeze.",
+     "type": "fix",
+     "summary": "Fixed an issue where the resource checking process would freeze.",
+     "body": "Fixed an issue where the resource checking process would freeze.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "Fixed an issue where the Practice Mode button of Magic Chess was unresponsive when tapped.",
+     "type": "fix",
+     "summary": "Fixed an issue where the Practice Mode button of Magic Chess was unresponsive when tapped.",
+     "body": "Fixed an issue where the Practice Mode button of Magic Chess was unresponsive when tapped.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "Fixed an issue where Khaleed's Skill 1 animation would not display after enhancing his Basic Attack in certain circumsta",
+     "type": "fix",
+     "summary": "Fixed an issue where Khaleed's Skill 1 animation would not display after enhancing his Basic Attack in certain circumstances.",
+     "body": "Fixed an issue where Khaleed's Skill 1 animation would not display after enhancing his Basic Attack in certain circumstances.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "Cici's Basic Skin 'Whimsical Carnival\", will be available on December 27 (Server Time) for only 51 in the first two week",
+     "type": "info",
+     "summary": "Cici's Basic Skin 'Whimsical Carnival\", will be available on December 27 (Server Time) for only 51 in the first two weeks.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "server": "live",
+ "version": "2.2.16a",
+ "slug": "2-2-16a-original",
+ "title": "Patch Notes 2.2.16a — Original Server",
+ "summary": "",
+ "released": "2026-10-14",
+ "sourceUpdated": "2026-10-30T10:02:07.711Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on October 14, 2026",
+     "type": "new",
+     "summary": "Original server update released on October 14, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced Aulus's sustainability while retaining his early-to-mid game burst potential.\n[Passive] (↓)\nAttack Speed of Enhanced Basic Attack: 20% (+ 2% * Hero Level) >> 20% at all levels\nEnhanced Basic Attack's Base Damage: 135 (+ 15*Hero Level) >> 120 (+ 12*Hero Level)\nHP Regen from Enhanced Basic Attacks: 30 (+ 15% Total Physical Attack) >> 15 (+ 20% Total Physical Attack)\n[Skill 1] (↓)\nCooldown: 14-12s >> 15s at all levels\n[Ultimate] (↑)\nBase Damage (First 4 Strikes): 110-270 >> 150-230\nBase Damage (Last Slash): 330-810 >> 450-690\nNote: Reduced the foreswing of the final hit.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Hirara",
+     "type": "nerf",
+     "summary": null,
+     "body": "Hirara could use her invincibility skill too frequently, making her difficult to deal with. We've reduced how often she can use her skills but slightly increased the burst damage of her full combo in the mid-to-late game.\n[Skill 1] (↓)\nCooldown: 9-5.5s >> 10-6.5s\n[Skill 2] (↑)\nDamage: 150-255 (+ 65% Extra Physical Attack) >> 165-270 (+ 42%-70% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Eudora",
+     "type": "nerf",
+     "summary": null,
+     "body": "Eudora was too oppressive in the early to mid game, so we've slightly reduced her Ultimate's damage at all levels.\n[Ultimate] (↓)\nCenter Area Damage: 600-1000 (+ 160% Total Magic Power) >> 540-900 (+ 145% Total Magic Power)\nDamage Outside the Center Area: 300-500 (+ 100% Total Magic Power) >> 270-450 (+ 90% Total Magic Power)\nDelayed Damage: 330-550 (+ 110% Magic Power) >> 300-500 (+ 100% Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Rafaela",
+     "type": "nerf",
+     "summary": null,
+     "body": "Rafaela's frequent skill casts provided excessive poke and team utility, so we've increased the cooldowns of Skills 1 and 2 at higher skill levels.\n[Skill 1] (↓)\nCooldown: 5-3s >> 5s at all levels\n[Skill 2] (↓)\nCooldown: 10.5-8.5s >> 10.5-9.5s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Kalea",
+     "type": "buff",
+     "summary": null,
+     "body": "Kalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential.\n[Passive] (↑)\nDamage of Enhanced Third Basic Attack: 70 (+ 4*Hero Level) >> 120 (+ 12*Hero Level)\nNew Effect: Gains 60% Movement Speed for 1s when absorbing the Water Zone.\n[Skill 3] (↑)\nDamage Bonus: 8% of Max HP >> 14% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  }
+ }
+}

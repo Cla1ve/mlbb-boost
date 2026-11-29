@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,43 @@ Natan summons a Reverse-Clone that lasts 10s at 6 units away. The Reverse-Clone 
 
 Each cast reduces other skills' remaining cooldowns by 50%. The Reverse-Clone will disappear if Natan is too far away.
 
+## Natan patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#natan)April 22, 2026_▼_Nerf
+
+Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
+
+#### Attributes_▼_
+
+-   Base HP2285→2260
+-   HP Growth160→150
+-   Base Physical Defense17→16
+
+#### ![](/images/mlbb/skills/natan-3.webp)Ultimate_▼_
+
+-   Mana Cost100-0→100 at all levels
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#natan)November 4, 2025_▼_Nerf
+
+Decreased the hero's mid-to-late game damage potential.
+
+#### ![](/images/mlbb/skills/natan-0.webp)Passive_▼_
+
+-   Magic Power Bonus65%→60%
+-   Attack Effect Inherited65%→60%
+-   NoteMovement Speed Boost per Stack of Entanglement: 7.5%→5%
+
+#### ![](/images/mlbb/skills/natan-1.webp)Skill 1_▼_
+
+-   NoteMagic Power Bonus: 130%→120%
+
+#### ![](/images/mlbb/skills/natan-2.webp)Skill 2_▼_
+
+-   Magic Power Bonus of Launching Gravitational Attractor65%→60%
+-   Magic Power Bonus of Attractor Detonation13%→12%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Natan counters
 
 ### Who counters Natan
@@ -381,3 +418,7 @@ Tier C, #93 of 133 heroes and #19 among marksmen. The tier counts how often the 
 What is the best build for Natan?
 
 The most popular ranked build: Feather of Heaven, Concentrated Energy and Windtalker as core items, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder, and Aegis. It wins 54.18% of matches.
+
+When was Natan last changed?
+
+In patch 2.1.67 (April 22, 2026) Natan was nerfed.

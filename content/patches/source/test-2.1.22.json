@@ -1,0 +1,424 @@
+{
+ "server": "test",
+ "version": "2.1.22",
+ "slug": "2-1-22-advanced",
+ "title": "Patch Notes 2.1.22",
+ "summary": "Advanced Server update adding new hero Sora, tuning Freya, Harley, Zhuxin, Xavier and Hilda, and increasing Twilight Armor HP.",
+ "released": "2025-09-18",
+ "sourceUpdated": "2026-06-25T03:58:45.695Z",
+ "sections": [
+  {
+   "key": "new-revamped-heroes",
+   "title": "New & Revamped Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "new",
+     "summary": "Hero Feature: Adaptable cloud warrior with multiple combat styles.",
+     "body": "Hero Feature: Adaptable cloud warrior with multiple combat styles.",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "passive-mystic-surge",
+     "title": "Passive - Mystic Surge",
+     "type": "info",
+     "summary": "Sora gains stacks by dealing damage to heroes. When fully stacked, he can use his Ultimate to switch combat style to Tank or Assassin. While in a transformed style, collecting more stacks unlocks different Ultimates. Tank Style: Extra Attack converts to Max HP. Assassin Style: Extra HP converts to Physical Attack.",
+     "body": "Sora gains stacks by dealing damage to heroes. When fully stacked, he can use his Ultimate to switch combat style to Tank or Assassin. While in a transformed style, collecting more stacks unlocks different Ultimates.\nTank Style: Extra Attack converts to Max HP.\nAssassin Style: Extra HP converts to Physical Attack.",
+     "link": {
+      "type": "hero",
+      "slug": "passive-mystic-surge",
+      "name": "Passive - Mystic Surge"
+     },
+     "image": null
+    },
+    {
+     "id": "sun",
+     "title": "Sun",
+     "type": "info",
+     "summary": "Sora strikes twice, dealing Physical Damage, then lunges forward and follows up with a straight punch. Tank Style: Cannot dash. But the straight punch will stun the target. Assassin Style: Can dash throughout the duration. Performs 2 additional strikes and extends the range of the straight punch.",
+     "body": "Sora strikes twice, dealing Physical Damage, then lunges forward and follows up with a straight punch.\nTank Style: Cannot dash. But the straight punch will stun the target.\nAssassin Style: Can dash throughout the duration. Performs 2 additional strikes and extends the range of the straight punch.",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "skill-2-skyfall",
+     "title": "Skill 2 - Skyfall",
+     "type": "info",
+     "summary": "Sora leaps forward, stops when hitting an enemy hero or reaching max range to deal Physical Damage and slow the enemy. Tank Style: The leap knocks back the enemy hero and knocks nearby enemies Airborne when reaching max range. Assassin Style: The leap passes through the enemy hero and deals large AOE Damage and slows the enemies when reaching max range.",
+     "body": "Sora leaps forward, stops when hitting an enemy hero or reaching max range to deal Physical Damage and slow the enemy.\nTank Style: The leap knocks back the enemy hero and knocks nearby enemies Airborne when reaching max range.\nAssassin Style: The leap passes through the enemy hero and deals large AOE Damage and slows the enemies when reaching max range.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2-skyfall",
+      "name": "Skill 2 - Skyfall"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-3-shifting-skies",
+     "title": "Skill 3 - Shifting Skies",
+     "type": "info",
+     "summary": "When fully stacked, swipe right to ascend into Tank Style. And after a brief delay, deals Physical Damage to all nearby enemies and pulls them close. When fully stacked, swipe left to ascend into Assassin style. Gains a brief bonus Movement Speed and becomes untargetable, then deals Physical Damage to all nearby enemies. Stormbind (Tank Style Ultimate): Sora leaps and strikes the target area 10 times while slowing enemies. He can move freely during this skill.",
+     "body": "When fully stacked, swipe right to ascend into Tank Style. And after a brief delay, deals Physical Damage to all nearby enemies and pulls them close.\nWhen fully stacked, swipe left to ascend into Assassin style. Gains a brief bonus Movement Speed and becomes untargetable, then deals Physical Damage to all nearby enemies.\nStormbind (Tank Style Ultimate): Sora leaps and strikes the target area 10 times while slowing enemies. He can move freely during this skill.\nHeaven's Wrath (Assassin Style Ultimate): Sora leaps and strikes the target area 15 times. He can move freely during this skill.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-3-shifting-skies",
+      "name": "Skill 3 - Shifting Skies"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-related-adjustments",
+   "title": "Hero-Related Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "nerf",
+     "summary": "Reduced Skill 1 damage to match its role as a control skill. Slightly reduced her durability.",
+     "body": "Reduced Skill 1 damage to match its role as a control skill. Slightly reduced her durability.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "nerf",
+     "summary": "Base HP: 2623 >> 2500 HP Growth: 220 >> 200",
+     "body": "Base HP: 2623 >> 2500\nHP Growth: 220 >> 200",
+     "link": {
+      "type": "hero",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "nerf",
+     "summary": "Damage: 250-500 (+ 100% Total Physical Attack) >> 200-300 (+ 80% Extra Physical Attack) Cooldown: 7s at all levels >> 8-6s",
+     "body": "Damage: 250-500 (+ 100% Total Physical Attack) >> 200-300 (+ 80% Extra Physical Attack)\nCooldown: 7s at all levels >> 8-6s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "HP Regen per Basic Attack: 70-140 >> 60-120 [Harley] (↑) Experimental Adjustment: Harley's Attack Speed boost in his Passive doesn't align with his playstyle. We are removing this effect and compensating with mobility and other effects.",
+     "body": "HP Regen per Basic Attack: 70-140 >> 60-120\n[Harley] (↑)\nExperimental Adjustment: Harley's Attack Speed boost in his Passive doesn't align with his playstyle. We are removing this effect and compensating with mobility and other effects.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Removed the Attack Speed Boost effect.",
+     "body": "Removed the Attack Speed Boost effect.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "New Effect: Deals 30% extra damage to creeps.",
+     "body": "New Effect: Deals 30% extra damage to creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "buff",
+     "summary": "Cooldown: 11-8s >> 8-6s New Effect: Returning to the hat's location with Skill 2 no longer cancels the Movement Speed boost.",
+     "body": "Cooldown: 11-8s >> 8-6s\nNew Effect: Returning to the hat's location with Skill 2 no longer cancels the Movement Speed boost.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "New Effect: The ring of fire will no longer be blocked by enemy heroes. [Zhuxin] (↑) Enhanced her durability and increased the damage against Tank heroes.",
+     "body": "New Effect: The ring of fire will no longer be blocked by enemy heroes.\n[Zhuxin] (↑)\nEnhanced her durability and increased the damage against Tank heroes.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "attribute",
+     "title": "Attribute",
+     "type": "buff",
+     "summary": "HP Growth: 145 >> 165",
+     "body": "HP Growth: 145 >> 165",
+     "link": {
+      "type": "hero",
+      "slug": "attribute",
+      "name": "Attribute"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "buff",
+     "summary": "Magic Power Bonus to Base Damage When Hold: 30% >> 40% Magic Power Bonus to Minion When Hold: 50% >> 60% Throw Damage When Release: 450-950 (+ 200% Total Magic Power) >> 200-400 (+ 10%-20% Target Max HP) (+ 100% Total Magic Power)",
+     "body": "Magic Power Bonus to Base Damage When Hold: 30% >> 40%\nMagic Power Bonus to Minion When Hold: 50% >> 60%\nThrow Damage When Release: 450-950 (+ 200% Total Magic Power) >> 200-400 (+ 10%-20% Target Max HP) (+ 100% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Shield: 400-700 (+ 100% Total Magic Power) >> 600-1000 (+ 150% Total Magic Power) [Xavier] (↑) Reverted some adjustments from the last patch.",
+     "body": "Shield: 400-700 (+ 100% Total Magic Power) >> 600-1000 (+ 150% Total Magic Power)\n[Xavier] (↑)\nReverted some adjustments from the last patch.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Movement Speed Boost: 40% >> 50%",
+     "body": "Movement Speed Boost: 40% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Skill Width in Normal State: 0.8 >> 0.9 Skill Width in Transcendence State: 0.8 >> 0.9 [Hilda] (↑)",
+     "body": "Skill Width in Normal State: 0.8 >> 0.9\nSkill Width in Transcendence State: 0.8 >> 0.9\n[Hilda] (↑)\nReverted some adjustments from the last patch and optimized Ultimate's chase mechanics.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Enhanced Basic Attack Damage: 160 (+ 100% Total Physical Attack) (+ 8 * Hero Level) >> 170 + (100% Total Physical Attack) (+ 8 * Hero Level) Damage to Enemies Behind Target: 90 (+ 60% Total Physical Attack) (+ 6* Hero Level) >> 100 (+ 60% Total Physical Attack) (+ 6* Hero Level)",
+     "body": "Enhanced Basic Attack Damage: 160 (+ 100% Total Physical Attack) (+ 8 * Hero Level) >> 170 + (100% Total Physical Attack) (+ 8 * Hero Level)\nDamage to Enemies Behind Target: 90 (+ 60% Total Physical Attack) (+ 6* Hero Level) >> 100 (+ 60% Total Physical Attack) (+ 6* Hero Level)",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Increased the chase range after lock on target, allowing chase for more distant targets. [Alice] (↑) Reverted some of the previous nerfs to Alice when jungling.",
+     "body": "Increased the chase range after lock on target, allowing chase for more distant targets.\n[Alice] (↑)\nReverted some of the previous nerfs to Alice when jungling.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Max Damage Against Creeps: 45 (+ 12* Hero Level) >> (+ 10* Hero Level) [Chang'e] (~) Chang'e's tower pushing efficiency in the early-mid game is too high compared to other Mages, so we reduced her enhanced Basic Attack Damage and balanced it by reducing Skill 1's mid-late game cooldown.",
+     "body": "Max Damage Against Creeps: 45 (+ 12* Hero Level) >> (+ 10* Hero Level)\n[Chang'e] (~)\nChang'e's tower pushing efficiency in the early-mid game is too high compared to other Mages, so we reduced her enhanced Basic Attack Damage and balanced it by reducing Skill 1's mid-late game cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Cooldown: 7s at all levels >> 7-5s",
+     "body": "Cooldown: 7s at all levels >> 7-5s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "Crescent Moon Damage: 20 (+ 35% Total Physical Attack) (+ 35% Total Magic Power) >> 20 (+ 35% Total Magic Power)",
+     "body": "Crescent Moon Damage: 20 (+ 35% Total Physical Attack) (+ 35% Total Magic Power) >> 20 (+ 35% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustment",
+   "title": "Battlefield Adjustment",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustment-overview-0-0",
+     "title": "Battlefield Adjustment Overview",
+     "type": "info",
+     "summary": "Equipment Adjustment: Twilight Armor (↑)",
+     "body": "Equipment Adjustment: Twilight Armor (↑)",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustment-overview",
+      "name": "Battlefield Adjustment Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "twilight-armor",
+     "title": "Twilight Armor",
+     "type": "buff",
+     "summary": "Slightly increased its HP boost.",
+     "body": "Slightly increased its HP boost.",
+     "link": {
+      "type": "system",
+      "slug": "twilight-armor",
+      "name": "Twilight Armor"
+     },
+     "image": null
+    },
+    {
+     "id": "attribute",
+     "title": "Attribute",
+     "type": "buff",
+     "summary": "Max HP: 600 >> 800",
+     "body": "Max HP: 600 >> 800",
+     "link": {
+      "type": "system",
+      "slug": "attribute",
+      "name": "Attribute"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "chaos-clash-balance-and-mechanic-adjustments",
+     "title": "Chaos Clash: Balance and Mechanic Adjustments",
+     "type": "info",
+     "summary": "Chaos Clash will be available again on the Advanced Server at 00:00 (Server Time) on 09/19. The optimization and adjustment details are as follows: 1- When a bye occurs due to an odd number of surviving teams, dummy bots are added to the",
+     "body": "Chaos Clash will be available again on the Advanced Server at 00:00 (Server Time) on 09/19.\nThe optimization and adjustment details are as follows:\n1- When a bye occurs due to an odd number of surviving teams, dummy bots are added to the\ncenter of the field for testing skill combinations.\n2- Reduced maximum loading wait time to ensure faster Chaos Clash loading for most players.\n3- Balanced the following Chaos Fragments: Guaranteed Crits, Damage Spread, Avenging Angel, Momentum, Agile Maneuver, Long Scope, Soul Fragments, Medium Scope, Tank Smash, etc.\n4- Added numerous premium (blue) Power Fragments to increase gameplay variety for each Role.\n5- Increased the passive Energy Regen of certain underdog energy heroes: Nolan, Fanny, Granger, and Hayabusa.",
+     "link": {
+      "type": "other",
+      "slug": "chaos-clash-balance-and-mechanic-adjustments",
+      "name": "Chaos Clash: Balance and Mechanic Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "creation-camp-temporary-closure",
+     "title": "Creation Camp Temporary Closure",
+     "type": "info",
+     "summary": "Due to unresolved issues in the Hyper Blend gameplay at Creation Camp, we temporarily closed Creation Camp at 00:00 on 09/18 to optimize the gameplay experience and fix the bugs. It is expected to be available again in November.",
+     "body": "Due to unresolved issues in the Hyper Blend gameplay at Creation Camp, we temporarily closed Creation Camp at 00:00 on 09/18 to optimize the gameplay experience and fix the bugs. It is expected to be available again in November.",
+     "link": {
+      "type": "other",
+      "slug": "creation-camp-temporary-closure",
+      "name": "Creation Camp Temporary Closure"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  }
+ }
+}

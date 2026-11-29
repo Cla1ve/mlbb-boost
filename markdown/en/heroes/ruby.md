@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -322,6 +322,58 @@ Cooldown **40 Mana Cost: 80 s**
 
 Ruby sweeps her scythe in the target direction, dealing 600 (+200% Total Physical Attack) Physical Damage to enemies hit, pulling them toward her, and stunning them for 0.5s.
 
+## Ruby patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#ruby)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/ruby-0.webp)Passive_▼_
+
+-   Hybrid Defense per stack8–36→8–25
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#ruby)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/ruby-0.webp)Passive_▲_
+
+-   Hybrid Defense Per Stack8-25→8-36 (scales with hero level)
+
+#### ![](/images/mlbb/skills/ruby-1.webp)Skill 1_▲_
+
+-   Scythe Damage280/320/360/400/440/480 (+ 110% Total Physical Attack)→250/300/360/430/510/600 (+ 120% Total Physical Attack)
+-   Shockwave Damage140/160/180/200/220/240 (+ 55% Total Physical Attack)→125/150/180/215/255/300 (+ 60% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/ruby-2.webp)Skill 2_▼_
+
+-   Damage Per Hit60-185 (+ 55% Total Physical Attack)→85-185 (+ 35% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/ruby-3.webp)Ultimate_▲_
+
+-   Base Damage600/900/1,200→600/825/1,200
+-   Cooldown40-30s→36-24s
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#ruby)June 17, 2026_▲_Buff
+
+As a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it. However, her Lifesteal capability when at low HP will remain intact to preserve her core identity.
+
+#### ![](/images/mlbb/skills/ruby-0.webp)Passive_◆_
+
+-   Ruby no longer starts with the Spell Vamp.
+-   Spell Vamp Ratio125%→75%. Increases Lifesteal ratio by 1% for every 1% HP lost, up to 150%
+
+#### ![](/images/mlbb/skills/ruby-1.webp)Skill 1_▲_
+
+-   Scythe Damage90 (+ 70%-130% Total Physical Attack)→280-480 (+ 110% Total Physical Attack)
+-   Shockwave Damage90 (+ 70%-130% Total Physical Attack)→140-240 (+ 55% Total Physical Attack)
+-   Optimized the skill indicator to show the two damage areas more clearly.
+
+#### ![](/images/mlbb/skills/ruby-3.webp)Ultimate_▲_
+
+-   Base Damage200-480→600-1200
+-   Cooldown26-20s→40-30s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Ruby counters
 
 ### Who counters Ruby
@@ -373,3 +425,7 @@ Tier C, #109 of 133 heroes and #35 among fighters. The tier counts how often the
 What is the best build for Ruby?
 
 The most popular ranked build: War Axe, Queen's Wings and Oracle as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Flicker. It wins 56.69% of matches.
+
+When was Ruby last changed?
+
+In patch 2.1.88 (June 17, 2026) Ruby was buffed. The test server (2.2.36) already has another nerf coming.

@@ -1,0 +1,365 @@
+{
+ "server": "test",
+ "version": "2.1.16",
+ "slug": "2-1-16-advanced",
+ "title": "Patch Notes 2.1.16",
+ "summary": "Advanced Server update nerfing Revamped Freya, buffing Angela, reverting several temporary hero tests, and adjusting equipment, ranked season, lane matchmaking and Draft Pick rules.",
+ "released": "2025-08-29",
+ "sourceUpdated": "2026-06-25T04:40:13.927Z",
+ "sections": [
+  {
+   "key": "balance-adjustments",
+   "title": "[Balance Adjustments]",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "balance-adjustments-overview-0-0",
+     "title": "[Balance Adjustments] Overview",
+     "type": "info",
+     "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment. Heroes with major changes in this patch: Revamped Freya (↓), and Angela (↑).",
+     "body": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.\nHeroes with major changes in this patch: Revamped Freya (↓), and Angela (↑).",
+     "link": {
+      "type": "other",
+      "slug": "balance-adjustments-overview",
+      "name": "[Balance Adjustments] Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "revamped-freya",
+     "title": "Revamped Freya",
+     "type": "nerf",
+     "summary": "Reduced her jungle clearing speed, Ultimate's early-mid game recovery ability, and Ultimate's damage ratio.",
+     "body": "Reduced her jungle clearing speed, Ultimate's early-mid game recovery ability, and Ultimate's\ndamage ratio.",
+     "link": {
+      "type": "other",
+      "slug": "revamped-freya",
+      "name": "Revamped Freya"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "New Effect: Only deals 70% damage to creeps.",
+     "body": "New Effect: Only deals 70% damage to creeps.",
+     "link": {
+      "type": "other",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "HP Recovery per Basic Attack: 80-140 + 55% Total Physical Attack >> 70-210 + 40% Total Physical Attack Damage: 400-700 + 100% Total Physical Attack >> 300-550 + 75% Total Physical Attack",
+     "body": "HP Recovery per Basic Attack: 80-140 + 55% Total Physical Attack >> 70-210 + 40% Total\nPhysical Attack\nDamage: 400-700 + 100% Total Physical Attack >> 300-550 + 75% Total Physical Attack",
+     "link": {
+      "type": "other",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "adjust",
+     "summary": "Cooldown: 6s >> 7s Basic Healing: 120-170 (+60% Total Magic Power) >> 150-200 (+75% Total Magic Power)",
+     "body": "Cooldown: 6s >> 7s\nBasic Healing: 120-170 (+60% Total Magic Power) >> 150-200 (+75% Total Magic Power)",
+     "link": {
+      "type": "other",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Shield Duration: 3s >> 6s The Call Angela feature still needs optimization. It will be temporarily rolled back this week. Please stay tuned for future updates.",
+     "body": "Shield Duration: 3s >> 6s\nThe Call Angela feature still needs optimization. It will be temporarily rolled back this week. Please stay tuned for future updates.",
+     "link": {
+      "type": "other",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Shield: 150 (+ 80% Total Magic Power) >> 100 (+ 90% Total Magic Power)",
+     "body": "Shield: 150 (+ 80% Total Magic Power) >> 100 (+ 90% Total Magic Power)",
+     "link": {
+      "type": "other",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "other-hero-adjustments",
+     "title": "Other Hero Adjustments",
+     "type": "adjust",
+     "summary": "To allow additional time for gameplay verification, the recent adjustments for Minotaur, Xavier, Hilda, Atlas, and Benedetta will be temporarily reverted. The adjustments will return in the near future. Stay tuned!",
+     "body": "To allow additional time for gameplay verification, the recent adjustments for Minotaur, Xavier, Hilda, Atlas, and Benedetta will be temporarily reverted. The adjustments will return in the near future. Stay tuned!",
+     "link": {
+      "type": "other",
+      "slug": "other-hero-adjustments",
+      "name": "Other Hero Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aldous",
+     "title": "Aldous",
+     "type": "adjust",
+     "summary": "We've received feedback from various sources and will consider optimizing his skill set in the future. Therefore, Aldous's previous changes have been reverted.",
+     "body": "We've received feedback from various sources and will consider optimizing his skill set in the future. Therefore, Aldous's previous changes have been reverted.",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "buff",
+     "summary": "We're happy to see Angela supporting and fighting alongside allies more frequently after her Ultimate adjustment. And we've reverted the previous nerfs to her Skill 1's healing and Ultimate's shield Duration. This would make Angela more effective in combat when attached to allies.",
+     "body": "We're happy to see Angela supporting and fighting alongside allies more frequently after her Ultimate adjustment.\nAnd we've reverted the previous nerfs to her Skill 1's healing and Ultimate's shield Duration.\nThis would make Angela more effective in combat when attached to allies.\nTo balance this, we've increased Skill 1's recharge time.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "nerf",
+     "summary": "Floryn's mechanism provides strong early-game advantages by granting shields when healing allies with Flower of Hope, in addition to her own Lantern of Hope. To balance this, we have reduced its base values. To balance this, we've increased its Magic Power bonus.",
+     "body": "Floryn's mechanism provides strong early-game advantages by granting shields when healing allies with Flower of Hope, in addition to her own Lantern of Hope. To balance this, we have reduced its base values.\nTo balance this, we've increased its Magic Power bonus.",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "blade-armor",
+     "title": "Blade Armor",
+     "type": "buff",
+     "summary": "In previous patches, we reduced its damage against high-frequency damage Marksman heroes, so we've slightly increased its Physical Defense to balance.",
+     "body": "In previous patches, we reduced its damage against high-frequency damage Marksman heroes, so we've slightly increased its Physical Defense to balance.",
+     "link": {
+      "type": "item",
+      "slug": "blade-armor",
+      "name": "Blade Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4e199f79-9e9a-4389-8afc-8cb2174ee7b4-blade-armor-icon-1242-1.png"
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "buff",
+     "summary": "Physical Defense: 70 >> 80",
+     "body": "Physical Defense: 70 >> 80",
+     "link": {
+      "type": "item",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "athena-s-shield",
+     "title": "Athena's Shield",
+     "type": "buff",
+     "summary": "Optimized the trigger condition of this equipment.",
+     "body": "Optimized the trigger condition of this equipment.",
+     "link": {
+      "type": "item",
+      "slug": "athenas-shield",
+      "name": "Athena's Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/62552a1d-00ea-4082-bb56-56c96bf5b66a-athenas-shield-icon-1242-1.png"
+    },
+    {
+     "id": "unique-passive-shield",
+     "title": "Unique Passive - Shield",
+     "type": "buff",
+     "summary": "Now only triggered by Magic Damage from hero skills or Basic Attacks. It can still reduce all Magic Damage after being triggered.",
+     "body": "Now only triggered by Magic Damage from hero skills or Basic Attacks. It can still reduce all Magic Damage after being triggered.",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-shield",
+      "name": "Unique Passive - Shield"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessing-dire-hit",
+     "title": "Roaming Blessing - Dire Hit",
+     "type": "info",
+     "summary": "Simplified its trigger condition so that more heroes can use this Blessing.",
+     "body": "Simplified its trigger condition so that more heroes can use this Blessing.",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    },
+    {
+     "id": "unique-passive-dire-hit",
+     "title": "Unique Passive - Dire Hit",
+     "type": "info",
+     "summary": "Trigger condition: Controlling an enemy hero >> Dealing damage to an enemy hero",
+     "body": "Trigger condition: Controlling an enemy hero >> Dealing damage to an enemy hero",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    },
+    {
+     "id": "equipment-bug-fixes-overview-0-0",
+     "title": "[Equipment Bug Fixes] Overview",
+     "type": "info",
+     "summary": "Fixed an issue where the Ice Queen Wand could not slow multiple heroes simultaneously.",
+     "body": "Fixed an issue where the Ice Queen Wand could not slow multiple heroes simultaneously.",
+     "link": {
+      "type": "item",
+      "slug": "equipment-bug-fixes-overview",
+      "name": "[Equipment Bug Fixes] Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "feature-optimizations",
+   "title": "[Feature Optimizations]",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "system-feature-adjustments",
+     "title": "System Feature Adjustments",
+     "type": "info",
+     "summary": "1- The main process art revamp has completed testing and will be closed on the Advanced Server after the 08/29 update. Thank you for participating! 2- The battlefield loading optimization feature has completed testing and will be closed on the Advanced Server after the 08/29 update. Thank you for your participation! 3- A new skin is available with the Season Achievement. In the new season, achievement values will be reset. We have made adjustments to values, tasks, art int...",
+     "body": "1- The main process art revamp has completed testing and will be closed on the Advanced Server after the 08/29 update. Thank you for participating!\n2- The battlefield loading optimization feature has completed testing and will be closed on the Advanced Server after the 08/29 update. Thank you for your participation!\n3- A new skin is available with the Season Achievement. In the new season, achievement values will be reset. We have made adjustments to values, tasks, art interface, and other aspects. Come and try it out!\n4- Adjusted the trigger conditions and sound effects of the Highlight system to optimize the Highlights Notification experience.\n5- Slightly extended the preparation time after Match Found in MLBB Rising Open.\n6- Optimized the red dot notification logic and visuals for MLBB Rising Open on the Main Interface.\n7- We've optimized the Credit Score system by adding two ways to recover Credit Score: earning MVP and receiving high match performance ratings grant additional recovery. We've also displayed the requirement of a 90+ Credit Score to participate in MLBB Rising Open in the Credit Score benefits section for easier reference.",
+     "link": {
+      "type": "other",
+      "slug": "system-feature-adjustments",
+      "name": "System Feature Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "ranked-mode",
+     "title": "Ranked Mode",
+     "type": "info",
+     "summary": "S37 will end at 21:59:59 on 08/28 (Server Time). S38 will start from 00:00:00 on 08/29 (Server Time). Complete Ranked matches to claim rewards, including S38 Seasonal Skin: Valentina \"Grand Gala\" and S38 Avatar Border \"Abyss Reborn\". We wish you an enjoyable gaming experience and smooth rank progression!",
+     "body": "S37 will end at 21:59:59 on 08/28 (Server Time).\nS38 will start from 00:00:00 on 08/29 (Server Time). Complete Ranked matches to claim rewards, including S38 Seasonal Skin: Valentina \"Grand Gala\" and S38 Avatar Border \"Abyss Reborn\".\nWe wish you an enjoyable gaming experience and smooth rank progression!",
+     "link": {
+      "type": "other",
+      "slug": "ranked-mode",
+      "name": "Ranked Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "lane-matchmaking-optimization",
+     "title": "Lane Matchmaking Optimization",
+     "type": "info",
+     "summary": "Roaming Blessing triggers automatically when entering the Roaming Lane. Players in the Roaming Lane during Team Play enjoy roaming privileges: if the match is lost, players who matched with the roaming lane will provide extra Protection Points to all players in the lobby.",
+     "body": "Roaming Blessing triggers automatically when entering the Roaming Lane.\nPlayers in the Roaming Lane during Team Play enjoy roaming privileges: if the match is lost, players who matched with the roaming lane will provide extra Protection Points to all players in the lobby.",
+     "link": {
+      "type": "other",
+      "slug": "lane-matchmaking-optimization",
+      "name": "Lane Matchmaking Optimization"
+     },
+     "image": null
+    },
+    {
+     "id": "draft-pick-mode-unlock-condition-adjustments",
+     "title": "Draft Pick Mode Unlock Condition Adjustments",
+     "type": "info",
+     "summary": "The unlock conditions for Draft Pick mode in the Advanced Server will be adjusted to players ranked Epic or higher. This change is expected to remain in effect until 00:00 (Server Time) on 09/12/2025.",
+     "body": "The unlock conditions for Draft Pick mode in the Advanced Server will be adjusted to players ranked Epic or higher. This change is expected to remain in effect until 00:00 (Server Time) on 09/12/2025.",
+     "link": {
+      "type": "other",
+      "slug": "draft-pick-mode-unlock-condition-adjustments",
+      "name": "Draft Pick Mode Unlock Condition Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "event-updates",
+   "title": "Event Updates",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 08/29/2025 05:01:00 to 09/05/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Masha, Ling, Argus, Angela, Diggie, Hanzo, Bane, and Lolita.",
+     "body": "Server Time 08/29/2025 05:01:00 to 09/05/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Masha, Ling, Argus, Angela, Diggie, Hanzo, Bane, and Lolita.",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  }
+ }
+}

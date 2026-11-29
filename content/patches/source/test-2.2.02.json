@@ -1,0 +1,1242 @@
+{
+ "server": "test",
+ "version": "2.2.02",
+ "slug": "2-2-02-advanced",
+ "title": "Patch Notes 2.2.02 — Advance Server",
+ "summary": "",
+ "released": "2026-07-17",
+ "sourceUpdated": "2026-09-29T04:45:30.664Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on July 17, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHero with major changes in this patch: Aldous (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Aldous (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldous's reliance on Skill 1 stacks for damage forced him to farm passively in the early game, leaving him completely out of sync with the team's pace.\nTo improve his early-game combat capability and income while retaining his core gameplay, we've optimized the mechanics of gaining stacks by killing minions with Skill 1.\n[Passive] (↑)\nGains a shield on the 3rd Basic Attack, Cooldown: 5s >> Gains a shield on the next Basic Attack every 8s\n[Skill 1] (↑)\nNew Effect: Gains 20% Movement Speed when moving toward enemy heroes while the skill is active.\nNew Effect: Gains 4 stacks of Soul Steal if the attack hits an enemy hero.\n[Skill 2] (~)\nRemoved the Movement Speed boost.\nBase Damage: 100-200 >> 200-300\nMax Damage: 200-400 >> 400-600",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "A. [Main Interface Clarity Optimizations]",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "To make the Main Interface cleaner and more intuitive, we have made the following optimizations:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-2",
+     "title": "Simplified the status information in the Main Interface's Friend List.",
+     "type": "info",
+     "summary": null,
+     "body": "Simplified the status information in the Main Interface's Friend List.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-3",
+     "title": "Streamlined the resource bar at the top of the Main Interface. Tickets are no longer shown.",
+     "type": "info",
+     "summary": null,
+     "body": "Streamlined the resource bar at the top of the Main Interface. Tickets are no longer shown.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "B. [New Custom Setups]",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "To better accommodate player preferences, we've added custom layouts for medium and large buttons in the Custom UI.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "C. [Season Achievements]",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Optimized the completion conditions and descriptions of some newly added achievement tasks.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the completion conditions and descriptions of some newly added achievement tasks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-2",
+     "title": "Your current progress and claimed rewards will not be affected.",
+     "type": "info",
+     "summary": null,
+     "body": "Your current progress and claimed rewards will not be affected.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-3",
+     "title": "Added special season carryover effects and effective time to the reward preview screen.",
+     "type": "info",
+     "summary": null,
+     "body": "Added special season carryover effects and effective time to the reward preview screen.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-4",
+     "title": "Added the [Claim All] feature, allowing you to claim multiple task rewards at once.",
+     "type": "info",
+     "summary": null,
+     "body": "Added the [Claim All] feature, allowing you to claim multiple task rewards at once.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-5",
+     "title": "Fixed issues related to the [Prioritize Flex Pro Style Plate] feature.",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed issues related to the [Prioritize Flex Pro Style Plate] feature.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-007",
+   "title": "D. [Battle Achievement Interface]",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-007-1",
+     "title": "The teammate achievement screen will now appear just 2s after the hero entrance animation, shortening the overall flow.",
+     "type": "info",
+     "summary": null,
+     "body": "The teammate achievement screen will now appear just 2s after the hero entrance animation, shortening the overall flow.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-2",
+     "title": "Obtaining the [Supreme Medal] for the first time will trigger a tutorial on this screen.",
+     "type": "info",
+     "summary": null,
+     "body": "Obtaining the [Supreme Medal] for the first time will trigger a tutorial on this screen.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-3",
+     "title": "Battle Achievements will now be categorized. When multiple highlight achievements of the same type are obtained, the one with the highest level will be displaye",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Achievements will now be categorized. When multiple highlight achievements of the same type are obtained, the one with the highest level will be displayed by default.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-4",
+     "title": "Optimized the [Share Image] feature, removed the interactive buttons, and streamlined the shared content.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the [Share Image] feature, removed the interactive buttons, and streamlined the shared content.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "E. [Highlight Icon]",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "When more than 3 Highlight Icons are obtained, they will be collapsed and the amount will be displayed.",
+     "type": "info",
+     "summary": null,
+     "body": "When more than 3 Highlight Icons are obtained, they will be collapsed and the amount will be displayed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-2",
+     "title": "A tutorial will be triggered upon obtaining a highlight for the first time.",
+     "type": "info",
+     "summary": null,
+     "body": "A tutorial will be triggered upon obtaining a highlight for the first time.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-009",
+   "title": "F. [Highlight Notification]",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-009-1",
+     "title": "We've slightly reduced the trigger values for Highlights Notifications in matches below Epic rank to reduce the difference in trigger rates across different ran",
+     "type": "info",
+     "summary": null,
+     "body": "We've slightly reduced the trigger values for Highlights Notifications in matches below Epic rank to reduce the difference in trigger rates across different ranks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-2",
+     "title": "Only Highlights Notifications displayed in the main notification area will trigger the emote auto-send feature.",
+     "type": "info",
+     "summary": null,
+     "body": "Only Highlights Notifications displayed in the main notification area will trigger the emote auto-send feature.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-3",
+     "title": "Removed the target avatar on the right side of some Highlights Notifications.",
+     "type": "info",
+     "summary": null,
+     "body": "Removed the target avatar on the right side of some Highlights Notifications.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-4",
+     "title": "Optimized text clarity in the Highlights Notification area by adjusting the colors of backgrounds and fonts.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized text clarity in the Highlights Notification area by adjusting the colors of backgrounds and fonts.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-011",
+   "title": "A. Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-011-1",
+     "title": "Hero Balance Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Based on recent hero win rates and pick rates in Brawl, we've made balance adjustments to certain heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-50",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed an issue where the HP Regen values for Uranus, Lunox, Ixia, Estes, and Aamon were abnormal.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-011-2",
+     "title": "Aamon (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: +12% >> +16%",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-3",
+     "title": "Akai (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -16% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-4",
+     "title": "Alucard (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -4%\nNew: Damage Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-5",
+     "title": "Balmond (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -10% >> -4%",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-6",
+     "title": "Baxia (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -20% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-7",
+     "title": "Cecilion (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: -8% >> -4%",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-8",
+     "title": "Cici (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -10% >> -8%",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-9",
+     "title": "Claude (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -6%",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-10",
+     "title": "Cyclops (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Taken +6%",
+     "link": {
+      "type": "hero",
+      "slug": "cyclops",
+      "name": "Cyclops"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6764f6bf-d898-48ae-99a8-b57e5a69e8c9-cyclops-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-11",
+     "title": "Dyrroth (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Dealt: +20% >> +14%",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-12",
+     "title": "Estes (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Healing Effect: -40% >> -30%",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-13",
+     "title": "Franco (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced his skill cooldown and mana cost.",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-14",
+     "title": "Fredrinn (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -8% >> -6%",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-15",
+     "title": "Hanabi (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: +16% >> +18%",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-16",
+     "title": "Hanzo (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Taken: -14% >> -20%",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-17",
+     "title": "Harley (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken -6%",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-18",
+     "title": "Hirara (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Dealt +14%\nDamage Taken -6%",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-19",
+     "title": "Ixia (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: -20% >> -18%",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-20",
+     "title": "Jawhead (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: +12% >> +14%",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-21",
+     "title": "Julian (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Removed: Damage Dealt +4%",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-22",
+     "title": "Kaja (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -16% >> -10%",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-23",
+     "title": "Kalea (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: +6% >> +14%",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-24",
+     "title": "Khufra (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -16% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-25",
+     "title": "Lapu-Lapu (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: +12% >> +18%",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-26",
+     "title": "Lukas (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -2%\nNew: Damage Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-27",
+     "title": "Lunox (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Dealt: +8% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-28",
+     "title": "Martis (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Dealt: +8% >> +6%",
+     "link": {
+      "type": "hero",
+      "slug": "martis",
+      "name": "Martis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1ff48b9d-ee3f-43da-a4d3-bdc4068377b4-martis-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-29",
+     "title": "Minotaur (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-30",
+     "title": "Nana (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Damage Dealt: -4% >> -10%\nNew: Damage Taken -6%",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-31",
+     "title": "Natan (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Dealt: -10% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-32",
+     "title": "Novaria (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken -6%",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-33",
+     "title": "Obsidia (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -4%",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-34",
+     "title": "Paquito (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Dealt: +10% >> +4%",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-35",
+     "title": "Pharsa (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken -4%",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-36",
+     "title": "Phoveus (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Taken +6%",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-37",
+     "title": "Roger (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Dealt: +10% >> +6%",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-38",
+     "title": "Selena (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken -4%",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-39",
+     "title": "Silvanna (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -4%\nDamage Taken: -10% >> -8%",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-40",
+     "title": "Sora (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -2%\nNew: Damage Taken +6%",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-41",
+     "title": "Terizla (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: +6% >> +14%",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-42",
+     "title": "Thamuz (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -10% >> -6%",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-43",
+     "title": "Uranus (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Removed: Healing Effect -8%",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-44",
+     "title": "Valir (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "New: Damage Dealt -6%",
+     "link": {
+      "type": "hero",
+      "slug": "valir",
+      "name": "Valir"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fc2516a8-675d-4f8b-bc49-dadafba20a29-valir-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-45",
+     "title": "Vexana (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken +6%\nRemoved: Cooldown +10%",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-46",
+     "title": "Xavier (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Taken -4%",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-47",
+     "title": "Yu Zhong (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage Taken: -10% >> -4%",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-48",
+     "title": "Zhask (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Damage Taken: +20% >> +16%",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-011-49",
+     "title": "Zhuxin (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "New: Damage Dealt +10%\nDamage Taken -16% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-012",
+   "title": "B. Survival Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-012-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "In response to players' continuous calls for the return of Survival Mode, we've completely revamped the classic Survival Mode and brought it back.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "cyclops": {
+   "passive": "Starlit Hourglass",
+   "skill_1": "Stardust Shock",
+   "skill_2": "Planets Attack",
+   "ultimate": "Star Power Lockdown"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "khufra": {
+   "passive": "Spell Curse",
+   "skill_1": "Tyrant's Revenge",
+   "skill_2": "Bouncing Ball",
+   "ultimate": "Tyrant's Rage"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "martis": {
+   "passive": "Asura's Wrath",
+   "skill_1": "Asura Aura",
+   "skill_2": "Mortal Coil",
+   "ultimate": "Decimation"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  },
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "valir": {
+   "passive": "Ashing",
+   "skill_1": "Burst Fireball",
+   "skill_2": "Searing Torrent",
+   "ultimate": "Vengeance Flame"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  },
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  }
+ }
+}

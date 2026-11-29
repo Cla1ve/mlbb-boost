@@ -71,6 +71,12 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu54.6%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond53.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html)December 25, 2025_▲_Buff
+
+Optimized Queen's Wings' Passive - Demonize. This effect now requires taking damage from enemy heroes to trigger.
+
 ## Story
 
 > The Queen offered her royal blood to the dwellers of the Abyss, and the once savage underground kingdom thrived under her wings.

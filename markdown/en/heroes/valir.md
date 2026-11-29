@@ -27,7 +27,7 @@ Ban rate
 
 4.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -273,6 +273,30 @@ Cooldown **36 Mana Cost: 100 s**
 
 Valir removes all debuffs on himself and gains 40% Movement Speed that decays over 3s. Meanwhile, he conjures 4 Vengeance Flames that enhance Burst Fireball and Searing Torrent for 9s.
 
+## Valir patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#valir)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1 cooldown in the mid and late game.
+
+#### Attributes_▼_
+
+-   Base HP2395→2380
+-   Base Physical Defense20→17
+-   Physical Defense Growth4.1→4
+-   Movement Speed245→250
+
+#### ![](/images/mlbb/skills/valir-1.webp)Skill 1_▲_
+
+-   Recharge Interval9s at all levels→9-7s
+-   Mana Cost50-90→45-70
+
+#### ![](/images/mlbb/skills/valir-2.webp)Skill 2_▲_
+
+-   Mana Cost80-110→75-100
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Valir counters
 
 ### Who counters Valir
@@ -324,3 +348,7 @@ Tier A, #19 of 133 heroes and #5 among mages. The tier counts how often the hero
 What is the best build for Valir?
 
 The most popular ranked build: Glowing Wand, Ice Queen Wand and Wishing Lantern as core items, the Common emblem with Inspire, Festival of Blood and Impure Rage, and Flicker. It wins 59.43% of matches.
+
+When was Valir last changed?
+
+In patch 2.1.61 (March 11, 2026) Valir was buffed.

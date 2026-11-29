@@ -1,0 +1,428 @@
+{
+ "server": "test",
+ "version": "1.9.56",
+ "slug": "1-9-56-advanced",
+ "title": "Patch Notes 1.9.56",
+ "summary": "Advanced Server update introducing 2025 New Battlefield Effects and Revamped Kimmy.",
+ "released": "2025-01-23",
+ "sourceUpdated": "2026-06-25T03:59:08.368Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "The 2025 New Battlefield Effects are coming!! The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We will also gradually introduce new battlefield effects for testing. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through [Layla's Workshop]. This feature will not be available immediately after the Patch update. We will enab...",
+     "body": "The 2025 New Battlefield Effects are coming!! The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We will also gradually introduce new battlefield effects for testing. We hope you'll try them out and share\nyour feedback with us. We'll keep communicating with you through [Layla's Workshop]. This feature will not be available immediately after the Patch update. We will enable it after confirming the Patch's stability.\nBadang, Grock, and Ling will be temporarily unavailable when this feature is enabled. We will fix the related issues as soon as possible and make these heroes available in a future Patch.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "revamped-heroes-hero-adjustments",
+   "title": "Revamped Heroes & Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "heroes",
+     "title": "Heroes",
+     "type": "info",
+     "summary": null,
+     "body": "Heroes",
+     "link": {
+      "type": "hero",
+      "slug": "heroes",
+      "name": "Heroes"
+     },
+     "image": null
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "info",
+     "summary": "In this revamp, we aim to give Kimmy the following characteristics: 1- Enhanced Basic Attacks are now easier to cast and no longer require an additional skill slot. 2- Survival skills now better match the hero's image and design, without counter-intuitive mechanics.",
+     "body": "In this revamp, we aim to give Kimmy the following characteristics:\n1- Enhanced Basic Attacks are now easier to cast and no longer require an additional skill slot.\n2- Survival skills now better match the hero's image and design, without counter-intuitive mechanics.\n3- Given the Ultimate's extremely long range, we've added crowd control effects, allowing Kimmy to actively initiate team fights, rather than having Ultimate function solely as a damage-dealing skill.\n4- Made enhanced Basic Attacks more unstoppable.\n[Passive: Aerial Dominance]\nKimmy can move and aim in different directions when using her Spray Gun, but cannot lock on to a specific enemy. Kimmy's Spray Gun attack deals Magic Damage. Hitting enemy heroes restores Starlium. At max Starlium, Kimmy's Basic Attacks are enhanced to deal more damage and pierce through targets.\n[Skill 1: Anti-Grav Thruster]\nKimmy uses her jetpack to take flight, passing through terrain and gaining Movement Speed boost. During the flight, she fires Chemical Bolts at nearby enemies, dealing Magic Damage.\n[Skill 2: Starlium Beam]\nKimmy fires a Starlium Beam in a target direction, dealing Magic Damage to enemies in the path and slowing them down. The beam illuminates the surrounding area, providing vision.\n[Ultimate: Traction Pulse]\nKimmy charges and fires a Traction Pulse in a target direction. Upon hitting an enemy or reaching its max range, the Traction Pulse explodes, deals Magic Damage to nearby enemies, and creates a force field that slows down enemies within. After a short delay, the field contracts, pulling all enemies to its\ncenter.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "sun",
+     "title": "Sun",
+     "type": "buff",
+     "summary": "[Ultimate] (↑) New in-battle Ultimate effects for Revamped Yi Sun-shin are now available. When an enemy hero exposes their position to Revamped Yi Sun-shin, a special marker will appear as a reminder.",
+     "body": "[Ultimate] (↑)\nNew in-battle Ultimate effects for Revamped Yi Sun-shin are now available.\nWhen an enemy hero exposes their position to Revamped Yi Sun-shin, a special marker will appear as a reminder.\nIn the second phase of the Ultimate, hitting enemies with the turtle ship will immediately trigger the Weapon Mastery effect.\nHero Adjustments\nChanges to Kalea, Revamped Yi Sun-shin, Revamped Rafaela, Revamped Gloo, Chip, Leomord, Lord, and Medal Points have been re-released on the Advanced Server.\nWe will be optimizing skins for Terizla and Lylia. During this process, all skins for these heroes will be temporarily disabled on the Advanced Server.\nThe following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": "We aim to reduce Zhuxin's control abilities while compensating with increased damage. [Passive] (~) Max Stacks: 20 >> 15",
+     "body": "We aim to reduce Zhuxin's control abilities while compensating with increased damage.\n[Passive] (~)\nMax Stacks: 20 >> 15\nMana Regen per Stack: 4% >> 5%\n[Skill 2] (~)\nMana Cost: 90-120 >> 110-145\nExtra Damage: 270-645 + 150% of Magic Power >> 300-850 + 165% of Magic Power\nSkill 2 reveals the entire Bush >> Only reveals the vision of targets hit by Skill 2",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "kalea",
+     "title": "Kalea",
+     "type": "buff",
+     "summary": "Improved controllability of the Ultimate's slam move. [Ultimate] (↑) During the slam move, you can now use the left joystick to change the landing spot at any time.",
+     "body": "Improved controllability of the Ultimate's slam move.\n[Ultimate] (↑)\nDuring the slam move, you can now use the left joystick to change the landing spot at any time.",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": "We want to enhance the impact of the Sacred Beast's Shockwave Blast. [Ultimate] (↑) Shockwave Blast's explosion now damages all enemies in range (previously only damaged the first target hit).",
+     "body": "We want to enhance the impact of the Sacred Beast's Shockwave Blast.\n[Ultimate] (↑)\nShockwave Blast's explosion now damages all enemies in range (previously only damaged the first target hit).",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": "We've reverted the changes to Rafaela's Skill 2 and optimized the usability of her Passive. [Passive] (~) When the skill is available, its icon will move to the center of the screen.",
+     "body": "We've reverted the changes to Rafaela's Skill 2 and optimized the usability of her Passive.\n[Passive] (~)\nWhen the skill is available, its icon will move to the center of the screen.\n[Skill 1] (↑)\nCooldown: 4s >> 5-3s\nConsecutive Hits Time Limit: 5s >> 6s\n[Skill 2] (~)\nReverted to match the Official Server.",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "pharsa",
+     "title": "Pharsa",
+     "type": "buff",
+     "summary": "Pharsa's Passive triggered too slowly in the mid-to-late game, so we've reduced the trigger interval in this phase to improve Pharsa's mid-to-late-game performance. [Skill 1] (↑) New Effect: Reveals marked enemies' position.",
+     "body": "Pharsa's Passive triggered too slowly in the mid-to-late game, so we've reduced the trigger interval in this phase to improve Pharsa's mid-to-late-game performance.\n[Skill 1] (↑)\nNew Effect: Reveals marked enemies' position.\n[Ultimate] (↑)\nNew Passive: Each level-up reduces the interval of Spiritual Unity by 1s.",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "We want Leomord's Skill in the mounted state to deal Extra Damage to high-HP targets, leveraging his Passive advantage to secure kills with Crit Basic Attacks. [Skill 1 (Human Form)] (↓) 450-850 (+130% of Total Physical Attack) + 8%-10.5% of target's current HP >> 450-850 (+ 120% of Total Physical Attack) + 7.5%-10% of target's current HP",
+     "body": "We want Leomord's Skill in the mounted state to deal Extra Damage to high-HP targets, leveraging his Passive advantage to secure kills with Crit Basic Attacks.\n[Skill 1 (Human Form)] (↓)\n450-850 (+130% of Total Physical Attack) + 8%-10.5% of target's current HP >> 450-850 (+ 120% of Total Physical Attack) + 7.5%-10% of target's current HP\n[Skill 1 (Mounted)] (↑)\n325-600 (+120% of Total Physical Attack) >> 250-500 (+100% of Total Physical Attack) +\n7.5%-10% of target's current HP",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "johnson",
+     "title": "Johnson",
+     "type": "buff",
+     "summary": "We aim to enhance Johnson's team utility. [Skill 2] (↑) Base Damage: 80-180 >> 120-220",
+     "body": "We aim to enhance Johnson's team utility.\n[Skill 2] (↑)\nBase Damage: 80-180 >> 120-220\nRemoved Effect: 60% Extra Damage to Creeps\nRemoved Effect: 15% Damage Increase per hit (up to 3 times).\nNew Effect: Each hit reduces the target's Magic Defense by 10% (up to 3 stacks, lasting for 2s).\nSlow Effect: 20% Slow Effect for 0.5s >> Each hit reduces the target's Movement Speed by 10% (up to 3 stacks, lasting for 2s)",
+     "link": {
+      "type": "hero",
+      "slug": "johnson",
+      "name": "Johnson"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0f91d1b7-20d1-40a3-8dfe-b5ba74b5f487-johnson-head-icon-1242-1.png"
+    },
+    {
+     "id": "akai",
+     "title": "Akai",
+     "type": "buff",
+     "summary": "Improved Akai's damage output and control capabilities in the mid-to-late game. [Ultimate] (↑) Cooldown: 55s at all levels >> 55s-45s",
+     "body": "Improved Akai's damage output and control capabilities in the mid-to-late game.\n[Ultimate] (↑)\nCooldown: 55s at all levels >> 55s-45s\nDamage: 200+450 + 100% of Extra Physical Attack (subsequent impacts only deal 50% damage) >> 100-200 + 50% of Total Physical Attack (subsequent impacts deal full damage)",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "granger",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": "Slightly reduced Granger's mobility and made his Ultimate more dodgeable. [Skill 1] (↓) Speed Boost: 15% >> 10%",
+     "body": "Slightly reduced Granger's mobility and made his Ultimate more dodgeable.\n[Skill 1] (↓)\nSpeed Boost: 15% >> 10%\n[Ultimate] (↓)\nBullet Speed: 15 >> 12",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "beatrix",
+     "title": "Beatrix",
+     "type": "adjust",
+     "summary": "In the current patch, Beatrix's Bennett outshines her other weapons. We aim to balance the effectiveness of her different weapons. [Basic Attack] (↓) Bennett's Basic Attack Damage: 232%-330% of Total Physical Attack >> 230%-300% of Total Physical Attack",
+     "body": "In the current patch, Beatrix's Bennett outshines her other weapons. We aim to balance the effectiveness of her different weapons.\n[Basic Attack] (↓)\nBennett's Basic Attack Damage: 232%-330% of Total Physical Attack >> 230%-300% of Total Physical Attack\nNibiru's Attack Effect inheritance ratio per bullet: 22% >> 25%\nWesker's Attack Effect inheritance ratio per bullet: 22% >> 35%\nFixed an issue where some bullets of Basic Attacks with Wesker would be lost at certain distances.\n[Ultimate] (↑)\nUltimate (Wesker) Cooldown: 32-24s >> 20-12s",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": null,
+     "body": "Battlefield Effect Test",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-rules",
+     "title": "Battlefield Effect Rules",
+     "type": "info",
+     "summary": "1- The battlefield effect mechanism is only available in Pick & Ban matches in the Ranked mode, and the battlefield effect for each match is random. 2- After matchmaking is successful, you'll be notified of the battlefield effect for the current match. The battlefield effect description can still be viewed during the Pick & Ban phase. 3- The battlefield effect will activate the 5-minute mark and remain active until the end of the match.",
+     "body": "1- The battlefield effect mechanism is only available in Pick & Ban matches in the Ranked mode, and the battlefield effect for each match is random.\n2- After matchmaking is successful, you'll be notified of the battlefield effect for the current match. The battlefield effect description can still be viewed during the Pick & Ban phase.\n3- The battlefield effect will activate the 5-minute mark and remain active until the end of the match.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-rules",
+      "name": "Battlefield Effect Rules"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effects-tested-in-this-patch",
+     "title": "Battlefield Effects Tested in This Patch",
+     "type": "info",
+     "summary": "1- Boulder Shatter: Multiple obstacles on the map become thinned or broken, making them easier to pass through. Heroes without movement skills can now move more freely. 2- Danger at Every Turn: Existing bushes on the map are extended and new ones are added, providing more opportunities for ambush. 3- Overcharge Zone: Neutral Lord/Turtle gains significantly enhanced survivability and damage. When in combat, they create an Overcharge Zone around them, granting heroes within...",
+     "body": "1- Boulder Shatter: Multiple obstacles on the map become thinned or broken, making them easier to pass through. Heroes without movement skills can now move more freely.\n2- Danger at Every Turn: Existing bushes on the map are extended and new ones are added, providing more opportunities for ambush.\n3- Overcharge Zone: Neutral Lord/Turtle gains significantly enhanced survivability and damage. When in combat, they create an Overcharge Zone around them, granting heroes within massive Cooldown Reduction, Attack Speed, and Mana Regen bonuses.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effects-tested-in-this-patch",
+      "name": "Battlefield Effects Tested in This Patch"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-3-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "We have optimized the effect descriptions of the 4 [Movement] Blessings of Roaming equipment: After purchase, the hero cannot gain EXP or Gold from Minions and Creeps >> >> After purchase, the hero cannot gain EXP or Gold from Minions and Creeps when there are allied heroes nearby",
+     "body": "We have optimized the effect descriptions of the 4 [Movement] Blessings of Roaming equipment: After purchase, the hero cannot gain EXP or Gold from Minions and Creeps >> >> After purchase, the hero cannot gain EXP or Gold from Minions and Creeps when there are allied heroes nearby",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "main-interface-optimizations",
+     "title": "Main Interface Optimizations",
+     "type": "info",
+     "summary": "We've optimized the Main Interface, with several less-used features now grouped under a new button in the top-right corner. 1- Inventory, Live, Leaderboards, and Tournament can now be found under the new button in the top-right corner. 2- The StarLight button has been moved to the bottom-left corner of the Main Interface.",
+     "body": "We've optimized the Main Interface, with several less-used features now grouped under a new button in the top-right corner.\n1- Inventory, Live, Leaderboards, and Tournament can now be found under the new button in the top-right corner.\n2- The StarLight button has been moved to the bottom-left corner of the Main Interface.\n3- These optimizations will be effective from 02/07 to 02/21. During this period, the Level Growth and Mentorship features will be temporarily unavailable. You can continue completing these tasks after the optimization period ends.",
+     "link": {
+      "type": "system",
+      "slug": "main-interface-optimizations",
+      "name": "Main Interface Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "activity-events-adjustments",
+     "title": "Activity Events Adjustments",
+     "type": "info",
+     "summary": "Adjusted the activity events. You can now earn better rewards from fewer daily matches. 1- Battle Chest, Free Chest, and Daily Quests have been merged into the Bang Bang Card system. 2- You'll get a Bang Bang Card after each match and obtain a random reward from it. There're also chances to directly obtain a skin or a hero.",
+     "body": "Adjusted the activity events. You can now earn better rewards from fewer daily matches.\n1- Battle Chest, Free Chest, and Daily Quests have been merged into the Bang Bang Card system.\n2- You'll get a Bang Bang Card after each match and obtain a random reward from it. There're also chances to directly obtain a skin or a hero.\n3- These optimizations will be effective from 02/07 to 02/21. During this period, the Level Growth and Mentorship features will be temporarily unavailable. You can continue completing these tasks after the optimization period ends.",
+     "link": {
+      "type": "system",
+      "slug": "activity-events-adjustments",
+      "name": "Activity Events Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "others",
+     "title": "Others",
+     "type": "info",
+     "summary": "The hero switching feature is now being tested on the Advanced Server. Go to Ranked mode - Season Info - Timeless Captures to view and switch your Main Interface hero.",
+     "body": "The hero switching feature is now being tested on the Advanced Server. Go to Ranked mode - Season Info - Timeless Captures to view and switch your Main Interface hero.",
+     "link": {
+      "type": "system",
+      "slug": "others",
+      "name": "Others"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "radiant-golden-base",
+     "title": "Radiant Golden Base",
+     "type": "info",
+     "summary": null,
+     "body": "Radiant Golden Base",
+     "link": {
+      "type": "event",
+      "slug": "radiant-golden-base",
+      "name": "Radiant Golden Base"
+     },
+     "image": null
+    },
+    {
+     "id": "available-from-01-24-2025-to-02-02-2025-server-time",
+     "title": "Available from 01/24/2025 to 02/02/2025 (Server Time)",
+     "type": "info",
+     "summary": "During the event, participate in Ranked matches to earn extra Vanguard Coins! There's also a small chance to trigger the special Golden Base mode, where you can earn even more Vanguard Coins! During the event, special in-match tasks are also waiting for you! Complete them to earn Vanguard Coins. Please check the event interface for details! Vanguard Coins will be automatically distributed after each match, with the winning team receiving extra Vanguard Coins! Fight for vic...",
+     "body": "During the event, participate in Ranked matches to earn extra Vanguard Coins! There's also a small chance to trigger the special Golden Base mode, where you can earn even more Vanguard Coins!\nDuring the event, special in-match tasks are also waiting for you! Complete them to earn Vanguard Coins. Please check the event interface for details!\nVanguard Coins will be automatically distributed after each match, with the winning team receiving extra Vanguard Coins! Fight for victory!\nPlease note: Players can earn up to 100 Vanguard Coins per day through this event, with a maximum total of 300 Vanguard Coins throughout the event period.",
+     "link": {
+      "type": "event",
+      "slug": "available-from-01-24-2025-to-02-02-2025-server-time",
+      "name": "Available from 01/24/2025 to 02/02/2025 (Server Time)"
+     },
+     "image": null
+    },
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 01/24/2025 05:01:00 to 01/31/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Hanzo, Helcurt, Minsithar, Luo Yi, Joy, Chang'e, Floryn, Gatotcaca 6 Extra StarLight Member Heroes: Esmeralda, Hayabusa, Baxia, Masha, Uranus, Zhask",
+     "body": "Server Time 01/24/2025 05:01:00 to 01/31/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Hanzo, Helcurt, Minsithar, Luo Yi, Joy, Chang'e, Floryn, Gatotcaca\n6 Extra StarLight Member Heroes: Esmeralda, Hayabusa, Baxia, Masha, Uranus, Zhask",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "johnson": {
+   "passive": "Electro Airbag",
+   "skill_1": "Impact Wrench",
+   "skill_2": "Electromagnetic Waves",
+   "ultimate": "Full Throttle"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  }
+ }
+}

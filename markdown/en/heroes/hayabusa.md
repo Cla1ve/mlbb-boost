@@ -27,7 +27,7 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -332,6 +332,59 @@ Hayabusa blends into the shadows and launches 6 single-target attacks on enemies
 
 The attacks prioritize enemies with Shadow Mark and each will consume a mark to deal 90 (+40% Extra Physical Attack) extra Physical Damage. Shadow Kill does not apply Shadow Mark.
 
+## Hayabusa patch history
+
+#### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#hayabusa)August 25, 2026_▲_Buff
+
+We noticed that as an Assassin, Hayabusa's Skill 1 damage was a bit low and Skill 2 was hard to land. Most of his strength came from Ultimate, a skill that requires little execution, which didn't match his ninja identity. So we've made some adjustments to Hayabusa.
+
+#### ![](/images/mlbb/skills/hayabusa-1.webp)Skill 1_▲_
+
+-   Damage220-280 (+75% Extra Physical Attack)→220-300 (+75%-85% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/hayabusa-2.webp)Skill 2_▲_
+
+-   Phantom's Hitbox Width0.8→1.0
+-   Note: Experience Optimization: Increased the aim panning for Skill 2.
+
+#### ![](/images/mlbb/skills/hayabusa-3.webp)Skill 3_▼_
+
+-   Attack Damage140 (+ 32% Extra Physical Attack)→130 (+30% Extra Physical Attack)
+-   Extra Damage With Shadow Mark90-150 (+40%-60% Extra Physical Attack)→90-120 (+ 40%-50% Extra Physical Attack)
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#hayabusa)August 4, 2026_▲_Buff
+
+We noticed that as an Assassin, Hayabusa's Skill 1 damage was a bit low and Skill 2 was hard to land. Most of his strength came from Ultimate, a skill that requires little execution, which didn't match his ninja identity. So we've made some adjustments to Hayabusa.
+
+#### ![](/images/mlbb/skills/hayabusa-1.webp)Skill 1_▲_
+
+-   Damage220-280 (+75% Extra Physical Attack)→220-300 (+75%-85% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/hayabusa-2.webp)Skill 2_▲_
+
+-   Phantom's Hitbox Width0.8→1.0
+-   Experience Optimization: Increased the aim panning for Skill 2.
+
+#### ![](/images/mlbb/skills/hayabusa-3.webp)Skill 3_▼_
+
+-   Attack Damage140 (+ 32% Extra Physical Attack)→130 (+30% Extra Physical Attack)
+-   Extra Damage With Shadow Mark90-150 (+40%-60% Extra Physical Attack)→90-120 (+ 40%-50% Extra Physical Attack)
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#hayabusa)December 25, 2025_▼_Nerf
+
+Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we've reduced its distance. To compensate, we've also increased his skill cast frequency.
+
+#### ![](/images/mlbb/skills/hayabusa-2.webp)Skill 2_▼_
+
+-   Reduced Hayabusa's and his phantoms' travel distance by 20%.
+-   Cooldown20-16s→16-14s
+
+#### ![](/images/mlbb/skills/hayabusa-3.webp)Ultimate_▲_
+
+-   Cooldown50s→40s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Hayabusa counters
 
 ### Who counters Hayabusa
@@ -383,3 +436,7 @@ Tier C, #79 of 133 heroes and #17 among assassins. The tier counts how often the
 What is the best build for Hayabusa?
 
 The most popular ranked build: Hunter Strike, War Axe and Malefic Roar as core items, the Assassin emblem with Thrill, Seasoned Hunter and War Cry, and Retribution. It wins 51.40% of matches.
+
+When was Hayabusa last changed?
+
+In patch 2.1.95a (August 25, 2026) Hayabusa was buffed.

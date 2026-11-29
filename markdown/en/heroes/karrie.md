@@ -27,7 +27,7 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,46 @@ Cooldown **35 Mana Cost: 100 s**
 
 Karrie enters Dual Wield state for 10s, gaining 30% Movement Speed. Each Basic Attack deals 50 (+50% Total Physical Attack) Physical Damage and throws 2 lightwheels that inherit a portion of Attack Effects.
 
+## Karrie patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#karrie)November 11, 2026_◆_Adjusted
+
+Improved Karrie's combat ability during her Ultimate, and adjusted Skill 1 to focus more on slowing enemies and forcing them to reposition in the late game. We also improved the clarity and trigger logic of some of her skills.
+
+#### ![](/images/mlbb/skills/karrie-1.webp)Skill 1_▼_
+
+-   Optimized the sphere's visual effects and collision detection frequency, making it easier for both allies and enemies to tell whether Skill 1 will hit them.
+-   Physical Attack Bonus (Base Damage)90%→20%
+-   Physical Attack Bonus (Sustained Damage)20%→10%
+
+#### ![](/images/mlbb/skills/karrie-2.webp)Skill 2_▲_
+
+-   Now detects nearby enemy heroes throughout the dash. If no enemy heroes are detected, it detects creeps and minions at the end of the dash.
+
+#### ![](/images/mlbb/skills/karrie-3.webp)Ultimate_▲_
+
+-   Base Damage per Lightwheel40→50
+-   Movement Speed Boost during Ultimate20%→30%
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#karrie)April 22, 2026_▼_Nerf
+
+Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2278→2320
+-   HP Growth165→160
+
+#### ![](/images/mlbb/skills/karrie-1.webp)Skill 1_▼_
+
+-   Mana Cost40-65→65 at all levels
+
+#### ![](/images/mlbb/skills/karrie-3.webp)Ultimate_▼_
+
+-   Mana Cost70-90→100-150
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Karrie counters
 
 ### Who counters Karrie
@@ -377,3 +417,7 @@ Tier C, #86 of 133 heroes and #17 among marksmen. The tier counts how often the 
 What is the best build for Karrie?
 
 The most popular ranked build: Corrosion Scythe, Golden Staff and Demon Hunter Sword as core items, the Fighter emblem with Swift, Festival of Blood and Quantum Charge, and Flicker. It wins 55.90% of matches.
+
+When was Karrie last changed?
+
+In patch 2.2.23 (November 11, 2026) Karrie was adjusted.

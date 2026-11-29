@@ -55,6 +55,24 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/akai.webp)Akai55.3%](https://boostmlbb.ru/en/heroes/akai.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita58.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▲_Buff
+
+Improved survivability against burst damage.
+
+#### Unique Passive - Defender_▲_
+
+-   HP Regen from Excess Damage20%→30%
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html)November 4, 2025_▲_Buff
+
+Moved the excess damage reduction effect from Twilight Armor to Guardian Helmet and removed the in-combat HP Regen effect for balance.
+
+#### Unique Passive - Recovery_▼_
+
+-   Note: Removed in-combat HP Regen effect.
+
 ## Story
 
 > Blessed by the Elves as they fought alongside humans, the armor holds an extraordinary healing power.

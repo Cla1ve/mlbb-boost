@@ -1,0 +1,691 @@
+{
+ "server": "test",
+ "version": "1.8.30",
+ "slug": "1-8-30-advanced",
+ "title": "Patch Notes 1.8.30 — Advance Server",
+ "summary": "",
+ "released": "2023-10-27",
+ "sourceUpdated": "2026-11-02T13:30:41.902Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nExtra Damage: 155 + 100% Total Physical Attack >> 200 + 100% Total Physical Attack\n[Skill 2] (↑)\nBase Damage: 300-400 + 40% Total Physical Attack >> 300-400 + 100% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Roger",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Human Form - Skill 1] (↓)\nBase Damage: 300-600 >> 250-500\nTotal Physical Attack Bonus: 150% >> 125%",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Tigreal",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 2] (↓)\nCooldown: 12.5-10s >> 16-13s",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Guinevere",
+     "type": "buff",
+     "summary": null,
+     "body": "[Ultimate] (~)\nAdditional Airborne Chances: 6 >> 8\nCooldown: 45-35s >> 52-38s",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Lesley",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nBase Damage: 75 >> 100\n[Skill 1] (↑)\nCooldown: 4-2.5s >> 3.5-2.5s",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly nerfed Cici's mobility to slow down her Jungling speed.\n[Passive] (↓)\nMovement Speed Bonus Per Stack: 3% >> 2%\n[Skill 1] (↓)\nReduced damage against Creeps to keep Jungling from going too fast.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Terizla",
+     "type": "nerf",
+     "summary": null,
+     "body": "We want to keep Terizla's current style: Heavy, tanky, high damage, and strong control. So we're adjusting his mobility a bit.\n[Skill 1] (↓)\nMovement Speed Increase: 25%-40% >> 15%-40%",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Fanny",
+     "type": "nerf",
+     "summary": null,
+     "body": "The recent changes to the Jungling mechanics and equipment were a buff to Fanny, so we're nerfing her Passive to not make her too strong in the new meta.\n[Passive] (↓)\nEnergy Restored Per Stack: 8 >> 7",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Mathilda",
+     "type": "nerf",
+     "summary": null,
+     "body": "Mathilda's Ultimate now has more potential with the new 2nd strike option. We hope to give her opponent more ways to counter it.\n[Skill 2] (↓)\nCooldown: 12-11s >> 13.5-11s\n[Ultimate] (↓)\nNo longer slows enemies hit.",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Angela",
+     "type": "nerf",
+     "summary": null,
+     "body": "We noticed that Angela was being used for Mid Lane in higher play and tournament matches. We feel that this will reduce the usage rate of Mage Heroes, so we are nerfing Angela's lane-clearing efficiency to make her less competitive and take longer to reach maximum speed.\n[Passive] (↓)\nEach stack increases the Movement Speed by 15%, up to 2 stacks >> Each stack increases the Movement Speed by 7.5%, up to 4 stacks.\n[Skill 1] (↓)\nRemoved the damage bonus against Minions and Creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Rafaela",
+     "type": "nerf",
+     "summary": null,
+     "body": "We are making Rafaela less competitive for the Mid Lane position in higher play and tournament matches.\n[Skill 1] (↓)\nRemoved the damage bonus against Minions and Creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Irithel",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced Irithel's Ultimate duration.\n[Ultimate] (↓)\nDuration: 10s >> 7.5s",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Esmeralda",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Esmeralda's survivability in the early game.\n[Skill 1] (↑)\nBase Shield: 300-750 >> 400-750",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Other",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're reverting the adjustments made to Yi Sun-shin, Floryn, Selena, Vale, Dyrroth, Balmond, Nana, Kimmy, and Alucard for now because they need more testing. Those made to Lunox and Revamped Aurora will be kept only on the Advanced Server.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-adjustments-1",
+     "title": "We want players in all positions to be able to reach Lv.2 at a reasonable time. Currently laning players will always rea",
+     "type": "info",
+     "summary": "We want players in all positions to be able to reach Lv.2 at a reasonable time. Currently laning players will always reach Lv.2 after clearing the 1st wave of Minions, so we've made the following changes.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-first-10-siege-minions-in-exp-lane",
+   "title": "Battlefield: First 10 Siege Minions in Exp Lane",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-first-10-siege-minions-in-exp-lane-1",
+     "title": "We have reduced the base Exp given by Siege Minions in Exp Lane while increasing their Exp growth. The total amount of E",
+     "type": "info",
+     "summary": "We have reduced the base Exp given by Siege Minions in Exp Lane while increasing their Exp growth. The total amount of Exp gained from the first 10 Siege Minions in Exp Lane remains the same.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-exp-needed-to-level",
+   "title": "Battlefield: Exp needed to Level",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-exp-needed-to-level-1",
+     "title": "We have slightly increased the Exp needed to go from Lv.1 to Lv.2 and slightly reduced the Exp needed to go from Lv.2 to",
+     "type": "buff",
+     "summary": "We have slightly increased the Exp needed to go from Lv.1 to Lv.2 and slightly reduced the Exp needed to go from Lv.2 to Lv.3. The total amount of Exp needed to go from Lv.1 to Lv.3 remains the same.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-retribution",
+   "title": "Battlefield: Retribution",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-retribution-1",
+     "title": "We don't want the Jungling adjustments to affect non",
+     "type": "info",
+     "summary": "Junglers. So we will start with the Retribution Battle Spell.",
+     "body": "Junglers. So we will start with the Retribution Battle Spell.\nDamage taken from Creeps is reduced by 40% >> Damage taken from basic Creeps is reduced by 40% (Lord and Turtle are not considered basic Creeps)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-lord",
+   "title": "Battlefield: Lord",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-1",
+     "title": "To better align with the latest changes to Retribution, we are reverting some of the previous damage buff to Lord.",
+     "type": "buff",
+     "summary": "To better align with the latest changes to Retribution, we are reverting some of the previous damage buff to Lord.",
+     "body": "Basic Attack",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-2",
+     "title": "Physical Damage",
+     "type": "info",
+     "summary": "80% Physical Attack + 8% Target's Max HP >> 20% Physical Attack + 10% Target's Max HP",
+     "body": "80% Physical Attack + 8% Target's Max HP >> 20% Physical Attack + 10% Target's Max HP\nThunder Strike",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-3",
+     "title": "True Damage",
+     "type": "info",
+     "summary": "450 + 12% Target's Max HP >> 50 + 15% Target's Max HP",
+     "body": "450 + 12% Target's Max HP >> 50 + 15% Target's Max HP",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-turtle",
+   "title": "Battlefield: Turtle",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-turtle-1",
+     "title": "We have adjusted Turtle's attack to be consistent with the latest changes to Retribution.",
+     "type": "adjust",
+     "summary": "We have adjusted Turtle's attack to be consistent with the latest changes to Retribution.",
+     "body": "Attributes\nBase Attack and Attack Growth are now adjusted to 80% of their former values.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-blessing-favor",
+   "title": "Battlefield: Blessing - Favor",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-blessing-favor-1",
+     "title": "When combined, the new Support Emblem, Flask of the Oasis and the Favor blessing can give non-healer Support heroes an o",
+     "type": "new",
+     "summary": "When combined, the new Support Emblem, Flask of the Oasis and the Favor blessing can give non-healer Support heroes an overpowered single healing ability, so we're slightly reducing the amount of HP restored with Favor.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-blessing-favor-2",
+     "title": "Regen",
+     "type": "info",
+     "summary": "300-750 >> 240-600",
+     "body": "300-750 >> 240-600",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblems-adjustments-1",
+     "title": "Quantum Charge",
+     "type": "nerf",
+     "summary": null,
+     "body": "Movement Speed Boost: 40% >> 30%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "quantum-charge",
+      "name": "Quantum Charge"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/a89f8e45-0a67-442b-9d03-6427cad39285-quantum-charge-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-emblems-adjustments-2",
+     "title": "Impure Rage",
+     "type": "nerf",
+     "summary": null,
+     "body": "Damage: 50-260 >> 44-240",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "impure-rage",
+      "name": "Impure Rage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/36a820b3-f207-466d-ad6c-43898038233b-impure-rage-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "Wanwan \"Flying Swallow\" will be available for a limited time in the Veiled Sky Wish event on 11/7/2023.",
+     "type": "info",
+     "summary": "Wanwan \"Flying Swallow\" will be available for a limited time in the Veiled Sky Wish event on 11/7/2023.",
+     "body": "Popol and Kupa \"Spirit of the Brush\" will be available in Grand Collection on 11/10 (server time).\nLolita \"Genki Slam\" will be available for sale on 11/16.\nMinotaur \"Dreadnought\" will be available for a limited time in the Dreadnought's Summon event on 11/20.\nKimmy \"Rising Nova\" will be available in M5 Pass Rewards on 11/20/2023.\nAngela \"Avatar of Time\" will be available in StarLight Fest on 11/25 (server time).\nArlott \"Fury of the Deep\" will be available as the December StarLight Member Skin on 12/1.\nValentina \"Celestial Judicator\" will be available in Grand Collection on 12/3 (server time).\nJoy \"Royal Protector\" will be available for sale on 12/6/2023.\nNana \"Mistbender Nana\" will be available in the Mistbenders draw event on 12/9 (server time).\nAldous \"Mistbender Aldous\" will be available in the Mistbenders draw event on 12/9 (server time).\nHarith \"Christmas Carnival\" will be available for sale on 12/13/2023.\nIrithel \"Sagittarius\" will be available soon with a fully revamped design.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-magic-chess",
+   "title": "Magic Chess",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-magic-chess-1",
+     "title": "Dawn Commander Vale will be available for 499 Diamonds or 24,000 BP on 11/10 (server time). Launch week 30% OFF.",
+     "type": "info",
+     "summary": "Dawn Commander Vale will be available for 499 Diamonds or 24,000 BP on 11/10 (server time). Launch week 30% OFF.",
+     "body": "Dawn Commander Vale \"Kannagi\" will be available for 269 Diamonds on 11/10 (server time). Launch week 30% OFF.\nDawn Commander Vale and skin \"Kannagi\" will be in a bundle and available on 11/10 (server time). Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop-adjustments",
+   "title": "Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on 11/8 (server time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 11/8 (server time)",
+     "body": "a. Premium Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Grock \"Ancient Totem\"",
+     "body": "Grock \"Ancient Totem\"\nb. Rare Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-3",
+     "title": "Added",
+     "type": "new",
+     "summary": "Miya \"Captain Thorns\", Alice \"Steam Glider\", Aurora \"Heartbreak Empress\", Argus \"Dark Draconic\", Harley \"Naughty Joker\"",
+     "body": "Miya \"Captain Thorns\", Alice \"Steam Glider\", Aurora \"Heartbreak Empress\", Argus \"Dark Draconic\", Harley \"Naughty Joker\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-4",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Natalia \"Phantom Dancer\", Alucard \"Viscount\", Clint \"Rock and Roll\", Lancelot \"Dark Earl\", Yve \"Forest Hymn\"",
+     "body": "Natalia \"Phantom Dancer\", Alucard \"Viscount\", Clint \"Rock and Roll\", Lancelot \"Dark Earl\", Yve \"Forest Hymn\"\nc. Hero Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-5",
+     "title": "Added",
+     "type": "new",
+     "summary": "Yu Zhong, Angela, Arlott, Valentina, Aldous, Roger",
+     "body": "Yu Zhong, Angela, Arlott, Valentina, Aldous, Roger",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-6",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Kaja, Hylos, Alpha, Edith, Diggie",
+     "body": "Kaja, Hylos, Alpha, Edith, Diggie",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 10/27/2023 05:00:00 to 11/3/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 10/27/2023 05:00:00 to 11/3/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "Roger, Ling, Yi Sun",
+     "type": "info",
+     "summary": "shin, Gusion, Gloo, Uranus, Bane, Melissa",
+     "body": "shin, Gusion, Gloo, Uranus, Bane, Melissa",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Khaleed, Claude, Alpha, Vale, Rafaela, Yu Zhong",
+     "body": "Khaleed, Claude, Alpha, Vale, Rafaela, Yu Zhong",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-4",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 11/3/2023 05:00:00 to 11/10/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 11/3/2023 05:00:00 to 11/10/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)\nLunox, Chou, Argus, Wanwan, Khufra, Belerick, Jawhead, Rafaela",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-5",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Hanabi, Harley, Ruby, Vexana, Angela, Kaja",
+     "body": "Hanabi, Harley, Ruby, Vexana, Angela, Kaja",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-aspirants-unite",
+   "title": "Aspirants Unite",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-aspirants-unite-1",
+     "title": "From 11/19 to 12/31, the Aspirants Unite event returns with exclusive skins, Ruby \"Mecha Maiden\" and Angela \"Cyber Cheru",
+     "type": "info",
+     "summary": "From 11/19 to 12/31, the Aspirants Unite event returns with exclusive skins, Ruby \"Mecha Maiden\" and Angela \"Cyber Cherubin\".",
+     "body": "From 11/25 to 11/28 and 12/9 to 12/12, participate in the Aspirants Unite Premium Supply event to claim the free Aspirants Unite Token and complete tasks for more.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-training-camp",
+   "title": "System: Training Camp",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-training-camp-1",
+     "title": "Since the \"Switch Hero\" feature has some issues that only occur in certain situations, we will temporarily disable the f",
+     "type": "info",
+     "summary": "Since the \"Switch Hero\" feature has some issues that only occur in certain situations, we will temporarily disable the feature and bring it back online once the issues are resolved.",
+     "body": "Fixed the issue where the \"Teleport\" feature was not working properly.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-main-interface-optimizations",
+   "title": "System: Main Interface Optimizations",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-main-interface-optimizations-1",
+     "title": "A new Magic Chess entrance will be shown on the Main Interface if the mode is selected.",
+     "type": "new",
+     "summary": "A new Magic Chess entrance will be shown on the Main Interface if the mode is selected.",
+     "body": "Optimized the red dot notification animations when mode event is available.\nOptimized the smoothness of hero actions on the Main Interface. Some hero actions will be temporarily disabled on certain device models while resources are being downloaded.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-new-draft-pick",
+   "title": "System: New Draft Pick",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-new-draft-pick-1",
+     "title": "Hero bans are now applied to two rounds at the same time.",
+     "type": "info",
+     "summary": "Hero bans are now applied to two rounds at the same time.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-new-draft-pick-2",
+     "title": "Fixed an issue where heroes couldn't be pre",
+     "type": "fix",
+     "summary": "selected during the ban stage.",
+     "body": "selected during the ban stage.\nNow you can tap the details page of a player's avatar to see the skills of their selected hero.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-new-draft-pick-3",
+     "title": "Revamped the Mastery Code stories for the following heroes",
+     "type": "info",
+     "summary": "Miya, Layla, X.Borg, Bruno and Johnson.",
+     "body": "Miya, Layla, X.Borg, Bruno and Johnson.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where Yu Zhong's Passive wouldn't stack if there were multiple copies of him on one side.",
+     "type": "fix",
+     "summary": "Fixed an issue where Yu Zhong's Passive wouldn't stack if there were multiple copies of him on one side.",
+     "body": "Fixed an issue where Alucard would sometimes have incorrect skill cooldowns.\nFixed an issue where the actual range of Edith's Skill 2 didn't match the indicator.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  }
+ }
+}

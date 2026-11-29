@@ -27,7 +27,7 @@ Ban rate
 
 16.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -337,6 +337,121 @@ Aulus repeatedly swings his axe at nearby enemies, dealing 150 (+60% Total Physi
 
 During this skill, Aulus gains 20% Damage Reduction and a short burst of Movement Speed with each slash.
 
+## Aulus patch history
+
+#### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#aulus)October 14, 2026_▼_Nerf
+
+Reduced Aulus's sustainability while retaining his early-to-mid game burst potential.
+
+#### ![](/images/mlbb/skills/aulus-0.webp)Passive_▼_
+
+-   Attack Speed of Enhanced Basic Attack20% (+ 2% \* Hero Level)→20% at all levels
+-   Enhanced Basic Attack's Base Damage135 (+ 15\*Hero Level)→120 (+ 12\*Hero Level)
+-   HP Regen from Enhanced Basic Attacks30 (+ 15% Total Physical Attack)→15 (+ 20% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/aulus-1.webp)Skill 1_▼_
+
+-   Cooldown14-12s→15s at all levels
+
+#### ![](/images/mlbb/skills/aulus-3.webp)Ultimate_▲_
+
+-   Base Damage (First 4 Strikes)110-270→150-230
+-   Base Damage (Last Slash)330-810→450-690
+-   Note: Reduced the foreswing of the final hit.
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#aulus)September 16, 2026_▲_Buff
+
+Aulus takes too long to ramp up, struggles to finish off enemies, and lacks survivability in extended fights. We're addressing these issues by accelerating his ramp-up, condensing his damage into a shorter window, and improving his HP Regen.
+
+#### Attributes_◆_
+
+-   Base Attack Speed0.88→1
+-   Physical Attack Growth10.5→8
+-   Attack Speed Growth2.5%→2%
+
+#### ![](/images/mlbb/skills/aulus-0.webp)Passive_▲_
+
+-   After dealing skill damage to a unit, Aulus gains 2s of Enhanced Basic Attacks (up to 4s).
+-   Enhanced Basic Attack: Aulus slams his axe into the ground, dealing damage to targets in a line and recovering his own HP, while applying a slow effect to them. During this state, his Attack Range and Attack Speed are increased.
+-   Enhanced Basic Attack's HP Regen (Per Hit): 30 (+ 15% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/aulus-2.webp)Skilll 2_▲_
+
+-   Removed Effect: The first cast grants Hybrid Lifesteal upon hitting a target.
+-   New Effect: The first cast stuns targets hit for 0.3s.
+-   The second cast can now be used even if the first cast doesn't hit a target.
+-   Cooldown7s at all levels→10-8s
+
+#### ![](/images/mlbb/skills/aulus-3.webp)Ultimate_▼_
+
+-   Base Damage (First 4 Strikes)150-270→110-270
+-   Base Damage (Last Slash)450-810→330-810
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#aulus)July 2, 2026_▲_Buff
+
+To reinforce his role as a Fighter reliant on sustained Basic Attacks, we've improved Aulus's sustainability and ability to stay on targets, while slightly reducing his mid-to-late game damage for balance.
+
+#### ![](/images/mlbb/skills/aulus-0.webp)Passive_◆_
+
+-   New Effect: Enhanced Basic Attack reduces the target's Movement Speed by 15% for 1s.
+-   Enhanced Basic Attack's Base Damage135 (+ 20\*Hero Level)→135 (+ 15\*Hero Level)
+
+#### ![](/images/mlbb/skills/aulus-2.webp)Skill 2_◆_
+
+-   New Effect: The first phase of fan-shaped damage grants 20% Hybrid Lifesteal for 2.5s on hit.
+-   Removed Effect: The first phase of fan-shaped damage reduces the target's Movement Speed on hit.
+-   Cooldown5s→7s
+
+#### ![](/images/mlbb/skills/aulus-3.webp)Ultimate_▲_
+
+-   Note: Slightly reduced the backswing time.
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#aulus)June 17, 2026_▲_Buff
+
+Adjusted Aulus's damage composition, making him more threatening to low-HP targets while improving his pursuit capabilities.
+
+#### ![](/images/mlbb/skills/aulus-0.webp)Passive_▲_
+
+-   Enhanced Basic Attack Bonus Damage(4 + (0.4 \* hero Level))% target's Max HP→160 + 20 \* hero Level
+
+#### ![](/images/mlbb/skills/aulus-2.webp)Skill 2_▲_
+
+-   Dash Distance2.8→3.2
+
+#### [Patch 2.1.67a](https://boostmlbb.ru/en/patches/2-1-67a.html#aulus)May 14, 2026_▲_Buff
+
+Reduced the time Aulus needs to reach max Fighting Spirit stacks, while reducing his combat capability at max stacks for balance.
+
+#### ![](/images/mlbb/skills/aulus-0.webp)Passive_▲_
+
+-   Max Stacks6→4
+
+#### ![](/images/mlbb/skills/aulus-3.webp)Ultimate_▼_
+
+-   Note: Removed the Control Immunity effect during the wider slash.
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#aulus)April 22, 2026_◆_Adjusted
+
+A sustained Fighter who weaves Basic Attacks between skills. In this revamp design for Aulus, we aim to resolve the following issues and make optimizations: 1. Aulus was too reliant on Basic Attacks and lacked pursuit ability. Therefore, we have added a high-damage movement skill to improve his early-game strength and late-game pursuit ability. 2. Aulus's Ultimate feels disconnected from his other skills. In this revamp, we've given him a brand-new Ultimate to improve his ability to charge into battle and slay enemies. 3. We've added new mechanics to Skill 1 to give it higher potential.
+
+#### ![](/images/mlbb/skills/aulus-0.webp)Passive_◆_
+
+-   Fighting Spirit: Aulus adds a stack of \[Fighting Spirit\] to his axe every second after dealing damage to any unit, increasing his attack speed. His Basic Attacks are enhanced when reaching full stacks.
+
+#### ![](/images/mlbb/skills/aulus-1.webp)Skill 1_◆_
+
+-   Aulus, Charge!: Aulus increases his Movement Speed. If Aulus does not receive high-level control effects within 2s, he gains Control Immunity for the remaining duration.
+
+#### ![](/images/mlbb/skills/aulus-2.webp)Skill 2_◆_
+
+-   The Power of Axe: Aulus slashes enemies in a fan-shaped area, dealing damage and slowing them. Upon hitting an enemy, he can cast this skill again to dash forward and deal damage to the target area.
+
+#### ![](/images/mlbb/skills/aulus-3.webp)Ultimate_◆_
+
+-   Cleaving Axe: Aulus repeatedly swings his axe at nearby enemies. After 4 strikes, Aulus briefly charges before unleashing a wider, higher-damage slash.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Aulus counters
 
 ### Who counters Aulus
@@ -384,3 +499,7 @@ Tier S, #9 of 133 heroes and #4 among fighters. The tier counts how often the he
 What is the best build for Aulus?
 
 The most popular ranked build: War Axe, Brute Force Breastplate and Malefic Roar as core items, the Fighter emblem with Rupture, Seasoned Hunter and Killing Spree, and Vengeance. It wins 52.74% of matches.
+
+When was Aulus last changed?
+
+In patch 2.2.16a (October 14, 2026) Aulus was nerfed.

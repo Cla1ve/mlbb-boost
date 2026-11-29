@@ -1,0 +1,457 @@
+{
+ "server": "test",
+ "version": "1.8.78",
+ "slug": "1-8-78-advanced",
+ "title": "Patch Notes 1.8.78 — Advance Server",
+ "summary": "",
+ "released": "2024-04-18",
+ "sourceUpdated": "2026-11-02T13:46:18.122Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we are temporarily reverting some equipment changes that will be released in a future patch.",
+     "type": "new",
+     "summary": "In this patch, we are temporarily reverting some equipment changes that will be released in a future patch.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Silvanna",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 95-145 >> 70-110\n[Skill 2] (↑)\nMana Cost: 50-70 >> 35-60",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Hayabusa",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increased his Jungling speed, and reverted the Energy cost adjustment for his Skill 2.\n[Skill 1] (↑)\nBase Damage: 190-260 >> 200-260\n[Skill 2] (↓)\nEnergy Cost: 0 >> 25",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced her damage in the mid and late game.\n[Skill 1] (↓)\nActive Damage Bonus: (+3% Extra Physical Attack) >> (+2% Extra Physical Attack)\n[Ultimate] (↓)\nBase Damage: 400-600 >> 350-550",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Lolita",
+     "type": "nerf",
+     "summary": null,
+     "body": "Based on her actual performance, we have slightly reduced the strength of her Passive shield.\n[Passive] (↑)\n100 (+20 × Hero Level) (+80% Total Magic Power) >> 80 (+16 × Hero Level) (+60% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Glowing Wand & Necklace of Durance",
+     "type": "adjust",
+     "summary": null,
+     "body": "Temporarily reverted the merging of these two pieces of equipment. They will be released in a future patch.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Twilight Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "Temporarily reverted the adjustments to this equipment. It will be released in a future patch.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "War Axe",
+     "type": "adjust",
+     "summary": null,
+     "body": "Optimized the equipment icon. This equipment now combines with the Bloodlust Axe.",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Clock of Destiny",
+     "type": "adjust",
+     "summary": null,
+     "body": "The adjusted trigger condition benefits more in the early game, but less in the late game. We want to switch to a new trigger condition to increase the stability of this equipment.\n[Unique Passive - Gift] (~)\nWhen HP drops below 50%, recovers 15% of HP over the next 2s. When Mana drops below 50%, restores 15% of Mana over the next 2s. Cooldown: 40s.",
+     "link": {
+      "type": "item",
+      "slug": "clock-of-destiny",
+      "name": "Clock of Destiny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a36c1c50-9f00-459d-99bd-68a1390618ca-clock-of-destiny-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Queen's Wings",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Unique Passive - Demonize] (~)\nTriggers before dealing damage >> Triggers after dealing damage.",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the War Cry Talent was not working properly on heroes such as Yu Zhong and Brody.",
+     "type": "fix",
+     "summary": "Fixed an issue where the War Cry Talent was not working properly on heroes such as Yu Zhong and Brody.",
+     "body": "Fixed an issue where Lolita's Noumenon Blast would trigger two layers of passive shield.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-other",
+   "title": "System: Other",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-other-1",
+     "title": "Simplified the social features area on friends' profile cards by removing the Unfollow button on the profile cards (you",
+     "type": "info",
+     "summary": "Simplified the social features area on friends' profile cards by removing the Unfollow button on the profile cards (you can unfollow them from their main profile page).",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-other-2",
+     "title": "On non",
+     "type": "info",
+     "summary": "friend profile cards, the Follow and View Profile buttons are now icons, and Unfriend, Invite to Squad, and Send Gift are moved to a secondary menu.",
+     "body": "friend profile cards, the Follow and View Profile buttons are now icons, and Unfriend, Invite to Squad, and Send Gift are moved to a secondary menu.\nFixed a bug with new Squad verification badges. After the fix, Squad leaders with a verification badge who need to leave or transfer leadership must contact Customer Service.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-other-3",
+     "title": "The Flex Rank 5v5 event will be open for a two",
+     "type": "info",
+     "summary": "week test on the Advanced Server, allowing players to queue up for Ranked matches regardless of their rank.",
+     "body": "week test on the Advanced Server, allowing players to queue up for Ranked matches regardless of their rank.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-other-4",
+     "title": "Improved Reporting System",
+     "type": "buff",
+     "summary": "Adjusted the Reporting options for 5v5 mode and optimized the penalty rules for various violations.",
+     "body": "Adjusted the Reporting options for 5v5 mode and optimized the penalty rules for various violations.\nImproved the visuals of the Ethereal Butterfly Recall Effect.\nArgus' Sacred Statue, Edge of Darkness will be available for exchange by Twilight Coins in the Shop on 5/1 (Server Time).\neduced the peak brightness of Basic Attack visuals.\nAdded the feature of sending animated emotes in the lobby and in the hero selection phase.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-the-exorcists-draw-event-available-for-a-limited-time",
+   "title": "The Exorcists Draw Event Available for a Limited Time",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-the-exorcists-draw-event-available-for-a-limited-time-1",
+     "title": "From 5/18 to 6/16 server time, The Exorcists new limited series skins for Kagura and Yu Zhong, along with the Hayabusa a",
+     "type": "new",
+     "summary": "From 5/18 to 6/16 server time, The Exorcists new limited series skins for Kagura and Yu Zhong, along with the Hayabusa and Granger series skins, will be available at the Exorcists event! The first draw each day will be 50% off, and the first 10 draws will guarantee a random permanent skin from the prize pool!",
+     "body": "From 5/25 to 5/28 and 6/1 to 6/4 server time, The Exorcists Premium Supply event will be available!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-kof-97-bingo-draw-event-available-for-a-limited-time",
+   "title": "KOF '97 Bingo Draw Event Available for a Limited Time",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-kof-97-bingo-draw-event-available-for-a-limited-time-1",
+     "title": "From 4/24 to 5/31 server time, the KOF '97 collab skins, Valir \"Kyo Kusanagi\", Paquito \"Terry Bogard\", and Masha \"Mai Sh",
+     "type": "info",
+     "summary": "From 4/24 to 5/31 server time, the KOF '97 collab skins, Valir \"Kyo Kusanagi\", Paquito \"Terry Bogard\", and Masha \"Mai Shiranui\" will be available! Exclusive ID Tags are waiting to be claimed!",
+     "body": "From 4/27 to 4/30 and 5/11 to 5/14 server time, the KOF '97 Premium Supply event will be available!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-mlbb-x-kof-97-draw-event-available-for-a-limited-time",
+   "title": "MLBB x KOF '97 Draw Event Available for a Limited Time",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-mlbb-x-kof-97-draw-event-available-for-a-limited-time-1",
+     "title": "From 4/24 to 5/31 server time, MLBB x KOF collab permanent items are available for a limited time.",
+     "type": "info",
+     "summary": "From 4/24 to 5/31 server time, MLBB x KOF collab permanent items are available for a limited time.",
+     "body": "During the event, MLBB x KOF '97 permanent items are guaranteed in the first 10 draws.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-100-diamonds-bonus",
+   "title": "100 Diamonds Bonus",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-100-diamonds-bonus-1",
+     "title": "On 5/1 (Server Time), the recharge event will be updated, and your progress will be reset. Recharge to 100 diamonds to g",
+     "type": "info",
+     "summary": "On 5/1 (Server Time), the recharge event will be updated, and your progress will be reset. Recharge to 100 diamonds to get an Epic skin, Battle Emote, and other great rewards!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight",
+   "title": "StarLight",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-1",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Nolan \"Fashion Mogul\", will be available from 5/1 to 5/31 server time.",
+     "body": "new StarLight skin, Nolan \"Fashion Mogul\", will be available from 5/1 to 5/31 server time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-starlight-2",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Helcurt \"Dream Prowler\", will be available from 6/1 to 6/30 server time.",
+     "body": "new StarLight skin, Helcurt \"Dream Prowler\", will be available from 6/1 to 6/30 server time.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lucky-box",
+   "title": "Lucky Box",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lucky-box-1",
+     "title": "Revamped Johnson \"Wreck King\" will be available from 4/24 to 5/7 server time. Participate in Lucky Box for a chance to g",
+     "type": "info",
+     "summary": "Revamped Johnson \"Wreck King\" will be available from 4/24 to 5/7 server time. Participate in Lucky Box for a chance to get the skin!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-midnight-justices-summon",
+   "title": "Midnight Justice's Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-midnight-justices-summon-1",
+     "title": "From 5/15 to 5/28, Silvanna's skin \"Midnight Justice\" will make its debut. Participate in the Midnight Justice's Summon",
+     "type": "info",
+     "summary": "From 5/15 to 5/28, Silvanna's skin \"Midnight Justice\" will make its debut. Participate in the Midnight Justice's Summon and your first summon will be free!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-revamped-skins",
+   "title": "New & Revamped Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-revamped-skins-1",
+     "title": "The revamped skins, Helcurt \"Exoracial Executor\" and Helcurt \"Evolved Predator\" will return on 4/24 (Server Time), with",
+     "type": "info",
+     "summary": "The revamped skins, Helcurt \"Exoracial Executor\" and Helcurt \"Evolved Predator\" will return on 4/24 (Server Time), with 30% off for the first week.",
+     "body": "Valir \"Kyo Kusanagi\", Paquito \"Terry Bogard\", and Masha \"Mai Shiranui\" will be available from the KOF '97 Bingo draw event on 4/24 (Server Time).\nNew skin, Khaleed \"Wave Strider\" will be available on 5/7 (Server Time), with 30% off for the first week.\nNew skin, Ruby \"Soul Reaper\" will be available on 6/8 (Server Time), with 30% off for the first week.\nZilong \"Summer Waves\" and Guinevere \"Summer Breeze\" will return on 6/8 (Server Time).\nFrom 6/8 to 6/ 14, Nana \"Sundress\", Fanny \"Lifeguard\", Hayabusa \"Sushi Master\", Freya \"Beach Sweetheart\", Kagura \"Summer Festival\", Angela \"Summer Vibes\", Claude \"Lifeguard\", Faramis \"Summer Sparks\", Akai \"Summer Party\", and Clint \"Sun 'n Sand\" will be available for 40% off.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragments-shop",
+   "title": "Fragments Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragments-shop-1",
+     "title": "Fragment Shop Adjustments on 4/25 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 4/25 (Server Time)",
+     "body": "Rare Skins",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Roger \"Anubis\", Argus \"Dark Draconic\", Cyclops \"Deep Sea Rescuer\", Fanny \"Royal Cavalry\", and Irithel \"Silver Cyclone\".",
+     "body": "Roger \"Anubis\", Argus \"Dark Draconic\", Cyclops \"Deep Sea Rescuer\", Fanny \"Royal Cavalry\", and Irithel \"Silver Cyclone\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-3",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Franco \"Apocalypse\", Clint \"Rock and Roll\", Natalia \"Phantom Dancer\", Claude \"Plunderous Pirate\", and Yi Sun-shin \"Major General\".",
+     "body": "Franco \"Apocalypse\", Clint \"Rock and Roll\", Natalia \"Phantom Dancer\", Claude \"Plunderous Pirate\", and Yi Sun-shin \"Major General\".\nHero Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-4",
+     "title": "Added",
+     "type": "new",
+     "summary": "Valir, Paquito, Masha, Nolan, Alpha, Khaleed, Hayabusa, Granger, Helcurt, Ruby, Harith, and Johnson.",
+     "body": "Valir, Paquito, Masha, Nolan, Alpha, Khaleed, Hayabusa, Granger, Helcurt, Ruby, Harith, and Johnson.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-5",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Chang'e, Edith, Lesley, Kadita, Martis, Minsitthar, Lylia, Claude, Lapu-Lapu, Arlott, Novaria, and Ixia.",
+     "body": "Chang'e, Edith, Lesley, Kadita, Martis, Minsitthar, Lylia, Claude, Lapu-Lapu, Arlott, Novaria, and Ixia.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/19/2024 05:00:00 to 04/26/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 04/19/2024 05:00:00 to 04/26/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nMasha, Paquito, Valir, Johnson, Minotaur, Julian, Barats, Helcurt",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Clint, Gloo, Yi Sun-shin, Hylos, Joy, Rafaela",
+     "body": "Clint, Gloo, Yi Sun-shin, Hylos, Joy, Rafaela",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  }
+ }
+}

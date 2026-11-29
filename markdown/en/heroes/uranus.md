@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,27 @@ Uranus unleashes the energy stored within his body, removing slow effects on him
 
 Uranus directly gains 5 stacks of Radiance, increasing shields received and HP Regen by 20% for 8s.
 
+## Uranus patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#uranus)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/uranus-1.webp)Skill 1_▲_
+
+-   Base Damage155/175/195/215/235/255→140/165/195/230/270/315
+-   Magic Bonus30%→60%
+
+#### ![](/images/mlbb/skills/uranus-3.webp)Ultimate_▲_
+
+-   Basic Regen200/300/400→200/350/600
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#uranus)November 11, 2026_◆_Adjusted
+
+Changed Basic Attack's Splash Damage to Magic Damage.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Uranus counters
 
 ### Who counters Uranus
@@ -377,3 +398,7 @@ Tier B, #40 of 133 heroes and #10 among tanks. The tier counts how often the her
 What is the best build for Uranus?
 
 The most popular ranked build: Thunder Belt, Oracle and Dominance Ice as core items, the Common emblem with Agility, Tenacity and Concussive Blast, and Revitalize. It wins 58.63% of matches.
+
+When was Uranus last changed?
+
+In patch 2.2.23 (November 11, 2026) Uranus was adjusted. The test server (2.2.34) already has another buff coming.

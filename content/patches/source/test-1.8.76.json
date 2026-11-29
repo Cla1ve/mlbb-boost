@@ -1,0 +1,414 @@
+{
+ "server": "test",
+ "version": "1.8.76",
+ "slug": "1-8-76-advanced",
+ "title": "Patch Notes 1.8.76 — Advance Server",
+ "summary": "",
+ "released": "2024-04-11",
+ "sourceUpdated": "2026-11-02T13:46:16.588Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we adjusted some default lanes for heroes to match actual lane selection in Ranked matches on the Officia",
+     "type": "adjust",
+     "summary": "In this patch, we adjusted some default lanes for heroes to match actual lane selection in Ranked matches on the Official Server, but we also noticed some specific lane selections made by top-level players. We'll keep an eye on the data and consider making more adjustments in the future.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced Zhuxin's mobility and control abilities.\n[Attributes] (↓)\nMovement Speed: 255 >> 245\n[Skill 1] (↓)\nSoul Snare Stack Applied: 3 >> 1\n[Skill 2] (↓)\nBase Damage: 70-145 >> 50-150",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Masha",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're happy to see Masha getting more usage after the previous adjustments. Now that players are getting more comfortable with her, we've found that she's too weak in the early and mid game. Masha is forced to play defensively against most other heroes on the EXP lane until level 4, and then relies on hero kills to grow enough to take down the enemy's squishy heroes in the late game. To remedy this, we want to try to increase their laning potential for a more streamlined early and mid game, while slightly nerfing their late-game burst potential.\n[Skill 1] (~)\nPassive Base Damage: Physical Damage equal to (+1%-2% Max HP) >> (+2% Max HP)\nActive Base Damage: Physical Damage equal to (+3%-6% Max HP) >> (+2%-4% Max HP)\n[Ultimate] (~)\nBase Damage: 200-500 >> 400-600\nDamage Bonus: (+200% Extra Physical Attack) >> (+220% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Minotaur",
+     "type": "nerf",
+     "summary": null,
+     "body": "Our previous changes to Minotaur's Enrage regen made him too powerful against heroes that rely on multi-hit basic attack. In addition, his HP is a bit overtuned since he's a CC tank. So we're making new changes to his Enrage regen and reducing the healing of his Motivation Roar skill.\n[Skill 2] (↓)\nBasic Regen: 260-360 (+100% Total Magic Power) >> 220-320 (+60% Total Magic Power)\nHP Regen: Recovers HP equal to 200-450 (+100% Total Magic Power) when hit by enemy heroes' Basic Attacks >> Recovers HP equal to 100% of Basic Attack Damage taken from enemy heroes",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Lolita",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want to make Lolita's Noumenon Energy Core shield and her Guardian's Reflection skill more effective. Lolita will now gain more Shield from skill casts and benefit more from CD Reduction.\n[Passive] (~)\nShield of Each Stack: 50 (+10 × Hero Level) >> 100 (+20 × Hero Level) (+80% Total Magic Power)\nMax Shield Stacks: 6 >> 3\nPassive Trigger Interval: 2.5s >> 5s\n[Skill 1] (↓)\nCooldown: 10-7.5s >> 10s at all levels\nMana Cost: 70-120 >> 70-95\n[Skill 2] (~)\nCooldown: 17.5-15s >> 15-12.5s\nShield Base Value: 1500-3000 >> 1000-2000",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Chip",
+     "type": "buff",
+     "summary": null,
+     "body": "Why walk? Chip asks more and more.\n[Skill 1] (↑)\nHovercraft Ramming Damage: 150-300 (+target's 5% Max HP) >> 180-330 (+target's 6% Max HP)\n[Special Skill] (↑)\nCooldown: 40s >> 20s (unaffected by CD Reduction)",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reducing foreswing on Synchro Fission is too much of a boost for Harith, and we're going to balance that out with a small reduction in his damage.\n[Skill 1] (↓)\nBase Damage: (+84% Total Magic Power) >> (+75% Total Magic Power)\nExplosion Damage: (+210% Total Magic Power) >> (+190% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Edith",
+     "type": "buff",
+     "summary": null,
+     "body": "The defensive equipment nerf slightly affects Edith's Ultimate damage, so the percentage of Hybrid Defense converted to Magic Power has been increased.\n[Ultimate] (↑)\nPercentage of Hybrid Defense Converted to Magic Power: 3.2 >> 3.5",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "Experience Optimization: Both Ling and Lancelot can use Retribution during their Ultimates (Invincibility) to get income from neutral creeps or to deal damage. And Hayabusa needs to be able to do that as well.\n[Ultimate] (↑)\nRetribution can now be used while casting Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Julian",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nEnhanced Basic Attack's Magic Power Bonus: (+90% Total Magic Power) >> (+100% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Esmeralda",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.3 >> 7.3\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Carmilla",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the sizes of Carmilla's Crimson Flower skill and her Crimson Flower so that Crimson Flower will always hit when basic attack can.",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "War Axe",
+     "type": "buff",
+     "summary": null,
+     "body": "After we merged Bloodlust Axe and Queen's Wings, Queen's Wings is actually more useful than before. However, the high price of Queen's Wings has led to a lack of equipment with Spell Vamp in the early game, which has affected the overall experience and power of some heroes.\nIn this patch, we've decided to merge some of the Bloodlust Axe's attributes into the War Axe. This will make the War Axe a more viable first choice in terms of sustainability for skill-based heroes. We hope that this will better suit players' equipment selection.\n[Attributes] (↑)\nPhysical Attack: 25 >> 35\nMax HP: 550 >> 400\nNow also grants 12% Spell Vamp.\n[Unique Passive - Fighting Spirit] (↓)\nStacks no longer grant Spell Vamp.",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Queen's Wings",
+     "type": "adjust",
+     "summary": null,
+     "body": "With the changes to the War Axe, the Queen's Wings no longer need to be fully merged with the Bloodlust Axe's attributes. As a result, we've lowered its base Spell Vamp and price.\n[Attributes] (↓)\nSpell Vamp: 15% >> 10%\n[Price] (↑)\n2550 >> 2250",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Malefic Gun",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the Malefic Gun's overall strength. Hopefully, it will feel like more of a competitive choice when compared with Wind of Nature.\n[Attributes] (↑)\nPhysical Attack: 30 >> 50\n[Active Skill - Malefic Energy] (↑)\nIncrease Attack Range Duration: 2s >> 3s\nCooldown: 70s >> 35s\n[Unique Passive - Zeal] (↑)\nSpeed Boost: 10% >> 15%",
+     "link": {
+      "type": "item",
+      "slug": "malefic-gun",
+      "name": "Malefic Gun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c38e38d0-2347-45e9-a6f5-68aa25a4bc8c-malefic-gun-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Wishing Lantern",
+     "type": "buff",
+     "summary": null,
+     "body": "Greatly increased damage this equipment deals to high HP heroes.\n[Unique Passive - Seeker] (↑)\nMagic Damage: 1% of target's Max HP >> 6% of target's current HP",
+     "link": {
+      "type": "item",
+      "slug": "wishing-lantern",
+      "name": "Wishing Lantern"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/59215528-4ed3-41de-94cd-a08923c4648b-wishing-lantern-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Blood Wings",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced its Cooldown.\n[Unique Passive - Guard] (↑)\nCooldown: 30s >> 20s",
+     "link": {
+      "type": "item",
+      "slug": "blood-wings",
+      "name": "Blood Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/07c0e1df-d6cf-4f61-986b-b05f77329a50-blood-wings-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-6",
+     "title": "Great Dragon Spear",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the speed boost it grants.\n[Unique Passive - Supreme Warrior] (↑)\nSpeed Boost: 15% >> 30%",
+     "link": {
+      "type": "item",
+      "slug": "great-dragon-spear",
+      "name": "Great Dragon Spear"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bd713dcf-64a6-46aa-9cee-9be085e364d4-great-dragon-spear-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-scavenger-crab",
+   "title": "Battlefield: Scavenger Crab",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-scavenger-crab-1",
+     "title": "Our goal",
+     "type": "info",
+     "summary": "\"Much easier, much more fun\"!",
+     "body": "\"Much easier, much more fun\"!\nWe've received a lot of feedback that the Scavenger Crab drops (Exp Scrolls and Gold) were too annoying to pick up. They will now only drop one of each (with the same total rewards as before), and the drops will now fly to the killer (no need to pick them up).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the area affected by Belerick's Ultimate didn't match its effect.",
+     "type": "fix",
+     "summary": "Fixed an issue where the area affected by Belerick's Ultimate didn't match its effect.",
+     "body": "Fixed an issue where the Spell Vamp ratios of Lunox's Cosmic Fission and her Power of Chaos Darkening differed from the descriptions.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "Improved some heroes' default Battle Setup.",
+     "type": "buff",
+     "summary": "Improved some heroes' default Battle Setup.",
+     "body": "Improved the descriptions of the War Cry and Temporal Reign talents.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/12/2024 05:00:00 to 04/19/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 04/12/2024 05:00:00 to 04/19/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "Brody, Lapu",
+     "type": "info",
+     "summary": "Lapu, Claude, Atlas, Terizla, Harley, Bane, Vexana",
+     "body": "Lapu, Claude, Atlas, Terizla, Harley, Bane, Vexana",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Khufra, X.Borg, Ling, Dyrroth, Gusion, Lancelot",
+     "body": "Khufra, X.Borg, Ling, Dyrroth, Gusion, Lancelot",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  }
+ }
+}

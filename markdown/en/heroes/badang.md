@@ -27,7 +27,7 @@ Ban rate
 
 5.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,16 @@ Badang throws a flurry of punches in the target direction, dealing 60 (+54% Tota
 
 Badang is immune to control effects for the duration.
 
+## Badang patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#badang)April 22, 2026_◆_Adjusted
+
+#### Lane_◆_
+
+-   LaneExp Lane / Roaming→Roaming / Exp Lane
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Badang counters
 
 ### Who counters Badang
@@ -377,3 +387,7 @@ Tier B, #43 of 133 heroes and #13 among fighters. The tier counts how often the 
 What is the best build for Badang?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Chastise Pauldron as core items, the Support emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 57.45% of matches.
+
+When was Badang last changed?
+
+In patch 2.1.67 (April 22, 2026) Badang was adjusted.

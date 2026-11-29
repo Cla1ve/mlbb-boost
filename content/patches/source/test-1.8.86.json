@@ -1,0 +1,646 @@
+{
+ "server": "test",
+ "version": "1.8.86",
+ "slug": "1-8-86-advanced",
+ "title": "Patch Notes 1.8.86 — Advance Server",
+ "summary": "",
+ "released": "2024-05-23",
+ "sourceUpdated": "2026-11-02T13:45:36.012Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-revamped-hero-phoveus-chains-of-sin",
+   "title": "Revamped Hero: Phoveus, Chains of Sin",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-revamped-hero-phoveus-chains-of-sin-1",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "A Fighter that pursues those who blink or dash.",
+     "body": "A Fighter that pursues those who blink or dash.\nWe believe that frequently punishing enemies who blink or dash and performing continuous Ultimate are the core features of Phoveus. Therefore, we will retain these features in the revamped Phoveus while optimizing the experience.\nWe have completely redesigned all of Phoveus' skills. The goal is to give Phoveus more active abilities to force enemies to move. Additionally, when skills hit multiple enemies simultaneously, Phoveus can cast his Ultimate back-to-back to turn the tide of battle.\nWe have gone the extra mile for the Phoveus image overhaul. This week, the Advanced Server will prioritize updating his model and visual effects. The portrait and other resources will also be completed in subsequent patches. Stay tuned!\nThis hero is free to use for a limited time and currently not for sale on the Advanced Server.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reduced survivability and increased combat experience when her Ultimate is on cooldown.\n[Attributes] (↓)\nBase Physical Defense: 25 >> 20\n[Passive] (↑)\nMax Crimson Butterflies: 20 >> 30\nMana Restored by Crimson Butterflies: 0.33s >> 0.25s\n[Skill 2] (↑)\nDamage Interval: 0.33s >> 0.25s\n[Ultimate] (↓)\nRemoved Shield Effect\nDamage Interval: 0.5s >> 1s",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Yi Sun-shin",
+     "type": "buff",
+     "summary": null,
+     "body": "Regarding the changes to Yi Sun-shin, we noticed that some players liked the \"Battle Scar\" that was previously available on the Advanced Server. However, this mechanic significantly weakens Yi Sun-shin's iconic playstyle of \"frequently switching between ranged and melee Basic Attack\". Therefore, we will continue to adjust the damage ratio, reducing the damage percentage of Yi Sun-shin's enhanced Basic Attack in the mid and late game and increasing the burst potential of his Blood Floods.\nThis week, we will continue to reduce the cooldown on Yi Sun-shin's skills. We hope that Yi Sun-shin's old players can still be able to switch frequently between ranged and melee Basic Attacks, while also having the burst potential similar to the previous \"Battle Scar\" mechanism in the late game.\n[Skill 1] (~)\nCooldown: 11-9.5s >> 9.5-7s\nControl Immunity Duration: 1s >> 0.4s (match the displacement duration)\n[Skill 2] (↑)\nCooldown: 11s at all levels >> 11-8.5s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Chou",
+     "type": "buff",
+     "summary": null,
+     "body": "Now, Chou has gradually lost the ability to directly clash with other Fighters in the Exp Lane and can only seek opportunities to kick enemies into the Turret to gain an advantage. We hope the following adjustments can address this issue.\n[Passive] (↑)\nDistance Movement Required to Enhance Basic Attack: 10 >> 5\nNew Effect: Enhanced Basic Attack can reduce enemy's defense by 15 for 3s up to 2 stacks.\n[Skill 2] (↓)\nRemoved the effect of increasing Physical Penetration on himself.\n[Ultimate] (↓)\nMax Knockback Distance of the First Stage: 5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Yve",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Yve's damage in the late game and partially restored the previous nerfs to her slow ability, making her more competitive in the current version.\n[Skill 1] (↑)\nDamage Bonus: (+140% Total Magic Power) >> (+150% Total Magic Power)\n[Skill 2] (↑)\nSlow: 25%, up to 50% >> 30%, up to 60%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Nana",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have optimized the trajectory logic of Nana's Molina Smooch, setting the travel time to 0.5 seconds (previously 0.2 seconds at melee range and nearly 1 second at maximum range). This change allows Molina Smooch to be used as an initiating skill, rather than relying on the slow effect of her Molina Blitz. We increased the importance of Molina Smooch in Nana's combo, while slightly reducing the damage of her Molina Blitz to prevent her from one-shotting enemies with her Molina Blitz alone.\n[Skill 2] (↑)\nSkill Foreswing Time: 0.2-1s >> 0.5s\nMagic Defense Reduction of Transformed Enemies: 25% >> 25%-35%\nSlow for Transformed Enemies: 30% >> 50%\nNew Effect: Removes Movement Speed boost on the target.\n[Ultimate] (↓)\nSlow Effect 50% >> 30%\nDamage: 440-660 (+160% Total Magic Power) >> 400-600 (+140% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Xavier",
+     "type": "nerf",
+     "summary": null,
+     "body": "With the new Temporal Reign emblem and Xavier's Transcendence Temporal Overload, Xavier can cast skills at an extremely high frequency under the double Overload effect. We think this experience of unleashing unlimited firepower is good, but Xavier's damage needs to be slightly reduced accordingly.\n[Skill 1] (↓)\nMana Cost: 70-120 >> 60-90\nDamage Bonus: (+130% Total Magic Power) >> (+100% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": null,
+     "body": "Aurora's overall damage is relatively weak compared to other Mages. We have decided to enhance her main damage skill.\n[Skill 1] (↑)\nBase Damage: 350-550 >> 400-700\nHailstone Damage: 40-60 >> 40",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Luo Yi",
+     "type": "nerf",
+     "summary": null,
+     "body": "Luo Yi's frequent use of her Diversion makes it difficult for her opponents to predict her actions. Therefore, we have increased the cooldown on her Diversion.\n[Ultimate] (↓)\nCooldown: 50-40s >> 60s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "luo-yi",
+      "name": "Luo Yi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c091443-f27b-46bc-8127-90b510b5143c-luo-yi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Alice",
+     "type": "buff",
+     "summary": null,
+     "body": "As a ranged hero, Alice's method of stacking the Thunder Belt's stacks was too simple. Therefore, we have adjusted her role and enhanced her early game combat capabilities.\nRole\nTank/Mage >> Mage/Tank\n[Attributes] (↑)\nBase Mana: 493 >> 750",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Esmeralda",
+     "type": "nerf",
+     "summary": null,
+     "body": "Esmeralda's new equipment, the Thunder Belt and the Clock of Destiny, fit her perfectly, which would make her late game defense attributes too high. As a result, we have lowered her defense growth attributes slightly.\n[Attributes] (↓)\nPhysical Defense Growth: 7.3 >> 5.8\nMagic Defense Growth: 4 >> 2.5",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": null,
+     "body": "The previous adjustment slightly lowered Gloo's sustain against high-mobility enemies and his laning strength, so we decided to buff him.\n[Skill 1] (↑)\nEffect Adjustment: Recovers 4% of Max HP when the explosion hits a target.\nEffect Adjustment: Double the amount of HP recovered (from 6% - 8% of Max HP) when the explosion hits a hero.",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Jawhead",
+     "type": "buff",
+     "summary": null,
+     "body": "After the last adjustment, we increased Jawhead's utility to the team, but his own laning ability was somewhat compromised, so we slightly compensated for his laning strength.\n[Passive] (↑)\nMax Stacks of Mecha Suppression: 10 >> 6\nEach stack of Mecha Suppression increases all damage taken by enemies: 1% >> 2%\n[Skill 2] (↑)\nBase Shield: 375-1000 >> 500-1000",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Alucard",
+     "type": "nerf",
+     "summary": null,
+     "body": "With the impact of new equipment and talents, Alucard's current power has exceeded our expectations. Therefore, we have decided to revert the previous adjustments made to Alucard and continue to monitor his performance.\n[Passive] (~)\nPhysical Damage: 80 (+125% Total Physical Attack) >> (+140% Total Physical Attack)\n[Ultimate] (↓)\nHybrid Lifesteal Gained: 15%-30% >> 10%-30%",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly improved his power in the mid and late game.\n[Skill 2 (Mounted State)] (↑)\nCooldown: 7s at all levels >> 7s-6s\nSkill Damage: 300-400 (+50% Total Physical Attack) >> 300-500 (+60% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Joy",
+     "type": "buff",
+     "summary": null,
+     "body": "Now that Joy's Ultimate no longer grants control immunity, she can cast it more often.\n[Ultimate] (↑)\nCooldown: 32s >> 24s",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Aamon",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nCooldown: 15-12.5s >> 13-11s",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Fredrinn",
+     "type": "nerf",
+     "summary": null,
+     "body": "Fredrinn's control was a little too frequent. We hope to increase the downtime between combos while maintaining the experience of a full combo.\n[Ultimate 1] (↓)\nCooldown: 7-5s >> 10-6s",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Barats",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly nerfed survivability.\n[Passive] (↓)\nPhysical and Magic Defense Increase: 4-10 >> 3-9",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Chip",
+     "type": "buff",
+     "summary": null,
+     "body": "Improves Chip's survivability in multi-hero battles while reducing the distance between the Connecting Portal and allies after Chip activates the Ultimate, making it easier for allies to teleport to the Main Portal.\n[Skill 1] (↑)\nShield increased when hitting multiple targets: 25% >> 40%\n[Ultimate] (↑)\nConnecting Portal Spawn Location: Beside allies at 4 units >> Beside allies at 2.6 units",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Moskov",
+     "type": "nerf",
+     "summary": null,
+     "body": "Moskov has gradually shown excellent dominance at different stages of the game. In this adjustment, we try to reduce his control frequency without compromising his damage.\n[Passive] (↓)\nBasic Attacks no longer reduce the cooldown of Spear of Misery.",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced his damage during his Entropy?.\n[Ultimate] (↓)\nDamage Inherited by Shadow: 35%-40% >> 30%-40%\nAttack Affect Inherited: 70% >> 35%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Beatrix",
+     "type": "buff",
+     "summary": null,
+     "body": "We hope to make Beatrix's weapon switching in combat smoother, but we have also removed the buff from the last patch.\n[Attributes] (↓)\nPhysical Attack Growth: 11 >> 9.5\n[Skill 1] (↑)\nReduced the delay between switching weapons by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-23",
+     "title": "Wanwan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reverted the buff from the previous patch.\n[Attributes] (↓)\nBasic Attack Speed: 1.13 >> 1.08",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-24",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced Mana cost.\n[Skill 1] (↑)\nMana Cost: 85-145 >> 45-70\n[Skill 2] (↑)\nMana Cost: 100-150 >> 80-120",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-jungle-area-adjustments",
+   "title": "Battlefield: Jungle Area Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-jungle-area-adjustments-1",
+     "title": "We hope to increase the cost for some heroes to invade the enemy jungle in the early game, and provide a safer farming e",
+     "type": "buff",
+     "summary": "We hope to increase the cost for some heroes to invade the enemy jungle in the early game, and provide a safer farming environment for some junglers who are weaker in the early game.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-jungle-area-adjustments-2",
+     "title": "Jungle Area Protection in the first 2 minutes of the match",
+     "type": "buff",
+     "summary": "Damage taken by the jungler in their own jungle is reduced by 15% >> Damage taken by all our heroes in the enemy jungle is increased by 20%.",
+     "body": "Damage taken by the jungler in their own jungle is reduced by 15% >> Damage taken by all our heroes in the enemy jungle is increased by 20%.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Winter Crown",
+     "type": "nerf",
+     "summary": null,
+     "body": "As Winter Crown's versatility has been greatly enhanced, we will slightly reduce the attributes it provides.\n[Attributes] (↓)\nAdaptive Attack: 60 >> 45",
+     "link": {
+      "type": "item",
+      "slug": "winter-crown",
+      "name": "Winter Crown"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/842d6d3f-9600-454d-a29c-33efd1a46a90-winter-crown-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Clock of Destiny",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Unique Passive - Destiny] (~)\nStack Condition: Deal Magic Damage >> Deal Magic Damage to heroes\nDuration of Each Stack: 3s >> 5s",
+     "link": {
+      "type": "item",
+      "slug": "clock-of-destiny",
+      "name": "Clock of Destiny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a36c1c50-9f00-459d-99bd-68a1390618ca-clock-of-destiny-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-battlefield-other-equipment-adjustments",
+   "title": "Battlefield: Other Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-battlefield-other-equipment-adjustments-1",
+     "title": "Optimized the icons of some new equipment to better match their corresponding tiers.",
+     "type": "new",
+     "summary": "Optimized the icons of some new equipment to better match their corresponding tiers.",
+     "body": "Optimized numerical descriptions of some equipment. Calculated values can now be viewed directly in the match.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-afk-determination-criteria",
+   "title": "Battlefield: AFK Determination Criteria",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-afk-determination-criteria-1",
+     "title": "Any in",
+     "type": "adjust",
+     "summary": "match AFK behavior will affect the experience of other players in a match. Therefore, we have adjusted the criteria for determining in-match AFK behavior to be stricter. We hope that all players can take every match s...",
+     "body": "match AFK behavior will affect the experience of other players in a match. Therefore, we have adjusted the criteria for determining in-match AFK behavior to be stricter. We hope that all players can take every match seriously.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "Temporal Reign",
+     "type": "nerf",
+     "summary": null,
+     "body": "The current effects of the Temporal Reign talent are a bit too strong. We want to keep its feature while reducing its power.\nReduce Skill Cooldown by: 2 >> 1.5",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "temporal-reign",
+      "name": "Temporal Reign"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/72db7b33-1504-45c6-a9ca-ec652055c805-temporal-reign-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Removed the indicator that appears on the mini",
+     "type": "removed",
+     "summary": "map when using the Sacred Statue.",
+     "body": "map when using the Sacred Statue.\nFixed an issue where the Temporal Reign talent was incorrectly reducing the cooldown of the Ultimate.\nAdjusted the effect of the Flicker spell in BRAWL to be consistent with that in the standard mode. Now, some heroes can cast Flicker properly while using mobility skills.\nTraining Camp can now be quickly accessed directly from the Hero interface.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/24/2024 05:00:00 to 05/31/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/24/2024 05:00:00 to 05/31/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nKimmy, Kagura, Luo Yi, Diggie, Valentina, Bruno, Dyrroth, Franco",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Edith, Angela, Ling, Harley, Paquito, Vale",
+     "body": "Edith, Angela, Ling, Harley, Paquito, Vale",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "luo-yi": {
+   "passive": "Duality",
+   "skill_1": "Dispersion",
+   "skill_2": "Rotation",
+   "ultimate": "Diversion"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  }
+ }
+}

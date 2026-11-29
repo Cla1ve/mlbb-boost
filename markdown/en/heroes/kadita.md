@@ -27,7 +27,7 @@ Ban rate
 
 1.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -272,6 +272,32 @@ While underground, Kadita becomes untargetable and gains 60% Movement Speed.
 
 This skill can only be interrupted by Suppression.
 
+## Kadita patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#kadita)September 16, 2026_◆_Adjusted
+
+Increased Kadita's Movement Speed when roaming to the side lane in the early-to-mid game.
+
+#### Attributes_▼_
+
+-   Movement Speed250→240
+
+#### ![](/images/mlbb/skills/kadita-0.webp)Passive_▲_
+
+-   New Effect: Gains 10% Movement Speed while in the River.
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#kadita)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2370→2440
+-   HP Growth169.7→165
+-   Movement Speed255→250
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Kadita counters
 
 ### Who counters Kadita
@@ -319,3 +345,7 @@ Tier B, #62 of 133 heroes and #12 among assassins. The tier counts how often the
 What is the best build for Kadita?
 
 The most popular ranked build: Genius Wand, Lightning Truncheon and Holy Crystal as core items, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition, and Petrify. It wins 56.56% of matches.
+
+When was Kadita last changed?
+
+In patch 2.2.16 (September 16, 2026) Kadita was adjusted.

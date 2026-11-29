@@ -27,7 +27,7 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -335,6 +335,53 @@ Aldous gains vision of all enemy heroes for 5s.
 
 Aldous can interrupt the target's Recall while dashing.
 
+## Aldous patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#aldous)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/aldous-1.webp)Skill 1_▲_
+
+-   Base Damage200/250/300/350/400/450→200/250/310/380/460/550
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#aldous)November 11, 2026_▲_Buff
+
+Reduced Aldous's downtime between trades during the laning phase and increased his late-game Damage Reduction.
+
+#### ![](/images/mlbb/skills/aldous-2.webp)Skill 2_▲_
+
+-   Cooldown12-9.5s→8s at all levels
+-   Damage Reduction30% at all levels→30%-55%
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#aldous)September 16, 2026_▲_Buff
+
+Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldous's reliance on Skill 1 stacks for damage forced him to farm passively in the early game, leaving him completely out of sync with the team's pace. To boost his early-game combat capability and income while keeping his core playstyle intact, we've made the following adjustments.
+
+#### ![](/images/mlbb/skills/aldous-0.webp)Passive_▲_
+
+-   Gains a shield on the 3rd Basic Attack, Cooldown5s→Gains a shield on the next Basic Attack every 8s
+-   Base Shield500→350
+-   New Effect: Upon gaining a shield, Aldous gains 60% extra Movement Speed for 1s.
+
+#### ![](/images/mlbb/skills/aldous-1.webp)Skilll 1_▲_
+
+-   New Effect: Gains 20% Movement Speed when moving toward enemy heroes while the skill is active.
+-   New Effect: Gains 5 stacks of Soul Steal if the attack hits an enemy hero.
+-   Soul Steal Stacks Gained on Siege Minion / Other Non-hero Unit Kill10/4→12/5
+-   Soul Steal Stacks Gained on Enemy Hero Kill10→12
+-   Soul Steal Stacks Gained on Siege Minion Kills by Nearby Allies5→6
+-   Soul Steal Stack Cap650→1000
+-   Bonus Damage per Soul Steal Stack5→3
+
+#### ![](/images/mlbb/skills/aldous-2.webp)Skilll 2_◆_
+
+-   Removed the Movement Speed boost.
+-   Base Damage100-200→200-300
+-   Max Damage200-400→400-600
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Aldous counters
 
 ### Who counters Aldous
@@ -386,3 +433,7 @@ Tier C, #84 of 133 heroes and #25 among fighters. The tier counts how often the 
 What is the best build for Aldous?
 
 The most popular ranked build: Blade of the Heptaseas, Endless Battle and Malefic Roar as core items, the Assassin emblem with Agility, Wilderness Blessing and Quantum Charge, and Flicker. It wins 59.24% of matches.
+
+When was Aldous last changed?
+
+In patch 2.2.23 (November 11, 2026) Aldous was buffed. The test server (2.2.34) already has another buff coming.

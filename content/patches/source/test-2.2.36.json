@@ -1,0 +1,605 @@
+{
+ "server": "test",
+ "version": "2.2.36",
+ "slug": "2-2-36-advanced",
+ "title": "Patch Notes 2.2.36 — Advance Server",
+ "summary": "Noctis joins the Advance Server. Lancelot gets shorter cooldowns, Benedetta gains burst damage, and Kupa can clear slows from Popol. This patch updates 25 existing heroes, adds hero kills and assists to Retribution stacks, and extends the enemy-jungle damage penalty to five minutes.",
+ "released": "2026-11-26",
+ "sourceUpdated": "2026-11-27T08:59:37.514Z",
+ "sections": [
+  {
+   "key": "new-hero",
+   "title": "New Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "new-hero-noctis",
+     "title": "Noctis",
+     "type": "new",
+     "summary": null,
+     "body": "Remnant of Light joins the Advance Server. Noctis can cross terrain, choose where he lands and chain jumps by hitting enemies.\n[Passive — Unquenched]\nNoctis recovers HP after dealing damage to non-minion units three times.\n[Skill 1 — Falling Star]\nNoctis gains Movement Speed and can cross terrain while Soaring. He chooses a landing point, deals Physical Damage in an area and gains an enhanced Basic Attack. Landing that attack lets him soar again, up to three times. If he takes lethal damage during Falling Star, he dies when he lands.\n[Skill 2 — Chasing Light]\nNoctis dashes in the chosen direction. Casting Chasing Light during Falling Star extends his time in the air.\n[Ultimate — The Mist]\nAn expanding ring deals Physical Damage and slows enemies. It surges back once when it hits terrain. An enhanced Basic Attack on a marked enemy hero consumes the mark and grants another use of Soaring. Casting The Mist during Falling Star extends the flight and releases the ring on landing.",
+     "link": {
+      "type": "hero",
+      "slug": "noctis",
+      "name": "Noctis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/skins/portraits/bc344366-6bac-4179-8689-5f9a816dd501-noctis-remnant-of-light-portrait-1256-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-lancelot",
+     "title": "Lancelot",
+     "type": "buff",
+     "summary": null,
+     "body": "Lancelot can dash more often. His passive now boosts skill damage, and his Ultimate trades some early damage for a shorter cooldown.\n[Passive] (↓)\nDamage bonus applies to: All damage >> Skill damage only\n[Skill 1] (↑)\nCooldown: 14–10s >> 10–8s\n[Skill 2] (↑)\nBase damage: 220–370 >> 220–420\n[Ultimate] (↑)\nCooldown: 36–28s >> 27–21s\nBase damage: 350–500 >> 300–500",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-benedetta",
+     "title": "Benedetta",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nShadow damage: 200/240/280/320/360/400 >> 200/240/290/350/420/500\nSlash damage: 75/100/125/150/175/200 >> 75/90/110/135/165/200\n[Ultimate] (↑)\nBase damage: 1560/1820/2080 >> 1560/1885/2405",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nPopol loses the Attack Speed bonus on this skill.\nSpear base damage: 80–125 >> 120–180\nKupa’s bite base damage: 40–100 >> 100–160\n[Skill 2] (↑)\nBase shield: 240–330 >> 350 at all levels\nWhen Kupa returns, he removes slow effects from Popol.",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-sun",
+     "title": "Sun",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (↑)\nBase Physical Attack: 114 >> 121\nMax HP: 2500 >> 2600\n[Skill 1 & 2] (↓)\nDamage taken by doppelgangers: 150% >> 170%\n[Skill 3] (↓)\nDamage: 270–300 (+100% Total Physical Attack) >> 270–320 (+60% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": null,
+     "body": "Freya clears creeps faster. The developers want to strengthen her EXP Lane and jungle play.\n[Skill 2] (↑)\nDamage against creeps: 50% >> 70%",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-edith",
+     "title": "Edith",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Ultimate] (↓)\nCooldown: 40/33/26s >> 40/37/34s",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-esmeralda",
+     "title": "Esmeralda",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 2] (↓)\nBase Physical Damage: 220/265/320/385/460/545 >> 220/255/300/355/420/495\nBase Magic Damage: 280/335/400/475/560/655 >> 280/325/380/445/520/605",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-ruby",
+     "title": "Ruby",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (↓)\nHybrid Defense per stack: 8–36 >> 8–25",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-jawhead",
+     "title": "Jawhead",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nBase damage per hit: 115/140/170/205/245/290 >> 115/135/160/190/225/265",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-chou",
+     "title": "Chou",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive] (~)\nEnhanced Basic Attack damage: 180% Total Physical Attack >> 120 + (16 × hero level) (+100% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-x-borg",
+     "title": "X.Borg",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase damage: 50/65/85/110/140/175 >> 60/75/95/120/150/185",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-dyrroth",
+     "title": "Dyrroth",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive] (↑)\nHP restored when hitting heroes: 5.8%–10% of Dyrroth’s Max HP >> 5%–12% of Dyrroth’s Max HP\nThe heal scales with hero level.\n[Skill 1] (↓)\nBase damage and scaling: 220/270/325/385/450/520 (+60% Total Physical Attack) >> 200/270/315/365/420/480 (+70% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-nolan",
+     "title": "Nolan",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (↓)\nRift Explosion base damage: 240 >> 210\n[Skill 1] (↓)\nBase damage: 230–480 >> 230–430",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-argus",
+     "title": "Argus",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (~)\nCrit Chance: 20%–50% with hero level >> 30% at all levels\nDemonic Slash damage: 6% of the target’s Max HP >> 5% of the target’s Max HP\nDemonic Slash now slows enemies by 30% for 0.5s.\n[Skill 1] (↓)\nThe slow moves from this skill to Demonic Slash.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "Masha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.\n[Passive] (↑)\nMasha loses the Resilience bonus while Feral.\nFeral Movement Speed bonus: 15% + (1% × hero level) >> 15% at all levels\nFeral Attack Speed bonus: 15% + (1% × hero level) >> 30% at all levels\n[Skill 1] (~)\nDamage: 250/290/330/370/410/450 (+55% Total Physical Attack) >> 200/230/270/320/380/450 (+80% Total Physical Attack)\nThis skill loses its extra damage to minions.\n[Skill 2] (↓)\nLosing an HP bar no longer resets skill cooldowns.\nSlow: 50% for 1s >> 30% for 1.5s\nDamage: 60/96/132/168/204/240 (+40% Extra Physical Attack) >> 60/70/80/90/100/110 (+25% Extra Physical Attack)\n[Ultimate] (↓)\nDamage: 300/450/600 (+50% Extra HP) >> 200/350/600 (+120% Total Physical Attack)\nStun duration: 1s >> 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-obsidia",
+     "title": "Obsidia",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase Attack: 120 >> 112\n[Skill 1] (↓)\nBase damage: 325–500 >> 275–450",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-ixia",
+     "title": "Ixia",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (~)\nMovement Speed boost: 35% >> 15%–40%\n[Skill 3] (↓)\nEvery 3 points of Movement Speed grants 1% Attack Speed.\nAttack Speed cap from conversion: 50% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-lukas",
+     "title": "Lukas",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1] (~)\nPulverize damage: 400/480/560/640/720/800 >> 400/464/544/640/752/880",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-mathilda",
+     "title": "Mathilda",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase damage: 275–500 >> 365–665\nDecay ratio: 40% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-joy",
+     "title": "Joy",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nCooldown: 8s >> 7s",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-fredrinn",
+     "title": "Fredrinn",
+     "type": "info",
+     "summary": null,
+     "body": "Role: Fighter / Tank >> Tank / Fighter",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-angela",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 3]\nWhen Angela attaches to an ally, her minimap portrait immediately disappears. A marker on the ally’s portrait shows who is carrying her.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-revamped-natalia",
+     "title": "Revamped Natalia",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive] (↓)\nNatalia loses the 15% Movement Speed bonus on entering Conceal. Her passive dash also loses its 125% damage modifier against creeps.\n[Skill 1] (↑)\nCooldown: 10–6s >> 8–6s\n[Ultimate] (↑)\nThe Ultimate hits a slightly larger area.",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-franco",
+     "title": "Franco",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nAfter 5s without taking damage, Franco begins regenerating HP.\nMax HP restored per second: 1% >> 2%\n[Skill 1] (↑)\nCooldown: 15–11s >> 14–10s\nMana cost: 135–160 >> 95–145",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-kalea",
+     "title": "Kalea",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (↓)\nThird enhanced Basic Attack base damage: 120 >> 100\n[Skill 1] (↓)\nBase damage: 200–450 >> 150–400",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-effect-test",
+   "title": "Battlefield Effect Test",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test-glowing-lantern",
+     "title": "Glowing Lantern",
+     "type": "nerf",
+     "summary": null,
+     "body": "Lighting a lantern awards slightly less Gold. The reward decreases with each consecutive lantern lit. The in-game descriptions have also been updated.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test-golden-turret",
+     "title": "Golden Turret",
+     "type": "adjust",
+     "summary": null,
+     "body": "Inner and Base Turrets now retain more protection later in the match as their bonus Hybrid Defense decays.\nInner Turret extra Defense: 70 >> 90\nBase Turret extra Defense: 120 >> 180",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test-healing-turtle",
+     "title": "Healing Turtle",
+     "type": "adjust",
+     "summary": null,
+     "body": "True Damage to turrets per Turtle Companion: 1000 >> 1500",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-enemy-jungle",
+     "title": "Enemy Jungle",
+     "type": "adjust",
+     "summary": null,
+     "body": "Heroes take 20% more damage while in the enemy jungle during the opening minutes of the match.\nIncreased damage window: First 2 minutes >> First 5 minutes",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "spell-adjustments-retribution",
+     "title": "Retribution",
+     "type": "adjust",
+     "summary": null,
+     "body": "Blessing stack sources: Creep kills >> Creep kills, hero kills and assists\nEach stack grants 2 Adaptive Attack to Marksmen, Mages, Fighters and Assassins, or 25 Max HP to Tanks and Supports. The cap is 40 stacks, for a total of 80 Adaptive Attack or 1,000 Max HP.",
+     "link": {
+      "type": "spell",
+      "slug": "retribution",
+      "name": "Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/49c6222e-b634-41ed-8723-909e1da42baf-retribution-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "bug-fixes-target-hp-bar",
+     "title": "Target HP bar",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed an issue where a target outside the player’s vision could still trigger the target HP bar at the top of the screen.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  }
+ }
+}

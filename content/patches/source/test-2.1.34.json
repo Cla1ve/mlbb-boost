@@ -1,0 +1,624 @@
+{
+ "server": "test",
+ "version": "2.1.34",
+ "slug": "2-1-34-advanced",
+ "title": "Patch Notes 2.1.34",
+ "summary": "Advanced Server update focused on Roaming hero viability, Revamped Eudora tuning, Leomord experimental changes, Lolita and Rafaela support improvements, plus battlefield tests.",
+ "released": "2025-11-13",
+ "sourceUpdated": "2026-06-25T03:58:41.116Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we've optimized the experience of many Roaming heroes in hopes of increasing their viability and usage. This week, we will also test new battlefield gameplay on the Advanced Server. It will be available at a later time after the patch update.",
+     "body": "In this patch, we've optimized the experience of many Roaming heroes in hopes of increasing their viability and usage.\nThis week, we will also test new battlefield gameplay on the Advanced Server. It will be available at a later time after the patch update.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "adjust",
+     "summary": "To let the revamped Eudora inflict Superconductor more frequently through her skills, we've reduced Skill 1's early-game cooldown. For balance, we've removed the Ultimate's Slow Effect and reduced the Thunderburst damage range. For balance, we've removed the Ultimate's Slow Effect.",
+     "body": "To let the revamped Eudora inflict Superconductor more frequently through her skills, we've reduced Skill 1's early-game cooldown.\nFor balance, we've removed the Ultimate's Slow Effect and reduced the Thunderburst damage range.\nFor balance, we've removed the Ultimate's Slow Effect.\n[Skill 1] (↑)\nCooldown: 6-5s >> Fixed at 5s\nMovement Speed Boost: 25% >> 40%\nFixed an issue where damage results did not match the casting animation.\nImproved Skill 1's description by adding that it deals 200% damage to creeps and minions.\n[Ultimate] (↓)\nReduced the Ultimate's range.\nRemoved the Movement Speed reduction effect.\nThunderburst Damage Radius: 5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "Experimental Adjustments: Leomord's Passive relies on enemies being at low health to be effective, which doesn't align with our design expectations. We want Leomord to take the initiative by gaining Oath Keeper energy through combat to deal Crit Damage while recovering HP for sustainability, making him a knight capable of charging into battle. To balance this, we've removed the shield granted in skill 1. [Passive] (↑)",
+     "body": "Experimental Adjustments: Leomord's Passive relies on enemies being at low health to be effective, which doesn't align with our design expectations. We want Leomord to take the initiative by gaining Oath Keeper energy through combat to deal Crit Damage while recovering HP for sustainability, making him a knight capable of charging into battle.\nTo balance this, we've removed the shield granted in skill 1.\n[Passive] (↑)\nLeomord's basic attacks and skills gain 20 Oath Keeper energy for each target damaged. When the energy reaches 100, his next basic attack deals 200% Crit Damage (200% against creeps and minions) and recovers 150 (+10 * Hero Level) (+20% Extra Max HP) HP.\nLeomord's Basic Attacks cannot normally Crit, and every 1% Crit Chance is converted to 1% Crit Damage.\nMounted State: Each Oath Keeper energy gain is increased by 200%.\n[Skill 1] (↓)\nRemoved the effect of gaining a shield.",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": "The shield Lolita's Passive provides to nearby allied heroes accounts for most of her strength, resulting in insufficient tankiness and threat as a tank herself. Therefore, we've removed the effect where the Passive periodically grants a shield to nearby allies, but retained the effect of granting a shield to nearby allies when using skills. To balance this, we've increased the shield amount provided by the Passive and improved the Ultimate's Slow Effect and Base Damage, h...",
+     "body": "The shield Lolita's Passive provides to nearby allied heroes accounts for most of her strength, resulting in insufficient tankiness and threat as a tank herself.\nTherefore, we've removed the effect where the Passive periodically grants a shield to nearby allies, but retained the effect of granting a shield to nearby allies when using skills.\nTo balance this, we've increased the shield amount provided by the Passive and improved the Ultimate's Slow Effect and Base Damage, hoping to improve her tankiness and threat to the enemy backline.\n[Passive] (~)\nRemoved the effect where shields are periodically granted to nearby allied heroes. Shields are still granted to nearby allied heroes when using skills.\nShield: 20 (+2.5% Total HP) >> 30 (+4% Total HP)\n[Skill 1] (↑)\nCooldown: Fixed at 10s >> 10-8s\n[Ultimate] (↑)\nSlow Effect: 50% >> 60%\nBase Damage: 500-900 >> 600-1200",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": "Increased her single-target healing while removing group healing. The Ultimate's cooldown has been significantly reduced, with a slight reduction to its effect per cast. [Skill 2] (↑) HP Regen for Self and the Most Injured Nearby Allied Hero: 150-250 (+45% Total Magic Power) >> 150-250 (+90% Total Magic Power)",
+     "body": "Increased her single-target healing while removing group healing. The Ultimate's cooldown has been significantly reduced, with a slight reduction to its effect per cast.\n[Skill 2] (↑)\nHP Regen for Self and the Most Injured Nearby Allied Hero: 150-250 (+45% Total Magic Power) >> 150-250 (+90% Total Magic Power)\nRemoved HP recovery for other nearby allied heroes.\n[Ultimate] (↑)\nCooldown: 42-34s >> 28-20s\nStun Duration: 1.2s >> 1s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "harley",
+     "title": "Harley",
+     "type": "buff",
+     "summary": "Harley's combat effectiveness has been relatively weak without his Ultimate, while his extremely high ring explosion damage in the late game has been difficult for enemies to counter. To address this, we've significantly reduced his Ultimate's cooldown while lowering his late-game explosion damage for balance. [Ultimate] (↑) Cooldown: 36-30s >> 25-15s",
+     "body": "Harley's combat effectiveness has been relatively weak without his Ultimate, while his extremely high ring explosion damage in the late game has been difficult for enemies to counter. To address this, we've significantly reduced his Ultimate's cooldown while lowering his late-game explosion damage for balance.\n[Ultimate] (↑)\nCooldown: 36-30s >> 25-15s\nRing Explosion Damage: 30%-50% of damage taken by the target while ring was active >> 30% at all levels.",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "clint",
+     "title": "Clint",
+     "type": "buff",
+     "summary": "Reverted last week's adjustments and reduced the Ultimate's cooldown in the late game. [Passive] (↓) Removed Effect: Every 4% extra Attack Speed is converted to 1% Cooldown Reduction.",
+     "body": "Reverted last week's adjustments and reduced the Ultimate's cooldown in the late game.\n[Passive] (↓)\nRemoved Effect: Every 4% extra Attack Speed is converted to 1% Cooldown Reduction.\n[Ultimate] (↑)\nSkill Recharge Time: 10s-6s >> 10s-5s\nCooldown: 2-1s >> 1.5-0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "zetian",
+     "title": "Zetian",
+     "type": "buff",
+     "summary": "Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage output. [Skill 1] (↑) Damage for First Two Waves: 200-275 (+ 30% Magic Power) >> 150-275 (+50% Magic Power)",
+     "body": "Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage output.\n[Skill 1] (↑)\nDamage for First Two Waves: 200-275 (+ 30% Magic Power) >> 150-275 (+50% Magic Power)\nDamage for the Third Wave: 385-660 (+120% Magic Power) >> 350-660 (+120% Magic Power)\nMana Cost: 70-120 >> 50-75\nCooldown: 6s >> 5s",
+     "link": {
+      "type": "hero",
+      "slug": "zetian",
+      "name": "Zetian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc56ebc1-90cc-4171-9a80-ab15855e9910-zetian-head-icon-1242-1.png"
+    },
+    {
+     "id": "cecilion",
+     "title": "Cecilion",
+     "type": "buff",
+     "summary": "Optimized Cecilion's early-game skill casting experience, allowing him to cast skills more frequently. [Skill 1] (↑) Mana Cost Increase Per Cast: 1.8 times >> 1.5 times",
+     "body": "Optimized Cecilion's early-game skill casting experience, allowing him to cast skills more frequently.\n[Skill 1] (↑)\nMana Cost Increase Per Cast: 1.8 times >> 1.5 times\nMana Cost: 75 >> 75-150",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "tigreal",
+     "title": "Tigreal",
+     "type": "buff",
+     "summary": "Slightly increased the hero's ability to secure kills and Ultimate damage. [Skill 2] (↑) Charge Speed: 6 >> 8",
+     "body": "Slightly increased the hero's ability to secure kills and Ultimate damage.\n[Skill 2] (↑)\nCharge Speed: 6 >> 8\n[Ultimate] (↑)\nBase Damage: 270-430 >> 600-1000",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "johnson",
+     "title": "Johnson",
+     "type": "buff",
+     "summary": "Adjusted Johnson's Damage Bonus. Damage dealt directly by his wrench and car form now scales with Physical Defense to improve damage output for defense-build Johnson. The Sustained Damage dealt by the electrified zones left behind by Skill 2 and the Ultimate's explosion will continue to scale with Magic Power. [Ultimate] (↑)",
+     "body": "Adjusted Johnson's Damage Bonus. Damage dealt directly by his wrench and car form now scales with Physical Defense to improve damage output for defense-build Johnson.\nThe Sustained Damage dealt by the electrified zones left behind by Skill 2 and the Ultimate's explosion will continue to scale with Magic Power.\n[Ultimate] (↑)\nExplosion Damage Bonus Upon Hitting Enemies: 160%-240% Total Magic Power >> 240%-360% Total Physical Defense",
+     "link": {
+      "type": "hero",
+      "slug": "johnson",
+      "name": "Johnson"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0f91d1b7-20d1-40a3-8dfe-b5ba74b5f487-johnson-head-icon-1242-1.png"
+    },
+    {
+     "id": "khufra",
+     "title": "Khufra",
+     "type": "buff",
+     "summary": "Improved Khufra's poke capability in the early to mid game. [Passive] (↑) Cooldown: 12s >> 8s",
+     "body": "Improved Khufra's poke capability in the early to mid game.\n[Passive] (↑)\nCooldown: 12s >> 8s",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "julian",
+     "title": "Julian",
+     "type": "buff",
+     "summary": "Reverted certain jungle speed adjustments. [Passive] (↑) Enhanced Basic Attack Damage Against Creeps: 75% >> 85%",
+     "body": "Reverted certain jungle speed adjustments.\n[Passive] (↑)\nEnhanced Basic Attack Damage Against Creeps: 75% >> 85%",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "nolan",
+     "title": "Nolan",
+     "type": "buff",
+     "summary": "Enhanced the hero's mobility and sustained combat capability in the mid to late game. [Passive] (↑) Energy Regen: 20 >> 25",
+     "body": "Enhanced the hero's mobility and sustained combat capability in the mid to late game.\n[Passive] (↑)\nEnergy Regen: 20 >> 25\n[Skill 1 & 2] (↑)\nCooldown: 2.5-1.5s >> 2.5-1s",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "suyou",
+     "title": "Suyou",
+     "type": "buff",
+     "summary": "Slightly enhanced the hero's burst capability and sustained combat ability in the mid to late game. [Skill 1] (↑) Cooldown: 8.5s >> 8s",
+     "body": "Slightly enhanced the hero's burst capability and sustained combat ability in the mid to late game.\n[Skill 1] (↑)\nCooldown: 8.5s >> 8s\nBase Damage (Tap): 250-330 >> 250-350\nSlash Damage (Tap): 375-495 >> 375-535\nBase Damage (Hold): 250-330 >> 250-350\n[Skill 2] (↑)\nCooldown: 8.5s >> 8s\nHP Regen (Hold): 150-230 (+50% Extra Physical Attack) >> 150-250 (+80% Extra Physical Attack)\n[Ultimate] (↑)\nCooldown: 8.5s >> 8s",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "nana",
+     "title": "Nana",
+     "type": "adjust",
+     "summary": "Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) and decreasing Skill 2 (control skill). [Skill 1] (↑) Damage: 300-400 (+90% Total Magic Power) >> 300-500 (+ 100% Total Magic Power)",
+     "body": "Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) and decreasing Skill 2 (control skill).\n[Skill 1] (↑)\nDamage: 300-400 (+90% Total Magic Power) >> 300-500 (+ 100% Total Magic Power)\n[Skill 2] (↓)\nDamage: 250-375 (+50% Total Magic Power) >> 150-275 (+ 30% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": "Adjusted Skill 2's damage value. Now, throwing captured high-HP heroes to low-HP heroes can deal higher damage. [Skill 2] (~) Skill 2 Smash Damage: 200 (+10%-20% of target's Max HP) >> 200-300 (+10%-15% of captured target's Max HP)",
+     "body": "Adjusted Skill 2's damage value. Now, throwing captured high-HP heroes to low-HP heroes can deal higher damage.\n[Skill 2] (~)\nSkill 2 Smash Damage: 200 (+10%-20% of target's Max HP) >> 200-300 (+10%-15% of captured target's Max HP)",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": "To encourage Angela to fight alongside allied heroes, the Ultimate's cooldown now begins while she is attached to an allied hero. For balance, we've increased the Ultimate's cooldown. [Ultimate] (~)",
+     "body": "To encourage Angela to fight alongside allied heroes, the Ultimate's cooldown now begins while she is attached to an allied hero.\nFor balance, we've increased the Ultimate's cooldown.\n[Ultimate] (~)\nCooldown: 40s >> 50s\nAdjusted the cooldown mechanism to start immediately after casting the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "granger",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": "Granger has been crowding out other Marksmen in the Gold Lane. To address this, we've reduced his early-to-mid game scaling and damage output. [Skill 1] (↓) Base Damage: 60-120 >> 60-100",
+     "body": "Granger has been crowding out other Marksmen in the Gold Lane. To address this, we've reduced his early-to-mid game scaling and damage output.\n[Skill 1] (↓)\nBase Damage: 60-120 >> 60-100\nNo longer deals additional damage to minions and creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": "Harith has been crowding out other Marksmen in the Gold Lane. To address this, his mid-to-late game damage has been reduced, while his survivability has been increased to adjust his power curve. [Skill 2] (↓) Enhanced Basic Attack Damage Bonus: 90% Physical Attack (+ 90% Magic Power) >> 100% Physical Attack (+50% Magic Power)",
+     "body": "Harith has been crowding out other Marksmen in the Gold Lane. To address this, his mid-to-late game damage has been reduced, while his survivability has been increased to adjust his power curve.\n[Skill 2] (↓)\nEnhanced Basic Attack Damage Bonus: 90% Physical Attack (+ 90% Magic Power) >> 100% Physical Attack (+50% Magic Power)\nShield: 120-270 (+100% Total Magic Power) >> 120-270 (+150% Total Magic Power) (up to 3 stacks).",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "fredrinn",
+     "title": "Fredrinn",
+     "type": "nerf",
+     "summary": "To slightly limit his versatility as a fighter / tank jungler, we've reduced his jungle efficiency. [Skill 1] (↓) Damage Against Non-Hero Units: 200% >> 150%",
+     "body": "To slightly limit his versatility as a fighter / tank jungler, we've reduced his jungle efficiency.\n[Skill 1] (↓)\nDamage Against Non-Hero Units: 200% >> 150%",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": "To reduce Cici's threat to backline heroes, we've reduced her mobility and Skill 1 damage. [Passive] (↓) Movement Speed Boost per Stack of Delight: 0.75% >> 0.5%",
+     "body": "To reduce Cici's threat to backline heroes, we've reduced her mobility and Skill 1 damage.\n[Passive] (↓)\nMovement Speed Boost per Stack of Delight: 0.75% >> 0.5%\n[Skill 1] (↓)\nBase Damage: 70-95 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "hayabusa",
+     "title": "Hayabusa",
+     "type": "nerf",
+     "summary": "Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we've reduced its distance. [Skill 2] (↓) Reduced Hayabusa's and his phantoms' travel distance by 20%.",
+     "body": "Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we've reduced its distance.\n[Skill 2] (↓)\nReduced Hayabusa's and his phantoms' travel distance by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-overview-0-0",
+     "title": "Battlefield Adjustments Overview",
+     "type": "info",
+     "summary": "New Battlefield Effect Test will be available at a later time after the patch update. Downloading full resources provides a better experience for related gameplay.",
+     "body": "New Battlefield Effect Test will be available at a later time after the patch update. Downloading full resources provides a better experience for related gameplay.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments-overview",
+      "name": "Battlefield Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "this-test-will-only-be-available-in-ranked-matches-for-master-rank-and-above",
+     "title": "This test will only be available in Ranked matches for Master rank and above.",
+     "type": "info",
+     "summary": null,
+     "body": "This test will only be available in Ranked matches for Master rank and above.",
+     "link": {
+      "type": "system",
+      "slug": "this-test-will-only-be-available-in-ranked-matches-for-master-rank-and-above",
+      "name": "This test will only be available in Ranked matches for Master rank and above."
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-golden-turtle",
+     "title": "Battlefield Effect - Golden Turtle",
+     "type": "info",
+     "summary": "Golden Turtle Feature: Upon being killed, it drops Gold on the ground. The Gold only lasts a few seconds and can be picked up by both teams. Tip: It's difficult for one player to pick up all the dropped Gold within the time limit. Ask your teammates to collect the Gold together!",
+     "body": "Golden Turtle Feature: Upon being killed, it drops Gold on the ground. The Gold only lasts a few seconds and can be picked up by both teams.\nTip: It's difficult for one player to pick up all the dropped Gold within the time limit. Ask your teammates to collect the Gold together!",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-golden-turtle",
+      "name": "Battlefield Effect - Golden Turtle"
+     },
+     "image": null
+    },
+    {
+     "id": "fighter-emblem",
+     "title": "Fighter Emblem",
+     "type": "adjust",
+     "summary": "We found that some Basic Attack-based Fighters don't have perfectly suited Emblems, so we've adjusted the base attributes. [Attribute] (~) 12% Spell Vamp >> 10% Hybrid Lifesteal",
+     "body": "We found that some Basic Attack-based Fighters don't have perfectly suited Emblems, so we've adjusted the base attributes.\n[Attribute] (~)\n12% Spell Vamp >> 10% Hybrid Lifesteal\nEquipment Adjustments: Rework to Roaming Blessings' Gold and EXP Gains",
+     "link": {
+      "type": "system",
+      "slug": "fighter-emblem",
+      "name": "Fighter Emblem"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessing",
+     "title": "Roaming Blessing",
+     "type": "info",
+     "summary": null,
+     "body": "Roaming Blessing",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessing",
+      "name": "Roaming Blessing"
+     },
+     "image": null
+    },
+    {
+     "id": "conceal-dire-hit",
+     "title": "Conceal] & [Dire Hit",
+     "type": "new",
+     "summary": "No longer gains Gold and EXP when nearby allies kill minions and creeps. New Effect: Gain 20 Gold and (25 + 2* Hero Level) EXP after dealing damage to enemy heroes. Cooldown: 15s.",
+     "body": "No longer gains Gold and EXP when nearby allies kill minions and creeps.\nNew Effect: Gain 20 Gold and (25 + 2* Hero Level) EXP after dealing damage to enemy heroes.\nCooldown: 15s.",
+     "link": {
+      "type": "system",
+      "slug": "conceal-dire-hit",
+      "name": "Conceal] & [Dire Hit"
+     },
+     "image": null
+    },
+    {
+     "id": "encourage-favor",
+     "title": "Encourage] & [Favor",
+     "type": "info",
+     "summary": "Gold and EXP gain mechanics remain unchanged. [Encourage] Grants nearby allied heroes 20 Hybrid Defense.",
+     "body": "Gold and EXP gain mechanics remain unchanged.\n[Encourage]\nGrants nearby allied heroes 20 Hybrid Defense.",
+     "link": {
+      "type": "system",
+      "slug": "encourage-favor",
+      "name": "Encourage] & [Favor"
+     },
+     "image": null
+    },
+    {
+     "id": "battle-spell-adjustment",
+     "title": "Battle Spell Adjustment",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Spell Adjustment",
+     "link": {
+      "type": "system",
+      "slug": "battle-spell-adjustment",
+      "name": "Battle Spell Adjustment"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "ice-retribution",
+     "title": "Ice Retribution",
+     "type": "nerf",
+     "summary": "Slightly reduced Ice Retribution's control and kiting potential. Movement Speed Stolen: 70 (+ 2* Hero Level) >> 50 (+ 2* Hero Level)",
+     "body": "Slightly reduced Ice Retribution's control and kiting potential.\nMovement Speed Stolen: 70 (+ 2* Hero Level) >> 50 (+ 2* Hero Level)",
+     "link": {
+      "type": "item",
+      "slug": "ice-retribution",
+      "name": "Ice Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/474b9089-1ddb-487d-9b16-9716e8aefff3-ice-retribution-icon.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl-mode-hero-rules-adjustments",
+     "title": "Brawl Mode: Hero Rules Adjustments",
+     "type": "info",
+     "summary": "We've optimized the hero rules in Brawl mode. You now have a chance to randomly obtain heroes you don't own. Additionally, when you achieve MVP or reach a certain Medal Points with a hero, you'll gain 1-day Ranked mode access to that hero, regardless of ownership or rank requirement. Come experience the new Brawl mode!",
+     "body": "We've optimized the hero rules in Brawl mode. You now have a chance to randomly obtain heroes you don't own. Additionally, when you achieve MVP or reach a certain Medal Points with a hero, you'll gain 1-day Ranked mode access to that hero, regardless of ownership or rank requirement.\nCome experience the new Brawl mode!",
+     "link": {
+      "type": "other",
+      "slug": "brawl-mode-hero-rules-adjustments",
+      "name": "Brawl Mode: Hero Rules Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "hyper-blend-mode-adjustments",
+     "title": "Hyper Blend Mode Adjustments",
+     "type": "new",
+     "summary": "New Heroes in Random Hero Pool: Alice, Zilong, Fanny, Moskov, Aurora, Gatotkaca, Irithel, Hanabi, Thamuz, Silvanna, Floryn. Some skills now scale with both Physical Attack and Magic Power.",
+     "body": "New Heroes in Random Hero Pool: Alice, Zilong, Fanny, Moskov, Aurora, Gatotkaca, Irithel, Hanabi, Thamuz, Silvanna, Floryn.\nSome skills now scale with both Physical Attack and Magic Power.",
+     "link": {
+      "type": "other",
+      "slug": "hyper-blend-mode-adjustments",
+      "name": "Hyper Blend Mode Adjustments"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "zetian": {
+   "passive": "Celestial Armament",
+   "skill_1": "Phoenix Strike",
+   "skill_2": "Phoenix Descent",
+   "ultimate": "Fury of the Phoenix"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "johnson": {
+   "passive": "Electro Airbag",
+   "skill_1": "Impact Wrench",
+   "skill_2": "Electromagnetic Waves",
+   "ultimate": "Full Throttle"
+  },
+  "khufra": {
+   "passive": "Spell Curse",
+   "skill_1": "Tyrant's Revenge",
+   "skill_2": "Bouncing Ball",
+   "ultimate": "Tyrant's Rage"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  }
+ }
+}

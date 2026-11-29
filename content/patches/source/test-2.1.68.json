@@ -1,0 +1,592 @@
+{
+ "server": "test",
+ "version": "2.1.68",
+ "slug": "2-1-68-advanced",
+ "title": "Patch Notes 2.1.68",
+ "summary": "Advanced server update rebalancing Gold Lane Marksman durability, buffing Dyrroth/Hanabi/Marcel/Miya, tuning equipment and Marksman Emblem, reopening Auction House, and adjusting Brawl, Frozen Sea Showdown, and Tide Siege.",
+ "released": "2026-03-26",
+ "sourceUpdated": "2026-06-25T03:58:28.273Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we've adjusted the durability attributes of most Gold Lane Marksmen based on their early-game laning strength, as well as their mid-to-late game range and self-protection capabilities. Heroes with strong early-game laning capabilities now have lower base durability. Heroes with strong late-game range and self-protection capabilities now have lower durability growth. The opposite is also true for heroes that are weaker in these aspects.",
+     "body": "In this patch, we've adjusted the durability attributes of most Gold Lane Marksmen based on their early-game laning strength, as well as their mid-to-late game range and self-protection capabilities. Heroes with strong early-game laning capabilities now have lower base durability. Heroes with strong late-game range and self-protection capabilities now have lower durability growth. The opposite is also true for heroes that are weaker in these aspects.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "beatrix",
+     "title": "Beatrix",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Movement Speed: 257 >> 245 Base HP: 2280 >> 2320",
+     "body": "[Attributes] (↓)\nMovement Speed: 257 >> 245\nBase HP: 2280 >> 2320\nHP Growth: 170 >> 160\nBase Physical Defense: 20 >> 17\n[Passive] (↑)\nNew Effect: Beatrix gains extra Spell Vamp equal to 100% of her Lifesteal.",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "brody",
+     "title": "Brody",
+     "type": "nerf",
+     "summary": "[Attribute] (↓) Movement Speed: 253 >> 250 Base HP: 2290 >> 2260",
+     "body": "[Attribute] (↓)\nMovement Speed: 253 >> 250\nBase HP: 2290 >> 2260\nHP Growth: 165 >> 160\nBase Physical Defense: 20 >> 16\nPhysical Attack Growth: 12 >> 14",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "bruno",
+     "title": "Bruno",
+     "type": "adjust",
+     "summary": "[Attributes] (↑) Movement Speed: 240 >> 245 Base HP: 2270 >> 2320",
+     "body": "[Attributes] (↑)\nMovement Speed: 240 >> 245\nBase HP: 2270 >> 2320\nHP Growth: 160 >> 150\n[Skill 2] (↓)\nMana Cost: 50 at all levels >> 60 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2250 >> 2380 HP Growth: 133 >> 130",
+     "body": "[Attributes] (↑)\nBase HP: 2250 >> 2380\nHP Growth: 133 >> 130\nBase Physical Defense: 14 >> 18",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "clint",
+     "title": "Clint",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Movement Speed: 240 >> 245 Base HP: 2285 >> 2260",
+     "body": "[Attributes] (↑)\nMovement Speed: 240 >> 245\nBase HP: 2285 >> 2260\nHP Growth: 145 >> 160\nBase Physical Defense: 20 >> 16",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "dyrroth",
+     "title": "Dyrroth",
+     "type": "buff",
+     "summary": "Experience optimization: To save Dyrroth the trouble of intentionally accumulating Rage in mid-and-late-game. To improve Dyrroth's power curve during the laning phase, we've adjusted his main skill to Skill 1. [Passive] (↑)",
+     "body": "Experience optimization: To save Dyrroth the trouble of intentionally accumulating Rage in mid-and-late-game.\nTo improve Dyrroth's power curve during the laning phase, we've adjusted his main skill to Skill 1.\n[Passive] (↑)\nNew Effect: Recovers 2%-5% Rage per second (scales with level).\n[Skill 1] (↑)\nCooldown: 5s >> 6-4s\nBase Damage: 200-450 >> 240-520\n[Skill 2] (↓)\nCooldown: 8-4s >> 6s",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanabi",
+     "title": "Hanabi",
+     "type": "buff",
+     "summary": "[Attributes] (↑) HP Growth: 128 >> 130 [Skill 1] (↑)",
+     "body": "[Attributes] (↑)\nHP Growth: 128 >> 130\n[Skill 1] (↑)\nMana Cost: 100 at all levels >> 75-100\n[Skill 2] (↑)\nMana Cost: 60-85 >> 50-75",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage, while slightly weakening other aspects to keep him balanced. [Attributes] (↓) Base HP: 2594 >> 2440",
+     "body": "As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage, while slightly weakening other aspects to keep him balanced.\n[Attributes] (↓)\nBase HP: 2594 >> 2440\nAttack Speed Growth: 2% >> 1%\n[Skill 1 (Hanekage)] (↓)\nRemoved damage to units around the locked target.\n[Skill 2 (Hanekage)] (↑)\nInitial Base Damage When Knocking Enemies Airborne: 135-210 >> 405-630",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "buff",
+     "summary": "[Attribute] (↑) Base HP: 2280 >> 2320 Base Physical Defense: 19 >> 17",
+     "body": "[Attribute] (↑)\nBase HP: 2280 >> 2320\nBase Physical Defense: 19 >> 17",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "irithel",
+     "title": "Irithel",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Base HP: 2300 >> 2260 HP Growth: 160 >> 140",
+     "body": "[Attributes] (↓)\nBase HP: 2300 >> 2260\nHP Growth: 160 >> 140\nPhysical Defense Growth: 17 >> 16\n[Skill 1] (↑)\nCooldown: 10s at all levels >> 10-7s",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "ixia",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Movement Speed: 240 >> 250 Base HP: 2320 >> 2260",
+     "body": "[Attributes] (↓)\nMovement Speed: 240 >> 250\nBase HP: 2320 >> 2260\nHP Growth: 170 >> 155\nBase Physical Defense: 17 >> 16\n[Skill 1] (↑)\nBase Damage: 50-250 >> 100-250",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "karrie",
+     "title": "Karrie",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Base HP: 2278 >> 2320 HP Growth: 165 >> 160",
+     "body": "[Attributes] (~)\nBase HP: 2278 >> 2320\nHP Growth: 165 >> 160",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "layla",
+     "title": "Layla",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Movement Speed: 240 >> 250 Base HP: 2250 >> 2320",
+     "body": "[Attributes] (↑)\nMovement Speed: 240 >> 250\nBase HP: 2250 >> 2320\nHP Growth: 152 >> 150\nBase Physical Defense: 15 >> 17\nPhysical Attack Growth: 10 >> 9\n[Skill 1] (↑)\nMana Cost: 45-70 >> 35-60",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "lesley",
+     "title": "Lesley",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Movement Speed: 240 >> 245 Base HP: 2280 >> 2260",
+     "body": "[Attributes] (~)\nMovement Speed: 240 >> 245\nBase HP: 2280 >> 2260\nBase Physical Defense: 14 >> 15",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "buff",
+     "summary": "We've optimized Marcel's Ultimate to reduce negative effects on his allies. [Ultimate] (↑) Effect Optimization: Slightly reduced the foreswing time.",
+     "body": "We've optimized Marcel's Ultimate to reduce negative effects on his allies.\n[Ultimate] (↑)\nEffect Optimization: Slightly reduced the foreswing time.\nNew Effect: Allies with the Platinum Snap's shield will not be affected by Golden Hour.",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "melissa",
+     "title": "Melissa",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Base HP: 2288 >> 2320 HP Growth: 160 >> 155",
+     "body": "[Attributes] (~)\nBase HP: 2288 >> 2320\nHP Growth: 160 >> 155\nBase Physical Defense: 18 >> 17",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "miya",
+     "title": "Miya",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Movement Speed: 240 >> 250 Base HP: 2225 >> 2320",
+     "body": "[Attributes] (↑)\nMovement Speed: 240 >> 250\nBase HP: 2225 >> 2320\nHP Growth: 153 >> 150\nAttack Speed Growth: 2.5 >> 2\n[Skill 1] (↑)\nMana Cost: 60-100 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "moskov",
+     "title": "Moskov",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2255 >> 2380 HP Growth: 143 >> 140",
+     "body": "[Attributes] (↑)\nBase HP: 2255 >> 2380\nHP Growth: 143 >> 140\nBase Physical Defense: 16 >> 18",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "natan",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": "[Attribute] (↓) Base HP: 2285 >> 2320 HP Growth: 160 >> 150",
+     "body": "[Attribute] (↓)\nBase HP: 2285 >> 2320\nHP Growth: 160 >> 150",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "adjust",
+     "summary": "[Attribute] (↓) Base HP: 2300 >> 2260 Base Physical Defense: 17 >> 16",
+     "body": "[Attribute] (↓)\nBase HP: 2300 >> 2260\nBase Physical Defense: 17 >> 16\n[Skill 2] (↑)\nMana Cost: 80-110 >> 50-80\n[Skill 3] (~)\nMana Cost: 60-30 >> 50 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "adjust",
+     "summary": "[Passive] (~) The Resurrection skill can no longer be tapped when unavailable. Death info of other players is now displayed around the button when the Resurrection skill is available.",
+     "body": "[Passive] (~)\nThe Resurrection skill can no longer be tapped when unavailable.\nDeath info of other players is now displayed around the button when the Resurrection skill is available.\nOptimized the display of the pop-up when the Resurrection skill is tapped.",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "wanwan",
+     "title": "Wanwan",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Movement Speed: 245 >> 240 Base HP: 2300 >> 2320",
+     "body": "[Attributes] (~)\nMovement Speed: 245 >> 240\nBase HP: 2300 >> 2320\nBase Physical Defense: 15 >> 17",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "dominance-ice",
+     "title": "Dominance Ice",
+     "type": "buff",
+     "summary": "[Unique Passive - Fortress Shield] (↑) Effect Range: 3.5 >> 5 [Unique Passive - Lifebane] (↑)",
+     "body": "[Unique Passive - Fortress Shield] (↑)\nEffect Range: 3.5 >> 5\n[Unique Passive - Lifebane] (↑)\nEffect Range: 3.5 >> 5",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "roaming-blessings",
+     "title": "Roaming Blessings",
+     "type": "nerf",
+     "summary": "After allowing all Roaming Blessings to gain EXP and Gold by dealing damage, revealing vision, and sharing income from minions and creeps last week, the speed of acquiring Gold and EXP for roamers increased massively. We are reverting some of these adjustments.",
+     "body": "After allowing all Roaming Blessings to gain EXP and Gold by dealing damage, revealing vision, and sharing income from minions and creeps last week, the speed of acquiring Gold and EXP for roamers increased massively. We are reverting some of these adjustments.",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessings",
+      "name": "Roaming Blessings"
+     },
+     "image": null
+    },
+    {
+     "id": "marksman-emblem",
+     "title": "Marksman Emblem",
+     "type": "buff",
+     "summary": "Adaptive Penetration: 5% >> 10%",
+     "body": "Adaptive Penetration: 5% >> 10%",
+     "link": {
+      "type": "system",
+      "slug": "marksman-emblem",
+      "name": "Marksman Emblem"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "auction-house",
+     "title": "Auction House",
+     "type": "info",
+     "summary": "The Auction House is now reopened for testing on the Advanced Server. Players can list, browse, and purchase items.",
+     "body": "The Auction House is now reopened for testing on the Advanced Server. Players can list, browse, and purchase items.",
+     "link": {
+      "type": "system",
+      "slug": "auction-house",
+      "name": "Auction House"
+     },
+     "image": null
+    },
+    {
+     "id": "surprise-flip",
+     "title": "Surprise Flip",
+     "type": "info",
+     "summary": "[New Rewards] Surprise Flip now grants Resplendent Dragonshard and other tradable items, which can be sold in the Auction House.",
+     "body": "[New Rewards]\nSurprise Flip now grants Resplendent Dragonshard and other tradable items, which can be sold in the Auction House.",
+     "link": {
+      "type": "system",
+      "slug": "surprise-flip",
+      "name": "Surprise Flip"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl",
+     "title": "Brawl",
+     "type": "info",
+     "summary": "> [Update Content] Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "body": ">\n[Update Content]\nBased on recent Brawl hero win and pick rates, we've made the following balance adjustments.\n[Hero Balance Adjustments]\n[Argus] (↓): New: DMG -4%\n[Chip] (↑): New: DMG +4%\n[Estes] (↓): Healing Effect -30% >> -40%\n[Fanny] (↑): DMG Taken -16% >> -24%\n[Franco] (↑): New: DMG +8%\n[Freya] (↓): DMG Taken -14% >> -8%\n[Gatotkaca] (↑): DMG Taken +14% >> +10%\n[Gloo] (↓): DMG Taken -16% >> -10%\n[Granger] (↑): New: DMG Taken -4%\n[Hanabi] (↓): DMG Taken +10% >> +16%\n[Hanzo] (↑): DMG +16% >> +20%, DMG Taken -12% >> -14%\n[Kadita] (↓): DMG +12% >> +8%\n[Kalea] (↑): DMG +6% (New), DMG Taken -6% >> -8%\n[Lancelot] (↑): New: DMG Taken -4%\n[Leomord] (↓): DMG Taken -10% >> -4%\n[Natan] (↓): DMG -8% >> -10%; New: DMG Taken +8%\n[Sun] (↓): DMG Taken -10% >> -6%\n[Uranus] (↓): New: Healing Effect -8%\n[Wanwan] (↑): DMG +4% >> +8%\n[Zhuxin] (↑): DMG Taken -12% >> -16%",
+     "link": {
+      "type": "other",
+      "slug": "brawl",
+      "name": "Brawl"
+     },
+     "image": null
+    },
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "fix",
+     "summary": "> [Update Content] 1- Fixed an issue where the Crab was too close to the riverbank.",
+     "body": ">\n[Update Content]\n1- Fixed an issue where the Crab was too close to the riverbank.\n2- Fixed an issue where the hook speed was too fast and difficult to dodge at higher levels.\n3- Adjusted the location of Cyclone Eye, reducing its trigger area and jump distance to prevent players from triggering it by mistake.",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    },
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "> [Update Content] 1- Removed the [Healing Potion] and [Time Journey] buffs.",
+     "body": ">\n[Update Content]\n1- Removed the [Healing Potion] and [Time Journey] buffs.\n2- Adjusted Boss Saber's swords' spawn order and quantity.\n3- Boss Bane gained an extra skill: Crab Claw Cannon.\n4- Removed Boss Mighty Guardian.\n5- We've adjusted the attribute growth of Bosses after Wave 18 and slightly balanced the strength among different Bosses.\n6- Decreased HP of elite monsters after Wave 18, while greatly increasing their damage.\n7- Adjusted Karrie and Alpha's skill scaling to make True Damage a larger portion of their total damage, allowing them to rely less on penetration attributes.\n8- Reduced the percentage penetration provided by Malefic Roar and Divine Glaive.",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  }
+ }
+}

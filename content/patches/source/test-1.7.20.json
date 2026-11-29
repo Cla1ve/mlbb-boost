@@ -1,0 +1,535 @@
+{
+ "server": "test",
+ "version": "1.7.20",
+ "slug": "1-7-20-advanced",
+ "title": "Patch Notes 1.7.20 — Advance Server",
+ "summary": "",
+ "released": "2022-09-16",
+ "sourceUpdated": "2026-10-30T10:01:57.675Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on September 16, 2022",
+     "type": "new",
+     "summary": "Advanced server update released on September 16, 2022",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "1",
+     "type": "info",
+     "summary": "October Starlight Skin - Eudora \"Cosmic Voyage\" will be available on 10/01.",
+     "body": "October Starlight Skin - Eudora \"Cosmic Voyage\" will be available on 10/01.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-2",
+     "title": "2",
+     "type": "info",
+     "summary": "November Starlight Skin - Popol and Kupa \"Trouble Makers\" will be available on 11/01.",
+     "body": "November Starlight Skin - Popol and Kupa \"Trouble Makers\" will be available on 11/01.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-3",
+     "title": "3",
+     "type": "info",
+     "summary": "Kagura's \"Exorcist\" skin from The Exorcists event will be available for a limited time between 10/03 and 11/16.",
+     "body": "Kagura's \"Exorcist\" skin from The Exorcists event will be available for a limited time between 10/03 and 11/16.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-4",
+     "title": "4",
+     "type": "info",
+     "summary": "Yu Zhong \"Exorcist Yu Zhong\" from The Exorcists event will be available for a limited time between 10/03 and 11/16.",
+     "body": "Yu Zhong \"Exorcist Yu Zhong\" from The Exorcists event will be available for a limited time between 10/03 and 11/16.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-5",
+     "title": "5",
+     "type": "info",
+     "summary": "Badang \"Pegasus Seiya\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "body": "Badang \"Pegasus Seiya\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-6",
+     "title": "6",
+     "type": "info",
+     "summary": "Badang \"Sagittarius Seiya\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "body": "Badang \"Sagittarius Seiya\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-7",
+     "title": "7",
+     "type": "info",
+     "summary": "Valir \"Leo Ikki\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "body": "Valir \"Leo Ikki\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-8",
+     "title": "8",
+     "type": "info",
+     "summary": "Chou \"Libra Shiryu\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "body": "Chou \"Libra Shiryu\" will be available in the MLBB X Saint Seiya event on 10/24.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-9",
+     "title": "9",
+     "type": "info",
+     "summary": "Chou \"Dragon Shiryu\" will be available for a limited time starting from 10/27 for 1288 Diamonds. Launch week 30% OFF.",
+     "body": "Chou \"Dragon Shiryu\" will be available for a limited time starting from 10/27 for 1288 Diamonds. Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-10",
+     "title": "10",
+     "type": "info",
+     "summary": "Valir \"Phoenix Ikki\" will be available for a limited time starting from 11/03 for 1288 Diamonds. Launch week 30% OFF.",
+     "body": "Valir \"Phoenix Ikki\" will be available for a limited time starting from 11/03 for 1288 Diamonds. Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-11",
+     "title": "11",
+     "type": "info",
+     "summary": "Cecilion \"Crimson Wings\" will be available in Grand Collection on 11/05.",
+     "body": "Cecilion \"Crimson Wings\" will be available in Grand Collection on 11/05.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-12",
+     "title": "12",
+     "type": "rework",
+     "summary": "Lots of skins for Lesley and Gusion are back from the revamp and will be available soon.",
+     "body": "Lots of skins for Lesley and Gusion are back from the revamp and will be available soon.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-13",
+     "title": "13",
+     "type": "buff",
+     "summary": "We've improved the Zilong \"Summer Waves\", Guinevere \"Summer Breeze\", Guinevere \"Psion of Tomorrow\", Irithel \"Astral Wanderer\", Alucard \"Lightborn - Striker\", Roger \"Dr Beast\", and Cecillion \"Stargazer\" skins. Stay tuned!",
+     "body": "We've improved the Zilong \"Summer Waves\", Guinevere \"Summer Breeze\", Guinevere \"Psion of Tomorrow\", Irithel \"Astral Wanderer\", Alucard \"Lightborn - Striker\", Roger \"Dr Beast\", and Cecillion \"Stargazer\" skins. Stay tuned!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-ii-fragment-shop-adjustments",
+   "title": "II. Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-ii-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on 09/21 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 09/21 (Server Time)",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-a-premium-skin-fragment-shop",
+   "title": "a- Premium Skin Fragment Shop:",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-a-premium-skin-fragment-shop-1",
+     "title": "Will be Available",
+     "type": "new",
+     "summary": "Gord \"New Baron\"",
+     "body": "Gord \"New Baron\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-a-premium-skin-fragment-shop-2",
+     "title": "Will be Unavailable",
+     "type": "info",
+     "summary": "Aurora \"Nature's Throne\"",
+     "body": "Aurora \"Nature's Throne\"",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-b-rare-skin-fragment-shop",
+   "title": "b- Rare Skin Fragment Shop:",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-b-rare-skin-fragment-shop-1",
+     "title": "Will be Available",
+     "type": "info",
+     "summary": "Zilong \"Eastern Warrior\", Freya \"Dragon Hunter\", Roger \"Anubis\", Karina \"Black Pearl\", Lunox \"Bloody Mary\"",
+     "body": "Zilong \"Eastern Warrior\", Freya \"Dragon Hunter\", Roger \"Anubis\", Karina \"Black Pearl\", Lunox \"Bloody Mary\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-b-rare-skin-fragment-shop-2",
+     "title": "Will be Unavailable",
+     "type": "info",
+     "summary": "Moskov \"Snake Eye Commander\", Martis \"Searing Maw\", Alice \"Steam Glider\", Karrie \"Dragon Queen\", Grock \"Grave Guardian\"",
+     "body": "Moskov \"Snake Eye Commander\", Martis \"Searing Maw\", Alice \"Steam Glider\", Karrie \"Dragon Queen\", Grock \"Grave Guardian\"",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-c-hero-fragment-shop",
+   "title": "c- Hero Fragment Shop:",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-c-hero-fragment-shop-1",
+     "title": "Will be Available",
+     "type": "info",
+     "summary": "Valir, Chou, Ruby, Popol and Kupa",
+     "body": "Valir, Chou, Ruby, Popol and Kupa",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-c-hero-fragment-shop-2",
+     "title": "Will be Unavailable",
+     "type": "info",
+     "summary": "Sun, Luo Yi, Benedetta, Vale",
+     "body": "Sun, Luo Yi, Benedetta, Vale",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 09/16/2022 05:01:00 to 09/23/2022 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 09/16/2022 05:01:00 to 09/23/2022 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nValentina, Johnson, Gusion, Lesley, Chang'e, Aurora, Faramis, Bruno",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Gatotkaca, Minsitthar, Lylia, Yve, Claude, Franco",
+     "body": "Gatotkaca, Minsitthar, Lylia, Yve, Claude, Franco",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-new-item-magic-sentry",
+   "title": "New Item: Magic Sentry",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-new-item-magic-sentry-1",
+     "title": "Function",
+     "type": "info",
+     "summary": "A Magic Sentry spawns at that side behind the base's walls whenever a side loses an Inner Turret. It triggers when a hero steps within the area, lighting up that side's Jungle for 6 seconds. Can be used once per 90 se...",
+     "body": "A Magic Sentry spawns at that side behind the base's walls whenever a side loses an Inner Turret. It triggers when a hero steps within the area, lighting up that side's Jungle for 6 seconds. Can be used once per 90 seconds. (Reveals invisible units)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-aspirants-unite-returning-for-a-limited-time",
+   "title": "Aspirants Unite Returning for a Limited Time!",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-1",
+     "title": "Event Time",
+     "type": "info",
+     "summary": "09/24 00:00 to 10/27 23:59 (Server Time).",
+     "body": "09/24 00:00 to 10/27 23:59 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-2",
+     "title": "1",
+     "type": "info",
+     "summary": "50% OFF for the first Diamond Summon every day!",
+     "body": "50% OFF for the first Diamond Summon every day!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-3",
+     "title": "2",
+     "type": "info",
+     "summary": "50% OFF for the first 10X Draw every day as well! (Only for the first 10 draws)",
+     "body": "50% OFF for the first 10X Draw every day as well! (Only for the first 10 draws)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-4",
+     "title": "3",
+     "type": "info",
+     "summary": "On your first 10 draws, get an Epic or better skin that you've not yet unlocked (not including Layla \"Miss Hikari\" and Fanny \"Blade of Kibou\").",
+     "body": "On your first 10 draws, get an Epic or better skin that you've not yet unlocked (not including Layla \"Miss Hikari\" and Fanny \"Blade of Kibou\").",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-5",
+     "title": "4",
+     "type": "info",
+     "summary": "Get an Epic or better skin every 10 draws, with 1 Orb of Hope guaranteed! Use Orbs of Hope in the Hope Amplifier mode to hit Terrinia Boxes and unlock valuable skins!",
+     "body": "Get an Epic or better skin every 10 draws, with 1 Orb of Hope guaranteed! Use Orbs of Hope in the Hope Amplifier mode to hit Terrinia Boxes and unlock valuable skins!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-6",
+     "title": "5",
+     "type": "info",
+     "summary": "Terrinia Boxes will prioritize Layla \"Miss Hikari\", Fanny \"Blade of Kibou\", and other epic skins that you've not yet unlocked.",
+     "body": "Terrinia Boxes will prioritize Layla \"Miss Hikari\", Fanny \"Blade of Kibou\", and other epic skins that you've not yet unlocked.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-7",
+     "title": "6",
+     "type": "info",
+     "summary": "Duplicate skins and battle emotes will be automatically converted into Pass Fragments. Every 30 Pass Fragments will be combined into 1 Pass which you can use to get a free draw in Aspirants Unite.",
+     "body": "Duplicate skins and battle emotes will be automatically converted into Pass Fragments. Every 30 Pass Fragments will be combined into 1 Pass which you can use to get a free draw in Aspirants Unite.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-aspirants-unite-returning-for-a-limited-time-8",
+     "title": "7",
+     "type": "removed",
+     "summary": "Passes and Pass Fragments will be removed after the event. So use them while you can.",
+     "body": "Passes and Pass Fragments will be removed after the event. So use them while you can.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-mlbb-x-saint-seiya-collaboration-event",
+   "title": "MLBB X Saint Seiya Collaboration Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-mlbb-x-saint-seiya-collaboration-event-1",
+     "title": "Event Time",
+     "type": "info",
+     "summary": "10/24 00:00 to 11/23 23:59 (Server Time).",
+     "body": "10/24 00:00 to 11/23 23:59 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-saint-seiya-collaboration-event-2",
+     "title": "1",
+     "type": "info",
+     "summary": "Take part in the event for a chance to get the Saint Seiya collaboration skins:",
+     "body": "Take part in the event for a chance to get the Saint Seiya collaboration skins:\nBadang \"Pegasus Seiya\", Badang \"Sagittarius Seiya\", Chou \"Libra Shiryu\" and Valir \"Leo Ikki\". Badang \"Pegasus Seiya\" is guaranteed in the first 10 draws.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-saint-seiya-collaboration-event-3",
+     "title": "2",
+     "type": "info",
+     "summary": "50% OFF the first 10X Diamond draw!",
+     "body": "50% OFF the first 10X Diamond draw!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-saint-seiya-collaboration-event-4",
+     "title": "3",
+     "type": "info",
+     "summary": "50% OFF the first Diamond draw each day during a set time.",
+     "body": "50% OFF the first Diamond draw each day during a set time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-saint-seiya-collaboration-event-5",
+     "title": "4",
+     "type": "info",
+     "summary": "Badges of Victory you get from draws can be exchanged for rewards in the event shop.",
+     "body": "Badges of Victory you get from draws can be exchanged for rewards in the event shop.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-saint-seiya-collaboration-event-6",
+     "title": "5",
+     "type": "info",
+     "summary": "After the event concludes, Badges of Victory and Tokens of the Zodiac will be converted into Battle Points at a ratio of 1:1 for Badges and 1:100 for Tokens. So, use them during the event if you prefer those rewards.",
+     "body": "After the event concludes, Badges of Victory and Tokens of the Zodiac will be converted into Battle Points at a ratio of 1:1 for Badges and 1:100 for Tokens. So, use them during the event if you prefer those rewards.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-social",
+   "title": "Social",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-social-1",
+     "title": "1",
+     "type": "info",
+     "summary": "The match History of all players on the Global Ranked Leaderboard and Global Hero Leaderboard will be made public in the spirit of transparency and fair competition for the leaderboard.",
+     "body": "The match History of all players on the Global Ranked Leaderboard and Global Hero Leaderboard will be made public in the spirit of transparency and fair competition for the leaderboard.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other",
+   "title": "Other",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-1",
+     "title": "1",
+     "type": "info",
+     "summary": "Due to system adjustments, the Starlight gift and request functions will be temporarily unavailable until future notice. We will also be temporarily removing the Starlight Member Cards from the Shop.",
+     "body": "Due to system adjustments, the Starlight gift and request functions will be temporarily unavailable until future notice. We will also be temporarily removing the Starlight Member Cards from the Shop.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-2",
+     "title": "2",
+     "type": "new",
+     "summary": "We're adding [God of Assist, a new rating criterion, to acknowledge team contribution (especially for those playing the Roamer position). This addition will allow a chance to receive more Star-Raising Points and Prote...",
+     "body": "We're adding [God of Assist, a new rating criterion, to acknowledge team contribution (especially for those playing the Roamer position). This addition will allow a chance to receive more Star-Raising Points and Protection Points.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "1",
+     "type": "fix",
+     "summary": "Fixed an issue where Barats's Skill 2 was not visible if cast from within bushes.",
+     "body": "Fixed an issue where Barats's Skill 2 was not visible if cast from within bushes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "2",
+     "type": "fix",
+     "summary": "Fixed an issue where the enemy couldn't see the warning effect of Silvanna's Skill 1 if cast from within bushes.",
+     "body": "Fixed an issue where the enemy couldn't see the warning effect of Silvanna's Skill 1 if cast from within bushes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "3",
+     "type": "fix",
+     "summary": "Fixed an issue where the enemy couldn't see the warning effect of Ling's Skill 2 if cast from a wall within bushes.",
+     "body": "Fixed an issue where the enemy couldn't see the warning effect of Ling's Skill 2 if cast from a wall within bushes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "4",
+     "type": "fix",
+     "summary": "Fixed an issue where Akai's Ultimate would be displayed incorrectly if used during Blink after casting Skill 1.",
+     "body": "Fixed an issue where Akai's Ultimate would be displayed incorrectly if used during Blink after casting Skill 1.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "5",
+     "type": "fix",
+     "summary": "We've changed so that all Lords on the Imperial Sanctuary map now use the same model. We've also fixed an issue where their movements were inconsistent with their special effects on the Smooth graphics setting.",
+     "body": "We've changed so that all Lords on the Imperial Sanctuary map now use the same model. We've also fixed an issue where their movements were inconsistent with their special effects on the Smooth graphics setting.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "6",
+     "type": "fix",
+     "summary": "Fixed an issue that prevented sacred statues from being switched during Ranked matches.",
+     "body": "Fixed an issue that prevented sacred statues from being switched during Ranked matches.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-7",
+     "title": "Mobile Legends",
+     "type": "info",
+     "summary": "Bang Bang",
+     "body": "Bang Bang",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

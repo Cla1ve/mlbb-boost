@@ -1,0 +1,1504 @@
+{
+ "server": "live",
+ "version": "1.8.92",
+ "slug": "1-8-92-original",
+ "title": "Patch Notes 1.8.92 — Original Server",
+ "summary": "",
+ "released": "2024-07-03",
+ "sourceUpdated": "2026-10-30T10:02:00.679Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Equipment Evolution is officially here! This update includes 3 new and 8 reworked pieces of Equipment, as well as 2 new",
+     "type": "new",
+     "summary": "Equipment Evolution is officially here! This update includes 3 new and 8 reworked pieces of Equipment, as well as 2 new Talents! Will unpopular heroes make a comeback? Can popular heroes maintain their status? Start a match and find out!",
+     "body": "We've also updated the Pro Setups for all heroes. Replace with a tap, simple and easy!\nWe've also adjusted many heroes that have been of interest to players and have not been adjusted in a long time, such as Zhask, Chou, Aulus, and Leomord. See the Hero Adjustments section for more details.\nWe hope this version will make the match more interesting to play and give more heroes a chance to shine. Enjoy the game!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We noticed that in some lineups, the front row was less important than the back row.",
+     "type": "info",
+     "summary": "We noticed that in some lineups, the front row was less important than the back row.",
+     "body": "To address this, we have adjusted the effects of Wrestler Synergy and Wrestler Skills. Now they can take damage better in the front row.\nWe have also made balance adjustments to some Synergies and heroes. Come and check it out in the game!\nFor more details, please check the full Magic Chess patch notes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-revamped-hero",
+   "title": "New & Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-revamped-hero-1",
+     "title": "New Hero: Zhuxin, Beacon of Spirits",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hero Features: A Mage who guides the ember butterflies using her Lantern of Spirits, deals AOE Damage to enemies and pulls them airborne.\nThis hero will be available on 06/29 (Server Time).\n[Passive: Crimson Butterflies]\nWhile channeling Lantern Flare, Zhuxin converts the Mana spent into Crimson Butterflies to follow her Spirit Lantern. After Zhuxin stops channeling Lantern Flare, the Crimson Butterflies will gradually disappear and restore her Mana.\n[Skill 1: Fluttering Grace]\nZhuxin deals Magic Damage to all enemies in a fan-shaped area and applies 1 stack of Soul Snare. Zhuxin also steals Movement Speed from all enemy heroes hit.\n[Skill 2: Lantern Flare]\nHold: Zhuxin continuously consumes Mana while the Spirit Lantern can be moved with the skill button, dealing Magic Damage to all enemies within range and applying Soul Snare to enemy heroes hit.\nWhen an enemy hero has certain stacks of Soul Snare, the Crimson Butterflies will capture them, pulling them airborne. Release: Throws all captured enemies to the target location, dealing Magic Damage to all enemies in the area.\n[Ultimate: Crimson Beacon]\nZhuxin blinks to the target location while gaining a shield. While flying, she creates a field around her. The field deals Magic Damage and applies Soul Snare stacks to enemies.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "The following heroes have been adjusted in this patch",
+     "type": "adjust",
+     "summary": "Zhask (↑), Chou (↑), Xavier (↑), and Aulus (↑).",
+     "body": "Zhask (↑), Chou (↑), Xavier (↑), and Aulus (↑).\nThe following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Zhask",
+     "type": "buff",
+     "summary": null,
+     "body": "We increased the stability of Nightmaric Spawn (including damage and control) and released Zhask from Inspire, allowing him to use other Battle Spells. Also, we have optimized the casting requirements for his Ultimate so that it is no longer limited by the position of his Skill 1. Of course, after adjusting several aspects of Zhask's experience, we nerfed the damage of his Skill 3 to keep him balanced.\n[Skill 1] (↑)\nRemoved the first two Basic Attacks. Nightmaric Spawn will now continuously release Death Rays (considered as Basic Attacks, damage frequency no longer affected by Attack Speed). Also optimized the speed at which Death Rays change targets to attack.\nDeath Rays Damage: 90 +15% Magic Power >> 60 +20% Magic Power (damage dealt is consistent)\nDeath Rays Slow Effect: up to 60% (takes effect after 2 Basic Attacks) >> up to 30% (takes effect immediately)\nMana Cost: 100-160 >> 60-90\n[Skill 2] (↑)\nSkill Revamp: After Zhask deals damage to enemies in the specified direction, the Nightmaric Spawn will sequentially attack (counts as Basic Attack) and stun enemy heroes hit by him.\nReduced the foreswing time by 40%.\n[Skill 2] (↑)\nEnhanced Skill Damage Increase: 150% >> 180%\n[Skill 3] (↓)\nDamage: 110-200 +35% Magic Power >> 55-100 +18% Magic Power\n[Ultimate] (↑)\nEnhance Nightmaric Spawn on the spot >> Select an area to summon the enhanced Nightmaric Spawn\nExtra HP of Enhanced Nightmaric Spawn: 1000-3000 >> 750-2500\nExtra Hybrid Defense of Enhanced Nightmaric Spawn: 0 >> 20-40\nMana Cost: 200-400 >> 100-200",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Chou",
+     "type": "buff",
+     "summary": null,
+     "body": "We want Chou to be able to engage other Fighters directly in the Exp Lane, instead of relying solely on kicking enemies into Turrets to gain an advantage.\n[Passive] (↑)\nDistance Movement Required to Enhance Basic Attack: 10 >> 5\nNew Effect: Enhanced Basic Attack can reduce enemy's defense (effective before dealing damage) by 10 +(1*Hero Level) for 3s up to 2 stacks.\n[Skill 1] (↑)\nIncreased the dash distance by 20%. To match the Passive adjustment, using any two casts of Skill 1 or Skill 2 will activate the enhanced Basic Attack by Passive.\nCooldown: 11-9s >> 9.5-8s\n[Skill 2] (↓)\nRemoved the effect of increasing Physical Penetration on himself.\n[Ultimate] (↓)\nReduced the first kick distance by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": null,
+     "body": "Xavier's power is relatively weak in the early and mid-game, and his burst damage is not high enough in the late game. Therefore, we increased Xavier's damage while allowing him to benefit more from CD Reduction.\nWe hope that he can become a deadly damage dealer.\n[Passive] (↑)\nSkill Cooldown reduced for Ultimate by Stage III: 12s >> 36s\n[Skill 1] (~)\nCooldown: 6.5s >> 6.5-6s\nMana Cost: 75-150 >> 60-90\nDamage: 425-625 +150% of Total Magic Power >> 480-650 +100% of Total Magic Power\n[Skill 2] (↓)\nCooldown: 14-12s >> 13-11s\nBarrier Damage: 125-250 +60% of Total Magic Power >> 200-300 +60% of Total Magic Power\nMystic Field Damage: 300-600 +120% of Total Magic Power >> 200-300 +60% of Total Magic Power\n[Ultimate] (↑)\nCooldown: 44-36s >> 60-52s\nDamage: 650-1050 +150% of Total Magic Power >> 600-1100 +180% of Total Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": null,
+     "body": "As a Fighter who relies on Basic Attack and farming, Aulus currently has a long farming period, and his survivability is limited by his reliance on damage-dealing Equipment, making him very hard to play and unpopular.\nWe adjusted Aulus' farming experience, and increased Aulus' sustained damage and survivability, while reducing his burst from Crit Equipment.\nWe hope that Aulus will be able to maintain his excellent sustained damage while taking more damage in team fights to better fit his feature.\n[Passive] (~)\nStack Effect: 3-12 Physical Attack >> 9%-15% Attack Speed\nFull Stack Effect: 27-125 Basic Attack Damage >> 42-210 Physical Damage with Basic Attack (cannot Crit)\n[Skill 1] (↑)\nCooldown: 16-14s >> 14-12s\nDamage Reduction: 20% +1% for every 10 extra Physical Attack >> 30%-50% (scales with skill level)\n[Skill 2] (↓)\nSkill Damage: 150-550 +120% Extra Physical Attack >> 240-440 +70% of Total Physical Attack\nHP Restored by Enhanced Basic Attack: 50-100 >> 50-100 +1% of Max HP\nNo limit on the number of times the Basic Attack can be enhanced. Now his Basic Attacks can be enhanced for 3s after hitting enemy heroes or Creeps.\nRemoved Attack Speed Bonus for enhanced Basic Attack.\n[Ultimate] (↑)\nAdjusted crafting order to: Blade Craft, Handle Craft, then Hammer Craft.\nBasic Attacks' Physical Damage Increased from Blade Craft: 35 >> 50 at full stack\nSkill Level for Activating Handle Craft: 3 >> 2\nHammer Craft: Increases 10% Crit Chance >> Increases 20% Physical Penetration; Skill Level for Activating Hammer Craft: 2 >> 3\nNew Effect: Cannot be interrupted when casting his Ultimate.\nBase Damage: 210-290 >> 210-350\nSustained Damage: 90-130 >> 90-150",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": null,
+     "body": "We increased his Crit bonus to give him more Build options, and improved his late game mobility when his Ultimate is unavailable.\n[Passive] (↑)\nPhysical Attack Gained by Every 1% Crit Chance: 1 >> 2\n[Skill 2] (↑)\nCooldown: 12s at all levels >> 12-10s\n[Enhanced Skill 2] (↑)\nCooldown: 7s at all levels >> 7-6s\nSkill Damage: 300-400 +50% of Total Physical Attack >> 300-500 +80% of Total Physical Attack[Bane] (↑)\nIncreased his Jungling Speed and ability to fight Jungle Tanks.\n[Passive] (↑)\nDamage: 100% of Physical Attack +3.5 (Level*0.3)% of target's Max HP >> 95% of Physical Attack +4 (Level*0.4)% of target's Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Kagura",
+     "type": "buff",
+     "summary": null,
+     "body": "Compared to the risk Kagura takes when performing combos, her burst damage is relatively low. Therefore, we greatly increased the benefit of the Ultimate and lane-clearing ability in the early game to make her more competitive.\n[Skill 1] (↑)\nMana Cost: 60-110 >> 50-80\nNew Effect: Increased Max damage to the non-hero unit to 130%\n[Ultimate] (↑)\nPulling Damage: 400-600 +145% of Total Magic Power >> 550-800 +170% of Total Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Yve",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Yve's damage in the late game and partially restored the previous nerfs to her slow ability, making her more competitive in the current version.\n[Skill 1] (↑)\nDamage Bonus: 140% Magic Power >> 150% Magic Power\n[Skill 2] (↑)\nSlow: 25%, up to 50% >> 30%, up to 60%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": null,
+     "body": "Aurora's overall damage is relatively weak compared to other Mages. We have decided to enhance her main damage skill.\n[Skill 1] (↑)\nBase Damage: 350-550 >> 400-700\nHailstone Damage: 40-60 >> 40",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "We have increased Hayabusa's Jungling Speed, as well as his laning, pushing, and combat capabilities in the late game.\n[Skill 1] (↑)\nDamage: 200-260 +70% Extra Physical Attack >> 220-280 +75% Extra Physical Attack\nEnergy Cost: 30 >> 30-20\nMultiple Shurikens Damage to Creeps: 70% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Fredrinn",
+     "type": "nerf",
+     "summary": null,
+     "body": "Fredrinn has overwhelming power in early and mid game team fights. We nerfed him while keeping his late game power the same.\n[Enhanced Ultimate] (↓)\nConversion Ratio from Crystal Energy: 35% at all levels >> 21%-35%",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Baxia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Lowered early game Damage Reduction and late game skill cooldown.\n[Skill 2] (↑)\nMana Cost: 25-50 >> 20-40\n[Ultimate] (~)\nFinal Damage Reduction Increased: 240% at all levels >> 200%-260%\nCooldown: 40-35s >> 40-30s",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Moskov",
+     "type": "nerf",
+     "summary": null,
+     "body": "With the optimization of \"Move and Attack,\" Moskov, who has the fastest Attack Speed among Marksmen, has gradually shown outstanding dominance in various Ranks. We hope to weaken his power accordingly to give other Marksmen a chance to enter the battlefield.\n[Skill 1] (↓)\nAttack Speed Boost: 1.15-1.5× >> 1.15-1.4×\n[Skill 2] (↓)\nCooldown: 12-9.5s >> 12s at all levels\nStun Duration: 1.5s >> 1.2s\nEnemy Revealed Duration Upon Hit: 5s >> 2s",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Natan's damage in the mid and late game is too high, so we will reduce the Magic Power Bonus of his skills by the same percentage. In addition, Natan's Reverse-Clone inherits too much proportion of attack effects and will be reduced to half of Natan's.\n[Passive] (↓)\nMagic Power Bonus: 70% >> 65%\nAttack Effect Inherited: 70% >> 65%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "[Sky Piercer] (New)",
+     "type": "new",
+     "summary": "[Sky Piercer] (New)",
+     "body": "We hope to give Assassin heroes (including Helcurt, Eudora, Kadita, etc.) a new choice and encourage them to get more kills in the early game to become stronger. Of course, once they die, there will be a significant loss. Choose this Equipment to make your matches more exciting!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-price",
+   "title": "Price",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-price-1",
+     "title": "1500",
+     "type": "info",
+     "summary": "1500",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-price-1",
+     "title": "1940",
+     "type": "info",
+     "summary": "1940",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-price-1",
+     "title": "2160",
+     "type": "info",
+     "summary": "2160",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-price-1",
+     "title": "1820",
+     "type": "info",
+     "summary": "1820",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-attributes",
+   "title": "Attributes",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+60 Adaptive Attack",
+     "type": "info",
+     "summary": "+60 Adaptive Attack",
+     "body": "+15 Movement Speed",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+45 Physical Attack",
+     "type": "info",
+     "summary": "+45 Physical Attack",
+     "body": "+25% Attack Speed\n+15% Lifesteal",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+70 Magic Power",
+     "type": "info",
+     "summary": "+70 Magic Power",
+     "body": "+10% CD Reduction",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+45 Adaptive Attack",
+     "type": "info",
+     "summary": "+45 Adaptive Attack",
+     "body": "+400 Max HP\n+5% CD Reduction",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Frozen] (↑)",
+     "body": "Frozen] (↑)\nNow, when you tap the skill button, Frozen takes effect immediately and doesn't interrupt the skill you're casting.\n[Queen's Wings] (Reworked)\nWe optimized the attributes of Queen's Wings and reworked its Passive. We hope it can fit more heroes and help them make a comeback when they are low on HP. The most dangerous moment is the most powerful moment!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+40 Adaptive Attack",
+     "type": "info",
+     "summary": "+40 Adaptive Attack",
+     "body": "+600 Max HP\n+10% CD Reduction\n+10% Spell Vamp",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Demonize] (Reworked)",
+     "body": "Demonize] (Reworked)\nWhen HP drops below 40%, gains 30% of Damage Reduction for 3s and reduces the skill cooldown by 2s. Cooldown: 60s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-3",
+     "title": "[Unique Passive",
+     "type": "new",
+     "summary": "Defiance] (New)",
+     "body": "Defiance] (New)\nFor every 1% HP lost, damage is increased by 0.25%, up to 15%.\n[Thunder Belt] (Reworked)\nWe want the new Thunder Belt to retain its original features, while making it more suitable for Exp Lane Tanks rather than heroes in other roles. After the rework, it can grow infinitely and combine the strongest defense and damage. Make your enemies tremble with the Thunder's Wrath!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+800 Max HP",
+     "type": "info",
+     "summary": "+800 Max HP",
+     "body": "+15 Physical Defense\n+15 Magic Defense\n+20 Movement Speed",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Thunderbolt] (Reworked)",
+     "body": "Thunderbolt] (Reworked)\nEvery 4 seconds, the next Basic Attack will deal an extra 50 + 100% Physical Defense + 100% Magic Defense true damage to the target and surrounding enemies, along with a brief but powerful slow by 99%.\nEach hit on an enemy hero will permanently increase Hybrid Defense by 1. This effect is reduced to 50% for Marksmen and Mages.\n[Clock of Destiny] (Reworked)\nHopefully the new Clock of Destiny will help Magic heroes who need both damage and durability, and we also find equipment that grows slowly over time is not suitable for fast-paced gameplay.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-1",
+     "title": "+45 Magic Power",
+     "type": "info",
+     "summary": "+45 Magic Power",
+     "body": "+400 Max HP\n+800 Max Mana",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Destiny] (Reworked)",
+     "body": "Destiny] (Reworked)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-3",
+     "title": "Gains 5",
+     "type": "info",
+     "summary": "12 Hybrid Defense (scales with level) each time dealing Magic Damage to hero, stacking up to 6 times for 5s (can gain 1 stack every 0.4s).",
+     "body": "12 Hybrid Defense (scales with level) each time dealing Magic Damage to hero, stacking up to 6 times for 5s (can gain 1 stack every 0.4s).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-4",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Gift] (Reworked)",
+     "body": "Gift] (Reworked)\nAlso adjusted its build piece, Elegant Gem.\nWhen HP drops below 50%, recovers 15% of HP over the next 3s. When Mana drops below 50%, restores 15% of Mana over the next 3s. Cooldown: 60s.\n[War Axe] & [Bloodlust Axe] (Merge)\nWe decided to merge some of the attributes of Bloodlust Axe into War Axe, making War Axe the preferred first choice for Fighters who engage in sustained fights. This change also helps these heroes free up an equipment slot for other pieces. If you still want 2 pieces of equipment that provide Spell Vamp, consider the reworked Queen's Wings!\n[Attributes] (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-5",
+     "title": "Physical Attack",
+     "type": "info",
+     "summary": "25 >> 35",
+     "body": "25 >> 35",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-6",
+     "title": "Max HP",
+     "type": "info",
+     "summary": "550 >> 400",
+     "body": "550 >> 400\nNow also grants 12% Spell Vamp.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-7",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Fighting Spirit] (↓)",
+     "body": "Fighting Spirit] (↓)\nStacks no longer grant Spell Vamp.\n[Glowing Wand] & [Necklace of Durance] (Merge)\nGlowing Wand's effects are too simple without the damage increase, while Necklace of Durance pales in comparison to the other two pieces of Regen Reduction equipment.\nTherefore, we removed Necklace of Durance and added its effects to Glowing Wand.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-attributes-8",
+     "title": "[Unique Passive",
+     "type": "new",
+     "summary": "Lifebane] (New)",
+     "body": "Lifebane] (New)\nDealing damage to a target will reduce the Shield and HP Regen effects on them to 50% of normal for 3s.\n[Price] (↓)\n1950 >> 2150",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-lethality",
+   "title": "Unique Passive - Lethality",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-lethality-1",
+     "title": "After dealing damage to an enemy hero, executes the hero if their HP is lower than 6%.",
+     "type": "nerf",
+     "summary": "After dealing damage to an enemy hero, executes the hero if their HP is lower than 6%.",
+     "body": "Gains 10 stacks of Lethality for each kill and loses 30% of current stacks for each death. Each stack of Lethality increases the HP threshold of the execute effect by 0.1%, stacking up 60 times.\n[Malefic Gun] (New)\nLast season, we optimized the control of Move and Attack for heroes. This equipment will further enhance the Move and Attack experience of Marksmen, allowing some Marksmen to endlessly kite enemies with longer range and positioning. Of course, some Basic Attack-based Fighters may consider it as well!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-malefic-energy",
+   "title": "Unique Passive - Malefic Energy",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-malefic-energy-1",
+     "title": "Landing a skill increases Basic Attack range by 15% for 3s (6s cooldown).",
+     "type": "info",
+     "summary": "Landing a skill increases Basic Attack range by 15% for 3s (6s cooldown).",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-zeal",
+   "title": "Unique Passive - Zeal",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-zeal-1",
+     "title": "Basic Attacks grant 10% Movement Speed for 1s.",
+     "type": "info",
+     "summary": "Basic Attacks grant 10% Movement Speed for 1s.",
+     "body": "[Wishing Lantern] (New)\nMages don't have equipment that deals impressive damage to high HP heroes, so we added this equipment that hopefully won't do too much damage to squishy heroes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-butterfly-goddess",
+   "title": "Unique Passive - Butterfly Goddess",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-butterfly-goddess-1",
+     "title": "For every 800 Magic Damage dealt to an enemy hero (calculated before damage reduction), a Butterfly Goddess is summoned",
+     "type": "info",
+     "summary": "For every 800 Magic Damage dealt to an enemy hero (calculated before damage reduction), a Butterfly Goddess is summoned to attack the enemy hero, dealing Magic Damage equal to 10% of their current HP.",
+     "body": "Rename [Winter Truncheon] to [Winter Crown]\nWe want it to be an option for Physical heroes and have more use in different situations.\nFor example, Silvanna can use Frozen during Skill 2 to prevent her skills from being interrupted, and even Johnson can freeze himself into an icy car while using his Ultimate. There are other interesting ways to use Frozen!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-other-attributes-9",
+     "title": "Fleeting Time",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want it to be an option for Physical and even Tank heroes, as it can also provide enough CD Reduction for Tanks as well.\n[Attributes]\n+30 Adaptive Attack\n+600 Max HP\n+15% CD Reduction\n[Twilight Armor] (Reworked)\nWe want to improve the versatility of Twilight Armor against burst damage.\n[Unique Passive - Twilight] (Reworked)\nUpon taking more than 800 damage in a single instance, the excess damage beyond that amount is reduced by (0.4% of Max HP)% without cooldown (applies to enemy damage only).",
+     "link": {
+      "type": "item",
+      "slug": "fleeting-time",
+      "name": "Fleeting Time"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/0980ad02-1e38-45e4-a750-235735dca961-fleeting-time-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-attributes-10",
+     "title": "Flask of the Oasis",
+     "type": "nerf",
+     "summary": null,
+     "body": "Sometimes, after an ally healed you and left for a while, you would still get a shield when attacked, which was unexpected and confusing to enemies. As a result, we have shortened the duration of the Passive of Flask of the Oasis.\n[Unique Passive - Blessing] (↓)\nWithin 5s >> 3s of using a healing or shield skill, targets with less than 35% HP gain a shield",
+     "link": {
+      "type": "item",
+      "slug": "flask-of-the-oasis",
+      "name": "Flask of the Oasis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/b607eb24-99d1-4bc9-84db-ca5b954c1b46-flask-of-the-oasis-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-attributes-11",
+     "title": "Berserker's Fury",
+     "type": "buff",
+     "summary": null,
+     "body": "Make the total price of the ATK Crit set and the Attack Speed set equal.\n[Price] (↑)\n2500 >> 2390",
+     "link": {
+      "type": "item",
+      "slug": "berserkers-fury",
+      "name": "Berserker's Fury"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4fdd5962-72d3-46fc-83ce-721b0d4ca187-berserkers-fury-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-attributes-12",
+     "title": "Windtalker",
+     "type": "buff",
+     "summary": null,
+     "body": "This equipment is the first choice for some heroes in the early game. Without Attack attributes, these heroes' damage is relatively low in the early game. Therefore, we added Attack attributes and removed the Unique Passive - Activate to keep it balanced.\n[Attributes] (↑)\nAdded: +20 Physical Attack\n[Unique Passive - Activate] (Removed)",
+     "link": {
+      "type": "item",
+      "slug": "windtalker",
+      "name": "Windtalker"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/e556bd4c-f51f-4b33-bdb9-d8e54fa1e16e-windtalker-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-attributes-13",
+     "title": "Concentrated Energy",
+     "type": "buff",
+     "summary": null,
+     "body": "[Unique Passive - Recharge] (↑)\nDuration: 3s >> 5s\n[Expert Gloves] (New)\nWe added a new component to some adaptive equipment.\n[Price]\n500\n[Attributes]\n+30 Adaptive Attack\n[Builds]\nSky Piercer, Winter Crown, Fleeting Time, Queen's Wings\n[Other Equipment Adjustments]\nThe in-match build recommendation feature is now available. On the in-match Shop page, equipment recommendations will be made based on the hero you have chosen and the enemy lineup.\nOptimized numerical descriptions of some equipment. Calculated values can now be viewed directly in the match.\nOptimized the default Battle Setup for some heroes.\nOptimized the visuals for Blade of the Heptaseas, Endless Battle, Queen's Wings, Flask of the Oasis, Rose Gold Meteor, Thunder Belt, Lightning Truncheon, and Winter Crown.",
+     "link": {
+      "type": "item",
+      "slug": "concentrated-energy",
+      "name": "Concentrated Energy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/d8288f54-218b-4e20-ab99-cfd8ae80f180-concentrated-energy-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-scavenger-crabs",
+   "title": "Scavenger Crabs",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-scavenger-crabs-1",
+     "title": "To reduce the number of times the advantaged team would leave before killing the Scavenger Crab and the opposing team wo",
+     "type": "buff",
+     "summary": "To reduce the number of times the advantaged team would leave before killing the Scavenger Crab and the opposing team would easily finish the job, we reduced the Scavenger Crab's HP Regen interval and increased its HP Regen efficiency upon leaving the fight.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-current-of-the-turtle",
+   "title": "Current of the Turtle",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-current-of-the-turtle-1",
+     "title": "The issue with Current is that just when players want to step on it to help their teammates, the Movement Speed bonus en",
+     "type": "fix",
+     "summary": "The issue with Current is that just when players want to step on it to help their teammates, the Movement Speed bonus ends. Therefore, we decided to extend the duration of Current.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-current-of-the-turtle-2",
+     "title": "Duration of Current",
+     "type": "info",
+     "summary": "10s >> 15s",
+     "body": "10s >> 15s",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lord",
+   "title": "Lord",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lord-1",
+     "title": "Some Junglers still prefer to spend their time fighting the Lord. Now the longer you fight the Lord, the higher the \"pri",
+     "type": "buff",
+     "summary": "Some Junglers still prefer to spend their time fighting the Lord. Now the longer you fight the Lord, the higher the \"price\" you have to pay.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-lord-2",
+     "title": "New Effect",
+     "type": "buff",
+     "summary": "When the Lord is aggro, increase Physical Penetration by 10% per second up to 10 times. (Reverted the Regen Reduction effect from the last Advanced Server patch.)",
+     "body": "When the Lord is aggro, increase Physical Penetration by 10% per second up to 10 times. (Reverted the Regen Reduction effect from the last Advanced Server patch.)\nCurrently, the Lord serves the dual purpose of providing team economy and increasing push pressure. We want to increase the push pressure of the Lord while decreasing the team economy they provide to balance the advantage gained by the team that takes them.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lord-neutral",
+   "title": "Lord (Neutral)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lord-neutral-1",
+     "title": "Exp Provided",
+     "type": "info",
+     "summary": "-25%",
+     "body": "-25%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-lord-neutral-2",
+     "title": "Gold Provided",
+     "type": "info",
+     "summary": "-26 to -36% (scales with match time)",
+     "body": "-26 to -36% (scales with match time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lord-summoned",
+   "title": "Lord (Summoned)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lord-summoned-1",
+     "title": "HP",
+     "type": "info",
+     "summary": "+30%",
+     "body": "+30%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-minion-adjustments",
+   "title": "Minion Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-minion-adjustments-1",
+     "title": "We've noticed that Mages are now having difficulty on clearing lanes in the late game (especially when facing Super Mini",
+     "type": "info",
+     "summary": "We've noticed that Mages are now having difficulty on clearing lanes in the late game (especially when facing Super Minions after Base Turrets have been destroyed). To change this, we've reduced the Magic Defense of some Minions while increasing the defense of the allied Lord in the late game to balance out the overall duration of the match.",
+     "body": "Reduced the base Magic Defense of Siege Minions and Special Siege Minions by 20, and their Magic Defense growth per minute by 1.\nReduced the base Magic Defense of Advanced Melee Minions and Advanced Ranged Minions by 30.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-ranked",
+   "title": "Ranked",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-ranked-1",
+     "title": "Starting with S33, the season will end 2 hours earlier than the previous season. The season after next, S34, will also s",
+     "type": "info",
+     "summary": "Starting with S33, the season will end 2 hours earlier than the previous season. The season after next, S34, will also start 2 hours earlier than the previous season.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-2",
+     "title": "S32 will end at 23",
+     "type": "info",
+     "summary": "59:59 on 6/21 (Server Time).",
+     "body": "59:59 on 6/21 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-3",
+     "title": "S33 will start from 02",
+     "type": "info",
+     "summary": "00:00 on 6/22 (Server Time). Complete Ranked matches to claim rewards including S33 Seasonal Skin: Jawhead \"Victory Loader\" and S33 Avatar Border \"Butterfly Shadow\".",
+     "body": "00:00 on 6/22 (Server Time). Complete Ranked matches to claim rewards including S33 Seasonal Skin: Jawhead \"Victory Loader\" and S33 Avatar Border \"Butterfly Shadow\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-4",
+     "title": "After S32 ends, players whose highest rank has never reached Master V will enter the Rookie Season and experience its co",
+     "type": "info",
+     "summary": "After S32 ends, players whose highest rank has never reached Master V will enter the Rookie Season and experience its content in-game.",
+     "body": "After S32 ends, players whose highest rank has never reached Master V will enter the Rookie Season and experience its content in-game.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-story-mode",
+   "title": "Story Mode",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-story-mode-1",
+     "title": "S33 will feature a new story, Tales of Zhuxin. New story chapters will be available, revealing the mysterious veil of th",
+     "type": "new",
+     "summary": "S33 will feature a new story, Tales of Zhuxin. New story chapters will be available, revealing the mysterious veil of the new hero, Zhuxin.",
+     "body": "Get the exclusive Zhuxin Emote by completing the all chapters!\nExperience the reworked Story mode with better visuals and simpler UI from the Season page or the hero page of Zhuxin.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-revamped-land-of-dawn-map",
+   "title": "Revamped Land of Dawn Map",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-revamped-land-of-dawn-map-1",
+     "title": "Redesigned the Land of Dawn map and area icons.",
+     "type": "info",
+     "summary": "Redesigned the Land of Dawn map and area icons.",
+     "body": "Redesigned the Land of Dawn map and area icons.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-revamped-land-of-dawn-map-2",
+     "title": "Updated the area information and hero information for the Land of Dawn. The revamped Cadia Riverlands-themed display is",
+     "type": "info",
+     "summary": "Updated the area information and hero information for the Land of Dawn. The revamped Cadia Riverlands-themed display is now available. The default skins of Luo Yi and other heroes originally from Cadia Riverlands will...",
+     "body": "Updated the area information and hero information for the Land of Dawn. The revamped Cadia Riverlands-themed display is now available. The default skins of Luo Yi and other heroes originally from Cadia Riverlands will use this display.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-shop",
+   "title": "Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-shop-1",
+     "title": "Added a search function to the Heroes and Skins tabs in the Shop.",
+     "type": "new",
+     "summary": "Added a search function to the Heroes and Skins tabs in the Shop.",
+     "body": "Added a search function to the Heroes and Skins tabs in the Shop.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-shop-2",
+     "title": "Added a preview feature for Battle Effects, Avatar Borders, and other resources in the Shop.",
+     "type": "new",
+     "summary": "Added a preview feature for Battle Effects, Avatar Borders, and other resources in the Shop.",
+     "body": "Added a preview feature for Battle Effects, Avatar Borders, and other resources in the Shop.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-removed-features",
+   "title": "Removed Features",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-removed-features-1",
+     "title": "Simplicity and fun are at the core of our game design. We hope to provide players with a smooth, intuitive, and enjoyabl",
+     "type": "info",
+     "summary": "Simplicity and fun are at the core of our game design. We hope to provide players with a smooth, intuitive, and enjoyable gaming experience.",
+     "body": "We recently reconsidered the existing features and found that there are still many aspects that need to be improved.\nGroup, Conquest of Dawn, and Arena Contest are the features we will be working on to improve. Before the optimization is complete, we have decided to remove these features to avoid taking up players' phone memory and data. We sincerely apologize for any inconvenience this may cause.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-other-system-adjustments",
+   "title": "Other System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-1",
+     "title": "Reworked or optimized the in",
+     "type": "adjust",
+     "summary": "match UI, making the icon design style and text layout consistent, including:",
+     "body": "match UI, making the icon design style and text layout consistent, including:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-2",
+     "title": "Joystick, Select Targeting buttons, Score panel, Shop, in",
+     "type": "info",
+     "summary": "match indicators.",
+     "body": "match indicators.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-3",
+     "title": "In",
+     "type": "info",
+     "summary": "match hero skill attributes, match details, Shop, recommended Equipment, Settings, Quick Chat and chat interface, Smart Command, etc.",
+     "body": "match hero skill attributes, match details, Shop, recommended Equipment, Settings, Quick Chat and chat interface, Smart Command, etc.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-4",
+     "title": "Training Camp can now be quickly accessed directly from the Hero interface.",
+     "type": "info",
+     "summary": "Training Camp can now be quickly accessed directly from the Hero interface.",
+     "body": "Training Camp can now be quickly accessed directly from the Hero interface.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-5",
+     "title": "We will continue to reduce the size of the game to take up less space and clean up redundant resources in this version.",
+     "type": "info",
+     "summary": "We will continue to reduce the size of the game to take up less space and clean up redundant resources in this version.",
+     "body": "We will continue to reduce the size of the game to take up less space and clean up redundant resources in this version.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-6",
+     "title": "a. Some Highlight data (no longer accessible in",
+     "type": "new",
+     "summary": "game) is still stored in the build after the Highlight feature is removed, and we will delete this data two weeks after the new version update to free up more space.",
+     "body": "game) is still stored in the build after the Highlight feature is removed, and we will delete this data two weeks after the new version update to free up more space.\nb. If you want to keep this data, you can export this part of the file to your computer or other device in the game folder before the data is cleaned up.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-7",
+     "title": "Connect Your Moonton Account",
+     "type": "info",
+     "summary": "Connect to a Moonton account from 6/20 to receive a Moonton Account Random Elite Skin Chest. (Note: If you have connected a Moonton account before, this reward may still be available for you to claim. Each account can...",
+     "body": "Connect to a Moonton account from 6/20 to receive a Moonton Account Random Elite Skin Chest. (Note: If you have connected a Moonton account before, this reward may still be available for you to claim. Each account can only claim it once).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-s33-first-recharge-event",
+   "title": "S33 First Recharge Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-s33-first-recharge-event-1",
+     "title": "Recharge 20 Diamonds to claim S33 First Recharge Avatar Border for free!",
+     "type": "info",
+     "summary": "Recharge 20 Diamonds to claim S33 First Recharge Avatar Border for free!",
+     "body": "Recharge 20 Diamonds to claim S33 First Recharge Avatar Border for free!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-s33-first-recharge-event-2",
+     "title": "Recharge any amount to purchase S33 First Recharge Exclusive Elite Skin, Lunox \"Nature's Harmony\". Only for 100 Diamonds",
+     "type": "info",
+     "summary": "Recharge any amount to purchase S33 First Recharge Exclusive Elite Skin, Lunox \"Nature's Harmony\". Only for 100 Diamonds after discount!",
+     "body": "Recharge any amount to purchase S33 First Recharge Exclusive Elite Skin, Lunox \"Nature's Harmony\". Only for 100 Diamonds after discount!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-s33-first-recharge-event-3",
+     "title": "Recharge a total of 3 days to be able to purchase the Name Change Card (7",
+     "type": "info",
+     "summary": "Day), and with only 50 Diamonds!",
+     "body": "Day), and with only 50 Diamonds!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-msc-pass",
+   "title": "MSC Pass",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-msc-pass-1",
+     "title": "MSC Pass is here from 6/26 to 7/16 server time! The new skin, Valentina \"Dark Nexus\" is available for a limited time! Re",
+     "type": "new",
+     "summary": "MSC Pass is here from 6/26 to 7/16 server time! The new skin, Valentina \"Dark Nexus\" is available for a limited time! Reach full Activity throughout the event for a chance to get this new skin for free.",
+     "body": "MSC Pass is here from 6/26 to 7/16 server time! The new skin, Valentina \"Dark Nexus\" is available for a limited time! Reach full Activity throughout the event for a chance to get this new skin for free.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-msc-pass-2",
+     "title": "Previous MSC skins such as Pharsa \"Hierophant\" and Leomord \"Triumph",
+     "type": "new",
+     "summary": "Eagle\" are available in the MSC Event Shop for a limited time. There are also new Avatar Borders and Emotes available!",
+     "body": "Eagle\" are available in the MSC Event Shop for a limited time. There are also new Avatar Borders and Emotes available!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lucky-box",
+   "title": "Lucky Box",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lucky-box-1",
+     "title": "Revamped Zilong \"Changbanpo Commander\" will be available from 6/21 to 7/4 server time. Participate in Lucky Box for a ch",
+     "type": "info",
+     "summary": "Revamped Zilong \"Changbanpo Commander\" will be available from 6/21 to 7/4 server time. Participate in Lucky Box for a chance to get the skin!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zodiac-summon",
+   "title": "Zodiac Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zodiac-summon-1",
+     "title": "Zhask \"Cancer\" will return for a limited time on 6/22 (Server Time). It will be available for 30% off for the first week",
+     "type": "info",
+     "summary": "Zhask \"Cancer\" will return for a limited time on 6/22 (Server Time). It will be available for 30% off for the first week.",
+     "body": "Badang \"Leo\" will return for a limited time on 7/23 (Server Time). It will be available for 30% off for the first week.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-coupon-pass",
+   "title": "Coupon Pass",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-coupon-pass-1",
+     "title": "The Coupon Pass has already helped players save over 300 million Diamonds! To celebrate, MLBB has a special surprise for",
+     "type": "info",
+     "summary": "The Coupon Pass has already helped players save over 300 million Diamonds! To celebrate, MLBB has a special surprise for pass holders! Don't miss out on the Coupon Pass discount upgrade!",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-coupon-pass-2",
+     "title": "From 6/19, the Heart of the Sea Coupon",
+     "type": "new",
+     "summary": "100 Diamonds will be upgraded to the Heart of the Sea Coupon - 450 Diamonds, and you can get Kadita's new skin for as low as 0 Diamond.",
+     "body": "100 Diamonds will be upgraded to the Heart of the Sea Coupon - 450 Diamonds, and you can get Kadita's new skin for as low as 0 Diamond.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-soul-vessels-draw-event",
+   "title": "Soul Vessels Draw Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-soul-vessels-draw-event-1",
+     "title": "The Soul Vessels Draw event will be available from 7/6 to 8/5 server time with the new skins, Aamon \"Vessel of Deceit\" a",
+     "type": "new",
+     "summary": "The Soul Vessels Draw event will be available from 7/6 to 8/5 server time with the new skins, Aamon \"Vessel of Deceit\" and Hanabi \"Vessel of Rage\"!",
+     "body": "The Soul Vessels Draw event will be available from 7/6 to 8/5 server time with the new skins, Aamon \"Vessel of Deceit\" and Hanabi \"Vessel of Rage\"!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-soul-vessels-draw-event-2",
+     "title": "Enjoy the Premium Supply event from 7/13 to 7/16 and 7/20 to 7/23 server time. Log in to claim a Token for free and comp",
+     "type": "info",
+     "summary": "Enjoy the Premium Supply event from 7/13 to 7/16 and 7/20 to 7/23 server time. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "body": "Enjoy the Premium Supply event from 7/13 to 7/16 and 7/20 to 7/23 server time. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-youth-fair",
+   "title": "Youth Fair",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-youth-fair-1",
+     "title": "Youth Fair series of events will start on 7/17 (server time). Vibrant youth, endless fun!",
+     "type": "info",
+     "summary": "Youth Fair series of events will start on 7/17 (server time). Vibrant youth, endless fun!",
+     "body": "(1) From 7/17 to 8/6, participate in the Silvanna's Gallery event to get the new Special skin, Silvanna \"Classroom Charm\", for free and have a chance to get a limited Epic Permanent Skin Pack for free!\n(2) From 8/3 to 8/16, participate in the Youth Fair Skin Bundle event to get a Random Special Skin Pack for free, which can randomly give you an unowned Special skin!\n(3) From 8/10 to 8/24, participate in the Nostalgia event to choose a permanent Basic skin for free!\n(4) From 8/17 to 8/31, participate in the Youth Fair Lucky Wheel event to get the new Elimination Effect for free!\n(5) In addition, there will be various content during the event, such as the Youth Fair Challenge Book and Youth Sports Meet, where you can claim lots of free rewards!\nDuring the event, you can get the event item, Paper Plane, which can be used to exchange various rewards such as the Special painted skin for Silvanna \"Classroom Charm\", Silvanna \"Classroom Glam\", themed Animated Avatar Border, permanent heroes, new Emotes, themed Gifts, and more!\nYou can check the available time for each event on the event page and enter these events using the shortcuts! Don't miss out!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-diamond-vault",
+   "title": "Diamond Vault",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-diamond-vault-1",
+     "title": "The Diamonds Vault will be available for a limited time from 7/23 to 8/1 server time. Participate in the draw for a chan",
+     "type": "info",
+     "summary": "The Diamonds Vault will be available for a limited time from 7/23 to 8/1 server time. Participate in the draw for a chance to win the limited skin, Chou \"Dragon Boy\", Avatar Borders, and other rewards!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins-emotes",
+   "title": "New Skins & Emotes",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-emotes-1",
+     "title": "New skin, Zhuxin \"Ethereal Serenity\", will be available on 6/29 (Server Time) for only 51 Diamonds in the first two week",
+     "type": "new",
+     "summary": "New skin, Zhuxin \"Ethereal Serenity\", will be available on 6/29 (Server Time) for only 51 Diamonds in the first two weeks.",
+     "body": "New skin, Kadita \"Heart of the Sea\", will be available on 7/3 (Server Time) for 50% OFF in the first two weeks.\nNew skins, Aamon \"Vessel of Deceit\" and Hanabi \"Vessel of Rage\", will be available on 7/6 (Server Time) from the Soul Vessels Draw event.\nNew skin, Layla \"Paranormal Operative\", will be available on 7/10 (Server Time) from Grand Collection.\nNew skin, Floryn \"Yatai Waitress\", will be available on 7/20 (Server Time) for 30% OFF in the first week.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-emotes-2",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Gusion \"Desert Spider\", will be available from 7/1 to 7/31 server time.",
+     "body": "new StarLight skin, Gusion \"Desert Spider\", will be available from 7/1 to 7/31 server time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-emotes-3",
+     "title": "Four new Tournament Emotes will be available on 6/26 (Server Time)",
+     "type": "new",
+     "summary": "\"This is bad\", \"It'll work\", \"Pleasant Surprise\", or \"Give it a shout!\".",
+     "body": "\"This is bad\", \"It'll work\", \"Pleasant Surprise\", or \"Give it a shout!\".",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop-adjustments",
+   "title": "Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on 6/20 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 6/20 (Server Time)",
+     "body": "a. Rare Skins",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Lancelot \"Dark Earl\", Harley \"Royal Magister\", Zilong \"Eastern Warrior\", Alucard \"Viscount\", Eudora \"Flame Red Lips\".",
+     "body": "Lancelot \"Dark Earl\", Harley \"Royal Magister\", Zilong \"Eastern Warrior\", Alucard \"Viscount\", Eudora \"Flame Red Lips\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-3",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Cyclops \"Deep Sea Rescuer\", Aurora \"Heartbreak Empress\", Martis \"Searing Maw\", Argus \"Dark Draconic\", Harley \"Naughty Joker\".",
+     "body": "Cyclops \"Deep Sea Rescuer\", Aurora \"Heartbreak Empress\", Martis \"Searing Maw\", Argus \"Dark Draconic\", Harley \"Naughty Joker\".\nb. Hero Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-4",
+     "title": "Added",
+     "type": "new",
+     "summary": "Valentina, Gusion, Kadita, Aamon, Hanabi, Irithel, Leomord, Gatotkaca, Beatrix, Angela, Karrie, Lancelot.",
+     "body": "Valentina, Gusion, Kadita, Aamon, Hanabi, Irithel, Leomord, Gatotkaca, Beatrix, Angela, Karrie, Lancelot.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-5",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Fredrinn, Estes, Melissa, Hayabusa, Valir, Johnson, Paquito, Moskov, Granger, Alpha, Vexana, Terizla.",
+     "body": "Fredrinn, Estes, Melissa, Hayabusa, Valir, Johnson, Paquito, Moskov, Granger, Alpha, Vexana, Terizla.\nAdditionally, StarLight Skins obtained from the Fragments Shop will be marked with the StarLight tag.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "Server Time 06/21/2024 05",
+     "type": "info",
+     "summary": "01:00 to 06/28/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 06/28/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Aamon, Zhask, Kadita, Lunox, Khaleed, Xavier, Alucard, Irithel",
+     "body": "Aamon, Zhask, Kadita, Lunox, Khaleed, Xavier, Alucard, Irithel",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Yve, Vale, Roger, Julian, Hanzo, Ixia",
+     "body": "Yve, Vale, Roger, Julian, Hanzo, Ixia",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-4",
+     "title": "Server Time 06/28/2024 05",
+     "type": "info",
+     "summary": "01:00 to 07/05/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/05/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-5",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Alpha, Baxia, Gatotkaca, Chou, Helcurt, Belerick, Hanabi, Joy",
+     "body": "Alpha, Baxia, Gatotkaca, Chou, Helcurt, Belerick, Hanabi, Joy",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-6",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Aldous, Beatrix, Chang'e, Yu Zhong, Luo Yi, Barats",
+     "body": "Aldous, Beatrix, Chang'e, Yu Zhong, Luo Yi, Barats",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-7",
+     "title": "Server Time 07/05/2024 05",
+     "type": "info",
+     "summary": "01:00 to 07/12/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/12/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Gusion, Valentina, Kimmy, Aamon, Floryn, Hanabi, Popol and Kupa, Novaria",
+     "body": "Gusion, Valentina, Kimmy, Aamon, Floryn, Hanabi, Popol and Kupa, Novaria",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-9",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Hanzo, Minsitthar, Badang, Cyclops, Granger, Natan",
+     "body": "Hanzo, Minsitthar, Badang, Cyclops, Granger, Natan",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-10",
+     "title": "Server Time 07/12/2024 05",
+     "type": "info",
+     "summary": "01:00 to 07/19/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/19/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-11",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Joy, Kadita, Selena, Zhask, Khufra, Valir, Lolita, Johnson",
+     "body": "Joy, Kadita, Selena, Zhask, Khufra, Valir, Lolita, Johnson",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-12",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Helcurt, Esmeralda, Atlas, Edith, Martis, Akai",
+     "body": "Helcurt, Esmeralda, Atlas, Edith, Martis, Akai",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-13",
+     "title": "Server Time 07/19/2024 05",
+     "type": "info",
+     "summary": "01:00 to 07/26/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/26/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-14",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Floryn, Vexana, Badang, Popol and Kupa, X.Borg, Irithel, Bruno, Roger",
+     "body": "Floryn, Vexana, Badang, Popol and Kupa, X.Borg, Irithel, Bruno, Roger",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-15",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Granger, Ling, Dyrroth, Lylia, Valir, Diggie",
+     "body": "Granger, Ling, Dyrroth, Lylia, Valir, Diggie",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-16",
+     "title": "Server Time 07/26/2024 05",
+     "type": "info",
+     "summary": "01:00 to 08/02/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 08/02/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-17",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Wanwan, Gloo, Martis, Clint, Hayabusa, Fredrinn, Brody, Gatotkaca",
+     "body": "Wanwan, Gloo, Martis, Clint, Hayabusa, Fredrinn, Brody, Gatotkaca",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-18",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Rafaela, Beatrix, Moskov, Zhask, Novaria, Eudora",
+     "body": "Rafaela, Beatrix, Moskov, Zhask, Novaria, Eudora",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-game-modes",
+   "title": "Game Modes",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-game-modes-1",
+     "title": "[Magic Chess] v462.1",
+     "type": "info",
+     "summary": "[Magic Chess] v462.1",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-theme-draw",
+   "title": "Theme Draw",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-theme-draw-1",
+     "title": "The Magic Chess themed draw event, Thunderfist, will begin on 06/19/2024 at 00",
+     "type": "info",
+     "summary": "00:00 server time. During the event, players will have a chance to get the Super Hero-themed limited skin, Dawn Commander Chou \"Thunderfist\". Stay tuned!",
+     "body": "00:00 server time. During the event, players will have a chance to get the Super Hero-themed limited skin, Dawn Commander Chou \"Thunderfist\". Stay tuned!\n[Brawl] v280.1",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-balance-adjustments",
+   "title": "Hero Balance Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-1",
+     "title": "Uranus (↓) Added",
+     "type": "new",
+     "summary": "DMG Taken +20%",
+     "body": "DMG Taken +20%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-2",
+     "title": "Esmeralda (↓) Removed",
+     "type": "new",
+     "summary": "DMG +12%; Added: DMG Taken +10%",
+     "body": "DMG +12%; Added: DMG Taken +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-3",
+     "title": "Selena (↑) Added",
+     "type": "new",
+     "summary": "DMG +12%",
+     "body": "DMG +12%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-4",
+     "title": "Karrie (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -10%",
+     "body": "DMG Taken -10%\n[Overdrive] v246.1\nOverdrive returns! We hope you all enjoy the exciting battles and have fun!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  }
+ }
+}

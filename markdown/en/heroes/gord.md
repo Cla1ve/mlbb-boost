@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -322,6 +322,47 @@ Gord unleashes an energy beam in the target direction, dealing 90 (+32% Total Ma
 
 The direction of the beam can be adjusted using the Joystick.
 
+## Gord patch history
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#gord)August 4, 2026_▼_Nerf
+
+Slightly reduced his early-to-mid-game damage output.
+
+#### ![](/images/mlbb/skills/gord-0.webp)Passive_▼_
+
+-   Base Damage140→120
+
+#### ![](/images/mlbb/skills/gord-3.webp)Ultimate_▼_
+
+-   Base Damage110-210→90-160
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#gord)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of Skill 1.
+
+#### Attributes_▲_
+
+-   Base HP2357→2380
+-   HP Growth142.5→145
+-   Base Physical Defense13→17
+-   Movement Speed240→250
+
+#### ![](/images/mlbb/skills/gord-0.webp)Passive_▲_
+
+-   Damage140 (+ 60% Total Magic Power)→140 +(8\* Hero Level) (+ 40% Total Magic Power)
+
+#### ![](/images/mlbb/skills/gord-1.webp)Skill 1_▲_
+
+-   Damage270-495 (+ Total 80% Magic Power)→225-425 (+ 65% Total Magic Power)
+-   Cooldown10 - 7.5s→8-6s
+-   Mana Cost90-115→80-110
+
+#### ![](/images/mlbb/skills/gord-2.webp)Skill 2_▼_
+
+-   Damage30-80 (+14% Total Magic Power)→30-60 (+10% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Gord counters
 
 ### Who counters Gord
@@ -373,3 +414,7 @@ Tier C, #88 of 133 heroes and #22 among mages. The tier counts how often the her
 What is the best build for Gord?
 
 The most popular ranked build: Glowing Wand, Sky Piercer and Wishing Lantern as core items, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 55.85% of matches.
+
+When was Gord last changed?
+
+In patch 2.1.95 (August 4, 2026) Gord was nerfed.

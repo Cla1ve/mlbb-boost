@@ -1,0 +1,307 @@
+{
+ "server": "live",
+ "version": "1.8.20b",
+ "slug": "1-8-20b-original",
+ "title": "Patch Notes 1.8.20b — Original Server",
+ "summary": "",
+ "released": "2023-10-18",
+ "sourceUpdated": "2026-11-02T13:31:06.038Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We're making adjustments to some heroes based on Ranked and MPL match data since the last patch in our continued efforts",
+     "type": "info",
+     "summary": "We're making adjustments to some heroes based on Ranked and MPL match data since the last patch in our continued efforts to provide a balanced match experience.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Mathilda",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're happy to see Mathilda back in action, but she was buffed a bit too much, so we're nerfing some aspects of her Ultimate to make her easier to counter.\n[Skill 2]\nDuration of Ally's Movement Speed Boost: 2.5s >> 2s\n[Ultimate]\nWisp Damage: 60-70 >> 40 at all levels\nCooldown: 30s >> 40s\nBase Shield: 600-900 >> 400-600",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Rafaela",
+     "type": "adjust",
+     "summary": null,
+     "body": "Slightly reduced the range and speed of the second dash.\nNow that Rafaela has Slow Immunity, her Movement Speed bonus seems too hard to counter.\n[Skill 2]\nMovement Speed and Slow Immunity Duration: 1.5s >> 1s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": null,
+     "body": "Compared to other \"backline Supports\", Angela can benefit more from equipment with Magic Bonuses because she can attach to teammates to avoid taking damage. So we're nerfing the Magic Bonuses for her skills.\n[Skill 1]\nMagic Bonus: 90% >> 75%\n[Ultimate]\nShield: 1200-2000 + 200%-400% Magic Power >> 1000-1600 + 200%-300% Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Decreased Ixia's mid-late game damage potential.",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Wanwan",
+     "type": "adjust",
+     "summary": null,
+     "body": "We reduced Wanwan's dash speed in the last few patches to make it easier for her opponents. However, since we increased the cooldown of her control removal ability, the dash speed nerf seemed unnecessary. So we're reverting Wanwan's dash speed change to improve her gameplay.\n[Passive]\nIncreased how much Wanwan's dash speed increases with her Attack Speed to bring it in line with the pre-nerf version.",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Arlott",
+     "type": "adjust",
+     "summary": null,
+     "body": "Arlott's opponents now have enough time to react to his Ultimate after we increased the skill's animation time, so we are reverting the rest of the previous nerf.\n[Ultimate]\nCooldown: 30-24s >> 24-18s",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Aldous",
+     "type": "adjust",
+     "summary": null,
+     "body": "After the last adjustment, we found that Aldous' stack building speed has been significantly improved. But also noticed that players wanted him to be more powerful in the late game, so we buffed him based on feedback. Combined with the Twilight Armor adjustment, we think Aldous should be well balanced now, but we'll continue to monitor his performance.\n[Skill 1]\nSoul Steal Upper Limit: 500 >> 650\n[Ultimate]\nDamage: 400-600 + 10% of target's Max HP >> 250-400 + 8% of target's Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Fredrinn",
+     "type": "adjust",
+     "summary": null,
+     "body": "Fredrinn seems overly powerful and too versatile in the high-ranked play and tournaments, so we toned down his survivability.\n[Passive]\nConversion Ratio from Crystal Energy into HP: 25% >> 20% (For damage dealt to Minions: 15% >> 10%)\n[Ultimate]\nHybrid Defense: 30-60 >> 15-35",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Terizla",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want to make Terizla less dominant while keeping him as a powerful EXP Laner during the laning phase.\n[Skill 2]\nTotal Physical Attack Bonus for the first two hits: 180% >> 160%-185%\nTotal Physical Attack Bonus for the third hit: 300% >> 220%-320%",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Edith",
+     "type": "adjust",
+     "summary": null,
+     "body": "We nerfed Edith's survivability when not in Phylax.\n[Ultimate]\nLifesteal Increase:10-30% >> 5%-20%",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Odette",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reduced the skill cooldown to slightly increase her damage.\n[Skill 1]\nCooldown: 7s >> 6-5s\n[Skill 2]\nCooldown: 11-8.5s >> 12-10s",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Twilight Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're making Twilight Armor more effective in blocking high damage and not get triggered by weaker attacks in the late game. We're also increasing the amount of damage blocked.\nUnique Passive - Twilight\nTriggering Condition: Taking more than 600 damage in a single hit >> Taking more than 800 damage in a single hit.\nFlat Damage Reduced: 150 >> 300",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Jungling Equipment",
+     "type": "adjust",
+     "summary": null,
+     "body": "Junglers with multiple defensive equipment are just too powerful in this patch. So we intend to slow down their jungling speed in the mid-to-late game.\nUnique Passive: Hunter\nDamage Per Second against Creeps: Hero Level x 2 + 2% Max HP >> 25 + Hero Level x 3 + 1% Max HP",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Berserker's Fury",
+     "type": "adjust",
+     "summary": null,
+     "body": "Slightly delayed the dominant phase of heroes that focus on Crit.\nPrice\n2250 >> 2500",
+     "link": {
+      "type": "item",
+      "slug": "berserkers-fury",
+      "name": "Berserker's Fury"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4fdd5962-72d3-46fc-83ce-721b0d4ca187-berserkers-fury-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-gold-income",
+   "title": "Battlefield: Gold Income",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-gold-income-1",
+     "title": "Gold Lane Siege Minion",
+     "type": "info",
+     "summary": "Gold Bonus 45% >> 35%",
+     "body": "Gold Bonus 45% >> 35%",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  }
+ }
+}

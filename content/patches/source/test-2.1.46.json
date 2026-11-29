@@ -1,0 +1,312 @@
+{
+ "server": "test",
+ "version": "2.1.46",
+ "slug": "2-1-46-advanced",
+ "title": "Patch Notes 2.1.46",
+ "summary": "Advanced Server update strengthening Revamped Eudora and Saber while balancing Marcel and continuing War Axe-related battlefield tests.",
+ "released": "2025-12-25",
+ "sourceUpdated": "2026-06-25T03:58:36.824Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "buff",
+     "summary": "We have restored and enhanced the Magic Defense reduction effect of the previous Eudora, allowing for different combo choices in different situations. When facing a single target, the Skill 2-Ultimate-Skill 1 combo still deals the highest damage. When supported by allies' crowd control, the Skill 1-Skill 2-Ultimate combo deals higher AOE burst damage. [Skill 1] (↑)",
+     "body": "We have restored and enhanced the Magic Defense reduction effect of the previous Eudora, allowing for different combo choices in different situations.\nWhen facing a single target, the Skill 2-Ultimate-Skill 1 combo still deals the highest damage. When supported by allies' crowd control, the Skill 1-Skill 2-Ultimate combo deals higher AOE burst damage.\n[Skill 1] (↑)\nDelayed Damage: 280-530 (+130% Total Magic Power) >> 410-710 + (150% Total Magic Power)\nRemoved Effect: Delayed Damage scales with the target's lost HP.\nDamage Delay and Speed Boost Time of the Lightning Chain: 1.5s >> 1s\n[Skill 2] (↑)\nNew Effect: Stunning the target also reduces their Magic Defense. If the target is affected by Superconductor, the lightning orb stuns all nearby enemies and reduces their Magic Defense.\n[Ultimate] (↑)\nDiffusion Damage: 200-400 (+130% Total Magic Power) >> 470-710 (+150% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "nerf",
+     "summary": "This dark magician and his unique skills have caused quite a stir in the Advanced Server. We have made some adjustments to balance him. [Passive] (↓) Removed Effect: Marcel gains extra HP Regen.",
+     "body": "This dark magician and his unique skills have caused quite a stir in the Advanced Server. We have made some adjustments to balance him.\n[Passive] (↓)\nRemoved Effect: Marcel gains extra HP Regen.\nBase True Damage: 4% Max HP >> 3% Max HP\nCooldown: 8s >>12s\nCooldown Reduction from Basic Attacks: 0.5s >> 1s\n[Skill 1] (↑)\nNew Effect: Framed Moment applies 20% slow effect to enemy heroes within range.\n[Skill 2] (↓)\nCooldown: 10-8s >> 12.5-10s\n[Ultimate] (↓)\nCooldown: 65-50s >> 74-62s",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "saber",
+     "title": "Saber",
+     "type": "buff",
+     "summary": "Saber relied too much on one-shot combos. Therefore, we've made adjustments to increase his sustained damage capabilities before and after casting his Ultimate. To balance, we've also slightly reduced his early-game burst capabilities. [Skill 1] (~) Base Damage: 75-105 >> 55-105",
+     "body": "Saber relied too much on one-shot combos. Therefore, we've made adjustments to increase his sustained damage capabilities before and after casting his Ultimate. To balance, we've also slightly reduced his early-game burst capabilities.\n[Skill 1] (~)\nBase Damage: 75-105 >> 55-105\nOrbiting Sword Damage (Extra Damage): 210-260 >> 160-260\nMana Cost: 80-105 >> 60-85\nOrbiting sword damage reduces Skill 2's cooldown by 1s >> Orbiting sword damage reduces Skill 1 & 2 cooldowns by 0.5s\nNew Effect: Orbiting sword damage deals 50 extra damage to creeps.\nCooldown: 10s >> 9s\nDuration: 5s >> 4s\n[Skill 2] (↑)\nNew Effect: Enhanced Basic Attacks reduce Skill 2's cooldown by 30% on hit.\nMana Cost: 70-45 >> 40-60\n[Ultimate] (↓)\nExtra Physical Attack Bonus of the First Two Strikes: 100% >>80%\nExtra Physical Attack Bonus of the Third Strike: 200% >> 160%",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "adjust",
+     "summary": "Optimized the camera angle when casting the Ultimate. Resolved an issue where the camera angle and UI layout prevented players from viewing information or casting the Ultimate at the desired location. [Ultimate] (~)",
+     "body": "Optimized the camera angle when casting the Ultimate.\nResolved an issue where the camera angle and UI layout prevented players from viewing information or casting the Ultimate at the desired location.\n[Ultimate] (~)\nIncreased the top-down camera angle during the Ultimate to better focus on the center of the Starfield.\nRelocated kill notifications and other messages during the Ultimate so they no longer block the view.",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "equipment-adjustments",
+     "title": "Equipment Adjustments",
+     "type": "info",
+     "summary": "Regarding Mage equipment, we have enhanced two burst equipment items and adjusted two equipment items with excessive utility.",
+     "body": "Regarding Mage equipment, we have enhanced two burst equipment items and adjusted two equipment items with excessive utility.",
+     "link": {
+      "type": "system",
+      "slug": "equipment-adjustments",
+      "name": "Equipment Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "other-adjustments",
+     "title": "Other Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Other Adjustments",
+     "link": {
+      "type": "system",
+      "slug": "other-adjustments",
+      "name": "Other Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "minions",
+     "title": "Minions",
+     "type": "buff",
+     "summary": "Increased the farming speed of Mid Lane heroes in the early to mid game to provide more viability for damage Mages. [Base Gold Rewards] (↑) Ranged Minion Base Gold Reward: 21 >> 25",
+     "body": "Increased the farming speed of Mid Lane heroes in the early to mid game to provide more viability for damage Mages.\n[Base Gold Rewards] (↑)\nRanged Minion Base Gold Reward: 21 >> 25",
+     "link": {
+      "type": "system",
+      "slug": "minions",
+      "name": "Minions"
+     },
+     "image": null
+    },
+    {
+     "id": "creeps",
+     "title": "Creeps",
+     "type": "nerf",
+     "summary": "Reduced Gold rewards from Legend Creeps in the early and mid game to provide more room for growth for late-game lineups. [Base Gold Rewards] (↓) Turtle: 40 >> 30",
+     "body": "Reduced Gold rewards from Legend Creeps in the early and mid game to provide more room for growth for late-game lineups.\n[Base Gold Rewards] (↓)\nTurtle: 40 >> 30\nLord: 80 >> 60",
+     "link": {
+      "type": "system",
+      "slug": "creeps",
+      "name": "Creeps"
+     },
+     "image": null
+    },
+    {
+     "id": "new-battlefield-effect-in-match-system-optimizations",
+     "title": "New Battlefield Effect & In-Match System Optimizations",
+     "type": "info",
+     "summary": null,
+     "body": "New Battlefield Effect & In-Match System Optimizations",
+     "link": {
+      "type": "system",
+      "slug": "new-battlefield-effect-in-match-system-optimizations",
+      "name": "New Battlefield Effect & In-Match System Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "New Battlefield Effects are here! Visuals related to this gameplay are in testing and do not represent final quality. We will continue to optimize gameplay, values, and visuals. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through [Layla's Workshop]. We will make the relevant gameplay available shortly after this week's patch update and close the previously tested [Golden Turtle] gameplay.",
+     "body": "New Battlefield Effects are here! Visuals related to this gameplay are in testing and do not represent final quality. We will continue to optimize gameplay, values, and visuals. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through [Layla's Workshop]. We will make the relevant gameplay available shortly after this week's patch update and close the previously tested [Golden Turtle] gameplay.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "gameplay-tested-in-this-version",
+     "title": "Gameplay Tested in This Version",
+     "type": "info",
+     "summary": "1- Omni-Sentries: Magic Sentries have been moved behind each Turret. Only the outermost Magic Sentry in each lane can be activated. Each Magic Sentry has a 90s cooldown. 2- Fire Turtle: Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's weakest lane to help push. Allied heroes near the allied Turtle will recover HP rapidly.",
+     "body": "1- Omni-Sentries: Magic Sentries have been moved behind each Turret. Only the outermost Magic Sentry in each lane can be activated. Each Magic Sentry has a 90s cooldown.\n2- Fire Turtle: Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's weakest lane to help push. Allied heroes near the allied Turtle will recover HP rapidly.",
+     "link": {
+      "type": "system",
+      "slug": "gameplay-tested-in-this-version",
+      "name": "Gameplay Tested in This Version"
+     },
+     "image": null
+    },
+    {
+     "id": "in-match-system-optimizations",
+     "title": "In-Match System Optimizations",
+     "type": "info",
+     "summary": "1- Scoreboard: Tap the Team Gold area at the top to send a signal showing the Gold difference. 2- Scoreboard: Tap a hero's avatar to send a signal based on their current status and Bounty status. 3- When your team is behind in Gold and the enemy has a hero with a high Bounty, the system will automatically send a chat message regarding that hero.",
+     "body": "1- Scoreboard: Tap the Team Gold area at the top to send a signal showing the Gold difference.\n2- Scoreboard: Tap a hero's avatar to send a signal based on their current status and Bounty status.\n3- When your team is behind in Gold and the enemy has a hero with a high Bounty, the system will automatically send a chat message regarding that hero.",
+     "link": {
+      "type": "system",
+      "slug": "in-match-system-optimizations",
+      "name": "In-Match System Optimizations"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "genius-wand",
+     "title": "Genius Wand",
+     "type": "buff",
+     "summary": "[Unique Passive - Magic] (↑) Magic Defense Reduction per stack: 3 + (0.3* Hero Level) >> 3 + (0.5* Hero Level)",
+     "body": "[Unique Passive - Magic] (↑)\nMagic Defense Reduction per stack: 3 + (0.3* Hero Level) >> 3 + (0.5* Hero Level)",
+     "link": {
+      "type": "item",
+      "slug": "genius-wand",
+      "name": "Genius Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/3d376e5f-d4c5-4950-977c-2b5ad027de1a-genius-wand-icon-1242-1.png"
+    },
+    {
+     "id": "glowing-wand",
+     "title": "Glowing Wand",
+     "type": "nerf",
+     "summary": "[Attribute] (↓) Magic Power: 75 >> 50",
+     "body": "[Attribute] (↓)\nMagic Power: 75 >> 50",
+     "link": {
+      "type": "item",
+      "slug": "glowing-wand",
+      "name": "Glowing Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/88e182bf-de1e-4079-99fe-8ca6f70cd1c4-glowing-wand-icon-1242-1.png"
+    },
+    {
+     "id": "lightning-truncheon",
+     "title": "Lightning Truncheon",
+     "type": "buff",
+     "summary": "[Unique Passive - Resonate] (↑) Base Damage: 170 >> 255",
+     "body": "[Unique Passive - Resonate] (↑)\nBase Damage: 170 >> 255",
+     "link": {
+      "type": "item",
+      "slug": "lightning-truncheon",
+      "name": "Lightning Truncheon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/6b9e03cd-30fe-4ccf-ba45-de4e2f17b7d6-lightning-truncheon-icon-1242-1.png"
+    },
+    {
+     "id": "wishing-lantern",
+     "title": "Wishing Lantern",
+     "type": "nerf",
+     "summary": "[Unique Passive - Butterfly Goddess] (↓) Damage required to trigger Butterfly Goddess: 800 >> 1000",
+     "body": "[Unique Passive - Butterfly Goddess] (↓)\nDamage required to trigger Butterfly Goddess: 800 >> 1000",
+     "link": {
+      "type": "item",
+      "slug": "wishing-lantern",
+      "name": "Wishing Lantern"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/59215528-4ed3-41de-94cd-a08923c4648b-wishing-lantern-icon-1242-1.png"
+    },
+    {
+     "id": "war-axe",
+     "title": "War Axe",
+     "type": "nerf",
+     "summary": "War Axe is too well-rounded, providing Attack, HP, Cooldown Reduction, extra damage, and sustainability. We have adjusted it to shift some of its sustainability to other equipment. [Attribute] (↓) 12% Spell Vamp >> 5% Spell Vamp",
+     "body": "War Axe is too well-rounded, providing Attack, HP, Cooldown Reduction, extra damage, and sustainability. We have adjusted it to shift some of its sustainability to other equipment.\n[Attribute] (↓)\n12% Spell Vamp >> 5% Spell Vamp",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "queen-s-wings",
+     "title": "Queen's Wings",
+     "type": "buff",
+     "summary": "[Attributes] (↑) 10% Spell Vamp >> 15% Spell Vamp",
+     "body": "[Attributes] (↑)\n10% Spell Vamp >> 15% Spell Vamp",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "skin-s-disabled-notice",
+   "title": "Skin(s) Disabled Notice",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "skins-disabled",
+     "title": "Skins Disabled",
+     "type": "info",
+     "summary": "As this adjustment involves updates to skill effects and skin optimizations, all of Angela's skins are temporarily unavailable. Please understand.",
+     "body": "As this adjustment involves updates to skill effects and skin optimizations, all of Angela's skins are temporarily unavailable. Please understand.",
+     "link": {
+      "type": "skin",
+      "slug": "skins-disabled",
+      "name": "Skins Disabled"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  }
+ }
+}

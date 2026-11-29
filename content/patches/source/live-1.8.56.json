@@ -1,0 +1,1662 @@
+{
+ "server": "live",
+ "version": "1.8.56",
+ "slug": "1-8-56-original",
+ "title": "Patch Notes 1.8.56 — Original Server",
+ "summary": "",
+ "released": "2024-01-24",
+ "sourceUpdated": "2026-10-30T10:01:58.240Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we will be nerfing some popular heroes in Ranked, as well as buffing certain heroes that are not suited f",
+     "type": "info",
+     "summary": "In this patch, we will be nerfing some popular heroes in Ranked, as well as buffing certain heroes that are not suited for War Axe and Brute Force Breastplate. We hope that all heroes will provide a better in-match experience after these changes.",
+     "body": "We also optimized Equipment, Turrets, Minions, Creeps, etc. Hope you have a better match experience!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Welcome to Season 16 and our 4th Anniversary—Magic Crystal",
+     "type": "info",
+     "summary": "Rune!",
+     "body": "Rune!\nIn Season 16, we will be introducing some new Heroes and Synergies along with the Magic Crystal system. Create the best lineup with your choices!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "We've noticed that the Star",
+     "type": "new",
+     "summary": "Core gameplay in the 3rd Anniversary has limited strategic options. As the Star-Cores can only be equipped on heroes of the corresponding Synergies, and the effects only activate on complete Synergies, players often f...",
+     "body": "Core gameplay in the 3rd Anniversary has limited strategic options. As the Star-Cores can only be equipped on heroes of the corresponding Synergies, and the effects only activate on complete Synergies, players often find themselves sticking with the Star-Cores related to their current Synergies and neglecting others. As such, we made adjustments based on the Star-Core system and created a new system, Magic Crystal, which gives players more freedom and strategic depth.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-3",
+     "title": "Magic Crystals can be equipped on any hero, unlike the Star",
+     "type": "info",
+     "summary": "Cores, which could only be equipped on heroes of the corresponding Synergies. This allows players to combine their favorite heroes with any Synergy and build truly unique lineups with unlimited imagination. We are als...",
+     "body": "Cores, which could only be equipped on heroes of the corresponding Synergies. This allows players to combine their favorite heroes with any Synergy and build truly unique lineups with unlimited imagination. We are also introducing the Rune system for Magic Crystals, which will give players more strategic choices for building their lineups.\nWe will also be updating a lot of Synergies and heroes.\nHave fun in the new season!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-revamped-hero-1",
+     "title": "Revamped Heroes: Maiden of the Glacier - Aurora",
+     "type": "adjust",
+     "summary": null,
+     "body": "\"Before you stands Aurora, the legend of the Northern Vale, sovereign of snow's frigid reign, goddess of Queen's Peak, and immortal Maiden of the Glacier!\"\nUnlike previous updates, we've completely reworked Aurora's skills, modeling, and special effects. We believe she will once again shine on the battlefield!\nHero Feature: Control Master\n[Passive: Pride of Ice]\nUpon taking fatal damage, Aurora freezes, becoming invincible and gradually recovering HP. This skill will only take effect once in a period of time.\nAurora's freeze effects can affect Turrets.\n[Skill 1: Hailstone Blast]\nAurora summons an icy meteorite to strike at the target location, dealing damage and slowing targets hit. Afterward, hailstones fall, dealing multiple instances of damage.\n[Skill 2: Frosty Breeze]\nAurora blows Frosty Breeze in the target direction, dealing damage to enemies hit, freezing them, and creating a frozen area at the far-end of the attack that deals extra damage to enemies in the area.\n[Ultimate: Frigid Glacier]\nAurora creates a frost path in the target direction, dealing damage and slowing targets hit. The frost path gradually becomes glaciers that spread until reaching their maximum size and shatter, dealing damage to all enemies in the area and freezing targets. Every Magic Power that Aurora has will increase the freeze duration.",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "The following heroes have been adjusted in this patch",
+     "type": "adjust",
+     "summary": "Sun (↑), Paquito (↑), Ixia (↑), Nolan (↓), Lunox (↓), Wanwan (↓), Hanabi (~), Arlott (~).",
+     "body": "Sun (↑), Paquito (↑), Ixia (↑), Nolan (↓), Lunox (↓), Wanwan (↓), Hanabi (~), Arlott (~).\nThe following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Sun",
+     "type": "buff",
+     "summary": null,
+     "body": "A full upgrade to Monkey King's! With new special effects!\n[Skill 1] (↓)\nPortion of Attack Effect inherited: 50% >> 40%\n[Skill 2] (↑)\nThe skill now counts as Basic Attack and triggers the Attack Effect, but cannot Crit.",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Paquito",
+     "type": "buff",
+     "summary": null,
+     "body": "By changing the width of Paquito's Skill 2 and Ultimate to be identical to his Skill 1, we hope that players will now land his skills more consistently with a better hit rate.\n[Skill 2] (↑)\nGreatly increased skill width to be identical to Skill 1.\n[Ultimate] (↑)\nSlightly increased skill width to be identical to Skill 1.",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Ixia",
+     "type": "buff",
+     "summary": null,
+     "body": "We hope to keep Ixia's overall damage intact while improving her mobility.\n[Skill 1] (↑)\nCooldown: 8-4s >> 4s at all levels\nBase Damage: 175-300 >> 75-300",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Nolan",
+     "type": "nerf",
+     "summary": null,
+     "body": "We want to give other heroes more chances to counter Nolan's attack while improving his own lane clearing experience.\n[Passive] (↓)\nNo longer slows enemies hit.\nNew Effect: Restores extra Energy upon hitting Minions with rift activations.\n[Ultimate] (~)\nRemove Effect: Remove debuffs\nCooldown: 35-25s >> 24-18s",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Lunox",
+     "type": "nerf",
+     "summary": null,
+     "body": "Lunox has been dominating the Jungle since the previous adjustments, so we're nerfing her a bit for balance. Besides, she's using her Ultimate too often because of the Cooldown Reduction.\n[Skill 1 (Chaos)] (↓)\nPercentage of Extra Damage to Creeps: 2.5-5% >> 1.5-3%\n[Ultimate] (↓)\nCooldown: 25-15s >> 30-22s",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Wanwan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Wanwan still has incredible agility. We tried to reduce her jump speed to balance it out, but it really affected her control experience. This time we will reduce her jump distance to weaken her ability to chase and kite with minimal impact on her control experience.\n[Passive] (↓)\nSlightly reduced jump distance.\nBasic Attack Damage and Attack Effect Ratio: 110% >> 100%",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Karrie",
+     "type": "nerf",
+     "summary": null,
+     "body": "We noticed that Karrie was dealing a lot of damage even in a defensive build. A tanky, high-damage Marksman limits the opponent's ability to counter. So we lowered the base damage on her passive, so she now has to have a more offensive build to get the same damage output.\n[Passive] (↓)\n6%-8% of the target's Max HP >> 5% (+1% of Extra Physical Attack) of the target's Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Hanabi",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hanabi's performance shouldn't vary so much from rank to rank, so we lowered her laning ability in the early and mid game, and increased her self-defense in the late game.\n[Passive] (↓)\nBounce Range: 3.5 >> 3\nRemoved the bounce damage on enemies hidden in the Bush.\n[Skill 1] (↑)\nCooldown: 14-12s >> 15-10s",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Arlott",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increase Arlott's gain on attack equipment.\n[Skill 2] (~)\nHP Regen: 5%-10% Total HP >> 90%-160% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Edith",
+     "type": "buff",
+     "summary": null,
+     "body": "Heroes on the EXP Lane wearing the War Axe and Brute Force Breastplate have all grown in power, so we've decided to buff Edith's power in the late-game to make her more viable.\n[Passive] (↑)\nBonus Damage: 4% Magic Damage Based on Max HP >> 4-8% (based on level) Magic Damage Based on Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "Heroes on the EXP Lane wearing the War Axe and Brute Force Breastplate have all grown in power, so we've decided to buff Argus's power in the early-game to make him more viable.\n[Attributes] (↑)\nBase Attack: 100 >> 111\nGrowth of Each Attack: 4.25 >> 3.5\nAttack on the Max level remains unchanged.\n[Skill 2] (↑)\nNew Effect: Now creeps can be Cursed.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Minsitthar",
+     "type": "buff",
+     "summary": null,
+     "body": "Heroes on the EXP Lane wearing the War Axe and Brute Force Breastplate have all grown in power, so we've decided to buff Minsitthar's power on the Exp Lane to make him more powerful.\n[Skill 1] (↑)\nFirst Damage: 175-300 + 180% Extra Physical Attack >> 175-300 + 200% Extra Physical Attack\nSecond Damage: 175-300 + 180% Extra Physical Attack >> 175-300 + 200% Extra Physical Attack\n[Skill 2] (↑)\nDamage: 300-450 + 160% Extra Physical Attack >> 300-500 + 180% Extra Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "minsitthar",
+      "name": "Minsitthar"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/63c56429-bae8-4ad7-b738-39302ebfb6e4-minsitthar-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Jawhead",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimized the control experience of Jawhead's Ultimate.\n[Ultimate] (↑)\nSlightly increased the stun duration to make the Ultimate + Skill 2 combos smoother.\n[Others]\nOptimized the visual effects for Jawhead's Skill 2.",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Removed the following heroes",
+     "type": "removed",
+     "summary": "Atlas, Franco, Freya, Hanabi, Rafaela, Valir, Guinevere, Kadita, Esmeralda, Cyclops, Faramis, Johnson, Roger, Claude, Kimmy, Bane, Clint, Aldous, Badang, Saber, and Ling.",
+     "body": "Atlas, Franco, Freya, Hanabi, Rafaela, Valir, Guinevere, Kadita, Esmeralda, Cyclops, Faramis, Johnson, Roger, Claude, Kimmy, Bane, Clint, Aldous, Badang, Saber, and Ling.\nWe've adjusted the values of some of the existing heroes for the new season.\nWe've adjusted extra Physical Damage for heroes. Physical Skill Damage is now equal to Total Physical Attack multiplied by the skill ratio.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Grock (~) [New] [Weapon Master/Nature Spirit] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Dash forward and knock enemies airborne in the path.",
+     "body": "Gold hero. Skill: Dash forward and knock enemies airborne in the path.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Alucard (~) [New] [Weapon Master/Quartermaster] New 5",
+     "type": "new",
+     "summary": "Gold hero. Skill: Jump toward an area with most enemies, dealing AOE damage twice.",
+     "body": "Gold hero. Skill: Jump toward an area with most enemies, dealing AOE damage twice.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Leomord (~) [New] [Weapon Master/Northern Adventurer] New 4",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal AOE damage after a short charge.",
+     "body": "Gold hero. Skill: Deal AOE damage after a short charge.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Martis (~) [Weapon Master/Immortals] Synergy adjusted to Immortals. Skill",
+     "type": "adjust",
+     "summary": "Deal Physical Damage to a single target.",
+     "body": "Deal Physical Damage to a single target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Benedetta (~) [New] [Weapon Master/Mystic Bureau] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Gain Control Immunity for 1.5s then deal Physical Damage to the enemy.",
+     "body": "Gold hero. Skill: Gain Control Immunity for 1.5s then deal Physical Damage to the enemy.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Atlas (~) [Adjustment] [Weapon Master/Mecha Squad/Guardian] Now a 1",
+     "type": "info",
+     "summary": "Gold hero. Skill: Reduce the Attack Speed of nearby enemies.",
+     "body": "Gold hero. Skill: Reduce the Attack Speed of nearby enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Vexana (~) [Adjustment] [Summoner/Immortals] Synergy adjusted to Immortals.",
+     "type": "adjust",
+     "summary": "Vexana (~) [Adjustment] [Summoner/Immortals] Synergy adjusted to Immortals.",
+     "body": "Vexana (~) [Adjustment] [Summoner/Immortals] Synergy adjusted to Immortals.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Brody (~) [New] [S.T.U.N./Marksman] New 5",
+     "type": "new",
+     "summary": "Gold hero. Skill: Lock on all the targets within a target area, dealing Physical Damage.",
+     "body": "Gold hero. Skill: Lock on all the targets within a target area, dealing Physical Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Lunox (~) [New] [Astro Power/Elementalist] New 4",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal damage multiple times after dashing.",
+     "body": "Gold hero. Skill: Deal damage multiple times after dashing.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Kaja (~) [New] [Mystic Bureau/Elementalist] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal damage and suppress the target.",
+     "body": "Gold hero. Skill: Deal damage and suppress the target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Gord (~) [New] [Mecha Squad/Elementalist] New 5",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal continuous Magic Damage.",
+     "body": "Gold hero. Skill: Deal continuous Magic Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Estes (~) [Adjustment] [Nature Spirit/Mage] Now a 3",
+     "type": "adjust",
+     "summary": "Gold hero, Synergy adjusted. Skill: Deal damage in a target area.",
+     "body": "Gold hero, Synergy adjusted. Skill: Deal damage in a target area.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Valentina (~) [New] [Quartermaster/Mage] New 4",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal damage to nearby enemies.",
+     "body": "Gold hero. Skill: Deal damage to nearby enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Odette (~) [New] [Astro Power/Mage] New 2",
+     "type": "new",
+     "summary": "Gold hero skill: cast a magic energy ball that deals damage and Immobilizes. Magic energy balls bounce once.",
+     "body": "Gold hero skill: cast a magic energy ball that deals damage and Immobilizes. Magic energy balls bounce once.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Aurora (~) [Northern Adventurer/Mage] Adjusted as a 5",
+     "type": "adjust",
+     "summary": "Gold hero. Skill: Summon a giant meteorite to deal AOE damage multiple times in an area.",
+     "body": "Gold hero. Skill: Summon a giant meteorite to deal AOE damage multiple times in an area.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Vale (~) [New] [Immortals/Mage] New 1",
+     "type": "new",
+     "summary": "Gold hero. Skill: Unleash two wind blades, dealing damage to enemies.",
+     "body": "Gold hero. Skill: Unleash two wind blades, dealing damage to enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Selena (~) [New] [S.T.U.N./Mage] New 3",
+     "type": "new",
+     "summary": "Gold hero. Skill: Summon an Abyssal Devil that deals Magic Damage to a single target.",
+     "body": "Gold hero. Skill: Summon an Abyssal Devil that deals Magic Damage to a single target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Lolita (~) [New] [Quartermaster/Guardian] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Gain a shield and provide a shield for allies.",
+     "body": "Gold hero. Skill: Gain a shield and provide a shield for allies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Hilda (~) [New] [Northern Adventurer/Guardian] New 3",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal Physical Damage to the target and nearby enemies.",
+     "body": "Gold hero. Skill: Deal Physical Damage to the target and nearby enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Minsitthar (~) [New] [Quartermaster/Lancer] New 3",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal AOE damage and gain Damage Reduction for a while.",
+     "body": "Gold hero. Skill: Deal AOE damage and gain Damage Reduction for a while.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Silvanna (~) [New] [Northern Adventurer/Lancer] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Attacks reduce the enemy's Physical and Magic Defense.",
+     "body": "Gold hero. Skill: Attacks reduce the enemy's Physical and Magic Defense.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-23",
+     "title": "Moskov (~) [Adjustment] [Prince/Lancer/Marksman] Synergy adjusted to Lancer; adjusted values.",
+     "type": "adjust",
+     "summary": "Moskov (~) [Adjustment] [Prince/Lancer/Marksman] Synergy adjusted to Lancer; adjusted values.",
+     "body": "Moskov (~) [Adjustment] [Prince/Lancer/Marksman] Synergy adjusted to Lancer; adjusted values.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-24",
+     "title": "Zilong (~) [Adjustment] [Lancer/Cadia Riverlands] Synergy adjusted to Lancer; adjusted values.",
+     "type": "adjust",
+     "summary": "Zilong (~) [Adjustment] [Lancer/Cadia Riverlands] Synergy adjusted to Lancer; adjusted values.",
+     "body": "Zilong (~) [Adjustment] [Lancer/Cadia Riverlands] Synergy adjusted to Lancer; adjusted values.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-25",
+     "title": "Arlott (~) [New] [Immortals/Lancer] New 3",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal Physical Damage to enemies in the target area.",
+     "body": "Gold hero. Skill: Deal Physical Damage to enemies in the target area.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-26",
+     "title": "Alpha (~) [New] [Mystic Bureau/Lancer] Synergy adjusted to Lancer; adjusted values.",
+     "type": "new",
+     "summary": "Alpha (~) [New] [Mystic Bureau/Lancer] Synergy adjusted to Lancer; adjusted values.",
+     "body": "Alpha (~) [New] [Mystic Bureau/Lancer] Synergy adjusted to Lancer; adjusted values.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-27",
+     "title": "Masha (~) [Adjustment] [Quartermaster/Wrestler] Now a 4",
+     "type": "adjust",
+     "summary": "Gold hero; adjusted synergy and skill values.",
+     "body": "Gold hero; adjusted synergy and skill values.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-28",
+     "title": "Yu Zhong (~) [New] [Cadia Riverlands/Wrestler] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal AOE damage in a circular area after a short charge.",
+     "body": "Gold hero. Skill: Deal AOE damage in a circular area after a short charge.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-29",
+     "title": "Gatotkaca (~) [New] [Immortals/Wrestler] New 5",
+     "type": "new",
+     "summary": "Gold hero. Skill: Leap and land on a target area, dealing Magic Damage and knocking enemies airborne.",
+     "body": "Gold hero. Skill: Leap and land on a target area, dealing Magic Damage and knocking enemies airborne.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-30",
+     "title": "Chou (~) [Adjustment] [S.T.U.N./Wrestler] Now a 1",
+     "type": "info",
+     "summary": "Gold hero. Skill: Throw a punch at enemies, dealing Physical Damage.",
+     "body": "Gold hero. Skill: Throw a punch at enemies, dealing Physical Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-31",
+     "title": "Jawhead (~) [New] [Mecha Squad/Wrestler] New 3",
+     "type": "new",
+     "summary": "Gold hero. Skill: Channel and launch missiles at nearby enemies.",
+     "body": "Gold hero. Skill: Channel and launch missiles at nearby enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-32",
+     "title": "Joy (~) [New] [Nature Spirit/Assassin] New 4",
+     "type": "new",
+     "summary": "Gold hero. Skill: Deal multi-stage Magic Damage to nearby enemies.",
+     "body": "Gold hero. Skill: Deal multi-stage Magic Damage to nearby enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-33",
+     "title": "Aamon (~) [New] [Quartermaster/Assassin] New 2",
+     "type": "new",
+     "summary": "Gold hero. Skill: Throw shards at the target and deal Magic Damage.",
+     "body": "Gold hero. Skill: Throw shards at the target and deal Magic Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-34",
+     "title": "Karina (~) [Adjustment] [Immortals/Assassin] Now a 1",
+     "type": "info",
+     "summary": "Gold hero. Skill: After every 2 attacks, the third attack deals extra Physical Damage.",
+     "body": "Gold hero. Skill: After every 2 attacks, the third attack deals extra Physical Damage.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-minions-and-turrets-adjustments",
+   "title": "Minions and Turrets Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-minions-and-turrets-adjustments-1",
+     "title": "Because the Super Minions aren't much stronger than regular ones and their growth isn't clear over time, it can sometime",
+     "type": "info",
+     "summary": "Because the Super Minions aren't much stronger than regular ones and their growth isn't clear over time, it can sometimes be hard to win despite clear advantages. Therefore, we've made adjustments to reduce protracted matches while ensuring the possibility of a comeback.",
+     "body": "Adjusted the strength of Super Minions that spawn after the Base Turret is destroyed and Enhanced Super Minions that spawn after the Lord is slain. The minion waves will be slightly stronger than before.\nIncreased Base Turret HP by 6%.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-neutral-creature-adjustments",
+   "title": "Neutral Creature Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-neutral-creature-adjustments-1",
+     "title": "We want to make the competition between Junglers more fair and less secret tricks, so we've made the following adjustmen",
+     "type": "info",
+     "summary": "We want to make the competition between Junglers more fair and less secret tricks, so we've made the following adjustments:",
+     "body": "Slightly reduced the range of Molten Fiend and Lava Golem, and adjusted their position. Now a single hero can't attack 2 Creeps at the same time.\nThe advantaged team can now pull a neutral boss near their Jungle, making it very risky for the other team to fight for the boss. However, we also want the disadvantaged team to have a chance at killing neutral bosses, so we've made the following adjustments:\nReduced the range of the Lord and Turtles. Now they can't be pulled into the middle of a team's Jungle or River.\nScavenger Crabs were originally adjusted to improve gameplay and confrontation between teams, but we found that the drop based on the Crabs themselves was not very friendly to long-range heroes, and the value of the rewards was low, making it less appealing. We have adjusted the Scavenger Crabs to make their drops more rewarding and easier to pick up.\nThe total value of Scavenger Crabs drops now increases over time.\nReduced the number of Scavenger Crabs drops from 3 to 2. The value of each drop increases, but the total value remains the same.\nAfter the Lord is spawned, Scavenger Crabs will no longer respawn.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Radiant Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "The equipment is designed to counter heroes dealing sustained Magic Damage (like Lylia and Alice), not multi-stage burst heroes (like Aamon and Gusion), so we're adjusting its passive accordingly.\n[Unique Passive - Holy Blessing] (~)\nRevamped Effect: Taking Magic Damage grants 6-20 Magic Defense (scales with level) for 3s, up to 6 stacks (1 stack only every 0.6s).",
+     "link": {
+      "type": "item",
+      "slug": "radiant-armor",
+      "name": "Radiant Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f22fe3c2-4dc6-42b9-9a4c-d9e1f81a84b9-radiant-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Glowing Wand",
+     "type": "nerf",
+     "summary": null,
+     "body": "Lower the price. With the changes to [Radiant Armor], the final Magic Damage increase effect has been removed to prevent heroes with multi-hit Magic Damage from dealing excessive damage.\n[Unique Passive - Scorch] (↓)\nEffect removed: Final Magic Damage increase.\n[Price] (↑)\n2200 >> 1950\n[Bug Fixes]\nFixed inconsistent priority between attacking Turtle and Lord.\nFixed an occasional issue where Retribution would not be able to deal any damage to Creeps within range.\nFixed an issue where the hero's visibility icon didn't match the enemy's actual visibility under certain circumstances.\nFixed the abnormal filter distance for the Minion-Targeting button, which now matches the maximum filter distance of the Targeting button.\nFixed an issue where Lunox's damage to the Lord did not count as damage dealt to Creeps.\n[Other Adjustments]\nOptimized the saving of Controls settings. They are now synced with the account.\nAdjusted some heroes' lane assignments and Battle Setups so that the default Battle Setup is now lane-appropriate.\nChanged in-match potion recommendation conditions. Potions will now only be recommended if the player has more gold than most of their finished equipment. Reduced the chance of accidental selection.\nOptimized the in-game resources of Minsitthar, Julian, and Vexana to improve their in-match performance.\nImproved consistency of \"Untargetable\" notifications.",
+     "link": {
+      "type": "item",
+      "slug": "glowing-wand",
+      "name": "Glowing Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/88e182bf-de1e-4079-99fe-8ca6f70cd1c4-glowing-wand-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-squads",
+   "title": "Squads",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-squads-1",
+     "title": "New Squad System",
+     "type": "new",
+     "summary": "The updated Squad system features a thoroughly redesigned interface, enhanced level progression, new Privileges, and an expanded task system.",
+     "body": "The updated Squad system features a thoroughly redesigned interface, enhanced level progression, new Privileges, and an expanded task system.\nEnjoy a revamped Weekly Activity progression, creating new Squads for free, and Paid Size for Squads capacity.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-revamped-interface",
+   "title": "Revamped Interface",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-revamped-interface-1",
+     "title": "The Squad interface has been thoroughly revamped. Several interactions on the interface now have more polished effects.",
+     "type": "buff",
+     "summary": "The Squad interface has been thoroughly revamped. Several interactions on the interface now have more polished effects. The visual design of the interface has also been enhanced to provide you with an improved viewing experience.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-new-squad-task-system",
+   "title": "New Squad Task System",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-new-squad-task-system-1",
+     "title": "There are Personal Tasks and Squad Tasks. Completing Squad Tasks and playing together with a Squad member will raise you",
+     "type": "info",
+     "summary": "There are Personal Tasks and Squad Tasks. Completing Squad Tasks and playing together with a Squad member will raise your Squad Active Points and Squad Level.",
+     "body": "Personal Tasks are assigned to individual members and can be completed simply by playing with a Squad member. Completing these tasks will grant a reward and add Squad Active Points to your Squad. The Squad Tasks, on the other hand, require the whole Squad to complete together.\nNow your Squad Active Points will no longer drop when a member leaves your Squad.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-squad-level-and-squad-privileges",
+   "title": "Squad Level and Squad Privileges",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-squad-level-and-squad-privileges-1",
+     "title": "Up to five Privileges can be unlocked as the Squad levels up. This includes Squad Prefix, Squad Avatar, Squad Protection",
+     "type": "buff",
+     "summary": "Up to five Privileges can be unlocked as the Squad levels up. This includes Squad Prefix, Squad Avatar, Squad Protection, increased Max Squad Size, and Advanced Squad Prefix.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-create-squad-and-max-squad-size",
+   "title": "Create Squad and Max Squad Size",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-create-squad-and-max-squad-size-1",
+     "title": "Squad can now be created for free and with paid items.",
+     "type": "info",
+     "summary": "Squad can now be created for free and with paid items.",
+     "body": "With the new Squad System, any new aspiring Squad Captain can now create a Squad for free by completing the required number of games (Classic, Ranked, and Brawl) with a certain number of friends. Squads created in this way will start at Squad Level 1.\nA Squad can still be created with paid items. Squads created this way start at Squad Level 2, and come with 4 extra member slots (worth 200 Diamonds). Squads originally created with Diamonds will also gain these extra member slots retroactively.\nOnce created, Squad Captains can choose to spend paid items to unlock extra member slots should they wish to.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-highlights-feature-offline",
+   "title": "Highlights Feature Offline",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-highlights-feature-offline-1",
+     "title": "Highlights will be unavailable on 03/01/2024 server time.",
+     "type": "info",
+     "summary": "Highlights will be unavailable on 03/01/2024 server time.",
+     "body": "Please save any outstanding moments to your local photo album as soon as possible.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-other-system-adjustments",
+   "title": "Other System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-1",
+     "title": "Added privacy settings for Album Comments.",
+     "type": "new",
+     "summary": "Added privacy settings for Album Comments.",
+     "body": "Added the option to set your birthday on the Namecard.\nOptimized the Badge graphics in Friend List.\nOptimized the Mythical Glory and Mythical Immortal icons.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-other-system-adjustments-2",
+     "title": "Optimized Custom Settings",
+     "type": "new",
+     "summary": "Separated the settings for Attack and Select Targeting; added the settings for border distance.",
+     "body": "Separated the settings for Attack and Select Targeting; added the settings for border distance.\nOptimized hero visuals during hero selection.\nAdjusted the appearance rules for the red dot notifications on several system features.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-mlbb-attack-on-titan-draw-event-is-available-for-a-limited-time",
+   "title": "MLBB × Attack on Titan Draw Event is available for a limited time.",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-mlbb-attack-on-titan-draw-event-is-available-for-a-limited-time-1",
+     "title": "MLBB × Attack on Titan Collab Skins will only be available from 1/31 to 3/2!",
+     "type": "info",
+     "summary": "MLBB × Attack on Titan Collab Skins will only be available from 1/31 to 3/2!",
+     "body": "The first 10 draws are guaranteed a random permanent collab reward. 50% OFF for each daily Draw 1X and 10% OFF for each Draw 10X.\nMLBB × Attack on Titan Premium Supply Event will be available from 2/3 to 2/6 and 2/17 to 2/20. Get yourself some extra Tokens!\nEnjoy MLBB × Attack on Titan Bonus Event!\nParticipate in Eren's Memories event from 1/31 to 3/2 to get permanent heroes, Eren Emotes, Wings of Freedom Token, Attack on Titan Avatar Boarder, and other rewards for free.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-new-aspirants-unite",
+   "title": "New Aspirants Unite",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-new-aspirants-unite-1",
+     "title": "The all",
+     "type": "new",
+     "summary": "new Aspirants Unite Draw Event will be available from 3/4 to 4/3. Try your luck for a chance to obtain Lesley \"Deadeye Spectre\" and Chang'e \"Tech Tensai\"!",
+     "body": "new Aspirants Unite Draw Event will be available from 3/4 to 4/3. Try your luck for a chance to obtain Lesley \"Deadeye Spectre\" and Chang'e \"Tech Tensai\"!\nEnjoy the Premium Supply event from 3/9 to 3/12 and 3/23 to 3/26. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-spring-romance",
+   "title": "Spring & Romance",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-spring-romance-1",
+     "title": "Spring Festival theme event, Spring of Romance, will be available from 2/9 to 2/18 (server time).",
+     "type": "info",
+     "summary": "Spring Festival theme event, Spring of Romance, will be available from 2/9 to 2/18 (server time).",
+     "body": "Complete matches to get free exclusive Battle Emote for Spring Festival, Soaring Auspice, and exclusive Avatar Border for Valentine's Day, Ardent Dance.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-grim-stranglers-summon",
+   "title": "Grim Strangler's Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-grim-stranglers-summon-1",
+     "title": "Natalia \"Grim Strangler\" will return for a limited time between 2/18 and 3/2 (server time). Join in on the Summon Event",
+     "type": "info",
+     "summary": "Natalia \"Grim Strangler\" will return for a limited time between 2/18 and 3/2 (server time). Join in on the Summon Event and get your first Summon for free!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-2023-guess-coin-removal",
+   "title": "2023 Guess Coin Removal",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-2023-guess-coin-removal-1",
+     "title": "2023 Guess Coins will be removed from your inventory on 02/12/2024 at 00",
+     "type": "removed",
+     "summary": "00 (server time). Please use them to exchange rewards in time.",
+     "body": "00 (server time). Please use them to exchange rewards in time.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mpl-squad-emotes",
+   "title": "MPL Squad Emotes",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mpl-squad-emotes-1",
+     "title": "Permanent MPL Battle Emotes will be sold for a limited time starting 1/31 (server time)!",
+     "type": "info",
+     "summary": "Permanent MPL Battle Emotes will be sold for a limited time starting 1/31 (server time)!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight",
+   "title": "StarLight",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-1",
+     "title": "02/2024 StarLight Member skin",
+     "type": "info",
+     "summary": "Novaria \"Sugar Glaze\" will be available on 02/01/2024 (server Time).",
+     "body": "Novaria \"Sugar Glaze\" will be available on 02/01/2024 (server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-starlight-2",
+     "title": "03/2024 StarLight Member skin",
+     "type": "info",
+     "summary": "Ixia \"Dynamic Streak\" will be available on 03/01/2024 (server Time).",
+     "body": "Ixia \"Dynamic Streak\" will be available on 03/01/2024 (server Time).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-attack-on-titan",
+   "title": "Attack on Titan",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-attack-on-titan-1",
+     "title": "Fanny \"Mikasa\", Martis \"Levi\", and Yin \"Eren\" will be available starting 1/31 (server time) through the MLBB × Attack on",
+     "type": "info",
+     "summary": "Fanny \"Mikasa\", Martis \"Levi\", and Yin \"Eren\" will be available starting 1/31 (server time) through the MLBB × Attack on Titan Draw Event.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-aspirants-unite",
+   "title": "Aspirants Unite",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-aspirants-unite-1",
+     "title": "Lesley \"Deadeye Spectre\" and Chang'e \"Tech Tensai\" will be available from 3/4 (server time) through the Aspirants Unite",
+     "type": "info",
+     "summary": "Lesley \"Deadeye Spectre\" and Chang'e \"Tech Tensai\" will be available from 3/4 (server time) through the Aspirants Unite Draw Event.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zodiac-summon",
+   "title": "Zodiac Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zodiac-summon-1",
+     "title": "Lancelot \"Pisces\" will return for a limited time on 2/19 (server time). It will be available for 30% off for the first w",
+     "type": "info",
+     "summary": "Lancelot \"Pisces\" will return for a limited time on 2/19 (server time). It will be available for 30% off for the first week.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-skin-presale",
+   "title": "Skin Presale",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-skin-presale-1",
+     "title": "Zilong \"Dragon of Prosperity\" will be available for presale from 2/2 to 2/8 (server time). Join the presale, complete pr",
+     "type": "info",
+     "summary": "Zilong \"Dragon of Prosperity\" will be available for presale from 2/2 to 2/8 (server time). Join the presale, complete presale tasks, or complete Help Tasks to have a chance to get the skin for only 499 diamonds in the first week after its release!",
+     "body": "The new skin will be available on 2/9 (server time) for 899 Diamonds. It will be available for 30% off during the first week.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-skins",
+   "title": "Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-skins-1",
+     "title": "The revamped Aurora \"Nature's Throne\" will be available on 1/31 (server time). It will be available for 30% off during t",
+     "type": "info",
+     "summary": "The revamped Aurora \"Nature's Throne\" will be available on 1/31 (server time). It will be available for 30% off during the first week.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-skins-2",
+     "title": "Silvanna \"Alluring Mystique\" will be available on 2/13 (server time). Original price",
+     "type": "info",
+     "summary": "899 Diamonds. It will be available for 30% off during the first week.",
+     "body": "899 Diamonds. It will be available for 30% off during the first week.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-skins-3",
+     "title": "Granger \"Alluring Enigma\" will be available on 2/13 (server time). Original price",
+     "type": "info",
+     "summary": "899 Diamonds. It will be available for 30% off during the first week.",
+     "body": "899 Diamonds. It will be available for 30% off during the first week.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-magic-chess",
+   "title": "Magic Chess",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-magic-chess-1",
+     "title": "Dawn Commander Wanwan will be available for 499 Diamonds or 24000 Battle Points on 2/26 (server time). It will be availa",
+     "type": "info",
+     "summary": "Dawn Commander Wanwan will be available for 499 Diamonds or 24000 Battle Points on 2/26 (server time). It will be available for 30% off during the first week.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-magic-chess-2",
+     "title": "Dawn Commander Skin",
+     "type": "info",
+     "summary": "Wanwan \"Darting Star\" will be available for 269 Diamonds on 2/26 (server time). It will be available for 30% off during the first week.",
+     "body": "Wanwan \"Darting Star\" will be available for 269 Diamonds on 2/26 (server time). It will be available for 30% off during the first week.\nDawn Commander Wanwan and skin \"Darting Star\" will be in a pack and available on 2/26 (server time). It will be available for 30% off during the first week.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-magic-chess-theme-draw",
+   "title": "Magic Chess Theme Draw",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-magic-chess-theme-draw-1",
+     "title": "Magic Chess Serene Abode Theme Draw will end on 2/7 at 23",
+     "type": "info",
+     "summary": "59:59 (server time). Don't miss out on this opportunity!",
+     "body": "59:59 (server time). Don't miss out on this opportunity!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-magic-chess-theme-draw-2",
+     "title": "Dawn Commander Skin",
+     "type": "info",
+     "summary": "Ling \"Serene Plume\" will return during the Magic Chess themed draw event, Dance of Grace, for a limited time on 2/8 (server time).",
+     "body": "Ling \"Serene Plume\" will return during the Magic Chess themed draw event, Dance of Grace, for a limited time on 2/8 (server time).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragments-shop",
+   "title": "Fragments Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragments-shop-1",
+     "title": "Fragment Shop Adjustments on 2/1 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 2/1 (Server Time)",
+     "body": "a. Rare Skins",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Alice \"Steam Glider\", Franco \"Apocalypse\", Clint \"Rock and Roll\", Chou \"Go Ballistic\", and Yi Sun-shin \"Major General\".",
+     "body": "Alice \"Steam Glider\", Franco \"Apocalypse\", Clint \"Rock and Roll\", Chou \"Go Ballistic\", and Yi Sun-shin \"Major General\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-3",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Cyclops \"Deep Sea Rescuer\", Miya \"Captain Thorns\", Moskov \"Snake Eye Commander\", Valir \"Dictator\", and Karrie \"Rising Star\".",
+     "body": "Cyclops \"Deep Sea Rescuer\", Miya \"Captain Thorns\", Moskov \"Snake Eye Commander\", Valir \"Dictator\", and Karrie \"Rising Star\".\nb. Hero Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-4",
+     "title": "Added",
+     "type": "new",
+     "summary": "Novaria, Ixia, Chang’e, Lesley, Silvanna, and Granger.",
+     "body": "Novaria, Ixia, Chang’e, Lesley, Silvanna, and Granger.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-5",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Angela, Yu Zhong, Valentina, Aldous, Ruby, and Roger.",
+     "body": "Angela, Yu Zhong, Valentina, Aldous, Ruby, and Roger.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-sacred-statue",
+   "title": "Sacred Statue",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-sacred-statue-1",
+     "title": "Added",
+     "type": "new",
+     "summary": "Martis \"Raging Ambition\", available for purchase with Twilight Coins.",
+     "body": "Martis \"Raging Ambition\", available for purchase with Twilight Coins.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 01/26/2024 05:00:00 to 02/02/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 01/26/2024 05:00:00 to 02/02/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nEdith, Chou, Pharsa, Granger, Kadita, Bruno, Natan, Vale",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Hilda, Popol and Kupa, Thamuz, Aldous, Harley, Baxia",
+     "body": "Hilda, Popol and Kupa, Thamuz, Aldous, Harley, Baxia",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-3",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/02/2024 05:00:00 to 02/09/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/02/2024 05:00:00 to 02/09/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nKarrie, Dyrroth, Aurora, Martis, Yin, Claude, Fanny, Novaria",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-4",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Barats, Atlas, Ruby, Leomord, Hayabusa, Luo Yi",
+     "body": "Barats, Atlas, Ruby, Leomord, Hayabusa, Luo Yi",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-5",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/09/2024 05:00:00 to 02/16/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/09/2024 05:00:00 to 02/16/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nHanzo, Sun, Diggie, Silvanna, Uranus, Kimmy, Angela, Minotaur",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-6",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Chang'e, Irithel, Yi Sun-shin, Roger, Valir, Selena",
+     "body": "Chang'e, Irithel, Yi Sun-shin, Roger, Valir, Selena",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-7",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/16/2024 05:00:00 to 02/23/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/16/2024 05:00:00 to 02/23/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nBelerick, Natalia, Yu Zhong, Lancelot, Aamon, Bane, Ling, Akai",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-8",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Valentina, Jawhead, X.Borg, Gatotkaca, Mathilda, Kaja",
+     "body": "Valentina, Jawhead, X.Borg, Gatotkaca, Mathilda, Kaja",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-9",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/23/2024 05:00:00 to 03/01/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/23/2024 05:00:00 to 03/01/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nGrock, Hilda, Vale, Novaria, Benedetta, Gloo, Floryn, Joy",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-10",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Argus, Beatrix, Paquito, Johnson, Harith, Thamuz",
+     "body": "Argus, Beatrix, Paquito, Johnson, Harith, Thamuz",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-11",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/01/2024 05:00:00 to 03/08/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 03/01/2024 05:00:00 to 03/08/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-12",
+     "title": "Valir, Ixia, Johnson, Minsitthar, Vexana, Rafaela, Lapu",
+     "type": "info",
+     "summary": "Lapu, Argus",
+     "body": "Lapu, Argus",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-13",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Cyclops, Khufra, Clint, Kadita, Carmilla, Lesley",
+     "body": "Cyclops, Khufra, Clint, Kadita, Carmilla, Lesley",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-14",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/08/2024 05:00:00 to 03/15/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 03/08/2024 05:00:00 to 03/15/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nAlpha, Mathilda, Hayabusa, Phoveus, Chang'e, Yve, Lolita, Ixia",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-15",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Martis, Guinevere, Hylos, Wanwan, Masha, Kimmy",
+     "body": "Martis, Guinevere, Hylos, Wanwan, Masha, Kimmy",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-game-modes",
+   "title": "Game Modes",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-game-modes-1",
+     "title": "[Magic Chess] v426.1",
+     "type": "info",
+     "summary": "[Magic Chess] v426.1",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-season-settlement",
+   "title": "Season Settlement",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-season-settlement-1",
+     "title": "Dear Player, Magic Chess S15 \"Rise of the Aspirants\" will end on 02/02/2024 at 00",
+     "type": "info",
+     "summary": "00:00 server time. You'll receive rewards based on your rank.",
+     "body": "00:00 server time. You'll receive rewards based on your rank.\nThe matching system will be closed for two hours for the reward settlement, and after that, on 02/02/2024 at 02:00:00 (server time), a new season - S16 \"Magic Crystal: Runes\" will officially begin. Starting this season, we will be removing Premium Skin Fragments from Season Rewards in the lower ranks and replacing them with Battle Points.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-season-settlement-2",
+     "title": "Magic Chess Pass will be updated on 2/2 at 00",
+     "type": "new",
+     "summary": "00:00 (server time). You'll obtain the first Dawn Commander skin, Layla \"Twilight Waltz\", and a new Chessboard \"Tiger's Terrace\". Stay tuned! Starting this season, we will be replacing Tickets, Hero Fragments, Rare Sk...",
+     "body": "00:00 (server time). You'll obtain the first Dawn Commander skin, Layla \"Twilight Waltz\", and a new Chessboard \"Tiger's Terrace\". Stay tuned! Starting this season, we will be replacing Tickets, Hero Fragments, Rare Skin Fragments, and the Empire Skin Trial Card (1-Day) with Battle Points in the Pass Rewards. Hero Fragments, Rare Skin Fragments, Double Exp Card: 1-Day, and Double BP Card: 1-Day will be removed from the Pass Shop.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-new-commander",
+   "title": "New Commander",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-new-commander-1",
+     "title": "New Dawn Commander Wanwan will be available on 2/26 (server time).",
+     "type": "new",
+     "summary": "New Dawn Commander Wanwan will be available on 2/26 (server time).",
+     "body": "Choose tactics based on enemy lineups to gain the upper hand!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-commander-2",
+     "title": "Skill 1",
+     "type": "info",
+     "summary": "Reinforcement: Wanwan attacks enemy heroes if more than half of allies are killed.",
+     "body": "Reinforcement: Wanwan attacks enemy heroes if more than half of allies are killed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-commander-3",
+     "title": "Skill 2",
+     "type": "info",
+     "summary": "Tiger's Ambush: Wanwan can predict the next opponent every several rounds. Select a row on the enemy Chessboard. Wanwan will attack each tile in turn, dealing damage and increasing their damage taken.",
+     "body": "Tiger's Ambush: Wanwan can predict the next opponent every several rounds. Select a row on the enemy Chessboard. Wanwan will attack each tile in turn, dealing damage and increasing their damage taken.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-commander-4",
+     "title": "Skill 3",
+     "type": "info",
+     "summary": "Upper Hand: Wanwan can predict the next opponent every several rounds. Select a 3*3 area on the enemy Chessboard. Wanwan will attack all enemies in the area.",
+     "body": "Upper Hand: Wanwan can predict the next opponent every several rounds. Select a 3*3 area on the enemy Chessboard. Wanwan will attack all enemies in the area.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-magic-crystal-system",
+   "title": "Magic Crystal System",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-magic-crystal-system-1",
+     "title": "The new Magic Crystals are here and replace Star",
+     "type": "new",
+     "summary": "Cores. With this new system, you will make a choice on Rounds 4, 7, and 13.",
+     "body": "Cores. With this new system, you will make a choice on Rounds 4, 7, and 13.\nYou'll be asked to select an initial Crystal for your first choice. And that initial Crystal comes with a synergy which equips a hero with Crystal Equipment and makes it part of the synergy.\nFor your second and third choices, you'll be asked to choose between extra abilities for either gold or power increases.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-match-adjustments",
+   "title": "Match Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-match-adjustments-1",
+     "title": "We've adjusted the base attributes of all heroes, and also added a new attribute",
+     "type": "new",
+     "summary": "Magic Defense.",
+     "body": "Magic Defense.\nWe've lowered the chance of dice and crystals dropping during jungling to balance out too many high-cost, high-star heroes and the excessive crystal situation in the late game.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-synergy-adjustments",
+   "title": "Synergy Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-synergy-adjustments-1",
+     "title": "Removed the following Synergies",
+     "type": "removed",
+     "summary": "Ablaze Bounties, Wyrmslayer Warrior, Northern Vale, Shadow Rose, and Gunner.",
+     "body": "Ablaze Bounties, Wyrmslayer Warrior, Northern Vale, Shadow Rose, and Gunner.\nWe've adjusted the values of some of the Synergies for the new season.\nQuartermaster (~) [New] Can choose among a range of bonus Quartermaster Equipment.\nNorthern Adventurer (~) [New] Gains more Gold from Interest; increases the team's Attack Speed based on how much Gold is spent.\nMecha Squad (~) [New] S.A.B.E.R. Synergy adjusted to Mecha Squad Synergy. Mecha suit is generated at the start of battle based on the Mecha Squad heroes' HP and Attack, while mecha suit stuns enemies upon death.\nMarksman (~) [Adjustment] Archer Synergy adjusted to Marksman Synergy.\nNature Spirit (~) Nature Spirit Synergy has been changed to now awarding Physical and Magic Defense instead.\nLancer (~) [New] Lancer's Attack Speed has been increased and Basic Attacks deal Splash Damage.\nWeapon Master (~) Synergy effect now activates when 2/4/6 Synergy heroes are deployed.\nAssassin (~) Swordsman Synergy adjusted to Assassin Synergy. Assassin grants a percentage increase to Physical Attack and Magic Power.\nGuardian (~) Guardians now gain a percentage HP increase based on their Max HP. Synergy effect now activates when 2/4/6 Synergy heroes are deployed.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-commander-adjustments",
+   "title": "Commander Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-commander-adjustments-1",
+     "title": "We've changed fixed Attack bonuses to percentage",
+     "type": "fix",
+     "summary": "based bonuses for certain heroes.",
+     "body": "based bonuses for certain heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-2",
+     "title": "Vale (↓) Shifting Wind",
+     "type": "info",
+     "summary": "7 Rounds Cooldown >> 8 Rounds",
+     "body": "7 Rounds Cooldown >> 8 Rounds",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-3",
+     "title": "Vale (↓) Updraft",
+     "type": "info",
+     "summary": "5 Rounds Cooldown >> 6 Rounds",
+     "body": "5 Rounds Cooldown >> 6 Rounds",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-4",
+     "title": "Asta (↑) Astral Blessing",
+     "type": "info",
+     "summary": "Gold: Inherit 25% >> 30% Gold.",
+     "body": "Gold: Inherit 25% >> 30% Gold.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-5",
+     "title": "Asta (↑) Astral Blessing",
+     "type": "info",
+     "summary": "Hero: Inherit 1 >> 2 heroes.",
+     "body": "Hero: Inherit 1 >> 2 heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-6",
+     "title": "Austus (↑) Power of Shadows",
+     "type": "info",
+     "summary": "Gain 30-35 Gold >> 35-38 Gold.",
+     "body": "Gain 30-35 Gold >> 35-38 Gold.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-7",
+     "title": "Austus (↓) Forest's Blessing",
+     "type": "info",
+     "summary": "Get a random 2-Star 5-Gold hero when collecting 16 >> 20 or more shards.",
+     "body": "Get a random 2-Star 5-Gold hero when collecting 16 >> 20 or more shards.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-8",
+     "title": "Layla (↑) Take a Shot!",
+     "type": "info",
+     "summary": "Deals 550/1100/1700/2000 >> 600/1200/1900/2200 Physical Damage",
+     "body": "Deals 550/1100/1700/2000 >> 600/1200/1900/2200 Physical Damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-9",
+     "title": "Kaboom (↑) Go Kashoom!",
+     "type": "info",
+     "summary": "Deals 500/700/1000 >> 550/800/1200 damage.",
+     "body": "Deals 500/700/1000 >> 550/800/1200 damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-10",
+     "title": "Kaboom (~) Go Katoom!",
+     "type": "info",
+     "summary": "Slightly increases Katoom's HP; Deals 25%/25%/25% >> 10%/10%/30% AOE Damage.",
+     "body": "Slightly increases Katoom's HP; Deals 25%/25%/25% >> 10%/10%/30% AOE Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-11",
+     "title": "Yuki (↑) Absolute Loyalty",
+     "type": "info",
+     "summary": "The chosen hero will self-sacrifice, distributing 35/45/55 >> 45/55/65 Mana equally to up to 8 allied heroes nearby.",
+     "body": "The chosen hero will self-sacrifice, distributing 35/45/55 >> 45/55/65 Mana equally to up to 8 allied heroes nearby.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-12",
+     "title": "Yuki (↑) Deadly Snipe",
+     "type": "info",
+     "summary": "Deals 850 >> 1000 extra damage.",
+     "body": "Deals 850 >> 1000 extra damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-13",
+     "title": "Benny (↑) Freezing Trap",
+     "type": "info",
+     "summary": "During preparation, a Freezing Trap will be set in the center of your side, which will freeze any enemy hero moving on for 15/20/25/30 >> 20/25/25/30s depending on different stages.",
+     "body": "During preparation, a Freezing Trap will be set in the center of your side, which will freeze any enemy hero moving on for 15/20/25/30 >> 20/25/25/30s depending on different stages.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-14",
+     "title": "Mavis (↑) Gathering Strength",
+     "type": "info",
+     "summary": "Since Showdown Stage, each win regenerates 7 >> 8 HP.",
+     "body": "Since Showdown Stage, each win regenerates 7 >> 8 HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-15",
+     "title": "Abe (↑) Anger",
+     "type": "info",
+     "summary": "By winning a match, it will cause 4 additional damage to the enemy little commander and grant 3 >> 4 Shield.",
+     "body": "By winning a match, it will cause 4 additional damage to the enemy little commander and grant 3 >> 4 Shield.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-16",
+     "title": "Ragnar (↑) Heal",
+     "type": "info",
+     "summary": "Restores 6 >> 7 HP immediately. Cooldown: 3 rounds.",
+     "body": "Restores 6 >> 7 HP immediately. Cooldown: 3 rounds.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-17",
+     "title": "Harper (↑) Warrior's Will",
+     "type": "info",
+     "summary": "Harper takes 3 >> 5 less damage from attacks.",
+     "body": "Harper takes 3 >> 5 less damage from attacks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-18",
+     "title": "Harper (↑) Victory Contract",
+     "type": "info",
+     "summary": "Harper is blessed by the Goddess of Victory and can gain 1 Shield on each win (up to 5). Each Shield grants 20% >> 24% Damage Reduction and lasts until Harper is attacked.",
+     "body": "Harper is blessed by the Goddess of Victory and can gain 1 Shield on each win (up to 5). Each Shield grants 20% >> 24% Damage Reduction and lasts until Harper is attacked.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-19",
+     "title": "Harper (↑) Shield of Blessing",
+     "type": "info",
+     "summary": "Harper protects himself with the Shield of Blessing, blocking all damage received in the current round. Cooldown: 15 >> 10 rounds. Each win reduces the cooldown by 1 round.",
+     "body": "Harper protects himself with the Shield of Blessing, blocking all damage received in the current round. Cooldown: 15 >> 10 rounds. Each win reduces the cooldown by 1 round.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-commander-adjustments-20",
+     "title": "Angela (↓) Transfigure",
+     "type": "info",
+     "summary": "1 Round Cooldown >> 2 Rounds",
+     "body": "1 Round Cooldown >> 2 Rounds",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "We've adjusted some equipment stats for the new season, and changed some fixed bonuses for Attack and HP to percentage-b",
+     "type": "new",
+     "summary": "We've adjusted some equipment stats for the new season, and changed some fixed bonuses for Attack and HP to percentage-based bonuses.",
+     "body": "[Hyper Blend] v174.1\nHyper Blend now returns and will be available regularly each week. We hope you enjoy the diverse skill sets and have fun!\n[Mayhem] v356.1",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Mayhem returns and will be available regularly each week. Have fun with fast",
+     "type": "info",
+     "summary": "paced combat!",
+     "body": "paced combat!\n[Mirror] v340.1\nMirror returns and will be available regularly each week from 1/31 to 2/6 (server time). Come check out the Attack on Titan Collab Skins!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "minsitthar": {
+   "passive": "Mark of the King",
+   "skill_1": "Spear of Glory",
+   "skill_2": "Shield Assault",
+   "ultimate": "King's Calling"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  }
+ }
+}

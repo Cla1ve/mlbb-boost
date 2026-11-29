@@ -1,0 +1,201 @@
+{
+ "server": "test",
+ "version": "2.2.32",
+ "slug": "2026-11-12-advanced",
+ "title": "Patch Notes 2.2.32 — Advance Server",
+ "summary": "Ixia gains an Attack Speed conversion during Full Barrage; Natalia, Atlas and Dori receive reversions; Popol and Kupa are nerfed. Gatotkaca camera fix, hero wallpapers, emote favorites and Bang Bang Mode fixes.",
+ "released": "2026-11-12",
+ "sourceUpdated": "2026-11-19T15:08:58.802Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-ixia",
+     "title": "Ixia",
+     "type": "buff",
+     "summary": null,
+     "body": "Ixia cannot move during her Ultimate, which limits the value of Skill 1's Movement Speed boost. This has also made players less inclined to buy Boots for her. We've therefore made Movement Speed more valuable to her.\n[Skill 3] (↑)\nNew Effect: While in the Full Barrage state, Ixia converts every 2 points of extra Movement Speed into 1% Attack Speed. She can gain up to 100% Attack Speed this way.",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-natalia",
+     "title": "Natalia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted last week's changes to Natalia's Passive and adjusted its dash damage. Base damage now scales with level, and only the Physical Attack Bonus portion of the dash damage can crit. Also increased its damage against creeps. Skill 1 now deals extra damage to minions.\n[Passive] (~)\nRemoved Effect: Converts every 1% Crit Chance into 3 Physical Attack.\nRemoved Effect: Converts every 1% Crit Damage into 2 Physical Attack.\nDash Damage: 300 (+110% Total Physical Attack) >> 300 (+ 25* Hero Level) (+ 80% Total Physical Attack)\nOnly the Physical Attack Bonus portion can Crit.\nNew Effect: Deals 125% dash damage to creeps.\n[Skill 1] (↑)\nNew Effect: Deals 150% extra damage to minions.",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced Popol and Kupa's strength as a Jungler.\n[Passive] (↓)\nKupa's Extra Damage to Creeps: 77 + 3*Hero Level >> 70\n[Skill 1] (↓)\nAttack Speed Gained per Mark Stack: 6%-10% >> 6%\n[Skill 2] (↓)\nExtra Movement Speed: 250-400 >> 250-355",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-atlas",
+     "title": "Atlas",
+     "type": "nerf",
+     "summary": null,
+     "body": "Partially reverted the previous increase to Atlas's durability.\n[Passive] (↓)\nPhysical & Magic Defense Gained During Frigid Breath: 25 (+0.8% Extra HP) >> 20 (+0.7% Extra HP)",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-dori",
+     "title": "Dori",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted Skill 2's cooldown and removed its Movement Speed boost.\n[Skill 2] (~)\nCooldown: 4.5s >> 3.5s\nRemoved the Movement Speed boost gained after hitting a target.",
+     "link": {
+      "type": "hero",
+      "slug": "dori",
+      "name": "Dori"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a0dfeda4-8247-477f-99c0-2693c29ee0a4-dori-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-hero-improvements",
+   "title": "Battlefield Hero Improvements",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-hero-improvements-gatotkaca",
+     "title": "Gatotkaca",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Ultimate]\nWe've noticed that keeping the landing area in view is far more important than tracking Gatotkaca's position during his Ultimate. Once he begins casting his Ultimate, the camera now stays on the landing area instead of returning to him. This keeps the entire landing area visible throughout the cast.",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "system-adjustments-featured-hero",
+     "title": "Featured Hero",
+     "type": "info",
+     "summary": null,
+     "body": "Updated the main screen to feature the new hero Dori using the new video display feature.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-main-interface-clarity",
+     "title": "Main Interface Clarity",
+     "type": "info",
+     "summary": null,
+     "body": "To keep the main interface clean and clear, the [Manage Resources] shortcut will be hidden once all additional resources are downloaded. The page will still be accessible via Settings > Manage Resources.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-hero-wallpapers",
+     "title": "Hero Wallpapers",
+     "type": "new",
+     "summary": null,
+     "body": "Go to any hero's display background. Tap [Wallpaper] in the bottom-left corner to browse high-resolution hero and skin artwork. Save it to your device with one tap and set your favorite hero as your phone wallpaper.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-battle-emote-favorites",
+     "title": "Battle Emote Favorites",
+     "type": "new",
+     "summary": null,
+     "body": "Added Battle Emote Favorites. You can now favorite Battle Emotes to pin them to the top of the list in Preparation > Battle Emotes or any Battle Emote picker.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "mode-adjustments-bang-bang-mode",
+     "title": "Bang Bang Mode",
+     "type": "adjust",
+     "summary": null,
+     "body": "1. Removed the restriction on Yu Zhong's Ultimate while Sora's Ultimate is active.\n2. Disabled the Ultimates of Aldous, Classic Zilong, Lylia, and Argus while Zhask or Angela is attached via their Ultimate. This prevents accidental taps from wasting their Ultimates. Moved Hirara's selected skill button so it no longer overlaps with the player's own skill buttons.\n3. Also disabled Layla's and Aurora's Ultimates while Yu Zhong's Ultimate is active.\n4. Also disabled Xavier's Ultimate while Balmond's Skill 2 is active.\n\n1. General Mode Attribute Adjustment: Greatly reduced Regen's cooldown.\n2. General Attributes for Skill Draft Buffs: Greatly increased base Movement Speed.\n\nYou can now complete 5vs5 event tasks in Bang Bang Mode.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "dori": {
+   "passive": "Merry Mark",
+   "skill_1": "Timid Courage",
+   "skill_2": "Banner Twirl",
+   "skill_3": "Starlit Parade"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  }
+ }
+}

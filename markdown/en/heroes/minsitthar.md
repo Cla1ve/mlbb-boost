@@ -27,7 +27,7 @@ Ban rate
 
 2.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -324,6 +324,31 @@ Minsitthar charges forward and calls 4 Royal Guards to form a field around him. 
 
 Enemies in the field are slowed by 30% and cannot use movement skills.
 
+## Minsitthar patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#minsitthar)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/minsitthar-0.webp)Passive_▲_
+
+-   Detonation Damage400 (+ 6% of own Max HP)→300 (+ 20 \* Hero Level) (+ 6% of own Max HP)
+
+#### ![](/images/mlbb/skills/minsitthar-2.webp)Skill 2_▲_
+
+-   Skill and Enhanced Basic Attack Base Damage100/120/140/160/180/200→100/120/145/175/210/250
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#minsitthar)July 2, 2026_▲_Buff
+
+Reduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.
+
+#### ![](/images/mlbb/skills/minsitthar-3.webp)Ultimate_▲_
+
+-   Cooldown55-45s→45s at all levels
+-   Ultimate's Physical Bonus & Attack Effect Ratio40% at all levels→30%-50%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Minsitthar counters
 
 ### Who counters Minsitthar
@@ -375,3 +400,7 @@ Tier B, #69 of 133 heroes and #20 among fighters. The tier counts how often the 
 What is the best build for Minsitthar?
 
 The most popular ranked build: Corrosion Scythe, Demon Hunter Sword and Golden Staff as core items, the Fighter emblem with Swift, Master Assassin and Weakness Finder, and Flicker. It wins 58.92% of matches.
+
+When was Minsitthar last changed?
+
+In patch 2.1.90 (July 2, 2026) Minsitthar was buffed. The test server (2.2.34) already has another buff coming.

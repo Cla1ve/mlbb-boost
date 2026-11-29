@@ -1,0 +1,292 @@
+{
+ "server": "test",
+ "version": "1.8.20",
+ "slug": "1-8-20-advanced",
+ "title": "Patch Notes 1.8.20 — Advance Server",
+ "summary": "",
+ "released": "2023-09-14",
+ "sourceUpdated": "2026-11-02T13:30:31.523Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Wanwan",
+     "type": "adjust",
+     "summary": null,
+     "body": "After receiving feedback from various sources, we have decided to revert all adjustments and bring back Wanwan's control removal ability. The following adjustments are made based on her current stats on the Official Server.\n[Passive] (↑)\nBasic Attack Damage: 100% Total Physical Attack >> 110% Total Physical Attack (inherited Attack Effects % also increased by the same percentage)\nIncreased the interval between Basic Attacks while standing still. The speed of Basic Attacks while dashing with her Passive remains the same.\nSlightly increased how much her dash speed increases with her Attack Speed.\n[Skill 2] (↓)\nCooldown: 18-12s >> 24-20s",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Mathilda",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 350-625 >> 275-500\nFollowing Damage Decays to 20% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Luo Yi",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nMax Speed Up: 30% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "luo-yi",
+      "name": "Luo Yi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c091443-f27b-46bc-8127-90b510b5143c-luo-yi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "As the meta evolves, we decided to revert some of the nerf on Melissa to make her more competitive.\n[Skill 1] (↑)\nAttack Speed Boost: 35%-75% >> 50%-75%",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Lesley",
+     "type": "nerf",
+     "summary": null,
+     "body": "We nerfed Lesley's Passive to make her less powerful in fights.\n[Passive] (↓)\nInitial Critical Damage: 140% >> 135%",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Yu Zhong",
+     "type": "nerf",
+     "summary": null,
+     "body": "The last 2 patches have made Yu Zhong too powerful in game, so we decided to nerf him a bit.\n[Skill 1] (↓)\nSharpened Edge's Damage: 300% >> 275%",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Lylia",
+     "type": "nerf",
+     "summary": null,
+     "body": "After last week's adjustments, Lylia's charges not only don't drop, but they will keep increasing as she keeps hitting the enemy hero. So we've slightly adjusted this effect. (This is still a buff compared to her stats on the Official Server)\n[Skill 2] (↓)\nEffect Adjustment: When at max level, Gloom's explosions that hit an enemy hero immediately grant 1 stack of Shadow Energy to Lylia. >> When at max level, Gloom's explosions that hit an enemy hero immediately grant Lylia 50% Skill Recharge Time.",
+     "link": {
+      "type": "hero",
+      "slug": "lylia",
+      "name": "Lylia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9d1b8919-c5e4-4f8f-a284-3900a94d8802-lylia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Others",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have reverted the adjustments to the following heroes because more testing is needed:\n[Vexana , Nana , Alucard , Masha , Selena .] (~)\nLunox : The adjustments to Lunox will still be available on the Advanced Server for further testing.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Ice Queen Wand",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've found that the full-stack slow effect is too easy to trigger in the hands of certain heroes, and other heroes have a hard time countering it. So we decided to make the slow effect cumulate slower.\nNew Effect: The slow effect now has a 1-second cooldown.",
+     "link": {
+      "type": "item",
+      "slug": "ice-queen-wand",
+      "name": "Ice Queen Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/b0d9629a-f2ea-4d8a-bc51-05866bc7569c-ice-queen-wand-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-others",
+   "title": "Battlefield: Others",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-others-1",
+     "title": "The default display interface and the display interface for heroes of Eruditio have been revamped with a significant imp",
+     "type": "info",
+     "summary": "The default display interface and the display interface for heroes of Eruditio have been revamped with a significant improvement in graphic quality.",
+     "body": "The Sanctum Island map has been optimized (bases), with new attack animation from the Spawn Point.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "Kaja \"Inferno Taskmaster\" will be available in Lucky Flip on 9/19.",
+     "type": "info",
+     "summary": "Kaja \"Inferno Taskmaster\" will be available in Lucky Flip on 9/19.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-2",
+     "title": "October StarLight Skin",
+     "type": "info",
+     "summary": "Layla \"Twilight Waltz\" will be available on 10/1 (Server Time).",
+     "body": "Layla \"Twilight Waltz\" will be available on 10/1 (Server Time).\nTo celebrate MLBB's 7th Anniversary, we would like to introduce the second StarLight Painted Skin: Layla \"Midnight Waltz\". StarLight members can purchase the second Painted Skin with only 100 Diamonds. Don't miss out!\nJohnson \"Starblazer\" will be available in the 2023 7th Anniversary Celebration event on 10/4 (Server Time).\nVexana \"The Sun Empress\" will be available in Grand Collection on 10/5 (Server Time).\nIrithel \"Monster SP Rider\" will be available in the MLBB X Ducati event on 10/7.\nBenedetta \"Panigale V4S Rider\" will be available in the MLBB X Ducati event on 10/7.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-3",
+     "title": "New Epic skin Pharsa \"Neon Shingetsu\" will be available on 10/16. Original Price",
+     "type": "new",
+     "summary": "899 Diamonds, 30% off during launch week.",
+     "body": "899 Diamonds, 30% off during launch week.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-4",
+     "title": "New skin Akai \"Pumpkin Brawler\" will be available on 10/23. Original Price",
+     "type": "new",
+     "summary": "749 Diamonds, 30% off during launch week.",
+     "body": "749 Diamonds, 30% off during launch week.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-5",
+     "title": "November StarLight Skin",
+     "type": "info",
+     "summary": "Melissa \"Cursewalker\" will be available on 11/1.",
+     "body": "Melissa \"Cursewalker\" will be available on 11/1.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 9/15/2023 05:00:00 to 9/22/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 9/15/2023 05:00:00 to 9/22/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)\nNatalia, Ling, Diggie, Hayabusa, Hylos, Baxia, Kaja, and Valentina.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Chang'e, Mathilda, Martis, Carmilla, Atlas, Luo Yi.",
+     "body": "Chang'e, Mathilda, Martis, Carmilla, Atlas, Luo Yi.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-others",
+   "title": "Others",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-others-1",
+     "title": "New Custom Action that can be used while moving! Available for the first time in the MLBB X Ducati event! Don't miss out",
+     "type": "new",
+     "summary": "New Custom Action that can be used while moving! Available for the first time in the MLBB X Ducati event! Don't miss out!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "luo-yi": {
+   "passive": "Duality",
+   "skill_1": "Dispersion",
+   "skill_2": "Rotation",
+   "ultimate": "Diversion"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  },
+  "lylia": {
+   "passive": "Angry Gloom",
+   "skill_1": "Magic Shockwave",
+   "skill_2": "Shadow Energy",
+   "ultimate": "Black Shoes"
+  }
+ }
+}

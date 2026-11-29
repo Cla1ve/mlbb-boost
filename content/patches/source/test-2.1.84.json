@@ -1,0 +1,786 @@
+{
+ "server": "test",
+ "version": "2.1.84",
+ "slug": "2-1-84-advanced",
+ "title": "Patch Notes 2.1.84",
+ "summary": "Advanced server update with matchmaking/localization tests, Balmond and Eudora buffs, Zhuxin nerf, battlefield effect tests, equipment tuning, and Chaos Brawl/Chaos Clash updates.",
+ "released": "2026-05-22",
+ "sourceUpdated": "2026-06-25T03:58:21.595Z",
+ "sections": [
+  {
+   "key": "advanced-server-matchmaking-test",
+   "title": "Advanced Server Matchmaking Test",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "advanced-server-matchmaking-test-overview-0-0",
+     "title": "Advanced Server Matchmaking Test Overview",
+     "type": "info",
+     "summary": "A matchmaking test is currently underway on Advanced Server (Servers 57061-57095). During the test, some social features for all players in the 57 servers may be affected, including but not limited to: 1. Profile access",
+     "body": "A matchmaking test is currently underway on Advanced Server (Servers 57061-57095).\nDuring the test, some social features for all players in the 57 servers may be affected, including but not limited to:\n1. Profile access\n2. Gifting (Skins, Battle Points, Items, and Live gifts)\n3. Social interactions (Super Likes, Pokes, and Team/Squad invitations)\nThis feature test is expected to end on 05/25. Thank you for your support and understanding!",
+     "link": {
+      "type": "other",
+      "slug": "advanced-server-matchmaking-test-overview",
+      "name": "Advanced Server Matchmaking Test Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "localization-adjustments",
+   "title": "Localization Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "thai",
+     "title": "Thai",
+     "type": "info",
+     "summary": "1.Skin Name Optimizations: Optimized the names of select skins for 132 heroes. 2.Skill Names:",
+     "body": "1.Skin Name Optimizations:\nOptimized the names of select skins for 132 heroes.\n2.Skill Names:\nOptimized the names of select skills for 66 heroes.\n3.Skill Descriptions:\nOptimized the descriptions of select skills for 23 heroes.",
+     "link": {
+      "type": "other",
+      "slug": "thai",
+      "name": "Thai"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "argus",
+     "title": "Argus",
+     "type": "adjust",
+     "summary": "We aim to give experienced Argus players advantages in a more practical way. [Ultimate] (~) Removed Effect: Actively casting the Ultimate reduces its cooldown by 30%.",
+     "body": "We aim to give experienced Argus players advantages in a more practical way.\n[Ultimate] (~)\nRemoved Effect: Actively casting the Ultimate reduces its cooldown by 30%.\nCooldown: 60s-50s >> 42s-35s\nEternal Evil Auto-Trigger Duration: 4s >> 3s",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": "[Skill 2] (↑) Total Physical Attack Bonus for Damage: 20% >> 25%",
+     "body": "[Skill 2] (↑)\nTotal Physical Attack Bonus for Damage: 20% >> 25%",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "edith",
+     "title": "Edith",
+     "type": "buff",
+     "summary": "Slightly increased the hero's mid to late game mobility. [Skill 2] (↑) Cooldown: 10s at all levels >> 10-8s",
+     "body": "Slightly increased the hero's mid to late game mobility.\n[Skill 2] (↑)\nCooldown: 10s at all levels >> 10-8s",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "buff",
+     "summary": "We've adjusted Eudora's Skill 1 to make triggering lightning chains easier. [Passive] (↑) Superconductor Duration: 3s >> 5s",
+     "body": "We've adjusted Eudora's Skill 1 to make triggering lightning chains easier.\n[Passive] (↑)\nSuperconductor Duration: 3s >> 5s\n[Skill 1] (↑)\nCooldown Reduction from Delayed Damage: 1.5s >> half of the skill's cooldown",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "buff",
+     "summary": "[Passive] (↑) Damage to Minions: (30 + 3* Hero Level)% >> (30 + 4* Hero Level)% [Skill 1] (↑)",
+     "body": "[Passive] (↑)\nDamage to Minions: (30 + 3* Hero Level)% >> (30 + 4* Hero Level)%\n[Skill 1] (↑)\nCooldown: 8.5s-5s >> 7.8s-5s\n[Skill 2] (↑)\nCrimson Maple Damage: 160-265 (+53%-88% Extra Physical Attack) >> 165-270 (+55%-90% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "buff",
+     "summary": "Experimental Adjustments: We want to make it easier for Masha to enter the Feral state while maintaining the thrill of her gameplay. [Passive] (~) Feral Adjustments: The Wound is now larger. Breaking a Wound triggers the Feral state for 3s and transforms the next 3 Basic Attacks into large-area claw strikes. The number of claw strikes can be stacked up to 6 times.",
+     "body": "Experimental Adjustments: We want to make it easier for Masha to enter the Feral state while maintaining the thrill of her gameplay.\n[Passive] (~)\nFeral Adjustments: The Wound is now larger. Breaking a Wound triggers the Feral state for 3s and transforms the next 3 Basic Attacks into large-area claw strikes. The number of claw strikes can be stacked up to 6 times.\n[Skill 2] (↑)\nNew Effect: Resets Skill 2 each time an HP bar is depleted.\nDamage: 120-240 (+120% Total Physical Attack) >> 240-440 (+60% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "adjust",
+     "summary": "We have adjusted Odette's Ultimate to prevent it from being accidentally \"interrupted\" or disabled when immobilized. [Skill 1] (↑) Movement Speed Reduction: 30% >> 40%",
+     "body": "We have adjusted Odette's Ultimate to prevent it from being accidentally \"interrupted\" or disabled when immobilized.\n[Skill 1] (↑)\nMovement Speed Reduction: 30% >> 40%\n[Ultimate] (~)\nRemoved Effect: Leaps to the target location on cast.\nMovement Slowed: 90% >> 20%",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "adjust",
+     "summary": "Reverted some of her damage back to Spell Vamp. [Passive] (↑) Base Spell Vamp Ratio: 60% >> 75%",
+     "body": "Reverted some of her damage back to Spell Vamp.\n[Passive] (↑)\nBase Spell Vamp Ratio: 60% >> 75%\n[Skill 1] (↓)\nScythe Damage: 280-480 (+120% Total Physical Attack) >> 280-480 (+100% Total Physical Attack)\nShockwave Damage: 140-240 (+60% Total Physical Attack) >> 140-240 (+50% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": "We've noticed that Zhuxin is incredibly powerful in both high-rank Ranked matches and in the professional matches. We're increasing the cost of her Skill 2 to balance her overall performance. [Passive] (↑) Mana Regen from Each Crimson Butterfly: 3% >> 4%",
+     "body": "We've noticed that Zhuxin is incredibly powerful in both high-rank Ranked matches and in the professional matches. We're increasing the cost of her Skill 2 to balance her overall performance.\n[Passive] (↑)\nMana Regen from Each Crimson Butterfly: 3% >> 4%\n[Skill 2] (↓)\nMana Cost: 45 >> 75",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "a-battlefield-effect-test",
+     "title": "A. Battlefield Effect Test",
+     "type": "info",
+     "summary": "[Update Content] New battlefield effects are back! We have made some optimizations and upgraded the visual effects based on feedback from the last test. We will make the relevant effects available shortly after this week's patch update. Due to testing requirements, this gameplay test will only be available to selected players this week.",
+     "body": "[Update Content]\nNew battlefield effects are back! We have made some optimizations and upgraded the visual effects based on feedback from the last test.\nWe will make the relevant effects available shortly after this week's patch update. Due to testing requirements, this gameplay test will only be available to selected players this week.\nThe battlefield effects tested in this patch are as follows:\n1. Nowhere to Hide: Pickable wisps are available across the map. Upon picking one up, the wisp circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the wisp will move to their location and grant vision of the area for several seconds.\nBased on everyone's feedback and to ensure the best experience across all 5 lanes, we have decided to keep 5 spots, but their positions have been slightly adjusted.\n2. Fire Turtle renamed to Healing Turtle: Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's strongest lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly.\n3. Golden Turret: Greatly increased the Gold shared to the entire team when any Turret is destroyed. Inner Turret and Base Turret HP are also increased.",
+     "link": {
+      "type": "system",
+      "slug": "a-battlefield-effect-test",
+      "name": "A. Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "c-other-battlefield-adjustment",
+     "title": "C. Other Battlefield Adjustment",
+     "type": "info",
+     "summary": "[Custom UI Settings Optimization] Custom Ul settings are now supported during matches and take effect immediately after modification. [Mythical Honor Battlefield]",
+     "body": "[Custom UI Settings Optimization]\nCustom Ul settings are now supported during matches and take effect immediately after modification.\n[Mythical Honor Battlefield]\nAs MLBB's player base and hero roster grow, we are testing a new balancing approach: applying hero stat adjustments specifically to the Mythical Honor Battlefield. Our goal is to promote hero diversity in high-rank and tournament matches without affecting the experience in other ranks.\nFor testing purposes on the Advanced Server, we've lowered the trigger condition for the Mythical Honor Battlefield down to Master rank.",
+     "link": {
+      "type": "system",
+      "slug": "c-other-battlefield-adjustment",
+      "name": "C. Other Battlefield Adjustment"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "berserker-s-fury",
+     "title": "Berserker's Fury",
+     "type": "buff",
+     "summary": "Maintained the damage dealt to back-row heroes while increasing the damage dealt to front-row heroes. [Attributes] (↓) Physical Attack: 65 >> 60",
+     "body": "Maintained the damage dealt to back-row heroes while increasing the damage dealt to front-row heroes.\n[Attributes] (↓)\nPhysical Attack: 65 >> 60\nCrit Damage: 40% >> 30%\n[Unique Passive - Doom] (Reworked)\nWhen Basic Attacks Crit, they deal extra True Damage equal to 12% of the damage before reduction.",
+     "link": {
+      "type": "item",
+      "slug": "berserkers-fury",
+      "name": "Berserker's Fury"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4fdd5962-72d3-46fc-83ce-721b0d4ca187-berserkers-fury-icon-1242-1.png"
+    },
+    {
+     "id": "great-dragon-spear",
+     "title": "Great Dragon Spear",
+     "type": "adjust",
+     "summary": "Retained the unique mechanics of Great Dragon Spear while reverting the equipment back to the Official Server version. The new Passive is moved to Berserker's Fury.",
+     "body": "Retained the unique mechanics of Great Dragon Spear while reverting the equipment back to the Official Server version. The new Passive is moved to Berserker's Fury.",
+     "link": {
+      "type": "item",
+      "slug": "great-dragon-spear",
+      "name": "Great Dragon Spear"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bd713dcf-64a6-46aa-9cee-9be085e364d4-great-dragon-spear-icon-1242-1.png"
+    },
+    {
+     "id": "roaming-blessing-conceal",
+     "title": "Roaming Blessing - Conceal",
+     "type": "buff",
+     "summary": "Cooldown: 80s >> 60s",
+     "body": "Cooldown: 80s >> 60s",
+     "link": {
+      "type": "item",
+      "slug": "conceal",
+      "name": "Conceal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ffb6e192-32c2-4bb7-910c-5d4ce4be1b25-conceal-icon-1242-1.png"
+    },
+    {
+     "id": "roaming-blessing-dire-hit",
+     "title": "Roaming Blessing - Dire Hit",
+     "type": "buff",
+     "summary": "Movement Distance for 1 Stack of Force: 2 >> 1",
+     "body": "Movement Distance for 1 Stack of Force: 2 >> 1",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-hero-adjustments",
+   "title": "Battlefield Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "alpha",
+     "title": "Alpha",
+     "type": "buff",
+     "summary": "[Ultimate] (↑) Cooldown: 20-16s >> 16-12s",
+     "body": "[Ultimate] (↑)\nCooldown: 20-16s >> 16-12s",
+     "link": {
+      "type": "hero",
+      "slug": "alpha",
+      "name": "Alpha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16a0a0e4-2626-4961-8c6a-feca8d33f71c-alpha-head-icon-1242-1.png"
+    },
+    {
+     "id": "dyrroth",
+     "title": "Dyrroth",
+     "type": "buff",
+     "summary": "[Skill 2] (↑) Abyss Enhanced reduces the target's Physical Defense by: 60% >> 75%",
+     "body": "[Skill 2] (↑)\nAbyss Enhanced reduces the target's Physical Defense by: 60% >> 75%",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "edith",
+     "title": "Edith",
+     "type": "buff",
+     "summary": "[Skill 2] (↑) Cooldown: 10-8s >> 8.5-6.5s",
+     "body": "[Skill 2] (↑)\nCooldown: 10-8s >> 8.5-6.5s",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "melissa",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": "[Skill 1] (↑) Cooldown: 5-3.5s >> 4.5-3s",
+     "body": "[Skill 1] (↑)\nCooldown: 5-3.5s >> 4.5-3s",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "vale",
+     "title": "Vale",
+     "type": "buff",
+     "summary": "[Ultimate] (↑) Slow Effect: 20% >> 50% [Bush Vision Optimizations]",
+     "body": "[Ultimate] (↑)\nSlow Effect: 20% >> 50%\n[Bush Vision Optimizations]\nWe've optimized the logic for vision loss delay when entering and leaving a bush to ensure a more consistent experience.\n[Entering a Bush]\nSame as the Current: When a hero enters a bush, their location remains visible to nearby enemies for 330ms before disappearing.\nOptimized: When a hero enters a bush with no enemies nearby, they will disappear from enemy vision immediately.\n[Leaving a Bush]\nNew Effect: If two allied heroes are in the same bush and one leaves, the hero remaining inside will remain visible to enemies for an extra 330ms.",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustment",
+   "title": "System Adjustment",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "a-namecard-feature",
+     "title": "A. Namecard Feature",
+     "type": "info",
+     "summary": "[Update Content] Added the Main Hero Namecard. You can now show off stats for your best heroes!",
+     "body": "[Update Content]\nAdded the Main Hero Namecard. You can now show off stats for your best heroes!",
+     "link": {
+      "type": "system",
+      "slug": "a-namecard-feature",
+      "name": "A. Namecard Feature"
+     },
+     "image": null
+    },
+    {
+     "id": "b-chat-channel",
+     "title": "B. Chat Channel",
+     "type": "info",
+     "summary": "[Update Content] We have optimized the Public Chat channel by removing content unrelated to the Advanced Server.",
+     "body": "[Update Content]\nWe have optimized the Public Chat channel by removing content unrelated to the Advanced Server.",
+     "link": {
+      "type": "system",
+      "slug": "b-chat-channel",
+      "name": "B. Chat Channel"
+     },
+     "image": null
+    },
+    {
+     "id": "c-in-match-likes",
+     "title": "C. In-Match Likes",
+     "type": "info",
+     "summary": "[Update Content] We've optimized the transparency of like notifications to reduce visual obstruction during matches. We also improved the feedback for consecutive likes and extended the duration of like notifications. Liking an ally's assist highlights and receiving a like back now triggers a new fist-bump notification.",
+     "body": "[Update Content]\nWe've optimized the transparency of like notifications to reduce visual obstruction during matches. We also improved the feedback for consecutive likes and extended the duration of like notifications. Liking an ally's assist highlights and receiving a like back now triggers a new fist-bump notification.",
+     "link": {
+      "type": "system",
+      "slug": "c-in-match-likes",
+      "name": "C. In-Match Likes"
+     },
+     "image": null
+    },
+    {
+     "id": "d-offline-mode-experience-optimization",
+     "title": "D. Offline Mode Experience Optimization",
+     "type": "info",
+     "summary": "Offline Mode Supports: 1. Owned heroes will gain Hero Mastery and have their Ranked matches unlocked (up to 2 matches). 2. Offline Mode now supports random maps.",
+     "body": "Offline Mode Supports:\n1. Owned heroes will gain Hero Mastery and have their Ranked matches unlocked (up to 2 matches).\n2. Offline Mode now supports random maps.\n3. Offline Mode now supports quick restarts after matches (tap Play Again to enter the hero selection phase directly).",
+     "link": {
+      "type": "system",
+      "slug": "d-offline-mode-experience-optimization",
+      "name": "D. Offline Mode Experience Optimization"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "a-brawl",
+     "title": "A. Brawl",
+     "type": "info",
+     "summary": "[Update Content] [Hero Balance Adjustments] Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "body": "[Update Content]\n[Hero Balance Adjustments]\nBased on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "link": {
+      "type": "other",
+      "slug": "a-brawl",
+      "name": "A. Brawl"
+     },
+     "image": null
+    },
+    {
+     "id": "enhanced-melee-minion",
+     "title": "Enhanced Melee Minion",
+     "type": "buff",
+     "summary": "Base Magic Defense: 30 >> 40",
+     "body": "Base Magic Defense: 30 >> 40",
+     "link": {
+      "type": "other",
+      "slug": "enhanced-melee-minion",
+      "name": "Enhanced Melee Minion"
+     },
+     "image": null
+    },
+    {
+     "id": "enhanced-siege-minion",
+     "title": "Enhanced Siege Minion",
+     "type": "buff",
+     "summary": "Base Magic Defense: 30 >> 50; Magic Defense Growth: 5 >> 6",
+     "body": "Base Magic Defense: 30 >> 50; Magic Defense Growth: 5 >> 6",
+     "link": {
+      "type": "other",
+      "slug": "enhanced-siege-minion",
+      "name": "Enhanced Siege Minion"
+     },
+     "image": null
+    },
+    {
+     "id": "b-chaos-brawl",
+     "title": "B. Chaos Brawl",
+     "type": "info",
+     "summary": "[New Mode Available] To provide a better entertainment experience for you, we plan to launch the new mode [Chaos Brawl] on 05/23. [Chaos Brawl - Mode Introduction]",
+     "body": "[New Mode Available]\nTo provide a better entertainment experience for you, we plan to launch the new mode [Chaos Brawl] on 05/23.\n[Chaos Brawl - Mode Introduction]\nWelcome to Chaos Brawl! This is a fast-paced 5vs5 brawl. Upon reaching Lv. 4, 6, 9, and 12, players can choose a suitable Chaos Fragment (global buffs such as Attack Speed boost, Cooldown Reduction, etc.) to enhance themselves! Join the continuous battles with the help of Chaos Fragments, and secure the winner with the power of chaos!\nFor balance, damage adjustments in Chaos Brawl are only 30% of those in normal Brawl.",
+     "link": {
+      "type": "other",
+      "slug": "b-chaos-brawl",
+      "name": "B. Chaos Brawl"
+     },
+     "image": null
+    },
+    {
+     "id": "c-chaos-clash",
+     "title": "C. Chaos Clash",
+     "type": "info",
+     "summary": "[Update Content] Brand-new gameplay is here! Every round, a random hero is summoned to the battlefield to shake things up. Hero Lineup for the Gameplay:",
+     "body": "[Update Content]\nBrand-new gameplay is here! Every round, a random hero is summoned to the battlefield to shake things up.\nHero Lineup for the Gameplay:",
+     "link": {
+      "type": "other",
+      "slug": "c-chaos-clash",
+      "name": "C. Chaos Clash"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": "New: Damage Dealt -4%, Removed: Damage Taken -8%",
+     "body": "New: Damage Dealt -4%, Removed: Damage Taken -8%",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "alice",
+     "title": "Alice",
+     "type": "nerf",
+     "summary": "New: Damage Dealt -6%",
+     "body": "New: Damage Dealt -6%",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "franco",
+     "title": "Franco",
+     "type": "buff",
+     "summary": "Removed: Damage Dealt +8%. Damage Taken: -24% >> -20%. New: Reduces Skill 1 and Ultimate cooldown in Brawl.",
+     "body": "Removed: Damage Dealt +8%. Damage Taken: -24% >> -20%.\nNew: Reduces Skill 1 and Ultimate cooldown in Brawl.",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": "Damage Taken: -10% >> -2%",
+     "body": "Damage Taken: -10% >> -2%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "granger",
+     "title": "Granger",
+     "type": "buff",
+     "summary": "Damage Taken: -4% >> -8%",
+     "body": "Damage Taken: -4% >> -8%",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "lapu-lapu",
+     "title": "Lapu-Lapu",
+     "type": "nerf",
+     "summary": "New: Damage Dealt -6%",
+     "body": "New: Damage Dealt -6%",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "nerf",
+     "summary": "Damage Taken: -4% >> +2%",
+     "body": "Damage Taken: -4% >> +2%",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "sun",
+     "title": "Sun",
+     "type": "nerf",
+     "summary": "Damage Taken: -6% >> +2%",
+     "body": "Damage Taken: -6% >> +2%",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "x-borg",
+     "title": "X.Borg",
+     "type": "buff",
+     "summary": "New: Damage Dealt +4% [Mechanics Balance Adjustments] To optimize the mid-to-late game pacing in Brawl and improve minions' pushing ability against Magic heroes, we've adjusted the attributes of enhanced minions after 12 minutes.",
+     "body": "New: Damage Dealt +4%\n[Mechanics Balance Adjustments]\nTo optimize the mid-to-late game pacing in Brawl and improve minions' pushing ability against Magic heroes, we've adjusted the attributes of enhanced minions after 12 minutes.",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "estes-moonlight-immersion",
+     "title": "Estes - Moonlight Immersion",
+     "type": "info",
+     "summary": "Estes periodically heals the hero with the lowest HP on the battlefield.",
+     "body": "Estes periodically heals the hero with the lowest HP on the battlefield.",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "helcurt-darkness-falls",
+     "title": "Helcurt - Darkness Falls",
+     "type": "info",
+     "summary": "Helcurt periodically obscures all heroes' vision. Unknown threats lurk in the dark.",
+     "body": "Helcurt periodically obscures all heroes' vision. Unknown threats lurk in the dark.",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "hylos-quadra-pathway",
+     "title": "Hylos - Quadra Pathway",
+     "type": "info",
+     "summary": "Hylos periodically creates a speed pathway in one of the map's four corners to control the pace of the battlefield. [Element Eye Mechanics Adjustment] The delivery method of Element Eye has been fully optimized. It is now delivered in 4 stages during each match round, bringing a better-layered pace and richer strategic space.",
+     "body": "Hylos periodically creates a speed pathway in one of the map's four corners to control the pace of the battlefield.\n[Element Eye Mechanics Adjustment]\nThe delivery method of Element Eye has been fully optimized. It is now delivered in 4 stages during each match round, bringing a better-layered pace and richer strategic space.\n[Revamped Interface]\nThe brand-new interface design is now live. We've optimized numerous interactions and visual effects to provide a smoother experience.",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "alpha": {
+   "passive": "Beta, Advance!",
+   "skill_1": "Rotary Impact",
+   "skill_2": "Force Swing",
+   "ultimate": "Spear of Alpha"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  }
+ }
+}

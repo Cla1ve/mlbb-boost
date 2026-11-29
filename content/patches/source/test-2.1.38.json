@@ -1,0 +1,570 @@
+{
+ "server": "test",
+ "version": "2.1.38",
+ "slug": "2-1-38-advanced",
+ "title": "Patch Notes 2.1.38",
+ "summary": "Advanced Server update restoring the limited hero pool toward Official Server parity while buffing Estes, Freya, Rafaela and Zhuxin, plus battlefield and mode tests.",
+ "released": "2025-11-28",
+ "sourceUpdated": "2026-06-25T03:58:39.675Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "As the testing for certain features has concluded, the number of heroes available for a limited time on the Advanced Server will be restored to match the Official Server this week.",
+     "body": "As the testing for certain features has concluded, the number of heroes available for a limited time on the Advanced Server will be restored to match the Official Server this week.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": "At max Cooldown Reduction, if Fleeting Time was triggered, Angela could use her Ultimate again immediately after the attached state ends. This left little room for counterplay. Therefore, we've increased the Ultimate's cooldown. To balance this change, we've reverted the previous nerfs to Skill 2. [Skill 2] (↑)",
+     "body": "At max Cooldown Reduction, if Fleeting Time was triggered, Angela could use her Ultimate again immediately after the attached state ends. This left little room for counterplay. Therefore, we've increased the Ultimate's cooldown.\nTo balance this change, we've reverted the previous nerfs to Skill 2.\n[Skill 2] (↑)\nReverted previous adjustments.\n[Ultimate] (↓)\nCooldown: 50s >> 60s",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": "Increased the stability of Atlas's Skill 1 damage. [Skill 1] (↑) Damage: 215-390 (+60% Total Magic Power) >> 400-600 (+ 100% Total Magic Power)",
+     "body": "Increased the stability of Atlas's Skill 1 damage.\n[Skill 1] (↑)\nDamage: 215-390 (+60% Total Magic Power) >> 400-600 (+ 100% Total Magic Power)\nNew Effect: Each target can be damaged only once.",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "type": "nerf",
+     "summary": "Reverted some adjustments from last week. [Skill 2] (↓) Additional Freezing Time: Gains 0.1s for every 100 Magic Power >> Gains 0.06s for every 100 Magic Power",
+     "body": "Reverted some adjustments from last week.\n[Skill 2] (↓)\nAdditional Freezing Time: Gains 0.1s for every 100 Magic Power >> Gains 0.06s for every 100 Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "barats",
+     "title": "Barats",
+     "type": "buff",
+     "summary": "Increased Barats' Ultimate explosion damage on collision after spitting out the target. [Ultimate] (↑) HP Bonus of the Additional Damage: 1.8% Total HP >> 5% Total HP",
+     "body": "Increased Barats' Ultimate explosion damage on collision after spitting out the target.\n[Ultimate] (↑)\nHP Bonus of the Additional Damage: 1.8% Total HP >> 5% Total HP",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "buff",
+     "summary": "To improve the fluidity of Benedetta's Swordout Slash combos during skill casts, we have reduced the foreswing of Swordout Slash. [Passive] (↑) Reduced the foreswing of Swordout Slash by 20%.",
+     "body": "To improve the fluidity of Benedetta's Swordout Slash combos during skill casts, we have reduced the foreswing of Swordout Slash.\n[Passive] (↑)\nReduced the foreswing of Swordout Slash by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "estes",
+     "title": "Estes",
+     "type": "buff",
+     "summary": "Some of last week's adjustments have been reverted. The following are the adjustments made based on the Official Server version. Enhanced Estes's sustained healing and ability to protect fragile heroes. [Skill 1] (↑)",
+     "body": "Some of last week's adjustments have been reverted. The following are the adjustments made based on the Official Server version.\nEnhanced Estes's sustained healing and ability to protect fragile heroes.\n[Skill 1] (↑)\nSustained Healing: 250-400 (+ 60% Total Magic Power) >> 360-585 (+90% Total Magic Power)\nDuration of Hybrid Defense Increase: 3s >> 5s\nCooldown: 11-7s >> 11-8.5s\nMana Cost: 110-210 >> 60-120\n[Ultimate] (↑)\nEnhanced Moonlight Immersion doubles the Hybrid Defense increase.\nOptimized the skill description.",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "fredrinn",
+     "title": "Fredrinn",
+     "type": "buff",
+     "summary": "Reverted previous adjustments.",
+     "body": "Reverted previous adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": "Some of last week's adjustments have been reverted. The following are the adjustments made based on the Official Server version. Freya's combat effectiveness was relatively weak without her Ultimate. To improve balance while preserving her highlight performance during Ultimate, we've reduced its cooldown. [Skill 1] (↑)",
+     "body": "Some of last week's adjustments have been reverted. The following are the adjustments made based on the Official Server version.\nFreya's combat effectiveness was relatively weak without her Ultimate. To improve balance while preserving her highlight performance during Ultimate, we've reduced its cooldown.\n[Skill 1] (↑)\nAirborne Duration: 0.4s >> 0.6s\n[Ultimate] (↑)\nCooldown: 54-46s (Starts on cast) >> 30-20s (Starts after cast)\nGain 50% damage reduction while diving down.\nSlightly increased the speed when diving down.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "gatotkaca",
+     "title": "Gatotkaca",
+     "type": "nerf",
+     "summary": "Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was too long and easy to cast. [Skill 2] (↓) Taunt Duration: Fixed 1.5s >> 0.5-1.5s (scales with channel time)",
+     "body": "Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was too long and easy to cast.\n[Skill 2] (↓)\nTaunt Duration: Fixed 1.5s >> 0.5-1.5s (scales with channel time)\nSprint Distance: 3-4.4 >> 2.2-4.4",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "nerf",
+     "summary": "Grock boasts incredible durability and can gain Control Immunity from his Passive. Therefore, we've slightly reduced his ability. Grock can still cast his skills uninterrupted, but he will be affected by control effects. [Passive] (↓) Removed Effect: Gains Control Immunity while casting skills.",
+     "body": "Grock boasts incredible durability and can gain Control Immunity from his Passive. Therefore, we've slightly reduced his ability. Grock can still cast his skills uninterrupted, but he will be affected by control effects.\n[Passive] (↓)\nRemoved Effect: Gains Control Immunity while casting skills.\nNew Effect: The skill cannot be interrupted.\n[Ultimate] (↑)\nNew Effect: Gains Control Immunity while charging.",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": "Further reduced Harith's competitiveness in the Gold Lane. [Skill 2] (↓) Enhanced Basic Attacks deal damage equal to a normal Basic Attack to Turrets.",
+     "body": "Further reduced Harith's competitiveness in the Gold Lane.\n[Skill 2] (↓)\nEnhanced Basic Attacks deal damage equal to a normal Basic Attack to Turrets.",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "harley",
+     "title": "Harley",
+     "type": "nerf",
+     "summary": "Reverted previous adjustments.",
+     "body": "Reverted previous adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "hayabusa",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": "Hayabusa's output stability dropped significantly after the nerf to Skill 2. To compensate, we've increased his skill casting frequency. [Skill 2] (↑) Cooldown: 20-16s >> 16-14s",
+     "body": "Hayabusa's output stability dropped significantly after the nerf to Skill 2. To compensate, we've increased his skill casting frequency.\n[Skill 2] (↑)\nCooldown: 20-16s >> 16-14s\n[Ultimate] (↑)\nCooldown: 50s >> 40s",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "nerf",
+     "summary": "Reverted some buffs to the Enhanced Basic Attack from last week. [Passive] (↓) Enhanced Basic Attack Base Damage: 160 >> 110",
+     "body": "Reverted some buffs to the Enhanced Basic Attack from last week.\n[Passive] (↓)\nEnhanced Basic Attack Base Damage: 160 >> 110\nBase Damage to Enemies Behind the Target: 70 >> 40",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "nerf",
+     "summary": "We are happy to see Leomord riding more actively on the battlefield, but Leomord's passive HP regen with a Tank build is a bit too high. Therefore, we have reduced the Extra HP bonus of his Passive's HP regen. [Passive] (↓) HP Regen on Crit Damage: +20% Extra Max HP >> +10% Extra Max HP",
+     "body": "We are happy to see Leomord riding more actively on the battlefield, but Leomord's passive HP regen with a Tank build is a bit too high. Therefore, we have reduced the Extra HP bonus of his Passive's HP regen.\n[Passive] (↓)\nHP Regen on Crit Damage: +20% Extra Max HP >> +10% Extra Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": "The shield provided by Lolita's Passive is insufficient for protection during fast-paced combats in the mid to late game. Therefore, we have increased the trigger frequency of her Passive's shield in the mid to late game to improve her durability. [Passive] (↑) Shield Frequency: Every 6s >> Every 7-4s (scales with the Noumenon Blast level)",
+     "body": "The shield provided by Lolita's Passive is insufficient for protection during fast-paced combats in the mid to late game. Therefore, we have increased the trigger frequency of her Passive's shield in the mid to late game to improve her durability.\n[Passive] (↑)\nShield Frequency: Every 6s >> Every 7-4s (scales with the Noumenon Blast level)\n[Ultimate] (↑)\nNew Passive: Each level-up reduces the interval of the shield provided by Noumenon Energy Core by 1s.",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": "To improve Sacred Beast's viability in the current meta, we've increased his sustained damage capability. [Skill 2] (↑) Cooldown: 14-8s >> 12-8s",
+     "body": "To improve Sacred Beast's viability in the current meta, we've increased his sustained damage capability.\n[Skill 2] (↑)\nCooldown: 14-8s >> 12-8s\nLightning Storm Base Damage: 40 >> 50-100",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "lylia",
+     "title": "Lylia",
+     "type": "nerf",
+     "summary": "Reverted some buffs from last week. The hero remains stronger than on the Official Server. As this adjustment involves updates to skill effects and skin optimizations, all of Lylia's skins are temporarily unavailable. Please understand. [Skill 1] (↓)",
+     "body": "Reverted some buffs from last week. The hero remains stronger than on the Official Server.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Lylia's skins are temporarily unavailable. Please understand.\n[Skill 1] (↓)\nCast Range: 8 >> 7.5\n[Skill 2] (↓)\nCast Range: 6 >> 5.5\nArea of Effect After Gloom Devours Shadow Energy: 6 >> 5.5",
+     "link": {
+      "type": "hero",
+      "slug": "lylia",
+      "name": "Lylia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9d1b8919-c5e4-4f8f-a284-3900a94d8802-lylia-head-icon-1242-1.png"
+    },
+    {
+     "id": "paquito",
+     "title": "Paquito",
+     "type": "buff",
+     "summary": "To let this skill-based Fighter unleash combos more frequently, we've made adjustments. [Skill 2] (↑) Cooldown: 8-6s >> 7-5.5s",
+     "body": "To let this skill-based Fighter unleash combos more frequently, we've made adjustments.\n[Skill 2] (↑)\nCooldown: 8-6s >> 7-5.5s\n[Ultimate] (↑)\nCooldown: 17-13s >> 15-12s",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": "Some of last week's adjustments have been reverted. The following are the adjustments made based on the Official Server version. Increased Rafaela's healing and speed-up effects as a Support. [Skill 1] (↓)",
+     "body": "Some of last week's adjustments have been reverted. The following are the adjustments made based on the Official Server version.\nIncreased Rafaela's healing and speed-up effects as a Support.\n[Skill 1] (↓)\nRemoved Effect: Each mark no longer increases the damage of the next Skill 1 by 20%.\n[Skill 2] (↑)\nMagic Bonus on the Additional Healing for Self and the Most Injured Allied Hero: 45% >> 65%\nThe Movement Speed bonus increases by 1% for every 20 Magic Power >> The Movement Speed bonus increases by 1% for every 10 Magic Power\n[Ultimate] (↑)\nCooldown: 42-34s >> 38-30s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "buff",
+     "summary": "Fixed an issue with Sora's recommended lanes and removed Sora's Roaming lane. Adjusted Sora's stat structure to make him more suitable for the EXP Lane. [Skill 1] (~) Strike Damage: 150-250 (+40% Total Physical Attack) >> 140-220 (+50% Total Physical Attack)",
+     "body": "Fixed an issue with Sora's recommended lanes and removed Sora's Roaming lane. Adjusted Sora's stat structure to make him more suitable for the EXP Lane.\n[Skill 1] (~)\nStrike Damage: 150-250 (+40% Total Physical Attack) >> 140-220 (+50% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "buff",
+     "summary": "Increased the damage after the control effect ends. [Passive] (~) Base Mana: 1200 >> 800",
+     "body": "Increased the damage after the control effect ends.\n[Passive] (~)\nBase Mana: 1200 >> 800\nMana Regen from Each Crimson Butterfly: 2% >> 5%\n[Skill 2] (↑)\nNew Effect: Skill 2 deals 25%-50% increased damage to targets that cannot be stacked with Soul Snare.",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "zilong",
+     "title": "Zilong",
+     "type": "buff",
+     "summary": "Further reduced Skill 2's cooldown. [Skill 2] (↑) Cooldown: 12-9.5s >> 9.5-7s",
+     "body": "Further reduced Skill 2's cooldown.\n[Skill 2] (↑)\nCooldown: 12-9.5s >> 9.5-7s",
+     "link": {
+      "type": "hero",
+      "slug": "zilong",
+      "name": "Zilong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/56c55d08-ca2c-4cd6-a1c5-b2e7dd8da2eb-zilong-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "mythical-honor-battlefield-adjustments",
+     "title": "Mythical Honor Battlefield Adjustments",
+     "type": "info",
+     "summary": "On the Advanced Server, we are temporarily lowering the entry requirement for Mythical Honor Battlefield to Master rank or above to support system monitoring and optimization. We've noticed that in high-rank matches, more Fighters are taking the Gold Lane, severely limiting the viability of Marksmen. Therefore, we've made Mythic Honor Battlefield adjustments to address this. [Gold Lane Siege Minion]",
+     "body": "On the Advanced Server, we are temporarily lowering the entry requirement for Mythical Honor Battlefield to Master rank or above to support system monitoring and optimization.\nWe've noticed that in high-rank matches, more Fighters are taking the Gold Lane, severely limiting the viability of Marksmen. Therefore, we've made Mythic Honor Battlefield adjustments to address this.\n[Gold Lane Siege Minion]\nExtra Gold: 30% >> 40%\n[Base Turret]\nHP: 7300 >> 8200\n[Base]\nHP: 7900 >> 9000",
+     "link": {
+      "type": "system",
+      "slug": "mythical-honor-battlefield-adjustments",
+      "name": "Mythical Honor Battlefield Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-overview-1-0",
+     "title": "Battlefield Adjustments Overview",
+     "type": "info",
+     "summary": "> Roaming Blessing (~) As match time increases, Gold from minions and creeps rises, while vision reveals and damage opportunities for roamers decrease in the late game. Therefore, we've adjusted the reward values for Roaming heroes' different actions to balance the Gold income of different Roaming styles.",
+     "body": ">\nRoaming Blessing (~)\nAs match time increases, Gold from minions and creeps rises, while vision reveals and damage opportunities for roamers decrease in the late game. Therefore, we've adjusted the reward values for Roaming heroes' different actions to balance the Gold income of different Roaming styles.\n[All Blessings] (↑)\n1- Gold Gained from Vision Reveal: 30 >> 30 (+ 1* Hero Level)\n2- EXP Gained from Vision Reveal: 30 in first 2 min, 60 after 2 min >> 25.5+ (4.5* Hero Level)\n3- Gold Gained Every 5s After 8 Min: 9 >> 10\n4- EXP Gained Every 5s After 8 Min: 18 >> 20\n[Encourage] & [Favor] (↓)\nGains from Minions and Creeps When Allied Heroes Are Nearby: 40% >> 35%",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments-overview",
+      "name": "Battlefield Adjustments Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "hyper-blend-mode",
+     "title": "Hyper Blend Mode",
+     "type": "info",
+     "summary": ">",
+     "body": ">",
+     "link": {
+      "type": "other",
+      "slug": "hyper-blend-mode",
+      "name": "Hyper Blend Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "new-random-heroes-and-skills-added-to-hyper-blend-mode",
+     "title": "New Random Heroes and Skills Added to Hyper Blend Mode",
+     "type": "info",
+     "summary": "New random heroes added to Hyper Blend mode: Franco and Saber. New random skills added to Hyper Blend mode: Bats Feast, Falling Starmoon, I'm Offended!, Feathered Air Strike, and Triple Sweep.",
+     "body": "New random heroes added to Hyper Blend mode: Franco and Saber.\nNew random skills added to Hyper Blend mode: Bats Feast, Falling Starmoon, I'm Offended!, Feathered Air Strike, and Triple Sweep.",
+     "link": {
+      "type": "other",
+      "slug": "new-random-heroes-and-skills-added-to-hyper-blend-mode",
+      "name": "New Random Heroes and Skills Added to Hyper Blend Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "overdrive-mode",
+     "title": "Overdrive Mode",
+     "type": "info",
+     "summary": ">",
+     "body": ">",
+     "link": {
+      "type": "other",
+      "slug": "overdrive-mode",
+      "name": "Overdrive Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "overdrive-mode-optimization",
+     "title": "Overdrive Mode Optimization",
+     "type": "info",
+     "summary": "Since the Attack Speed bonus is ineffective on Clint, any bonus Attack Speed he gains will be converted to Physical Attack.",
+     "body": "Since the Attack Speed bonus is ineffective on Clint, any bonus Attack Speed he gains will be converted to Physical Attack.",
+     "link": {
+      "type": "other",
+      "slug": "overdrive-mode-optimization",
+      "name": "Overdrive Mode Optimization"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "lylia": {
+   "passive": "Angry Gloom",
+   "skill_1": "Magic Shockwave",
+   "skill_2": "Shadow Energy",
+   "ultimate": "Black Shoes"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "zilong": {
+   "passive": "Dragon Flurry",
+   "skill_1": "Spear Flip",
+   "skill_2": "Spear Strike",
+   "ultimate": "Supreme Warrior"
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "server": "test",
+ "version": "2.1.18",
+ "slug": "2-1-18-advanced",
+ "title": "Patch Notes 2.1.18",
+ "summary": "Advanced Server update nerfing Revamped Freya and adjusting Alice, with Roaming Boots economy buffs and bug fixes.",
+ "released": "2025-09-05",
+ "sourceUpdated": "2026-06-25T04:40:13.251Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "balance-adjustments",
+     "title": "Balance Adjustments",
+     "type": "info",
+     "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment. Heroes with major changes in this patch: Revamped Freya (↓). [Revamped Freya] (↓)",
+     "body": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.\nHeroes with major changes in this patch: Revamped Freya (↓).\n[Revamped Freya] (↓)\nReduced her farming efficiency and mid-game combat ability.",
+     "link": {
+      "type": "hero",
+      "slug": "balance-adjustments",
+      "name": "Balance Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "Damage Against Creeps: 70% >> 50%",
+     "body": "Damage Against Creeps: 70% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "Basic Attack Damage Increase: 30-90 >> 30-60 Basic Attack HP Regen: 70-210 >> 70-140 Exp Lane >> Exp Lane / Jungling",
+     "body": "Basic Attack Damage Increase: 30-90 >> 30-60\nBasic Attack HP Regen: 70-210 >> 70-140\nExp Lane >> Exp Lane / Jungling\n[Alice] (~)\nAlice's Passive could be triggered too easily, allowing her to farm the Jungle at a high pace. We've adjusted the Passive mechanics while strengthening her Passive Damage and laning ability.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "adjust",
+     "summary": "Mechanics Adjustment: Damage to creeps no longer refreshes Crimson. Base Damage: 20 >> 25 HP Recovery Reduction from Minions: 50% >> 30%",
+     "body": "Mechanics Adjustment: Damage to creeps no longer refreshes Crimson.\nBase Damage: 20 >> 25\nHP Recovery Reduction from Minions: 50% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "roaming-boots",
+     "title": "Roaming Boots",
+     "type": "buff",
+     "summary": "The following adjustments have been made to ensure roaming heroes can gain more economy through their own in the early and mid game.",
+     "body": "The following adjustments have been made to ensure roaming heroes can gain more economy through their own in the early and mid game.",
+     "link": {
+      "type": "item",
+      "slug": "roaming-boots",
+      "name": "Roaming Boots"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-devotion",
+     "title": "Unique Passive - Devotion",
+     "type": "buff",
+     "summary": "Gold Gained from Single Vision Reveal: 20 > 30 When allied heroes are nearby, independent gains from minions and creeps: 30% >> 40%",
+     "body": "Gold Gained from Single Vision Reveal: 20 > 30\nWhen allied heroes are nearby, independent gains from minions and creeps: 30% >> 40%",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-devotion",
+      "name": "Unique Passive - Devotion"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-thriving",
+     "title": "Unique Passive - Thriving",
+     "type": "buff",
+     "summary": "Additional Gold and EXP gained every 5s after 8 minutes: 33% >> 50%",
+     "body": "Additional Gold and EXP gained every 5s after 8 minutes: 33% >> 50%",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-thriving",
+      "name": "Unique Passive - Thriving"
+     },
+     "image": null
+    },
+    {
+     "id": "blade-armor",
+     "title": "Blade Armor",
+     "type": "adjust",
+     "summary": "The adjustments to Dominance Ice and Antique Cuirass have generated ongoing discussions, so we have decided to temporarily revert these adjustments.",
+     "body": "The adjustments to Dominance Ice and Antique Cuirass have generated ongoing discussions, so we have decided to temporarily revert these adjustments.",
+     "link": {
+      "type": "item",
+      "slug": "blade-armor",
+      "name": "Blade Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4e199f79-9e9a-4389-8afc-8cb2174ee7b4-blade-armor-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "1- Fixed an issue where the Speed Boost for allies and the Slow effect on enemies from Hylos's Ultimate would be removed upon his death. 2- Fixed an issue where Zetian's Skill dealt slightly less damage to minions than described.",
+     "body": "1- Fixed an issue where the Speed Boost for allies and the Slow effect on enemies from Hylos's Ultimate would be removed upon his death.\n2- Fixed an issue where Zetian's Skill dealt slightly less damage to minions than described.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "new-event",
+   "title": "New Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 09/05/2025 05:01:00 to 09/12/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Baxia, Guinevere, Joy, Faramis, Novaria, Brody, Minotaur, and Harith.",
+     "body": "Server Time 09/05/2025 05:01:00 to 09/12/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Baxia, Guinevere, Joy, Faramis, Novaria, Brody, Minotaur, and Harith.",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

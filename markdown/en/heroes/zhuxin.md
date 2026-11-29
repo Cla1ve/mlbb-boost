@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,67 @@ Cooldown **60 Mana Cost: 200 s**
 
 Zhuxin blinks to the target location, gaining a 400 (+100% Total Magic Power) shield and creating a field for 6s. The field deals 30 (+10% Total Magic Power) Magic Damage and applies 1 stack of Soul Snare to nearby enemies every 0.5s.
 
+## Zhuxin patch history
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#zhuxin)July 2, 2026_▼_Nerf
+
+Slightly reduced Skill 2's cast range.
+
+#### ![](/images/mlbb/skills/zhuxin-2.webp)Skill 2_▼_
+
+-   Cast Range4.5→4.2
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#zhuxin)June 17, 2026_▼_Nerf
+
+We've noticed that Zhuxin was incredibly powerful in both high-rank matches and in the professional matches. Therefore, we've increased the cost of her Skill 2 to balance her overall performance.
+
+#### ![](/images/mlbb/skills/zhuxin-0.webp)Passive_▲_
+
+-   Mana Regen from Each Crimson Butterfly3%→5%
+
+#### ![](/images/mlbb/skills/zhuxin-2.webp)Skill 2_▼_
+
+-   Mana Cost45→75
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#zhuxin)March 11, 2026_◆_Adjusted
+
+To align with the adjustments to Mage attributes and Mana Cost, we have reduced early and mid game damage and wave-clearing speed.
+
+#### Attributes_▲_
+
+-   Base HP2480→2440
+-   HP Growth145→165
+-   Base Physical Defense20→18
+-   Physical Defense Growth3.5→4
+
+#### ![](/images/mlbb/skills/zhuxin-2.webp)Skill 2_▼_
+
+-   Base Damage When Hold45-95→35-80
+-   Base Damage When Release200-300→200-400
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#zhuxin)December 25, 2025_◆_Adjusted
+
+Reduced Zhuxin's excessive sustained control capabilities, but increased her damage.
+
+#### ![](/images/mlbb/skills/zhuxin-0.webp)Passive_▼_
+
+-   Mana Regen from Each Crimson Butterfly5%→3%
+-   Mana Regen Interval0.25s→0.33s
+
+#### ![](/images/mlbb/skills/zhuxin-2.webp)Skill 2_◆_
+
+-   Base Damage33-88 (+28% Total Magic Power)→45-95 (+30% Total Magic Power) (Magic Power Bonus increased to 60% against minions)
+-   Base Smash Damage300-800→200-300 (+10%-15% of the captured target's Max HP) (Can now capture Tigreal and throw him onto Layla, dealing damage to Layla based on Tigreal's Max HP)
+-   Soul Snare Stacking Interval0.25s→0.33s
+-   New Effect: After successfully knocking enemy heroes airborne, the target cannot be marked with Soul Snare again for 4s. During this time, this skill deals 15%-25% increased damage to that target.
+-   Mana Cost AdjustmentApplying Soul Snare to enemy heroes costs 120-150 Mana→Activating Skill 2 costs 90 Mana every 0.33s
+
+#### ![](/images/mlbb/skills/zhuxin-3.webp)Ultimate_▲_
+
+-   Soul Snare Stacking Interval1s→0.5s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Zhuxin counters
 
 ### Who counters Zhuxin
@@ -378,3 +439,7 @@ Tier A, #20 of 133 heroes and #6 among mages. The tier counts how often the hero
 What is the best build for Zhuxin?
 
 The most popular ranked build: Clock of Destiny, Glowing Wand and Ice Queen Wand as core items, the Common emblem with Agility, Wilderness Blessing and Brave Smite, and Flicker. It wins 56.46% of matches.
+
+When was Zhuxin last changed?
+
+In patch 2.1.90 (July 2, 2026) Zhuxin was nerfed.

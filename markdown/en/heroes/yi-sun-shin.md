@@ -27,7 +27,7 @@ Ban rate
 
 1.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -339,6 +339,42 @@ Yi Sun-shin summons a turtle ship and reveals the whole map for 2s. The turtle s
 
 Casting this skill immediately triggers Weapon Mastery.
 
+## Yi Sun-shin patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#yi-sun-shin)September 16, 2026_▼_Nerf
+
+Yi Sun-shin's overall mobility was too high, so we've increased Skill 1's cooldown to limit his dash frequency.
+
+#### ![](/images/mlbb/skills/yi-sun-shin-1.webp)Skilll 1_▼_
+
+-   Cooldown12-7s→12-9s
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#yi-sun-shin)March 11, 2026_◆_Adjusted
+
+Slightly reduced the strategic importance of Yi Sun-shin's Ultimate. Yi Sun-shin now needs to cast his Ultimate closer to the target to land hits more easily. Fixed an issue where the number of Enhanced Basic Attacks was abnormal at high Attack Speed. We will continue to monitor the effects of this change and may make balance adjustments in future updates.
+
+#### ![](/images/mlbb/skills/yi-sun-shin-0.webp)Passive_▲_
+
+-   Note: Enhanced Basic Attacks now benefit from Attack Speed.
+
+#### ![](/images/mlbb/skills/yi-sun-shin-3.webp)Ultimate_▼_
+
+-   Turtle Ship Max Duration15s→10s
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#yi-sun-shin)November 4, 2025_▼_Nerf
+
+Yi Sun-shin can trigger his Control Immunity too often and for too long, making him hard to counter. And we aim to reduce its duration while preserving his mobility.
+
+#### ![](/images/mlbb/skills/yi-sun-shin-1.webp)Skill 1_▼_
+
+-   Control Immunity Duration1s→0.4s (matching the dash duration)
+
+#### ![](/images/mlbb/skills/yi-sun-shin-3.webp)Ultimate_▼_
+
+-   Map Vision Duration5s→2s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Yi Sun-shin counters
 
 ### Who counters Yi Sun-shin
@@ -386,3 +422,7 @@ Tier B, #66 of 133 heroes and #15 among assassins. The tier counts how often the
 What is the best build for Yi Sun-shin?
 
 The most popular ranked build: Hunter Strike, War Axe and Endless Battle as core items, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 53.59% of matches.
+
+When was Yi Sun-shin last changed?
+
+In patch 2.2.16 (September 16, 2026) Yi Sun-shin was nerfed.

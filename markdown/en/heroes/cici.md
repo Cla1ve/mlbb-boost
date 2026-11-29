@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,61 @@ Cici throws Yoyo at the target enemy hero and links them with another nearby ene
 
 During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the same time. If only one target is within the range of Yo-Yo Blitz, Cici will attack the target twice, but the damage of the second attack will be reduced to 25%.
 
+## Cici patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#cici)November 19, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/cici-1.webp)Skill 1_◆_
+
+-   Base Damage65/70/75/80/85/90→50/56/64/74/86/100
+-   Damage Based on Target's Max HP3.5%/3.8%/4.1%/4.4%/4.7%/5%→3%/3.3%/3.7%/4.2%/4.8%/5.5%
+
+#### ![](/images/mlbb/skills/cici-3.webp)Ultimate_▼_
+
+-   Second Hit Damage Ratio (Single Target)25%/35%/45%→25%/32.5%/45%
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#cici)September 16, 2026_▲_Buff
+
+Slightly increased the hero's early-to-mid-game damage against high-HP units, the speed of killing the EXP Crab in the early game, and sustainability in team fights.
+
+#### ![](/images/mlbb/skills/cici-1.webp)Skilll 1_▲_
+
+-   Damage Based on Target's HP3%-4.5%→3.5%-5%
+-   Max Damage Against Creeps75-350→100-350
+
+#### ![](/images/mlbb/skills/cici-0.webp)Passive_▲_
+
+-   Spell Vamp Per Stack of Delight0.75%→1.25%
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#cici)June 17, 2026_▲_Buff
+
+Slightly improved the handling of Cici's Passive.
+
+#### ![](/images/mlbb/skills/cici-0.webp)Passive_▲_
+
+-   Stack Removal1 stack reduced every 0.3s→1 stack reduced every 0.5s
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#cici)April 22, 2026_◆_Adjusted
+
+Fixed several issues and made compensatory adjustments to Skill 1's damage.
+
+#### ![](/images/mlbb/skills/cici-1.webp)Skill 1_◆_
+
+-   Base Damage60-85→65-90
+-   Note: Fixed an issue where the damage of Skill 1 during the Ultimate, as well as its damage against minions, was higher than described.
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#cici)November 4, 2025_▼_Nerf
+
+Cici's Delight stacks decay gradually when not dealing damage, granting her Movement Speed and Spell Vamp boost most of the time, making it difficult for enemies to counter. Therefore, we have increased the decay speed.
+
+#### ![](/images/mlbb/skills/cici-0.webp)Passive_▼_
+
+-   Stack Removal1 stack reduced every 1s→1 stack reduced every 0.3s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Cici counters
 
 ### Who counters Cici
@@ -376,3 +431,7 @@ Tier B, #29 of 133 heroes and #10 among fighters. The tier counts how often the 
 What is the best build for Cici?
 
 The most popular ranked build: War Axe, Brute Force Breastplate and Hunter Strike as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Vengeance. It wins 58.31% of matches.
+
+When was Cici last changed?
+
+In patch 2.2.16 (September 16, 2026) Cici was buffed. The test server (2.2.34) already has another nerf coming.

@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -335,6 +335,79 @@ Cooldown **42 Mana Cost: 120 s**
 
 Ixia reassembles her weapon into 6 smaller weapons and enters the Full Barrage state for 4s. In this state, Ixia's Basic Attacks and skills can hit enemies in the large fan-shaped area in front of her, but not outside it. Ixia's Basic Attacks can hit up to 6 enemy units (prioritizes heroes), and Siphon Starlium will fire simultaneously with her normal Basic Attacks.
 
+## Ixia patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#ixia)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/ixia-1.webp)Skill 1_◆_
+
+-   Movement Speed boost35%→15%–40%
+
+#### ![](/images/mlbb/skills/ixia-3.webp)Skill 3_▼_
+
+-   Every 3 points of Movement Speed grants 1% Attack Speed.
+-   Attack Speed cap from conversion50%→40%
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#ixia)November 19, 2026_▼_Nerf
+
+We've reduced some of Ixia's stats to balance last week's adjustments.
+
+#### ![](/images/mlbb/skills/ixia-1.webp)Skill 1_▼_
+
+-   Movement Speed50%→35%
+
+#### ![](/images/mlbb/skills/ixia-3.webp)Skill 3_▼_
+
+-   Extra Movement Speed to Attack Speed ConversionEvery 2 points of extra Movement Speed converts to 1% Attack Speed (up to 100%)→Every 3 points of extra Movement Speed converts to 1% Attack Speed (up to 50%)
+
+#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#ixia)November 12, 2026_▲_Buff
+
+Ixia cannot move during her Ultimate, which limits the value of Skill 1's Movement Speed boost. This has also made players less inclined to buy Boots for her. We've therefore made Movement Speed more valuable to her.
+
+#### ![](/images/mlbb/skills/ixia-3.webp)Skill 3_▲_
+
+-   New Effect: While in the Full Barrage state, Ixia converts every 2 points of extra Movement Speed into 1% Attack Speed. She can gain up to 100% Attack Speed this way.
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)April 22, 2026_◆_Adjusted
+
+To balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her excessively high HP growth while compensating her with improved Mana efficiency and skill base damage.
+
+#### Attributes_▼_
+
+-   Movement Speed240→250
+-   Base HP2320→2260
+-   HP Growth170→155
+-   Base Physical Defense17→16
+
+#### ![](/images/mlbb/skills/ixia-1.webp)Skill 1_▲_
+
+-   Base Damage50-250→100-250
+-   Mana Cost40-65→35-60
+
+#### ![](/images/mlbb/skills/ixia-2.webp)Skill 2_▲_
+
+-   Mana Cost75-100→65-90
+
+#### ![](/images/mlbb/skills/ixia-3.webp)Ultimate_▼_
+
+-   Mana Cost75-105→120 at all levels
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#ixia)March 11, 2026_▼_Nerf
+
+Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 1 and reduced the HP Regen from her Passive when hitting non-hero units. Further reduced the damage of Skill 1.
+
+#### ![](/images/mlbb/skills/ixia-0.webp)Passive_▼_
+
+-   HP Regen Against Non-Hero Units20 (+150\* Lifesteal)%→10 (+150\* Lifesteal)%
+
+#### ![](/images/mlbb/skills/ixia-1.webp)Skill 1_▼_
+
+-   Damage75-300 (+ 80% Total Physical Attack)→50-250 (+70% Total Physical Attack)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Ixia counters
 
 ### Who counters Ixia
@@ -386,3 +459,7 @@ Tier C, #75 of 133 heroes and #14 among marksmen. The tier counts how often the 
 What is the best build for Ixia?
 
 The most popular ranked build: Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun as core items, the Marksman emblem with Thrill, Weapons Master and War Cry, and Flicker. It wins 56.07% of matches.
+
+When was Ixia last changed?
+
+In patch 2.1.67 (April 22, 2026) Ixia was adjusted. The test server (2.2.36) already has another nerf coming.

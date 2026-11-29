@@ -27,7 +27,7 @@ Ban rate
 
 27.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -339,6 +339,74 @@ Ultimate
 
 **All attributes:** , , , , Attack Speed, and Attack Range.
 
+## Lukas patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lukas)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_◆_
+
+-   Pulverize damage400/480/560/640/720/800→400/464/544/640/752/880
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#lukas)November 11, 2026_◆_Adjusted
+
+Despite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin. We've increased his base damage and reduced his Physical Attack scaling to make defensive builds more viable and encourage a fighter playstyle.
+
+#### Attributes_▲_
+
+-   Base HP2550→2620
+-   Base Physical Defense21→23
+
+#### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_◆_
+
+-   Pulverize Damage280-580 (+ 120% Total Physical Attack)→400-800 (+ 60% Total Physical Attack)
+-   Spin Damage80-180 (+45% Total Physical Attack)→95-235 (+25% Total Physical Attack)
+-   HP Regen6% of Max HP→8% of Max HP
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#lukas)September 16, 2026_▲_Buff
+
+Lukas was slightly weak in the Exp Lane but too strong as a jungler. To make him stronger in the Exp Lane while preserving his jungler playstyle, we've made some adjustments to him.
+
+#### ![](/images/mlbb/skills/lukas-0.webp)Passive_▲_
+
+-   Resolve Gained from Attacking Enemies2→3.5
+
+#### ![](/images/mlbb/skills/lukas-1.webp)Skilll 1_◆_
+
+-   Added a fan-shaped hitbox in front of Skill 1 when used in human form with 0 stacks.
+-   Pulverize Base Damage220 - 520→280-580
+-   Spin Damage100 - 200→80-180
+-   HP Regen5% of Max HP→6% of Max HP
+
+#### ![](/images/mlbb/skills/lukas-2.webp)Skilll 2_◆_
+
+-   Lightning damage after Flash Strike now only triggers once.
+-   Sacred Lightning Damage50-100 (+ 25% Physical Attack)→110-310 (+50% Physical Attack)
+
+#### ![](/images/mlbb/skills/lukas-3.webp)Ultimate_▼_
+
+-   Ultimate's Resolve Regen1-2→0.5-2
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#lukas)January 28, 2026_▲_Buff
+
+Lukas's strength has improved significantly since the last buff, but his laning ability is still slightly weak, especially his HP Regen.
+
+#### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_▲_
+
+-   Effect AdjustmentRecover 8% Max HP when hitting a hero→Recover 5% Max HP when hitting a hero or minion
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#lukas)December 25, 2025_▲_Buff
+
+To improve Sacred Beast's viability in the current meta, we've increased his sustained damage capability.
+
+#### ![](/images/mlbb/skills/lukas-2.webp)Skill 2_▲_
+
+-   Cooldown14-8s→12-8s
+-   Lightning Storm's Damage (Extra Damage)40→50-100
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lukas counters
 
 ### Who counters Lukas
@@ -390,3 +458,7 @@ Tier B, #28 of 133 heroes and #9 among fighters. The tier counts how often the h
 What is the best build for Lukas?
 
 The most popular ranked build: Hunter Strike, War Axe and Queen's Wings as core items, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign, and Vengeance. It wins 54.85% of matches.
+
+When was Lukas last changed?
+
+In patch 2.2.23 (November 11, 2026) Lukas was adjusted. The test server (2.2.36) already has another adjusted coming.

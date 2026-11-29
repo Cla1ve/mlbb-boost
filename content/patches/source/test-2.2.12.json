@@ -1,0 +1,635 @@
+{
+ "server": "test",
+ "version": "2.2.12",
+ "slug": "2-2-12-advanced",
+ "title": "Patch Notes 2.2.12 — Advance Server",
+ "summary": "",
+ "released": "2026-08-21",
+ "sourceUpdated": "2026-09-29T04:45:30.208Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on August 21, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: Hayabusa (↑), Kalea (↑), and Sun (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Aldous (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nSoul Steal Stacks Gained on Siege Minion/Other Non-hero Unit Kill: 15/6 >> 12/5\nSoul Steal Stacks Gained on Enemy Hero Hit/Kill: 6/15 >> 5/12\nSoul Steal Stacks Gained on Siege Minion/Other Non-hero Unit Kills by Nearby Allies: 7/3 >> 6/2",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Argus (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Based on your feedback, we've decided to make another round of experimental adjustments to Argus.\n[Passive] (~)\nArgus now gains initial Crit Chance.\nHis crit is changed to an extra Demonic Slash, which ignores a certain amount of Physical Defense to deal damage and recover HP.\n[Skill 1] (~)\nStretches out a demonic hand forward, dealing damage and slowing enemies, while pulling himself to the destination.\nUse the skill again to dash and perform a wide slash.\n[Skill 2] (~)\nAfter a charge, he thrusts his Meteoric Sword, dealing damage and stunning targets hit. Hitting an enemy hero grants an extra Attack Speed bonus.\n[Ultimate] (~)\nRemoves all debuffs, deals massive AOE damage to nearby enemies (deals extra damage based on Argus's lost HP), and becomes immune to death for 4s. During this time, damage dealt to heroes is converted to HP after the effect ends.\nIf the Ultimate is not on cooldown and Argus takes fatal damage, the Ultimate automatically triggers death immunity for 4s, but does not deal damage.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Atlas (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Last week's adjustment failed to effectively limit Atlas's ganking capabilities. We've further increased Skill 2's cooldown to reduce his pursuit and engage frequency.\n[Skill 2] (↓)\nCooldown: 12-10s >> 13-11s",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Aulus (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Experimental Adjustments: We've identified some issues with Aulus, including slow ramp-up, difficulty securing kills while chasing enemies, and poor sustain.\nTo address this, we're planning to shorten Aulus's ramp-up time and sustained damage duration, while increasing his per-hit damage and adding some crowd control effects.\n[Passive] (Revamped)\nAfter dealing skill damage to a unit, Aulus gains 2s of Enhanced Basic Attacks (up to 4s).\nEnhanced Basic Attack: Aulus slams his axe into the ground, dealing damage to targets in a line and recovering his own HP, while applying a slow effect to them. During this state, his Attack Range and Attack Speed are increased.\nBase Damage per Enhanced Basic Attack: 135 (+ 15* Hero Level) >> 200 (+ 20* Hero Level)\n[Skill 2] (↑)\nRemoved Effect: Hitting with phase 1 grants Hybrid Lifesteal.\nNew Effect: Phase 1 stuns targets it hits.\nPhase 2 no longer requires a phase 1 hit to use again.\n[Ultimate] (↑)\nEach phase now applies a slow effect on hit.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-6",
+     "title": "Bruno (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nNew Effect: Briefly stuns targets during the dash.",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-7",
+     "title": "Edith (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Edith's initiative and flexibility.\n[Ultimate] (↑)\nNew Effect: While inside Phylax, Edith can gain Wrath by dealing skill damage to targets.\nNew Effect: Gain extra Movement Speed while flying.\nNew Effect: Edith can now pass through walls when ejecting herself from Phylax.\nRemoved Effect: Knockback no longer deals damage to nearby enemies.",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-8",
+     "title": "Hanabi (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Hanabi dealt excessive damage to a single target through consecutive Petal Blade bounces in small-scale team fights. To preserve her single-target poke during the laning phase, we haven't changed her base bounce damage. Instead, we've added a bounce damage falloff: when a Basic Attack or skill bounces repeatedly hits the same target, subsequent bounces deal less damage, limiting her sustained output against a single target within a short time.\n[Passive] (↓)\nNew Effect: When Hanabi's Basic Attack or skill bounces hit the same target repeatedly, subsequent bounces deal 40% less damage.",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-9",
+     "title": "Hanzo (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Tanky Hanzo builds had excessive durability and HP Regen, deviating from our intended design. As a result, this adjustment makes his skill's HP Regen scale with Physical Attack, reducing the benefits of half-tank builds and encouraging players to build attack-focused equipment for stronger sustain.\n[Skill 1] (~)\nHP Regen When Targeting the Turtle, Lord, or Enemy Heroes: 10% - 20% HP >> 200-500 (+80% Total Physical Attack)\nHanekage's Extra Damage at Max Passive Stacks: 15 (+2% Extra Physical Attack) >> 12 (+3% Extra Physical Attack)\n[Ultimate] (~)\nHP Regen Upon Returning to Hanzo's Body: 16% HP at all levels >> 400-600 (+100% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-10",
+     "title": "Hayabusa (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "We've noticed that Hayabusa's Skill 2 was too difficult to land, so we've increased the hit width of his Skill 2's phantoms against enemy heroes and improved aim panning for Skill 2. This lets players get a clearer view of distant battlefield areas when casting Skill 2 downward.\n[Skill 2] (↑)\nHit Width: 0.8 >> 1.0\nExperience Optimization: Increased the aim panning.",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-11",
+     "title": "Hirara (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increased the skill's cooldown while boosting single-cast burst damage. Also raised the skill's max level, allowing players to choose between a shorter cooldown or higher damage.\n[Skill 1] (~)\nSkill Max Level: 8 >> 9\nCooldown: 9-5.5s >> 10-6s\n[Skill 2] (~)\nSkill Max Level: 8 >> 9\nDamage: 150-255 (+ 65% Extra Physical Attack) >> 165-285 (+75% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-12",
+     "title": "Kagura (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved the feel of controlling the Seimei Umbrella when Kagura repositions in battle.\n[Skill 1] (↑)\nNew Effect: The Seimei Umbrella's Movement Speed now increases based on the distance traveled per movement.",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-13",
+     "title": "Kalea (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "As a Fighter-Support, Kalea's survivability was somewhat weak, so we've decided to boost her HP Regen.\n[Passive] (↑)\nHP Regen: 40 (+10% Max HP) (+ 60% Total Magic Power) >> 60 (+12% Max HP) (+ 80% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-14",
+     "title": "Karina (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "We aim to increase Karina's Skill 1 usage frequency and improve the effectiveness of her Enhanced Basic Attack.\n[Skill 1] (↑)\nCooldown: 7s at all levels >> 6s at all levels\nEnhanced Basic Attack Damage: 150-225 (+55% Total Magic Power) >> 180-330 (+65% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "karina",
+      "name": "Karina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/af790cc8-e7bc-4056-9869-df7edd17dc9f-karina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-15",
+     "title": "Lukas (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "After streamlining some of Lukas's adjustments, he became somewhat too strong, so we've slightly reduced his damage.\n[Skill 1] (↓)\nPulverize Damage: 280-580 >> 280-550",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-16",
+     "title": "Miya (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Last week's adjustment to Miya's Split Arrow (Moonlight Shadow) sparked considerable discussion. To clarify, that adjustment only affected the Split Arrow damage dealt by the Passive's Moonlight Shadow after Skill 1 is activated. This portion of damage made up a relatively small share of Miya's overall output. The adjustment was mainly intended to fix an anomaly in its performance and did not significantly affect Miya's single-target damage. We hope this helps clarify the impact of last week's change.\nThis time, we've made a further slight reduction to Miya's damage against a single target.\n[Passive] (↓)\nMoonlight Shadow Damage: 30 (+25% Total Physical Attack) >> 25 (+20% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-17",
+     "title": "Sun (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Sun's performance was still somewhat weak, so we've given him a boost. Some of last week's changes also led to unintended results, and we've reverted a few of those adjustments.\n[Passive] (↑)\nHP Regen: 12% of Doppelganger's Attack >> 15% of Doppelganger's Attack\n[Skill 1 & 2] (↑)\nBase Damage: 200-400 >> 280-480\nDamage Dealt by Doppelganger: 55% >> 60%\n[Ultimate] (~)\nBase Damage: 355-430 >> 270-320\nCooldown: 6s >> 5s\n[Skill 4] (↑)\nDamage Dealt by Doppelganger: 70%-90% >> 80%-100%",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-18",
+     "title": "Yi Sun-shin (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "After last week's adjustment, Yi Sun-shin's Skill 1 cast frequency remained too high. We've further increased its cooldown.\n[Skill 1] (↓)\nCooldown: 12-9s >> 13-10s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "A. Turret Adjustments for Enhanced Basic Attacks",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Hero Enhanced Basic Attacks",
+     "type": "info",
+     "summary": null,
+     "body": "All heroes' Enhanced Basic Attacks triggered by their own skills can now hit Turrets and apply their HP Regen effects.\nAny exceptions will be clearly noted in the corresponding skill description.\nEnhanced Basic Attacks from Sun, Gusion, Thamuz, Dyrroth, and Masha can now trigger HP Regen effects when attacking Turrets.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-2",
+     "title": "Other Enhanced Basic Attacks",
+     "type": "info",
+     "summary": null,
+     "body": "Enhanced Basic Attack effects from Emblems, Battle Spells, and Equipment cannot trigger when attacking Turrets.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-3",
+     "title": "Quantum Charge",
+     "type": "info",
+     "summary": null,
+     "body": "Cannot trigger when attacking Turrets.\nWhen using Inspire to attack Turrets, the Attack Speed boost and defense-ignoring effect still apply, but the HP Regen effect will not trigger.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "quantum-charge",
+      "name": "Quantum Charge"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/a89f8e45-0a67-442b-9d03-6427cad39285-quantum-charge-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "B. Control Optimizations",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Controls Optimization",
+     "type": "info",
+     "summary": null,
+     "body": "We've optimized the targeting mechanics for Basic Attack pursuit, reducing cases where ranged heroes repeatedly switch targets between minions and enemy heroes when pursuing enemies outside their Basic Attack range.\nAfter a Basic Attack hits a hero, tapping the Basic Attack button repeatedly within a short time will now prioritize pursuing and re-attacking that same target, unless a higher-priority enemy hero is within Basic Attack range.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "C. Battlefield Effect Test",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "We have made some optimizations to several new modes based on your feedback.\nWe will make the relevant gameplay available at a later time after this week's patch update.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-2",
+     "title": "Revealing Wisps",
+     "type": "info",
+     "summary": null,
+     "body": "(was [Nowhere to Hide]): Improved its usability and slightly reduced the frequency of location reveals.\na. Picking up multiple Vision Wisps now stacks their effects. Each Wisp has its own duration instead of refreshing the existing effect.\nb. Increased Vision Wisp's duration to 30s and cooldown to 120s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-3",
+     "title": "Healing Turtle",
+     "type": "info",
+     "summary": null,
+     "body": "Added an effect that increases push potential for heroes near the Turtle. (Visuals shown are temporary placeholders and are still being finalized for the official release.)\na. New Effect: When an allied hero enters the Turtle's healing range, the Turtle grants them a Turtle companion. If an enemy Turret is within range, the Turtle companion detaches and charges into the Turret, dealing a large burst of damage.\nThe Allied Turtle can grant up to 3 Turtle companions. Each hero can receive only 1.\nb. To complement the new mechanic, the Allied Turtle now takes slightly more damage from Turrets, balancing its strength.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-4",
+     "title": "Golden Turret",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted values to slightly slow scaling growth for the leading side in this mode.\na. Extra team Gold provided by the Inner Turret: 80 >> 60\nb. Extra HP provided by the Inner Turret: 1000 >> 1500",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "A. Mode Selection Screen",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "New Mode Selection Screen",
+     "type": "new",
+     "summary": null,
+     "body": "To make it easier to enjoy Arcade mode, we've optimized the mode selection screen.\nPlayers Lv.9 or above can experience the new mode selection screen after completing the pack download and logging back into the game.\nThe new interface still lets you quickly access standard modes, as well as easily find the Arcade mode you want to play.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-009",
+   "title": "B. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-009-1",
+     "title": "Team-Up Recommendation Optimizations",
+     "type": "info",
+     "summary": null,
+     "body": "Team-Up Recommendation Optimizations",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-2",
+     "title": "Team-Up Recommendations at Match Results: For solo queue players, the 10-player match results screen recommends teammates who performed well in the match, with",
+     "type": "info",
+     "summary": null,
+     "body": "Team-Up Recommendations at Match Results: For solo queue players, the 10-player match results screen recommends teammates who performed well in the match, with a quick [Team Up] button to join their lobby.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-3",
+     "title": "Enhanced Team-Up Recommendations in the Friends List: The Team-Up Recommendations now display tags for recent matches played together and players' recent perfor",
+     "type": "info",
+     "summary": null,
+     "body": "Enhanced Team-Up Recommendations in the Friends List: The Team-Up Recommendations now display tags for recent matches played together and players' recent performance, helping you quickly assess potential teammates.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-4",
+     "title": "Follow Recommendation Notifications: If players team up via Team-Up Recommendations, have a great match together, and do not follow each other, they will receiv",
+     "type": "info",
+     "summary": null,
+     "body": "Follow Recommendation Notifications: If players team up via Team-Up Recommendations, have a great match together, and do not follow each other, they will receive a follow recommendation notification when they return to the channel.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-5",
+     "title": "Season Achievements",
+     "type": "info",
+     "summary": null,
+     "body": "This week, we optimized the trigger conditions for some Highlights Notifications and adjusted the corresponding completion thresholds for Season Achievement tasks. These changes will not affect any achievements or rewards you have already earned.\nWe apologize for any inconvenience this may have caused.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-011",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-011-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test, we've adjusted the hero combat experience in Card Brawl. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-2",
+     "title": "Hero Attributes Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "We've increased Max Mana and Mana Regen for all heroes across the board. Most heroes no longer need to worry about running out of Mana to use their skills in battle.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-3",
+     "title": "Match Pace Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Card selection levels have been moved up to Lv. 3, 5, 8, 10, and 13.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-012",
+   "title": "B. Revamped Survival Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-012-1",
+     "title": "We've replaced the in-match Exploration Coin with Battle Points. Killing monsters and looting opponents in battle now grant Battle Points, which can be used aft",
+     "type": "info",
+     "summary": null,
+     "body": "We've replaced the in-match Exploration Coin with Battle Points. Killing monsters and looting opponents in battle now grant Battle Points, which can be used after a successful evacuation.\na. Adjusted the Battle Point drop range for different monsters. Elite monsters and bosses now consistently drop large amounts of Battle Points, while Crabs have a small chance to drop 1,000 Battle Points.\nb. Before a match begins, players can choose to spend a set amount of Battle Points for a combat power boost.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-012-2",
+     "title": "Adjusted monster distribution.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted monster distribution.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-012-3",
+     "title": "Adjusted the timing of Annihilation Tide's shrinking, along with the activation location and timing of the Evacuation Points.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the timing of Annihilation Tide's shrinking, along with the activation location and timing of the Evacuation Points.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-012-4",
+     "title": "Added tutorial guidance covering some key information.",
+     "type": "info",
+     "summary": null,
+     "body": "Added tutorial guidance covering some key information.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-012-5",
+     "title": "Improved lighting in some overly dark scenes.",
+     "type": "info",
+     "summary": null,
+     "body": "Improved lighting in some overly dark scenes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-012-6",
+     "title": "Reduced the damage and HP of Elite monsters.",
+     "type": "info",
+     "summary": null,
+     "body": "Reduced the damage and HP of Elite monsters.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "karina": {
+   "passive": "Shadow Combo",
+   "skill_1": "Dance of Blades",
+   "skill_2": "Dance of Death",
+   "ultimate": "Shadow Assault"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  }
+ }
+}

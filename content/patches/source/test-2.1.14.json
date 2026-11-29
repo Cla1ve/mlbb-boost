@@ -1,0 +1,389 @@
+{
+ "server": "test",
+ "version": "2.1.14",
+ "slug": "2-1-14-advanced",
+ "title": "Patch Notes 2.1.14",
+ "summary": "Advanced Server update simplifying Revamped Freya, improving Angela targeting, tuning Hilda, Bane, Xavier, Aldous, Silvanna and Grock, and adjusting Roaming Boots and tank equipment.",
+ "released": "2025-08-21",
+ "sourceUpdated": "2026-06-25T04:40:14.611Z",
+ "sections": [
+  {
+   "key": "overview",
+   "title": "Overview",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "overview-overview-0-0",
+     "title": "Overview Overview",
+     "type": "info",
+     "summary": "Advanved server update released on August 21, 2025 (Server Time)",
+     "body": "Advanved server update released on August 21, 2025 (Server Time)",
+     "link": {
+      "type": "other",
+      "slug": "overview-overview",
+      "name": "Overview Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": "Experimental Adjustment: The interaction between Skill 1 and Skill 2 for greater mobility proved less efficient. So we simplified the skill set by retaining the original flexible Skill 1. [Skill 1] (Revamped) Freya leaps to the target area, dealing Physical Damage and knocking enemies Airborne while gaining shield (no longer need to cast skill 1 to enhance Skill 2).",
+     "body": "Experimental Adjustment: The interaction between Skill 1 and Skill 2 for greater mobility proved less efficient. So we simplified the skill set by retaining the original flexible Skill 1.\n[Skill 1] (Revamped)\nFreya leaps to the target area, dealing Physical Damage and knocking enemies Airborne while gaining shield (no longer need to cast skill 1 to enhance Skill 2).\n[Skill 2] (↑)\nIncreased damage range.\n[Ultimate] (↑)\nBasic Damage Increase: 30-60 >> 30-90",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": "Based on ongoing evaluations, some of last week's adjustments have been reverted. Added effective range indicators for Skill 2 after connecting with enemies. Optimized the Ultimate auto-targeting logic.",
+     "body": "Based on ongoing evaluations, some of last week's adjustments have been reverted.\nAdded effective range indicators for Skill 2 after connecting with enemies.\nOptimized the Ultimate auto-targeting logic.\n[Skill 2] (↑)\nWe've added an effective range indicator circle after Skill 2 hits enemies to help players make\njudgments and ensure the connection won't accidentally disconnect.\n[Ultimate] (↑)\nThe reduction to the Ultimate's shield bonus from Total Magic Power has been reverted.\nOptimized the auto-targeting logic for direct Ultimate casts. The Ultimate will now auto-target the allied hero with the lowest HP percentage if that allied hero has taken or dealt damage within the last 3 seconds. This avoids the skill from attaching to allies who are out of combat or recalling.\nManual targeting is not affected by this change.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "nerf",
+     "summary": "We're happy to see Hilda back on the battlefield, but her enhanced Basic Attack strength is a bit too high, so we've made necessary adjustments. At the same time, we've adjusted the Shield gained from Skill 1 to scale with level to balance early and late game strength. To balance this change, we've increased the pursuit speed of enhanced Basic Attack to improve laning suppression and minion clearing efficiency.",
+     "body": "We're happy to see Hilda back on the battlefield, but her enhanced Basic Attack strength is a bit too high, so we've made necessary adjustments.\nAt the same time, we've adjusted the Shield gained from Skill 1 to scale with level to balance early and late game strength.\nTo balance this change, we've increased the pursuit speed of enhanced Basic Attack to improve laning suppression and minion clearing efficiency.\n[Passive] (↓)\nPursuit Speed of Enhanced Basic Attack: 10 >> 13\nEnhanced Basic Attack Base Damage: 200 (+ 100% Total Physical Attack) (+ 7 Hero Level) >> 160 + (100% Total Physical Attack) + (8 * Hero Level)\nPiercing Base Damage: 120 (+ 60% Total Physical Attack) (+ 5 Hero Level) >> 90 (+ 60% Total Physical Attack) (+ 6 * Hero Level)\n[Skill 1] (↑)\nShield: Fixed 15% >> 10-20%",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "adjust",
+     "summary": "Based on ongoing evaluations, some of last week's adjustments have been reverted. [Skill 2] (~) Venom Base Damage: 150-350 (+ 130% Total Magic Power) >> 130-330 (+ 130% Total Magic Power)",
+     "body": "Based on ongoing evaluations, some of last week's adjustments have been reverted.\n[Skill 2] (~)\nVenom Base Damage: 150-350 (+ 130% Total Magic Power) >> 130-330 (+ 130% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "nerf",
+     "summary": "Due to Xavier's Skills 1 and 2 increased width, making the Mystic Field easier to trigger, his performance slightly exceeded our expectations, so we've slightly reduced the immobilize time. [Skill 2] (↓)",
+     "body": "Due to Xavier's Skills 1 and 2 increased width, making the Mystic Field easier to trigger, his\nperformance slightly exceeded our expectations, so we've slightly reduced the immobilize time.\n[Skill 2] (↓)\nImmobilizing Time: 1.2s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "aldous",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": "We want to reduce Aldous's scaling time and encourage greater participation in mid-game teamfights. [Skill 1] (↑)",
+     "body": "We want to reduce Aldous's scaling time and encourage greater participation in mid-game\nteamfights.\n[Skill 1] (↑)\nBase Damage: 200-450 >> 200-700\nSoul Steal Cap: 650 >> 600\nNew Effect: Gain 5 stacks of Soul Steal when nearby enemy heroes die.",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "silvanna",
+     "title": "Silvanna",
+     "type": "buff",
+     "summary": "Reverted the damage nerf while preserving the effect where Skill 2 can only be interrupted by high-level CC. [Skill 2] (↑)",
+     "body": "Reverted the damage nerf while preserving the effect where Skill 2 can only be interrupted by\nhigh-level CC.\n[Skill 2] (↑)\nDamage: 150-225 + 40% Total Magic Power >> 165-255 + 45% Total Magic Power\nPortion of Attack Effect inherited: 40% >> 45%\nDamage to Minions: 55% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "buff",
+     "summary": "Fixed a bug where Grock's Skill 1 occasionally dealt more damage than expected. Slightly enhanced Grock's durability and Physical Defense scaling. [Passive] (↑) Shield: 10% of Max HP >> 14% of Max HP",
+     "body": "Fixed a bug where Grock's Skill 1 occasionally dealt more damage than expected. Slightly enhanced Grock's durability and Physical Defense scaling.\n[Passive] (↑)\nShield: 10% of Max HP >> 14% of Max HP\nExtra Physical Defense: (30+4* Hero Level)% >> (30+6* Hero Level)%",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-system-adjustments-overview-0-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "Battlefield Adjustments > We've noticed that allied heroes sometimes accidentally kill creeps and steal buffs when helping Junglers. And we aim to reduce the likelihood of such occurrences.",
+     "body": "#Battlefield Adjustments\n>\nWe've noticed that allied heroes sometimes accidentally kill creeps and steal buffs when helping Junglers. And we aim to reduce the likelihood of such occurrences.\nNew Mechanism: In the early game, when buff creeps in the allied Jungle Area die, as long as there's a nearby allied hero with Retribution who has dealt damage to the creep recently, the buff will be given to the nearest allied hero with Retribution, even if the creep was killed by a non-Jungler hero.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "roaming-boots",
+     "title": "Roaming Boots",
+     "type": "nerf",
+     "summary": "After several patches of Gold adjustments, the average economy of the roaming position now significantly exceeds other lanes. We will make a small adjustment to bring it back down, and it will still be higher than before. To ensure Roaming Boots are used as intended, we've added some restrictions that prevent non-roaming heroes from purchasing them.",
+     "body": "After several patches of Gold adjustments, the average economy of the roaming position now\nsignificantly exceeds other lanes. We will make a small adjustment to bring it back down, and it will still be higher than before.\nTo ensure Roaming Boots are used as intended, we've added some restrictions that prevent non-roaming heroes from purchasing them.",
+     "link": {
+      "type": "item",
+      "slug": "roaming-boots",
+      "name": "Roaming Boots"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-thriving",
+     "title": "Unique Passive - Thriving",
+     "type": "nerf",
+     "summary": "Gold and EXP gained every 5s: reduced by 25% in the first & minutes of the match, reduced by 33% after 8 minutes.",
+     "body": "Gold and EXP gained every 5s: reduced by 25% in the first & minutes of the match, reduced by 33% after 8 minutes.",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-thriving",
+      "name": "Unique Passive - Thriving"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-devotion",
+     "title": "Unique Passive - Devotion",
+     "type": "nerf",
+     "summary": "Gold Gained from Single Vision Reveal: 25-30 >> 20 (removed duration-based income when vision revealed). Gold Gaining Timing: when the enemy disappears from vision >> when revealing the enemy's position New Effect: In the first 5 minutes of the game, heroes with Roaming Boots only receive 50% income when clearing minions alone.",
+     "body": "Gold Gained from Single Vision Reveal: 25-30 >> 20 (removed duration-based income when vision revealed).\nGold Gaining Timing: when the enemy disappears from vision >> when revealing the enemy's position\nNew Effect: In the first 5 minutes of the game, heroes with Roaming Boots only receive 50% income when clearing minions alone.",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-devotion",
+      "name": "Unique Passive - Devotion"
+     },
+     "image": null
+    },
+    {
+     "id": "others",
+     "title": "Others",
+     "type": "info",
+     "summary": "After 2 minutes of the game, Roaming Boots can no longer be purchased (switching Roaming Blessing has a 15s protection period).",
+     "body": "After 2 minutes of the game, Roaming Boots can no longer be purchased (switching Roaming Blessing has a 15s protection period).",
+     "link": {
+      "type": "item",
+      "slug": "others",
+      "name": "Others"
+     },
+     "image": null
+    },
+    {
+     "id": "dominance-ice",
+     "title": "Dominance Ice",
+     "type": "adjust",
+     "summary": "We aim to enhance this equipment's versatility, allowing tank players to choose this equipment against all heroes to reduce enemy healing effectiveness, rather than targeting only Attack Speed based heroes. [Attributes] (~) Max HP: 250 >> 0",
+     "body": "We aim to enhance this equipment's versatility, allowing tank players to choose this equipment against all heroes to reduce enemy healing effectiveness, rather than targeting only Attack Speed based heroes.\n[Attributes] (~)\nMax HP: 250 >> 0\nPhysical Defense: 55 >> 40\nMagic Defense: 0 >> 40\n[Unique Passive - Arctic Cold] (Removed)\n[Unique Passive - Frost Shield] (New)\nFor each enemy hero within 5 units, Physical & Magic Defense is increased by 8, up to 40.",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "antique-cuirass",
+     "title": "Antique Cuirass",
+     "type": "adjust",
+     "summary": "After the Dominance Ice revamp, Attack Speed-based heroes have lacked suitable defense equipment to counter. To address this, we've adjusted Antique Cuirass to be more versatile. [Unique Passive - Deter] (~) Trigger Condition: Hit by enemy skills >> Hit by enemy skills and Basic Attacks",
+     "body": "After the Dominance Ice revamp, Attack Speed-based heroes have lacked suitable defense equipment to counter. To address this, we've adjusted Antique Cuirass to be more versatile.\n[Unique Passive - Deter] (~)\nTrigger Condition: Hit by enemy skills >> Hit by enemy skills and Basic Attacks\nPhysical Damage Reduction Per Stack: 6% >> 5%",
+     "link": {
+      "type": "item",
+      "slug": "antique-cuirass",
+      "name": "Antique Cuirass"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1fd3c5df-c6a8-4382-ac1a-4484aa92013a-antique-cuirass-icon-1242-1.png"
+    },
+    {
+     "id": "dreadnaught-armor",
+     "title": "Dreadnaught Armor",
+     "type": "adjust",
+     "summary": "[Unique Passive - Deter] (~) Trigger Condition: Hit by enemy skills >> Hit by enemy skills and Basic Attacks Physical Damage Reduction Per Stack: 4% >> 3%",
+     "body": "[Unique Passive - Deter] (~)\nTrigger Condition: Hit by enemy skills >> Hit by enemy skills and Basic Attacks\nPhysical Damage Reduction Per Stack: 4% >> 3%",
+     "link": {
+      "type": "item",
+      "slug": "dreadnaught-armor",
+      "name": "Dreadnaught Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/57785dfd-c978-40ca-bd91-050243dea8dd-dreadnaught-armor-icon-1242-1.png"
+    },
+    {
+     "id": "black-ice-shield",
+     "title": "Black Ice Shield",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Max HP: 250 >> 0 Physical Defense: 18 >> 20",
+     "body": "[Attributes] (~)\nMax HP: 250 >> 0\nPhysical Defense: 18 >> 20\nMagic Defense: 0 >> 20\n[Unique Passive - Arctic Cold] (Removed)\n[Unique Passive - Frost Shield] (New)\nFor each enemy hero within 5 units, Physical & Magic Defense is increased by 4, up to 20.",
+     "link": {
+      "type": "item",
+      "slug": "black-ice-shield",
+      "name": "Black Ice Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df475a06-dee3-41fa-bc82-14a65b2ee0c4-black-ice-shield-icon-1242-1.png"
+    },
+    {
+     "id": "equipment-price-adjustments",
+     "title": "Equipment Price Adjustments",
+     "type": "info",
+     "summary": "Reverted the prices of Corrosion Scythe, Windtalker, Malefic Gun, Wind of Nature, and Sky Piercer.",
+     "body": "Reverted the prices of Corrosion Scythe, Windtalker, Malefic Gun, Wind of Nature, and Sky Piercer.",
+     "link": {
+      "type": "item",
+      "slug": "equipment-price-adjustments",
+      "name": "Equipment Price Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 08/22/2025 05:01:00 to 08/29/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Cici, Hylos, Hanzo, Fredrinn, Aurora, Pharsa, Sun, and Hanabi.",
+     "body": "Server Time 08/22/2025 05:01:00 to 08/29/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Cici, Hylos, Hanzo, Fredrinn, Aurora, Pharsa, Sun, and Hanabi.",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    },
+    {
+     "id": "event-adjustments",
+     "title": "Event Adjustments",
+     "type": "info",
+     "summary": "The Interactive Effects Shop and the Free Interactive Effects event are tentatively scheduled to close at 00:00 (Server Time) on 08/29. The final closure time will be based on the actual system implementation. Please stay tuned to future announcements for reopening schedules.",
+     "body": "The Interactive Effects Shop and the Free Interactive Effects event are tentatively scheduled to close at 00:00 (Server Time) on 08/29. The final closure time will be based on the actual system implementation. Please stay tuned to future announcements for reopening schedules.",
+     "link": {
+      "type": "event",
+      "slug": "event-adjustments",
+      "name": "Event Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "game-mode",
+   "title": "Game Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "1v1-mode",
+     "title": "1V1] Mode",
+     "type": "info",
+     "summary": "In this mode, players will face off against another player on a separate map. Victory is achieved by getting three kills on the opponent first or by destroying the enemy Turret (this mode is currently only available in Custom Lobby).",
+     "body": "In this mode, players will face off against another player on a separate map. Victory is achieved by getting three kills on the opponent first or by destroying the enemy Turret (this mode is currently only available in Custom Lobby).",
+     "link": {
+      "type": "other",
+      "slug": "1v1-mode",
+      "name": "1V1] Mode"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  }
+ }
+}

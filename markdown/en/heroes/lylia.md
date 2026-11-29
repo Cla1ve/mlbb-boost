@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,42 @@ Lylia returns to the Black Shoes' location 4s ago, restoring her HP and Mana to 
 
 She also gains 20% Movement Speed for 2s.
 
+## Lylia patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#lylia)March 11, 2026_▲_Buff
+
+Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
+
+#### Attributes_▼_
+
+-   HP Growth147→145
+-   Physical Defense Growth4.1→4
+
+#### ![](/images/mlbb/skills/lylia-1.webp)Skill 1_▲_
+
+-   Mana Cost50-75→40-70
+
+#### ![](/images/mlbb/skills/lylia-2.webp)Skill 2_▲_
+
+-   Mana Cost32-72→32-62
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#lylia)December 25, 2025_▲_Buff
+
+Due to Lylia's Skill 2 short casting range and Gloom's small area of effect after devouring Shadow Energy, she has struggled in the current meta.
+
+Therefore, we've increased the cast range of her Skills 1 and 2, and increased the area of effect after Gloom devours Shadow Energy.
+
+#### ![](/images/mlbb/skills/lylia-1.webp)Skill 1_▲_
+
+-   Cast Range7→7.5
+
+#### ![](/images/mlbb/skills/lylia-2.webp)Skill 2_▲_
+
+-   Range5→5.5
+-   Area of Effect After Gloom Devours Shadow Energy5→5.5
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lylia counters
 
 ### Who counters Lylia
@@ -384,3 +420,7 @@ Tier B, #38 of 133 heroes and #10 among mages. The tier counts how often the her
 What is the best build for Lylia?
 
 The most popular ranked build: Enchanted Talisman, Glowing Wand and Wishing Lantern as core items, the Mage emblem with Inspire, Bargain Hunter and Lethal Ignition, and Purify. It wins 52.36% of matches.
+
+When was Lylia last changed?
+
+In patch 2.1.61 (March 11, 2026) Lylia was buffed.

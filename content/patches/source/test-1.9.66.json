@@ -1,0 +1,357 @@
+{
+ "server": "test",
+ "version": "1.9.66",
+ "slug": "1-9-66-advanced",
+ "title": "Patch Notes 1.9.66",
+ "summary": "Advanced Server update resuming 2025 battlefield effect tests and tuning Revamped Kimmy, Hanzo, marksmen, tanks and equipment.",
+ "released": "2025-03-14",
+ "sourceUpdated": "2026-06-25T03:59:04.501Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "The 2025 new battlefield effect test resumes! Each match will randomly feature one of the four previously tested battlefield effects. (For testing purposes, some matches may not have any battlefield effects applied.)",
+     "body": "The 2025 new battlefield effect test resumes! Each match will randomly feature one of the four previously tested battlefield effects. (For testing purposes, some matches may not have any battlefield effects applied.)",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "revamped-hero-hero-adjustments",
+   "title": "Revamped Hero & Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "adjust",
+     "summary": "Optimized Skill 1 effect and slightly reduced mid-game damage. [Passive] (↓) Basic Attack's Physical Attack Bonus: 25% >> 20%",
+     "body": "Optimized Skill 1 effect and slightly reduced mid-game damage.\n[Passive] (↓)\nBasic Attack's Physical Attack Bonus: 25% >> 20%\nEnhanced Basic Attack's Physical Attack Bonus: 30% >> 25%\n[Skill 1] (↑)\nMovement Speed Boost: 40% for 1.5s >> 90% burst Movement Speed Boost that decays in 1s\nNew Effect: Immune to Slow Effect while the skill is active.\nNew Effect: Slows hit targets by 50% for 0.5s.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "Last week's energy reduction for Hanzo after activating his Ultimate significantly lowered his strength. If his Skill 2 in Hanekage form misses enemy heroes, Hanzo's ability to pursue targets will be greatly weakened. However, we believe this adjustment is reasonable as it enhances the enemy's counterplay. Therefore, we will provide compensation in other aspects. [Skill 1] (↑)",
+     "body": "Last week's energy reduction for Hanzo after activating his Ultimate significantly lowered his strength. If his Skill 2 in Hanekage form misses enemy heroes, Hanzo's ability to pursue targets will be greatly weakened.\nHowever, we believe this adjustment is reasonable as it enhances the enemy's counterplay. Therefore, we will provide compensation in other aspects.\n[Skill 1] (↑)\nFurther increased Hanzo's effectiveness against the Turtle/Lord in Human form during the mid-to-late game.\nHP Regen when the target is a Turtle/Lord/hero: 10% >> 10%-20%",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "lesley",
+     "title": "Lesley",
+     "type": "buff",
+     "summary": "As a sniper, Lesley should have a longer attack range than other Marksmen, so we want her to be compatible with the \"Malefic Gun\". Due to the previous increase in the Crit Chance buff of Windtalker, Lesley can now achieve 100% Crit Chance through Berserker's Fury + Windtalker Fatal talent combination. Therefore, we've removed the Crit Chance bonus from her Ultimate and further increased her Crit Damage instead. [Passive] (↑)",
+     "body": "As a sniper, Lesley should have a longer attack range than other Marksmen, so we want her to be compatible with the \"Malefic Gun\".\nDue to the previous increase in the Crit Chance buff of Windtalker, Lesley can now achieve 100% Crit Chance through Berserker's Fury + Windtalker Fatal talent combination. Therefore, we've removed the Crit Chance bonus from her Ultimate and further increased her Crit Damage instead.\n[Passive] (↑)\nEach point of fixed Physical Penetration converts to Crit Damage: 0.5% >> 1%\nNew Effect: Each 1% of Physical Penetration converts to 1% Crit Damage.\n[Ultimate] (↓)\nRemoved the effect of gaining Crit Chance.",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "clint",
+     "title": "Clint",
+     "type": "buff",
+     "summary": "We've found that in the current patch, Clint lacks both early-game dominance and late-game damage output. Therefore, we've enhanced his early-to-mid game laning dominance. We've also reduced his late-game single-shot burst damage but increased his overall damage output over a short period. [Passive] (↑)",
+     "body": "We've found that in the current patch, Clint lacks both early-game dominance and late-game damage output.\nTherefore, we've enhanced his early-to-mid game laning dominance. We've also reduced his late-game single-shot burst damage but increased his overall damage output over a short period.\n[Passive] (↑)\nEnhanced Basic Attack's Damage: 50 + 120% of Total Physical Attack >> 150 + 100% of Total Physical Attack\n[Ultimate] (↑)\nCooldown: 2s at all levels >> 2-1s\nSkill Recharge Time: 12-10s >> 12-8s\nMax Charges: 5 >> 3\nSlow Effect: 25% for 1.2s >> 50% for 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "cecilion",
+     "title": "Cecilion",
+     "type": "nerf",
+     "summary": "As a Mage who serves as a core damage dealer in the late-game, Cecilion's power spike arrived a bit too early. We will be reducing his damage output during the mid-game. [Skill 1] (↓) Base Damage: 85-230 >> 85-185",
+     "body": "As a Mage who serves as a core damage dealer in the late-game, Cecilion's power spike arrived a bit too early. We will be reducing his damage output during the mid-game.\n[Skill 1] (↓)\nBase Damage: 85-230 >> 85-185\nDestination Damage: 170-420 >> 170-370",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "gatotkaca",
+     "title": "Gatotkaca",
+     "type": "nerf",
+     "summary": "Gatotkaca has shown overwhelming dominance as both an Exp Laner and a Roaming hero. While maintaining his ability to counter heroes relying on Physical damage, we're reducing his mid-to-late game Magic Defense. [Attributes] (↓) Base Physical Defense: 10 >> 16",
+     "body": "Gatotkaca has shown overwhelming dominance as both an Exp Laner and a Roaming hero. While maintaining his ability to counter heroes relying on Physical damage, we're reducing his mid-to-late game Magic Defense.\n[Attributes] (↓)\nBase Physical Defense: 10 >> 16\nPhysical Defense Growth: 6.4 >> 5.5\nMagic Defense Growth: 4 >> 2.5",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "fredrinn",
+     "title": "Fredrinn",
+     "type": "buff",
+     "summary": "Slightly increased early-game Jungling speed and reduced late-game skill downtime. [Skill 1] (↑) Extra Damage against Creeps: 50% >> 100%",
+     "body": "Slightly increased early-game Jungling speed and reduced late-game skill downtime.\n[Skill 1] (↑)\nExtra Damage against Creeps: 50% >> 100%\n[Ultimate] (↑)\nCooldown: 8-6s >> 8-4s",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "jawhead",
+     "title": "Jawhead",
+     "type": "buff",
+     "summary": "Reduced Jawhead's skill downtime in the mid-to-late game. [Skill 1] (↑) Cooldown: 5s at all levels >> 5-3.5s",
+     "body": "Reduced Jawhead's skill downtime in the mid-to-late game.\n[Skill 1] (↑)\nCooldown: 5s at all levels >> 5-3.5s",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "natan",
+     "title": "Natan",
+     "type": "buff",
+     "summary": "We aim to optimize Natan's laning experience. Now, he can follow up with Basic Attacks more quickly after using skills and maintain his passive stacks more easily during extended fights. [Passive] (↑) New Effect: Natan's Basic Attack hits will resh the duration of the passive [Entanglement) effect (without changing the number of Passive stacks).",
+     "body": "We aim to optimize Natan's laning experience. Now, he can follow up with Basic Attacks more quickly after using skills and maintain his passive stacks more easily during extended fights.\n[Passive] (↑)\nNew Effect: Natan's Basic Attack hits will resh the duration of the passive [Entanglement) effect (without changing the number of Passive stacks).\n[Skill 1] (↑)\nRemoved backswing.\n[Skill 2] (↑)\nRemoved backswing.",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "adjust",
+     "summary": "Currently, Lolita is still a very strong counter pick. We aim to enhance her versatility without changing her overall strength. [Passive] (~) Removed the automatic trigger of the Passive Shield effect every 6 seconds.",
+     "body": "Currently, Lolita is still a very strong counter pick. We aim to enhance her versatility without changing her overall strength.\n[Passive] (~)\nRemoved the automatic trigger of the Passive Shield effect every 6 seconds.\nShield Duration: 30s >> 6s\nPassive Shield triggered by using skills: 20+2.5% of Total HP + 20% of Magic Power >> 30 + 5% of Total HP + 40% of Magic Power\n[Skill 1] (↑)\nCooldown: 10s at all levels >> 10-7.5s\nMana Cost: 70-95 >> 50-75\n[Skill 2] (↓)\nCooldown: 15-12.5s >> 15s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "gord",
+     "title": "Gord",
+     "type": "buff",
+     "summary": "Experimental Adjustments: We want Gord to stack his Passive more through skill hits. To achieve this, we've shortened the cast intervals of Skill 2, and increased the width of the Ultimate's casting range. For balance, we've increased the threshold for triggering 1 stack of the Passive and reduced the Base Damage of Skill 2. [Passive] (↓) Hits Required to Trigger Passive: 4 >> 5",
+     "body": "Experimental Adjustments: We want Gord to stack his Passive more through skill hits. To achieve this, we've shortened the cast intervals of Skill 2, and increased the width of the Ultimate's casting range. For balance, we've increased the threshold for triggering 1 stack of the Passive and reduced the Base Damage of Skill 2.\n[Passive] (↓)\nHits Required to Trigger Passive: 4 >> 5\n[Skill 1] (↑)\nAdded a targeting indicator.\n[Skill 2] (↑)\nCast Interval: 0.3s >> 0.25s\nNumber of Casts: 13 >> 16\nBase Damage: 55-105 >> 50-100\n[Ultimate] (↑)\nUltimate Width: 0.6 >> 0.8",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battle-spell-changes",
+     "title": "Battle Spell Changes",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Spell Changes",
+     "link": {
+      "type": "system",
+      "slug": "battle-spell-changes",
+      "name": "Battle Spell Changes"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "new",
+     "summary": "The 2025 new battlefield effect test resumes! Each match will randomly feature one of the four previously tested battlefield effects. (For testing purposes, some matches may not have any battlefield effect applied.) The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We will also gradually introduce new effects for testing. We hope you'll try them out and share your feedb...",
+     "body": "The 2025 new battlefield effect test resumes! Each match will randomly feature one of the four previously tested battlefield effects. (For testing purposes, some matches may not have any battlefield effect applied.)\nThe current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We will also gradually introduce new effects for testing. We hope you'll try them out and share your feedback with us. We'll keep communicating with\nyou through [Layla's Workshop].\nThe battlefield effect rules are as follows:\n1- The battlefield effect gameplay is only available in Pick & Ban matches in the Ranked mode, and the battlefield effect for each match is random.\n2- After matchmaking is successful, you'll be notified of the battlefield effect for the current The battlefield effect description can still be viewed during the Pick & Ban phase.\n3- The battlefield effect will activate at the minute mark and remain active until the end of the match.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "inspire",
+     "title": "Inspire",
+     "type": "adjust",
+     "summary": "We've optimized the consumption logic of Inspire's Basic Attack enhancement opportunities. Now, the enhancement opportunities decrease correctly based on the actual number of Basic Attacks (for example, the bounce damage of Hanabi's Basic Attack no longer consumes Basic Attack enhancement opportunities). For balance, we've slightly reduced the number of Basic Attack enhancement opportunities provided by Inspire. Additionally, we've expanded Inspire's effect from ignoring P...",
+     "body": "We've optimized the consumption logic of Inspire's Basic Attack enhancement opportunities. Now, the enhancement opportunities decrease correctly based on the actual number of Basic Attacks (for example, the bounce damage of Hanabi's Basic Attack no longer consumes Basic Attack enhancement opportunities).\nFor balance, we've slightly reduced the number of Basic Attack enhancement opportunities provided by Inspire. Additionally, we've expanded Inspire's effect from ignoring Physical Defense to ignoring Hybrid Defense, in order to better accommodate heroes that rely on Magic Damage.\nBasic Attack enhancement opportunities: 8 >> 6\nIgnore target's Physical Defense when Inspire is active >> Ignore target's Hybrid Defense when Inspire is active",
+     "link": {
+      "type": "spell",
+      "slug": "inspire",
+      "name": "Inspire"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/33eefc8b-e521-4cca-93c7-ea36fd9579ca-inspire-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "dominance-ice",
+     "title": "Dominance Ice",
+     "type": "adjust",
+     "summary": "We've modified this equipment's attributes to make it more suitable for most heroes. (Since Hylos is quite strong in the current patch, we won't provide compensation for him at this time. We'll monitor how this change affects Hylos and consider adjustments in the future if necessary.) 500 Mana >> 250 HP",
+     "body": "We've modified this equipment's attributes to make it more suitable for most heroes. (Since Hylos is quite strong in the current patch, we won't provide compensation for him at this time. We'll monitor how this change affects Hylos and consider adjustments in the future if necessary.)\n500 Mana >> 250 HP",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "black-ice-shield",
+     "title": "Black Ice Shield",
+     "type": "buff",
+     "summary": "400 Mana >> 250 HP Price: 880 >> 780",
+     "body": "400 Mana >> 250 HP\nPrice: 880 >> 780",
+     "link": {
+      "type": "item",
+      "slug": "black-ice-shield",
+      "name": "Black Ice Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df475a06-dee3-41fa-bc82-14a65b2ee0c4-black-ice-shield-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/14/2025 05:01:00 to 03/21/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Lesley, Clint, Fanny, Beatrix, Benedetta, Selena, Minotaur, Arlott 6 Extra StarLight Member Heroes: Valir, Aamon, Diggie, Aurora, Badang, Khufra",
+     "body": "Server Time 03/14/2025 05:01:00 to 03/21/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Lesley, Clint, Fanny, Beatrix, Benedetta, Selena, Minotaur, Arlott\n6 Extra StarLight Member Heroes: Valir, Aamon, Diggie, Aurora, Badang, Khufra",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  }
+ }
+}

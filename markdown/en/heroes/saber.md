@@ -27,7 +27,7 @@ Ban rate
 
 14.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,44 @@ Cooldown **44 Mana Cost: 100 s**
 
 Saber charges at the target enemy hero, knocking them airborne for 1.2s (unaffected by Resilience). He strikes them 3 times over the duration, dealing 120 (+80% Extra Physical Attack) Physical Damage with the first 2 strikes and 240 (+160% Extra Physical Attack) Physical Damage with the third.
 
+## Saber patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#saber)June 17, 2026_▲_Buff
+
+Saber relied too much on a single burst of damage and lacked sustained damage capabilities. Therefore, we've made adjustments to provide sustained damage options before and after casting his Ultimate.
+
+We have also adjusted Saber's base attributes and damage bonuses to allow him to build Fighter equipment.
+
+#### Attributes_▲_
+
+-   Base HP2440→2500
+-   HP Growth180→195
+-   Physical Defense Growth4.1→4.5
+
+#### ![](/images/mlbb/skills/saber-1.webp)Skill 1_◆_
+
+-   Orbiting Sword Damage75-105 (+ 30% Extra Physical Attack)→75-125 (+ 25% Extra Physical Attack)
+-   Extra Damage210-260 (+ 60% Extra Physical Attack)→200-300 (+ 50% Extra Physical Attack)
+-   Mana Cost80-105→60-85
+-   Orbiting sword attack reduces Skill 2 cooldown by 1s → Reduces Skill 1 cooldown by 0.5s and Skill 2 cooldown by 1s
+-   Cooldown9s→10s
+-   Duration5s→4s
+
+#### ![](/images/mlbb/skills/saber-2.webp)Skill 2_◆_
+
+-   Mana Cost70-45→40-60
+
+#### ![](/images/mlbb/skills/saber-3.webp)Ultimate_▲_
+
+-   First Two Strikes120-180 (+ 100% Extra Physical Attack)→120-220 (+ 80% Extra Physical Attack)
+-   The Third Strike240-360 (+ 200% Extra Physical Attack)→240-440 (+ 160% Extra Physical Attack)
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#saber)March 11, 2026_◆_Adjusted
+
+Fixed an issue where the piercing damage of Saber's Skill 1 was too low against the Turtle and Lord.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Saber counters
 
 ### Who counters Saber
@@ -376,3 +414,7 @@ Tier B, #32 of 133 heroes and #6 among assassins. The tier counts how often the 
 What is the best build for Saber?
 
 The most popular ranked build: Hunter Strike, War Axe and Endless Battle as core items, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign, and Retribution. It wins 59.75% of matches.
+
+When was Saber last changed?
+
+In patch 2.1.88 (June 17, 2026) Saber was buffed.

@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,44 @@ Upon casting, Akai removes all debuffs and gains slow immunity. While spinning, 
 
 This skill can only be interrupted by Suppression.
 
+## Akai patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#akai-classic)September 16, 2026_▲_Buffclassic version
+
+We've slightly increased Classic Akai's damage and adjusted his Ultimate's knockback frequency to match that of the current Akai.
+
+#### ![](/images/mlbb/skills/akai-0.webp)Passive_▲_
+
+-   Extra Basic Attack Damage Based on Max HP2%→3%
+
+#### ![](/images/mlbb/skills/akai-2.webp)Skilll 2_▲_
+
+-   Shield's Damage2% Max HP→3% Max HP
+
+#### ![](/images/mlbb/skills/akai-3.webp)Ultimate_▲_
+
+-   Increased the Ultimate's knockback frequency.
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#akai)July 2, 2026_▼_Nerf
+
+Reduced Akai's jungling speed, but increased his burst damage as compensation.
+
+#### ![](/images/mlbb/skills/akai-0.webp)Passive_▼_
+
+-   New Effect: Basic Attacks against marked targets remove the mark.
+-   Extra Damage25 (+ 5% Total HP)→35 (+ 6% Total HP)
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#akai)June 17, 2026_▲_Buff
+
+Slightly increased Akai's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_▲_
+
+-   Base HP2560→2660
+-   HP Growth243→240
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Akai counters
 
 ### Who counters Akai
@@ -381,3 +419,7 @@ Tier C, #106 of 133 heroes and #18 among tanks. The tier counts how often the he
 What is the best build for Akai?
 
 The most popular ranked build: Fleeting Time, Guardian Helmet and Dominance Ice as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Petrify. It wins 55.34% of matches.
+
+When was Akai last changed?
+
+In patch 2.2.16 (September 16, 2026) Akai was buffed.

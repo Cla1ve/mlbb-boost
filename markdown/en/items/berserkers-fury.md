@@ -57,6 +57,23 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/wanwan.webp)Wanwan61.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.8%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html)June 17, 2026_▲_Buff
+
+We've noticed that Crit-based heroes were struggling to see play, as their damage against frontline heroes fell far behind that of Attack Speed and Effect heroes. To address this, we've given Crit-based heroes more ways to damage frontline heroes, while keeping their damage against the backline unchanged.
+
+#### Attributes_▼_
+
+-   Physical Attack65→60
+-   Crit Damage40%→30%
+
+#### Unique Passive - Doom_✦_
+
+-   When Basic Attacks Crit, they deal extra True Damage equal to 12% of the damage before reduction.
+-   Jungle Adjustment: Retribution (↑) and Creeps (~)
+-   To alleviate Jungler heroes' weakness when invaded by multiple enemies in the early game, we've made some optimizations and provided more possible jungle routes.
+
 ## Story
 
 > A forgotten relic, lost in the Endless War. If the pain of the past ultimately leads to greater despair, then madness is only a step away.

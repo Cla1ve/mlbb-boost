@@ -27,7 +27,7 @@ Ban rate
 
 1.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,20 @@ The number of shards increases with Aamon's armor charges and the shards on the 
 
 The damage dealt increases with the target's lost , to the max when the target's HP is below 30%.
 
+## Aamon patch history
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#aamon)January 28, 2026_▼_Nerf
+
+Fixed some issues and reduced his damage against high-HP targets.
+
+#### ![](/images/mlbb/skills/aamon-3.webp)Ultimate_▼_
+
+-   Note: Removed the damage reduction effect when multiple shards hit the same target. Fixed an issue where the actual damage and shard count of Aamon's Ultimate did not match the displayed values.
+-   Minimum Damage Per Shard45-55 (+12% Total Magic Power)→35-45 (+10% Total Magic Power)
+-   Maximum Damage Per Shard75-90 (+20% Total Magic Power)→70-90 (+20% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Aamon counters
 
 ### Who counters Aamon
@@ -384,3 +398,7 @@ Tier C, #83 of 133 heroes and #19 among assassins. The tier counts how often the
 What is the best build for Aamon?
 
 The most popular ranked build: Genius Wand, Holy Crystal and Divine Glaive as core items, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 54.56% of matches.
+
+When was Aamon last changed?
+
+In patch 2.1.47 (January 28, 2026) Aamon was nerfed.

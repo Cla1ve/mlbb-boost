@@ -27,7 +27,7 @@ Ban rate
 
 0.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -321,6 +321,25 @@ Cooldown **60 Mana Cost: 120 s**
 
 Vexana summons an Eternal Guard at the target location, dealing 480 (+60% Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+40% Total Magic Power) (+ 5% target's ) Magic Damage and Splash Damage in a large area.
 
+## Vexana patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#vexana)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
+
+#### Attributes_▲_
+
+-   Base HP2360→2380
+-   HP Growth150→155
+-   Physical Defense Growth4.2→4
+-   Movement Speed245→250
+
+#### ![](/images/mlbb/skills/vexana-2.webp)Skill 2_▼_
+
+-   Mana Cost60-90→60-100
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Vexana counters
 
 ### Who counters Vexana
@@ -368,3 +387,7 @@ Tier C, #77 of 133 heroes and #19 among mages. The tier counts how often the her
 What is the best build for Vexana?
 
 The most popular ranked build: Glowing Wand, Lightning Truncheon and Divine Glaive as core items, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage, and Flicker. It wins 55.04% of matches.
+
+When was Vexana last changed?
+
+In patch 2.1.61 (March 11, 2026) Vexana was adjusted.

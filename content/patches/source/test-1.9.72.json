@@ -1,0 +1,171 @@
+{
+ "server": "test",
+ "version": "1.9.72",
+ "slug": "1-9-72-advanced",
+ "title": "Patch Notes 1.9.72",
+ "summary": "Advanced Server update testing a new Battlefield Draft effect and tuning Ixia, Gord, X.Borg, Aamon, Arlott and other heroes.",
+ "released": "2025-04-03",
+ "sourceUpdated": "2026-06-25T03:59:02.962Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "ixia",
+     "title": "Ixia",
+     "type": "buff",
+     "summary": "Ixia relies on hitting enemies with Skill 1 and Skill 2 to chain Basic Attacks for damage output. Therefore, we've adjusted the Slow Effect after Skill 1 hits enemy heroes to trigger upon hits of her Passive [Siphon Starlium], in order to optimize her Basic Attack experience. We've also increased Ixia's late-game Passive healing upon hitting non-hero units to improve her sustainability in combat.",
+     "body": "Ixia relies on hitting enemies with Skill 1 and Skill 2 to chain Basic Attacks for damage output.\nTherefore, we've adjusted the Slow Effect after Skill 1 hits enemy heroes to trigger upon hits of her Passive [Siphon Starlium], in order to optimize her Basic Attack experience.\nWe've also increased Ixia's late-game Passive healing upon hitting non-hero units to improve her sustainability in combat.\nIxia's Ultimate boasts an exceptionally long attack range, and her Basic Attack range significantly surpasses that of other heroes. To maintain balance, we've decided to reduce her Basic Attack range.\n[Passive] (↑)\nNew Effect: [Siphon Starlium] reduces target's Movement Speed by 20% for 1s upon hit\nNon-hero units' HP Regen: 20 (+ 100*Lifesteal)% >> 20 (+ 150*Lifesteal)%\n[Skill 1] (~)\nRemoved the effect that reduces enemy hero's Movement Speed by 40% upon hit\nSlightly increased the skill width and cast speed\n[Attributes] (↓)\nBasic Attack Range: 5 >> 4.8\n[Gord] (↑)\nGord previously relied on Basic Attacks to quickly stack his passive. In this update, we aim to shift the focus towards using skills to stack his Passive. As a result, we've removed the ability to stack the passive through Basic Attacks. We've also slightly increased the Ultimate's width to encourage players to utilize it more for triggering the Passive and dealing damage.\n[Passive] (↑)\nDeal 5 times of Basic Attack or skill damage to the same enemy within a short time >> Deal 4 times of skill damage to the same enemy within a short time\n[Ultimate] (↑)\nUltimate Width: 0.7 >> 0.8\n[X.Borg] (↑)\nX.Borg has been overlooked for a while. We've significantly increased his early-game armor while balancing his late-game armor values. We've also greatly reduced his Skill 2 cooldown to give him more opportunities to pick up Firaga supplies.\n[Passive] (~)\nInitial Armor from Max HP: 120% >> 160%\nArmor Gained from Extra HP: 110% >> 90%\n[Skill 2] (↑)\nCooldown: 12-9s >> 9s at all levels\n[Aamon] (↑)\nAs an Assassin, Aamon requires too many conditions to be met before dealing burst damage, leaving him with no time to maintain enhanced Basic Attacks. Therefore, we aim to reduce the time Aamon needs to accumulate shards in the Camouflage state and decrease the benefits from his subsequent enhanced Basic Attack. We want Aamon to be able to increase his blade count for his Ultimate by entering and exiting camouflage state multiple times in the late game, reducing the number of enhanced Basic Attacks needed.\n[Passive] (↓)\nCamouflage State Duration: 3s >> 2s\nIncreased HP Regen rate in the Camouflage state.\nSpeed Boost: 60% >> 80%\nEnhanced Basic Attack Damage: 70 + 100% of Total Physical Attack + 115% of Total Magic Power >> 75 + 100% of Total Physical Attack + 75% of Total Magic Power\nFirst Damage after exiting the Camouflage state: 84 + 120% of Total Physical Attack + 138% of Total Magic Power >> 75 + 100% of Total Physical Attack + 150% of Total Magic Power\nRemoved Effect: Enhanced Basic Attacks reduce all skill cooldowns by 0.5s\n[Skill 1] (↑)\nCooldown: 7s at all levels >> 6-4s\nArmor Charge Interval in the Camouflage State: 1s >> 0.5\nMagic Bonus of shards at 5 charges: 15% >> 20%\nReduced the foreswing time by 25%\nRemoved Effect: Casting a skill will charge the armor\nFixed an issue where Aamon threw his shards with the next Enhanced Basic Attack after reaching 4 charges\n[Skill 2] (↑)\nCooldown: 13-11s >> 9-6.5s\n[Ultimate] (↑)\nCooldown: 55-45s >> 36-30s\n[Arlott] (↑)\nAs a Fighter who needs to move in and out of team fights frequently, Arlott needs more flexibility with defensive equipment. We're also optimizing the control experience of his Skill 2 to give him better opportunities to maintain proper distance for using other skills.\n[Skill 2] (↑)\nHP Regen: 90%-160% of Total Physical Attack >> 70-270 + 60% of Total Physical Attack\nNew Effect: Gain a brief significant Movement Speed boost when hitting marked targets\n[Ultimate] (↑)\nNew Effect: Each level-up reduces the Passive cooldown by 1s\n[Valir] (-)\nReverted the Ultimate's effect of removing all debuffs and partially reverted previous buffs.\n[Skill 2] (↓)\nCooldown: 12-8s >> 13-10s\n[Ultimate] (↑)\nCooldown: 36-24s >> 36-30s\nNew Effect: Remove debuffs on himself\n[Kimmy] (↓)\nSlightly nerfed damage output.\n[Passive] (↓)\nBasic Attack Damage: 22% of Total Physical Attack + 27% of Total Magic Power >> 21% of Total Physical Attack + 26% of Total Magic Power\nEnhanced Basic Attack Damage: 27% of Total Physical Attack + 32% of Total Magic Power >> 26% of Total Physical Attack + 31% of Total Magic Power\n[Harith] (-)\nPartially reverted the Skill 1 damage nerf and shifted focus to reducing late-game survivability.\n[Skill 1] (↑)\nSynchro Fission Magic Bonus: 50% >> 60%\nExplosion Damage Magic Bonus: 150% >> 180%\n[Skill 2] (↓)\nShield Magic Bonus: 130% >> 100%\n[Yi Sun-shin] (↓)\n[Skill 1] (↓)\nControl Immunity Duration: 1s >> 0.4s (matches the dash duration)\n[Rafaela] (-)\nWe've added a maximum cooldown limit to Rafaela's Passive to optimize late-game experience. To balance this, we've reduced her late-game damage output.\n[Passive] (↑)\nAdded maximum cooldown: 240s\n[Skill 1] (↓)\nBase Damage: 225-500 >> 225-400\n[Natan] (↓)\nAfter the previous optimization, Natan's early-game suppression has become too strong. We have slightly reduced his early-game damage output.\n[Attributes] (↓)\nBase Attack: 115 >> 103",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "This week, we are testing a new Battlefield Draft effect. The art assets for this battlefield effect are in the testing phase and do not represent the final quality. We will continue to optimize this battlefield effect. The Battlefield Effect Test only applies to Ranked matches at Master rank and above. When entering a match, the system will inform you of the Battlefield Effects in effect for that match. Battlefield Effect Availability: From 04/05 to 04/09 (Server Time)",
+     "body": "This week, we are testing a new Battlefield Draft effect. The art assets for this battlefield effect are in the testing phase and do not represent the final quality. We will continue to optimize this battlefield effect.\nThe Battlefield Effect Test only applies to Ranked matches at Master rank and above. When entering a match, the system will inform you of the Battlefield Effects in effect for that match.\nBattlefield Effect Availability: From 04/05 to 04/09 (Server Time)\nBattlefield Effect Details: We aim to intensify the competition for the Lord and neutral Creeps in the River, making combat more exciting. The Lord is now more dangerous, and killing Lithowanderers or Scavenger Crabs will grant additional bonus effects.\na) New Damage Skill of the Neutral Lord: Every 3 seconds, the Lord locks onto 1 nearby hero and deals Extra Damage.\nb) New Retreat Mechanism of the Natural Lord: When HP drops below 30%, the Lord will attempt to retreat to another area of the River. If successful, the Lord enters a weakened state and becomes easier to kill.\nc) New Special Ability of the Summoned Lord: Heroes near the Summoned Lord can use a special skill to throw themselves to a designated position around the Lord.\nd) Lithowanderer Changes: Increased Movement Speed Bonus for the killer with an extended duration of 60 seconds. During this time, heroes gain a passive skill to detect nearby hidden enemy heroes. However, Stone Roamers will no longer spawn.\ne) EXP Scavenger Crab Changes: Gains Damage Reduction when HP falls below 50%. The killer gains additional benefits: increased Max HP and a Shield when at low HP.\nf) Gold Scavenger Crab Changes: Gains Extra Damage, Attack Speed, and Movement Speed Bonus when HP falls below 50%. The killer gains additional benefits: increased Adaptive Attack and Attack Speed, dealing Extra Damage and slowing enemy heroes when attacking them.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "equipment-adjustment",
+     "title": "Equipment Adjustment",
+     "type": "info",
+     "summary": null,
+     "body": "Equipment Adjustment",
+     "link": {
+      "type": "system",
+      "slug": "equipment-adjustment",
+      "name": "Equipment Adjustment"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-resonate",
+     "title": "Unique Passive - Resonate",
+     "type": "adjust",
+     "summary": "Damage: 120% of Total Magic Power >> 170 + 85% of Total Magic Power Removed the limitation of dealing damage to up to 3 targets. No longer grants Movement Speed bonus.",
+     "body": "Damage: 120% of Total Magic Power >> 170 + 85% of Total Magic Power\nRemoved the limitation of dealing damage to up to 3 targets.\nNo longer grants Movement Speed bonus.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-resonate",
+      "name": "Unique Passive - Resonate"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-crisis",
+     "title": "Unique Passive - Crisis",
+     "type": "nerf",
+     "summary": "Damage: 100 + 100% of Total Magic Power >> 160 + 60% of Total Magic Power",
+     "body": "Damage: 100 + 100% of Total Magic Power >> 160 + 60% of Total Magic Power",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-crisis",
+      "name": "Unique Passive - Crisis"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "lightning-truncheon",
+     "title": "Lightning Truncheon",
+     "type": "adjust",
+     "summary": "Optimized damage growth curve, improved minion-clearing capacity in the mid-to-late game, and removed Movement Speed bonus.",
+     "body": "Optimized damage growth curve, improved minion-clearing capacity in the mid-to-late game, and removed Movement Speed bonus.",
+     "link": {
+      "type": "item",
+      "slug": "lightning-truncheon",
+      "name": "Lightning Truncheon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/6b9e03cd-30fe-4ccf-ba45-de4e2f17b7d6-lightning-truncheon-icon-1242-1.png"
+    },
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "nerf",
+     "summary": "The True Damage from this equipment has been overwhelming even for Tanks. We're weakening its damage output in the mid-to-late game while slightly increasing its damage output early-to-mid game.",
+     "body": "The True Damage from this equipment has been overwhelming even for Tanks. We're weakening its damage output in the mid-to-late game while slightly increasing its damage output early-to-mid game.",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "*Server Time: 04/04/2025 05:01:00 to 04/11/2025 05:00:00* (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Masha, Brody, Guinevere, Popol and Kupa, Bruno, Khaleed, Hayabusa, Lukas",
+     "body": "*Server Time: 04/04/2025 05:01:00 to 04/11/2025 05:00:00*\n(Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Masha, Brody, Guinevere, Popol and Kupa, Bruno, Khaleed, Hayabusa, Lukas\n6 Extra StarLight Member Heroes: Belerick, Pharsa, Fanny, Irithel, Uranus, Grock",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "game-modes",
+   "title": "Game Modes",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "chaos-clash",
+     "title": "Chaos Clash",
+     "type": "info",
+     "summary": "Gameplay Enhancement! Heroes can now enhance themselves not only through equipment purchases and Chaos Fragment selection, but also by enhancing or replacing Battle Spells! Special Chaos Fragments will be available in the 4th round and the 8th round, which can be used to enhance or replace Revitalize, Flicker, or Flameshot (enhancement and replacement cannot be applied to the same Battle Spell in these rounds). Have you ever imagined a Purify with longer duration, a Flames...",
+     "body": "Gameplay Enhancement! Heroes can now enhance themselves not only through equipment purchases and Chaos Fragment selection, but also by enhancing or replacing Battle Spells!\nSpecial Chaos Fragments will be available in the 4th round and the 8th round, which can be used to enhance or replace Revitalize, Flicker, or Flameshot (enhancement and replacement cannot be applied to the same Battle Spell in these rounds).\nHave you ever imagined a Purify with longer duration, a Flameshot that can knock back enemies from a distance, or a Revitalize that won't be interrupted by damage? Try them all in Chaos Clash!",
+     "link": {
+      "type": "other",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  }
+ }
+}

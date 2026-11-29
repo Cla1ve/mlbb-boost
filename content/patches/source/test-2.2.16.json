@@ -1,0 +1,1184 @@
+{
+ "server": "test",
+ "version": "2.2.16",
+ "slug": "2-2-16-advanced",
+ "title": "Patch Notes 2.2.16 — Advance Server",
+ "summary": "",
+ "released": "2026-09-04",
+ "sourceUpdated": "2026-09-29T04:45:30.071Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on September 04, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHero with major changes in this patch: Argus (↑), Aulus (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Argus (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Since Demonic Slash's dash was removed, we've adjusted Argus's base Movement Speed to help him pursue and retreat more effectively. We've also refined the visuals of Argus's Ultimate and its interactions with certain items.\n[Attribute] (↑)\nBase Movement Speed: 240 >> 260\n[Ultimate] (↑)\nEffect Optimization: When Argus's Ultimate is ready, an indicator appears to the left of his HP bar (visible only to himself). The indicator intensifies when his HP falls below 30%, indicating that casting his Ultimate will deal maximum bash damage.\nNew Effect: The Ultimate triggered by the Passive can now also activate the effects of Great Dragon Spear and Temporal Reign.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Aulus (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nBase Attack Speed: 0.88 >> 1\nPhysical Attack Growth: 10.5 >> 8\nAttack Speed Growth: 2.5% >> 2%\n[Passive] (↑)\nBase Damage of Enhanced Basic Attacks: 115 >> 135\n[Skill 2] (↑)\nFirst Cast Effect: 99% slow for 0.5s >> stun for 0.3s\n[Ultimate] (↓)\nBase Damage (First 4 Strikes): 150-270 >> 110-270\nBase Damage (Last Slash): 450-810 >> 330-810",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Gloo (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted previous nerfs to Gloo.",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Karina (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced the base damage of Karina's Skill 1.\n[Skill 1] (↓)\nEnhanced Basic Attack Damage: 180-330 (+60% Total Magic Power) >> 160-310 (+60% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "karina",
+      "name": "Karina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/af790cc8-e7bc-4056-9869-df7edd17dc9f-karina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-6",
+     "title": "Lukas (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Lukas's HP recovery boost was a bit too strong, so we've reverted part of it.\n[Skill 1] (↓)\nHP Regen: 9% >> 6%",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-7",
+     "title": "Melissa (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've further adjusted the damage transfer ratio and Attack Effect inheritance ratio of Muddles, summoned by Melissa's Skill 2.\n[Skill 2] (↓)\nMuddles's Damage Transfer: 55% >> 52%\nAttack Effect Inheritance Ratio: 55% >> 52% (now matches the Basic Attack damage transfer ratio)",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "A. Creep",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "We've found that matches in the current patch are too fast-paced, making it difficult for teams that fall behind to make a comeback. To address this, we've adjusted battlefield gold income and comeback mechanics for disadvantaged teams.\nReduced the Base Gold of the Horned Lizard, Fire Beetle, and Lava Golem by 13%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "B. Battlefield Map Changes",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Healing Turtle",
+     "type": "info",
+     "summary": null,
+     "body": "Reverted the extra bash damage dealt by the allied Turtle to Turrets and minions.\nAdded the initial art for the Turtle companion.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-2",
+     "title": "Golden Turret",
+     "type": "info",
+     "summary": null,
+     "body": "Reduced Base Turret HP by 500 and the team Gold it grants by 20.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "C. Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Fixed an issue where the Control Duration in Gloo's Skill 1 description was incorrect.",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed an issue where the Control Duration in Gloo's Skill 1 description was incorrect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-2",
+     "title": "Adjusted the camera height after Layla upgrades her Ultimate, improving visibility at the bottom of the screen.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the camera height after Layla upgrades her Ultimate, improving visibility at the bottom of the screen.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "A. Hero Training",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "The brand-new Hero Training system is now live! Select a Training Hero to participate in the training, enjoy training privileges, and claim training rewards!\nGo to [Season] >> [Hero Training] to check it out!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-2",
+     "title": "The system will recommend Training Heroes based on your preferences.",
+     "type": "info",
+     "summary": null,
+     "body": "The system will recommend Training Heroes based on your preferences.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-3",
+     "title": "Select your Training Hero to participate in the training and enjoy training privileges, including free skin trials and star protection.",
+     "type": "info",
+     "summary": null,
+     "body": "Select your Training Hero to participate in the training and enjoy training privileges, including free skin trials and star protection.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-4",
+     "title": "Complete Training Tasks with a Training Hero to claim even more rewards.",
+     "type": "info",
+     "summary": null,
+     "body": "Complete Training Tasks with a Training Hero to claim even more rewards.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-009",
+   "title": "B. Auction House",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-009-1",
+     "title": "Added a display status for items marked \"Temporarily Sold Out\" in the Auction House.",
+     "type": "info",
+     "summary": null,
+     "body": "Added a display status for items marked \"Temporarily Sold Out\" in the Auction House.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-2",
+     "title": "Added the Sale Reminder feature. Add an item to your reminder list, and you'll be notified as soon as it becomes available again, provided you're online and not",
+     "type": "info",
+     "summary": null,
+     "body": "Added the Sale Reminder feature. Add an item to your reminder list, and you'll be notified as soon as it becomes available again, provided you're online and not in a match.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-3",
+     "title": "Adjusted how owned items are prioritized in the Auction House and updated the related purchasing and usage rules.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted how owned items are prioritized in the Auction House and updated the related purchasing and usage rules.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-4",
+     "title": "Optimized how the Auction House list refreshes after a purchase.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized how the Auction House list refreshes after a purchase.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-010",
+   "title": "C. Mail Optimizations",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-010-1",
+     "title": "Optimized the red dot notification for unread mail. The red dot will now appear only when you have unread important mail or unread mail with attachments.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the red dot notification for unread mail. The red dot will now appear only when you have unread important mail or unread mail with attachments.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-2",
+     "title": "Optimized the display of important system notifications, battlefield reports, and report feedback mail.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the display of important system notifications, battlefield reports, and report feedback mail.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-3",
+     "title": "Optimized the visuals for mail with attachments.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the visuals for mail with attachments.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-011",
+   "title": "D. Season Achievements",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-011-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "This week, we've fully rolled out the Season Achievement optimization and related features. Based on data from previous seasons, along with newly added and adjusted achievement tasks, we've updated the point requirements for some Season Achievement levels to improve the overall experience.\nThis change will not affect rewards that have already been claimed or those carried over from before. We apologize for any inconvenience this may cause.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-013",
+   "title": "A. Chaos Clash Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-013-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test patch, we've adjusted several buffs in Chaos Clash. The details are as follows:\nWe've adjusted several buffs in Chaos Clash. The details are as follows:\n[Rarity Reduced]: Legend (Orange) >> Epic (Purple)\nThe overall strength of the following buffs has been toned down, and their rarity is reduced from Legend (Orange) to Epic (Purple):",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-2",
+     "title": "Heavy Bomb",
+     "type": "info",
+     "summary": null,
+     "body": "When dealing damage, immobilizes enemies within a certain range after a short delay for 1s. Cooldown: 8s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-3",
+     "title": "Transcendence I",
+     "type": "info",
+     "summary": null,
+     "body": "Refunds half the cooldown after casting Skill 1.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-4",
+     "title": "Transcendence II",
+     "type": "info",
+     "summary": null,
+     "body": "Refunds half the cooldown after casting Skill 2.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-5",
+     "title": "Molina Smooch",
+     "type": "info",
+     "summary": null,
+     "body": "After moving 35 units, turns nearby enemies into animals for 2s (Units required to trigger: 40 >> 35)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-6",
+     "title": "Life Exchange",
+     "type": "info",
+     "summary": null,
+     "body": "After taking damage equal to 10% Max HP, drops an Energon Cube. Pick it up to recover 5% Max HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-7",
+     "title": "Endless Rage",
+     "type": "info",
+     "summary": null,
+     "body": "Increases Energy/Rage regen by 100%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-8",
+     "title": "Midas Touch",
+     "type": "info",
+     "summary": null,
+     "body": "Dealing damage deals an extra 50 True Damage and grants an extra 100 Gold. It triggers once every 10s per enemy hero.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-9",
+     "title": "Rarity Upgraded",
+     "type": "info",
+     "summary": null,
+     "body": "The following buffs have shown increased potential, and their rarity has been upgraded accordingly:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-10",
+     "title": "Acceleration",
+     "type": "info",
+     "summary": null,
+     "body": "Epic (Purple) >> Legend (Orange): Hitting enemies with Basic Attacks or skills increases Movement Speed by 4%. This effect can stack infinitely each round and triggers once every 0.3s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-11",
+     "title": "New Money",
+     "type": "new",
+     "summary": null,
+     "body": "Premium (Blue) >> Epic (Purple): Gains 2,000 Gold",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-12",
+     "title": "Attribute Master",
+     "type": "info",
+     "summary": null,
+     "body": "Epic (Purple) >> Legend (Orange): Attribute Potion's price reduction increased from 20% to 40% (effect enhanced).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-13",
+     "title": "Stat Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Stat Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-14",
+     "title": "Lethal Wound",
+     "type": "info",
+     "summary": null,
+     "body": "- (Was [Toxic Blessing]) Adjustment: Removed healing effect and shifted to healing reduction. Healing Reduction Effect: 25% >> 30%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-15",
+     "title": "Dawning Light",
+     "type": "info",
+     "summary": null,
+     "body": "- Distance required to trigger: 30 >> 20 units (triggers more frequently)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-16",
+     "title": "Supreme Thunder Power",
+     "type": "info",
+     "summary": null,
+     "body": "- Thunder stacks gained per trigger: 2 >> 3 (buff description updated accordingly)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-17",
+     "title": "Countergrowth: Towering Spines",
+     "type": "info",
+     "summary": null,
+     "body": "- Trigger cooldown adjusted to 0.5s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-18",
+     "title": "Countergrowth: Spiked Retaliation",
+     "type": "info",
+     "summary": null,
+     "body": "- Trigger cooldown adjusted to 0.5s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-19",
+     "title": "Countergrowth: Bulwark Thorns",
+     "type": "info",
+     "summary": null,
+     "body": "- Trigger cooldown adjusted to 0.5s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-20",
+     "title": "Description Fixes",
+     "type": "fix",
+     "summary": null,
+     "body": "Description Fixes",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-013-21",
+     "title": "Mana Surge",
+     "type": "info",
+     "summary": null,
+     "body": "Fixed buff description (actual effects remain unchanged): Reduce Mana and Energy costs by 90%. Normal skills' cooldowns refresh 2 times faster.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-014",
+   "title": "B. Chaos Brawl Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-014-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "We've adjusted the EXP and Gold gained from kills and increased the Bounty for ending kill streaks to minimize one-sided matches.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-015",
+   "title": "C. Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-015-1",
+     "title": "Hero Balance Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Based on recent Brawl hero win and pick rates, we've made balance adjustments.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-015-2",
+     "title": "Aldous (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -16% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-3",
+     "title": "Barats (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +2% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-4",
+     "title": "Beatrix (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG-6%",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-5",
+     "title": "Chip (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +4% >> +6%",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-6",
+     "title": "Dyrroth (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG +14% >> +8%, DMG Taken -10% >> -6%",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-7",
+     "title": "Edith (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +2% >> +4%",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-8",
+     "title": "Esmeralda (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG-4%",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-9",
+     "title": "Franco (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Greatly reduced skill cooldowns.",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-10",
+     "title": "Granger (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG -4% >> -2%, DMG Taken -8% >> -10%",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-11",
+     "title": "Grock (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -20% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-12",
+     "title": "Guinevere (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -20% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-13",
+     "title": "Hanabi (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +18% >> +20%",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-14",
+     "title": "Harley (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken -6% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-15",
+     "title": "Hirara (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken -6% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-16",
+     "title": "Irithel (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-17",
+     "title": "Joy (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +8% >> +10%, DMG Taken -8% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-18",
+     "title": "Kaja (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +10% >> +12%, DMG Taken -10% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-19",
+     "title": "Kalea (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +14% >> +18%, DMG Taken -8% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-20",
+     "title": "Karrie (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG -4%",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-21",
+     "title": "Marcel (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-22",
+     "title": "Martis (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +6%",
+     "link": {
+      "type": "hero",
+      "slug": "martis",
+      "name": "Martis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1ff48b9d-ee3f-43da-a4d3-bdc4068377b4-martis-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-23",
+     "title": "Minotaur (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +4% >> +8%",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-24",
+     "title": "Miya (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-25",
+     "title": "Nolan (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken -16% >> -20%",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-26",
+     "title": "Pharsa (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG-6% >> -2%",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-27",
+     "title": "Sora (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +6% >> +12%",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-28",
+     "title": "Uranus (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken +20% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-29",
+     "title": "Valentina (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "(New) DMG Taken -10%",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-30",
+     "title": "X.Borg (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "(New) DMG Taken -4%",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-015-31",
+     "title": "Zhuxin (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +10% >> +16%, DMG Taken -12% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-016",
+   "title": "D. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-016-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Temporarily removed the Card Brawl mode.\nAll the above adjustments are now live on the Advanced Server. Give them a try and share your feedback!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "karina": {
+   "passive": "Shadow Combo",
+   "skill_1": "Dance of Blades",
+   "skill_2": "Dance of Death",
+   "ultimate": "Shadow Assault"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "martis": {
+   "passive": "Asura's Wrath",
+   "skill_1": "Asura Aura",
+   "skill_2": "Mortal Coil",
+   "ultimate": "Decimation"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  }
+ }
+}

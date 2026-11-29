@@ -27,7 +27,7 @@ Ban rate
 
 32.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,80 @@ Eudora calls down lightning on the target area, dealing 540 (+145% Total Magic P
 
 When Thunder's Wrath hits a target affected by Superconductor, it triggers a Thunderburst at the target's location after a short delay, dealing 300 (+100% Total Magic Power) Magic Damage to them.
 
+## Eudora patch history
+
+#### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#eudora)October 14, 2026_▼_Nerf
+
+Eudora was too oppressive in the early to mid game, so we've slightly reduced her Ultimate's damage at all levels.
+
+#### ![](/images/mlbb/skills/eudora-3.webp)Ultimate_▼_
+
+-   Center Area Damage600-1000 (+ 160% Total Magic Power)→540-900 (+ 145% Total Magic Power)
+-   Damage Outside the Center Area300-500 (+ 100% Total Magic Power)→270-450 (+ 90% Total Magic Power)
+-   Delayed Damage330-550 (+ 110% Magic Power)→300-500 (+ 100% Magic Power)
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#eudora)July 2, 2026_▲_Buff
+
+Slightly reduced the hero's Mana Cost.
+
+#### ![](/images/mlbb/skills/eudora-1.webp)Skill 1_▲_
+
+-   Mana Cost60-90→40-65
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#eudora)June 17, 2026_▲_Buff
+
+We've adjusted Eudora's Skill 1 to make triggering lightning chains easier.
+
+#### ![](/images/mlbb/skills/eudora-0.webp)Passive_▲_
+
+-   Superconductor Duration3s→5s
+
+#### ![](/images/mlbb/skills/eudora-1.webp)Skill 1_▲_
+
+-   Cooldown Reduction from Delayed Damage1.5s→half of the skill's cooldown
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#eudora)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have also reduced her skill downtime in the early and mid game.
+
+#### Attributes_◆_
+
+-   Base HP2403→2440
+-   HP Growth173→175
+-   Base Physical Defense19→18
+-   Physical Defense Growth4.2→4
+
+#### ![](/images/mlbb/skills/eudora-1.webp)Skill 1_▲_
+
+-   Cooldown7-5s→5s at all levels
+-   Mana Cost50-70→70-95
+
+#### ![](/images/mlbb/skills/eudora-2.webp)Skill 2_▼_
+
+-   Mana Cost70-95→80-105
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#eudora)January 28, 2026_◆_Adjusted
+
+A mentor of the Magic Academy who excels at mastering thunder power. For the Eudora revamp, we preserved her ability to instantly eliminate single targets while enabling AOE burst or sustained damage through different combos, making her adaptable to more battle scenarios.
+
+#### ![](/images/mlbb/skills/eudora-0.webp)Passive_◆_
+
+-   Superconductor: Eudora's skills inflict Superconductor on heroes and creeps hit, and can trigger additional effects against those already affected by Superconductor.
+
+#### ![](/images/mlbb/skills/eudora-1.webp)Skill 1_◆_
+
+-   Forked Lightning: Eudora casts forked lightning in a fan-shaped area in front, dealing damage to enemies within. If the target is affected by Superconductor, a lightning chain will connect the target to Eudora after dealing damage. The lightning chain deals damage over time and inflicts extra damage when it ends.
+
+#### ![](/images/mlbb/skills/eudora-2.webp)Skill 2_◆_
+
+-   Ball Lightning: Eudora strikes the target with an orb of lightning, reducing their Magic Defense while dealing damage and stunning them. If the target is affected by Superconductor, the lightning orb will bounce to nearby enemies, dealing damage, stunning them, and reducing their Magic Defense.
+
+#### ![](/images/mlbb/skills/eudora-3.webp)Ultimate_◆_
+
+-   Thunder's Wrath: Eudora calls down a blast of lightning on the target area, dealing damage to targets within. If the target is affected by Superconductor, the lightning orb will strike the target's location after a brief delay.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Eudora counters
 
 ### Who counters Eudora
@@ -380,3 +454,7 @@ Tier A, #16 of 133 heroes and #4 among mages. The tier counts how often the hero
 What is the best build for Eudora?
 
 The most popular ranked build: Sky Piercer, Genius Wand and Blood Wings as core items, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition, and Flicker. It wins 54.12% of matches.
+
+When was Eudora last changed?
+
+In patch 2.2.16a (October 14, 2026) Eudora was nerfed.

@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -323,6 +323,30 @@ Cooldown **26 Mana Cost: 60 s**
 
 Cyclops creates a Planetary Sphere that tracks the target enemy hero or creep, dealing 500 (+120% Total Magic Power) Magic Damage and immobilizing them for 0.75-1.5s (scales with Planetary Sphere's travel distance).
 
+## Cyclops patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#cyclops)March 11, 2026_◆_Adjusted
+
+To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1's cooldown and damage, and adjusted Skill 2's damage scaling ratio across the early and late game.
+
+#### Attributes_◆_
+
+-   Base HP2400→2440
+-   HP Growth175.1→175
+-   Physical Defense Growth4.2→4
+
+#### ![](/images/mlbb/skills/cyclops-1.webp)Skill 1_▲_
+
+-   Cooldown8.5s→7.5s
+-   Base Damage275-400→240-400
+
+#### ![](/images/mlbb/skills/cyclops-2.webp)Skill 2_◆_
+
+-   Decay Ratio60%-90% of original damage→60%-80% of original damage
+-   Magic Bonus40%→65%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Cyclops counters
 
 ### Who counters Cyclops
@@ -374,3 +398,7 @@ Tier C, #72 of 133 heroes and #18 among mages. The tier counts how often the her
 What is the best build for Cyclops?
 
 The most popular ranked build: Enchanted Talisman, Concentrated Energy and Glowing Wand as core items, the Mage emblem with Inspire, Festival of Blood and Impure Rage, and Flicker. It wins 57.88% of matches.
+
+When was Cyclops last changed?
+
+In patch 2.1.61 (March 11, 2026) Cyclops was adjusted.

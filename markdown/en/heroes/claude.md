@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -324,6 +324,50 @@ Cooldown **50 Mana Cost: 100 s**
 
 Claude and Dexter rapidly fire at nearby enemies for 3s, dealing 40 (+40% Total Physical Attack) Physical Damage to up to two enemies with each shot (counts as Basic Attack Damage). Claude also gains a 20 (+3% Total Physical Attack) shield each time the Ultimate deals damage to an enemy.
 
+## Claude patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#claude)June 17, 2026_▼_Nerf
+
+Compared to other Marksmen, Claude hits his power spike a bit too early. To address this, we've adjusted the damage composition of his Ultimate, reducing its early-to-mid game damage while keeping its late-game damage unchanged.
+
+#### ![](/images/mlbb/skills/claude-3.webp)Ultimate_▼_
+
+-   Damage120-180 (+ 10% Total Physical Attack)→40-60 (+ 40% Total Physical Attack)
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#claude)April 22, 2026_▼_Nerf
+
+To balance his relatively weak early-game laning capability as a Marksman, we've enhanced his early-game durability. We have also slightly reduced his early to mid game Ultimate burst potential and added a Mana Cost to it for balance.
+
+#### Attributes_▲_
+
+-   Base HP2250→2380
+-   HP Growth133→130
+-   Base Physical Defense14→18
+
+#### ![](/images/mlbb/skills/claude-1.webp)Skill 1_▼_
+
+-   Mana Cost0→35-50
+
+#### ![](/images/mlbb/skills/claude-2.webp)Skill 2_▼_
+
+-   Mana Cost0→90 at all levels (2nd switch does not consume Mana)
+
+#### ![](/images/mlbb/skills/claude-3.webp)Ultimate_▼_
+
+-   Base Damage140-190→120-180
+-   Mana Cost0→100-140
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#claude)March 11, 2026_◆_Adjusted
+
+Fixed some issues and adjusted the damage structure of the Ultimate.
+
+#### ![](/images/mlbb/skills/claude-3.webp)Ultimate_◆_
+
+-   Note: Fixed an issue where the number of hits would be missing at certain Attack Speeds. The number of hits of the Ultimate now scales with Attack Speed.
+-   Attack Effects50%→40%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Claude counters
 
 ### Who counters Claude
@@ -375,3 +419,7 @@ Tier B, #50 of 133 heroes and #9 among marksmen. The tier counts how often the h
 What is the best build for Claude?
 
 The most popular ranked build: Corrosion Scythe, Demon Hunter Sword and Golden Staff as core items, the Fighter emblem with Thrill, Festival of Blood and Quantum Charge, and Purify. It wins 53.49% of matches.
+
+When was Claude last changed?
+
+In patch 2.1.88 (June 17, 2026) Claude was nerfed.

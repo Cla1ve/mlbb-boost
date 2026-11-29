@@ -1,0 +1,551 @@
+{
+ "server": "test",
+ "version": "2.1.80",
+ "slug": "2-1-80-advanced",
+ "title": "Patch Notes 2.1.80",
+ "summary": "Advanced server update increasing many roaming Tank base survival stats, tuning Argus, Aulus, Balmond, Hirara, Ruby and Yin, plus Brawl map changes.",
+ "released": "2026-05-09",
+ "sourceUpdated": "2026-06-25T03:58:23.194Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "Increased the base survival attributes of certain roaming Tank heroes.",
+     "body": "Increased the base survival attributes of certain roaming Tank heroes.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "akai",
+     "title": "Akai",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2560 >> 2660 HP Growth: 243 >> 240",
+     "body": "[Attributes] (↑)\nBase HP: 2560 >> 2660\nHP Growth: 243 >> 240",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "argus",
+     "title": "Argus",
+     "type": "nerf",
+     "summary": "Reduced Argus's regen and damage in the early to mid game, while adding benefits when actively casting his Ultimate. [Passive] (↓) Demonic Slash Base Damage: 100 >> 65",
+     "body": "Reduced Argus's regen and damage in the early to mid game, while adding benefits when actively casting his Ultimate.\n[Passive] (↓)\nDemonic Slash Base Damage: 100 >> 65\nDemonic Slash Basic Regen: 150 >> 80\n[Skill 1] (~)\nEffect Adjustment: The slow effect in the second cast is moved to the first cast.\n[Skill 2] (↓)\nAttack Speed Increase: 50%-100% >> 30%-80%\nBase Damage: 120-240 >> 60-180\n[Ultimate] (↑)\nNew Effect: Actively casting the skill immediately reduces the Ultimate's cooldown by 30%.\nEffect Adjustment: Only damage dealt to heroes during the Ultimate is converted into HP.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2710 >> 2800 HP Growth: 243 >> 280",
+     "body": "[Attributes] (↑)\nBase HP: 2710 >> 2800\nHP Growth: 243 >> 280\nBase Physical Defense: 21 >> 25",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "Reduced the time Aulus needs to reach max Fighting Spirit stacks, while reducing his combat capability at max stacks for balance. [Passive] (↑) Max Stacks: 6 >> 4",
+     "body": "Reduced the time Aulus needs to reach max Fighting Spirit stacks, while reducing his combat capability at max stacks for balance.\n[Passive] (↑)\nMax Stacks: 6 >> 4\n[Ultimate] (↓)\nRemoved the Control Immunity effect during the wider slash.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": "[Skill 2] (↑) Damage: 25-50 (+1.3% Total HP) (+20% Total Physical Attack) >> 30-55 (+1.5% Total HP) (+20% Total Physical Attack)",
+     "body": "[Skill 2] (↑)\nDamage: 25-50 (+1.3% Total HP) (+20% Total Physical Attack) >> 30-55 (+1.5% Total HP) (+20% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "belerick",
+     "title": "Belerick",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2460 >> 2600 Base Physical Defense: 15 >> 20",
+     "body": "[Attributes] (↑)\nBase HP: 2460 >> 2600\nBase Physical Defense: 15 >> 20",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "chip",
+     "title": "Chip",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2481 >> 2600 HP Growth: 207 >> 225",
+     "body": "[Attributes] (↑)\nBase HP: 2481 >> 2600\nHP Growth: 207 >> 225",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "diggie",
+     "title": "Diggie",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Base HP: 2347 >> 2320 HP Growth: 135 >> 140",
+     "body": "[Attributes] (~)\nBase HP: 2347 >> 2320\nHP Growth: 135 >> 140\nBase Physical Defense: 20 >> 15\nPhysical Defense Growth: 3 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "diggie",
+      "name": "Diggie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd37ec98-c7ca-4314-b5b0-cfa8404e542a-diggie-head-icon-1242-1.png"
+    },
+    {
+     "id": "estes",
+     "title": "Estes",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2221 >> 2260 HP Growth: 123 >> 135",
+     "body": "[Attributes] (↑)\nBase HP: 2221 >> 2260\nHP Growth: 123 >> 135",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "gatotkaca",
+     "title": "Gatotkaca",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2520 >> 2600 Base Physical Defense: 10 >> 15",
+     "body": "[Attributes] (↑)\nBase HP: 2520 >> 2600\nBase Physical Defense: 10 >> 15",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Base HP: 2819 >> 2700 Physical Defense Growth: 5 >> 6",
+     "body": "[Attributes] (~)\nBase HP: 2819 >> 2700\nPhysical Defense Growth: 5 >> 6",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "harley",
+     "title": "Harley",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Base Damage per Card: 130-190 >> 120-180",
+     "body": "[Skill 1] (↓)\nBase Damage per Card: 130-190 >> 120-180",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "nerf",
+     "summary": "[Attribute] (↓) Base HP: 2680 >> 2600",
+     "body": "[Attribute] (↓)\nBase HP: 2680 >> 2600",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "nerf",
+     "summary": "Optimized her control experience, increased her early-game cooldowns, and reduced her late-game damage. [Passive] (~) Damage to Minions: 50% >> (30+3*Hero Level)%",
+     "body": "Optimized her control experience, increased her early-game cooldowns, and reduced her late-game damage.\n[Passive] (~)\nDamage to Minions: 50% >> (30+3*Hero Level)%\n[Skill 2] (↓)\nCrimson Maple Damage: 150-300 (+100% Extra Physical Attack) >> 150-241 (+50%-78% Extra Physical Attack)\nCooldown: 4s >> 6s\n[Skill 1] (↓)\nCooldown: 7.5-4.5s >> 9-5.5s\n[Skill 1-2 Combo] (~)\nIncreased dash speed and reduced damage delay, while slightly reducing skill range.\n[Skill 1-2 Combo] (↓)\nReduced the skill range.",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "hylos",
+     "title": "Hylos",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2600 >> 2700 HP Growth: 310 >> 300",
+     "body": "[Attributes] (↑)\nBase HP: 2600 >> 2700\nHP Growth: 310 >> 300\nBase Physical Defense: 17 >> 22\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "johnson",
+     "title": "Johnson",
+     "type": "buff",
+     "summary": "[Attribute] (↑) Base Physical Defense: 27 >> 30",
+     "body": "[Attribute] (↑)\nBase Physical Defense: 27 >> 30",
+     "link": {
+      "type": "hero",
+      "slug": "johnson",
+      "name": "Johnson"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0f91d1b7-20d1-40a3-8dfe-b5ba74b5f487-johnson-head-icon-1242-1.png"
+    },
+    {
+     "id": "khaleed",
+     "title": "Khaleed",
+     "type": "nerf",
+     "summary": "[Attribute] (↓) Base HP: 2600 >> 2550",
+     "body": "[Attribute] (↓)\nBase HP: 2600 >> 2550",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "adjust",
+     "summary": "We want more heroes to work better with Marcel in battle. [Ultimate] (~) New Effect: Heroes affected by the Ultimate can be targeted.",
+     "body": "We want more heroes to work better with Marcel in battle.\n[Ultimate] (~)\nNew Effect: Heroes affected by the Ultimate can be targeted.\nNew Effect: Damage of the frozen projectiles is reduced by 50% after a delay.\nArea Duration: 3s >> 2s",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Passive] (↓) Spell Vamp Ratio: 75% >> 50%. For every 1% HP lost, her Spell Vamp Ratio increases by 1%, up to 150% >> 125%.",
+     "body": "Reverted some buffs from the previous patch.\n[Passive] (↓)\nSpell Vamp Ratio: 75% >> 50%. For every 1% HP lost, her Spell Vamp Ratio increases by 1%, up to 150% >> 125%.\n[Ultimate] (↓)\nTotal Physical Attack Bonus: 300% >> 200%",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "tigreal",
+     "title": "Tigreal",
+     "type": "adjust",
+     "summary": "[Attributes] (~) Base HP: 2581 >> 2700 HP Growth: 307 >> 290",
+     "body": "[Attributes] (~)\nBase HP: 2581 >> 2700\nHP Growth: 307 >> 290\nBase Physical Defense: 20 >> 25\nPhysical Defense Growth: 8 >> 7",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "yin",
+     "title": "Yin",
+     "type": "buff",
+     "summary": "We're optimizing Yin's Ultimate experience by enhancing interaction within his domain and shifting Lieh's combat style to feel more like a fighter. [Ultimate] (↑) Control effects (except Suppress) no longer interrupt the casting of his Ultimate, but Lieh will remain controlled after entering the domain.",
+     "body": "We're optimizing Yin's Ultimate experience by enhancing interaction within his domain and shifting Lieh's combat style to feel more like a fighter.\n[Ultimate] (↑)\nControl effects (except Suppress) no longer interrupt the casting of his Ultimate, but Lieh will remain controlled after entering the domain.\n[Skill 1 (Lieh Form)] (↑)\nRemoved Effect: The first half of the attacks will automatically lock onto nearby enemies.\nCooldown: 20-14s >> 1.5s. The cooldown now starts after the skill ends.\nSlow Effect: 75% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "yin",
+      "name": "Yin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73ddab69-8dbb-46e1-88ba-08ed93cdc8a5-yin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "skill-wheel-aiming-optimizations",
+     "title": "Skill Wheel Aiming Optimizations",
+     "type": "info",
+     "summary": "> Added [Skill Wheel Size] to [Skill Settings], allowing you to adjust the skill wheel size and improve aiming. Added [Skill Wheel Deadzone] to [Skill Settings], allowing you to adjust the deadzone size of the skill joystick. Releasing inside the deadzone triggers Auto-cast. Releasing outside triggers Manual Cast.",
+     "body": ">\nAdded [Skill Wheel Size] to [Skill Settings], allowing you to adjust the skill wheel size and improve aiming.\nAdded [Skill Wheel Deadzone] to [Skill Settings], allowing you to adjust the deadzone size of the skill joystick. Releasing inside the deadzone triggers Auto-cast. Releasing outside triggers Manual Cast.",
+     "link": {
+      "type": "system",
+      "slug": "skill-wheel-aiming-optimizations",
+      "name": "Skill Wheel Aiming Optimizations"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustment",
+   "title": "System Adjustment",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "a-highlights-notification",
+     "title": "A. [Highlights Notification",
+     "type": "info",
+     "summary": "> Adjusted the display time of the secondary notification area when Highlights Notifications are played consecutively.",
+     "body": ">\nAdjusted the display time of the secondary notification area when Highlights Notifications are played consecutively.",
+     "link": {
+      "type": "system",
+      "slug": "a-highlights-notification",
+      "name": "A. [Highlights Notification"
+     },
+     "image": null
+    },
+    {
+     "id": "b-protection-point-and-star-raising-point",
+     "title": "B. [Protection Point and Star-raising Point",
+     "type": "info",
+     "summary": "> We've added exclusive Protection Point and Star-raising Point rewards for Supreme medals. To balance this change, we've adjusted the Star-raising Points and Protection Points for other medals.",
+     "body": ">\nWe've added exclusive Protection Point and Star-raising Point rewards for Supreme medals. To balance this change, we've adjusted the Star-raising Points and Protection Points for other medals.",
+     "link": {
+      "type": "system",
+      "slug": "b-protection-point-and-star-raising-point",
+      "name": "B. [Protection Point and Star-raising Point"
+     },
+     "image": null
+    },
+    {
+     "id": "c-season-achievements",
+     "title": "C. [Season Achievements",
+     "type": "info",
+     "summary": "> Added the feature to share your Season Achievement level and for players to Like shared achievements in MLBB Rising Open and Classic mode. Moved the Season Achievement share button to the chat bar.",
+     "body": ">\nAdded the feature to share your Season Achievement level and for players to Like shared achievements in MLBB Rising Open and Classic mode.\nMoved the Season Achievement share button to the chat bar.",
+     "link": {
+      "type": "system",
+      "slug": "c-season-achievements",
+      "name": "C. [Season Achievements"
+     },
+     "image": null
+    },
+    {
+     "id": "d-battle-achievement-interface",
+     "title": "D. [Battle Achievement Interface",
+     "type": "info",
+     "summary": "> Adjusted the display of the new Battle Achievement interface. It is currently only shown in Ranked, Classic, and MLBB Rising Open.",
+     "body": ">\nAdjusted the display of the new Battle Achievement interface. It is currently only shown in Ranked, Classic, and MLBB Rising Open.",
+     "link": {
+      "type": "system",
+      "slug": "d-battle-achievement-interface",
+      "name": "D. [Battle Achievement Interface"
+     },
+     "image": null
+    },
+    {
+     "id": "e-result-screen",
+     "title": "E. [Result Screen",
+     "type": "info",
+     "summary": "> Optimized the text descriptions and display mechanics for the highlight icons on the 10-player result screen.",
+     "body": ">\nOptimized the text descriptions and display mechanics for the highlight icons on the 10-player result screen.",
+     "link": {
+      "type": "system",
+      "slug": "e-result-screen",
+      "name": "E. [Result Screen"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustment",
+   "title": "Mode Adjustment",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl",
+     "title": "Brawl",
+     "type": "info",
+     "summary": "> [Map Visual Update] The all-new Necrokeep map is here! After the update, the original scene will be replaced with the all-new Necrokeep theme. We hope you enjoy the new map!",
+     "body": ">\n[Map Visual Update]\nThe all-new Necrokeep map is here! After the update, the original scene will be replaced with the all-new Necrokeep theme. We hope you enjoy the new map!\n[Other Adjustments]\n1. Adjusted the purchase time after leaving the Base.\n2. Added a wind current at the Base, allowing players to quickly reach the battlefield. Its cooldown will reset upon resurrection.\n3. The barrel can still be picked up by others after being picked up, and its duration is adjusted to 30s. It will enter a 60s cooldown after being picked up, and can be picked up again once the cooldown is over.",
+     "link": {
+      "type": "other",
+      "slug": "brawl",
+      "name": "Brawl"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "diggie": {
+   "passive": "Young Again",
+   "skill_1": "Auto Alarm Bomb",
+   "skill_2": "Reverse Time",
+   "ultimate": "Time Journey"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "johnson": {
+   "passive": "Electro Airbag",
+   "skill_1": "Impact Wrench",
+   "skill_2": "Electromagnetic Waves",
+   "ultimate": "Full Throttle"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "yin": {
+   "passive": "Leave It to Me",
+   "skill_1": "Charged Punch",
+   "skill_2": "Instant Blast",
+   "ultimate": "My Turn"
+  }
+ }
+}

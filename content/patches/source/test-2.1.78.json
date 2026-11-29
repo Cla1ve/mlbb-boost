@@ -1,0 +1,373 @@
+{
+ "server": "test",
+ "version": "2.1.78",
+ "slug": "2-1-78-advanced",
+ "title": "Patch Notes 2.1.78",
+ "summary": "Advanced server update with major Argus, Masha, Rafaela, Ruby, and Hirara changes, support mana-cost optimization, battlefield effect tests, and highlights notifications.",
+ "released": "2026-04-29",
+ "sourceUpdated": "2026-06-25T03:58:24.221Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "buff",
+     "summary": "Optimized the Mana Cost of her skills. [Skill 1] (↑) Mana Cost: 60-110 >> 60-85",
+     "body": "Optimized the Mana Cost of her skills.\n[Skill 1] (↑)\nMana Cost: 60-110 >> 60-85\n[Skill 2] (↑)\nMana Cost: 90-140 >> 90-115",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "argus",
+     "title": "Argus",
+     "type": "buff",
+     "summary": "We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighter, and enhanced his combat capability in the early-to-mid game for smoother power scaling. We've also given his Ultimate a more powerful effect. [Attributes] (↑) Base Attack: 111 >> 120",
+     "body": "We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighter, and enhanced his combat capability in the early-to-mid game for smoother power scaling. We've also given his Ultimate a more powerful effect.\n[Attributes] (↑)\nBase Attack: 111 >> 120\nBase HP: 2450 >> 2600\nAttack Growth: 6 >> 8\nAttack Speed Growth: 1% >> 2%\nExtra Attack Speed Bonus: 100% >> 80%\n[Passive] (~)\nNew Effect: Demonic Slash has a longer attack range than normal Basic Attacks and allows Argus to dash a short distance.\nAttribute Adjustment: Malice Energy's cap is adjusted to 200.\nDemonic Slash Damage: 180 (+ 80% Total Physical Attack) >> 100 (+50% Total Physical Attack)\nEnergy Regen per Basic Attack: 10 >> 25\nExtra Energy Regen on Crit: 10 >> 25\n[Skill 1] (↑)\nCooldown: 12s >> 12-10s\nNew Effect: The wide slash slows enemies by 40% for 2s.\n[Skill 2] (↑)\nCooldown: 10-8s >> 8-6s\nRemoved Effect: No longer leaves a Cursed Trail.\nNew Effect: If hitting an enemy hero, he gains 50-100% Attack Speed (scales with skill level) for the next 3s, during which Demonic Slash only costs half Malice Energy.\nNew Effect: The damage of this attack can Crit.\n[Ultimate] (~)\nRemoved Effect: Hitting an enemy hero enhances Warmonger.\nNew Effect: The skill will be cast automatically if Argus takes fatal damage when the skill is not on cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "diggie",
+     "title": "Diggie",
+     "type": "adjust",
+     "summary": "Adjusted the Mana Cost of his skills. [Skill 1] (↑) Mana Cost: 70-120 >> 70-95",
+     "body": "Adjusted the Mana Cost of his skills.\n[Skill 1] (↑)\nMana Cost: 70-120 >> 70-95\n[Skill 2] (↓)\nMana Cost: 90 at all levels >> 90-115",
+     "link": {
+      "type": "hero",
+      "slug": "diggie",
+      "name": "Diggie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd37ec98-c7ca-4314-b5b0-cfa8404e542a-diggie-head-icon-1242-1.png"
+    },
+    {
+     "id": "estes",
+     "title": "Estes",
+     "type": "buff",
+     "summary": "Adjusted the hero's early-to-late game power curve and optimized skill mana costs. [Skill 1] (↑) Hybrid Defense Increase: 15-30 >> 15 at all levels (+10% Magic Power)",
+     "body": "Adjusted the hero's early-to-late game power curve and optimized skill mana costs.\n[Skill 1] (↑)\nHybrid Defense Increase: 15-30 >> 15 at all levels (+10% Magic Power)\nMana Cost: 60-120 >> 60-85\n[Skill 2] (↑)\nMana Cost: 80-130 >> 80-105\n[Ultimate] (↑)\nMana Cost: 150-350 >> 140-200",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": "Optimized the Mana Cost of her skills. [Skill 1] (↑) Mana Cost: 90-140 >> 75-100",
+     "body": "Optimized the Mana Cost of her skills.\n[Skill 1] (↑)\nMana Cost: 90-140 >> 75-100\n[Skill 2] (↑)\nMana Cost: 100-150 >> 90-115",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "adjust",
+     "summary": "Revamped and optimized the mechanics of some skills. [Passive] (~) [Crimson/Death] Energy Cap: 4 >> 2. Casting a basic skill no longer costs energy, while casting a combo skill costs 1 stack of energy.",
+     "body": "Revamped and optimized the mechanics of some skills.\n[Passive] (~)\n[Crimson/Death] Energy Cap: 4 >> 2. Casting a basic skill no longer costs energy, while casting a combo skill costs 1 stack of energy.\nRemoved the immobilize effect.\n[Crimson/Death] energy recovery time is the same as Skill 1's cooldown.\n[Skill 1 & 2] (~)\nSwapped their positions and adjusted their cooldowns and damage.\n[Skill 1-2 Combo] (Revamped)\nDashes in the joystick's direction and spins to deal damage and immobilize enemies.\n[Skill 2-1 Combo] (Revamped)\nHirara becomes untargetable and unable to move. After a short delay, she deals massive damage and can then dash in the joystick direction.\n[Ultimate] (Removed)\nHirara only has two skills. Upgrading Skill 2 increases damage, while upgrading Skill 1 reduces cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "adjust",
+     "summary": "Reverted last week's adjustments.",
+     "body": "Reverted last week's adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "buff",
+     "summary": "Improved Masha's early to mid game combat and lane-clearing ability. [Attribute] (↑) Base HP: 1000 >> 1400",
+     "body": "Improved Masha's early to mid game combat and lane-clearing ability.\n[Attribute] (↑)\nBase HP: 1000 >> 1400\n[Skill 1] (↑)\nDamage Bonus: 50% Total Physical Attack >> 70% Total Physical Attack\n[Skill 2] (↑)\nBase Damage: 75-150 >> 120-240",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "mathilda",
+     "title": "Mathilda",
+     "type": "buff",
+     "summary": "Boosted the hero's mid-to-late game damage and optimized skill mana costs. [Skill 1] (↑) Magic Bonus: 80% >> 125%",
+     "body": "Boosted the hero's mid-to-late game damage and optimized skill mana costs.\n[Skill 1] (↑)\nMagic Bonus: 80% >> 125%\n[Ultimate] (↑)\nImpact Damage of Dash: 320-400 >> 320-480\nBase Damage per Wisp: 40 at all levels >> 40-60\nShield's Magic Bonus: 160% >> 180%\nMana Cost: 150-210 >> 120-160",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": "Reduced the cooldown of the respawn skill in the early game, boosted early-game damage, and optimized skill mana costs. [Passive] (↑) Base Cooldown: 40s >> 10s",
+     "body": "Reduced the cooldown of the respawn skill in the early game, boosted early-game damage, and optimized skill mana costs.\n[Passive] (↑)\nBase Cooldown: 40s >> 10s\nCooldown Increase Multiplier (based on target's respawn time): 500% >> 600%\n[Skill 1] (↑)\nBase Damage: 225-400 >> 350-600\n[Skill 2] (↑)\nMana Cost: 80-120 >> 75-100\n[Ultimate] (↑)\nMana Cost: 150-200 >> 120-160",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "buff",
+     "summary": "As a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it. However, her Lifesteal capability when at low HP will remain intact to preserve her core identity. [Passive] (~) Ruby no longer starts with the Spell Vamp.",
+     "body": "As a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it. However, her Lifesteal capability when at low HP will remain intact to preserve her core identity.\n[Passive] (~)\nRuby no longer starts with the Spell Vamp.\nSpell Vamp Ratio: 125% >> 75%. Increases Lifesteal ratio by 1% for every 1% HP lost, up to 150%.\nRemoved the effect where Basic Attacks cannot trigger Lifesteal.\n[Skill 1] (↑)\nScythe Damage: 90 (+70%-130% Total Physical Attack) >> 240-490 (+140% Total Physical Attack)\nShockwave Damage: 90 (+70%-130% Total Physical Attack) >> 120-245 (+70% Total Physical Attack)\n[Ultimate] (↑)\nDamage: 200-480 (+200% Total Physical Attack) >> 600-1200 (+300% Total Physical Attack)\nCooldown: 26-20s >> 40-30s",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "a-ultimate-visual-effect-adjustments-for-certain-heroes",
+     "title": "A. Ultimate Visual Effect Adjustments for Certain Heroes",
+     "type": "info",
+     "summary": "Added and improved the visual effect indicators for the Ultimate of certain heroes:",
+     "body": "Added and improved the visual effect indicators for the Ultimate of certain heroes:",
+     "link": {
+      "type": "system",
+      "slug": "a-ultimate-visual-effect-adjustments-for-certain-heroes",
+      "name": "A. Ultimate Visual Effect Adjustments for Certain Heroes"
+     },
+     "image": null
+    },
+    {
+     "id": "b-control-optimizations",
+     "title": "B. Control Optimizations",
+     "type": "info",
+     "summary": "We've optimized the skill caching logic. The enhanced Basic Attacks of the following heroes will now be cached and no longer be interrupted by skills: Saber, Alucard, Karina, Bane, Clint, Zilong, Lolita, Natalia, Chou, Estes, Hilda, Lapu-Lapu, Gatotkaca, Grock, Argus, Odette, Hylos, Lesley, Gusion, Kaja, Selena, Aldous, Belerick, Thamuz, Harith, Badang, Khufra, Guinevere, Ling, Dyrroth, Masha, Yu Zhong, Khaleed, Mathilda, Phoveus, Aulus, Aamon, Edith, Yin, Julian, Fredrinn...",
+     "body": "We've optimized the skill caching logic. The enhanced Basic Attacks of the following heroes will now be cached and no longer be interrupted by skills: Saber, Alucard, Karina, Bane, Clint, Zilong, Lolita, Natalia, Chou, Estes, Hilda, Lapu-Lapu, Gatotkaca, Grock, Argus, Odette, Hylos, Lesley, Gusion, Kaja, Selena, Aldous, Belerick, Thamuz, Harith, Badang, Khufra, Guinevere, Ling, Dyrroth, Masha, Yu Zhong, Khaleed, Mathilda, Phoveus, Aulus, Aamon, Edith, Yin, Julian, Fredrinn, Nolan, Chip, Lukas, and Kalea.",
+     "link": {
+      "type": "system",
+      "slug": "b-control-optimizations",
+      "name": "B. Control Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "nowhere-to-hide",
+     "title": "Nowhere to Hide",
+     "type": "info",
+     "summary": "Adjusted the locations of Mid Lane Pickable Crystals and removed the ones behind the Lord's location for further testing and data collection.",
+     "body": "Adjusted the locations of Mid Lane Pickable Crystals and removed the ones behind the Lord's location for further testing and data collection.",
+     "link": {
+      "type": "system",
+      "slug": "nowhere-to-hide",
+      "name": "Nowhere to Hide"
+     },
+     "image": null
+    },
+    {
+     "id": "fire-turtle",
+     "title": "Fire Turtle",
+     "type": "info",
+     "summary": "Enhanced the allied Turtle's attributes to make it a greater threat when pushing alone.",
+     "body": "Enhanced the allied Turtle's attributes to make it a greater threat when pushing alone.",
+     "link": {
+      "type": "system",
+      "slug": "fire-turtle",
+      "name": "Fire Turtle"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-hero-adjustments",
+   "title": "Battlefield Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "info",
+     "summary": "Added a visual effect indicator on the Skill 2 button after using the Ultimate.",
+     "body": "Added a visual effect indicator on the Skill 2 button after using the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "ixia",
+     "title": "Ixia",
+     "type": "info",
+     "summary": "Added a visual effect indicator on the Enhanced Basic Attack button after using the Ultimate.",
+     "body": "Added a visual effect indicator on the Enhanced Basic Attack button after using the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "pharsa",
+     "title": "Pharsa",
+     "type": "info",
+     "summary": "Added a visual effect indicator on the Ultimate button after using the Ultimate.",
+     "body": "Added a visual effect indicator on the Ultimate button after using the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "highlights-notification",
+     "title": "Highlights Notification",
+     "type": "info",
+     "summary": "[Update Content] This week, we've released exclusive Highlights Notifications for some roaming heroes. Discover each hero's unique Highlights Notification on the battlefield! We will also continue to monitor the data of the notification area and the new Highlights Notifications, and make adjustments accordingly.",
+     "body": "[Update Content]\nThis week, we've released exclusive Highlights Notifications for some roaming heroes. Discover each hero's unique Highlights Notification on the battlefield!\nWe will also continue to monitor the data of the notification area and the new Highlights Notifications, and make adjustments accordingly.\nMore exclusive Highlights Notifications for other heroes will be released in the future. Stay tuned!",
+     "link": {
+      "type": "system",
+      "slug": "highlights-notification",
+      "name": "Highlights Notification"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "diggie": {
+   "passive": "Young Again",
+   "skill_1": "Auto Alarm Bomb",
+   "skill_2": "Reverse Time",
+   "ultimate": "Time Journey"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  }
+ }
+}

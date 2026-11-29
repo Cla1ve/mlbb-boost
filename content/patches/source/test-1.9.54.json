@@ -1,0 +1,231 @@
+{
+ "server": "test",
+ "version": "1.9.54",
+ "slug": "1-9-54-advanced",
+ "title": "Patch Notes 1.9.54",
+ "summary": "Advanced Server update buffing Revamped Hanzo, tuning Hanabi, Cici and several tanks, and testing Element Eye battlefield effects.",
+ "released": "2025-01-16",
+ "sourceUpdated": "2026-06-25T03:59:08.981Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "We've reduced Hanzo's early-game downtime, eased the stacking difficulty in the mid-to-late game, and significantly boosted his damage output. [Passive] (↑) Passive stacks can now be triggered by [Golden Staff].",
+     "body": "We've reduced Hanzo's early-game downtime, eased the stacking difficulty in the mid-to-late game, and significantly boosted his damage output.\n[Passive] (↑)\nPassive stacks can now be triggered by [Golden Staff].\n[Skill 1 (Hanekage)] (↑)\nExtra Damage at Full Stacks: (12 + 1% of Extra Physical Attack)% of target's Max HP >> (15 + 2% of Extra Physical Attack)% of target's Max HP\n[Skill 2 (Normal and Hanekage Forms)] (↑)\nNew Effect: Inherits 45% of Attack Effects\n[Ultimate] (↑)\nCooldown: 32-18s >> 24-18s",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanabi",
+     "title": "Hanabi",
+     "type": "adjust",
+     "summary": "Hanabi relied heavily on equipment providing extra Attack Speed, and her late-game damage was underwhelming. Therefore, we aim to balance her performance across different game stages and with different equipment builds. [Attributes] (↑) Physical Attack Growth: 7 >> 10",
+     "body": "Hanabi relied heavily on equipment providing extra Attack Speed, and her late-game damage was underwhelming. Therefore, we aim to balance her performance across different game stages and with different equipment builds.\n[Attributes] (↑)\nPhysical Attack Growth: 7 >> 10\n[Passive] (~)\nBounce Damage: First bounce deals 40% of the initial damage: subsequent bounces deal 85% of the previous bounce >> All bounces inherit 30% of the initial damage\n[Skill 2] (↓)\nBase Damage: 450-600 >> 350-600",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": "Floryn could only cast her healing skill when enemies were present. We want to slightly increase her healing range. [Skill 1] (↑) Cast Range: 6 >> 7 (same as Skill 2)",
+     "body": "Floryn could only cast her healing skill when enemies were present. We want to slightly increase her healing range.\n[Skill 1] (↑)\nCast Range: 6 >> 7 (same as Skill 2)",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "buff",
+     "summary": "When Cici's passive Delight failed to sustain damage output, all stacks would be removed instantly. To improve in-game error tolerance, we've adjusted this so that stacks are now reduced gradually instead. [Passive] (↑) Stack Removal: All stacks removed instantly >> 1 stack reduced per second",
+     "body": "When Cici's passive Delight failed to sustain damage output, all stacks would be removed instantly. To improve in-game error tolerance, we've adjusted this so that stacks are now reduced gradually instead.\n[Passive] (↑)\nStack Removal: All stacks removed instantly >> 1 stack reduced per second",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "layla",
+     "title": "Layla",
+     "type": "nerf",
+     "summary": "With the new Malefic Gun, Layla has been performing exceptionally well. We want to preserve her long-range characteristic while slightly toning down her late-game damage output. [Attributes] (↓) Physical Attack Growth: 10 >> 8.5",
+     "body": "With the new Malefic Gun, Layla has been performing exceptionally well. We want to preserve her long-range characteristic while slightly toning down her late-game damage output.\n[Attributes] (↓)\nPhysical Attack Growth: 10 >> 8.5",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "esmeralda",
+     "title": "Esmeralda",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Magic Defense Growth: 4 >> 2.5 [Skill 1] (↑)",
+     "body": "[Attributes] (↓)\nMagic Defense Growth: 4 >> 2.5\n[Skill 1] (↑)\nBase Shield: 400-700 >> 400-1000",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "uranus",
+     "title": "Uranus",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Magic Defense Growth: 4 >> 2.5 [Ultimate] (↑)",
+     "body": "[Attributes] (↓)\nMagic Defense Growth: 4 >> 2.5\n[Ultimate] (↑)\n60% Movement Speed buff, decays to 1096 after 2s >> 60% Movement Speed buff, decays to 20% after 2s",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "baxia",
+     "title": "Baxia",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Magic Defense Growth: 4 >> 2.5 [Skill 2] (↑)",
+     "body": "[Attributes] (↓)\nMagic Defense Growth: 4 >> 2.5\n[Skill 2] (↑)\nCooldown: 10-5s >> 7-5s",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "barats",
+     "title": "Barats",
+     "type": "adjust",
+     "summary": "[Attributes] (↓) Magic Defense Growth: 4 >> 2.5 [Skill 1] (↑)",
+     "body": "[Attributes] (↓)\nMagic Defense Growth: 4 >> 2.5\n[Skill 1] (↑)\nTotal Physical Attack Bonus for Detonation Damage: 160% >> 180%\nOther Adjustments\nTemporarily reverted changes to Kalea, Revamped Yi Sun-shin, Revamped Rafaela, Revamped Gloo, Chip, Leomord, Lord, and Medal Points.",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "Based on previous player feedback, we have optimized the Element Eye's respawn interval and pick-up effects. This Battlefield Effect Test only applies to Ranked matches at Epic rank and above. When entering a match, the system will inform you of the activated battlefield effect for thatch. [Battlefield Effect - Element Eye]",
+     "body": "Based on previous player feedback, we have optimized the Element Eye's respawn interval and pick-up effects.\nThis Battlefield Effect Test only applies to Ranked matches at Epic rank and above. When entering a match, the system will inform you of the activated battlefield effect for thatch.\n[Battlefield Effect - Element Eye]\nFrom 01/17 to 01/18 (Server Time):\nThe Cyclone Eye in the Jungle Area will be replaced by the Element Eye. Element Eyes will respawn at the original Cyclone Eyes' locations in the Jungle Area. Picking them up to gain gliding effects special buffs.\nWe've made the following adjustments:\n1- Element Eye respawn interval: Every 2 minutes >> Every 90 seconds\n2- Duration of special buffs: 90s >> 60s\n3- Gain burst Movement Speed Bonus upon pickup >> Dash a short distance after a brief delay (same as the original Cyclone Eye's effect)",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 01/17/2025 05:01:00 to 01/24/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Aurora, Karina, Lolita, Sun, Akai, Johnson, Alucard, Hylos 6 Extra StarLight Member Heroes: Lesley, X.Borg, Yu Zhong, Thamuz, Hanabi, Bane",
+     "body": "Server Time 01/17/2025 05:01:00 to 01/24/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Aurora, Karina, Lolita, Sun, Akai, Johnson, Alucard, Hylos\n6 Extra StarLight Member Heroes: Lesley, X.Borg, Yu Zhong, Thamuz, Hanabi, Bane",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  }
+ }
+}

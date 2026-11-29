@@ -1,0 +1,281 @@
+{
+ "server": "test",
+ "version": "1.9.84",
+ "slug": "1-9-84-advanced",
+ "title": "Patch Notes 1.9.84",
+ "summary": "Advanced Server update balancing jungle clear speeds, airborne/resilience interactions, emblems and a broad set of hero adjustments.",
+ "released": "2025-05-16",
+ "sourceUpdated": "2026-06-25T03:58:58.684Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we aim to balance creep-clearing speeds across Junglers to reduce significant disparities Due to Airborne now being affected by the new Resilience's effect, we will make adjustments to heroes whose combo relies on Airborne to minimize the impact, while providing other compensatory buffs to heroes whose core feature is Airborne but doesn't affect their combo.",
+     "body": "In this patch, we aim to balance creep-clearing speeds across Junglers to reduce significant disparities\nDue to Airborne now being affected by the new Resilience's effect, we will make adjustments to heroes whose combo relies on Airborne to minimize the impact, while providing other compensatory buffs to heroes whose core feature is Airborne but doesn't affect their combo.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "zetian",
+     "title": "Zetian",
+     "type": "buff",
+     "summary": "Increased her damage in the mid and late game. [Skill 1] (↑) Phoenix Wave Third Hit Magic Power Bonus: 100% >> 120%",
+     "body": "Increased her damage in the mid and late game.\n[Skill 1] (↑)\nPhoenix Wave Third Hit Magic Power Bonus: 100% >> 120%\n[Skill 2] (↑)\nBase Damage: 150-225 + 30% Total Magic Power >> 150-250 + 45% Total Magic Power\n[Odette] (↑)\nReduced Mana Cost and optimized Skill 2 casting experience.\n[Skill 1] (↑)\nMana Cost: 90-140 >> 80-105\n[Skill 2] (↑)\nReduced the foreswing time by 25%.\nRemoved the backswing.\n[Ultimate] (↑)\nMana Cost: 200-280 >> 160-240\n[X.Borg] (↑)\nOptimized X.Borg's team fight performance in mid and late game and increased the effectiveness of his perfect Ultimate.\n[Ultimate] (↑)\nNumber of Rotations: 7 >> 14\nRotation Damage: 200 + 130% Extra Physical Attack + 90% Total Magic Power >> 100 + 65% ExtraPhysical Attack + 45% Total Magic Power\nNew Effect: Firaga Supplies touched during Ultimate will not be absorbed. When Ultimate ends, all nearby Firaga Supplies will be absorbed immediately.\n[Lukas] (↓)\nSlightly reduced Lukas's early game mobility and Ultimate cast frequency.\n[Passive] (↓)\nResolve Gained per Second: 1 >> 0.5\n[Skill 2] (↓)\nCooldown: 12-8s >> 14-8s\n[Ultimate] (↑)\nExtra Resolve Gained: 0.5-1.5 >> 1-2\n[Hayabusa] (↓)\nHayabusa's combo reward is disproportionately high compared to its difficulty, making him an almost insurmountable threat to back-row heroes in high-rank matches. His marks should test the player's skill more while offering greater rewards.\n[Passive] (↓)\nHayabusa can now only apply one stack of Shadow Mark each time.\n[Ultimate] (~)\nBase Damage: 140 + 50% Extra Physical Attack >> 140 + 40% Extra Physical Attack\nExtra Damage: 70-140 >> 90-150\nExtra Damage Bonus: 40% Extra Physical Attack >> 40%-60% Extra Physical Attack\n[Terizla] (↑)\nTerizla has been absent from the meta for a while. To bring him back into the spotlight, we've increased Skill 2's early-game damage against minions and reduced Skill 1's late-game cooldown.\n[Skill 1] (↑)\nCooldown: 9s at all levels >> 9-7s\n[Skill 2] (↑)\nDamage to Minions: 70%-100% >> 80%-100%\n[Paquito] (↑)\nPaquito's cooldowns in the late game felt too long when his skills missed, so we've reduced his late-game skill cooldowns accordingly.\n[Skill 1] (↑)\nCooldown: Fixed 7s >> 7-6s\n[Skill 2] (↑)\nCooldown: 8.5-6.5s >> 8.5-6s\n[Ultimate] (↑)\nCooldown: 18-15s >> 18-12s\n[Benedetta] (↑)\nAfter dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the feel of her Enhanced Basic Attack combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage.\n[Passive] (↑)\nSlightly increased Sword Intent gained after dealing damage with Basic Attacks and skills. Now requires only 3 hits from Basic Attacks or skills to fully charge Blade Intent.\n[Yu Zhong] (↑)\nYu Zhong's HP recovery from his Passive was inefficient due to his flight path in the current patch.\nWe've optimized his flight path and speed to improve his HP recovery efficiency.\n[Passive] (↑)\nOptimized the efficiency of lost HP recovery.\n[Ultimate] (↑)\nHP Boost: 600-1400 >> 1000-2000\nNew Effect: Increases Max HP while recovering an equal amount of HP.\nReverted the Base Damage increase of Ultimate.\n[Gord] (↓)\nAfter last week's optimization, Gord's Skill 1 performance exceeded our expectations, so we're reverting some of the changes.\n[Skill 1] (↓)\nReverted the decrease of foreswing time.\n[Ling] (↑)\nDue to the new Resilience's effect affecting Airborne, enemies can escape more easily after being knocked airborne. We're adding a Slow Effect to compensate for this change.\n[Ultimate] (1)\nNew Effect: Slows hit targets by 40% for 1.5s.\n[Vale] (↑)\nThe new Resilience's effect has affected Vale's combo of Skill 2 into Ultimate. We'll compensate by increasing the Airborne Duration of his Skill 2.\n[Skill 2] (↑)\nAirborne Duration: 0.6s >> 0.8s\n[Khufra] (↑)\nThe new Resilience's effect on Airborne has impacted Khufra's combo (Skill 1 into Ultimate). To compensate, we've reduced the backswing of his Skill 1.\n[Skill 1] (↑)\nReduced the backswing time by 60% when hitting heroes.\n[Atlas] (↑)\nAs Atlas's core mechanic relies on Airborne, he has been impacted by the new Resilience's effect. To compensate, we're improving his Passive's trigger speed.\n[Passive] (↑)\nTime Needed to Freeze Enemies in Frigid Breath: 3s >> 2s\n[Freya] (↓)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Freya's creep-clearing speed is a bit too fast.\n[Passive] (↓)\nNew Effect: Freya's Basic Attacks only deal 75% damage to Creeps.\n[Alpha] (↓)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Alpha's creep-clearing speed is a bit too fast.\n[Passive] (↓)\nNew Effect: This skill only deals 75% damage to Creeps.\n[Alucard] (↑)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Alucard's creep-clearing speed is a bit too slow.\n[Passive] (↑)\nNew Effect: As a Demon Hunter, all of Alucard's damage against Creeps is increased by 15%.\n[Sun] (↑)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Sun's creep-clearing speed is a bit too slow.\n[Passive] (↑)\nNew Effect: Sun or his Doppelgangers' Basic Attack damage against Creeps is increased by 50.\n[Saber] (↑)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Saber's creep-clearing speed is a bit too slow.\n[Skill 1] (↑)\nRemoved Effect: Orbiting Swords only deal 50% damage to Creeps.\n[Lancelot] (↓)\nSlightly reverted previous buffs.\n[Skill 1] (↓)\nBase Damage: 200-325 >> 150-275\nCooldown: 10-8s >> 14-10s\n[Nolan] (↓)\nSlightly reverted previous buffs.\n[Passive] (↓)\nBase Damage: 280 >> 240\n[Aamon] (↓)\nPartially reverted previous buffs, but reduced the Ultimate cooldown.\n[Skill 1] (↓)\nCooldown: 6.5-5s >> 7-5.5s\n[Skill 2] (↓)\nCooldown: 10.5-8s >> 11.5-9s\n[Ultimate] (↑)\nCooldown: 55-45s >> 50-40s\n[Roger] (↓)\nSlightly reverted previous buffs\n[Ultimate] (↓)\nCooldown: 6-4.5s >> 7.5-4.5s",
+     "link": {
+      "type": "hero",
+      "slug": "zetian",
+      "name": "Zetian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc56ebc1-90cc-4171-9a80-ab15855e9910-zetian-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "The 2025 New Battlefield Effects are here! We've upgraded the visual effects and made other adjustments: adding a cooldown to the Free Roaming devices and significantly expanding the current's coverage in Rushing Torrent. We'll continue to optimize both visual effects and gaming experience. Due to special testing requirements, this feature will only be available to selected players. The battlefield effect rules are as follows:",
+     "body": "The 2025 New Battlefield Effects are here! We've upgraded the visual effects and made other adjustments: adding a cooldown to the Free Roaming devices and significantly expanding the current's coverage in Rushing Torrent. We'll continue to optimize both visual effects and gaming experience.\nDue to special testing requirements, this feature will only be available to selected players.\nThe battlefield effect rules are as follows:\nThe battlefield effect is now available in both Classic and Ranked matches. The effect for each match is random.\nAfter matchmaking is successful, you'll be notified of the battlefield effect for the current match. During hero selection, tap the small icon to view the effect description.\nThe battlefield effect will activate immediately when the match starts and remain active until the end of the match.\nThe Battlefield Effects tested in this patch are as follows:\nBoulder Shatter: Multiple obstacles on the map become thinned or broken, making them easier to pass through. Heroes without movement skills can now move more freely.\nDanger at Every Turn: Existing bushes on the map are extended and new ones are added, providing more opportunities for ambush.\nFree Roaming: Two rapid movement devices have been added near the Base, enabling quick returns to lanes or flanking enemies during Base defense.\nRushing Torrent: The River's speed-up effect now extends into parts of the Jungle Area. When the Turtle/Lord is alive, the river will permanently flow toward their location, making it easier for heroes to participate in contests for the neutral map objectives.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "jungling-adjustments",
+     "title": "Jungling Adjustments",
+     "type": "adjust",
+     "summary": "To balance creep-clearing speeds across Junglers, we've increased the damage ratio of Blessed Jungling Boots while making individual adjustments to heroes with particularly fast or slow creep-clearing speeds (see Hero Adjustments section for details).",
+     "body": "To balance creep-clearing speeds across Junglers, we've increased the damage ratio of Blessed Jungling Boots while making individual adjustments to heroes with particularly fast or slow creep-clearing speeds (see Hero Adjustments section for details).",
+     "link": {
+      "type": "system",
+      "slug": "jungling-adjustments",
+      "name": "Jungling Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "blessed-jungling-boots",
+     "title": "Blessed Jungling Boots",
+     "type": "buff",
+     "summary": "Base Damage per Second: 25 > 40 (damage is increased by 100% for non-Marksman heroes)",
+     "body": "Base Damage per Second: 25 > 40 (damage is increased by 100% for non-Marksman heroes)",
+     "link": {
+      "type": "system",
+      "slug": "blessed-jungling-boots",
+      "name": "Blessed Jungling Boots"
+     },
+     "image": null
+    },
+    {
+     "id": "creeps",
+     "title": "Creeps",
+     "type": "info",
+     "summary": "Base HP of Molten Fiend, Thunder Fenrir, Fire Beetle, Horned Lizard, and Lava Golem increased by 13%.",
+     "body": "Base HP of Molten Fiend, Thunder Fenrir, Fire Beetle, Horned Lizard, and Lava Golem increased by 13%.",
+     "link": {
+      "type": "system",
+      "slug": "creeps",
+      "name": "Creeps"
+     },
+     "image": null
+    },
+    {
+     "id": "jungle-area",
+     "title": "Jungle Area",
+     "type": "new",
+     "summary": "New Effect: Junglers take 15% less damage in the allied Jungle Area. Damage taken by allied heroes in enemy Jungle Area: 20% >> 15%",
+     "body": "New Effect: Junglers take 15% less damage in the allied Jungle Area.\nDamage taken by allied heroes in enemy Jungle Area: 20% >> 15%",
+     "link": {
+      "type": "system",
+      "slug": "jungle-area",
+      "name": "Jungle Area"
+     },
+     "image": null
+    },
+    {
+     "id": "emblems",
+     "title": "Emblems",
+     "type": "info",
+     "summary": "As Emblems are a crucial part of the battle experience, we have made balance adjustments based on their recent statistics and performance. We hope these changes will encourage more diverse Emblem choices.",
+     "body": "As Emblems are a crucial part of the battle experience, we have made balance adjustments based on their recent statistics and performance. We hope these changes will encourage more diverse Emblem choices.",
+     "link": {
+      "type": "system",
+      "slug": "emblems",
+      "name": "Emblems"
+     },
+     "image": null
+    },
+    {
+     "id": "fighter-emblems",
+     "title": "Fighter Emblems",
+     "type": "buff",
+     "summary": "We aim to enhance Fighters' sustained combat capability.",
+     "body": "We aim to enhance Fighters' sustained combat capability.",
+     "link": {
+      "type": "system",
+      "slug": "fighter-emblems",
+      "name": "Fighter Emblems"
+     },
+     "image": null
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "buff",
+     "summary": "Spell Vamp: 10% >> 12% Hybrid Defense: 6 > 8",
+     "body": "Spell Vamp: 10% >> 12%\nHybrid Defense: 6 > 8",
+     "link": {
+      "type": "system",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "weapons-master",
+     "title": "Weapons Master",
+     "type": "buff",
+     "summary": "Attack Increase: 5% >> 6%",
+     "body": "Attack Increase: 5% >> 6%",
+     "link": {
+      "type": "system",
+      "slug": "weapons-master",
+      "name": "Weapons Master"
+     },
+     "image": null
+    },
+    {
+     "id": "hero-ban",
+     "title": "Hero Ban",
+     "type": "info",
+     "summary": "Banned Hero This Week: Ling",
+     "body": "Banned Hero This Week: Ling",
+     "link": {
+      "type": "system",
+      "slug": "hero-ban",
+      "name": "Hero Ban"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "killing-spree",
+     "title": "Killing Spree",
+     "type": "buff",
+     "summary": "Lost HP Recovery: 15% >> 20% Movement Speed: 20% >> 25%",
+     "body": "Lost HP Recovery: 15% >> 20%\nMovement Speed: 20% >> 25%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "killing-spree",
+      "name": "Killing Spree"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/808c721a-1676-4067-a86b-9975e4499391-killing-spree-icon-1242-1.png"
+    },
+    {
+     "id": "festival-of-blood",
+     "title": "Festival of Blood",
+     "type": "buff",
+     "summary": "Max Stacks: 8 > 6",
+     "body": "Max Stacks: 8 > 6",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "festival-of-blood",
+      "name": "Festival of Blood"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/a76e4c87-0b07-41fd-a981-3150f3ccb4e7-festival-of-blood-icon-1242-1.png"
+    },
+    {
+     "id": "wilderness-blessing",
+     "title": "Wilderness Blessing",
+     "type": "nerf",
+     "summary": "Movement Speed Increase: 10% >> 8%",
+     "body": "Movement Speed Increase: 10% >> 8%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "wilderness-blessing",
+      "name": "Wilderness Blessing"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/d964ab76-20f9-4332-8d64-14aa36f6f2a0-wilderness-blessing-icon-1242-1.png"
+    },
+    {
+     "id": "bargain-hunter",
+     "title": "Bargain Hunter)",
+     "type": "nerf",
+     "summary": "Purchase Discount: 95% >> 96%",
+     "body": "Purchase Discount: 95% >> 96%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "bargain-hunter",
+      "name": "Bargain Hunter"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/26cb95a0-ef6d-49d2-ae46-6ce29339dfc0-bargain-hunter-icon-1242-1.png"
+    },
+    {
+     "id": "quantum-charge",
+     "title": "Quantum Charge",
+     "type": "nerf",
+     "summary": "Cooldown: 8s > 10s",
+     "body": "Cooldown: 8s > 10s",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "quantum-charge",
+      "name": "Quantum Charge"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/a89f8e45-0a67-442b-9d03-6427cad39285-quantum-charge-icon-1242-1.png"
+    },
+    {
+     "id": "fatal",
+     "title": "Fatal",
+     "type": "nerf",
+     "summary": "Crit Damage: 10% >> 8%",
+     "body": "Crit Damage: 10% >> 8%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "fatal",
+      "name": "Fatal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/fd5c1ed9-4208-48c3-b278-d59aacb27895-fatal-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zetian": {
+   "passive": "Celestial Armament",
+   "skill_1": "Phoenix Strike",
+   "skill_2": "Phoenix Descent",
+   "ultimate": "Fury of the Phoenix"
+  }
+ }
+}

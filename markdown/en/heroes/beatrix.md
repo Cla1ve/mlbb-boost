@@ -27,7 +27,7 @@ Ban rate
 
 0.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -342,6 +342,31 @@ Beatrix must then choose two from the crate to serve as her primary and secondar
 
 Her weapon selection is interrupted if she commits any action or is controlled during this period.
 
+## Beatrix patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#beatrix)April 22, 2026_◆_Adjusted
+
+To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Movement Speed, which was significantly higher than that of other Marksmen. For balance, we've also optimized her Ultimate so it can inherit Lifesteal.
+
+#### Attributes_▼_
+
+-   Movement Speed257→245
+-   Base HP2280→2380
+-   HP Growth170→160
+-   Base Physical Defense20→18
+-   Base Physical Attack110→115
+-   Physical Attack Growth9.5→11
+
+#### ![](/images/mlbb/skills/beatrix-0.webp)Passive_▲_
+
+-   New Effect: Beatrix gains extra Spell Vamp equal to 100% of her Lifesteal.
+
+#### ![](/images/mlbb/skills/beatrix-4.webp)Ultimate_▲_
+
+-   Wesker's Ultimate Spell Vamp Ratio50%→100%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Beatrix counters
 
 ### Who counters Beatrix
@@ -393,3 +418,7 @@ Tier C, #70 of 133 heroes and #13 among marksmen. The tier counts how often the 
 What is the best build for Beatrix?
 
 The most popular ranked build: Blade of Despair, Malefic Gun and Sea Halberd as core items, the Marksman emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 51.55% of matches.
+
+When was Beatrix last changed?
+
+In patch 2.1.67 (April 22, 2026) Beatrix was adjusted.

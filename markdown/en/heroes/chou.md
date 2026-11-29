@@ -27,7 +27,7 @@ Ban rate
 
 1.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,48 @@ Chou strikes a roundhouse kick at the target enemy hero, dealing them 400 (+200%
 
 Cast the skill again to chase up the target, dealing a total of 480 (+240% Extra Physical Attack) Physical Damage.
 
+## Chou patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#chou)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/chou-0.webp)Passive_◆_
+
+-   Enhanced Basic Attack damage180% Total Physical Attack→120 + (16 × hero level) (+100% Total Physical Attack)
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#chou)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/chou-1.webp)Skill 1_▲_
+
+-   Base Damage Per Hit180/200/220/240/260/280→165/190/220/255/295/340
+
+#### ![](/images/mlbb/skills/chou-3.webp)Ultimate_◆_
+
+-   Roundhouse Kick Damage400/500/600 (+ 200% Extra Physical Attack)→175/240/350 (+ 160% Total Physical Attack)
+-   Chase Damage480/580/680 (+ 240% Extra Physical Attack)→215/280/390 (+ 200% Total Physical Attack)
+
+#### [Patch 2.1.67a](https://boostmlbb.ru/en/patches/2-1-67a.html#chou)May 14, 2026_▲_Buff
+
+We've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can immediately follow up with an enhanced Basic Attack.
+
+#### Attribute_▲_
+
+-   Basic Attack Range1.4→1.6
+
+#### ![](/images/mlbb/skills/chou-1.webp)Skill 1_▲_
+
+-   Note: Removed the backswing. A Basic Attack can now be used immediately after the skill.
+
+#### ![](/images/mlbb/skills/chou-3.webp)Ultimate_▲_
+
+-   Cooldown34s at all levels→36-30s
+-   Base Damage400-500→400-600
+-   Chase Damage480-580→480-680
+-   Second-Phase Knockback Distance1.5→1.15
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Chou counters
 
 ### Who counters Chou
@@ -372,3 +414,7 @@ Tier B, #47 of 133 heroes and #14 among fighters. The tier counts how often the 
 What is the best build for Chou?
 
 The most popular ranked build: Blade of the Heptaseas, Blade of Despair and Malefic Roar as core items, the Assassin emblem with Thrill, Master Assassin and Concussive Blast, and Flicker. It wins 51.17% of matches.
+
+When was Chou last changed?
+
+In patch 2.1.67a (May 14, 2026) Chou was buffed. The test server (2.2.36) already has another adjusted coming.

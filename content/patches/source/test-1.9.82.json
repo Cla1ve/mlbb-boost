@@ -1,0 +1,178 @@
+{
+ "server": "test",
+ "version": "1.9.82",
+ "slug": "1-9-82-advanced",
+ "title": "Patch Notes 1.9.82",
+ "summary": "Advanced Server update adding Zetian and tuning many assassins, marksmen, supports and fighters after battlefield and resilience changes.",
+ "released": "2025-05-09",
+ "sourceUpdated": "2026-06-25T03:58:59.402Z",
+ "sections": [
+  {
+   "key": "new-hero",
+   "title": "New Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "zetian",
+     "title": "Zetian",
+     "type": "info",
+     "summary": "Hero Feature: Recognized by the Heavens and cherished by her people, the Celestial Empress of the Cadia Riverands ascends to bring peace to the mortal realm. This hero is free to use for a limited time and is currently not for sale on the Advanced Server. [Passive - Celestial Armament]",
+     "body": "Hero Feature: Recognized by the Heavens and cherished by her people, the Celestial Empress of the\nCadia Riverands ascends to bring peace to the mortal realm. This hero is free to use for a limited time and is currently not for sale on the Advanced Server.\n[Passive - Celestial Armament]\n[Phoenix Crown]: Zetian gains increased Spell Vamp after hitting enemy heroes with [Phoenix Strike]\nand [Phoenix Descent].\n[Celestial Robe]: The power of the Phoenix Spirit periodically protects Zetian, knocking back and stunning any enemy heroes who dare to approach, dealing Magic Damage and granting Zetian a Shield.\n[Skill 1 - Phoenix Strike]\nZetian unleashes a [Phoenix Wave] in the target direction. If it hits an enemy, she automatically casts the next [Phoenix Wave], up to 3 times. Zetian can cast other skills during this process. The third [Phoenix Wave] hits a larger area and includes a small pull effect.\n[Skill 2 - Phoenix Descent]\nZetian summons a [Phoenix Spirit] at the target location, dealing Magic Damage and applying a brief low effect to enemies in the area. The [Phoenix Spirit] hovers at the location for 3s, dealing sustained Magic Damage to enemies in a range and reducing enemies’ Magic Defense. While the [Phoenix Spirit] is active, Zetian can use this skill again to command the [Phoenix Spirit] to charge toward a designated location, dealing Magic Damage and applying a brief slow effect upon arrival.\n[Ultimate - Fury of the Phoenix]\nZetian grants all allied heroes a Movement Speed increase that gradually decays over 3 seconds, while unleashing divine retribution upon all enemy heroes, dealing Magic Damage and stunning them on hit. During this time, Zetian gains vision of all enemy heroes. She can cast other skills while channeling this ability.",
+     "link": {
+      "type": "hero",
+      "slug": "zetian",
+      "name": "Zetian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc56ebc1-90cc-4171-9a80-ab15855e9910-zetian-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "lunox",
+     "title": "Lunox",
+     "type": "buff",
+     "summary": "Currently, Lunox cannot quickly switch to Order state and cast her Ultimate while Power of Chaos is enhanced. We want to enrich her combo options by allowing her to end the Chaos state early and switch to Order state to cast her Ultimate when needed. [Skill 3 (Power of Chaos: Darkening)] (↑) Now, while Power of Chaos is enhanced, Skill 1 (Starlight Pulse) shares a shorter cooldown with Skill 1 (Chaos Assault). However, using Starlight Pulse will interrupt the Power of Chao...",
+     "body": "Currently, Lunox cannot quickly switch to Order state and cast her Ultimate while Power of Chaos is enhanced. We want to enrich her combo options by allowing her to end the Chaos state early and switch to Order state to cast her Ultimate when needed.\n[Skill 3 (Power of Chaos: Darkening)] (↑)\nNow, while Power of Chaos is enhanced, Skill 1 (Starlight Pulse) shares a shorter cooldown with Skill 1 (Chaos Assault). However, using Starlight Pulse will interrupt the Power of Chaos enhancement\n[Aamon] (↑)\nWe aim to add hit-and-run gameplay options for Aamon without affecting his overall skill cast frequency and sustained enhanced Basic Attack damage output, giving him more strategic flexibility in the mid-to-late game.\nWe are aware of the controversy surrounding these changes. We will continue monitoring data from the Advanced Server along with player feedback. Below are the changes compared to Aamon on the Official Server.\n[Passive] (~)\nSpeed Boost: 60% >> 80%\nAll enhanced Basic Attacks reduce all skill cooldowns by 0.5s > The first enhanced Basic Attack after leaving the Camouflage state reduces all skill cooldowns by 1s.\n[Skill 1] (↑)\nCooldown: 7s at all levels » 6.5-5s\nArmor Charge Interval in the Camouflage State: 1s >> 0.5s\nReduced the foreswing time by 25%\nRemoved Effect: Casting a skill will charge the armor.\nFixed an issue where Aamon threw his shards with the next Enhanced Basic Attack after reaching 4 charges.\n[Skill 2] (↑)\nCooldown: 13 - 11s >> 10.5-8s\n[Kalea] (↓)\nSlightly nerfed early-to-mid game damage output.\n[Passive] (↓)\nSecond Enhanced Basic Attack Base Damage: 300 > 200\nBase Damage: 250-400 >> 200-350\n[Skill 1] (↓)\nBase Damage: 250-400 >> 200-350\n[Gusion] (~)\nPartially reverted adjustments to the Ultimate's Cooldown and increased error tolerance when retreating.\n[Ultimate] (~)\nCooldown: 20-12s > 24-16s\nSecond-phase dashing speed and distance increased by 33%\n[Lancelot] (↑)\nIncreased early-to-mid-game damage output.\n[Passive] (↑)\nDuration: 4s >> 5s\n[Skill 1] (↑)\nBase Damage: 100-250 >> 200-325\n[Nolan] (↑)\nIncreased early-to-mid-game damage.\n[Passive] (↑)\nBase Damage: 220 >> 280\n[Karina] (↓)\nReverted the cooldown adjustment from the previous patch.\n[Skill 1] (↓)\nCooldown: 7-5.5s > > 7s at all levels\n[Roger] (↑)\nRoger has been underperforming in the current patch. We will improve the control experience of his\nBasic Attacks and skills in human form, while adjusting his Ultimate cooldown.\n[Basic Attack] (↑)\nRemoved Basic Attack backswing in human form.\n[Skill 1] (↑)\nReduced the foreswing time of Skill 1 in human form by 20%\nReduced the backswing time of Skill 1 in human form by 25%\n[Ultimate] (↑)\nCooldown: 9-4.5s >> 6-4.5s\n[Yi Sun-shin] (↑)\nReduced Yii Sun-shin's downtime when Ultimate is unavailable.\n[Ultimate] (↑)\nCooldown: 72-60s >> 60s at all levels\nDuration: 10s >> 15s\n[Floryn] (↓)\n[Ultimate] (↓)\nIncreased healing received by all allies: 20% >> 12%\n[Benedetta] (↑)\nWhen Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash.\nTherefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly.\n[Passive] (↑)\nShortened the detection time for entering the Swordout state when holding the Basic Attack button to improve state transition speed.\n[Yu Zhong] (↑)\nIn the mid-to-late game, Yu Zhong in his Black Dragon form struggles to pose a real threat to enemies, so we’ve increased his damage output and Max HP in this form during the mid-to-late game.\n[Ultimate] (↑)\nBase Damage: 180-310 >> 200-400\nHP Boost: 600-1000 >> 600-1400\n[Selena] (↓)\nWe're glad to see Selena back in the spotlight. The increased flight speed of Abyssal Arrow has allowed her to pose a greater threat to enemies.\nHowever, the frequent use of Abyssal Arrow in the late game would lead to a negative experience for the opposing team. Therefore, we've decided to increase the Ultimate's cooldown in the mid-to-late game.\n[Ultimate] (↓)\nCooldown: 5.5-4s >> 5.5s at all levels\n[Minotaur] (↑)\nWe want to enhance Minotaur's survivability to better reflect his massive size.\n[Attributes] (↑)\nBase Physical Defense: 18 > 23\nBase Magic Defense: 10 >> 15\n[Skill 2] (↑)\nHP Recovery from lost HP while Enraged: 5% > 10%\n[Ruby] (↑)\nWe want to make Ruby's Spell Vamp more distinctive compared to other Fighters.\n[Passive] (↑)\nBase Spell Vamp: 5% >> 6%-20% (scales with level)\nDefense Increase After Dashing: 9-30 >> 8-25\n[Diggie] (↑)\nPractice makes perfect, the little owl can now cast skills more quickly.\n[Skill 1] (↑)\nSlightly reduced the foreswing time.\nRemoved skill backswing.\n[Skill 2] (↑)\nSlightly reduced the foreswing time\nSlightly reduced the backswing time.\n[Aldous] (↑)\nAldous's Mana Costs are too high compared to other Fighters, so we're making some optimizations.\n[Skill 1] (↑)\nMana Cost: 60-85 > 45-60\n[Lukas] (↓)\nGiven this \"beast’s\" outstanding performance in the Exp Lane, we have decided to implement some nerfs to him.\n[Passive] (↓)\nNo longer retains the Resolve upon death in Sacred Beast form\n[Skill 1] (↓)\nBase Damage: 270-570 > 220-520\n[Gord] (↑)\nGord struggles to defend himself and counter enemies when they charge at him. Therefore, we've optimized the cast speed of Skill 1 at close range, allowing Gord to stun nearby enemies for self defense or counterattacks.\n[Skill 1] (↑)\nOptimized the targeting logic for nearby enemies, allowing faster hits on close-range targets\nReduced the foreswing time by 20%\nFlying Speed: 12.5 >> 14\n[Kagura] (↑)\nAs Kagura is a high-difficulty burst-type Mage with high mobility, we want to give her more opportunities to find her rhythm and pull off highlight-worthy plays in the early-to-mid game.\n[Passive] (↑)\nShield: 280 + 50% of Total Magic Power >> 450 + 80% of Total Magic Power\n[Skill 2 (with Seimei Umbrella)] (↑)\nNew Effect: Gain a brief Control Immunity effect when removing debuffs from self.\n[Kimmy] (~)\nFixed an issue where the Ultimate's slow effect wasn't working. To prevent the Ultimate from being overpowered, its damage has been reduced.\n[Ultimate] (~)\nFixed an issue where the 75% slow effect from the second-phase damage wasn't working\nReduced Ultimate damage by 25%\n[Minsitthar] (↑)\nIncreased burst damage capability in the early-to-mid game\nBase Damage: 300 > 400\nBasic Regen: 300 >> 400\n[Arlott] (↑)\nEnhanced HP Regen in the mid-to-late game\nHP Regen: 70-270 >> 70-350",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "This week, we will be closing the 2025 new battlefield effect test and continuing to test the new Battlefield Draft effect instead. The art assets for this battlefield effect are in the testing phase and do not represent the final quality. We will continue to optimize this battlefield effect. The Battlefield Effect Test only applies to Ranked matches at Master rank and above. When entering a match, the system will inform you of the Battlefield Effects in effect for that ma...",
+     "body": "This week, we will be closing the 2025 new battlefield effect test and continuing to test the new Battlefield Draft effect instead. The art assets for this battlefield effect are in the testing phase and do not represent the final quality. We will continue to optimize this battlefield effect.\nThe Battlefield Effect Test only applies to Ranked matches at Master rank and above. When entering a match, the system will inform you of the Battlefield Effects in effect for that match.\nAfter the previous test, we noticed that it is too easy for the Lord to successfully retreat, putting excessive pressure on the team that initiated the attack on the Lord. Therefore, we will focus on optimizing this aspect of the gameplay experience.\nAdjustment Details:\nHP threshold for Lord's retreat mechanism: 30% >> 20%\nLord's pre-retreat casting time: 3s >> 4s; Impact Damage during retreat: 100% Attack + 10% of target's Max HP >> 20% Altack + 8% of target's Max HP\nSummoned Lord’s special throwing skill range: 5 Units >> 3 units; skill cooldown: 5s >> 8s\nTo align with the adjusted Creep Respawn Timer, buff duration from killing Scavenger Crab and Lithowanderer: 60s >> 45s\nBattlefield Effect Details:\nWe aim to intensify the competition for the Lord and neutral Creeps in the River, making combat more exciting. The Lord is now more dangerous, and killing Lithowanderers or Scavenger Crabs will grant additional bonus effects.\nNew Damage Skill of the Neutral Lord: Every 3 seconds, the Lord locks onto 1 nearby hero and deals Extra Damage.\nNew Retreat Mechanism of the Natural Lord: When HP drops below 20%, the Lord will attempt to retreat to another area of the River. If successful, the Lord enters a weakened state and becomes easier to kill.\nNew Special Ability of the Summoned Lord: Heroes near the Summoned Lord can use a special skill to throw themselves to a designated position around the Lord.\nLithowanderer Changes: Increased Movement Speed Bonus for the killer. During this time, heroes gain a passive skill 10 detect nearby hidden enemy heroes. However, Stone Roamers will no longer spawn.\nEXP Scavenger Crab Changes: Gains Damage Reduction when HP falls below 50%. The killer gains additional benefits: increased Max HP and a SHield when at low HP.\nGold Scavenger Crab Changes: Gains Extra Damage, Attack Speed, and Movement Speed Bonus when HP falls below 50%. The killer gains additional benefits: increased Adaptive Attack and Attack Speed, dealing Extra Damage and slowing enemy heroes when attacking them.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-divine-justice",
+     "title": "Unique Passive - Divine Justice",
+     "type": "info",
+     "summary": "HP Regen: 50 + 40% of Total Physical Attack >> 60 + 50% of Total Physical Attack",
+     "body": "HP Regen: 50 + 40% of Total Physical Attack >> 60 + 50% of Total Physical Attack",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-divine-justice",
+      "name": "Unique Passive - Divine Justice"
+     },
+     "image": null
+    },
+    {
+     "id": "optimization",
+     "title": "Optimization",
+     "type": "info",
+     "summary": "Enhanced Crowd Control Effects: Optimized the Ul display when heroes are under crowd control effects to improve clarity during combat. New Skill Duration Timer: A timer will now appear to the left of the HP bar when crucial persistent skills are activated to improve combat clarity",
+     "body": "Enhanced Crowd Control Effects: Optimized the Ul display when heroes are under crowd control\neffects to improve clarity during combat.\nNew Skill Duration Timer: A timer will now appear to the left of the HP bar when crucial persistent skills are activated to improve combat clarity\nFlicker: Optimized the landing position detection when using the Flicker Battle Spell near walls to prevent displacement issues.\nOptimized the casting experience of short-range Ultimate skills with long foreswing animation, making them interruptible only by Suppression. These skills include: Arlott's Ultimate, Kadita's Ultimate, Khufra’s Ultimate and Lapu-Lapu’s Skill 1 after activating Ultimate.",
+     "link": {
+      "type": "system",
+      "slug": "optimization",
+      "name": "Optimization"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where Balmond's Skill 2, Balmond's Ultimate, Dyrroth's Ultimate, Aulus's Ultimate and Fredrinn's Ultimate could not be interrupted by Suppression. Fixed an issue where heroes with Retribution received more rewards from Creeps than intended. (This change will slow down the time it takes for fast jungling heroes to reach Level 4.)",
+     "body": "Fixed an issue where Balmond's Skill 2, Balmond's Ultimate, Dyrroth's Ultimate, Aulus's Ultimate and Fredrinn's Ultimate could not be interrupted by Suppression.\nFixed an issue where heroes with Retribution received more rewards from Creeps than intended. (This change will slow down the time it takes for fast jungling heroes to reach Level 4.)",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-5-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "[Highlight Notification] The highlight notification system is now available for testing on the Advanced Server. Your impressive crowd control, crucial healing, and instant kills will be broadcast to all teammates! There are 10 different types of highlights for you to discover.",
+     "body": "[Highlight Notification]\nThe highlight notification system is now available for testing on the Advanced Server. Your impressive crowd control, crucial healing, and instant kills will be broadcast to all teammates! There are 10 different types of highlights for you to discover.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "endless-battle",
+     "title": "Endless Battle",
+     "type": "buff",
+     "summary": "Further increased sustainability provided by this equipment",
+     "body": "Further increased sustainability provided by this equipment",
+     "link": {
+      "type": "item",
+      "slug": "endless-battle",
+      "name": "Endless Battle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bc7815f5-3948-4c65-ae43-081fb0c1d363-endless-battle-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/09/2025 05:01:00 to 05/16/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Lylia, Arlott, Granger, Kimmy, Aurora, Leomord, Karrie, Valir 6 Extra StarLight Member Heroes: Leomord, Lesley, Franco, Masha, Aldous, Yi Sun-shin",
+     "body": "Server Time 05/09/2025 05:01:00 to 05/16/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Lylia, Arlott, Granger, Kimmy, Aurora, Leomord, Karrie, Valir\n6 Extra StarLight Member Heroes: Leomord, Lesley, Franco, Masha, Aldous, Yi Sun-shin",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zetian": {
+   "passive": "Celestial Armament",
+   "skill_1": "Phoenix Strike",
+   "skill_2": "Phoenix Descent",
+   "ultimate": "Fury of the Phoenix"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  }
+ }
+}

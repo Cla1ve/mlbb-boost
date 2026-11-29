@@ -27,7 +27,7 @@ Ban rate
 
 0.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,42 @@ Cooldown **36 Mana Cost: 120 s**
 
 Harley casts a magic ring of fire at an enemy hero, dealing 200 (+60% Total Magic Power) Magic Damage and a 40% slow effect that decays to 15% after 1.5s. The ring will stay around the target, during which Harley can hit the ring to damage the target. The ring will explode after 4s, dealing Magic Damage equal to 200 (+50% Total Magic Power) plus 30% of the damage taken by the target while the ring was active.
 
+## Harley patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#harley)June 17, 2026_▼_Nerf
+
+Slightly reduced Skill 2's mobility.
+
+#### ![](/images/mlbb/skills/harley-2.webp)Skill 2_▼_
+
+-   Cooldown8-6s→9-7s
+-   Skill Cost75-0→75-100
+
+#### [Patch 2.1.67a](https://boostmlbb.ru/en/patches/2-1-67a.html#harley)May 14, 2026_▼_Nerf
+
+Reduced the hero's mid-game burst damage to lower his snowball potential.
+
+#### ![](/images/mlbb/skills/harley-1.webp)Skill 1_▼_
+
+-   Base Damage per Card130-210→120-180
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#harley)November 4, 2025_▲_Buff
+
+Enhanced his mobility and the controls of his Ultimate.
+
+#### ![](/images/mlbb/skills/harley-2.webp)Skill 2_▲_
+
+-   Cooldown11-8s→8-6s
+-   New Effect: Returning to the hat's location with Skill 2 no longer cancels the Movement Speed boost.
+
+#### ![](/images/mlbb/skills/harley-3.webp)Ultimate_▲_
+
+-   New Effect: The ring of fire will no longer be blocked by enemy heroes.
+-   Foreswing0.4s→0.33s
+-   Slow EffectSlow enemy heroes by 40% for 1.5s→Slow enemy heroes by 40% for 1.5s, decaying to 15% after 1.5s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Harley counters
 
 ### Who counters Harley
@@ -381,3 +417,7 @@ Tier B, #45 of 133 heroes and #9 among assassins. The tier counts how often the 
 What is the best build for Harley?
 
 The most popular ranked build: Concentrated Energy, Genius Wand and Glowing Wand as core items, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage, and Flameshot. It wins 48.89% of matches.
+
+When was Harley last changed?
+
+In patch 2.1.88 (June 17, 2026) Harley was nerfed.

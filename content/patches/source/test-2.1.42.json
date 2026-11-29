@@ -1,0 +1,295 @@
+{
+ "server": "test",
+ "version": "2.1.42",
+ "slug": "2-1-42-advanced",
+ "title": "Patch Notes 2.1.42",
+ "summary": "Advanced Server update buffing Joy, Ling, Mathilda and Minsitthar while adjusting Angela, Baxia, Benedetta, Luo Yi, Yi Sun-shin, Yve and Zhuxin.",
+ "released": "2025-12-12",
+ "sourceUpdated": "2026-06-25T03:58:38.213Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "nerf",
+     "summary": "Reverted the previous cooldown reduction of Skill 1 when attached. [Skill 1] (↓) Cooldown Reduction When Attached: 60% >> 50%",
+     "body": "Reverted the previous cooldown reduction of Skill 1 when attached.\n[Skill 1] (↓)\nCooldown Reduction When Attached: 60% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "baxia",
+     "title": "Baxia",
+     "type": "nerf",
+     "summary": "Slightly reduced his damage in the early to mid game. [Skill 2] (↓) Base Damage: 180-255 >> 140-265",
+     "body": "Slightly reduced his damage in the early to mid game.\n[Skill 2] (↓)\nBase Damage: 180-255 >> 140-265",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "adjust",
+     "summary": "We need more time to monitor and refine the recent adjustments to Benedetta, so we are temporarily reverting the previous changes to her Passive's foreswing and damage. [Passive] (~) Reverted the reduced foreswing of Swordout Slash.",
+     "body": "We need more time to monitor and refine the recent adjustments to Benedetta, so we are temporarily reverting the previous changes to her Passive's foreswing and damage.\n[Passive] (~)\nReverted the reduced foreswing of Swordout Slash.\nSwordout Slash Damage: 200% Total Physical Attack >> 215% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "joy",
+     "title": "Joy",
+     "type": "buff",
+     "summary": "Enhanced combat capability after casting Ultimate. [Ultimate] (↑) Spell Vamp Ratio: 50% >> 100%",
+     "body": "Enhanced combat capability after casting Ultimate.\n[Ultimate] (↑)\nSpell Vamp Ratio: 50% >> 100%\nSpell Vamp Ratio on Hitting All Beats: 40% >> 25%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "ling",
+     "title": "Ling",
+     "type": "buff",
+     "summary": "Slightly increased benefits from Attack Speed equipment. [Attribute] (↑) Attack Speed Ratio: 40% >> 60%",
+     "body": "Slightly increased benefits from Attack Speed equipment.\n[Attribute] (↑)\nAttack Speed Ratio: 40% >> 60%",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "luo-yi",
+     "title": "Luo Yi",
+     "type": "buff",
+     "summary": "Optimized the hero's Mana Cost and skill cast frequency in the mid and late game. [Skill 2] (↑) Mana Cost: 120-170 >> 75-100",
+     "body": "Optimized the hero's Mana Cost and skill cast frequency in the mid and late game.\n[Skill 2] (↑)\nMana Cost: 120-170 >> 75-100\nCooldown: 12s at all levels >> 12-10s",
+     "link": {
+      "type": "hero",
+      "slug": "luo-yi",
+      "name": "Luo Yi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c091443-f27b-46bc-8127-90b510b5143c-luo-yi-head-icon-1242-1.png"
+    },
+    {
+     "id": "mathilda",
+     "title": "Mathilda",
+     "type": "buff",
+     "summary": "Increased the hero's damage in the mid to late game. [Skill 1] (↑) Subsequent Damage Decay Ratio: 40% >> 40%-60%",
+     "body": "Increased the hero's damage in the mid to late game.\n[Skill 1] (↑)\nSubsequent Damage Decay Ratio: 40% >> 40%-60%",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "minsitthar",
+     "title": "Minsitthar",
+     "type": "buff",
+     "summary": "Enhanced Ultimate's utility. [Ultimate] (↑) Slow Effect: 20% >> 30%",
+     "body": "Enhanced Ultimate's utility.\n[Ultimate] (↑)\nSlow Effect: 20% >> 30%\nCooldown: 60s-50s >> 55s-45s",
+     "link": {
+      "type": "hero",
+      "slug": "minsitthar",
+      "name": "Minsitthar"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/63c56429-bae8-4ad7-b738-39302ebfb6e4-minsitthar-head-icon-1242-1.png"
+    },
+    {
+     "id": "yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "nerf",
+     "summary": "Slightly reduced the hero's utility. [Ultimate] (↓) Cooldown: 60s >> 70s",
+     "body": "Slightly reduced the hero's utility.\n[Ultimate] (↓)\nCooldown: 60s >> 70s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "nerf",
+     "summary": "Yve's long cast range and Movement Speed Boost gave her excessive kiting ability, so we've made some adjustments. [Skill 1] (↓) Cast Range: 5.7 >> 5.5",
+     "body": "Yve's long cast range and Movement Speed Boost gave her excessive kiting ability, so we've made some adjustments.\n[Skill 1] (↓)\nCast Range: 5.7 >> 5.5\nMovement Speed Boost: 55% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": "Further reduced the control effect but increased the damage. (Due to visual effect adjustments, her skins will be temporarily disabled.) [Skill 2] (~) Duration of Soul Snare's Stack Cooldown & Increased Damage: 4s >> 6s",
+     "body": "Further reduced the control effect but increased the damage. (Due to visual effect adjustments, her skins will be temporarily disabled.)\n[Skill 2] (~)\nDuration of Soul Snare's Stack Cooldown & Increased Damage: 4s >> 6s",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "overdrive-mode-returns",
+     "title": "Overdrive Mode Returns",
+     "type": "new",
+     "summary": "To meet Summoners' expectations, Overdrive Mode will return soon with new heroes. Available Time: Limited full-day access starting 12/12/2025.",
+     "body": "To meet Summoners' expectations, Overdrive Mode will return soon with new heroes.\nAvailable Time: Limited full-day access starting 12/12/2025.",
+     "link": {
+      "type": "other",
+      "slug": "overdrive-mode-returns",
+      "name": "Overdrive Mode Returns"
+     },
+     "image": null
+    },
+    {
+     "id": "guide",
+     "title": "Guide",
+     "type": "info",
+     "summary": "The system will randomly assign two heroes to players, selected from owned heroes, mode-specific free heroes, and heroes unlocked by trial cards.",
+     "body": "The system will randomly assign two heroes to players, selected from owned heroes, mode-specific free heroes, and heroes unlocked by trial cards.",
+     "link": {
+      "type": "other",
+      "slug": "guide",
+      "name": "Guide"
+     },
+     "image": null
+    },
+    {
+     "id": "new-heroes",
+     "title": "New Heroes",
+     "type": "new",
+     "summary": "Added new random heroes: Alice, Bane, Yi Sun-shin, Hilda, Lapu-Lapu, Karrie, Harley, Grock, Diggie, Zhask, Valir, Uranus, Kaja, Selena, Lunox, Kimmy, Minsitthar, Kadita, Faramis, Khufra, Terizla, Lylia, Baxia, Masha, Gloo, Aulus, Aamon, Valentina, Fredrinn, Joy, Arlott, Ixia, Nolan, Chip, Kalea, and Obsidia.",
+     "body": "Added new random heroes: Alice, Bane, Yi Sun-shin, Hilda, Lapu-Lapu, Karrie, Harley, Grock, Diggie, Zhask, Valir, Uranus, Kaja, Selena, Lunox, Kimmy, Minsitthar, Kadita, Faramis, Khufra, Terizla, Lylia, Baxia, Masha, Gloo, Aulus, Aamon, Valentina, Fredrinn, Joy, Arlott, Ixia, Nolan, Chip, Kalea, and Obsidia.",
+     "link": {
+      "type": "other",
+      "slug": "new-heroes",
+      "name": "New Heroes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "event-adjustments",
+   "title": "Event Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "notice-on-schedule-adjustment-for-the-free-elite-skin-event",
+     "title": "Notice on Schedule Adjustment for the Free Elite Skin Event",
+     "type": "info",
+     "summary": "As the test sample size for the Free Elite Skin event has reached the required threshold, the event, originally scheduled to end at 23:59:59 on 12/25/2025 (Server Time), will now end earlier at 23:59:59 on 12/14/2025 (Server Time). Players who were unable to obtain the skin chest due to the shortened event period need not worry. We will review participation records dated 12/14. If you have not obtained the skin chest by the end of the event, we will reissue it to eligible...",
+     "body": "As the test sample size for the Free Elite Skin event has reached the required threshold, the event, originally scheduled to end at 23:59:59 on 12/25/2025 (Server Time), will now end earlier at 23:59:59 on 12/14/2025 (Server Time).\nPlayers who were unable to obtain the skin chest due to the shortened event period need not worry. We will review participation records dated 12/14. If you have not obtained the skin chest by the end of the event, we will reissue it to eligible players after the event ends.",
+     "link": {
+      "type": "event",
+      "slug": "notice-on-schedule-adjustment-for-the-free-elite-skin-event",
+      "name": "Notice on Schedule Adjustment for the Free Elite Skin Event"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "luo-yi": {
+   "passive": "Duality",
+   "skill_1": "Dispersion",
+   "skill_2": "Rotation",
+   "ultimate": "Diversion"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "minsitthar": {
+   "passive": "Mark of the King",
+   "skill_1": "Spear of Glory",
+   "skill_2": "Shield Assault",
+   "ultimate": "King's Calling"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  }
+ }
+}

@@ -27,7 +27,7 @@ Ban rate
 
 37.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,22 @@ Carmilla casts Curse of Blood on the target location, slowing enemies hit by 50%
 
 When a linked enemy takes damage or becomes controlled, all the other linked targets take 50% of the damage and become controlled for 100% of the duration. Enemies can move away from one another to break the link.
 
+## Carmilla patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#carmilla)June 17, 2026_▲_Buff
+
+Greatly increased Carmilla's threat when closing in on enemies in the early game and optimized the growth curve of her Passive.
+
+#### ![](/images/mlbb/skills/carmilla-1.webp)Skill 1_▲_
+
+-   Base Damage65-130→85-135
+
+#### ![](/images/mlbb/skills/carmilla-0.webp)Passive_▲_
+
+-   Stolen Hybrid Defense7-11→6-13
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Carmilla counters
 
 ### Who counters Carmilla
@@ -376,3 +392,7 @@ Tier S, #8 of 133 heroes and #2 among tanks. The tier counts how often the hero 
 What is the best build for Carmilla?
 
 The most popular ranked build: Cursed Helmet, Dominance Ice and Antique Cuirass as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Petrify. It wins 57.42% of matches.
+
+When was Carmilla last changed?
+
+In patch 2.1.88 (June 17, 2026) Carmilla was buffed.

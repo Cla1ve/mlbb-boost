@@ -1,0 +1,162 @@
+{
+ "server": "test",
+ "version": "2.1.44",
+ "slug": "2-1-44-advanced",
+ "title": "Patch Notes 2.1.44",
+ "summary": "Advanced Server update adding Marcel, releasing Revamped Eudora, and tuning Lapu-Lapu, Mathilda, Yve and mode tests.",
+ "released": "2025-12-18",
+ "sourceUpdated": "2026-06-25T03:58:37.497Z",
+ "sections": [
+  {
+   "key": "overview",
+   "title": "Overview",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "overview-overview-0-0",
+     "title": "Overview Overview",
+     "type": "info",
+     "summary": "Advanved server update released on December 18, 2025 (Server Time)",
+     "body": "Advanved server update released on December 18, 2025 (Server Time)",
+     "link": {
+      "type": "other",
+      "slug": "overview-overview",
+      "name": "Overview Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "new-revamped-heroes",
+   "title": "New & Revamped Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "new",
+     "summary": "Marcel & Clemar, two souls in one body. The perfect coordination between the photographer and the camera will bring a brand-new experience to the Land of Dawn! Hero Feature: An agile Support hero with two souls who uses unique photography skills to roam and control the battlefield. [Passive - Platinum Snap]",
+     "body": "Marcel & Clemar, two souls in one body. The perfect coordination between the photographer and the camera will bring a brand-new experience to the Land of Dawn!\nHero Feature: An agile Support hero with two souls who uses unique photography skills to roam and control the battlefield.\n[Passive - Platinum Snap]\nMarcel's camera, Clemar, will automatically snap photos of nearby enemy heroes, dealing True Damage and granting a shield to Marcel and an allied hero.\nMarcel's Basic Attacks deal damage based on his Hybrid Defense but cannot Crit. Marcel cannot benefit from extra Attack Speed, and Extra HP will be converted into Hybrid Defense.\n[Skill 1: Framed Moment]\nClemar focuses on an area around Marcel, slowing enemy heroes in range. After a duration, he completes the shot, dealing AOE Damage and immobilizing enemies.\n[Skill 2: Tracking Shot]\nMarcel enters the Tracking Haste state, gaining Movement Speed, which increases further when moving toward enemy heroes. Use Again within the duration to dash in the target direction. If Framed Moment is active, Clemar will remain at the original location.\n[Ultimate: Golden Hour]\nAfter a short delay, Clemar takes a wide-angle shot of the target area for 3s, putting all units in the area into Stasis except Marcel. All targets in range are immobilized and immune to damage from anyone other than Marcel.",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "adjust",
+     "summary": "With this revamp, we aim to retain Eudora's single-target burst damage while introducing a new sustained damage playstyle based on Cooldown Reduction. [Passive] (↓) Superconductor Duration: 5s >> 3s",
+     "body": "With this revamp, we aim to retain Eudora's single-target burst damage while introducing a new sustained damage playstyle based on Cooldown Reduction.\n[Passive] (↓)\nSuperconductor Duration: 5s >> 3s\n[Skill 1] (↑)\nNew Effect: If the lightning chain deals additional damage when it ends, reduce this skill's cooldown by 1.5s.\n[Ultimate] (↓)\nCooldown: 26-20s >> 32-26s",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "lapu-lapu",
+     "title": "Lapu-Lapu",
+     "type": "nerf",
+     "summary": "We're restricting the hero's access to his Ultimate. [Ultimate] (↓) Cooldown: 20-15s >> 26-20s",
+     "body": "We're restricting the hero's access to his Ultimate.\n[Ultimate] (↓)\nCooldown: 20-15s >> 26-20s",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    },
+    {
+     "id": "mathilda",
+     "title": "Mathilda",
+     "type": "nerf",
+     "summary": "Reverted some buffs made in the previous patch. [Skill 1] (↓) Subsequent Damage Decay Ratio: 40%-60% >> 40%-50%",
+     "body": "Reverted some buffs made in the previous patch.\n[Skill 1] (↓)\nSubsequent Damage Decay Ratio: 40%-60% >> 40%-50%",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "adjust",
+     "summary": "Reverted the movement speed boost of Skill 1, and reduced the Base Movement Speed instead. [Attribute] (↓) Base Movement Speed: 255 >> 245",
+     "body": "Reverted the movement speed boost of Skill 1, and reduced the Base Movement Speed instead.\n[Attribute] (↓)\nBase Movement Speed: 255 >> 245\n[Skill 1] (↑)\nMovement Speed Boost: 40% >> 55%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustment",
+   "title": "Mode Adjustment",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "overdrive",
+     "title": "Overdrive",
+     "type": "info",
+     "summary": "To align with Clint's overall adjustments, removed the effect of converting Attack Speed to Attack from his Passive.",
+     "body": "To align with Clint's overall adjustments, removed the effect of converting Attack Speed to Attack from his Passive.",
+     "link": {
+      "type": "other",
+      "slug": "overdrive",
+      "name": "Overdrive"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  }
+ }
+}

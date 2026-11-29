@@ -1,0 +1,397 @@
+{
+ "server": "test",
+ "version": "2.1.88",
+ "slug": "2-1-88-advanced",
+ "title": "Patch Notes 2.1.88",
+ "summary": "Advanced server balance patch focused on Hilda, Khaleed, Marcel, Argus, Aulus, Claude, Ling, Paquito, Phoveus, and other hero tuning.",
+ "released": "2026-06-05",
+ "sourceUpdated": "2026-06-25T03:58:19.730Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "argus",
+     "title": "Argus",
+     "type": "adjust",
+     "summary": "Improved Argus's turret pushing ability, but slightly reduced his late-game Attack Speed. [Passive] (↑) New Effect: Argus gains Malice Energy when attacking Turrets.",
+     "body": "Improved Argus's turret pushing ability, but slightly reduced his late-game Attack Speed.\n[Passive] (↑)\nNew Effect: Argus gains Malice Energy when attacking Turrets.\n[Skill 2] (↓)\nAttack Speed Increase: 30%-80% >> 30%-55%",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "[Passive] (↑) Enhanced Basic Attack Base Damage: 120 >> 160",
+     "body": "[Passive] (↑)\nEnhanced Basic Attack Base Damage: 120 >> 160",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "nerf",
+     "summary": "Slightly reverted previous buffs to this hero. [Skill 2] (↓) Total HP Damage Bonus: 1.4% >> 1.3%",
+     "body": "Slightly reverted previous buffs to this hero.\n[Skill 2] (↓)\nTotal HP Damage Bonus: 1.4% >> 1.3%",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "carmilla",
+     "title": "Carmilla",
+     "type": "nerf",
+     "summary": "Slightly reduced the previous buff to Skill 1, but it remains a clear improvement over the official server version. [Skill 1] (↓) Base Damage: 100-150 >> 85-135",
+     "body": "Slightly reduced the previous buff to Skill 1, but it remains a clear improvement over the official server version.\n[Skill 1] (↓)\nBase Damage: 100-150 >> 85-135",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "nerf",
+     "summary": "Compared to other Marksmen, Claude hits his power spike a bit too early. To address this, we've adjusted the damage composition of his Ultimate, reducing its early-to-mid game damage while keeping its late-game damage unchanged. Additionally, we've reverted the previous nerf to Skill 2's cooldown. [Skill 2] (↑) Cooldown: 14-11.5s >> 13-10.5s",
+     "body": "Compared to other Marksmen, Claude hits his power spike a bit too early. To address this, we've adjusted the damage composition of his Ultimate, reducing its early-to-mid game damage while keeping its late-game damage unchanged. Additionally, we've reverted the previous nerf to Skill 2's cooldown.\n[Skill 2] (↑)\nCooldown: 14-11.5s >> 13-10.5s\n[Ultimate] (↓)\nDamage: 120-180 (+ 10% Total Physical Attack) >> 40-60 (+40% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "nerf",
+     "summary": "[Ultimate] (↓) Cooldown: 34-26s >> 44-28s",
+     "body": "[Ultimate] (↓)\nCooldown: 34-26s >> 44-28s",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "harley",
+     "title": "Harley",
+     "type": "nerf",
+     "summary": "Slightly reduced Skill 2's mobility. [Skill 2] (↓) Cooldown: 8-6s >> 9-7s",
+     "body": "Slightly reduced Skill 2's mobility.\n[Skill 2] (↓)\nCooldown: 8-6s >> 9-7s\nSkill Cost: 75-0 >> 75-100",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": "Slightly reverted previous nerfs to this hero. [Attributes] (↑) Base Physical Attack: 103 >> 123",
+     "body": "Slightly reverted previous nerfs to this hero.\n[Attributes] (↑)\nBase Physical Attack: 103 >> 123\nPhysical Attack Growth: 8 >> 6.85",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "kaja",
+     "title": "Kaja",
+     "type": "info",
+     "summary": "Temporarily reverted the adjustments to Kaja.",
+     "body": "Temporarily reverted the adjustments to Kaja.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "kalea",
+     "title": "Kalea",
+     "type": "nerf",
+     "summary": "[Skill 2] (↓) Cooldown: 13-11s >> 16-13s",
+     "body": "[Skill 2] (↓)\nCooldown: 13-11s >> 16-13s",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "khaleed",
+     "title": "Khaleed",
+     "type": "buff",
+     "summary": "Slightly reverted previous nerfs to this hero. [Attribute] (↑) Base HP: 2550 >> 2600",
+     "body": "Slightly reverted previous nerfs to this hero.\n[Attribute] (↑)\nBase HP: 2550 >> 2600\n[Skill 1] (↑)\nPhysical Bonus per Hit: 120% Total Physical Attack >> 130% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "ling",
+     "title": "Ling",
+     "type": "nerf",
+     "summary": "Reverted some buffs made in the previous patch. [Skill 2] (↓) Cooldown: 2s at all levels >> 2.5-2s",
+     "body": "Reverted some buffs made in the previous patch.\n[Skill 2] (↓)\nCooldown: 2s at all levels >> 2.5-2s\nEnergy Cost: 30 >> 35",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "adjust",
+     "summary": "Removed Marcel's out-of-combat Regen, but significantly increased his Basic Regen and balanced his early-game damage. [Attributes] (↑) Base HP Regen: 12.4 per second >> 22.4 per second",
+     "body": "Removed Marcel's out-of-combat Regen, but significantly increased his Basic Regen and balanced his early-game damage.\n[Attributes] (↑)\nBase HP Regen: 12.4 per second >> 22.4 per second\n[Passive] (↓)\nRemoved Effect: Gains 300% HP Regen when out of combat.\n[Skill 1] (↓)\nBase Damage: 450-700 >> 350-700",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "info",
+     "summary": "Temporarily reverted the adjustments to Masha.",
+     "body": "Temporarily reverted the adjustments to Masha.",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "info",
+     "summary": "Temporarily reverted the adjustments to Odette.",
+     "body": "Temporarily reverted the adjustments to Odette.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "paquito",
+     "title": "Paquito",
+     "type": "nerf",
+     "summary": "We're happy to see Paquito back in action, but he's currently a bit too strong. We've slightly reduced his early-to-mid game combat and lane-clearing power, but he remains a strong pick. [Passive] (↓) Enhanced Skill's Extra Damage to Minions: (10 + 1.3*Hero Level)% >> (2*Hero Level)%",
+     "body": "We're happy to see Paquito back in action, but he's currently a bit too strong. We've slightly reduced his early-to-mid game combat and lane-clearing power, but he remains a strong pick.\n[Passive] (↓)\nEnhanced Skill's Extra Damage to Minions: (10 + 1.3*Hero Level)% >> (2*Hero Level)%\nDamage Reduction After Casting Enhanced Skill: (10 + 1.3*Hero Level)% >> (2*Hero Level)%",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "phoveus",
+     "title": "Phoveus",
+     "type": "nerf",
+     "summary": "Slightly reduced the hero's laning ability in the early game. [Attributes] (~) Base HP: 2650 >> 2550",
+     "body": "Slightly reduced the hero's laning ability in the early game.\n[Attributes] (~)\nBase HP: 2650 >> 2550\nBase Physical Attack: 132 >> 120\nBase Physical Defense: 25 >> 20",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "other-adjustments",
+     "title": "Other Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Other Adjustments",
+     "link": {
+      "type": "system",
+      "slug": "other-adjustments",
+      "name": "Other Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "layla-skill-description-optimization",
+     "title": "Layla Skill Description Optimization",
+     "type": "info",
+     "summary": "Optimized the descriptions of Layla's Skill 2 and Passive to better match the actual effects and make them easier to understand.",
+     "body": "Optimized the descriptions of Layla's Skill 2 and Passive to better match the actual effects and make them easier to understand.",
+     "link": {
+      "type": "system",
+      "slug": "layla-skill-description-optimization",
+      "name": "Layla Skill Description Optimization"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/hero-head-icon/layla-head-icon.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "season-achievements",
+     "title": "Season Achievements",
+     "type": "info",
+     "summary": "After last week's Season Achievement update, we noticed that progress in some lane tracks was advancing too fast. We have revised the tasks and requirements for each lane. During the testing phase, Season Achievement points and levels may change. Thank you for your understanding.",
+     "body": "After last week's Season Achievement update, we noticed that progress in some lane tracks was advancing too fast. We have revised the tasks and requirements for each lane. During the testing phase, Season Achievement points and levels may change. Thank you for your understanding.",
+     "link": {
+      "type": "system",
+      "slug": "season-achievements",
+      "name": "Season Achievements"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  }
+ }
+}

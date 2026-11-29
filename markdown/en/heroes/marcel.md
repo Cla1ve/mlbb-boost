@@ -27,7 +27,7 @@ Ban rate
 
 69.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,93 @@ Golden Hour resets the cooldown of Platinum Snap for each enemy hero.
 
 Allied heroes with the Platinum Snap shield can move freely within the area.
 
+## Marcel patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#marcel)September 16, 2026_◆_Adjusted
+
+Improved Marcel's skill synergy with other heroes, allowing him to work better with a wider range of heroes. As a balance adjustment, we've slightly reduced his early-game damage and skill cast frequency. Marcel can now interrupt skills that require selecting a target location before dealing damage (e.g., Eudora's Ultimate and Vexana's Skill 2).
+
+#### ![](/images/mlbb/skills/marcel-1.webp)Skilll 1_▼_
+
+-   Base Damage350-700→300-650
+-   Cooldown12.5-10s→15-12s
+
+#### ![](/images/mlbb/skills/marcel-2.webp)Skilll 2_▼_
+
+-   Cooldown12.5-10s→15-12s
+
+#### ![](/images/mlbb/skills/marcel-3.webp)Ultimate_▲_
+
+-   Location-targeted skills can now be frozen by "Golden Hour".
+-   Cooldown74-62s→90-66s
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#marcel)June 17, 2026_◆_Adjusted
+
+We aim to reduce the negative experience of facing Marcel's excessive crowd control, while giving him more chances to showcase his individual skills or coordinate with more heroes.
+
+#### Attributes_▲_
+
+-   Base Physical Defense25→30
+-   Base Magic Defense15→20
+-   Base HP2740→2950
+-   Physical Defense Growth2→1.5
+-   Magic Defense Growth1→0.5
+-   HP Growth200→160
+-   Base HP Regen12.4 per second→22.4 per second
+
+#### ![](/images/mlbb/skills/marcel-0.webp)Passive_◆_
+
+-   Removed Effect: Basic Attack cannot Crit.
+-   Removed EffectCannot benefit from extra Attack Speed→Can partially benefit from extra Attack Speed
+-   Removed Effect: Basic Attacks reduce Platinum Snap's cooldown by 1s per target.
+
+#### ![](/images/mlbb/skills/marcel-1.webp)Skill 1_▼_
+
+-   Removed the immobilize effect.
+-   Slow Effect20%→60%
+-   Base Damage370-520→350-700
+-   Damage Bonus(50% Total Physical Attack) (+ 100% Total Magic Defense) (+ 100% Total Physical Defense)→(50% Total Physical Attack) (+ 120% Total Magic Defense) (+ 120% Total Physical Defense)
+
+#### ![](/images/mlbb/skills/marcel-3.webp)Ultimate_◆_
+
+-   New Effect: Heroes affected by the Ultimate can be targeted.
+-   New Effect: Damage of the frozen projectiles is reduced by 50% after a delay.
+-   Area Duration3s→2s
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#marcel)April 22, 2026_◆_Adjusted
+
+We've optimized Marcel's Ultimate to reduce negative effects on his allies.
+
+#### ![](/images/mlbb/skills/marcel-0.webp)Passive_▼_
+
+-   Frozen Moment's Duration0.5s→0.4s
+
+#### ![](/images/mlbb/skills/marcel-3.webp)Ultimate_▲_
+
+-   New Effect: Allies with the Platinum Snap's shield will not be affected by Golden Hour.
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#marcel)March 11, 2026_◆_Adjusted
+
+Marcel & Clemar, two souls in one body. The perfect coordination between the photographer and the camera will bring a brand-new experience to the Land of Dawn! An agile Support hero with two souls who uses unique photography skills to roam and control the battlefield.
+
+#### ![](/images/mlbb/skills/marcel-0.webp)Passive_◆_
+
+-   Platinum Snap: Marcel's camera, Clemar, will automatically snap photos of nearby enemy heroes, dealing True Damage and granting a shield to Marcel and an allied hero. Marcel's Basic Attacks deal damage based on his Hybrid Defense but cannot Crit. Marcel cannot benefit from extra Attack Speed, and Extra HP will be converted into Hybrid Defense.
+
+#### Skill 1: Framed Moment_◆_
+
+-   Note: Clemar focuses on an area around Marcel, slowing enemy heroes in range. After a duration, he completes the shot, dealing AOE Damage and immobilizing enemies.
+
+#### Skill 2: Tracking Shot_◆_
+
+-   Note: Marcel enters the Tracking Haste state, gaining Movement Speed, which increases further when moving toward enemy heroes. Use Again within the duration to dash in the target direction. If Framed Moment is active, Clemar will remain at the original location.
+
+#### Ultimate: Golden Hour_◆_
+
+-   Note: After a short delay, Clemar takes a wide-angle shot of the target area for 3s, putting all units in the area into Stasis except Marcel. All targets in range are immobilized and immune to all damage and Regen from anyone other than Marcel.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Marcel counters
 
 ### Who counters Marcel
@@ -384,3 +471,7 @@ Tier S, #2 of 133 heroes and #1 among supports. The tier counts how often the he
 What is the best build for Marcel?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Flask of the Oasis as core items, the Support emblem with Agility, Wilderness Blessing and Concussive Blast, and Revitalize. It wins 64.46% of matches.
+
+When was Marcel last changed?
+
+In patch 2.2.16 (September 16, 2026) Marcel was adjusted.

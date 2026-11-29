@@ -40,6 +40,17 @@ Rapid Boots
 
 Детали стоят 390, сборка — ещё 330 золота.
 
+## Изменения в патчах
+
+#### [Патч 2.1.88](https://boostmlbb.ru/patches/2-1-88.html)17 июня 2026_◆_Изменён
+
+В нынешней быстрой мете бои идут чаще, и вне боя герои бывают реже. Поэтому мы убрали прибавку к скорости передвижения вне боя и повысили базовую скорость.
+
+#### Характеристики_▼_
+
+-   Скорость передвижения65→55
+-   Уникальный пассивный эффект «Побочный эффект» (убран)
+
 ## Другие предметы передвижения
 
 [![](/images/mlbb/items/2308.webp)720Ботинки демонаБыстрая регенерация маны](https://boostmlbb.ru/items/demon-boots.html)[![](/images/mlbb/items/2305.webp)720Сапоги спешкиСкорость АТК](https://boostmlbb.ru/items/swift-boots.html)[![](/images/mlbb/items/2304.webp)720Сапоги заклинателяМаг. проникновение](https://boostmlbb.ru/items/arcane-boots.html)[![](/images/mlbb/items/2303.webp)720Магические ботинкиСокращение перезарядки](https://boostmlbb.ru/items/magic-boots.html)[![](/images/mlbb/items/2302.webp)720Прочные сапогиСокращение длительности контроля](https://boostmlbb.ru/items/tough-boots.html)[![](/images/mlbb/items/2301.webp)720Сапоги воинаНакапливаемая физ. защита](https://boostmlbb.ru/items/warrior-boots.html)

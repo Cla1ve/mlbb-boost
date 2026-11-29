@@ -1,0 +1,307 @@
+{
+ "server": "test",
+ "version": "1.8.36",
+ "slug": "1-8-36-advanced",
+ "title": "Patch Notes 1.8.36 — Advance Server",
+ "summary": "",
+ "released": "2023-11-15",
+ "sourceUpdated": "2026-11-02T13:30:45.347Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Aurora",
+     "type": "adjust",
+     "summary": null,
+     "body": "We adjusted her skill cooldown and Cold Destruction's second stage damage.\n[Skill 1] (~)\nCooldown: 6s >> 6-4s\nSecond Stage Damage: 70-110 (+20% Total Magic Power) >> 40-80 (+15% Total Magic Power)\n[Skill 2] (↑)\nVisuals and effects have been reworked, and Aurora can now freeze an entire range of enemies.\nCooldown: 15.2-12s >> 13s",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Vexana",
+     "type": "buff",
+     "summary": null,
+     "body": "To make Vexana more balanced, we have reverted some of the skill changes made in the previous adjustments.\n[Skill 1] (~)\nWidened the range of the skill.\nIncreased the skill's flying speed.\nEffect Adjustment: Enemies hit will be slightly knocked back; greatly increased the activation speed of the second blast.\nCooldown: 11-8.5s >> 14-11s\n[Skill 2] (↑)\nCast Delay: 1.3s >> 0.8s\nRemoved Effect: Slow enemies within the target area by 30%.\nMana Cost: 80-180 >> 80-120\nCooldown: 9-7s >> 7-5.5s",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Cici",
+     "type": "buff",
+     "summary": null,
+     "body": "We want to improve Cici's skill control experience and also slow down her jungling speed.\n[Passive] (↑)\nEffect Change: Each stack of Delight provides 1% Movement Speed and 1.5% Spell Vamp, which doubles when Delight is full.\n[Skill 1] (~)\nSlightly balanced the previous adjustment of this skill.\nCooldown: 7s >> 6.5s\nNew Effect: Control effects now pause Cici's attacks, but do not interrupt the skill.\nMax Damage to Creeps: 150-400 >> 100-350\n[Skill 2] (↑)\nSlightly increased speed of the second leap.\n[Ultimate] (↑)\nCooldown: 45-35s >> 36-28s\nSlow Effect: 20% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": null,
+     "body": "Previous adjustments gave Kimmy too much damage boost in the mid and late game.\n[Skill 1] (↑)\nEnergy Cost: 5-3 >> 4 at all levels\nCrit Chance:5%-20% >> 2.5%-15%",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Alice",
+     "type": "nerf",
+     "summary": null,
+     "body": "Previous adjustments to Alice made her damage a bit too high, with considerable survivability. This time, we focus on reducing her damage and slightly increasing her Mana cost. The build recommendations have also been optimized.\n[Skill 2] (↓)\nMax HP Bonus: 5%-15% >> 3.5%-6%\n[Ultimate] (↓)\nMana Cost: 40-120 >> 60-160",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Barats",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly adjusted Barats' Defense buff and optimized the effect of his 'Missile Expert'.\n[Passive] (↑)\nDefense Buff Per Stack: 3-6 >> 2-8\n[Skill 2] (↓)\nThe stun duration will now end when the push ends.",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Masha",
+     "type": "buff",
+     "summary": null,
+     "body": "Masha's gameplay has changed significantly since the recent changes, and we felt it was necessary to enhance her early game laning abilities for more intense fighting.\nTip: Masha now needs equipment that provides Attack Speed and Attack Effect bonuses instead of defensive bonuses.\n[Skill 1] (↑)\n% Damage Bonus on Target's Max HP: 1.5%-4% >> 2.5%-4%\nCooldown: 10s >> 9s",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Khaleed",
+     "type": "nerf",
+     "summary": null,
+     "body": "Khaleed shines with more flexibility, so we decided to focus on reducing his mid game damage to partially nerf his potential to achieve the snowball effect.\n[Skill 1]\nBase Damage: 200-525 >> 200-400\nSlightly reduced Khaleed's Energy Regen per jump.",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Nolan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Increasing Nolan's Fracture CD has suppressed him from achieving the snowball effect, but his farm speed and high mobility are still quite strong in the early and mid game. We hope to change this with a small nerf.\n[Expansion & Gauge] (↓)\nCooldown: 1.5-1s >> 2-1s",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "We have redesigned the Classic Equipment",
+     "type": "info",
+     "summary": "War Axe and Brute Force Breastplate! We hope that these two pieces of Equipment will better serve the Fighter in sustained combat.",
+     "body": "War Axe and Brute Force Breastplate! We hope that these two pieces of Equipment will better serve the Fighter in sustained combat.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Roaming Boots",
+     "type": "adjust",
+     "summary": null,
+     "body": "Gain an extra 25% EXP and Gold from assists. Effective for the entire match. >> Gain an extra 45% EXP and Gold from assists. Effective for the first 8 minutes of the match only.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "War Axe",
+     "type": "buff",
+     "summary": null,
+     "body": "We want Fighters with good sustainability to get more buffs! At the same time, we have optimized the Build Path for War Axe so that Fighters will receive boosts while building the War Axe. \"Fighters need their own set, too!\"\n[Attributes] (↓)\nPhysical Attack: 40 >> 25\nBuild Path Change: Dagger >> Ogre Tomahawk, same cost.\n[Unique Passive - Fighting Spirit] (~)\nDealing damage to heroes grants 16 extra Physical Attack per second for 4s, up to 6 stacks. Gain 15% extra damage and Spell Vamp at full stacks. (This effect is reduced to 50% extra Physical Attack for Marksmen/Mages/Supports.)",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Brute Force Breastplate",
+     "type": "buff",
+     "summary": null,
+     "body": "[Unique Passive - Brute Force] (~)\nTaking damage from heroes grants 5 extra Hybrid Defense per second for 4s, up to 6 stacks. Gain 15% extra Movement Speed and Control Duration Reduction at full stacks.",
+     "link": {
+      "type": "item",
+      "slug": "brute-force-breastplate",
+      "name": "Brute Force Breastplate"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7655d446-68e2-4a02-9758-05489ab858ce-brute-force-breastplate-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "We've adjusted the target selection logic for Summoned Units",
+     "type": "adjust",
+     "summary": "Summons that inherit the hero's HP are now considered heroes for targeting purposes, and can't be selected by skills that can't target heroes, such as Retribution. The affected Summoned Units are the following: Sun's ...",
+     "body": "Summons that inherit the hero's HP are now considered heroes for targeting purposes, and can't be selected by skills that can't target heroes, such as Retribution. The affected Summoned Units are the following: Sun's Doppelganger, Hanzo's body under his Ultimate, Atlas himself upon using Skill 2, and Guinevere's Shadow.\nAdjusted the triggering rules for Jungling skill to avoid experience issues in certain edge cases: If a hero dies while Jungling, the continued damage caused by the [Hunter] skill of the Jungling Boots will be removed from the Creep they hit.\nOptimized displacement compensation distance for all active displacement skills. Whether it's a directional or locational displacement skill, as long as the indicator tip or the center of the circle is over or near the edge of an obstacle, the hero will be able to pass through the obstacle.\nOptimized the displacement compensation rule for locational displacement. With the new rule, as long as your hero's maximum displacement distance can reach the far edge of the obstacle, and you choose to move to the location near the far edge, your hero will be able to pass through the obstacle.\nAdjusted the length of some heroes' displacement skill indicators to match their displacement distance: Lolita, Sun, Yi Sun-shin, Roger, Irithel, Argus, Martis, and Dyrroth.\nSimplified Guinevere's skill descriptions.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-other",
+   "title": "System: Other",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-other-1",
+     "title": "Removed the \"How to Improve\" feature from the match settlement page.",
+     "type": "removed",
+     "summary": "Removed the \"How to Improve\" feature from the match settlement page.",
+     "body": "Updated the information of certain heroes on the Land of Dawn World Map.\nImproved the quality of Rank Icon and Loading Border, please feel free to give us your feedback.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-weekly-free-rotation-new-skins",
+   "title": "Weekly Free Rotation & New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-weekly-free-rotation-new-skins-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 11/17/2023 05:01:00 to 11/24/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 11/17/2023 05:01:00 to 11/24/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nIrithel, Estes, Claude, Joy, Yu Zhong, Paquito, Edith, Fredrinn",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-weekly-free-rotation-new-skins-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Grock, Gloo, Mathilda, Moskov, Thamuz, Kimmy",
+     "body": "Grock, Gloo, Mathilda, Moskov, Thamuz, Kimmy",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  }
+ }
+}

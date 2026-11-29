@@ -27,7 +27,7 @@ Ban rate
 
 2.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,12 @@ Cooldown **60 s**
 Helcurt summons the Dark Night, reducing all enemies' sight range and blocking ally vision sharing for 3s. During Dark Night, Helcurt gains 40% extra Movement Speed.
 
 The Dark Night makes it easier for Helcurt to leave enemies' sight range.
+
+## Helcurt patch history
+
+Helcurt has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
 
 ## Helcurt counters
 

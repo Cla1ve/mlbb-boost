@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -338,6 +338,30 @@ Pharsa turns into mist and wraps around Verri, gaining 150% extra Movement Speed
 
 This state ends immediately when she is controlled or uses a Basic Attack or skill.
 
+## Pharsa patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#pharsa)March 11, 2026_▼_Nerf
+
+To align with the adjustments to Mage attributes and Mana Cost, we have increased the cooldown of Skill 2 and reduced her burst potential in the early and mid game.
+
+#### Attributes_◆_
+
+-   Base HP2300→2320
+-   HP Growth143.5→145
+-   Base Physical Defense17→16
+
+#### ![](/images/mlbb/skills/pharsa-2.webp)Skill 2_▼_
+
+-   Cooldown5s at all levels→6.5-5s
+-   Base Damage525-700→475-700
+-   Mana Cost50-80→60-85
+
+#### ![](/images/mlbb/skills/pharsa-4.webp)Ultimate_▼_
+
+-   Base Damage570-870→530-870
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Pharsa counters
 
 ### Who counters Pharsa
@@ -385,3 +409,7 @@ Tier D, #123 of 133 heroes and #31 among mages. The tier counts how often the he
 What is the best build for Pharsa?
 
 The most popular ranked build: Divine Glaive, Lightning Truncheon and Glowing Wand as core items, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 51.81% of matches.
+
+When was Pharsa last changed?
+
+In patch 2.1.61 (March 11, 2026) Pharsa was nerfed.

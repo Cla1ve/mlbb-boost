@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -322,6 +322,35 @@ Cooldown **36 Mana Cost: 100 s**
 
 After a short delay, Lancelot performs an executioner's strike in the target direction, dealing 350 (+170% Total Physical Attack) Physical Damage to enemies hit. He is invincible throughout the process.
 
+## Lancelot patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lancelot)November 26, 2026_▲_Buff
+
+Lancelot can dash more often. His passive now boosts skill damage, and his Ultimate trades some early damage for a shorter cooldown.
+
+#### ![](/images/mlbb/skills/lancelot-0.webp)Passive_▼_
+
+-   Damage bonus applies toAll damage→Skill damage only
+
+#### ![](/images/mlbb/skills/lancelot-1.webp)Skill 1_▲_
+
+-   Cooldown14–10s→10–8s
+
+#### ![](/images/mlbb/skills/lancelot-2.webp)Skill 2_▲_
+
+-   Base damage220–370→220–420
+
+#### ![](/images/mlbb/skills/lancelot-3.webp)Ultimate_▲_
+
+-   Cooldown36–28s→27–21s
+-   Base damage350–500→300–500
+
+Lancelot has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lancelot counters
 
 ### Who counters Lancelot
@@ -373,3 +402,7 @@ Tier C, #132 of 133 heroes and #29 among assassins. The tier counts how often th
 What is the best build for Lancelot?
 
 The most popular ranked build: War Axe, Endless Battle and Brute Force Breastplate as core items, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 49.90% of matches.
+
+When was Lancelot last changed?
+
+The test server (2.2.36) already has another buff coming.

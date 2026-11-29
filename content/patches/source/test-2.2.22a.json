@@ -1,0 +1,150 @@
+{
+ "server": "test",
+ "version": "2.2.22a",
+ "slug": "2-2-22a-advanced",
+ "title": "Patch Notes 2.2.22a — Advance Server",
+ "summary": "",
+ "released": "2026-09-30",
+ "sourceUpdated": "2026-10-30T10:02:08.299Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on September 30, 2026",
+     "type": "new",
+     "summary": "Advanced server update released on September 30, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Aulus",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increased Aulus's early-to-mid game burst capability, while reducing his early-to-mid game HP Regen and mid-to-late game damage for balance.\n[Passive] (↓)\nAttack Speed of Enhanced Basic Attack: 20% (+2%* Hero Level) >> 20% at all levels\nHP Regen from Enhanced Basic Attacks: 30 (+ 15% Total Physical Attack) >> 15 (+20% Total Physical Attack)\n[Skill 1] (↓)\nCooldown: 14-12s >> 15s at all levels\n[Ultimate] (↑)\nBase Damage (First 4 Strikes): 110-270 >> 150-230\nBase Damage (Last Slash): 330-810 >> 450-690\nNote: Reduced the foreswing of the final hit. [Talents]\n[Concussive Blast] (~)\nNote: We found that an increasing number of Tank heroes are moving to the Exp Lane. In the early-to-mid game, they have stronger control and durability than most Fighters, while dealing nearly as much damage. We'll try reducing certain Tank heroes' minion-clearing ability to bring Fighters back to the Exp Lane.\nDamage: 100 (+7% Total HP) >> 100 (+8% Total HP) (deals 50% less damage to minions)",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Barats",
+     "type": "buff",
+     "summary": null,
+     "body": "Experimental Adjustment: To reduce the burden of maintaining Barats' stacks, we've reduced his stack downtime and increased his skill cast frequency in the early game.\n[Passive] (↑)\nBig Guy Stack Duration: 12s >> 7s\nDecay Interval per Stack After the First Stack: 0.8s >> 7s\n[Skill 1] (↑)\nCooldown: 7-5s >> 6-5s",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Belerick",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted last week's changes to the Passive's HP scaling and reduced HP Growth to lower his overall durability.\n[Attributes] (↓)\nHP Growth: 240 >> 225\n[Passive] (↑)\nExtra HP Gained from Equipment or Emblems: 20% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Kalea",
+     "type": "buff",
+     "summary": null,
+     "body": "After a series of adjustments, Kalea's performance has improved considerably, but she remains slightly weak, so we've decided to boost her further.\n[Passive] (↑)\nDamage of Enhanced Third Basic Attack: 70 (+ 4* Hero Level) >> 120 (+ 12* Hero Level)\nNew Effect: Gains a burst of Movement Speed when absorbing the Water Zone.\n[Skill 3] (↑)\nDamage Bonus: 8% of Max HP >> 14% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Lukas",
+     "type": "adjust",
+     "summary": null,
+     "body": "As a Fighter, Lukas relied too heavily on full-damage builds, making him play more like an Assassin. We've reduced his Physical Attack scaling and increased his base damage. This should allow him to build more defensively and better fulfill his role as a Fighter.\n[Skill 1] (~)\nPulverize Damage: 280-580 (+120% Total Physical Attack) >> 400-800 (+60% Total Physical Attack)\nSpin Damage: 80-180 (+45% Total Physical Attack) >> 95-235 (+25% Total Physical Attack)\nHP Regen: 6% of Max HP >> 8% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted some previous adjustments to Rafaela's Skill 2.\n[Skill 2] (↑)\nCooldown: 11.5-10.5s >> 10.5-9.5s\nEffect: The Movement Speed bonus increases by 1% for every 15 Magic Power >> The Movement Speed bonus increases by 1% for every 10 Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  }
+ }
+}

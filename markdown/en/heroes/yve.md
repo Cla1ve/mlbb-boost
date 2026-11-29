@@ -27,7 +27,7 @@ Ban rate
 
 0.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,35 @@ Enemies leaving or entering the Starfield will be immobilized for 0.8s (only onc
 
 Yve cannot be displaced while the Starfield is active, and the Starfield will remain even if Yve is controlled (except for Suppression).
 
+## Yve patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#yve)March 11, 2026_▼_Nerf
+
+To align with the adjustments to Mage attributes, we have reduced the Slow Effect and optimized the casting experience of the Ultimate.
+
+#### Attributes_▼_
+
+-   Base HP2530→2320
+-   HP Growth185→145
+-   Base Physical Defense19→16
+-   Physical Defense Growth4.3→4
+
+#### ![](/images/mlbb/skills/yve-0.webp)Passive_▲_
+
+-   Shield50 (+ 10\* Hero Level) (+ 20% Total Magic Power)→120 (+ 10\* Hero Level) (+50% Total Magic Power)
+
+#### ![](/images/mlbb/skills/yve-2.webp)Skill 2_◆_
+
+-   Cooldown14-12s→14-10s
+-   Base Slow Effect30%→20%
+-   Max Slow Effect60%→40%
+
+#### ![](/images/mlbb/skills/yve-3.webp)Ultimate_▼_
+
+-   Slow Effect60%→40% Optimized the camera angle when casting the Ultimate. Moved Killing Notifications to the left during the Ultimate
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Yve counters
 
 ### Who counters Yve
@@ -382,3 +411,7 @@ Tier C, #85 of 133 heroes and #21 among mages. The tier counts how often the her
 What is the best build for Yve?
 
 The most popular ranked build: Glowing Wand, Ice Queen Wand and Lightning Truncheon as core items, the Common emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 57.73% of matches.
+
+When was Yve last changed?
+
+In patch 2.1.61 (March 11, 2026) Yve was nerfed.

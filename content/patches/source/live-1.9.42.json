@@ -1,0 +1,1452 @@
+{
+ "server": "live",
+ "version": "1.9.42",
+ "slug": "1-9-42-original",
+ "title": "Patch Notes 1.9.42 — Original Server",
+ "summary": "",
+ "released": "2024-12-18",
+ "sourceUpdated": "2026-10-30T10:02:02.436Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We've noticed that some Fighter heroes (Sun, Argus, Aulus, Zilong, etc.) rely too heavily on Basic Attack output, lackin",
+     "type": "info",
+     "summary": "We've noticed that some Fighter heroes (Sun, Argus, Aulus, Zilong, etc.) rely too heavily on Basic Attack output, lacking both the burst damage of skill-based Fighters and the range advantage of Marksmen. This makes it difficult for them to find their suitable role in the game, being very weak in the early game and only able to split push in the late game.",
+     "body": "We aim to optimize these heroes. Additionally, we hope that through changes to Rose Gold Meteor, these Fighters that rely on Basic Attacks can have durability not significantly lower than other semi-tank Fighters, even without purchasing defensive equipment.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-revamped-hero",
+   "title": "New & Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-revamped-hero-1",
+     "title": "New Hero: Beast of Light - Lukas",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hero Feature: A Fighter who can unleash his power to transform into a Sacred Beast and dominate the battlefield.\nThis hero will be available on 12/21 (Server Time).\n[Passive - Hero's Resolve]\nLukas gains [Resolve] over time or by dealing damage to enemy heroes. When [Resolve] is full, he can cast his Ultimate to transform into Sacred Beast form.\n[Skill 1 - Flash Combo]\nLukas can enhance Flash Combo with his Basic Attacks. When casting the Skill, Lukas unleashes Pulverize and consumes all Vigor to deliver additional attacks, stunning and damaging enemies in range. He recovers HP when hitting an enemy hero.\n[Skill 2 - Flash Step]\nLukas quickly dashes in the target direction and enhances his next Basic Attack into [Flash Strike]\nWhen casting [Flash Strike], Lukas blinks behind the enemy, gains Attack Speed and Movement Speed for a duration, and summons lightning storms with Basic Attacks to deal Extra Damage.\n[Ultimate - Unleash the Beast]\nLukas unleashes his full power and transforms into his Sacred Beast form, greatly enhancing his attributes, empowering all skills, and gaining access to [Shockwave Blast].\nWhile in Sacred Beast form, tap Ultimate again to cast [Shockwave Blast], firing a bomb in the target direction to deal high Damage in a large area.",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "type": "buff",
+     "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Sun",
+     "type": "buff",
+     "summary": null,
+     "body": "We've enhanced Sun's burst damage and crowd control to improve his ganking potential as a Jungler. We've also increased his early-game sustainability to strengthen his ability to farm in the EXP Lane. However, we're reducing his sustained damage output to maintain balance.\n[Attributes](↓)\nBase HP: 2580 >> 2500\nHP Growth: 235 >> 210\nAttack Speed Growth: 3% >> 2%\n[Passive] (~)\nReduces target's Physical Defense by 4% per stack, up to 10 stacks >> Reduces target's Physical Defense by 5% per stack, up to 6 stacks\nHP Recovered: 50% of the Doppelganger's Physical Attack >> 75 + 25% of the Doppelganger's Physical Attack\n[Skill 1] (↑)\nCooldown: 10s >> 10-8s\n[Skill 2] (↑)\nCooldown: 10s >> 10-8s\nThis skill now no longer stops when hitting hero units.\n[Skill 3] (↑)\nBase Damage: 170-320 + 40% of Total Physical Attack >> 250-320 + 40%-60% of Total Physical Attack\nNew Effect: Applies a 20% Slow Effect for 1.5s to target hit. The Slow Effect can stack up to 3 times with Doppelgangers.\nCooldown: 4s >> 6s\nOptimized skill animations and visual effects to enhance the sense of power.\n[Ultimate] (↓)\nDuration of Doppelganger: 12s >> 8s",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "Argus has an exceptionally high win rate in high-rank matches, mainly due to his strong 1v1 potential and corresponding split-pushing and base-taking abilities after getting core items. However, his weak early-to-mid game laning phase and awkward positioning in teamfights contradict his theme as a powerful Fallen Angel wielding the Meteoric Sword. Therefore, we've given Argus a new Ultimate that can turn the tide in teamfights, and strengthened his early-to-mid game laning phase, while reducing his skill damage and split-pushing power accordingly.\n[Passive] (~)\nDemonic Slash Basic Regen: 200 HP >> 150 HP\nDemonic Slash Damage: 150 + 100% of Total Physical Attack >> 180 + 80% of Total Physical Attack\nExtra Malice Energy Gained with Crit: 5 >> 10\n[Skill 2] (~)\nRemoved: Attacking Cursed targets grants 200% Malice Energy.\nNew effect: Hitting an enemy grants 100 Malice Energy (excess Malice Energy will be kept for the next Basic Attack).\nBase Damage: 300-400 >> 120-240\n[Eternal Evil (New)]\nArgus draws his Meteoric Sword, dealing Physical Damage to nearby enemies and becoming the Fallen Angel. If this attack hits a hero, it enhances the Meteoric Sword (and Argus gains massive Malice Energy after Demonic Slash). If he takes fatal damage during the transformation, the duration of the Fallen Angel state will be immediately reset. If he doesn't take fatal damage during the transformation, the cooldown will be reduced by 50% when the Skill ends.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": null,
+     "body": "With these changes, we aim to improve Aulus's passive stacking mechanics and laning sustainability, while giving him more initiative in combat.\nNow Aulus's The Power of Axe is more powerful, able to actively slow enemies and deal more damage at full Fighting Spirit stacks.\n[Passive] (↓)\nMax Passive Stacks: 4 >> 3\nAttack Speed Granted per Stack: 9-12% >> 15%\nRemoved Effect: Each stack of [Fighting Spirit] increases Physical Penetration by 1-4.\nRemoved Effect: At full stacks of [Fighting Spirit], gains 10% Movement Speed.\n[Skill 2] (↑)\nNew Effect: Slows the enemy on hit by 20% for 3s.\nNew Effect: When cast with full stacks of Fighting Spirit, deals additional Physical Damage equal to 3.5-6% (scales with Skill Level) of the target's Max HP to enemies in range (capped at 200-900 Extra Damage against Creeps).\nBase Damage: 240-440 >> 200-400\nEnhanced Basic Attack's HP Recovery Trigger: Hitting enemy heroes or Creeps >> Hitting enemy targets (now includes enemy Minions)\n[Ultimate] (↑)\nBlade Craft Effect: Basic Attacks deal 50 extra Physical Damage at full [Fighting Spirit] stacks >> Basic Attacks always deal 50 extra Physical Damage (can be stacked with the effect of full [Fighting Spirit] stacks)\n* Zilong (↑)\nWe've improved Zilong's early and mid-game combat ability, making it easier to reset his Skill 2. We've also slightly reduced the Attack Speed of his Ultimate for balance.\n[Passive] (↑)\nBase HP Regen: 30 >> 50\nNew Effect: When the target's HP is below 50%, Zilong's skills and Basic Attacks deal 30 extra damage.\n[Ultimate] (↓)\nAttack Speed Boost: 45%-75% >> 35%-55%\n* Badang (↑)\nBadang's Ultimate has a relatively short control duration but a long damage duration, making it difficult to maximize damage output. Therefore, we've increased its Control Duration and balanced this by increasing its cooldown. We've also shortened Skill 1's foreswing to improve the control experience.\n[Skill 1] (↑)\nReduced the foreswing time by 25%.\n[Ultimate] (~)\nControl Duration: 0.6s >> 1s\nCooldown: 30-26s >> 45-35s",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Harith",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimized Skill 2 control experience: Greatly increased dashing speed while slightly reducing dash distance, significantly shortening the dash duration to enhance the combo experience.\nAlso increased Basic Attack Range to maintain the distance for following up Skill 2 with a Basic Attack.\n[Attributes] (↑)\nBasic Attack Range: 4.1 >> 4.3\n[Skill 2] (↑)\nDashing Speed: 9 >> 12\nDash Distance: 3.2 >> 3\nEnhanced Basic Attack Range: 4.1 >> 4.3\n* Dyrroth (↑)\nThe HP recovery from Wrath of the Abyss mostly helps Dyrroth build his advantage in the laning phase but becomes less impactful in the late game. We want Dyrroth to be able to engage in prolonged fights in the mid-to-late game! Additionally, we've improved his control experience by allowing his Skill 2 to target Minions (while still prioritizing Heroes). Now, Dyrroth synergizes better with equipment for Fighters like War Axe and Queen's Wings, enabling him to deal more damage.\n[Passive] (↑)\nRemoved Effect: Circle Strike recovers HP equal to 80 + 50% of damage dealt (halved against minions).\nNew Effect: Circle Strike recovers HP equal to 80 + 8% of Max HP (halved against Minions).\n[Skill 2] (↑)\nFatal Strike (Skill 2 second phase) can now target all Units (previously not applicable to Minions and Summoned Units).",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Cici",
+     "type": "buff",
+     "summary": null,
+     "body": "Cici's performance is relatively weak in the current Patch, so we're expanding her Basic Attack range to match her Skill 1 range, allowing her to better keep her Passive stacks while her skills are on cooldown.\n[Basic Attack](↑)\nCast Range: 3 >> 3.8",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Alucard",
+     "type": "adjust",
+     "summary": null,
+     "body": "Slightly increased the pause after Skill 1 and adjusted the cooldown as compensation.\n[Skill 1] (~)\nCooldown: 9.5s-7.5s >> 8.5s-6.5s\nAdded 1 frame to the Skill backswing to enhance hit feedback.",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Lancelot",
+     "type": "buff",
+     "summary": null,
+     "body": "Enhanced Lancelot's damage output in the early-to-mid game, aiming to make him a strong contender among Assassins.\n[Skill 2] (↑)\nDamage: 170-245 + 130%-155% of Extra Physical Attack >> 220-370 + 130% of Extra Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Karrie",
+     "type": "buff",
+     "summary": null,
+     "body": "As a buff-type skill, Karrie's Ultimate provides insufficient Damage Increase in the early-to-mid game.\n[Ultimate] (↑)\nWhen Ultimate is activated, the damage of each Basic Attack is increased by 40.",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Irithel",
+     "type": "buff",
+     "summary": null,
+     "body": "We aim to enhance Irithel's damage output after activating her Ultimate in the mid-game.\n[Ultimate] (↑)\nBasic Attack Damage with Ultimate: 120 + 60%-80% of Total Physical Attack >> 120-200 + 65% of Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Bruno",
+     "type": "nerf",
+     "summary": null,
+     "body": "As a Marksman with long-range mobility, Bruno's Attack Range significantly exceeds that of other Marksmen with dashing skills. We aim to tone down this advantage.\n[Attributes](↓)\nBasic Attack Range: 5.1 >> 4.8",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Fanny",
+     "type": "nerf",
+     "summary": null,
+     "body": "Over time, Fanny's strength increase after the changes exceeded expectations, making her a bit too mobile. Therefore, we slightly adjusted her Energy Regen to achieve a more balanced experience.\n[Attributes] (↓)\nEnergy Regen: 5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Cecilion",
+     "type": "nerf",
+     "summary": null,
+     "body": "After equipment adjustments, Cecilion has become a bit too dominant. We're slightly reducing his damage in the mid-to-late game.\n[Skill 1] (↓)\nMagic Power Bonus to Path Damage: 80% >> 70%\nMagic Power Bonus to End Damage: 160% >> 140%",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Malefic Gun",
+     "type": "nerf",
+     "summary": null,
+     "body": "We're delighted to see the equipment adjustments revitalizing some classic Marksmen, with Layla even making an appearance at M6. However, certain Marksmen have gained benefits that slightly exceeded our expectations.\nWe will slightly reduce the increase in Attack Range and shorten the duration of the Movement Speed boost from Basic Attacks, making this effect only achievable with sufficient Attack Speed in the mid-to-late game.\n[Unique Passive - Malefic Energy] (↓)\nIncrease Attack Range: 15% >> 12%\nMovement Speed Boost Duration: 1s >> 0.5s",
+     "link": {
+      "type": "item",
+      "slug": "malefic-gun",
+      "name": "Malefic Gun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c38e38d0-2347-45e9-a6f5-68aa25a4bc8c-malefic-gun-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Rose Gold Meteor",
+     "type": "buff",
+     "summary": null,
+     "body": "We aim to let certain Fighters that rely on Basic Attacks have durability not significantly lower than other semi-tank Fighters, even without purchasing defensive equipment.\n[Attributes](↓)\nPhysical Attack: 60 >> 40\nAttack Speed: 0 >> 20%\nRemoved Magic Defense (the new Passive effect will increase Hybrid Defense).\n[Unique Passive - Dragon Scale] (New)\nEvery 1% Lifesteal increases Hybrid Defense by 1, up to 50 (effect is halved for non-Fighter heroes).\nDue to the rework of Rose Gold Meteor, we hope to balance the Lifesteal attributes for equipment with Attack Speed and equipment with Crit Chance.",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Demon Hunter Sword",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nNew Effect: +8% Lifesteal\n[Unique Passive - Devour] (↑)\nLifesteal Granted per Basic Attack: 3% >> 2%",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Haas' Claws",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nLifesteal: 25% >> 20%\nPhysical Attack: 30 >> 40",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-control-optimization",
+   "title": "Battlefield Control Optimization",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-control-optimization-1",
+     "title": "Added a 0.1s protection delay to canceling skills to prevent accidental cancellations during casting.",
+     "type": "new",
+     "summary": "Added a 0.1s protection delay to canceling skills to prevent accidental cancellations during casting.",
+     "body": "Added a 0.1s protection delay to canceling skills to prevent accidental cancellations during casting.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-control-optimization-2",
+     "title": "Optimized the targeting logic for Auto Attack or Auto Attack filter under poor network conditions.",
+     "type": "adjust",
+     "summary": "Optimized the targeting logic for Auto Attack or Auto Attack filter under poor network conditions.",
+     "body": "Optimized the targeting logic for Auto Attack or Auto Attack filter under poor network conditions.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-control-optimization-3",
+     "title": "Slightly reduced the activation range of the Last Hit Attack for Turret, preventing activation when the hero is too far",
+     "type": "info",
+     "summary": "Slightly reduced the activation range of the Last Hit Attack for Turret, preventing activation when the hero is too far away from the Turret.",
+     "body": "Slightly reduced the activation range of the Last Hit Attack for Turret, preventing activation when the hero is too far away from the Turret.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-control-optimization-4",
+     "title": "Added post",
+     "type": "new",
+     "summary": "channeling calibration for target-location and directional skills to improve accuracy.",
+     "body": "channeling calibration for target-location and directional skills to improve accuracy.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-control-optimization-5",
+     "title": "Increased the skill wheel size for large",
+     "type": "buff",
+     "summary": "range skills (especially target-location skills) based on their skill range, to improve targeting accuracy.",
+     "body": "range skills (especially target-location skills) based on their skill range, to improve targeting accuracy.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-control-optimization-6",
+     "title": "The Controls > Moving Pursuit setting now also applies to skills that trigger pursuits.",
+     "type": "info",
+     "summary": "The Controls > Moving Pursuit setting now also applies to skills that trigger pursuits.",
+     "body": "The Controls > Moving Pursuit setting now also applies to skills that trigger pursuits.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where Fanny's Skill 1 would occasionally be triggered twice or not at all when she cast her Skill 2 conse",
+     "type": "fix",
+     "summary": "Fixed an issue where Fanny's Skill 1 would occasionally be triggered twice or not at all when she cast her Skill 2 consecutively.",
+     "body": "Fixed an issue where Fanny's Skill 1 would occasionally be triggered twice or not at all when she cast her Skill 2 consecutively.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Fixed an issue where Fanny's Skill 1 would occasionally be triggered abnormally when she gained Power of Cyclone and cas",
+     "type": "fix",
+     "summary": "Fixed an issue where Fanny's Skill 1 would occasionally be triggered abnormally when she gained Power of Cyclone and cast her Skill 2.",
+     "body": "Fixed an issue where Fanny's Skill 1 would occasionally be triggered abnormally when she gained Power of Cyclone and cast her Skill 2.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "Fixed an issue where the cooldown of Clint's Ultimate displayed on the skill description page did not match the actual c",
+     "type": "fix",
+     "summary": "Fixed an issue where the cooldown of Clint's Ultimate displayed on the skill description page did not match the actual cooldown.",
+     "body": "Fixed an issue where the cooldown of Clint's Ultimate displayed on the skill description page did not match the actual cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "Fixed an issue where Aulus's Damage Reduction percentage after upgrading Skill 1 did not match its description.",
+     "type": "fix",
+     "summary": "Fixed an issue where Aulus's Damage Reduction percentage after upgrading Skill 1 did not match its description.",
+     "body": "Fixed an issue where Aulus's Damage Reduction percentage after upgrading Skill 1 did not match its description.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "Fixed an issue where the description of Yi Sun",
+     "type": "fix",
+     "summary": "shin's Passive Movement Speed boost didn't match the actual effect.",
+     "body": "shin's Passive Movement Speed boost didn't match the actual effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "Fixed an issue where the description of Bane's Ultimate slow effect didn't match the actual effect.",
+     "type": "fix",
+     "summary": "Fixed an issue where the description of Bane's Ultimate slow effect didn't match the actual effect.",
+     "body": "Fixed an issue where the description of Bane's Ultimate slow effect didn't match the actual effect.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other-adjustments",
+   "title": "Other Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-adjustments-1",
+     "title": "Optimized the icon and description of Thamuz's Passive buff.",
+     "type": "buff",
+     "summary": "Optimized the icon and description of Thamuz's Passive buff.",
+     "body": "Optimized the icon and description of Thamuz's Passive buff.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-adjustments-2",
+     "title": "A reminder to purchase [Throw Forbidden] will now be triggered when you are repeatedly thrown by an allied Jawhead.",
+     "type": "info",
+     "summary": "A reminder to purchase [Throw Forbidden] will now be triggered when you are repeatedly thrown by an allied Jawhead.",
+     "body": "A reminder to purchase [Throw Forbidden] will now be triggered when you are repeatedly thrown by an allied Jawhead.\n3.We have revamped the Moniyan Display Background. Heroes like Tigreal now have a brand new Display Background.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mlbb-rising-open",
+   "title": "MLBB Rising Open",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mlbb-rising-open-1",
+     "title": "The new [MLBB Rising Open] is now live! Participate to level up your Esports Player rank, earn Honorary Titles, and win",
+     "type": "new",
+     "summary": "The new [MLBB Rising Open] is now live! Participate to level up your Esports Player rank, earn Honorary Titles, and win rich rewards! Based on your Neighborhood location, we've designed an exclusive Road to Champion and Champion titles, letting more players witness your incredible strength!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-open-schedule",
+   "title": "Open Schedule",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-open-schedule-1",
+     "title": "The MLBB Rising Open will be held on Friday/Saturday evenings (exact start times may vary by region).",
+     "type": "info",
+     "summary": "The MLBB Rising Open will be held on Friday/Saturday evenings (exact start times may vary by region).",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-entry-requirements",
+   "title": "Entry Requirements",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-entry-requirements-1",
+     "title": "Players who have reached Epic rank or above are eligible to participate in the MLBB Rising Open.",
+     "type": "info",
+     "summary": "Players who have reached Epic rank or above are eligible to participate in the MLBB Rising Open.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-participation-guide",
+   "title": "Participation Guide",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-participation-guide-1",
+     "title": "Players who meet the participation requirements can participate alone or in teams of two, three, or even five.",
+     "type": "info",
+     "summary": "Players who meet the participation requirements can participate alone or in teams of two, three, or even five.",
+     "body": "You can invite friends to form your own Esports team and recruit more teammates through Team Recruitment or the Neighborhood Map to build a full Esports team and compete together in the Regional Championship.\nPlayers will receive free MLBB Rising Open challenge attempts each week. You can earn additional attempts through the Task system and MRO Shop. Don't worry if you run out of attempts for the week - you can continue challenging failed tournament stages next week!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-breakout-stage",
+   "title": "Breakout Stage",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-breakout-stage-1",
+     "title": "Achieve three victories within your limited weekly challenge attempts to become the Weekly Champion, receiving the champ",
+     "type": "info",
+     "summary": "Achieve three victories within your limited weekly challenge attempts to become the Weekly Champion, receiving the champion title and corresponding tier rewards.",
+     "body": "After becoming Weekly Champion for 4 weeks, you'll advance to the Division Qualifiers. The competition in this stage will become more challenging, and tickets will become rarer. Additionally, players who have reached the Division Qualifier cannot team up with players who haven't qualified for this stage.\nPlayers who become champions in the final round of Division Qualifiers will qualify for the Championship and receive seasonal access to the MLBB Rising Open Exclusive Skin.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-championship-stage",
+   "title": "Championship Stage",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-championship-stage-1",
+     "title": "Win the final round of Division Qualifiers to qualify for the Division Championship.",
+     "type": "info",
+     "summary": "Win the final round of Division Qualifiers to qualify for the Division Championship.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-championship-stage-2",
+     "title": "Teams must register as 5",
+     "type": "info",
+     "summary": "player Esports teams for the Division Championship. Your team will compete in multiple rounds of best-of-one (BO1) matches, with each victory improving your ranking and eliminating your opponents.",
+     "body": "player Esports teams for the Division Championship. Your team will compete in multiple rounds of best-of-one (BO1) matches, with each victory improving your ranking and eliminating your opponents.\nThe top 100 teams in each Division will receive exclusive Division Ranking Titles.\nIn the Live Stream interface, you can watch the Championship matches in real time and enjoy the spectacular plays of top players.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-championship-finals",
+   "title": "Championship Finals",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-championship-finals-1",
+     "title": "The top 100 teams in each Division will receive exclusive Division Ranking Titles. The final 8 teams will compete in bes",
+     "type": "info",
+     "summary": "The top 100 teams in each Division will receive exclusive Division Ranking Titles. The final 8 teams will compete in best-of-three (BO3) matches for the Champion title and generous Diamond rewards!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mcl-removed",
+   "title": "MCL Removed",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mcl-removed-1",
+     "title": "The MCL mode will be discontinued after the MLBB Rising Open launches server",
+     "type": "removed",
+     "summary": "wide. After the update, we'll remove MCL Entrance Tickets from the Shop, Squad, and Celestial Chests. All previously earned MCL honors will remain on display. Thank you for your support and love for MCL.",
+     "body": "wide. After the update, we'll remove MCL Entrance Tickets from the Shop, Squad, and Celestial Chests. All previously earned MCL honors will remain on display. Thank you for your support and love for MCL.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-ranked",
+   "title": "Ranked",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-ranked-1",
+     "title": "S34 will end at 21",
+     "type": "info",
+     "summary": "59:59 on 12/21 (Server Time).",
+     "body": "59:59 on 12/21 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-2",
+     "title": "S35 will start from 00",
+     "type": "info",
+     "summary": "00:00 on 12/22 (Server Time). Complete Ranked matches to claim rewards including S35 Seasonal Skin: Minsitthar \"Symbol of Valor\" and S35 Avatar Border \"Peerless Light\".",
+     "body": "00:00 on 12/22 (Server Time). Complete Ranked matches to claim rewards including S35 Seasonal Skin: Minsitthar \"Symbol of Valor\" and S35 Avatar Border \"Peerless Light\".",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-squad-adjustments",
+   "title": "Squad Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-squad-adjustments-1",
+     "title": "Optimized the Squad Power calculation rules. Once a member reaches 100 Mythic stars, they will no longer provide additio",
+     "type": "adjust",
+     "summary": "Optimized the Squad Power calculation rules. Once a member reaches 100 Mythic stars, they will no longer provide additional bonuses to Squad Power. For example: If Player A participates in a 5-player Ranked match with other members of the Squad and is at Mythic 101 stars or above, the Squad Power bonus after winning will be calculated based on 100 Mythic stars.",
+     "body": "Added Individual Active Points requirements (100/300/400/600) for claiming Squad Activity rewards. Now you need to meet both the Squad and the Individual Active Points requirements to claim rewards.\nIf a Squad Leader remains inactive for 28 consecutive days, leadership will automatically transfer to another Squad member with higher Active Points. This mechanism does not apply to Certified Squads.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-new-system-features",
+   "title": "New System Features",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-new-system-features-1",
+     "title": "Added a quick Build adjustment feature during matches. You can now quickly modify your preset equipment order in the In-",
+     "type": "new",
+     "summary": "Added a quick Build adjustment feature during matches. You can now quickly modify your preset equipment order in the In-match Shop.",
+     "body": "Added a quick Build adjustment feature during matches. You can now quickly modify your preset equipment order in the In-match Shop.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-new-system-features-2",
+     "title": "Added a new Preparation feature. Players can now choose whether to override Exclusive Effects.",
+     "type": "new",
+     "summary": "Added a new Preparation feature. Players can now choose whether to override Exclusive Effects.",
+     "body": "Added a new Preparation feature. Players can now choose whether to override Exclusive Effects.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-new-system-features-3",
+     "title": "Added a Do Not Disturb feature. Players can now choose to only receive the first message from non-friends in Settings to",
+     "type": "new",
+     "summary": "Added a Do Not Disturb feature. Players can now choose to only receive the first message from non-friends in Settings to avoid unwanted disturbance.",
+     "body": "Added a Do Not Disturb feature. Players can now choose to only receive the first message from non-friends in Settings to avoid unwanted disturbance.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-new-system-features-4",
+     "title": "Added Flex Rank 5v5 as a permanent Ranked mode. Players can participate up to 10 times per week.",
+     "type": "new",
+     "summary": "Added Flex Rank 5v5 as a permanent Ranked mode. Players can participate up to 10 times per week.",
+     "body": "Added Flex Rank 5v5 as a permanent Ranked mode. Players can participate up to 10 times per week.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-optimizations",
+   "title": "Optimizations",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-optimizations-1",
+     "title": "Optimized the UI display of rank icons for Mythic and above ranks in the Main Interface for better visual presentation.",
+     "type": "adjust",
+     "summary": "Optimized the UI display of rank icons for Mythic and above ranks in the Main Interface for better visual presentation.",
+     "body": "Optimized the UI display of rank icons for Mythic and above ranks in the Main Interface for better visual presentation.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-optimizations-2",
+     "title": "Optimized Birthday Settings",
+     "type": "adjust",
+     "summary": "Adjusted UI layout for regions with special text reading/writing orders.",
+     "body": "Adjusted UI layout for regions with special text reading/writing orders.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-optimizations-3",
+     "title": "Optimized History Interface",
+     "type": "adjust",
+     "summary": "You can now see the number of players in a match within the historical records.",
+     "body": "You can now see the number of players in a match within the historical records.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-optimizations-4",
+     "title": "Improved interface loading performance under weak network conditions.",
+     "type": "buff",
+     "summary": "Improved interface loading performance under weak network conditions.",
+     "body": "Improved interface loading performance under weak network conditions.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-optimizations-5",
+     "title": "Optimized Vibration Notifications",
+     "type": "adjust",
+     "summary": "You can now customize these in Settings - Sound. When enabled, you'll receive vibration notifications for events like successful matchmaking, hero selection, and AFK.",
+     "body": "You can now customize these in Settings - Sound. When enabled, you'll receive vibration notifications for events like successful matchmaking, hero selection, and AFK.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-optimizations-6",
+     "title": "Optimized Report System",
+     "type": "new",
+     "summary": "Added rule descriptions in the report email feedback, helping players better understand the criteria for rule violations.",
+     "body": "Added rule descriptions in the report email feedback, helping players better understand the criteria for rule violations.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-issues-fixed",
+   "title": "Issues Fixed",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-issues-fixed-1",
+     "title": "Fixed an issue where two tabs could be highlighted simultaneously in certain circumstances.",
+     "type": "fix",
+     "summary": "Fixed an issue where two tabs could be highlighted simultaneously in certain circumstances.",
+     "body": "Fixed an issue where two tabs could be highlighted simultaneously in certain circumstances.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-issues-fixed-2",
+     "title": "Fixed an issue where names could be recolored during matches.",
+     "type": "fix",
+     "summary": "Fixed an issue where names could be recolored during matches.",
+     "body": "Fixed an issue where names could be recolored during matches.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-issues-fixed-3",
+     "title": "Fixed an issue where pre",
+     "type": "fix",
+     "summary": "selecting a hero during the Ranked matches Ban & Pick phase could prevent hero confirmation in the selection phase.",
+     "body": "selecting a hero during the Ranked matches Ban & Pick phase could prevent hero confirmation in the selection phase.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight",
+   "title": "StarLight",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-1",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Xavier \"Hardlight Artificer\", will be available from 12/01 to 12/31 (Server Time).",
+     "body": "new StarLight skin, Xavier \"Hardlight Artificer\", will be available from 12/01 to 12/31 (Server Time).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "Server Time 11/29/2024 05",
+     "type": "info",
+     "summary": "01:00 to 12/06/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 12/06/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Esmeralda, Kagura, Fanny, Atlas, Kaja, Minsitthar, Benedetta, Floryn",
+     "body": "Esmeralda, Kagura, Fanny, Atlas, Kaja, Minsitthar, Benedetta, Floryn",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Novaria, Faramis, Cyclops, Harley, Hanabi, Vale",
+     "body": "Novaria, Faramis, Cyclops, Harley, Hanabi, Vale",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-4",
+     "title": "Server Time 12/06/2024 05",
+     "type": "info",
+     "summary": "01:00 to 12/13/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 12/13/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-5",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Harith, Hylos, Popol and Kupa, Uranus, Zhuxin, Rafaela, Baxia, Lesley",
+     "body": "Harith, Hylos, Popol and Kupa, Uranus, Zhuxin, Rafaela, Baxia, Lesley",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-6",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Yin, Valir, Lylia, Grock, Beatrix, Lunox",
+     "body": "Yin, Valir, Lylia, Grock, Beatrix, Lunox",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-7",
+     "title": "Server Time 12/13/2024 05",
+     "type": "info",
+     "summary": "01:00 to 12/20/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 12/20/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Xavier, Bruno, Odette, Martis, Thamuz, Natan, Arlott, Ixia",
+     "body": "Xavier, Bruno, Odette, Martis, Thamuz, Natan, Arlott, Ixia",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-9",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Lancelot, Aulus, Phoveus, Hilda, Faramis, Badang",
+     "body": "Lancelot, Aulus, Phoveus, Hilda, Faramis, Badang",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-10",
+     "title": "Server Time 12/20/2024 05",
+     "type": "info",
+     "summary": "01:00 to 12/27/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 12/27/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-11",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Hanabi, Claude, Vale, Lesley, Natalia, Bane, Karrie, Yve",
+     "body": "Hanabi, Claude, Vale, Lesley, Natalia, Bane, Karrie, Yve",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-12",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Aurora, Esmeralda, Zilong, Khufra, Harith, Gusion",
+     "body": "Aurora, Esmeralda, Zilong, Khufra, Harith, Gusion",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-13",
+     "title": "Server Time 12/27/2024 05",
+     "type": "info",
+     "summary": "01:00 to 01/03/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 01/03/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-14",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Lylia, Cecilion, Sun, Aamon, Hanabi, Zhask, Thamuz, Rafaela",
+     "body": "Lylia, Cecilion, Sun, Aamon, Hanabi, Zhask, Thamuz, Rafaela",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-15",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Chang'e, X.Borg, Jawhead, Carmilla, Lesley, Minsitthar",
+     "body": "Chang'e, X.Borg, Jawhead, Carmilla, Lesley, Minsitthar",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop",
+   "title": "Fragment Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-1",
+     "title": "Fragment Shop Adjustments on 12/19 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 12/19 (Server Time)",
+     "body": "a. Premium Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Argus \"Winged Nightmare\"",
+     "body": "Argus \"Winged Nightmare\"\nb. Rare Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-3",
+     "title": "Added",
+     "type": "new",
+     "summary": "Clint \"Rock and Roll\", Fanny \"Royal Cavalry\", Layla \"Bunny Babe\", Martis \"Searing Maw\", and Wanwan \"Darting Star\".",
+     "body": "Clint \"Rock and Roll\", Fanny \"Royal Cavalry\", Layla \"Bunny Babe\", Martis \"Searing Maw\", and Wanwan \"Darting Star\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-4",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Freya \"Dragon Hunter\", Karina \"Black Pearl\", Angela \"Shanghai Maiden\", Roger \"Anubis\", and Irithel \"Silver Cyclone\".",
+     "body": "Freya \"Dragon Hunter\", Karina \"Black Pearl\", Angela \"Shanghai Maiden\", Roger \"Anubis\", and Irithel \"Silver Cyclone\".\nc. Hero Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-5",
+     "title": "Added",
+     "type": "new",
+     "summary": "Aurora, Harith, Dyrroth, Cecilion, Julian, Johnson, Zhuxin, Angela, Karrie, Lancelot, Terizla, Barats, Cici, Mathilda, Floryn, and Selena.",
+     "body": "Aurora, Harith, Dyrroth, Cecilion, Julian, Johnson, Zhuxin, Angela, Karrie, Lancelot, Terizla, Barats, Cici, Mathilda, Floryn, and Selena.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-6",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Zhask, Martis, Novaria, Cyclops, Xavier, Arlott, Lylia, Brody, Paquito, Argus, Lesley, Gatotkaca, Atlas, Kimmy, Leomord, and Nolan.",
+     "body": "Zhask, Martis, Novaria, Cyclops, Xavier, Arlott, Lylia, Brody, Paquito, Argus, Lesley, Gatotkaca, Atlas, Kimmy, Leomord, and Nolan.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-s35-first-recharge-event",
+   "title": "S35 First Recharge Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-s35-first-recharge-event-1",
+     "title": "Recharge 20 Diamonds to claim S35 First Recharge Avatar Border for free!",
+     "type": "info",
+     "summary": "Recharge 20 Diamonds to claim S35 First Recharge Avatar Border for free!",
+     "body": "Recharge any amount to purchase S35 First Recharge Exclusive Elite Skin Kimmy \"High Seas Cadet\". Only for 100 Diamonds after discount!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-s35-first-recharge-event-2",
+     "title": "Recharge a total of 3 days to be able to purchase the Rename Card (7",
+     "type": "info",
+     "summary": "Day), and with only 50 Diamonds!",
+     "body": "Day), and with only 50 Diamonds!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skin",
+   "title": "New Skin",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skin-1",
+     "title": "New skin, Lukas \"Ardent Roar\", will be available on 12/21 (Server Time) for only 51 Diamonds in the first two weeks.",
+     "type": "new",
+     "summary": "New skin, Lukas \"Ardent Roar\", will be available on 12/21 (Server Time) for only 51 Diamonds in the first two weeks.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zodiac-summon",
+   "title": "Zodiac Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zodiac-summon-1",
+     "title": "Martis \"Capricorn\" will return for a limited time on 12/22/2024 (Server Time). It will be available for 30% off for the",
+     "type": "info",
+     "summary": "Martis \"Capricorn\" will return for a limited time on 12/22/2024 (Server Time). It will be available for 30% off for the first week.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight-fest",
+   "title": "StarLight Fest",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-fest-1",
+     "title": "From 12/30/2024 to 01/19/2025, the StarLight Fest event will start and Vale's new skin \"Concerto of Light\" will be avail",
+     "type": "new",
+     "summary": "From 12/30/2024 to 01/19/2025, the StarLight Fest event will start and Vale's new skin \"Concerto of Light\" will be available for a limited time. Purchase the StarLight Membership and enjoy a 20% discount on the first 30 draws each day during the event!",
+     "body": "From 01/04/2025 to 01/07/2025, the StarLight Fest Premium Supply event will be available. Complete tasks for a chance to win massive StarLight Fest Tokens!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-game-modes",
+   "title": "Game Modes",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-game-modes-1",
+     "title": "[Brawl] v326.1",
+     "type": "info",
+     "summary": "[Brawl] v326.1",
+     "body": "As the game patch updates, the heroes' performance in Brawl has changed significantly. We've balanced their buffs in Brawl based on their recent performance.\nWe've also adjusted the attributes of some Creeps to enhance their impact in battle.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-shadow-brawl",
+   "title": "Shadow Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-shadow-brawl-1",
+     "title": "Shadow Brawl is back! A large number of new heroes are now available. Have fun with fast",
+     "type": "new",
+     "summary": "paced combat!",
+     "body": "paced combat!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-balance-adjustments",
+   "title": "Hero Balance Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-1",
+     "title": "Miya (↓)",
+     "type": "info",
+     "summary": "DMG -10% >> -16%",
+     "body": "DMG -10% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-2",
+     "title": "Bruno (↓) Added",
+     "type": "new",
+     "summary": "DMG -10%",
+     "body": "DMG -10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-3",
+     "title": "Minotaur (↑)",
+     "type": "removed",
+     "summary": "DMG Taken +20% >> +10%, Removed: Healing -10%",
+     "body": "DMG Taken +20% >> +10%, Removed: Healing -10%",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-4",
+     "title": "Argus (↓) Removed",
+     "type": "removed",
+     "summary": "DMG +8%",
+     "body": "DMG +8%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-5",
+     "title": "Hylos (↑) Removed",
+     "type": "removed",
+     "summary": "DMG Taken +10%",
+     "body": "DMG Taken +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-6",
+     "title": "Hanabi (↓)",
+     "type": "info",
+     "summary": "DMG -14% >> -18%",
+     "body": "DMG -14% >> -18%",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-7",
+     "title": "Vale (↓)",
+     "type": "info",
+     "summary": "DMG -10% >> -12%",
+     "body": "DMG -10% >> -12%",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-8",
+     "title": "Baxia (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -12%",
+     "body": "DMG Taken -12%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-9",
+     "title": "Masha (↑) Added",
+     "type": "new",
+     "summary": "DMG +10%",
+     "body": "DMG +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-10",
+     "title": "Cecilion (↓) Added",
+     "type": "new",
+     "summary": "DMG -8%",
+     "body": "DMG -8%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-11",
+     "title": "Melissa (↓) Added",
+     "type": "new",
+     "summary": "DMG -8%",
+     "body": "DMG -8%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-12",
+     "title": "Xavier (↓)",
+     "type": "info",
+     "summary": "DMG -14% >> -18%",
+     "body": "DMG -14% >> -18%",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-13",
+     "title": "Joy (↓)",
+     "type": "info",
+     "summary": "DMG +20% >> +14%, DMG Taken -20% >> -14%",
+     "body": "DMG +20% >> +14%, DMG Taken -20% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-14",
+     "title": "Chip (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -14%",
+     "body": "DMG Taken -14%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-crammer",
+   "title": "Crammer",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-crammer-1",
+     "title": "Base Attack",
+     "type": "info",
+     "summary": "144 >> 186",
+     "body": "144 >> 186",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-crammer-2",
+     "title": "Physical Attack Growth/Min",
+     "type": "info",
+     "summary": "2.3 >> 18",
+     "body": "2.3 >> 18",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-crammer-3",
+     "title": "HP Growth/Min",
+     "type": "info",
+     "summary": "190.15 >> 290.15",
+     "body": "190.15 >> 290.15\nFixed an issue where the extra gold bonus would not trigger after killing Crammer.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-runes",
+   "title": "Runes",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-runes-1",
+     "title": "Group Mana Restore Ratio After Delay",
+     "type": "info",
+     "summary": "20% >> 40%",
+     "body": "20% >> 40%\n[Magic Chess] v510.1",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-pass",
+   "title": "Pass",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-pass-1",
+     "title": "The feature to convert StarLight Fragments to Pass Fragments in the Magic Chess Pass Shop has been temporarily disabled.",
+     "type": "info",
+     "summary": "The feature to convert StarLight Fragments to Pass Fragments in the Magic Chess Pass Shop has been temporarily disabled.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-season-settlement",
+   "title": "Season Settlement",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-season-settlement-1",
+     "title": "Dear Player, Magic Chess S19 will end on 01/17/2025 at 00",
+     "type": "info",
+     "summary": "00:00 server time. You'll receive rewards based on your rank.",
+     "body": "00:00 server time. You'll receive rewards based on your rank.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-season-settlement-2",
+     "title": "The matching system will be closed for two hours for the reward settlement, and after that, on 01/17/2025 at 02:00:00 (s",
+     "type": "new",
+     "summary": "The matching system will be closed for two hours for the reward settlement, and after that, on 01/17/2025 at 02:00:00 (server time), a new season - S20 will officially begin.",
+     "body": "The matching system will be closed for two hours for the reward settlement, and after that, on 01/17/2025 at 02:00:00 (server time), a new season - S20 will officially begin.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-season-settlement-3",
+     "title": "After S20 begins, the Season Journey rewards will be updated. Through accumulating battles, you'll be able to obtain Com",
+     "type": "new",
+     "summary": "After S20 begins, the Season Journey rewards will be updated. Through accumulating battles, you'll be able to obtain Commander Remy's new skin \"Conductor Mousart\".",
+     "body": "After S20 begins, the Season Journey rewards will be updated. Through accumulating battles, you'll be able to obtain Commander Remy's new skin \"Conductor Mousart\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-season-settlement-4",
+     "title": "After S20 begins, the Ban & Pick mode in Mythic rank will be temporarily disabled and will reopen on 01/27/2025 at 00:00",
+     "type": "info",
+     "summary": "After S20 begins, the Ban & Pick mode in Mythic rank will be temporarily disabled and will reopen on 01/27/2025 at 00:00:00 (Server Time).",
+     "body": "After S20 begins, the Ban & Pick mode in Mythic rank will be temporarily disabled and will reopen on 01/27/2025 at 00:00:00 (Server Time).",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  }
+ }
+}

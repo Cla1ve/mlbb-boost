@@ -27,7 +27,7 @@ C
 
 0,3%
 
-[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
+[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
 
@@ -327,6 +327,12 @@ C
 Перезарядка **9 Mana Cost: 30 с**
 
 Джулиан бросает цепи в указанное место, нанося 300 (+100% общей магической силы) единиц магического урона пораженным врагам после небольшой задержки и обездвиживая их на 1.2 сек.
+
+## Изменения Джулиана в патчах
+
+С 4 ноября 2025 года Джулиан не менялся в патчах основного сервера.
+
+[Все патчи MLBB](https://boostmlbb.ru/patches/)
 
 ## Контрпики Джулиана
 

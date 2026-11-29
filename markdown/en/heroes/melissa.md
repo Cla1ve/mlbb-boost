@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -353,6 +353,75 @@ Cooldown **50 Mana Cost: 120 s**
 
 The field will move with Melissa once, when she's about to move out of the boundary.)
 
+## Melissa patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#melissa)November 11, 2026_▲_Buff
+
+Last patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.
+
+#### ![](/images/mlbb/skills/melissa-2.webp)Skill 2_▲_
+
+-   Muddles's Damage Transfer52% at all levels→50%-60%
+-   Attack Effect Inheritance Ratio52% at all levels→50%-60% (matches the Basic Attack Damage transfer ratio)
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#melissa)September 16, 2026_▼_Nerf
+
+Melissa's Skill 1 provided too much Attack Speed for too long, while Muddles summoned by Skill 2 dealt excessive Basic Attack damage. We've reduced Skill 1's Attack Speed bonus and duration, as well as Muddles' damage transfer ratio and the percentage of Attack Effects inherited.
+
+#### ![](/images/mlbb/skills/melissa-1.webp)Skilll 1_▼_
+
+-   Attack Speed Bonus50%-75%→30%-55%
+-   Duration3s→2.5s
+
+#### ![](/images/mlbb/skills/melissa-2.webp)Skilll 2_▼_
+
+-   Muddles's Damage Transfer60%→52%
+-   Attack Effect Inheritance Ratio80%→52% (now matches the Basic Attack damage transfer ratio)
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#melissa)July 2, 2026_▲_Buff
+
+Slightly reduced the hero's Mana Cost.
+
+#### ![](/images/mlbb/skills/melissa-2.webp)Skill 2_▲_
+
+-   Mana Cost90→70
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#melissa)June 17, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/melissa-1.webp)Skill 1_▲_
+
+-   Cooldown5-3.5s→4.5-3s
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#melissa)April 22, 2026_▲_Buff
+
+We've optimized her control experience to make chaining Skill 1 and 2 smoother. We also removed the cooldown reduction effect from Skill 1 and adjusted her Ultimate to help her better deal with counter heroes.
+
+#### Attributes_◆_
+
+-   Base HP2288→2320
+-   HP Growth160→155
+-   Base Physical Defense18→17
+
+#### ![](/images/mlbb/skills/melissa-1.webp)Skill 1_▲_
+
+-   Cooldown7.5-5s→5-3.5s
+-   Dash Distance3.5→3.1
+-   Note: Removed the cooldown reduction effect from attacking Muddles.
+
+#### ![](/images/mlbb/skills/melissa-2.webp)Skill 2_▼_
+
+-   Note: Skill 2 can now be cast during Skill 1.
+-   Damage250-400 (+ 80% Total Physical Attack)→175-300 (+ 50% Total Physical Attack)
+-   Mana Cost60-10→90 at all levels
+
+#### ![](/images/mlbb/skills/melissa-3.webp)Ultimate_▲_
+
+-   Note: Removed the Passive effect. Casting the Ultimate now grants a shield.
+-   Shield: 300-700 (+ 200% Extra Physical Attack)
+-   Mana Cost130-150→120 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Melissa counters
 
 ### Who counters Melissa
@@ -404,3 +473,7 @@ Tier B, #60 of 133 heroes and #11 among marksmen. The tier counts how often the 
 What is the best build for Melissa?
 
 The most popular ranked build: Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury as core items, the Marksman emblem with Swift, Bargain Hunter and War Cry, and Inspire. It wins 61.59% of matches.
+
+When was Melissa last changed?
+
+In patch 2.2.23 (November 11, 2026) Melissa was buffed.

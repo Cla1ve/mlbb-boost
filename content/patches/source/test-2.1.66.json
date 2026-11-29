@@ -1,0 +1,474 @@
+{
+ "server": "test",
+ "version": "2.1.66",
+ "slug": "2-1-66-advanced",
+ "title": "Patch Notes 2.1.66",
+ "summary": "Advanced server update introducing Hirara, adjusting Gold Lane Marksman mana costs, buffing Brody/Harith/Odette/Wanwan, and updating battlefield, Auction House, Frozen Sea Showdown, and Tide Siege tests.",
+ "released": "2026-03-20",
+ "sourceUpdated": "2026-06-25T03:58:29.131Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we've adjusted mana costs for most Gold Lane Marksmen. Our goal is to make mana management more strategic in the early-to-mid game while ensuring they have sufficient resources in the later stages. We'll also optimize the performance and control experience of some Marksmen on the Advanced Server.",
+     "body": "In this patch, we've adjusted mana costs for most Gold Lane Marksmen. Our goal is to make mana management more strategic in the early-to-mid game while ensuring they have sufficient resources in the later stages.\nWe'll also optimize the performance and control experience of some Marksmen on the Advanced Server.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "new-hero",
+   "title": "New Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "new",
+     "summary": "Soul ablaze with crimson maples, she drifts toward the dark waters of the Meisen. A geisha ninja from the Scarlet Shadow, she defies all odds to return, wielding the legendary Twin Fans: Ukifune. She dances across the battlefield with grace, reaping with her elegant yet lethal twin fan combos. Every strike is a tribute-the ultimate protection for the master she serves, Hanabi. Hero Feature: A geisha Assassin wielding Twin Fans: Ukifune, capable of combining them to unleash...",
+     "body": "Soul ablaze with crimson maples, she drifts toward the dark waters of the Meisen.\nA geisha ninja from the Scarlet Shadow, she defies all odds to return, wielding the legendary Twin Fans: Ukifune. She dances across the battlefield with grace, reaping with her elegant yet lethal twin fan combos. Every strike is a tribute-the ultimate protection for the master she serves, Hanabi.\nHero Feature: A geisha Assassin wielding Twin Fans: Ukifune, capable of combining them to unleash different combos.\n[Passive - Twin Fans: Ukifune]\n[Twin Fans: Ukifune] consists of two weapons: [Kaerazu] and [Meisen-e]. Skill 1 and 2 represent the abilities of these two weapons respectively. The skills can be cast individually or combined by dragging.\nHirara has 4 stacks of [Crimson/Death] Energy. Casting a single skill costs 1 stack of Energy, while casting a combo skill costs 2 stacks.\nSkills cast by [Kaerazu] and [Meisen-e] can apply [Crimson] and [Death] marks to enemies. Enemies hit by both marks simultaneously will be briefly immobilized.\n[Skill 1 - Kaerazu]\nHirara wields Kaerazu, scattering maple leaves that deal damage to enemies in a fan-shaped area. After a short delay, the leaves ignite, dealing higher damage.\n[Skill 2 - Meisen-e]\nHirara wields Meisen-e and treads upon the meisen to dash once in the targeted direction and once in the joystick direction.\n[Skill 1 & 2 Combo - Infernal Torrent]\nHirara combines the power of Kaerazu and Meisen-e to summon crimson flames. She dashes in the joystick direction and deals AOE damage in a circular area, followed by another instance of higher damage after a short delay.\n[Skill 2 & 1 Combo - Falling Maple]\nHirara combines the power of Meisen-e and Kaerazu to plunge into the meisen, becoming untargetable and immobile. After a short delay, she can dash twice in the joystick direction.\n[Ultimate - Forbidden Jutsu: Momijigari]\nHirara unleashes the power of the Twin Fans: Ukifune, donning a dress interwoven with crimson and death. This increases the maximum capacity of her Passive [Crimson/Death] Energy to 6, setting the stage for a spectacular slaughter.",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": "Slightly reduced enhanced Basic Attack damage and improved the control experience of Skill 2. [Passive] (↓) Enhanced Basic Attack's Max Damage to Creeps Based on Target's Max HP: 160 (+20* Hero Level) >> 100 (+25* Hero Level)",
+     "body": "Slightly reduced enhanced Basic Attack damage and improved the control experience of Skill 2.\n[Passive] (↓)\nEnhanced Basic Attack's Max Damage to Creeps Based on Target's Max HP: 160 (+20* Hero Level) >> 100 (+25* Hero Level)\nEnhanced Basic Attack's Total Physical Attack Bonus: 85% >> 75%\n[Skill 2] (↑)\n2nd Cast Time: 3s >> 4s",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "brody",
+     "title": "Brody",
+     "type": "buff",
+     "summary": "Adjusted Brody's power curve by buffing his early and late game while slightly tuning down his mid-game strength. Also optimized Skill 1's mechanics to make its logic more intuitive. [Skill 1] (~) Base Damage: 150-550 >> 200-500",
+     "body": "Adjusted Brody's power curve by buffing his early and late game while slightly tuning down his mid-game strength. Also optimized Skill 1's mechanics to make its logic more intuitive.\n[Skill 1] (~)\nBase Damage: 150-550 >> 200-500\nRemoved Effect: Hitting a target increases subsequent damage.\nNew Effect: This damage also benefits from the passive stack's damage increase.\n[Skill 2] (↑)\nMana Cost: 75-100 >> 80 at all levels\n[Ultimate] (↓)\nBase Damage: 300-540 >> 216-540\nDamage per Stack: 136-232 (+72% Extra Physical Attack) (+4%-6% of target's lost HP) >> 94-232 (+72% Extra Physical Attack) (+4%-10% of target's lost HP)",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "bruno",
+     "title": "Bruno",
+     "type": "buff",
+     "summary": "[Skill 1] (↑) Mana Cost: 50-100 >> 60-85 [Skill 2] (~)",
+     "body": "[Skill 1] (↑)\nMana Cost: 50-100 >> 60-85\n[Skill 2] (~)\nMana Cost: 60-35 >> 50 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 0 >> 35-50 [Skill 2] (↓)",
+     "body": "[Skill 1] (↓)\nMana Cost: 0 >> 35-50\n[Skill 2] (↓)\nMana Cost: 0 >> 90 at all levels (2nd switch does not consume Mana)\n[Ultimate] (↓)\nMana Cost: 0 >> 100-140",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "clint",
+     "title": "Clint",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 50 at all levels >> 50-75 [Skill 2] (~)",
+     "body": "[Skill 1] (↓)\nMana Cost: 50 at all levels >> 50-75\n[Skill 2] (~)\nMana Cost: 65-115 >> 80 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanabi",
+     "title": "Hanabi",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 35-60 >> 100 at all levels [Skill 2] (↓)",
+     "body": "[Skill 1] (↓)\nMana Cost: 35-60 >> 100 at all levels\n[Skill 2] (↓)\nMana Cost: 35-60 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "buff",
+     "summary": "Reverted some nerfs made from the previous patch. [Skill 1] (↑) Explosion Damage: 270-470 (+120%-200% Total Magic Power) >> 325-575 (+150%-250% Total Magic Power)",
+     "body": "Reverted some nerfs made from the previous patch.\n[Skill 1] (↑)\nExplosion Damage: 270-470 (+120%-200% Total Magic Power) >> 325-575 (+150%-250% Total Magic Power)\n[Skill 2] (↑)\nShield's Magic Bonus: 80% >> 120%",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "ixia",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": "[Skill 2] (↑) Mana Cost: 75-100 >> 65-90 [Ultimate] (↑)",
+     "body": "[Skill 2] (↑)\nMana Cost: 75-100 >> 65-90\n[Ultimate] (↑)\nMana Cost: 75-105 >> 100 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "karrie",
+     "title": "Karrie",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 40-65 >> 70 at all levels [Ultimate] (↓)",
+     "body": "[Skill 1] (↓)\nMana Cost: 40-65 >> 70 at all levels\n[Ultimate] (↓)\nMana Cost: 70-90 >> 100-150",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "layla",
+     "title": "Layla",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 25-50 >> 45-70 [Skill 2] (↓)",
+     "body": "[Skill 1] (↓)\nMana Cost: 25-50 >> 45-70\n[Skill 2] (↓)\nMana Cost: 35-60 >> 70 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "melissa",
+     "title": "Melissa",
+     "type": "nerf",
+     "summary": "[Skill 2] (↓) Mana Cost: 60-10 >> 90 at all levels [Ultimate] (↑)",
+     "body": "[Skill 2] (↓)\nMana Cost: 60-10 >> 90 at all levels\n[Ultimate] (↑)\nMana Cost: 130-150 >> 120 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "miya",
+     "title": "Miya",
+     "type": "adjust",
+     "summary": "[Skill 1] (↓) Mana Cost: 50-75 >> 60-100 [Skill 2] (↑)",
+     "body": "[Skill 1] (↓)\nMana Cost: 50-75 >> 60-100\n[Skill 2] (↑)\nMana Cost: 80-130 >> 90 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "moskov",
+     "title": "Moskov",
+     "type": "adjust",
+     "summary": "[Skill 1] (↓) Mana Cost: 25-50 >> 50-75 [Skill 2] (↑)",
+     "body": "[Skill 1] (↓)\nMana Cost: 25-50 >> 50-75\n[Skill 2] (↑)\nMana Cost: 80-130 >> 90 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "natan",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": "[Ultimate] (↓) Mana Cost: 100-0 >> 100 at all levels",
+     "body": "[Ultimate] (↓)\nMana Cost: 100-0 >> 100 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": "[Skill 2] (↑) Mana Cost: 35-60 >> 40 at all levels [Ultimate] (↓)",
+     "body": "[Skill 2] (↑)\nMana Cost: 35-60 >> 40 at all levels\n[Ultimate] (↓)\nMana Cost: 100-0 >> 100 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "buff",
+     "summary": "Experimental Adjustments: Optimized Odette's mechanics. Odette can now cast skills and move slowly during her Ultimate. [Ultimate] (↑) Skill Adjustments: Removed the second cast. Now leaps to the target location upon the first cast.",
+     "body": "Experimental Adjustments: Optimized Odette's mechanics. Odette can now cast skills and move slowly during her Ultimate.\n[Ultimate] (↑)\nSkill Adjustments: Removed the second cast. Now leaps to the target location upon the first cast.\nNew Effect: Odette can move slowly during her Ultimate.\nNew Effect: Odette can cast other skills during her Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "wanwan",
+     "title": "Wanwan",
+     "type": "buff",
+     "summary": "Improved the hero's laning ability. [Skill 1] (↑) Swallow Dagger Damage: 60-120 (+ 65% Total Physical Attack) >> 120-220 (+40% Total Physical Attack)",
+     "body": "Improved the hero's laning ability.\n[Skill 1] (↑)\nSwallow Dagger Damage: 60-120 (+ 65% Total Physical Attack) >> 120-220 (+40% Total Physical Attack)\n[Skill 2] (↓)\nMana Cost: 100-75 >> 125 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "roaming-blessings",
+     "title": "Roaming Blessings",
+     "type": "buff",
+     "summary": "To improve the flexibility of Roaming Blessings, all Roaming Blessings can now gain EXP and Gold by dealing damage, revealing vision, and sharing income from minions and creeps.",
+     "body": "To improve the flexibility of Roaming Blessings, all Roaming Blessings can now gain EXP and Gold by dealing damage, revealing vision, and sharing income from minions and creeps.",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessings",
+      "name": "Roaming Blessings"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "new",
+     "summary": "New battlefield effects are back! We have made some optimizations based on feedback from the last test and added a new effect. The art performance for this gameplay is a test version and does not represent the final quality. We will make the relevant gameplay available at a later time after this week's patch update. The Battlefield Effects tested in this patch are as follows:",
+     "body": "New battlefield effects are back! We have made some optimizations based on feedback from the last test and added a new effect.\nThe art performance for this gameplay is a test version and does not represent the final quality. We will make the relevant gameplay available at a later time after this week's patch update.\nThe Battlefield Effects tested in this patch are as follows:\n1- Nowhere to Hide: Pickable Crystals are available across the map. Upon picking one up, its energy circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the energy will move to their location and grant vision of the area for several seconds.\nOptimized Crystal locations, making it easier for roaming heroes to pick up.\n2- Fire Turtle: Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's weakest lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly. Reduced allied Turtle's HP but increased its HP Regen, making fights around the Turtle more competitive for both sides.\n3- New Effect - Golden Turret: Greatly increased the Gold shared to the entire team when any Turret is destroyed. Inner Turret and Base Turret HP are also increased.\nIncreased the Gold granted by each Turret to every hero by 80.\nIncreased Inner Turret and Base Turret HP by 1000.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustment",
+   "title": "System Adjustment",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "auction-house",
+     "title": "Auction House",
+     "type": "info",
+     "summary": "The Auction House on the Advanced Server is now open for testing again. Players can list, browse, and purchase items as usual.",
+     "body": "The Auction House on the Advanced Server is now open for testing again. Players can list, browse, and purchase items as usual.",
+     "link": {
+      "type": "system",
+      "slug": "auction-house",
+      "name": "Auction House"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "fix",
+     "summary": "[Update Content] The official map is now available in the trial version. 1- Fixed an issue where the warning indicator for Thunderbolt might not match its actual effect range.",
+     "body": "[Update Content]\nThe official map is now available in the trial version.\n1- Fixed an issue where the warning indicator for Thunderbolt might not match its actual effect range.\n2- Added a warning indicator for Trick Hook, and reduced its overall range and angle by 20%.",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    },
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "[Update Content] 1- Scene-related content has been replaced with official resources. 2- Added new bosses: Alice and Thamuz.",
+     "body": "[Update Content]\n1- Scene-related content has been replaced with official resources.\n2- Added new bosses: Alice and Thamuz.\n3- Added some new Buffs.\n4- Endless Mode: Added extra buff selections after successfully defending Wave 24 and 30.\n5- Adjusted the attributes and prices of all tier 2 boots to bring their value closer to that of other equipment.\n6- Slightly reduced the Gold provided by two creeps in the jungle.\n7- Adjusted the strength of monsters after Wave 18 to align with other changes.",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  }
+ }
+}

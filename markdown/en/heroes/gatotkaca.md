@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -324,6 +324,36 @@ Gatotkaca jumps to the target location, dealing 500 (+300% Total Magic Power) Ma
 
 The camera will move with the skill indicator but won't grant extra sight.
 
+## Gatotkaca patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#gatotkaca)November 12, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/gatotkaca-3.webp)Ultimate
+
+-   We've noticed that keeping the landing area in view is far more important than tracking Gatotkaca's position during his Ultimate. Once he begins casting his Ultimate, the camera now stays on the landing area instead of returning to him. This keeps the entire landing area visible throughout the cast.
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#gatotkaca)June 17, 2026_▲_Buff
+
+Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_▲_
+
+-   Base HP2520→2600
+-   Base Physical Defense10→15
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#gatotkaca)December 25, 2025_▼_Nerf
+
+Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was too long and easy to cast.
+
+#### ![](/images/mlbb/skills/gatotkaca-2.webp)Skill 2_▼_
+
+-   Taunt DurationFixed 1.5s→0.9-1.5s (scales with channel time)
+-   Sprint Distance3-4.4→2.2-4.4
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Gatotkaca counters
 
 ### Who counters Gatotkaca
@@ -375,3 +405,7 @@ Tier C, #89 of 133 heroes and #15 among tanks. The tier counts how often the her
 What is the best build for Gatotkaca?
 
 The most popular ranked build: Concentrated Energy, Queen's Wings and Sky Piercer as core items, the Mage emblem with Thrill, Bargain Hunter and Impure Rage, and Vengeance. It wins 55.05% of matches.
+
+When was Gatotkaca last changed?
+
+In patch 2.1.88 (June 17, 2026) Gatotkaca was buffed. The test server (2.2.32) already has another adjusted coming.

@@ -27,7 +27,7 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,65 @@ Zilong removes all slow effects on himself and gains 40% Movement Speed, 35% Att
 
 During this time, Dragon Flurry triggers every 2 attacks (instead of the previous 3).
 
+## Zilong patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#zilong)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/zilong-0.webp)Passive_▲_
+
+-   Basic Attack Damage100 (+ 80% Total Physical Attack)→100 (+ 7 \* Hero Level) (+ 60% Total Physical Attack)
+-   Enhanced Basic Attack Damage per Hit80 (+ 30% Total Physical Attack)→70 (+ 5 \* Hero Level) (+ 20% Total Physical Attack)
+-   Enhanced Basic Attack HP Regen per Hit50 (+ 20% Total Physical Attack)→50 (+ 3 \* Hero Level) (+ 15% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/zilong-1.webp)Skill 1_▼_
+
+-   Physical Bonus80% Total Physical Attack→60% Total Physical Attack
+
+#### ![](/images/mlbb/skills/zilong-2.webp)Skill 2_▲_
+
+-   Damage250/290/330/370/410/450 (+ 60% Total Physical Attack)→250/290/340/400/470/550 (+ 80% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/zilong-3.webp)Ultimate_▲_
+
+-   Attack Speed Bonus35%/45%/55%→35%/50%/75%
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#zilong-classic)September 16, 2026_▼_Nerfclassic version
+
+We've noticed that Classic Zilong was a bit too strong, even proving hard to handle in Classic mode. As a result, we've reduced his damage and how often he gains Control Immunity.
+
+That said. Even after these adjustments, Classic Zilong can still pick off enemy heroes amid the chaos of battle.
+
+#### ![](/images/mlbb/skills/zilong-0.webp)Passive_▼_
+
+-   Damage of Enhanced Basic Attack450 (+150% Total Physical Attack)→360 (+120% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/zilong-3.webp)Ultimate_▼_
+
+-   Cooldown35-27s→43-35s
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#zilong)December 25, 2025_▲_Buff
+
+Improved Zilong's early and mid game combat ability.
+
+#### Attributes_▲_
+
+-   Basic Attack Speed1.2→1.05
+-   Physical Attack Growth6.65→9
+
+#### ![](/images/mlbb/skills/zilong-0.webp)Passive_▲_
+
+-   Basic Attack Damage100% Total Physical Attack→100 (+80% Total Physical Attack)
+-   Dragon Flurry Damage30 (+40% Total Physical Attack)→80 (+30% Total Physical Attack)
+-   Dragon Flurry Trigger ConditionDeals damage 3 times with Basic Attacks→Deals damage 3 times with Basic Attacks or skills
+
+#### ![](/images/mlbb/skills/zilong-2.webp)Skill 2_▼_
+
+-   Removed Effect: Launches a Basic Attack after casting the skill.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Zilong counters
 
 ### Who counters Zilong
@@ -380,3 +439,7 @@ Tier C, #127 of 133 heroes and #44 among fighters. The tier counts how often the
 What is the best build for Zilong?
 
 The most popular ranked build: Windtalker, Haas's Claws and Berserker's Fury as core items, the Assassin emblem with Fatal, Master Assassin and Killing Spree, and Inspire. It wins 52.83% of matches.
+
+When was Zilong last changed?
+
+In patch 2.2.16 (September 16, 2026) Zilong was nerfed. The test server (2.2.34) already has another buff coming.

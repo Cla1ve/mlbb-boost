@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,39 @@ Balmond unleashes a powerful strike in a target direction, dealing 150 (+70% Tot
 
 Damage dealt to non-hero units is capped at 1000 True Damage.
 
+## Balmond patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#balmond)June 17, 2026_▲_Buff
+
+Moved Skill 1's physical defense reduction effect to Skill 2 to make it easier to trigger.
+
+#### ![](/images/mlbb/skills/balmond-0.webp)Passive_◆_
+
+-   HP Regen Upon a Kill20% Max HP→HP Regen Upon a Kill or Assist: 10% Max HP
+
+#### ![](/images/mlbb/skills/balmond-1.webp)Skill 1_▼_
+
+-   Removed Effect: Reduces the target's Physical Defense.
+
+#### ![](/images/mlbb/skills/balmond-2.webp)Skill 2_▲_
+
+-   New Effect: Each hit reduces the target's Physical Defense by 5% (up to 8 stacks).
+-   Removed Effect: Hitting the same target increases subsequent damage from this skill.
+-   Movement Speed Boost15% that decays over time→15% that no longer decays
+-   Damage25-50 (+2% Extra HP) (+25% Total Physical Attack) (Physical Bonus can Crit)→30-55 (+1.3% Total HP) (+25% Total Physical Attack) (cannot Crit)
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#balmond)November 4, 2025_▲_Buff
+
+We aim to slightly raise Balmond's control ceiling in high-level matches.
+
+#### ![](/images/mlbb/skills/balmond-1.webp)Skill 1_▲_
+
+-   New Effect: Hitting an enemy hero reduces their Physical Defense by 40% for 3s.
+-   Slow Effect60% for 2s→40% for 3s
+-   Cooldown8-5s→8-6s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Balmond counters
 
 ### Who counters Balmond
@@ -378,3 +411,7 @@ Tier C, #124 of 133 heroes and #42 among fighters. The tier counts how often the
 What is the best build for Balmond?
 
 The most popular ranked build: Cursed Helmet, War Axe and Queen's Wings as core items, the Tank emblem with Vitality, Festival of Blood and Killing Spree, and Vengeance. It wins 53.16% of matches.
+
+When was Balmond last changed?
+
+In patch 2.1.88 (June 17, 2026) Balmond was buffed.

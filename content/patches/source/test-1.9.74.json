@@ -1,0 +1,105 @@
+{
+ "server": "test",
+ "version": "1.9.74",
+ "slug": "1-9-74-advanced",
+ "title": "Patch Notes 1.9.74",
+ "summary": "Advanced Server update retuning Gord, Leomord, Ixia, Aamon, Valir, Balmond, Kimmy and several fighters/tanks.",
+ "released": "2025-04-10",
+ "sourceUpdated": "2026-06-25T03:59:01.660Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "gord",
+     "title": "Gord",
+     "type": "nerf",
+     "summary": "Gord's overall performance is currently too strong, so we've decided to revert some of the previous buffs. [Skill 1] (↑) Added vision shifting effect.",
+     "body": "Gord's overall performance is currently too strong, so we've decided to revert some of the previous buffs.\n[Skill 1] (↑)\nAdded vision shifting effect.\n[Skill 2] (↓)\nBase Damage: 40–90 (+14% of Total Magic Power) >> 30–80 (+12% of Total Magic Power)\n[Leomord] (~)\nWe want to maintain Leomord's ability to finish enemies, so we've reverted the previous Skill 1 changes, reduced his Ultimate cooldown, and improved his mounted form control experience.\nWe've also unlocked the previously disabled skins. Come try them out!\n[Skill 1 (Human Form)] (~)\nReverted to match the Official Server.\n[Skill 1 (Mounted)] (~)\nReverted to match the Official Server.\n[Ultimate] (~)\nCooldown: 35–25s >> 30–20s\nBarbiel's Impact Damage: 200–400 (+60% of Total Physical Attack) >> 100–300 (+50% of Total Physical Attack)\n[Ixia] (↑)\nAfter last week's adjustments, we hope to see Ixia utilizing her Ultimate more for damage output.\n[Ultimate] (↑)\nOptimized auto-cast targeting logic for Skill 1 and Skill 2 during Ultimate state.\nCooldown: 54–42s >> 42–30s\n[Aamon] (↓)\nThe cooldown reduction applied to all skills in the previous patch provided significantly more benefits than intended, far outweighing the nerf from removing the enhanced Basic Attack's cooldown reduction. As such, we're reverting some of the skill cooldown adjustments.\nWe've also adjusted the maximum Camouflage duration to give Aamon more room for strategic plays.\n[Passive] (↑)\nCamouflage Duration: 2s >> 3s\nReduced HP Regen rate in the Camouflage state.\n[Skill 1] (↓)\nCooldown: 6–4s >> 5.5s at all levels\n[Skill 2] (↓)\nCooldown: 9–6.5s >> 11.5–9s\n[Ultimate] (↓)\nCooldown: 36–30s >> 45–39s\n[Valir] (↑)\nIncreased Valir's gain on cooldown reduction equipment while improving his lane-clearing and combat ability in the mid-to-late game. Slightly reduced Passive duration for balance.\n[Passive] (↓)\nAblaze Damage Duration: 4s > 3s\n[Skill 1] (↑)\nNew Effect: The skill cooldown can now be affected by Cooldown Reduction.\nRecharge Time: 9s >> 10s\nCooldown Refunded When Hitting Minions: 50% >> 4s fixed\n[Balmond] (↑)\nIt's time to give our old friend a heartwarming buff! We've optimized Balmond's damage scaling in the mid-to-late game, allowing him to better utilize HP bonuses from equipment.\n[Skill 2] (↑)\nDamage: 25–100 + 25% of Total Physical Attack >> 25–75 + 25% of Total Physical Attack + 3% of Extra HP\n[Kimmy] (↓)\nReduced lifesteal from enhanced Basic Attacks and control ability of Skill 2; increased movement speed boost from Skill 1.\n[Skill 1] (↑)\nSpeed Boost: 90% >> 120%\n[Passive] (↓)\nEnhanced Basic Attack Lifesteal Ratio: 100% >> 50%\n[Skill 2] (↓)\nImmobilizing Time: 1.5s >> 1s\n[Helcurt] (~)\nWe want to make it easier to precisely choose when to use Helcurt's Ultimate, but we have reverted some of the previous Skill 2 damage buffs.\n[Skill 2] (↓)\nExtra Physical Attack Growth: 40%–60% >> 50% at all levels\n[Ultimate] (↑)\nRemoved the delay after casting Ultimate. Now casting Ultimate restricts enemies' sight range immediately.\n[Yi Sun-shin] (~)\nReverted Skill 1's control immunity duration and reduced HP recovery from enhanced Basic Attacks.\n[Passive] (↓)\nRemoved Enhanced Basic Attack HP Regen: 50 + 50% of Total Physical Attack >> 30% of Total Physical Attack\n[Skill 1] (↑)\nControl Immunity Duration: 0.4s >> 1s\n[Minsitthar] (↑)\nAs Minsitthar is a Fighter, we aim to reduce his gain on attack equipment while significantly reducing his Skill 2 cooldown.\n[Skill 1] (~)\nDamage Bonus: 200% of Extra Physical Attack >> 40% of Total Physical Attack\n[Skill 2] (↑)\nCooldown: 7–5s >> 4s at all levels\nEnhanced Basic Attack Damage: 100% of Total Physical Attack >> 100–200 + 50% of Total Physical Attack\nDamage: 300–500 + 180% of Extra Physical Attack >> 100–200 + 50% of Total Physical Attack\n[X.Borg] (↑)\nReverted some changes from last week.\n[Passive] (↑)\nArmor Gained from Extra HP: 90% >> 100%\n[Gloo] (~)\nAdjusted Gloo's attributes to improve his damage scaling into the mid-to-late game, and allowed him to benefit more from HP equipment.\n[Skill 1] (~)\nExtra Damage: 200–300 + 8% of Total HP >> 300–450 + 12% of Extra HP\n[Ultimate] (~)\nBasic Attack Damage when Attached: 30 + 50% of Total Magic Power + 3% of Total HP >> 30–90 + 50% of Total Magic Power + 6% of Extra HP",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-battlefield-adjustments",
+   "title": "Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where Brody's Basic Attacks could be interrupted by immobilizing effects.",
+     "body": "Fixed an issue where Brody's Basic Attacks could be interrupted by immobilizing effects.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "We will continue testing last week's new Battlefield Draft effect on the Advanced Server this week to collect more test data and feedback.",
+     "body": "We will continue testing last week's new Battlefield Draft effect on the Advanced Server this week to collect more test data and feedback.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "pro-setup",
+     "title": "Pro Setup",
+     "type": "new",
+     "summary": "Due to differences between some Pro Setups and the mainstream Setups in the current latest Patch, we will temporarily remove content in the Pro Setups tab, only keeping Pro Setups for new heroes, revamped heroes, or older heroes with significant changes.",
+     "body": "Due to differences between some Pro Setups and the mainstream Setups in the current latest Patch, we will temporarily remove content in the Pro Setups tab, only keeping Pro Setups for new heroes, revamped heroes, or older heroes with significant changes.",
+     "link": {
+      "type": "system",
+      "slug": "pro-setup",
+      "name": "Pro Setup"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "server-time-04-11-2025-05-01-00-to-04-18-2025-05-00-00",
+     "title": "Server Time 04/11/2025 05:01:00 to 04/18/2025 05:00:00",
+     "type": "info",
+     "summary": "(Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Pharsa, Helcurt, Edith, Lunox, Ling, Fredrinn, Akai, Luo Yi 6 Extra StarLight Member Heroes: Brody, Martis, Alice, X.Borg, Lapu-Lapu, Karina",
+     "body": "(Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Pharsa, Helcurt, Edith, Lunox, Ling, Fredrinn, Akai, Luo Yi\n6 Extra StarLight Member Heroes: Brody, Martis, Alice, X.Borg, Lapu-Lapu, Karina",
+     "link": {
+      "type": "hero",
+      "slug": "server-time-04-11-2025-05-01-00-to-04-18-2025-05-00-00",
+      "name": "Server Time 04/11/2025 05:01:00 to 04/18/2025 05:00:00"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  }
+ }
+}

@@ -51,6 +51,30 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/karina.webp)Karina56.5%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/harith.webp)Harith55.4%](https://boostmlbb.ru/en/heroes/harith.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html)April 22, 2026_◆_Adjusted
+
+Reverted the passive's cooldown, while reducing its damage and slow effect per instance. We also optimized the build path, allowing heroes like Harith to gain Cooldown Reduction from this equipment more quickly.
+
+#### Unique Passive - Crisis_◆_
+
+-   Cooldown5s→1.5s
+-   Damage100 (+ 100% Total Magic Power)→90 (+ 60% Total Magic Power)
+-   Slow Effect40%→15%
+
+#### Build Path_◆_
+
+-   EffectAzure Blade + Mystic Container + Magic Wand→Azure Blade + Book of Sages + Magic Wand
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▲_Buff
+
+Slightly increased its Magic Power bonus.
+
+#### Attribute_▲_
+
+-   Magic Power70→75
+
 ## Story
 
 > Eruditio’s scientists rebuilt the Starlium device by the rules of magic, merging the powers of magic and Starlium.

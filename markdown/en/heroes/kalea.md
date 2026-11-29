@@ -27,7 +27,7 @@ Ban rate
 
 14.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -332,6 +332,66 @@ Cooldown **56 s**
 
 Kalea grabs an enemy hero with her tail and slams them down in the Joystick's direction (drag the Joystick to change landing spot). She gains Control Immunity during this process. Upon landing, deals 300 (+14% Max HP) Physical Damage to the target and nearby enemies.
 
+## Kalea patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#kalea)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Passive_▼_
+
+-   Third enhanced Basic Attack base damage120→100
+
+#### ![](/images/mlbb/skills/kalea-1.webp)Skill 1_▼_
+
+-   Base damage200–450→150–400
+
+#### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#kalea)October 14, 2026_▲_Buff
+
+Kalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential.
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Passive_▲_
+
+-   Damage of Enhanced Third Basic Attack70 (+ 4\*Hero Level)→120 (+ 12\*Hero Level)
+-   New Effect: Gains 60% Movement Speed for 1s when absorbing the Water Zone.
+
+#### ![](/images/mlbb/skills/kalea-3.webp)Skill 3_▲_
+
+-   Damage Bonus8% of Max HP→14% of Max HP
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#kalea)September 16, 2026_▲_Buff
+
+Kalea's damage and survivability as a Fighter-Support have both fallen short this patch, making her one of the weakest supports right now. To address this, we've decided to give her a comprehensive buff so she can truly perform as a Fighter-Support.
+
+#### ![](/images/mlbb/skills/kalea-1.webp)Skilll 1_▲_
+
+-   Base Damage200-350→200-450
+-   Cooldown4s→3.5s
+
+#### ![](/images/mlbb/skills/kalea-3.webp)Ultimate_◆_
+
+-   Damage Bonus80% Physical Attack→8% Max HP
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Passive_▲_
+
+-   The Passive's third Basic Attack will still trigger while Kalea is affected by control effects.
+-   HP Regen40 (+10% Max HP) (+ 60% Total Magic Power)→12% Max HP (+ 80% Total Magic Power)
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#kalea)June 17, 2026_▼_Nerf
+
+Slightly reduced the cast frequency of her control and mobility skills, and adjusted her damage curve to reduce early-game damage and increase late-game damage.
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Passive_◆_
+
+-   Base Damage of the Second Basic Attack200→140 (+ 8\*Hero Level)
+-   Base Damage of the Third Enhanced Basic Attack100→70 (+ 4\*Hero Level)
+
+#### ![](/images/mlbb/skills/kalea-2.webp)Skill 2_▼_
+
+-   Cooldown13-11s→16-13s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Kalea counters
 
 ### Who counters Kalea
@@ -379,3 +439,7 @@ Tier S, #6 of 133 heroes and #3 among fighters. The tier counts how often the he
 What is the best build for Kalea?
 
 The most popular ranked build: Fleeting Time, Dominance Ice and Oracle as core items, the Tank emblem with Firmness, Pull Yourself Together and Concussive Blast, and Flicker. It wins 51.38% of matches.
+
+When was Kalea last changed?
+
+In patch 2.2.16a (October 14, 2026) Kalea was buffed. The test server (2.2.36) already has another nerf coming.

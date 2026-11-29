@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,49 @@ If Barbiel comes in contact with Leomord, they will enter the Mounted State, gai
 
 **Mounted State:** Leomord gains a brand-new set of skills, and his Basic Attack can be used while moving and hits a circular area to deal AOE damage. Leomord also gains 70 Movement Speed and 30 . This lasts 10s.
 
+## Leomord patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#leomord)June 17, 2026_▼_Nerf
+
+Slightly reduced the hero's early game farming speed and mid-to-late game durability during the Ultimate.
+
+#### ![](/images/mlbb/skills/leomord-1.webp)Skill 1_▼_
+
+-   Damage Increase Against Creeps60%→40%
+
+#### ![](/images/mlbb/skills/leomord-3.webp)Ultimate_▼_
+
+-   Hybrid Defense Boost30-110→30-90
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#leomord)January 28, 2026_▼_Nerf
+
+We're glad to see Leomord riding into battle again. But his early-game jungle control was too difficult to counter. Therefore, we've reduced Skill 1's extra damage against creeps.
+
+#### ![](/images/mlbb/skills/leomord-1.webp)Skill 1_▼_
+
+-   Extra Damage Against Creeps200%→160%
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#leomord)December 25, 2025_▲_Buff
+
+Leomord's Passive relied on enemies being at low health to be effective, which didn't align with our design expectations. We want Leomord to take the initiative by gaining Oath Keeper energy through combat to deal Crit Damage while recovering HP for sustainability, making him a knight capable of charging into battle.
+
+We've also increased Skill 1's damage against creeps to improve Leomord's jungle clearing efficiency.
+
+To balance this, we've removed the shield granted in skill 1.
+
+#### ![](/images/mlbb/skills/leomord-0.webp)Passive_✦_
+
+-   Leomord's Basic Attacks and skills gain 25 Oath Keeper energy for each target damaged. When the energy reaches 100, his next Basic Attack deals 200% Crit Damage and recovers 100 (+10\*Hero Level) (+15% Extra Max HP) HP.
+-   Leomord's Basic Attacks cannot normally Crit, and every 1% Crit Chance is converted to 1% Crit Damage.
+-   Mounted State: Each Oath Keeper energy gain is increased by 200%.
+
+#### ![](/images/mlbb/skills/leomord-1.webp)Skill 1_◆_
+
+-   Removed the effect of gaining a shield.
+-   New Effect: Damage against creeps increases to 200%.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Leomord counters
 
 ### Who counters Leomord
@@ -384,3 +427,7 @@ Tier C, #105 of 133 heroes and #33 among fighters. The tier counts how often the
 What is the best build for Leomord?
 
 The most popular ranked build: War Axe, Brute Force Breastplate and Endless Battle as core items, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 56.38% of matches.
+
+When was Leomord last changed?
+
+In patch 2.1.88 (June 17, 2026) Leomord was nerfed.

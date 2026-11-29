@@ -27,7 +27,7 @@ Ban rate
 
 33.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,48 @@ Estes casts an enhanced Moonlight Immersion on himself and all nearby allied her
 
 **Enhanced Moonlight Immersion:** Doubles the Instant Basic Healing and Increase, and heals the target for 1020 (+225% Total Magic Power) HP over time.
 
+## Estes patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#estes)June 17, 2026_▲_Buff
+
+Adjusted the hero to align with Roaming hero attribute changes. Also adjusted the hero's early-to-late game power curve and optimized skill mana costs.
+
+#### Attributes_▲_
+
+-   Base HP2221→2260
+-   HP Growth123→135
+
+#### ![](/images/mlbb/skills/estes-1.webp)Skill 1_▲_
+
+-   Hybrid Defense Increase15-30→15 at all levels (+ 10% Magic Power)
+-   Mana Cost60-120→60-85
+
+#### ![](/images/mlbb/skills/estes-2.webp)Skill 2_▲_
+
+-   Mana Cost80-130→80-105
+
+#### ![](/images/mlbb/skills/estes-3.webp)Ultimate_▲_
+
+-   Mana Cost150-350→140-200
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#estes)December 25, 2025_▲_Buff
+
+Enhanced Estes's sustained healing and the ability to protect fragile heroes.
+
+#### ![](/images/mlbb/skills/estes-1.webp)Skill 1_▲_
+
+-   Sustained Healing250-400 (+ 60% Total Magic Power)→360-585 (+ 90% Total Magic Power)
+-   Duration of Hybrid Defense Increase3s→5s
+-   Cooldown11-7s→11-8.5s
+-   Mana Cost110-210→60-120
+
+#### ![](/images/mlbb/skills/estes-3.webp)Ultimate_▲_
+
+-   Enhanced Moonlight Immersion doubles the Hybrid Defense increase.
+-   Optimized the skill description.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Estes counters
 
 ### Who counters Estes
@@ -377,3 +419,7 @@ Tier A, #22 of 133 heroes and #4 among supports. The tier counts how often the h
 What is the best build for Estes?
 
 The most popular ranked build: Flask of the Oasis, Enchanted Talisman and Fleeting Time as core items, the Support emblem with Inspire, Tenacity and Focusing Mark, and Revitalize. It wins 58.94% of matches.
+
+When was Estes last changed?
+
+In patch 2.1.88 (June 17, 2026) Estes was buffed.

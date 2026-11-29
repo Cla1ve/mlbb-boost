@@ -27,7 +27,7 @@ Ban rate
 
 84.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -318,6 +318,22 @@ Hirara uses Kaerazu to unleash the Crimson Maple, dealing 165 (+42% Extra Physic
 
 After a short delay, she deals damage again at the target location, dealing 2 times the initial Crimson Maple damage.
 
+## Hirara patch history
+
+#### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#hirara)October 14, 2026_▼_Nerf
+
+Hirara could use her invincibility skill too frequently, making her difficult to deal with. We've reduced how often she can use her skills but slightly increased the burst damage of her full combo in the mid-to-late game.
+
+#### ![](/images/mlbb/skills/hirara-1.webp)Skill 1_▼_
+
+-   Cooldown9-5.5s→10-6.5s
+
+#### ![](/images/mlbb/skills/hirara-2.webp)Skill 2_▲_
+
+-   Damage150-255 (+ 65% Extra Physical Attack)→165-270 (+ 42%-70% Extra Physical Attack)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Hirara counters
 
 ### Who counters Hirara
@@ -365,3 +381,7 @@ Tier S, #4 of 133 heroes and #2 among assassins. The tier counts how often the h
 What is the best build for Hirara?
 
 The most popular ranked build: Hunter Strike, Sky Piercer and War Axe as core items, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage, and Retribution. It wins 56.09% of matches.
+
+When was Hirara last changed?
+
+In patch 2.2.16a (October 14, 2026) Hirara was nerfed.

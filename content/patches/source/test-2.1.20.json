@@ -1,0 +1,606 @@
+{
+ "server": "test",
+ "version": "2.1.20",
+ "slug": "2-1-20-advanced",
+ "title": "Patch Notes 2.1.20",
+ "summary": "Advanced Server update continuing roaming tank optimization, adjusting Zhuxin, Badang, Hilda, Xavier, Minotaur and Atlas.",
+ "released": "2025-09-12",
+ "sourceUpdated": "2026-06-25T03:58:46.341Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "We will continue optimizing the experience for roaming tank heroes. In previous patches, we increased the Gold income for roaming heroes. In upcoming patches, we will enhance certain tank heroes' Gold efficiency and optimize their equipment.",
+     "body": "We will continue optimizing the experience for roaming tank heroes. In previous patches, we\nincreased the Gold income for roaming heroes. In upcoming patches, we will enhance certain tank heroes' Gold efficiency and optimize their equipment.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": "Reduced Zhuxin's excessive sustained control abilities while optimizing her Mana consumption and burst potential.",
+     "body": "Reduced Zhuxin's excessive sustained control abilities while optimizing her Mana consumption and burst potential.",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Mana Regen from Each Crimson Butterfly: 5% >> 2% Mana Regen Interval: 0.25s >> 0.33s",
+     "body": "Mana Regen from Each Crimson Butterfly: 5% >> 2%\nMana Regen Interval: 0.25s >> 0.33s",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "adjust",
+     "summary": "Base Damage: 33-88 +28% Total Magic Power >> 45-95 +30% Total Magic Power (Magic Power Bonus against Minions increased to 50%) Extra Damage: 300-800 + 150% Total Magic Power >> 450-950 + 200% Total Magic Power Soul Snare Stacking Interval: 0.25s >> 0.33s",
+     "body": "Base Damage: 33-88 +28% Total Magic Power >> 45-95 +30% Total Magic Power (Magic Power Bonus against Minions increased to 50%)\nExtra Damage: 300-800 + 150% Total Magic Power >> 450-950 + 200% Total Magic Power\nSoul Snare Stacking Interval: 0.25s >> 0.33s\nNew Effect: After successfully knocking enemy heroes airborne, the target cannot be marked with Soul Snare again for 4s.\nMana Cost Adjustment: Applying Soul Snare to enemy heroes costs 120-150 Mana >> Activating Skill 2 costs 60 Mana every 0.33s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Soul Snare Stacking Interval: 1s >> 0.5s [Badang] (↓) Roaming Badang has crowded out most control-type tank roamers, so we've reduced his durability and burst damage to address this.",
+     "body": "Soul Snare Stacking Interval: 1s >> 0.5s\n[Badang] (↓)\nRoaming Badang has crowded out most control-type tank roamers, so we've reduced his durability and burst damage to address this.\nMeanwhile, we've enhanced Skill 1 to compensate for Exp Lane Badang's underperformance.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Base Damage: 125-225 +90% Total Physical Attack >> 125-250 +100% Total Physical Attack Cooldown: 10.4s-7.4s >> 8s at all levels",
+     "body": "Base Damage: 125-225 +90% Total Physical Attack >> 125-250 +100% Total Physical Attack\nCooldown: 10.4s-7.4s >> 8s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "Base Shield: 350-700 >> 250-500 Shield Duration: 5s >> 3s",
+     "body": "Base Shield: 350-700 >> 250-500\nShield Duration: 5s >> 3s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "Base Damage: 60-120 >> 60-100 Explosion Damage: 30-60 >> 30-50 [Hilda] (↑)",
+     "body": "Base Damage: 60-120 >> 60-100\nExplosion Damage: 30-60 >> 30-50\n[Hilda] (↑)\nExperimental Adjustments: Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane.\nSo this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill has been redesigned to grant a shield and speed boost, reducing her dependence on bushes.\nWe've also optimized the control experience of Basic Attacks after Skill 2, improving passive stacking efficiency and combo smoothness.\nTo balance this, we've reduced how much the Passive Wilderness Mark reduces Physical & Magic Defense.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive-revamped",
+     "title": "Passive] (Revamped)",
+     "type": "info",
+     "summary": "When entering a Bush, Hilda enhances her next Basic Attack to deal 160 (+100% Total Physical Attack) (+8* Hero Level) Physical Damage and slow the target by 40% for 3 seconds. Enemies behind the target take 90 (+100% Total Physical Attack) (+6* Hero Level) Physical Damage. After using this enhanced Basic Attack, it enters a 6-second cooldown. Pursuit Speed of Enhanced Basic Attack: 10 >> 13 Each stack reduces the target's Physical Defense and Magic Defense by: 4% >> 3%",
+     "body": "When entering a Bush, Hilda enhances her next Basic Attack to deal 160 (+100% Total Physical Attack) (+8* Hero Level) Physical Damage and slow the target by 40% for 3 seconds. Enemies behind the target take 90 (+100% Total Physical Attack) (+6* Hero Level) Physical Damage. After using this enhanced Basic Attack, it enters a 6-second cooldown.\nPursuit Speed of Enhanced Basic Attack: 10 >> 13\nEach stack reduces the target's Physical Defense and Magic Defense by: 4% >> 3%",
+     "link": {
+      "type": "hero",
+      "slug": "passive-revamped",
+      "name": "Passive] (Revamped)"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1-revamped",
+     "title": "Skill 1] (Revamped)",
+     "type": "info",
+     "summary": "Hilda activates the runic power of her giant axe, increasing her Movement Speed by 60% and gaining a shield equal to 10-20% of her Max HP for 6 seconds.",
+     "body": "Hilda activates the runic power of her giant axe, increasing her Movement Speed by 60% and gaining a shield equal to 10-20% of her Max HP for 6 seconds.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1-revamped",
+      "name": "Skill 1] (Revamped)"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "buff",
+     "summary": "Reduced the foreswing of Skill 2's third attack by 33%. [Xavier] (↑) Experimental Adjustments: Xavier relied on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations.",
+     "body": "Reduced the foreswing of Skill 2's third attack by 33%.\n[Xavier] (↑)\nExperimental Adjustments: Xavier relied on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations.\nTherefore, we've increased the width of all skills, changed Stage I to a permanent passive, and removed the original Stage I effect, allowing Xavier to enter the Transcendence state more quickly.\nTo balance this change, we've reduced the Movement Speed boost from skill hits and the\nimmobilize effect of Skill 2.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "adjust",
+     "summary": "When Xavier hits an enemy hero with his skills, he gains 40% Movement Speed that decays over 1.2 seconds. Each enemy hero hit by Xavier's skills generates one Energy charge. Upon reaching three charges, his next skill cast will enter the Transcendence state.",
+     "body": "When Xavier hits an enemy hero with his skills, he gains 40% Movement Speed that decays over 1.2 seconds. Each enemy hero hit by Xavier's skills generates one Energy charge. Upon reaching three charges, his next skill cast will enter the Transcendence state.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Skill Width in Normal State: 0.6 >> 0.8 Skill Width in Transcendence State: 0.9 >> 0.8 Mana Cost: 50-75 >> 30-55",
+     "body": "Skill Width in Normal State: 0.6 >> 0.8\nSkill Width in Transcendence State: 0.9 >> 0.8\nMana Cost: 50-75 >> 30-55",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "adjust",
+     "summary": "Immobilizing Time: 1.2s >> 0.8s Skill Width in Normal State: 3.5 >> 4.3 Skill Width in Transcendence State: 5.0 >> 4.3",
+     "body": "Immobilizing Time: 1.2s >> 0.8s\nSkill Width in Normal State: 3.5 >> 4.3\nSkill Width in Transcendence State: 5.0 >> 4.3",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "adjust",
+     "summary": "Skill Width in Normal State: 2.2 >> 3.0 Skill Width in Transcendence State: 3.8 >> 3.0 [Minotaur] (~)",
+     "body": "Skill Width in Normal State: 2.2 >> 3.0\nSkill Width in Transcendence State: 3.8 >> 3.0\n[Minotaur] (~)\nExperimental Adjustments: As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character. We've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat.\nWe've also added Slow Effects to the first 2 hits of his Ultimate to improve the hit rate of the final hit's Airborne effect.\nFor balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability to heal teammates.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive-revamped",
+     "title": "Passive] (Revamped)",
+     "type": "info",
+     "summary": "Minotaur motivates for 3s after using the skill. When Enraged, the Regen effect is doubled. [Motivation]: Recover HP equal to 10% of damage taken from enemy heroes (+ 0.5%* Hero Level).",
+     "body": "Minotaur motivates for 3s after using the skill. When Enraged, the Regen effect is doubled.\n[Motivation]: Recover HP equal to 10% of damage taken from enemy heroes (+ 0.5%* Hero Level).",
+     "link": {
+      "type": "hero",
+      "slug": "passive-revamped",
+      "name": "Passive] (Revamped)"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2-revamped",
+     "title": "Skill 2] (Revamped)",
+     "type": "info",
+     "summary": "Healing Range: Minotaur recovers himself and all surrounding allies >> Minotaur recovers himself and the ally with the lowest HP nearby HP Regen: 220-320 (+60% Total Magic Power) >> 300-400 (+80% Total Magic Power) Additional Lost HP Recovery: 5% >> 8%",
+     "body": "Healing Range: Minotaur recovers himself and all surrounding allies >> Minotaur recovers himself and the ally with the lowest HP nearby\nHP Regen: 220-320 (+60% Total Magic Power) >> 300-400 (+80% Total Magic Power)\nAdditional Lost HP Recovery: 5% >> 8%\nEnraged: Remove previous Enraged effects. Now Minotaur recovers himself and all surrounding allies.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2-revamped",
+      "name": "Skill 2] (Revamped)"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "adjust",
+     "summary": "Slow Effect: 40% >> 60% Airborne Duration: 1s >> 0.8s [Atlas] (↑)",
+     "body": "Slow Effect: 40% >> 60%\nAirborne Duration: 1s >> 0.8s\n[Atlas] (↑)\nExperimental Adjustments: Atlas's Skill 2 and Ultimate lack clear range indicators in battle for hitting enemies. So we've unified the ranges of his Passive Frigid Breath, Skill 2's stun, and the Ultimate's firstage slow effect to be consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate.\nAdditionally, the Physical & Magic Defense boost from Atlas's Passive cannot scale with his economic growth, so we've adjusted its numerical structure to scale based on his total HP.\nTo balance this change, we've slightly reduced the stun duration after Atlas returns to Mecha in Skill 2 and the Passive's frozen effect duration.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Frigid Breath Range: 2 >> 3 Time Before Freeze Takes Effect: 2s >> 3s Physical & Magic Defense Boost: 16-30 >> 15+0.5% Extra HP",
+     "body": "Frigid Breath Range: 2 >> 3\nTime Before Freeze Takes Effect: 2s >> 3s\nPhysical & Magic Defense Boost: 16-30 >> 15+0.5% Extra HP",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "adjust",
+     "summary": "Damage and Stun Range after Atlas Returns to Mecha: 2.5 >> 3 Stun Duration after Atlas Returns to Mecha: 1s >> 0.8s",
+     "body": "Damage and Stun Range after Atlas Returns to Mecha: 2.5 >> 3\nStun Duration after Atlas Returns to Mecha: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "Slow Range of the First Stage: 3.5 >> 3 [Benedetta] (↑) Thank you for your patience. We have optimized the controls of Benedetta's Swordout Slash by shortening the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly.",
+     "body": "Slow Range of the First Stage: 3.5 >> 3\n[Benedetta] (↑)\nThank you for your patience. We have optimized the controls of Benedetta's Swordout Slash by shortening the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly.\nAdditionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the controls of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Slightly increased Sword Intent gained after dealing damage with Basic Attacks and skills. Now requires only 3 hits from Basic Attacks or skills to fully charge Blade Intent. Shortened the detection time for entering the Swordout state when holding the Basic Attack button to improve state transition speed. [Alice] (↑)",
+     "body": "Slightly increased Sword Intent gained after dealing damage with Basic Attacks and skills. Now requires only 3 hits from Basic Attacks or skills to fully charge Blade Intent.\nShortened the detection time for entering the Swordout state when holding the Basic Attack button to improve state transition speed.\n[Alice] (↑)\nFurther increased Alice's laning ability.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "HP Recovery Reduction from Minions: 30% >> 0% Max Damage Against Creeps: 70+ 10* Hero Level >> 45 + 12* Hero Level [Thamuz] (↓)",
+     "body": "HP Recovery Reduction from Minions: 30% >> 0%\nMax Damage Against Creeps: 70+ 10* Hero Level >> 45 + 12* Hero Level\n[Thamuz] (↓)\nSlightly reduced Passive's damage.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "True Damage of Lava Energy: 60 + 70% Total Physical Attack + 8* Hero Level >> 55 + 60% Total Physical Attack + 8 * Hero Level [Faramis] (↑) Optimized the controls of Ultimate to make HP support for allies more timely.",
+     "body": "True Damage of Lava Energy: 60 + 70% Total Physical Attack + 8* Hero Level >> 55 + 60% Total Physical Attack + 8 * Hero Level\n[Faramis] (↑)\nOptimized the controls of Ultimate to make HP support for allies more timely.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Removed the foreswing. [Chip] (↑) Increased Chip's Gold efficiency, so that he can withstand more damage in team fights.",
+     "body": "Removed the foreswing.\n[Chip] (↑)\nIncreased Chip's Gold efficiency, so that he can withstand more damage in team fights.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Shield Bonus: 300-800+60% Total Magic Power >> 300-600+15% Extra HP [Floryn] (↓) Based on ongoing evaluations, some of the previous adjustments have been reverted.",
+     "body": "Shield Bonus: 300-800+60% Total Magic Power >> 300-600+15% Extra HP\n[Floryn] (↓)\nBased on ongoing evaluations, some of the previous adjustments have been reverted.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Shield: 100 (+ 90% Total Magic Power) >> 100 (+ 70% Total Magic Power) [Bane] (↑) Based on ongoing evaluations, some of the previous adjustments have been reverted.",
+     "body": "Shield: 100 (+ 90% Total Magic Power) >> 100 (+ 70% Total Magic Power)\n[Bane] (↑)\nBased on ongoing evaluations, some of the previous adjustments have been reverted.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "buff",
+     "summary": "Base Venom Damage: 130-330 (+ 130% Total Magic Power) >> 140-340 (+ 130% Total Magic Power)",
+     "body": "Base Venom Damage: 130-330 (+ 130% Total Magic Power) >> 140-340 (+ 130% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-overview-0-0",
+     "title": "Battlefield Adjustments Overview",
+     "type": "info",
+     "summary": "Equipment Adjustments: Dominance Ice (~), Black Ice Shield (~), Twilight Armor (~), and Guardian Helmet (↑)",
+     "body": "Equipment Adjustments: Dominance Ice (~), Black Ice Shield (~), Twilight Armor (~), and Guardian Helmet (↑)",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments-overview",
+      "name": "Battlefield Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "adjust",
+     "summary": "Max HP: 250 >> 0 Physical Defense: 55 >> 40 Magic Defense: 0 >> 40",
+     "body": "Max HP: 250 >> 0\nPhysical Defense: 55 >> 40\nMagic Defense: 0 >> 40\n[Unique Passive - Arctic Cold] (Removed)",
+     "link": {
+      "type": "system",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-frost-shield-new",
+     "title": "Unique Passive - Frost Shield] (New)",
+     "type": "info",
+     "summary": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 8, up to 40.",
+     "body": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 8, up to 40.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-frost-shield-new",
+      "name": "Unique Passive - Frost Shield] (New)"
+     },
+     "image": null
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "adjust",
+     "summary": "Max HP: 250 >> 0 Physical Defense: 18 >> 20 Magic Defense: 0 >> 20",
+     "body": "Max HP: 250 >> 0\nPhysical Defense: 18 >> 20\nMagic Defense: 0 >> 20\n[Unique Passive - Arctic Cold] (Removed)",
+     "link": {
+      "type": "system",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-frost-shield-new",
+     "title": "Unique Passive - Frost Shield] (New)",
+     "type": "info",
+     "summary": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 4, up to 20.",
+     "body": "For each enemy hero within 5 units, Physical & Magic Defense is increased by 4, up to 20.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-frost-shield-new",
+      "name": "Unique Passive - Frost Shield] (New)"
+     },
+     "image": null
+    },
+    {
+     "id": "twilight-armor",
+     "title": "Twilight Armor",
+     "type": "adjust",
+     "summary": "Moved the Attack Speed reduction effect from Dominance Ice to Twilight Armor and removed Twilight Armor's excess damage reduction effect.",
+     "body": "Moved the Attack Speed reduction effect from Dominance Ice to Twilight Armor and removed\nTwilight Armor's excess damage reduction effect.",
+     "link": {
+      "type": "system",
+      "slug": "twilight-armor",
+      "name": "Twilight Armor"
+     },
+     "image": null
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "nerf",
+     "summary": "HP: 1200 >> 600 Physical Defense: 15 >> 35 [Unique Passive - Twilight] (Removed)",
+     "body": "HP: 1200 >> 600\nPhysical Defense: 15 >> 35\n[Unique Passive - Twilight] (Removed)",
+     "link": {
+      "type": "system",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-redemption",
+     "title": "Unique Passive - Redemption",
+     "type": "buff",
+     "summary": "Renamed to \"Twilight\" HP Regen Time: 3s >> 2s",
+     "body": "Renamed to \"Twilight\"\nHP Regen Time: 3s >> 2s",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-redemption",
+      "name": "Unique Passive - Redemption"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-fearless-new",
+     "title": "Unique Passive - Fearless] (New)",
+     "type": "info",
+     "summary": "Taking damage will reduce the Attack Speed of the attacker to 80% of normal for 1s.",
+     "body": "Taking damage will reduce the Attack Speed of the attacker to 80% of normal for 1s.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-fearless-new",
+      "name": "Unique Passive - Fearless] (New)"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-recovery",
+     "title": "Unique Passive - Recovery",
+     "type": "nerf",
+     "summary": "Removed in-combat HP Regen effect.",
+     "body": "Removed in-combat HP Regen effect.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-recovery",
+      "name": "Unique Passive - Recovery"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-guardian-new",
+     "title": "Unique Passive - Guardian] (New)",
+     "type": "info",
+     "summary": "Upon taking more than 500 damage in a single instance, the excess damage beyond that amount is reduced by (20 + 0.2% Max HP)%.",
+     "body": "Upon taking more than 500 damage in a single instance, the excess damage beyond that amount is reduced by (20 + 0.2% Max HP)%.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-guardian-new",
+      "name": "Unique Passive - Guardian] (New)"
+     },
+     "image": null
+    },
+    {
+     "id": "other",
+     "title": "Other",
+     "type": "fix",
+     "summary": "Fixed an issue where the revamped Freya's Skill 1 airborne range was smaller than the indicator.",
+     "body": "Fixed an issue where the revamped Freya's Skill 1 airborne range was smaller than the indicator.",
+     "link": {
+      "type": "system",
+      "slug": "other",
+      "name": "Other"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "dominance-ice",
+     "title": "Dominance Ice",
+     "type": "adjust",
+     "summary": "We aim to enhance this equipment's versatility, allowing tank players to choose this equipment against all heroes to reduce enemy healing effectiveness, rather than targeting only Attack Speed based heroes.",
+     "body": "We aim to enhance this equipment's versatility, allowing tank players to choose this equipment against all heroes to reduce enemy healing effectiveness, rather than targeting only Attack Speed based heroes.",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "black-ice-shield",
+     "title": "Black Ice Shield",
+     "type": "adjust",
+     "summary": null,
+     "body": "Black Ice Shield",
+     "link": {
+      "type": "item",
+      "slug": "black-ice-shield",
+      "name": "Black Ice Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df475a06-dee3-41fa-bc82-14a65b2ee0c4-black-ice-shield-icon-1242-1.png"
+    },
+    {
+     "id": "guardian-helmet",
+     "title": "Guardian Helmet",
+     "type": "buff",
+     "summary": "Moved the excess damage reduction effect from Twilight Armor to Guardian Helmet and removed the in-combat HP Regen effect for balance.",
+     "body": "Moved the excess damage reduction effect from Twilight Armor to Guardian Helmet and removed the in-combat HP Regen effect for balance.",
+     "link": {
+      "type": "item",
+      "slug": "guardian-helmet",
+      "name": "Guardian Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a20aeb60-9532-487a-ac4b-cd081c980028-guardian-helmet-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  }
+ }
+}

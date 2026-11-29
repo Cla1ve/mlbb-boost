@@ -1,0 +1,511 @@
+{
+ "server": "test",
+ "version": "1.8.74",
+ "slug": "1-8-74-advanced",
+ "title": "Patch Notes 1.8.74 — Advance Server",
+ "summary": "",
+ "released": "2024-04-04",
+ "sourceUpdated": "2026-11-02T13:46:15.040Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we adjusted some default lanes for heroes to match actual lane selection in Ranked matches on the Officia",
+     "type": "adjust",
+     "summary": "In this patch, we adjusted some default lanes for heroes to match actual lane selection in Ranked matches on the Official Server, but we also noticed some specific lane selections made by top-level players. We'll keep an eye on the data and consider making more adjustments in the future.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced mobility and Burst abilities.\n[Skill 1] (↓)\nSlows Enemy/Gains Movement Speed Herself: 40% >> 25%\n[Skill 2] (↓)\nBase Damage: 70-170 >> 70-145\nExtra Damage: 425-650 (+140% Total Magic Power) >> 210-435 (+90% Total Magic Power)\n[Ultimate] (↓)\nCooldown: 40-32s >> 60-50s\nNo longer boosts her Movement Speed.",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Lunox",
+     "type": "buff",
+     "summary": null,
+     "body": "Lunox's Dreamland Twist now gives her great Magic Penetration, but also leaves her without Spell Vamp. We want to make the attribute conversion less extreme, and also increase her early game damage and the mobility of her Ultimate in Order form.\n[Passive] (~)\nConversion Ratio Between Magic Penetration and Spell Vamp: 100% >> 50%\n[Skill 2] (↑)\nBase Damage: 200-350 >> 250-350\n[Ultimate (Order)] (↑)\nNew Effect: Gains 30% Movement Speed while the skill is active.",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Minotaur",
+     "type": "nerf",
+     "summary": null,
+     "body": "Minotaur needs to cool down a bit after his recent overpowering performance.\n[Skill 2] (↓)\nHP Regen of Enraged state: Recovers HP equal to 200% of Basic Attack Damage taken >> Recovers HP equal to 200-450 (+100% Total Magic Power) when hit by enemy heroes' Basic Attacks\n[Ultimate] (↓)\nFirst 2 Smashes' Slow Effect: 70% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Jawhead",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increased his Ejector's Base Shield, but also reduced his Physical Attack Bonus.\n[Skill 2] (~)\nShield: 250-600 (+180% Total Physical Attack) >> 375-1000 (+100% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Energy Cost of some skills to match the purple Buff adjustment. Now his Energy only affects the casting of his Skill 1.\n[Skill 2] (↑)\nEnergy Cost: 25 >> 0\n[Ultimate] (↑)\nEnergy Cost: 15 >> 0",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Claude",
+     "type": "nerf",
+     "summary": null,
+     "body": "Claude has been on a hot streak. We want to nerf his damage to lower his compatibility.\n[Passive] (↓)\nDexter's Physical Damage Bonus: 30% >> 20%\nPortion of Attack Effects inherited: 30% >> 20%\n[Skill 2] (↓)\nDexter's Physical Damage Bonus: 30% >> 20%\nPortion of Attack Effects inherited: 30% >> 20%",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Karrie",
+     "type": "nerf",
+     "summary": null,
+     "body": "Karrie has been on a hot streak. We want to nerf her mobility to make her less competitive.\n[Skill 2] (↓)\nCooldown: 4.5-2.5s >> 4.5-3.5s",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Miya",
+     "type": "buff",
+     "summary": null,
+     "body": "Without Blink skills, Miya needs a greater range.\n[Attributes] (↑)\nBasic Attack Range: 4.6 >> 4.8",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Layla",
+     "type": "buff",
+     "summary": null,
+     "body": "Without Blink skills, Layla needs smoother skills to improve her kiting.\n[Skill 1] (↑)\nReduced the backswing time by 50%.\nMana Cost: 40-65 >> 25-50\n[Skill 2] (↑)\nMana Cost: 65-90 >> 35-60",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Joy",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted the previously nerfed speed boost. We still want Joy to run around the battlefield, so we reduced her damage instead. (Total damage is still higher than that on the Official Server.)\n[Ultimate] (~)\nSpeed Boost: 15% >> 30%\nDamage Per Hit: (+50% Total Magic Power) >> (+40% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reverted the Shield increase.\n[Skill 2] (↓)\nShield: (+200% Total Magic Power) >> (+170% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Julian",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced his late-game Enhanced Basic Attack damage.\nEnhanced Basic Attack's Magic Power Bonus: 120% >> 90%",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Chip",
+     "type": "buff",
+     "summary": null,
+     "body": "He's gonna eat more Chips.\n[Passive] (↑)\nHP Regen: 300 +15% of Lost HP >> 300+45% of Lost HP\n[Skill 1] (↑)\nReduced the foreswing of enhanced basic attacks by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Baxia",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nPhysical Defense Growth: 7.3 >> 5.8\nMagic Defense Growth: 4 >> 2.5",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Carmilla",
+     "type": "buff",
+     "summary": null,
+     "body": "Carmilla's enemy can escape easily despite being linked by her Curse of Blood, so we increased its slow effect.\n[Ultimate] (↑)\nSlow Effect on Linked Enemies: 15% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Gusion",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 70-95 >> 50-75\n[Skill 2] (↑)\nMana Cost: 65-115 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "gusion",
+      "name": "Gusion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bf810f29-1f63-4939-b276-7709d6ffdd0e-gusion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Harley",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 90-115 >> 55-80",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Yi Sun-shin",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 2] (↑)\nMana Cost: 85-110 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Selena",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 60-110 >> 50-75\n[Skill 2] (↑)\nMana Cost 100-150 >> 80-120",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": null,
+     "body": "Since the Goo's HP Regen is extremely strong in laning, but insignificant in team fights, we decided to make Gloo's use of Goo much more rewarding.\n[Skill 1] (↑)\nEffect Change: Touching the Goo restores 3% of Max HP to Gloo >> Touching the Goo restores 6% of Max HP to Gloo if it explodes and hits a hero\nSkill Cost: 40-60 >> 25-50",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Sky Piercer",
+     "type": "adjust",
+     "summary": null,
+     "body": "Temporarily removed Sky Piercer. It will be back online after some adjustments.",
+     "link": {
+      "type": "item",
+      "slug": "sky-piercer",
+      "name": "Sky Piercer"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7934a3c8-1ee2-43cb-b3f4-5b45a92d3786-sky-piercer-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-controls-close-pursuit",
+   "title": "Battlefield: Controls: Close Pursuit",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-controls-close-pursuit-1",
+     "title": "Increased the pursuit distance of this feature. Melee heroes",
+     "type": "buff",
+     "summary": "0.7 >> 1.1; Ranged heroes: 0.5 >> 0.8.",
+     "body": "0.7 >> 1.1; Ranged heroes: 0.5 >> 0.8.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the actual duration of Lunox's Power of Order Brilliance was different than what was stated.",
+     "type": "fix",
+     "summary": "Fixed an issue where the actual duration of Lunox's Power of Order Brilliance was different than what was stated.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-system-laylas-workshop",
+   "title": "System: Layla's Workshop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-system-laylas-workshop-1",
+     "title": "Added Achievements.",
+     "type": "new",
+     "summary": "Added Achievements.",
+     "body": "Added level and achievement icons to the comments section.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/05/2024 05:00:00 to 04/12/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 04/05/2024 05:00:00 to 04/12/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nFredrinn, Grock, Kaja, Hylos, Badang, Angela, Lolita, Moskov",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Zhask, Guinevere, Carmilla, Valentina, Valir, Karina",
+     "body": "Zhask, Guinevere, Carmilla, Valentina, Valir, Karina",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "gusion": {
+   "passive": "Dagger Specialist",
+   "skill_1": "Sword Spike",
+   "skill_2": "Shadowblade Slaughter",
+   "ultimate": "Incandescence"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  }
+ }
+}

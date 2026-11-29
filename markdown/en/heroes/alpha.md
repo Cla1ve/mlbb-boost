@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,29 @@ Beta dives to the target location, dealing 100 (+20% Extra Physical Attack) Phys
 
 Beta then attacks the same area 5 times, dealing 15 (+30% Extra Physical Attack) True Damage each time.
 
+## Alpha patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#alpha)September 16, 2026_▲_Buff
+
+Alpha's early-game laning was relatively weak, so we've adjusted his Passive to scale with Total Physical Attack, improving his early- to mid-game performance. We've also optimized Skill 2's Regen mechanics by increasing its base HP recovered per hit and reducing the additional HP recovered per hit, improving its sustain when hitting a single target.
+
+#### ![](/images/mlbb/skills/alpha-0.webp)Passive_▲_
+
+-   Laser Damage80 (+ 80% Extra Physical Attack) (+8\* Hero Level)→60 (+50% Total Physical Attack) (+8\* Hero Level)
+
+#### ![](/images/mlbb/skills/alpha-2.webp)Skilll 2_▲_
+
+-   Effect AdjustmentRecover HP for each enemy hit→Recover HP when hitting an enemy (healing decays by 40% for subsequent enemies hit)
+-   HP Regen per Hit40-200 (+ 30% Extra Physical Attack)→80-330 (+40% Extra Physical Attack)
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#alpha)June 17, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/alpha-3.webp)Ultimate_▲_
+
+-   Cooldown20-16s→16-12s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Alpha counters
 
 ### Who counters Alpha
@@ -380,3 +403,7 @@ Tier C, #87 of 133 heroes and #26 among fighters. The tier counts how often the 
 What is the best build for Alpha?
 
 The most popular ranked build: War Axe, Sky Piercer and Queen's Wings as core items, the Fighter emblem with Thrill, Seasoned Hunter and Impure Rage, and Vengeance. It wins 55.01% of matches.
+
+When was Alpha last changed?
+
+In patch 2.2.16 (September 16, 2026) Alpha was buffed.

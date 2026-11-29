@@ -59,6 +59,16 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/julian.webp)Julian52.8%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/edith.webp)Edith60.9%](https://boostmlbb.ru/en/heroes/edith.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▲_Buff
+
+Slightly increased its Magic Power bonus.
+
+#### Attributes_▲_
+
+-   Magic Power55→60
+
 ## Story
 
 > A feather fell softly to the ground as the Sacrists of the Monastery of Light greeted the created angel in the name of the Lord of Light.

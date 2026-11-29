@@ -27,7 +27,7 @@ Ban rate
 
 0.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,49 @@ Harith uses his Key to summon the Zaman Force, creating a multidimensional rift.
 
 When Harith comes into contact with the rift using Chrono Dash, he absorbs its energy, reducing the cooldown of Synchro Fission by 1s and Chrono Dash by 3s. Harith gains 15% Resilience while on the rift.
 
+## Harith patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#harith)April 22, 2026_▲_Buff
+
+We have slightly adjusted Harith's power curve while maintaining his strong early-to-mid game performance, enabling him to take on the Jungler role.
+
+#### Attributes_▲_
+
+-   Base HP2280→2260
+-   HP Growth155→160
+-   Base Physical Defense19→17
+-   Physical Defense Growth4→4.5
+
+#### ![](/images/mlbb/skills/harith-1.webp)Skill 1_◆_
+
+-   Base Damage165-290→150-300
+-   Explosion Damage495-870→450-900
+-   New Effect: This skill deals 60% extra damage to creeps (up to 1500 damage).
+
+#### ![](/images/mlbb/skills/harith-2.webp)Skill 2_▲_
+
+-   Enhanced Basic Attack Damage200-315 (+ 100% of Total Physical Attack) (+ 60% of Total Magic Power)→200-350 (+ 100% of Total Physical Attack) (+ 70% of Total Magic Power)
+
+#### ![](/images/mlbb/skills/harith-3.webp)Ultimate_▲_
+
+-   Slow Effect50% initial slow and 15% continuous slow→40% continuous slow
+
+#### Lane_◆_
+
+-   LaneGold Lane / Mid Lane→Gold Lane / Jungling
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#harith)December 25, 2025_▼_Nerf
+
+Harith has been crowding out other Marksmen in the Gold Lane. To address this, his mid to late game damage has been reduced, while his survivability has been increased to adjust his power curve.
+
+#### ![](/images/mlbb/skills/harith-2.webp)Skill 2_▼_
+
+-   Enhanced Basic Attack Damage Bonus90% Total Physical Attack (+90% Total Magic Power)→100% Total Physical Attack (+60% Total Magic Power)
+-   Shield120-270 (+100% Total Magic Power)→120-270 (+120% Total Magic Power) (up to 3 stacks)
+-   Enhanced Basic Attacks only deal 50-100 and normal Basic Attack damage to Turrets.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Harith counters
 
 ### Who counters Harith
@@ -380,3 +423,7 @@ Tier C, #71 of 133 heroes and #17 among mages. The tier counts how often the her
 What is the best build for Harith?
 
 The most popular ranked build: Starlium Scythe, Feather of Heaven and Holy Crystal as core items, the Mage emblem with Inspire, Bargain Hunter and Impure Rage, and Purify. It wins 55.39% of matches.
+
+When was Harith last changed?
+
+In patch 2.1.67 (April 22, 2026) Harith was buffed.

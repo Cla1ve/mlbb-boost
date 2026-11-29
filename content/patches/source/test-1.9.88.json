@@ -1,0 +1,255 @@
+{
+ "server": "test",
+ "version": "1.9.88",
+ "slug": "1-9-88-advanced",
+ "title": "Patch Notes 1.9.88",
+ "summary": "Advanced Server update buffing Revamped Grock, Lesley and Luo Yi, nerfing several roam/tank and jungle picks, and continuing battlefield effect tests.",
+ "released": "2025-05-30",
+ "sourceUpdated": "2026-06-25T03:58:57.000Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "buff",
+     "summary": "Increased Grock's Passive damage and improved his performance in the Exp Lane. [Passive] (↑) Effect Adjustment: Changed the swing from skill damage to Basic Attack damage, with an additional Basic Attack damage.",
+     "body": "Increased Grock's Passive damage and improved his performance in the Exp Lane.\n[Passive] (↑)\nEffect Adjustment: Changed the swing from skill damage to Basic Attack damage, with an additional Basic Attack damage.\n[Uranus] (↓)\nConsolidated Uranus's Basic Attack damage. Since Uranus can now stack and maintain Radiance more easily, we've reduced its duration to maintain balance.\n[Passive]\nEffect Adjustment: Uranus's Basic Attack deals Magic Damage equal to 100% Physical Attack + 4-10 (scales with level) x Radiance stacks.\nRadiance Duration: 10s >> 4s\n[Skill 1]\nStack Gained on Hero/Minion Hit: 4/1 >> 2/1\n[Lesley] (↑)\n[Skill 1] (↑)\nNew Effect: After entering the Camouflage state, gain 0.5s of protection during which damage will not immediately break Camouflage.\n[Luo Yi] (↑)\n[Ultimate] (↑)\nThe teleport destination's visual effects will no longer be revealed on the map.\n[Bruno] (↓)\n[Passive] (↓)\nCrit Chance per Stack: 3% >> 2.5%\nMax Stacks: 7 >> 8\n[Estes] (↓)\n[Skill 1] (↓)\nHybrid Defense: 15-35 >> 15-30\n[Minotaur] (↓)\nWe've noticed that the significant Defense buff has already provided this hero with substantial improvements, so we are reverting the healing adjustments made several weeks ago.\n[Skill 2] (↓)\nHP Recovery from lost HP while Enraged: 10% >> 5%\n[Ixia] (↓)\nAfter last week's adjustments, Ixia has become too strong, so we're reverting part of the previous buffs.\n[Passive] (↓)\nSiphon Starlium Slow Effect: 30% >> 25%\n[Terizla] (~)\n[Skill 1] (~)\nCooldown: 9-8s >> Fixed at 8.5s\n[Benedetta] (~)\nBased on recent player feedback, we have decided to revert some of the previous adjustments.\n[Passive] (~)\nReverting the previous adjustment that increased Sword Intent gained from dealing damage with Basic Attacks and skills.\n[Hanzo] (↓)\nWe aim to balance creep-clearing speeds across all Junglers. Currently, Hanzo's creep-clearing speed is a bit too fast.\n[Skill 1] (↓)\nCooldown: 25-15s >> 30-20s\nWhen targeting the Turtle, Lord, or enemy hero, this skill's cooldown is reduced by 50% >> 60%.",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "killing-spree",
+     "title": "Killing Spree] ()",
+     "type": "info",
+     "summary": "Cooldown: 15s >> 10s Enemy HP Threshold: 40% >> 50%",
+     "body": "Cooldown: 15s >> 10s\nEnemy HP Threshold: 40% >> 50%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "killing-spree",
+      "name": "Killing Spree"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/808c721a-1676-4067-a86b-9975e4499391-killing-spree-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem",
+   "title": "Emblem",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "This week, we will continue testing the 2025 New Battlefield Effect and the new Battlefield Draft mode - Roaring Strike. You can check the active battlefield effects for your current match on the hero selection screen before the battle begins.",
+     "body": "This week, we will continue testing the 2025 New Battlefield Effect and the new Battlefield Draft mode - Roaring Strike. You can check the active battlefield effects for your current match on the hero selection screen before the battle begins.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "jungle-area-adjustments",
+     "title": "Jungle Area Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Jungle Area Adjustments",
+     "link": {
+      "type": "system",
+      "slug": "jungle-area-adjustments",
+      "name": "Jungle Area Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "scavenger-crab",
+     "title": "Scavenger Crab",
+     "type": "info",
+     "summary": "Reduced their Defense, making them easier to kill.",
+     "body": "Reduced their Defense, making them easier to kill.",
+     "link": {
+      "type": "system",
+      "slug": "scavenger-crab",
+      "name": "Scavenger Crab"
+     },
+     "image": null
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "info",
+     "summary": "Physical & Magic Defense: 37 >> 0",
+     "body": "Physical & Magic Defense: 37 >> 0",
+     "link": {
+      "type": "system",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "jungle-area",
+     "title": "Jungle Area",
+     "type": "info",
+     "summary": "Removed Effect: In the first 2 minutes of the game, Junglers take 15% less damage in the allied Jungle Area. In the first 2 minutes of the game, damage taken by allied heroes in the enemy Jungle Area: 15% >> 20%",
+     "body": "Removed Effect: In the first 2 minutes of the game, Junglers take 15% less damage in the allied Jungle Area.\nIn the first 2 minutes of the game, damage taken by allied heroes in the enemy Jungle Area: 15% >> 20%",
+     "link": {
+      "type": "system",
+      "slug": "jungle-area",
+      "name": "Jungle Area"
+     },
+     "image": null
+    },
+    {
+     "id": "creeps",
+     "title": "Creeps",
+     "type": "info",
+     "summary": "Base Attack of Molten Fiend, Thunder Fenrir, Fire Beetle, Horned Lizard, and Lava Golem decreased by 15%.",
+     "body": "Base Attack of Molten Fiend, Thunder Fenrir, Fire Beetle, Horned Lizard, and Lava Golem decreased by 15%.",
+     "link": {
+      "type": "system",
+      "slug": "creeps",
+      "name": "Creeps"
+     },
+     "image": null
+    },
+    {
+     "id": "turtle",
+     "title": "Turtle",
+     "type": "info",
+     "summary": "We hope to make it easier for side lane heroes to join team fights.",
+     "body": "We hope to make it easier for side lane heroes to join team fights.",
+     "link": {
+      "type": "system",
+      "slug": "turtle",
+      "name": "Turtle"
+     },
+     "image": null
+    },
+    {
+     "id": "current",
+     "title": "Current",
+     "type": "info",
+     "summary": "Duration of Current: 15s before the Turtle spawns >> Persists from 15s before the Turtle spawns until the Turtle is killed",
+     "body": "Duration of Current: 15s before the Turtle spawns >> Persists from 15s before the Turtle spawns until the Turtle is killed",
+     "link": {
+      "type": "system",
+      "slug": "current",
+      "name": "Current"
+     },
+     "image": null
+    },
+    {
+     "id": "other",
+     "title": "Other",
+     "type": "info",
+     "summary": "We're temporarily reverting the adjustment that made casting skills in bushes reveal position, as it requires more testing. Only the adjustment to Zhuxin has remained. Control Effect Enhancement and Skill Timer have been disabled. They will be re-enabled after optimization.",
+     "body": "We're temporarily reverting the adjustment that made casting skills in bushes reveal position, as it requires more testing. Only the adjustment to Zhuxin has remained.\nControl Effect Enhancement and Skill Timer have been disabled. They will be re-enabled after optimization.",
+     "link": {
+      "type": "system",
+      "slug": "other",
+      "name": "Other"
+     },
+     "image": null
+    },
+    {
+     "id": "starlight-revamp",
+     "title": "StarLight Revamp",
+     "type": "info",
+     "summary": "To provide a better experience, the new StarLight will be available on the Advanced Server at 00:00 (Server Time) on 05/30/2025!",
+     "body": "To provide a better experience, the new StarLight will be available on the Advanced Server at 00:00 (Server Time) on 05/30/2025!",
+     "link": {
+      "type": "system",
+      "slug": "starlight-revamp",
+      "name": "StarLight Revamp"
+     },
+     "image": null
+    },
+    {
+     "id": "interface-upgrade",
+     "title": "Interface Upgrade",
+     "type": "info",
+     "summary": "Renovated design with a smoother and more aesthetic experience.",
+     "body": "Renovated design with a smoother and more aesthetic experience.",
+     "link": {
+      "type": "system",
+      "slug": "interface-upgrade",
+      "name": "Interface Upgrade"
+     },
+     "image": null
+    },
+    {
+     "id": "privileges-optimization",
+     "title": "Privileges Optimization",
+     "type": "info",
+     "summary": "New Matchmaking Atmosphere: StarLight Shining Moment, exclusive to StarLight Members. Weekly Free System Upgrade: Choose freely from over 100 heroes and try more than 200 free skins every week!",
+     "body": "New Matchmaking Atmosphere: StarLight Shining Moment, exclusive to StarLight Members.\nWeekly Free System Upgrade: Choose freely from over 100 heroes and try more than 200 free skins every week!",
+     "link": {
+      "type": "system",
+      "slug": "privileges-optimization",
+      "name": "Privileges Optimization"
+     },
+     "image": null
+    },
+    {
+     "id": "event-shop-adjustments",
+     "title": "Event Shop Adjustments",
+     "type": "info",
+     "summary": "New Returns: Angela \"Avatar of Time\" Return Pack will be available at 00:00 (Server Time) on 05/30. Upcoming Removals: Lesley \"Hawk-eyed Sniper\" Return Pack will be removed at 23:59 (Server Time) on 06/15.",
+     "body": "New Returns:\nAngela \"Avatar of Time\" Return Pack will be available at 00:00 (Server Time) on 05/30. Upcoming Removals:\nLesley \"Hawk-eyed Sniper\" Return Pack will be removed at 23:59 (Server Time) on 06/15.\nKagura \"Water Lily\" Return Pack will be removed at 23:59 (Server Time) on 06/15.\nStay tuned for the new patch and unlock more exciting content!",
+     "link": {
+      "type": "system",
+      "slug": "event-shop-adjustments",
+      "name": "Event Shop Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "events-overview-0-0",
+     "title": "Events Overview",
+     "type": "info",
+     "summary": "Server Time 05/30/2025 05:01:00 to 06/06/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Minsitthar, Esmeralda, Benedetta, Sun, Vale, Angela, Zhuxin, Chou 6 Extra StarLight Member Heroes: Bruno, Gatotkaca, Valir, Lapu-Lapu, Yve, Lancelot",
+     "body": "Server Time 05/30/2025 05:01:00 to 06/06/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Minsitthar, Esmeralda, Benedetta, Sun, Vale, Angela, Zhuxin, Chou\n6 Extra StarLight Member Heroes: Bruno, Gatotkaca, Valir, Lapu-Lapu, Yve, Lancelot",
+     "link": {
+      "type": "event",
+      "slug": "events-overview",
+      "name": "Events Overview"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  }
+ }
+}

@@ -27,7 +27,7 @@ Ban rate
 
 5.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -335,6 +335,19 @@ The Shadow Sigil and Shadowform both last 5s. If the target dies during this tim
 
 **Use Again:** Karina dashes back to the Shadowform's location, dealing 150 (+50% Total Magic Power) Magic Damage to enemies along the way.
 
+## Karina patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#karina)September 16, 2026_▲_Buff
+
+We aim to increase Karina's Skill 1 usage frequency and improve the effectiveness of her Enhanced Basic Attack.
+
+#### ![](/images/mlbb/skills/karina-1.webp)Skilll 1_▲_
+
+-   Cooldown7s at all levels→6s at all levels
+-   Enhanced Basic Attack Damage150-225 (+ 55% Total Magic Power)→160-310 (+60% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Karina counters
 
 ### Who counters Karina
@@ -386,3 +399,7 @@ Tier B, #64 of 133 heroes and #14 among assassins. The tier counts how often the
 What is the best build for Karina?
 
 The most popular ranked build: Sky Piercer, Starlium Scythe and Holy Crystal as core items, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 56.50% of matches.
+
+When was Karina last changed?
+
+In patch 2.2.16 (September 16, 2026) Karina was buffed.

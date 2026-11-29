@@ -1,0 +1,219 @@
+{
+ "server": "test",
+ "version": "2.1.02",
+ "slug": "2-1-02-advanced",
+ "title": "Patch Notes 2.1.02",
+ "summary": "Advanced Server update revamping Yve Passive, buffing Bane, Benedetta, Thamuz and Grock, and adjusting Alice, Obsidia, Mythic Battlefield turrets and disabled skins.",
+ "released": "2025-07-10",
+ "sourceUpdated": "2026-06-25T03:58:52.864Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "buff",
+     "summary": "We aim to give Yve an effective passive skill while enhancing her sustained damage output when her Ultimate is unavailable. This should enable her with some self-protection capability. This change will greatly increase Skill 1's total damage output, so we've reduced Skill 2's damage for balance and to make each skill's function more distinct. [Passive] (Revamped)",
+     "body": "We aim to give Yve an effective passive skill while enhancing her sustained damage output when her Ultimate is unavailable. This should enable her with some self-protection capability.\nThis change will greatly increase Skill 1's total damage output, so we've reduced Skill 2's damage for balance and to make each skill's function more distinct.\n[Passive] (Revamped)\nYve gains a stack of shields when dealing damage to enemy heroes with her skills. The shield can stack up to 3 times and lasts for 3s.\n[Skill 1] (↑)\nCooldown: 5s-2.5s >> 3s-1.5s\nMana Cost: 65-90 >> 40-65\nDamage: 350-600 + 150% Magic Power >> 290-540+120% Magic Power\n[Skill 2] (↓)\nDamage of the summoned Void Crystal: 220-420 +40% Magic Power >> 105-180 +20% Magic Power\nMana Cost: 100-150 >> 80-130\n[Ultimate] (~)\nRemoved the Shield Effect when activating the Ultimate.\nNumber of Attacks: 15 >> 20",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "buff",
+     "summary": "Following the previous removal of Ultimate's Knockback effect, we have reduced Ultimate's foreswing on top of optimizing the airborne duration and slow effect, allowing the summoned shark to pose a greater threat. [Ultimate] (↑) Reduced the foreswing time by 20%.",
+     "body": "Following the previous removal of Ultimate's Knockback effect, we have reduced Ultimate's foreswing on top of optimizing the airborne duration and slow effect, allowing the summoned shark to pose a greater threat.\n[Ultimate] (↑)\nReduced the foreswing time by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "buff",
+     "summary": "We've optimized the control experience of Benedetta's Swordout Slash. We've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly. Additionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the feel of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained...",
+     "body": "We've optimized the control experience of Benedetta's Swordout Slash.\nWe've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly.\nAdditionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the feel of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage.\n[Passive] (↑)\nSlightly increased Sword Intent gained after dealing damage with Basic Attacks and skills. Now requires only 3 hits from Basic Attacks or skills to fully charge Blade Intent.\nShortened the detection time for entering the Swordout state when holding the Basic Attack button to improve state transition speed.",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "alice",
+     "title": "Alice",
+     "type": "nerf",
+     "summary": "Optimized some previously inaccurate skill descriptions and slightly reduced the Base Damage of Alice's Skill 2. [Skill 2] (↓) Base Damage: 400-600 >> 350-550",
+     "body": "Optimized some previously inaccurate skill descriptions and slightly reduced the Base Damage of Alice's Skill 2.\n[Skill 2] (↓)\nBase Damage: 400-600 >> 350-550\nDamage Bonus: 150% of Total Magic Power >> 130% of Total Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "thamuz",
+     "title": "Thamuz",
+     "type": "buff",
+     "summary": "Lord Lava is growing increasingly enraged! The warm-up time required for Thamuz to reach peak damage output has been shortened. [Passive] (↑) Rage Gained from Basic Attacks: 8 >> 12",
+     "body": "Lord Lava is growing increasingly enraged! The warm-up time required for Thamuz to reach peak damage output has been shortened.\n[Passive] (↑)\nRage Gained from Basic Attacks: 8 >> 12\nLava's Rage Base Damage: 30 >> 45",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "buff",
+     "summary": "Optimized the control experience of Grock. [Skill 1] (↑) Slightly reduced the foreswing.",
+     "body": "Optimized the control experience of Grock.\n[Skill 1] (↑)\nSlightly reduced the foreswing.\n[Skill 2] (↑)\nSlightly shortened the delay when summoning the stone wall.\nCooldown: 16s-12s >> 14s-10s\n[Ultimate] (↑)\nSlightly reduced the foreswing.\nCharging Speed: 8 >> 10\nCooldown: 60s-50s >> 55s-45s",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": "Reverted the previous adjustment made to the efficiency of Obsidia's Passive stacking effect. Reduced her attack in the late game. [Attributes] (↓)",
+     "body": "Reverted the previous adjustment made to the efficiency of Obsidia's Passive stacking effect.\nReduced her attack in the late game.\n[Attributes] (↓)\nPhysical Attack Growth: 8 >> 6\n[Passive] (↑)\nEnergy Gained on Non-hero and Hero Hit: 2/4 >> 3/6",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-battlefield-adjustments",
+   "title": "Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments",
+     "title": "Battlefield Adjustments",
+     "type": "info",
+     "summary": "In the Advanced Server, the HP adjustment of Inner Turrets in Mythic Battlefield only takes in Ranked matches at Mythic rank and above. For matches below Mythic rank, the Inner Turrets' HP has been reverted to match that of the official servers.",
+     "body": "In the Advanced Server, the HP adjustment of Inner Turrets in Mythic Battlefield only takes in\nRanked matches at Mythic rank and above. For matches below Mythic rank, the Inner Turrets' HP has been reverted to match that of the official servers.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments",
+      "name": "Battlefield Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "skins-disabled",
+     "title": "Skins Disabled",
+     "type": "info",
+     "summary": "Skins disabled this week: Summer Series Skins for Nana, Clint, Zilong, Fanny, and Claude, Jawhead \"Samurai Mech\", and Khufra \"Volcanic Overlord\".",
+     "body": "Skins disabled this week: Summer Series Skins for Nana, Clint, Zilong, Fanny, and Claude, Jawhead \"Samurai Mech\", and Khufra \"Volcanic Overlord\".",
+     "link": {
+      "type": "system",
+      "slug": "skins-disabled",
+      "name": "Skins Disabled"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 07/11/2025 05:01:00 to 07/18/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Sun, Pharsa, Zhuxin, Floryn, Novaria, Atlas, Luo Yi, Baxia",
+     "body": "Server Time 07/11/2025 05:01:00 to 07/18/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Sun, Pharsa, Zhuxin, Floryn, Novaria, Atlas, Luo Yi, Baxia",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    },
+    {
+     "id": "new-skin",
+     "title": "New Skin",
+     "type": "info",
+     "summary": "1- On 07/07 (Server Time), Wanwan's summer-exclusive skin \"Summer Splash\" will be available for 60 days, with 30% OFF for the first week. 2- New skin, Luo Yi \"Starborne Matron\", will be available on 07/14 (Server Time) with 50% OFF for the first two weeks.",
+     "body": "1- On 07/07 (Server Time), Wanwan's summer-exclusive skin \"Summer Splash\" will be available for 60 days, with 30% OFF for the first week.\n2- New skin, Luo Yi \"Starborne Matron\", will be available on 07/14 (Server Time) with 50% OFF for the first two weeks.",
+     "link": {
+      "type": "event",
+      "slug": "new-skin",
+      "name": "New Skin"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  }
+ }
+}

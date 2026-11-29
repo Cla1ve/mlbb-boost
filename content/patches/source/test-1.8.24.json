@@ -1,0 +1,521 @@
+{
+ "server": "test",
+ "version": "1.8.24",
+ "slug": "1-8-24-advanced",
+ "title": "Patch Notes 1.8.24 — Advance Server",
+ "summary": "",
+ "released": "2023-09-27",
+ "sourceUpdated": "2026-11-02T13:30:35.728Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-revamped-hero-frost-oracle-aurora",
+   "title": "Revamped Hero: Frost Oracle - Aurora",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-revamped-hero-frost-oracle-aurora-1",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "Control Master",
+     "body": "Control Master",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-revamped-hero-frost-oracle-aurora-2",
+     "title": "We have completely redesigned Aurora's gameplay. While retaining her high",
+     "type": "new",
+     "summary": "damage combos, we have added a unique AOE control ability to her. She can now even control Turrets! Furthermore, we have redesigned Aurora's look and will continue to optimize the visual effects for her skin and chara...",
+     "body": "damage combos, we have added a unique AOE control ability to her. She can now even control Turrets! Furthermore, we have redesigned Aurora's look and will continue to optimize the visual effects for her skin and character model in following patches.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Due to this round of hero adjustments, we'll be taking down all of Balmond's skins for the time being. Stay tuned!",
+     "type": "info",
+     "summary": "Due to this round of hero adjustments, we'll be taking down all of Balmond's skins for the time being. Stay tuned!",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "Experimental Adjustments: Argus's current gameplay is a bit too bland. His Ultimate seems to be both offensive and defensive, but in fact, it's difficult to achieve the desired effect. The Curse Damage of Meteoric Sword constitutes a lot of his strength, but it doesn't match his style of spamming Basic Attack. So we decided to redesign Argus's skill set and combat experience.\n[Passive] (↑)\nExtra Physical Damage: 155 + 100% Total Physical Attack >> 100% Total Physical Attack\nNew Effect: Extra Attack ignores 50% of the target's Physical Defense.\nThe Skill Recharge logic of the Malice Energy has been adjusted from recharging based on the damage dealt, to recharging every second and on every Basic Attack (critical hit grants extra recharge).\n[Skill 1] (~)\nSlightly reduced the dash distance when used again\nIncreased the dash speed when used again\n[Skill 2] (↑)\nNew Effect: The Meteoric Sword damage now counts as Basic Attack damage and can trigger Attack Effect.\nNew Effect: The Meteoric Sword's attack interval now shortens as the Attack Speed increases.\nNew Effect: Argus' Basic Attack against a cursed target will grant double Malice Energy charging speed.\nRemoved Effect: Curse no longer deals damage.\n[Ultimate] (~)\nNew Effect: Argus passively increases the charging speed of the Malice Energy.\nRemoved Effect: Argus permanently gains 10-30 Physical Attack.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Yi Sun-shin",
+     "type": "adjust",
+     "summary": null,
+     "body": "Experimental adjustment: We reworked Yi Sun-shin's Passive to make his Basic Attack purpose clearer. The arrow damage of his Skill 2 has also been greatly increased to create the experience that Yi Sun-shin can destroy the enemy with a single attack after hitting them with a fully charged shot.\n[Passive] (~)\nRevamped Effect: The longbow's Basic Attack will add Battle Scars to the target, up to 4 stacks. The glaive's Basic Attack can consume all the Battle Scars on the target and increase the damage of that Basic Attack.\n[Skill 1] (~)\nRevamped CD Reduction: Each Battle Scars stack consumed reduces this skill's cooldown by 1s.\n[Skill 2] (~)\nRemoved the slash for Skill 2\nArrow Damage: 240-240 + 80% Total Physical Attack >> 240-390 + 80%-130% Total Physical Attack\nThis skill can add Battle Scars to the target, and the number of stacks added will increase with the charging time.\n[Ultimate] (~)\nThis skill can add Battle Scars to the target.",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Chang'e",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want Chang'e to be able to deal good damage without high Passive stacks, and enhance her ability to slow the enemies at the same time.\n[Passive] (↓)\nRemoved the damage increase effect, slows down the target by 1% for each stack, up to 20%.\n[Skill 1] (~)\nDamage: 300-450 + 120% Magic Power >> 350-500 + 130% Magic Power\nSlow Effect: 20% >> 10%\n[Skill 2] (↑)\nExtra Physical Attack Bonus: 15% >> 35%\n[Ultimate] (↑)\nDamage: 50-80 + 30% Magic Power >> 60-90 + 33% Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "chang-e",
+      "name": "Chang'e"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/056029cb-f861-49c5-a592-8f0d644ed7d0-chang-e-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": null,
+     "body": "Experiment adjustment: Optimized control experience. We want Balmond's combos to be smoother. This adjustment also optimizes the problem that Balmond often misses his Ultimate at close range.\n[Skill 2] (↑)\nNew Effect: Cyclone sweep will not be interrupted by control abilities (it could be interrupted by airborne effect)\nNew Effect: Gain 20% Movement Speed bonus during skill cast.\nBase Damage: 50-200 + 50% Total Physical Attack >> 25-100 + 25% Total Physical Attack, double the hit rate (Total Damage remains unchanged).\n[Ultimate] (↑)\nIncreased skill range and optimized visual effects\nNew Effect: The skill cannot be interrupted by control effects.",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Moskov",
+     "type": "nerf",
+     "summary": null,
+     "body": "Since the teleport from Moskov's Ultimate gives him an extremely powerful micro potential, we nerfed his Ultimate damage to balance things out. We also optimized his Basic Attack control while nerfing the power of some other parts.\n[Attributes] (↓)\nPhysical Attack Growth: 15.5 >> 12.5\nHP Growth: 143 >> 128\n[Basic Attack] (↑)\nSlightly shortened his Basic Attack's foreswing time to make it smoother.\n[Skill 1] (↓)\nAttack Speed Bonus: 1.15-1.4 >> 1.15-1.35\n[Ultimate] (↓)\nBase Damage: 500-700 >> 340-500\nReduced Penetrate Damage to 1.1 times Base Damage.",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Vale",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimization: Vale's skill effects have been fully upgraded! The overall effects are more in line with the current gameplay.\n[Skill 2] (↓)\nRemaining whirlwind duration: 2s >> 1.6s (total damage remains unchanged)\n[Ultimate] (↑)\nNew Effect: While the Windstorm lasts, it will continue to deal small amounts of damage to enemies within the range.\nWindstorm Duration: 2s >> 1.6s",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": null,
+     "body": "After the last adjustment, we found that Aldous' stack building speed has been significantly improved. But we also noticed that players wanted him to be more powerful in the late game. So we decided to make some changes.\n[Skill 1] (↑)\nSoul Steal Upper Limit: 500 >> 800\n[Ultimate] (↓)\nDamage: 400-600 + 10% of target's Max HP >> 250-400 + 8% of target's Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Masha",
+     "type": "buff",
+     "summary": null,
+     "body": "We found that Masha's Skill 1 is too strong, causing her to be extremely powerful in the mid-game than in the late-game. This adjustment transfers some of the Attack Speed attributes from skills to normal growth, and slightly reduces the cooldown of Skill 1 in the early game.\n[Attributes] (↑)\nBasic Attack Speed: 95% >> 103%\nAttack Speed Growth/Level: 0 >> 3%\n[Skill 1] (~)\nAttack Speed Increase: 50%-100% >> 50%\nCooldown: 12-9s >> 10s",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Khaleed",
+     "type": "adjust",
+     "summary": null,
+     "body": "Last week's changes made the damage increase to Khaleed's Skill 1 no longer necessary. So we decided to remove this effect and slightly enhance his ability to clear lanes in the mid-to-late game.\n[Skill 1] (~)\nBase Damage: 180-480 + 125% Physical Attack >> 200-525 + 135% Physical Attack\nRemoved Effect: 15% damage increase per hit Damage on Minions: 50% >> 50%-75%",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Selena",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced her strength after we made her easier to play, and optimized her skill descriptions\n[Passive] (↓)\nBasic Attacks under Abyssal form will no longer detonate the Abyssal Mark.\n[Primal Darkness and Blessing of the Moon Goddess] (↓)\nMovement Speed Boost: 30%-45% >> 20%-50%\nCooldown: 4.5s >> 5s",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Dyrroth",
+     "type": "adjust",
+     "summary": null,
+     "body": "Dyrroth has been balanced after several adjustments. This time we decided to buff his damage but nerf his cooldown, so that Dyrroth has a better experience when casting skills while maintaining his overall strength.\n[Passive] (↑)\nBase Damage: 120% Total Physical Attack >> 130% Total Physical Attack\n[Skill 1] (↓)\nSlightly increased the skill cooldown.\n[Skill 2] (~)\nSlightly increased Damage and CD",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Ixia",
+     "type": "nerf",
+     "summary": null,
+     "body": "Decreased Ixia's mid-late game damage potential.\n[Attributes] (↓)\nPhysical Attack Growth: 10 >> 7\n[Passive] (↓)\nRemoved the \"Siphon Starlium\" damage growth from the hero's level upgrade.",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Rafaela",
+     "type": "nerf",
+     "summary": null,
+     "body": "After Rafaela has the slow immunity, her own Movement Speed bonus effect is a bit too high. We decided to decrease the base Movement Speed bonus and increase the Magic Power bonus slightly.\n[Skill 2] (↓)\nBase Movement Speed Bonus: 30% >> 15%\nGains 1% extra Movement Speed for every 20 Magic Power >> Gains 1% extra Movement Speed for every 15 Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Joy",
+     "type": "nerf",
+     "summary": null,
+     "body": "The optimized Joy with cooldown reduction equipment made her cooldown a bit too short in the late game.\n[Skill 2] (↓)\nCooldown: 6-4s >> 6s at all levels\n[Ultimate] (↓)\nCooldown: 24-20s >> 24s at all levels\nMinimum Damage after Decay: 55% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Mathilda",
+     "type": "nerf",
+     "summary": null,
+     "body": "We're happy to see Mathilda back in action, but buffing her seems a bit too much and we're nerfing her strength slightly.\n[Skill 2] (↓)\nDuration of Ally's Movement Speed Boost: 2.5s >> 2s\n[Ultimate] (↓)\nWisp Damage: 60-70 >> 40-60\nCooldown: 30s >> 40s",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Flower of Hope's damage.\n[Passive] (↑)\nFlower of Hope Damage: 60 + 30% Total Physical Attack + 30% Magic Power >> 60 + 6% target Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Alucard",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 2] (↓)\nCooldown: 5-3s >> 6-4s",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Twilight Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want it to be able to block high damage more accurately, rather than being easily triggered in the later game. We also want it to be more resistant to high damage after being triggered.\nUnique Passive - Immortal\nTriggering Condition: Taking more than 600 damage with a single hit >> Taking more than 800 damage with a single hit Threshold for Triggering Effect: 150 >> 300",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Lightning Truncheon",
+     "type": "buff",
+     "summary": null,
+     "body": "We want to give some Mages good mobility by enhancing this equipment, and remove the strong binding between this equipment and the Clock of Destiny.\nUnique Passive - Resonate\nNew Effect: When triggering the damage, increase Movement Speed by 20% for 2s.\nDamage: 35% Mana - 450 >> 100% Magic Power",
+     "link": {
+      "type": "item",
+      "slug": "lightning-truncheon",
+      "name": "Lightning Truncheon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/6b9e03cd-30fe-4ccf-ba45-de4e2f17b7d6-lightning-truncheon-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "Optimized the experience of auto pursuit after kills.",
+     "type": "adjust",
+     "summary": "Optimized the experience of auto pursuit after kills.",
+     "body": "Optimized Lunox's default Battle Setup and skill descriptions",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 9/29/2023 05:00:00 to 10/6/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 9/29/2023 05:00:00 to 10/6/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)\nKhaleed, Grock, Hanabi, Valir, Kadita, Gatotkaca, Minotaur, Kagura",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "6 Extra StarLight Membership Heroes",
+     "type": "info",
+     "summary": "Argus, Khufra, Silvanna, Aulus, Angela, Rafaela",
+     "body": "Argus, Khufra, Silvanna, Aulus, Angela, Rafaela",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-new-draft-pick",
+   "title": "NEW DRAFT PICK",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-new-draft-pick-1",
+     "title": "Added a pre",
+     "type": "new",
+     "summary": "selection step, allowing players to communicate with their teammates before deciding on the position choices.",
+     "body": "selection step, allowing players to communicate with their teammates before deciding on the position choices.\nThe hero banning session adopts the method of both sides banning at the same time. Both sides will blindly ban at the same time. Each side will ban 5 heroes, and both sides will ban a maximum of 10 heroes in total.\nAdded Quick Chat to cover the position selecting phase.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-draft-pick-2",
+     "title": "New Function:",
+     "type": "new",
+     "summary": "New Function:",
+     "body": "New Function:\nAutomatically changes Battle Spell to \"Retribution\" when taking a Jungle position.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-draft-pick-3",
+     "title": "The positions on the mini",
+     "type": "info",
+     "summary": "map are always visible, showing the player's current position choice and conflicts more clearly.",
+     "body": "map are always visible, showing the player's current position choice and conflicts more clearly.\nCan now like the performance shared by teammates.\nHero names are always visible on the hero list interface under any sorting option.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other",
+   "title": "Other",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-1",
+     "title": "Revamped the story content of Miya's Mastery Code",
+     "type": "info",
+     "summary": "Revamped the story content of Miya's Mastery Code",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed the bug where sometimes the target could not be switched in hero lock",
+     "type": "fix",
+     "summary": "on mode",
+     "body": "on mode",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "chang-e": {
+   "passive": "Trouble Maker",
+   "skill_1": "Starmoon Shockwave",
+   "skill_2": "Crescent Moon",
+   "ultimate": "Meteor Shower"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  }
+ }
+}

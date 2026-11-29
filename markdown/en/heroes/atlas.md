@@ -27,7 +27,7 @@ Ban rate
 
 7.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,87 @@ Atlas hurls chains around and starts to channel (can only be interrupted by Supp
 
 **Use this skill in Ejected State:** The Mecha Sentry will return to Atlas immediately, but the stun effect will be replaced by 40% Slowing Effect.
 
+## Atlas patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#atlas)November 12, 2026_▼_Nerf
+
+Partially reverted the previous increase to Atlas's durability.
+
+#### ![](/images/mlbb/skills/atlas-0.webp)Passive_▼_
+
+-   Physical & Magic Defense Gained During Frigid Breath25 (+0.8% Extra HP)→20 (+0.7% Extra HP)
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#atlas)November 11, 2026_▼_Nerf
+
+Atlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown. To compensate, we've increased his Physical and Magic Defense bonuses to help him withstand more damage after engaging.
+
+#### ![](/images/mlbb/skills/atlas-0.webp)Passive_▼_
+
+-   Frigid Breath Duration5s→4s
+-   Freeze Cooldown2.5s→4s
+-   Physical & Magic Defense gained during Frigid Breath20 (+0.5% Extra HP)→20 (+0.7% Extra HP)
+
+#### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#atlas)August 25, 2026_▼_Nerf
+
+Atlas's Skill 2 Movement Speed Bonus was too high, giving him excessive ganking capabilities. We've slightly toned down Skill 2 to reduce his pursuit and engage frequency.
+
+#### ![](/images/mlbb/skills/atlas-2.webp)Skill 2_▼_
+
+-   Movement Speed Boost40%→30%
+-   Cooldown12-10s→13-11s
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#atlas)August 4, 2026_▼_Nerf
+
+Atlas's Skill 2 Movement Speed Bonus was too high, giving him excessive ganking capabilities.
+
+We've slightly toned down Skill 2 to reduce his pursuit and engage frequency.
+
+#### ![](/images/mlbb/skills/atlas-2.webp)Skill 2_▼_
+
+-   Movement Speed Boost40%→30%
+-   Cooldown12-10s→13-11s
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#atlas)June 17, 2026_▲_Buff
+
+Increased Atlas's survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_▲_
+
+-   Base HP2710→2800
+-   HP Growth243→280
+-   Base Physical Defense21→25
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#atlas)December 25, 2025_▲_Buff
+
+Increased the stability of Atlas's Skill 1 damage.
+
+#### ![](/images/mlbb/skills/atlas-1.webp)Skill 1_▲_
+
+-   Damage215-390 (+ 60% Total Magic Power)→400-600 (+ 100% Total Magic Power)
+-   New Effect: Each target can be damaged only once.
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#atlas)November 4, 2025_▲_Buff
+
+Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies. So we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's first-stage slow effect to be completely consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate. Additionally, the Physical & Magic Defense boost from Atlas's Passive cannot scale with his economic growth, so we've adjusted its numerical structure to scale based on his Extra HP. To balance this change, we've slightly reduced the stun duration after Atlas returns to Mecha in Skill 2.
+
+#### ![](/images/mlbb/skills/atlas-0.webp)Passive_▲_
+
+-   Frigid Breath Range2→3
+-   Physical & Magic Defense Boost16-30→20+0.5% Extra HP
+
+#### ![](/images/mlbb/skills/atlas-2.webp)Skill 2_◆_
+
+-   Damage and Stun Range after Atlas Returns to Mecha2.5→3
+-   Stun Duration after Atlas Returns to Mecha1s→0.8s
+
+#### ![](/images/mlbb/skills/atlas-3.webp)Ultimate_▼_
+
+-   Slow Range of the First Stage3.5→3
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Atlas counters
 
 ### Who counters Atlas
@@ -380,3 +461,7 @@ Tier A, #12 of 133 heroes and #4 among tanks. The tier counts how often the hero
 What is the best build for Atlas?
 
 The most popular ranked build: Dominance Ice, Chastise Pauldron and Antique Cuirass as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 55.78% of matches.
+
+When was Atlas last changed?
+
+In patch 2.2.23 (November 11, 2026) Atlas was nerfed. The test server (2.2.32) already has another nerf coming.

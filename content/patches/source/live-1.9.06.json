@@ -1,0 +1,1444 @@
+{
+ "server": "live",
+ "version": "1.9.06",
+ "slug": "1-9-06-original",
+ "title": "Patch Notes 1.9.06 — Original Server",
+ "summary": "",
+ "released": "2024-07-31",
+ "sourceUpdated": "2026-10-30T10:02:01.267Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Since MSC has just ended and the Equipment Evolution has brought significant changes to the battlefield, many new strate",
+     "type": "new",
+     "summary": "Since MSC has just ended and the Equipment Evolution has brought significant changes to the battlefield, many new strategies are still being developed. Therefore, we have only adjusted a small number of heroes for now.",
+     "body": "After that, we will try to share the hero adjustment list with everyone in Layla's Workshop. Please feel free to comment. Based on the feedback and data, we may make further adjustments in future versions.\nHave fun in the new version!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "Revamped Hero",
+     "type": "info",
+     "summary": "Chains of Sin - Phoveus",
+     "body": "Chains of Sin - Phoveus",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-3",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "A Fighter that pursues those who blink or dash.",
+     "body": "A Fighter that pursues those who blink or dash.\nWe believe that frequently punishing enemies who blink or dash and performing continuous Ultimate are the core features of Phoveus. Therefore, we will retain these features in the revamped Phoveus while optimizing the experience and allowing Phoveus to be aggressive even when the enemy is short on Blinks or Charges.\nWe have completely redesigned all of Phoveus' skills. The goal is to give Phoveus more active abilities to force enemies to move. Additionally, when skills hit multiple enemies simultaneously, Phoveus can cast his Ultimate back-to-back to turn the tide of battle.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-passive-demonic-force",
+   "title": "Passive - Demonic Force",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-passive-demonic-force-1",
+     "title": "Phoveus' next Basic Attack allows him to charge at the enemy, knocking them back, dealing extra damage, and gaining a sh",
+     "type": "info",
+     "summary": "Phoveus' next Basic Attack allows him to charge at the enemy, knocking them back, dealing extra damage, and gaining a shield. Whenever an enemy hero blinks, dashes, or is displaced near Phoveus, the cooldown of Passive and his other skills will be reduced.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-skill-1-demonic-impact",
+   "title": "Skill 1 - Demonic Impact",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-skill-1-demonic-impact-1",
+     "title": "Phoveus slams his monolith into the ground, dealing damage to enemies in the area along with a short slow effect. If thi",
+     "type": "info",
+     "summary": "Phoveus slams his monolith into the ground, dealing damage to enemies in the area along with a short slow effect. If this skill hits an enemy, Phoveus' next Demonic Impact will leave behind an Astaros Eye and deal extra damage.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-skill-2-dark-wave",
+   "title": "Skill 2 - Dark Wave",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-skill-2-dark-wave-1",
+     "title": "Phoveus lowers his monolith and unleashes a wave of demonic power in the target direction, knocking enemies airborne and",
+     "type": "info",
+     "summary": "Phoveus lowers his monolith and unleashes a wave of demonic power in the target direction, knocking enemies airborne and dragging them toward him while dealing damage.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-ultimate-infernal-pursuit",
+   "title": "Ultimate - Infernal Pursuit",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-ultimate-infernal-pursuit-1",
+     "title": "No cooldown. Can only be used on the enemy hero hit by Demonic Force, enhanced Demonic Impact, and Dark Wave.",
+     "type": "info",
+     "summary": "No cooldown. Can only be used on the enemy hero hit by Demonic Force, enhanced Demonic Impact, and Dark Wave.",
+     "body": "Phoveus leaps up and slams down at the target, dealing massive damage to enemies in the area while recovering a certain amount of his Lost HP.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "type": "buff",
+     "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Cici",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased her power in the early game.\n[Attributes] (↑)\nBase Physical Defense: 18  >>  23\nBase Magic Defense: 10  >>  15\n[Skill 1] (↑)\nBase Damage: 60-85  >>  70-95",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Thamuz",
+     "type": "buff",
+     "summary": null,
+     "body": "Thamuz's damage is limited in the late game. We increased the level-based damage growth of Grand Lord Lava. In addition, Thamuz is too weak without his Ultimate, and his builds don't have enough CD Reduction equipment. Therefore, we have decided to reduce the cooldown of his Ultimate.\n[Passive] (↑)\nDamage: 50 +110% Total Physical Attack  >>  50-120 +100% Total Physical Attack\n[Ultimate] (↑)\nCooldown: 42-32s  >>  38-30s",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Karrie",
+     "type": "buff",
+     "summary": null,
+     "body": "Now that Karrie is no longer suitable for CD Reduction equipment, her Ultimate cooldown seems a bit long. We also hope to increase the duration of Karrie's Ultimate.\n[Ultimate] (↑)\nDuration: 6-10s  >>  10s at all levels\nCooldown: 35s at all levels  >>  35-29s",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Zhask",
+     "type": "adjust",
+     "summary": null,
+     "body": "Nightmaric Spawn's damage frequency is no longer affected by Attack Speed, but can have Attack Effects, which can compromise some of Zhask's attributes with certain equipment.\nNow that Attack Speed is adjusted and beneficial to Zhask, his power has increased significantly. We want to improve some of Zhask's skill control experience, and optimize his build experience without increasing his power any further, so we will nerf Nightmaric Spawn's Magic Power slightly to balance it out.\n[Attributes] (~)\nAttack Speed Growth: 1%  >>  0\nAttack Speed Inherited by Nightmaric Spawn: 70%  >>  100%\n[Skill 1] (~)\nNew Effect: Every 5% extra Attack Speed will increase the damage by 1 (the same as Magic Power scaling).\nNightmaric Spawn's Extra Magic Power: 20-50  >>  15-30\nEnhanced Nightmaric Spawn Damage: 200%  >>  180%\nFixed an issue where the Nightmaric Spawn would not follow Zhask's attack when selecting a target to attack.\nThe disable duration of Skill 1 after the enhanced Nightmaric Spawn dies or disappears: 3.5s  >>  2s\n[Ultimate] (~)\nEnhanced Nightmaric Spawn's Extra Magic Power: 50-100  >>  40-80\nFixed an issue where the Ultimate would be briefly disabled after the Nightmaric Spawn died or disappeared.",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Masha",
+     "type": "adjust",
+     "summary": null,
+     "body": "Masha is currently extremely weak in the early game and overly strong in the late game. We decided to keep her strength in the late game while adjusting the experience slightly.\n[Skill 1] (~)\nCooldown: 6-4s  >>  4s\nActive Damage: 2-4% of target's Max HP  >>  3-6% of target's Max HP\nActive Damage Bonus: 2% Extra Physical Attack  >>  1% Extra Physical Attack\n[Ultimate] (~)\nCooldown: 40-30s  >>  35s\nBase Damage: 350-550  >>  400-500",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Dyrroth",
+     "type": "adjust",
+     "summary": null,
+     "body": "The high armor penetration from Dyrroth's skills grants him great killing ability, especially against the Tanks. We reduced his burst and armor penetration while increasing his sustain and survivability, making him more of a Fighter than an Assassin.\n[Passive] (↑)\nCircle Strike Damage: 140% Total Physical Attack  >>  160% Total Physical Attack\nHP Regen (damaging Minions): 25 +20% of damage dealt  >>  40 +25% of damage dealt\nHP Regen (damaging Heroes): 50 +40% of damage dealt  >>  80 +50% of damage dealt\n[Skill 1] (~)\nFixed an issue where the actual slow effect of Skill 1 did not match its description.\n[Skill 2] (↓)\nTarget's Defense Reduction: 50%  >>  40%\nTarget's Defense Reduction by Abyss Enhanced: 75%  >>  60%",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Ling",
+     "type": "nerf",
+     "summary": null,
+     "body": "With Tanks taking less of the Jungle, Ling has become the main role in the Jungle. We have reduced his damage in the late game to keep him balanced.\n[Passive] (↓)\nCrit Damage: 150%  >>  140%",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Helcurt",
+     "type": "nerf",
+     "summary": null,
+     "body": "With the high HP Regen from his Passive, the cost of Helcurt's ganking was a bit too low. We want to increase the interval between Helcurt's gank waves.\n[Passive] (↓)\nHP Regen: 50% Total Physical Attack  >>  30% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Martis",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved the experience of Martis' Ultimate when equipment or talent deal damage and kill the target.\n[Ultimate] (↑)\nOptimized the refresh logic of Martis' Ultimate. Now, if equipment or talent damage is triggered after the Ultimate is cast, it will also reset the Ultimate's cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "martis",
+      "name": "Martis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1ff48b9d-ee3f-43da-a4d3-bdc4068377b4-martis-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Guinevere",
+     "type": "buff",
+     "summary": null,
+     "body": "After reducing the release distance of Guinevere's Skill 2, it no longer needs a long cooldown restriction, so we adjusted it back to the previous cooldown time.\n[Skill 2] (↑)\nCooldown: 20-14s  >>  17-14s",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Sky Piercer",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the damage display for this equipment to show the actual damage value.",
+     "link": {
+      "type": "item",
+      "slug": "sky-piercer",
+      "name": "Sky Piercer"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7934a3c8-1ee2-43cb-b3f4-5b45a92d3786-sky-piercer-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-summoned-lord",
+   "title": "Summoned Lord",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-summoned-lord-1",
+     "title": "Currently, the Lord's ability to push is a bit too strong in the early and mid game, making it difficult for the disadva",
+     "type": "info",
+     "summary": "Currently, the Lord's ability to push is a bit too strong in the early and mid game, making it difficult for the disadvantaged team to defend against it. Therefore, we have reduced his HP in the early and mid game.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-summoned-lord-2",
+     "title": "Base HP",
+     "type": "info",
+     "summary": "19168  >>  16218",
+     "body": "19168  >>  16218",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-summoned-lord-3",
+     "title": "HP Growth Per Minute",
+     "type": "info",
+     "summary": "1427  >>  1672 (The Summoned Lord's HP at 20 minutes remains unchanged before and after the adjustment.)",
+     "body": "1427  >>  1672 (The Summoned Lord's HP at 20 minutes remains unchanged before and after the adjustment.)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-creep-exp-sharing",
+   "title": "Creep Exp Sharing",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-creep-exp-sharing-1",
+     "title": "In the early game, the Jungler will not share the Exp and Gold from killing Minions with their teammates. However, we ha",
+     "type": "info",
+     "summary": "In the early game, the Jungler will not share the Exp and Gold from killing Minions with their teammates. However, we have noticed that in some matches, the heroes in the lanes will come into the Jungle Area to share the Exp and Gold from killing Creeps. To protect the early game experience of Jungle heroes (especially for solo players), we have made the following adjustments to the Exp and Gold in the Jungle Area:",
+     "body": "During the first 2 minutes of the match, when a Creep is killed (by the enemy team or your team) in your side's Jungle Area, the Exp and Gold go to the nearby hero with Retribution; if multiple nearby heroes have Retribution equipped, the Exp and Gold will be divided between them according to the current rule.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-controls",
+   "title": "Controls",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-controls-1",
+     "title": "We have found that there is still room for improvement in the Move and Attack experience for Marksmen, so we are conside",
+     "type": "info",
+     "summary": "We have found that there is still room for improvement in the Move and Attack experience for Marksmen, so we are considering further optimizing most Marksmen.",
+     "body": "In this version, we will prioritize testing this optimization on Hanabi and Ixia, which will allow the two heroes to move faster after each Basic Attack interval. We will continue to monitor the impact of this adjustment.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other",
+   "title": "Other",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-1",
+     "title": "Applied a new indicator for the Hayabusa's Skill 2.",
+     "type": "new",
+     "summary": "Applied a new indicator for the Hayabusa's Skill 2.",
+     "body": "Applied a new indicator for the Hayabusa's Skill 2.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-2",
+     "title": "Adjusted the default displacement direction of Moskov's Skill 1 and Irithel's Ultimate, so that they will teleport or le",
+     "type": "adjust",
+     "summary": "Adjusted the default displacement direction of Moskov's Skill 1 and Irithel's Ultimate, so that they will teleport or leap to the movement direction when using Smart Cast.",
+     "body": "Adjusted the default displacement direction of Moskov's Skill 1 and Irithel's Ultimate, so that they will teleport or leap to the movement direction when using Smart Cast.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-3",
+     "title": "Optimized Baxia's Skill 1. Now the skill can be used while being frozen.",
+     "type": "adjust",
+     "summary": "Optimized Baxia's Skill 1. Now the skill can be used while being frozen.",
+     "body": "Optimized Baxia's Skill 1. Now the skill can be used while being frozen.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-4",
+     "title": "Optimized Lunox's Ultimate. Now Retribution can be used in Brilliance state.",
+     "type": "adjust",
+     "summary": "Optimized Lunox's Ultimate. Now Retribution can be used in Brilliance state.",
+     "body": "Optimized Lunox's Ultimate. Now Retribution can be used in Brilliance state.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-5",
+     "title": "Optimized the in",
+     "type": "adjust",
+     "summary": "game scoreboard. You can now see the current stacks of Thunder Belt and Sky Piercer for all players.",
+     "body": "game scoreboard. You can now see the current stacks of Thunder Belt and Sky Piercer for all players.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-6",
+     "title": "Added a Pro Builds tab to the in",
+     "type": "new",
+     "summary": "match Equipment Builds page, allowing you to equip builds with a single tap.",
+     "body": "match Equipment Builds page, allowing you to equip builds with a single tap.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-7",
+     "title": "The Creep models on the Sanctum Island map are now used as the universal models on all maps.",
+     "type": "info",
+     "summary": "The Creep models on the Sanctum Island map are now used as the universal models on all maps.",
+     "body": "The Creep models on the Sanctum Island map are now used as the universal models on all maps.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-8",
+     "title": "Improved the art quality of Gatotkaca, Khufra, and Badang with new models, animations, and effects.",
+     "type": "buff",
+     "summary": "Improved the art quality of Gatotkaca, Khufra, and Badang with new models, animations, and effects.",
+     "body": "Improved the art quality of Gatotkaca, Khufra, and Badang with new models, animations, and effects.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-9",
+     "title": "Added a new Custom Action for Karrie.",
+     "type": "new",
+     "summary": "Added a new Custom Action for Karrie.",
+     "body": "Added a new Custom Action for Karrie.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-1",
+     "title": "Added the option to hide the ID Tag under the corresponding skin on the hero display page.",
+     "type": "new",
+     "summary": "Added the option to hide the ID Tag under the corresponding skin on the hero display page.",
+     "body": "Added the option to hide the ID Tag under the corresponding skin on the hero display page.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-2",
+     "title": "Updated the content of the Privacy Policy / User Agreement.",
+     "type": "info",
+     "summary": "Updated the content of the Privacy Policy / User Agreement.",
+     "body": "Updated the content of the Privacy Policy / User Agreement.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-3",
+     "title": "Fixed an issue where the S33 Exclusive Skin Tag was not being updated.",
+     "type": "fix",
+     "summary": "Fixed an issue where the S33 Exclusive Skin Tag was not being updated.",
+     "body": "Fixed an issue where the S33 Exclusive Skin Tag was not being updated.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where tapping on the mini",
+     "type": "fix",
+     "summary": "map screen didn't toggle while moving.",
+     "body": "map screen didn't toggle while moving.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Fixed an issue where Zhask's avatar would not appear on the map when he casts Ultimate.",
+     "type": "fix",
+     "summary": "Fixed an issue where Zhask's avatar would not appear on the map when he casts Ultimate.",
+     "body": "Fixed an issue where Zhask's avatar would not appear on the map when he casts Ultimate.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "Fixed an issue where Silvanna's Skill 2 would not trigger the effect of Starlium Scythe and Endless Battle.",
+     "type": "fix",
+     "summary": "Fixed an issue where Silvanna's Skill 2 would not trigger the effect of Starlium Scythe and Endless Battle.",
+     "body": "Fixed an issue where Silvanna's Skill 2 would not trigger the effect of Starlium Scythe and Endless Battle.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "Fixed an issue where the range and effects of Gatotkaca's Ultimate didn't match.",
+     "type": "fix",
+     "summary": "Fixed an issue where the range and effects of Gatotkaca's Ultimate didn't match.",
+     "body": "Fixed an issue where the range and effects of Gatotkaca's Ultimate didn't match.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "Fixed an issue where Gatotkaca would not be able to launch Basic Attacks after reconnecting to the game when pressing th",
+     "type": "fix",
+     "summary": "Fixed an issue where Gatotkaca would not be able to launch Basic Attacks after reconnecting to the game when pressing the Ult button to raise the view and triggering the game to reconnect.",
+     "body": "Fixed an issue where Gatotkaca would not be able to launch Basic Attacks after reconnecting to the game when pressing the Ult button to raise the view and triggering the game to reconnect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "Fixed an issue where Yin's Skill 1 would not activate after his Ultimate killed a target.",
+     "type": "fix",
+     "summary": "Fixed an issue where Yin's Skill 1 would not activate after his Ultimate killed a target.",
+     "body": "Fixed an issue where Yin's Skill 1 would not activate after his Ultimate killed a target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-7",
+     "title": "Fixed an issue where Aurora was facing the wrong direction when casting skills.",
+     "type": "fix",
+     "summary": "Fixed an issue where Aurora was facing the wrong direction when casting skills.",
+     "body": "Fixed an issue where Aurora was facing the wrong direction when casting skills.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-8",
+     "title": "Fixed an issue where Aamon had no animation when moving.",
+     "type": "fix",
+     "summary": "Fixed an issue where Aamon had no animation when moving.",
+     "body": "Fixed an issue where Aamon had no animation when moving.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-9",
+     "title": "Fixed an issue where Guinevere could launch her enhanced Basic Attack without a target.",
+     "type": "fix",
+     "summary": "Fixed an issue where Guinevere could launch her enhanced Basic Attack without a target.",
+     "body": "Fixed an issue where Guinevere could launch her enhanced Basic Attack without a target.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-collection-feature",
+   "title": "Collection Feature",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-collection-feature-1",
+     "title": "The Collection system and the original Achievements feature have been integrated into one feature, Collection, which now",
+     "type": "info",
+     "summary": "The Collection system and the original Achievements feature have been integrated into one feature, Collection, which now appears on the Main Interface.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-feature-notes",
+   "title": "Feature Notes",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-feature-notes-1",
+     "title": "In the Collection feature, you can view all the skins in the game and see which ones you currently own.",
+     "type": "info",
+     "summary": "In the Collection feature, you can view all the skins in the game and see which ones you currently own.",
+     "body": "In the Collection feature, you can view all the skins in the game and see which ones you currently own.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-feature-notes-2",
+     "title": "All skins will be categorized by a separate quality system that determines how many Collection Points they reward once a",
+     "type": "info",
+     "summary": "All skins will be categorized by a separate quality system that determines how many Collection Points they reward once acquired.",
+     "body": "All skins will be categorized by a separate quality system that determines how many Collection Points they reward once acquired.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-feature-notes-3",
+     "title": "Your total Collection Points will increase your Collection Level and unlock corresponding rewards. Some of the rewards a",
+     "type": "buff",
+     "summary": "Your total Collection Points will increase your Collection Level and unlock corresponding rewards. Some of the rewards are new items, go check them out!",
+     "body": "Your total Collection Points will increase your Collection Level and unlock corresponding rewards. Some of the rewards are new items, go check them out!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-skin-quality-classification",
+   "title": "Skin Quality Classification",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-skin-quality-classification-1",
+     "title": "The skin quality classification is based on a comprehensive consideration of the art quality and the difficulty of obtai",
+     "type": "info",
+     "summary": "The skin quality classification is based on a comprehensive consideration of the art quality and the difficulty of obtaining the skin.",
+     "body": "The skin quality classification is based on a comprehensive consideration of the art quality and the difficulty of obtaining the skin.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-skin-quality-classification-2",
+     "title": "Skin tags are more of a representation of the skin's theme. Skins with the same tag can still be classified into differe",
+     "type": "info",
+     "summary": "Skin tags are more of a representation of the skin's theme. Skins with the same tag can still be classified into different qualities.",
+     "body": "Skin tags are more of a representation of the skin's theme. Skins with the same tag can still be classified into different qualities.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-skin-quality-classification-3",
+     "title": "Epic skins that are obtained from the Lucky Box event have a higher rarity and better art quality than regular Epic skin",
+     "type": "buff",
+     "summary": "Epic skins that are obtained from the Lucky Box event have a higher rarity and better art quality than regular Epic skins. Therefore, we have updated the tags for these skins to LUCKYBOX.",
+     "body": "Epic skins that are obtained from the Lucky Box event have a higher rarity and better art quality than regular Epic skins. Therefore, we have updated the tags for these skins to LUCKYBOX.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-creation-camp",
+   "title": "Creation Camp",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-creation-camp-1",
+     "title": "Due to issues with the Minoan Labyrinth in the Creation Camp feature, we have temporarily closed the Minoan Labyrinth to",
+     "type": "info",
+     "summary": "Due to issues with the Minoan Labyrinth in the Creation Camp feature, we have temporarily closed the Minoan Labyrinth to ensure a better gaming experience. It will be available in a future version after optimization.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-kishin-densetsu-draw-event",
+   "title": "Kishin Densetsu Draw Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-kishin-densetsu-draw-event-1",
+     "title": "The Kishin Densetsu draw event will be available from 8/17 to 9/18 server time, with new skins Angela \"Strings of Fate\",",
+     "type": "new",
+     "summary": "The Kishin Densetsu draw event will be available from 8/17 to 9/18 server time, with new skins Angela \"Strings of Fate\", Karrie \"Breath of Naraka\", and Lancelot \"Guardian of the Shrine\"!",
+     "body": "Enjoy the Premium Supply event from 8/24 to 8/27 and 8/31 to 9/3 server time. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-aspirants-unite-event-rerun",
+   "title": "Aspirants Unite Event Rerun",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-aspirants-unite-event-rerun-1",
+     "title": "The Aspirants Unite draw event will return from 7/31 to 8/30. Participate in the event for a chance to get Layla \"Miss H",
+     "type": "info",
+     "summary": "The Aspirants Unite draw event will return from 7/31 to 8/30. Participate in the event for a chance to get Layla \"Miss Hikari\", Fanny \"Blade of Kibou\", Ruby \"Mecha Maiden\", and Angela \"Cyber Cherubin\"!",
+     "body": "Enjoy the Premium Supply event from 8/3 to 8/6 and 8/10 to 8/13 server time. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight",
+   "title": "StarLight",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-1",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Gatotkaca \"Nutcracker Monarch\", will be available from 8/1 to 8/31 server time.",
+     "body": "new StarLight skin, Gatotkaca \"Nutcracker Monarch\", will be available from 8/1 to 8/31 server time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-starlight-2",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Odette \"Wisdom of the Stars\", will be available from 9/1 to 9/30 server time.",
+     "body": "new StarLight skin, Odette \"Wisdom of the Stars\", will be available from 9/1 to 9/30 server time.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lucky-box",
+   "title": "Lucky Box",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lucky-box-1",
+     "title": "Revamped Freya \"War Angel\" will be available from 7/31 to 8/13 server time. Participate in Lucky Box for a chance to get",
+     "type": "info",
+     "summary": "Revamped Freya \"War Angel\" will be available from 7/31 to 8/13 server time. Participate in Lucky Box for a chance to get the skin!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-rogue-talons-summon",
+   "title": "Rogue Talon's Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-rogue-talons-summon-1",
+     "title": "From 8/13 to 8/26, Masha's skin \"Rogue Talon\" will return. Participate in the Rogue Talon's Summon and your first summon",
+     "type": "info",
+     "summary": "From 8/13 to 8/26, Masha's skin \"Rogue Talon\" will return. Participate in the Rogue Talon's Summon and your first summon will be free!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zodiac-summon",
+   "title": "Zodiac Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zodiac-summon-1",
+     "title": "Odette \"Virgo\" will return for a limited time on 8/23 (Server Time). It will be available for 30% off for the first week",
+     "type": "info",
+     "summary": "Odette \"Virgo\" will return for a limited time on 8/23 (Server Time). It will be available for 30% off for the first week.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-grand-collection",
+   "title": "Grand Collection",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-grand-collection-1",
+     "title": "New skin, Atlas \"Mecha Infernus\", will be added to Grand Collection on 9/3 (Server Time). Come try your luck!",
+     "type": "new",
+     "summary": "New skin, Atlas \"Mecha Infernus\", will be added to Grand Collection on 9/3 (Server Time). Come try your luck!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "New skin, Clint \"Captain of the Reefs\", will be available on 7/31 (Server Time) for 30% off for the first weeks.",
+     "type": "new",
+     "summary": "New skin, Clint \"Captain of the Reefs\", will be available on 7/31 (Server Time) for 30% off for the first weeks.",
+     "body": "Revamped Phoveus and his revamped skin \"Horror Bringer\" will be available on 7/31 (Server Time) for 30% off for the first week.\nNew skin, Franco \"Quantum Vanguard\", will be available on 8/9 (Server Time) for 30% off for the first weeks, or from the Pack.\nNew skin, Gord \"Cyber Hacker\", will be available on 8/20 (Server Time) for 30% off for the first weeks.\nNew skin, Chip \"Badlands Hiatus\", will be available on 9/5 (Server Time) for 30% off for the first weeks.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop-adjustments",
+   "title": "Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on 8/1 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 8/1 (Server Time)",
+     "body": "a. Premium Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Barats \"War Chief\"",
+     "body": "Barats \"War Chief\"\nb. Rare Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-3",
+     "title": "Added",
+     "type": "new",
+     "summary": "Moskov \"Snake Eye Commander\", Karina \"Black Pearl\", Natalia \"Phantom Dancer\", Akai \"Akazonae Samurai\", and Uranus \"Ancient Soul\".",
+     "body": "Moskov \"Snake Eye Commander\", Karina \"Black Pearl\", Natalia \"Phantom Dancer\", Akai \"Akazonae Samurai\", and Uranus \"Ancient Soul\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-4",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Fanny \"Royal Cavalry\", Chou \"Go Ballistic\", Freya \"Dragon Hunter\", Dyrroth \"Ruins Scavenger\", and Gloo \"Verdant Enchanter\".",
+     "body": "Fanny \"Royal Cavalry\", Chou \"Go Ballistic\", Freya \"Dragon Hunter\", Dyrroth \"Ruins Scavenger\", and Gloo \"Verdant Enchanter\".\nc. Hero Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-5",
+     "title": "Added",
+     "type": "new",
+     "summary": "Fanny, Atlas, Kimmy, Argus, Cyclops, Lesley, Brody, and Paquito.",
+     "body": "Fanny, Atlas, Kimmy, Argus, Cyclops, Lesley, Brody, and Paquito.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-6",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Valentina, Benedetta, Masha, Harith, Gusion, Kadita, Helcurt, and Khaleed.",
+     "body": "Valentina, Benedetta, Masha, Harith, Gusion, Kadita, Helcurt, and Khaleed.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "Server Time 08/02/2024 05",
+     "type": "info",
+     "summary": "01:00 to 08/09/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 08/09/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "X.Borg, Gatotkaca, Jawhead, Cici, Bruno, Hylos, Baxia, Diggie",
+     "body": "X.Borg, Gatotkaca, Jawhead, Cici, Bruno, Hylos, Baxia, Diggie",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Lunox, Yi Sun-shin, Aurora, Kimmy, Atlas, Valentina",
+     "body": "Lunox, Yi Sun-shin, Aurora, Kimmy, Atlas, Valentina",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-4",
+     "title": "Server Time 08/09/2024 05",
+     "type": "info",
+     "summary": "01:00 to 08/16/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 08/16/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-5",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Yin, Alpha, Barats, Ruby, Badang, Franco, Beatrix, Leomord",
+     "body": "Yin, Alpha, Barats, Ruby, Badang, Franco, Beatrix, Leomord",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-6",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Lapu-Lapu, Luo Yi, Chip, Vale, Grock, Wanwan",
+     "body": "Lapu-Lapu, Luo Yi, Chip, Vale, Grock, Wanwan",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-7",
+     "title": "Server Time 08/16/2024 05",
+     "type": "info",
+     "summary": "01:00 to 08/23/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 08/23/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Lancelot, Cecilion, Karrie, Angela, Xavier, Esmeralda, Kagura, Ixia",
+     "body": "Lancelot, Cecilion, Karrie, Angela, Xavier, Esmeralda, Kagura, Ixia",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-9",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Yve, Yu Zhong, Moskov, Hanzo, Sun, Khaleed",
+     "body": "Yve, Yu Zhong, Moskov, Hanzo, Sun, Khaleed",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-10",
+     "title": "Server Time 08/23/2024 05",
+     "type": "info",
+     "summary": "01:00 to 08/30/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 08/30/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-11",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Guinevere, Natalia, Aldous, Carmilla, Chang'e, Harith, Diggie, Hayabusa",
+     "body": "Guinevere, Natalia, Aldous, Carmilla, Chang'e, Harith, Diggie, Hayabusa",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-12",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Joy, Argus, Johnson, Gatotkaca, Uranus, Claude",
+     "body": "Joy, Argus, Johnson, Gatotkaca, Uranus, Claude",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-13",
+     "title": "Server Time 08/30/2024 05",
+     "type": "info",
+     "summary": "01:00 to 09/06/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 09/06/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-14",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Thamuz, Chou, Atlas, Martis, Chip, Clint, Lylia, Bane",
+     "body": "Thamuz, Chou, Atlas, Martis, Chip, Clint, Lylia, Bane",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-15",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Floryn, Gusion, Dyrroth, Irithel, Gloo, Leomord",
+     "body": "Floryn, Gusion, Dyrroth, Irithel, Gloo, Leomord",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-16",
+     "title": "Server Time 09/06/2024 05",
+     "type": "info",
+     "summary": "01:00 to 09/13/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 09/13/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-17",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Alucard, Cyclops, Argus, Ixia, Kimmy, Phoveus, Melissa, Arlott",
+     "body": "Alucard, Cyclops, Argus, Ixia, Kimmy, Phoveus, Melissa, Arlott",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-18",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Odette, Natan, Beatrix, Estes, Kadita, Faramis",
+     "body": "Odette, Natan, Beatrix, Estes, Kadita, Faramis",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-19",
+     "title": "Server Time 09/13/2024 05",
+     "type": "info",
+     "summary": "01:00 to 09/20/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 09/20/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-20",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Uranus, Yu Zhong, Yi Sun-shin, Jawhead, Paquito, Franco, Roger, Brody",
+     "body": "Uranus, Yu Zhong, Yi Sun-shin, Jawhead, Paquito, Franco, Roger, Brody",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-21",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Hilda, Guinevere, Eudora, Badang, Popol and Kupa, Angela",
+     "body": "Hilda, Guinevere, Eudora, Badang, Popol and Kupa, Angela",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-game-modes",
+   "title": "Game Modes",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-game-modes-1",
+     "title": "[Brawl] v290.1",
+     "type": "info",
+     "summary": "[Brawl] v290.1",
+     "body": "In an effort to make Brawl mode more exciting and challenging, we've adjusted the gold earning and leveling speed in Brawl in this patch.\nAt the same time, we have adjusted the Minions' power and further increased the strength of enhanced Minion Waves at the 12 minutes to reduce the percentage of overtime matches.\nWe have adjusted the balance buffs that some heroes receive based on their recent Brawl performance, in order to tone down overpowered heroes while giving some boost to underperforming ones.\nYou can now unlock your hero's Ultimate and purchase a piece of Finished Equipment when you spawn at the Base. The respawn time has also been reduced. Come and join the more intense Brawl!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-attributes-adjustments",
+   "title": "Hero Attributes Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-attributes-adjustments-1",
+     "title": "Hero Initial Level",
+     "type": "info",
+     "summary": "3  >>  4",
+     "body": "3  >>  4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-attributes-adjustments-2",
+     "title": "Hero Initial Gold",
+     "type": "info",
+     "summary": "1200  >>  2500",
+     "body": "1200  >>  2500",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-adjustments-on-gaining-gold-and-exp",
+   "title": "Adjustments on Gaining Gold and EXP",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-adjustments-on-gaining-gold-and-exp-1",
+     "title": "Gold Gained per Second",
+     "type": "info",
+     "summary": "6  >>  8",
+     "body": "6  >>  8\nThe Exp gained from killing heroes now increases with the level of the hero.\nAdjusted the experience required for hero leveling for a better experience.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-respawn-time-adjustments",
+   "title": "Respawn Time Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-respawn-time-adjustments-1",
+     "title": "Slightly reduced overall respawn time required (still increases with hero level and match duration).",
+     "type": "info",
+     "summary": "Slightly reduced overall respawn time required (still increases with hero level and match duration).",
+     "body": "Adjusted the Max respawn time to 50s.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-minion-adjustments",
+   "title": "Minion Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-minion-adjustments-1",
+     "title": "Increased Minions' HP and Attack.",
+     "type": "buff",
+     "summary": "Increased Minions' HP and Attack.",
+     "body": "At 12 minutes, regardless of whether the Inner Turrets are destroyed, both sides will summon Enhanced Minions with increased HP and damage.\nMeanwhile, Super Minions gain significant additional Attack Speed and Movement Speed.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-balance-adjustments",
+   "title": "Hero Balance Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-1",
+     "title": "Miya (↓) Added",
+     "type": "new",
+     "summary": "DMG -8%",
+     "body": "DMG -8%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-2",
+     "title": "Balmond (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -10%",
+     "body": "DMG Taken -10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-3",
+     "title": "Alucard (↓) Removed",
+     "type": "removed",
+     "summary": "DMG +10%",
+     "body": "DMG +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-4",
+     "title": "Franco (↑) DMG Taken",
+     "type": "info",
+     "summary": "12%  >>  -20%",
+     "body": "12%  >>  -20%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-5",
+     "title": "Lolita (↓) Removed",
+     "type": "new",
+     "summary": "DMG -10%; Added: Healing Effect -20%",
+     "body": "DMG -10%; Added: Healing Effect -20%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-6",
+     "title": "Sun (↓)",
+     "type": "info",
+     "summary": "DMG +20%  >>  +10%",
+     "body": "DMG +20%  >>  +10%",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-7",
+     "title": "Lapu",
+     "type": "removed",
+     "summary": "Lapu (↑) Removed: DMG -10%",
+     "body": "Lapu (↑) Removed: DMG -10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-8",
+     "title": "Grock (↑)",
+     "type": "info",
+     "summary": "DMG Taken -10%  >>  -20%",
+     "body": "DMG Taken -10%  >>  -20%",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-9",
+     "title": "Odette (↓)",
+     "type": "info",
+     "summary": "DMG -12%  >>  -18%",
+     "body": "DMG -12%  >>  -18%",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-10",
+     "title": "Chang'e (↓) Added",
+     "type": "new",
+     "summary": "DMG -10%",
+     "body": "DMG -10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-11",
+     "title": "Kaja (↑) DMG Taken",
+     "type": "info",
+     "summary": "6%  >>  -16%",
+     "body": "6%  >>  -16%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-12",
+     "title": "Thamuz (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -10%",
+     "body": "DMG Taken -10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-13",
+     "title": "Esmeralda (↑) Removed",
+     "type": "removed",
+     "summary": "DMG Taken +10%",
+     "body": "DMG Taken +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-14",
+     "title": "Yu Zhong (↓)",
+     "type": "info",
+     "summary": "DMG Taken -20%  >>  -10%",
+     "body": "DMG Taken -20%  >>  -10%",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-15",
+     "title": "Brody (↑)",
+     "type": "info",
+     "summary": "DMG -14%  >>  -6%",
+     "body": "DMG -14%  >>  -6%",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-16",
+     "title": "Phoveus (↑) Removed",
+     "type": "removed",
+     "summary": "DMG -10%",
+     "body": "DMG -10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-17",
+     "title": "Julian (↑) Added",
+     "type": "new",
+     "summary": "DMG +4%",
+     "body": "DMG +4%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-18",
+     "title": "Zhuxin (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -12%",
+     "body": "DMG Taken -12%\n[Magic Chess] v474.1",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-season-settlement",
+   "title": "Season Settlement",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-season-settlement-1",
+     "title": "Dear Player, Magic Chess S17 will end on 08/02/2024 at 00",
+     "type": "info",
+     "summary": "00:00 server time. You'll receive rewards based on your rank.",
+     "body": "00:00 server time. You'll receive rewards based on your rank.\nThe matching system will be closed for two hours for the reward settlement, and after that, on 08/02/2024 at 02:00:00 (server time), a new season - S18 will officially begin.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-season-pass",
+   "title": "Season Pass",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-season-pass-1",
+     "title": "The S14 Pass will return, with the skin, Commander Connie \"Wonderland Guide\", and the Chessboard \"Magic Carnival\" availa",
+     "type": "nerf",
+     "summary": "The S14 Pass will return, with the skin, Commander Connie \"Wonderland Guide\", and the Chessboard \"Magic Carnival\" available at a lower price when you purchase this returned Pass!",
+     "body": "[Deathbattle] v388.1\nDeathbattle is back every Thursday to Sunday! Hope you have fun playing.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "martis": {
+   "passive": "Asura's Wrath",
+   "skill_1": "Asura Aura",
+   "skill_2": "Mortal Coil",
+   "ultimate": "Decimation"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  }
+ }
+}

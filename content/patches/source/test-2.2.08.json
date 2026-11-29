@@ -1,0 +1,554 @@
+{
+ "server": "test",
+ "version": "2.2.08",
+ "slug": "2-2-08-advanced",
+ "title": "Patch Notes 2.2.08 — Advance Server",
+ "summary": "",
+ "released": "2026-08-07",
+ "sourceUpdated": "2026-09-29T04:45:30.342Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on August 07, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Revamped Hero: Icefield Companions - Popol and Kupa (~)",
+     "type": "rework",
+     "summary": null,
+     "body": "Hero Feature: A Marksman who fights alongside Kupa and uses traps to control the battlefield. With this revamp, we aim to address the following issues and improve Popol and Kupa's overall gameplay experience:\n1. Popol and Kupa previously lacked mobility and had limited skill combo potential. To address this, we've enhanced their coordinated attacks and enabled Popol to ride Kupa to pursue enemies or retreat.\n2. Previously, Popol had to fight without his companion for too long after Kupa was defeated. To address this, we've enhanced Kupa's scaling and HP Regen.\n3. We've enhanced the traps' area denial and utility, enabling them to reduce enemies' Physical Defense. We've also increased the maximum number of traps that can be active at the same time.\n[Passive - We Are Friends]\n1. Kupa's HP scales with Popol's level, and it inherits Popol's other attributes and equipment effects.\n2. Kupa continuously recovers HP while out of combat. If Kupa falls, Popol can pray to bring Kupa back to the battlefield.\n3. Popol and Kupa both gain Attack Speed and Movement Speed when attacking the same target.\n4. Kupa deals extra damage to creeps.\n[Skill 1 - Bite 'em, Kupa!]\n1. Popol throws a spear at the target enemy, dealing damage, and commands Kupa to lunge at the target and bite them, greatly slowing them.\n2. In Alpha Wolf Form, Kupa strikes the target area, knocking nearby enemies airborne and dealing increased damage.\n[Skill 2 - Kupa, Help!]\n1. Popol calls Kupa back, immediately removing all control effects from Kupa and gaining a shield.\n2. He can then ride Kupa to move rapidly, during which Kupa continuously recovers HP.\n3. In Alpha Wolf Form, Popol gains a stronger shield, and Kupa recovers to full HP while mounted.\n[Skill 3 - Popol's Surprise]\n1. Popol sets a trap at the target location that immobilizes the enemy who steps on it and reduces their Physical Defense. It then explodes and creates a frost zone that slows enemies within.\n2. Popol can gain multiple traps and have up to 4 active traps on the battlefield at the same time.\n[Ultimate - We Are Angry!]\n1. Popol and Kupa enter the Enraged state for 9s, further increasing the Attack Speed and Movement Speed granted by their Passive.\n2. Kupa immediately recovers to full HP and transforms into Alpha Wolf Form, gaining extra Max HP and enhancing his other skills.",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-003",
+   "title": "II. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-003-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, and Adjustment, and Changes\nHeroes with major changes in this patch: Bruno (↑), Kalea (↑), and Sun (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-003-2",
+     "title": "Bruno (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the hero's early-to-mid-game damage.\n[Skill 1] (↑)\nBase Damage: 75-150 >> 100-225\nUpdated Bruno and Kadita's display animations.",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-3",
+     "title": "Cici (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased the hero's early-to-mid-game damage against high-HP units, and the speed of killing the EXP Crab in the early game.\n[Skill 1] (↑)\nDamage Based on Target's HP: 3%-4.5% >> 3.5%-5%\nMax Damage Against Creeps: 75-350 >> 100-350",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-4",
+     "title": "Hayabusa (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Hayabusa performed better than expected following last week's buffs, so we've slightly reduced the damage of his Skill 1. We want his gameplay to focus more on combining Skills 1 and 2, with his Ultimate serving as a follow-up. Since his Ultimate alone should not be enough to threaten backline heroes, we've reduced its attack damage.\n[Skill 1] (↓)\nDamage: 220-320 (+75%-90% Extra Physical Attack) >> 220-300 (+75%-85% Extra Physical Attack)\n[Skill 3] (↓)\nAttack Damage: 140 (+ 32% Extra Physical Attack) >> 130 (+ 30% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-5",
+     "title": "Kalea (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Based on the results of last week's adjustments, the current buffs were not enough to address Kalea's performance issues. We've therefore increased the damage of her Skill 3.\n[Skill 3] (↑)\nBonus Damage: 6% of Max HP >> 8% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-6",
+     "title": "Karrie (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Improved Karrie's combat ability during her Ultimate, and adjusted Skill 1 to focus more on slowing enemies and forcing them to reposition in the late game.\n[Skill 1] (↓)\nPhysical Attack Bonus (Base Damage): 90% >> 20%\nPhysical Attack Bonus (Sustained Damage): 20% >> 10%\n[Ultimate] (↑)\nBase Damage per Lightwheel: 40 >> 50\nMovement Speed Boost during Ultimate: 20% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-7",
+     "title": "Lukas (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Based on last week's adjustments, Lukas's performance has slightly exceeded our expectations, so we've decided to revert some of the buffs.\n[Attributes] (↓)\nHP Growth: 210 >> 202\nBase Physical Defense: 23 >> 21\n[Skill 1] (↑)\nExperience Optimization: Following last week's addition of a fan-shaped hitbox to Skill 1 in Human Form at 0 stacks, we've extended its indicator to better reflect its actual range.",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-8",
+     "title": "Masha (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "To help Masha sustain herself in mid-to-late game team fights instead of relying on full-burst builds for one-for-one trades, we've adjusted her HP Growth and Ultimate bonus. We've also improved Skill 1's late-game lane clearing efficiency and increased the base damage of her Passive.\n[Attributes] (~)\nBase HP: 1400 >> 1100\nHP Growth: 80 >> 120\n[Passive] (~)\nClaw Strike's Extra Damage: (1 + 3% Extra Physical Attack + 0.2 × Hero Level)% >> (3 + 2%\nExtra Physical Attack + 0.2 × Hero Level)%\n[Skill 1] (↑)\nNew Effect: Deals 0%-50% extra damage to minions (scales with skill level).\n[Ultimate] (~)\nDamage Bonus: 140% Extra Physical Attack >> 50% Extra HP",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-9",
+     "title": "Minsitthar",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized Skill 1's description.",
+     "link": {
+      "type": "hero",
+      "slug": "minsitthar",
+      "name": "Minsitthar"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/63c56429-bae8-4ad7-b738-39302ebfb6e4-minsitthar-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-10",
+     "title": "Nana",
+     "type": "info",
+     "summary": null,
+     "body": "Fixed an issue where Nana's Skill 2 sometimes dealt abnormal damage.",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-11",
+     "title": "Obsidia (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted some adjustments made from the previous patch.\n[Attribute] (↓)\nAttack Speed Growth: 2% >> 1.5%\n[Ultimate] (↓)\nShield: 250-550 (+ 35 per Bone Shard) >> 200 (+ 25 per Bone Shard)",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-12",
+     "title": "Sun (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Sun's performance drop was greater than expected, as last week's adjustments affected his non-Roaming roles too heavily. To address this, we've increased his damage and improved his Doppelganger's survivability without enhancing his mobility. Since the Doppelganger now inherits 100% of Sun's attributes, the increased Attack Speed and Physical Attack will naturally improve the HP Regen provided by his Passive. Therefore, we have not made any further adjustments to his Passive's HP Regen.\n[Passive] (↑)\nExtra Damage to Creeps: 50 >> 65\n[Skill 1 & 2] (↑)\nDamage Dealt by Doppelganger: 40% >> 55%\nDamage Taken by Doppelganger: 200% >> 170%\n[Skill 4] (↑)\nDamage Dealt by Doppelganger: 50%-60% >> 70%-80%",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "III. Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Battlefield Effect Test\nThe new battlefield effects are back!\nWe have made some optimizations and adjusted the art visual effects based on your feedback.\nWe will make the relevant battlefield effects available at a later time after this week's patch update.\nThe battlefield effects tested in this patch are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-2",
+     "title": "Nowhere to Hide",
+     "type": "info",
+     "summary": null,
+     "body": "a. Pickable Vision Wisps are available across the map. Upon picking one up, the wisp circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the wisp will move to their location and grant vision of the area for several seconds.\nb. Removed the delay when picking up Vision Wisps.\nc. Vision Wisp deals 1 True Damage when revealing enemy positions.\nd. Moved the Vision Wisps near the Mid Lane and Orange Buff area to safer locations.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-3",
+     "title": "Healing Turtle",
+     "type": "info",
+     "summary": null,
+     "body": "a.Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's strongest lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly.\nb. Slightly decreased the allied Turtle's base HP.\nc. Greatly increased the damage the allied Turtle deals to Turrets and minions, and greatly reduced the damage it takes from Turrets.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-4",
+     "title": "Golden Turret",
+     "type": "info",
+     "summary": null,
+     "body": "a. Greatly increased the Gold shared to the entire team when any Turret is destroyed. Also increased the HP of Inner and Base Turrets.\nb. Reduced the team Gold provided by Outer Turrets, and increased the team Gold provided by Base Turrets.\nc. Increased the Base Turret's HP.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "IV. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Team-Up Feature\nThe new Team-up feature is now available! Find ideal teammates and meet great friends here!\nGo to [Team Lobby] > [Team Up] to check it out!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-2",
+     "title": "The [Team Lobby] will display all available teams that are suitable for you to join directly.",
+     "type": "info",
+     "summary": null,
+     "body": "The [Team Lobby] will display all available teams that are suitable for you to join directly.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-3",
+     "title": "Climbing Ranks and Casual Play will provide high-quality teammates with shared interests based on your team-up preferences. You can invite them to team up at an",
+     "type": "info",
+     "summary": null,
+     "body": "Climbing Ranks and Casual Play will provide high-quality teammates with shared interests based on your team-up preferences. You can invite them to team up at any time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-4",
+     "title": "Players who have joined the Official Rank-up or Casual Group can make their lobbies public at any time for other interested players to join.",
+     "type": "info",
+     "summary": null,
+     "body": "Players who have joined the Official Rank-up or Casual Group can make their lobbies public at any time for other interested players to join.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-007",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-007-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "In this test, we've added some cards to Card Brawl and adjusted the overall match pacing. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-2",
+     "title": "New Cards",
+     "type": "new",
+     "summary": null,
+     "body": "New Cards",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-3",
+     "title": "Magic Domain",
+     "type": "info",
+     "summary": null,
+     "body": "After casting Ultimate, creates a magic circle that grants attribute buffs while inside it.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-4",
+     "title": "Swift Shot",
+     "type": "info",
+     "summary": null,
+     "body": "Increases total Attack Speed and the Attack Speed cap by a percentage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-5",
+     "title": "Acceleration",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Movement Speed after hitting an enemy hero with Basic Attacks or skills.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-6",
+     "title": "Arcane Mastery",
+     "type": "info",
+     "summary": null,
+     "body": "Permanently increases Magic Power when a skill hits.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-7",
+     "title": "Titan",
+     "type": "info",
+     "summary": null,
+     "body": "Gains a Max HP bonus.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-8",
+     "title": "Long Scope",
+     "type": "info",
+     "summary": null,
+     "body": "Increases the attack range.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-9",
+     "title": "Spell Echo",
+     "type": "info",
+     "summary": null,
+     "body": "After casting 4 skills, the next skill hit deals extra damage and restores Mana.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-10",
+     "title": "Tailwind Strike",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Movement Speed based on Attack Speed.\n9.. [Echoing Strikes]\nEvery 3rd Basic Attack against an enemy hero deals extra damage and recovers HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-11",
+     "title": "Speed Siphon",
+     "type": "info",
+     "summary": null,
+     "body": "Attacking enemy heroes steals Movement Speed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-12",
+     "title": "Long Reach",
+     "type": "info",
+     "summary": null,
+     "body": "After casting a skill, the next Basic Attack gains extra Attack Range and inflicts a slow effect on hit.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-13",
+     "title": "Match-related Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Match-related Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-14",
+     "title": "Respawn Time",
+     "type": "info",
+     "summary": null,
+     "body": "Reduced overall respawn time.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "B. Revamped Survival Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "Adjusted the respawn times of the boss and Annihilation Tide.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the respawn times of the boss and Annihilation Tide.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-2",
+     "title": "Fixed a display issue on the match results screen.",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed a display issue on the match results screen.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-3",
+     "title": "Fixed an issue where matches were automatically settled early for some players.",
+     "type": "fix",
+     "summary": null,
+     "body": "Fixed an issue where matches were automatically settled early for some players.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-4",
+     "title": "Reduced the damage of certain monsters.",
+     "type": "info",
+     "summary": null,
+     "body": "Reduced the damage of certain monsters.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-5",
+     "title": "Adjusted the drop rates of various items from monsters.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the drop rates of various items from monsters.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "minsitthar": {
+   "passive": "Mark of the King",
+   "skill_1": "Spear of Glory",
+   "skill_2": "Shield Assault",
+   "ultimate": "King's Calling"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  }
+ }
+}

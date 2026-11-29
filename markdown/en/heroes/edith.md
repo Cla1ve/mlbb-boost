@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,53 @@ Cooldown **40 s**
 
 **Active:** Edith ejects herself forward from Phylax, knocking back nearby enemies and taking flight for up to 8s (gaining 30 Movement Speed). During this time, she gains new skills and can perform ranged Basic Attacks, each dealing 35 (+75% Total Physical Attack) (+25% Total Magic Power) Magic Damage. She also gains 350 (+5% Max HP) - 350 (+20% Max HP) extra shield, 50% - 150% extra Attack Speed, and 5% - 20% Hybrid Lifesteal based on accumulated Wrath, and converts each point of Extra and Extra into 3.5 .
 
+## Edith patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#edith)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/edith-3.webp)Ultimate_▼_
+
+-   Cooldown40/33/26s→40/37/34s
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#edith)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/edith-1.webp)Skill 1_▲_
+
+-   Base Damage225/270/315/360/405/450→210/255/308/369/438/515
+
+#### ![](/images/mlbb/skills/edith-3.webp)Ultimate_▲_
+
+-   Basic Attack Damage35/50/65 (+ 75% Total Physical Attack) (+ 25% Magic Power)→120/165/240 (+ 25% Magic Power)
+-   Base Shield350/500/650→350/500/750
+-   Cooldown40/37/34s→40/33/26s
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#edith)September 16, 2026_▲_Buff
+
+Slightly increased Edith's initiative and flexibility.
+
+#### ![](/images/mlbb/skills/edith-2.webp)Skilll 2_▲_
+
+-   New Effect: Edith can now pass through walls when ejecting herself from Phylax.
+
+#### ![](/images/mlbb/skills/edith-3.webp)Ultimate_▲_
+
+-   New Effect: While inside Phylax, Edith can gain Wrath by dealing skill damage to targets.
+-   New Effect: Gains extra Movement Speed while flying.
+-   New Effect: Edith can now pass through walls when ejecting herself from Phylax.
+-   Removed Effect: Knockback no longer deals damage to nearby enemies.
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#edith)June 17, 2026_▲_Buff
+
+Slightly increased the hero's mid-to-late game mobility.
+
+#### ![](/images/mlbb/skills/edith-2.webp)Skill 2_▲_
+
+-   Cooldown10s at all levels→10-8s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Edith counters
 
 ### Who counters Edith
@@ -382,3 +429,7 @@ Tier C, #101 of 133 heroes and #17 among tanks. The tier counts how often the he
 What is the best build for Edith?
 
 The most popular ranked build: Dominance Ice, Radiant Armor and Feather of Heaven as core items, the Tank emblem with Swift, Festival of Blood and Killing Spree, and Inspire. It wins 60.93% of matches.
+
+When was Edith last changed?
+
+In patch 2.2.16 (September 16, 2026) Edith was buffed. The test server (2.2.36) already has another nerf coming.

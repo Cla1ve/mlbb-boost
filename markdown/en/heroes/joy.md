@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,20 @@ Each Meow, Rhythm of Joy! cast on the beat increases this skill's damage by 40%.
 
 This skill unlocks when Joy acquires Beat Energy. Casting this skill with 3 Beat Energy will remove all debuffs and make her immune to slow effects while this skill is active.
 
+## Joy patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#joy)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/joy-2.webp)Skill 2_▲_
+
+-   Cooldown8s→7s
+
+Joy has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Joy counters
 
 ### Who counters Joy
@@ -376,3 +390,7 @@ Tier D, #115 of 133 heroes and #26 among assassins. The tier counts how often th
 What is the best build for Joy?
 
 The most popular ranked build: Genius Wand, Concentrated Energy and Holy Crystal as core items, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign, and Retribution. It wins 54.63% of matches.
+
+When was Joy last changed?
+
+The test server (2.2.36) already has another buff coming.

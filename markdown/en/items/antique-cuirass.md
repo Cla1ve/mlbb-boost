@@ -58,6 +58,16 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/franco.webp)Franco44.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
 -   [![](/images/heroes/baxia.webp)Baxia51.8%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 
+## Patch changes
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html)November 11, 2026_▲_Buff
+
+This equipment underperformed compared to Chastise Pauldron.
+
+#### Unique Passive - Deter_▲_
+
+-   Reduces the attacker's Physical Damage by 6% → 8%.
+
 ## Story
 
 > After taking the Barren Lands, humans found this ancient armor among the Orcs, built with far more advanced technology and holding a miraculous power.

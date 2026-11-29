@@ -1,0 +1,112 @@
+{
+ "server": "test",
+ "version": "1.6.20",
+ "slug": "1-6-20-advanced",
+ "title": "Patch Notes 1.6.20 — Advance Server",
+ "summary": "",
+ "released": "2021-09-24",
+ "sourceUpdated": "2026-10-30T10:01:57.121Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on September 24, 2021",
+     "type": "new",
+     "summary": "Advanced server update released on September 24, 2021",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Valentina",
+     "type": "adjust",
+     "summary": null,
+     "body": "The hero is available for a limited-time free trial on the Advanced Server from Sept,26th. [Passive - Primal Force] Valentina gains EXP each time she hits an enemy hero with a skill, if the enemy hero's level is lower than or equal to Valentina's, part of the damage dealt will be converted into her HP. [Skill 1 - Shadow Strike] Valentina launches a Shadow Strike on a fan-shaped area ahead, dealing Magic Damage to enemies hit and slowing them. Also applies a Shadow Sigil to enemy heroes hit. Marked enemies that are hit by [Shadow Strike] again will be confused. [Skill 2 - Arcane Shade] Valentina dashes in a designated direction and fires 3 Shadow Bolts to the nearest enemy, each Shadow Bolt dealing Magic Damage. Each time a Shadow Bolt hits an enemy hero, the cooldown of [Shadow Strike] is reduced. This skill can be cast 2 times. [Ultimate - I Am You] Valentina siphons the power of a designated enemy hero and slows them. The siphoned power allows Valentina to cast the enemy's [Ultimate]. When casting the enemy's Ultimate, Valentina will turn into the enemy hero's form and inherit their Basic Attack type. If the enemy hero is a Physical Damage hero, Valentina will gain extra Physical Attack based on her Magic Power until she turns back to her original form.",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 09/24/2021 05:01:00 to 10/01/2021 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 09/24/2021 05:01:00 to 10/01/2021 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-carmilla-leomord-kadita-martis-zhask-dyrroth-clint-baxia",
+   "title": "Carmilla, Leomord, Kadita, Martis, Zhask, Dyrroth, Clint, Baxia",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-carmilla-leomord-kadita-martis-zhask-dyrroth-clint-baxia-1",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Mathilda, Faramis, Belerick, Hanzo, Kimmy, Esmeralda",
+     "body": "Mathilda, Faramis, Belerick, Hanzo, Kimmy, Esmeralda",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-ill-system-adjustments",
+   "title": "Ill. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-ill-system-adjustments-1",
+     "title": "1",
+     "type": "info",
+     "summary": "Moved Practice Mode and Tutorial to the Training Camp. You can tap the Sand Table in the center to select the mode you want to play.",
+     "body": "Moved Practice Mode and Tutorial to the Training Camp. You can tap the Sand Table in the center to select the mode you want to play.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ill-system-adjustments-2",
+     "title": "Mobile Legends",
+     "type": "info",
+     "summary": "Bang Bang",
+     "body": "Bang Bang",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  }
+ }
+}

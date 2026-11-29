@@ -1,0 +1,94 @@
+{
+ "server": "live",
+ "version": "1.8.30b",
+ "slug": "1-8-30b-original",
+ "title": "Patch Notes 1.8.30b — Original Server",
+ "summary": "",
+ "released": "2023-11-14",
+ "sourceUpdated": "2026-11-02T13:31:13.750Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Masha",
+     "type": "adjust",
+     "summary": null,
+     "body": "Masha's gameplay has changed significantly since the recent changes, and we felt it was necessary to enhance her early game laning abilities for more intense fighting. Tip: Masha now needs equipment that provides Attack Speed and Attack Effect bonuses instead of defensive bonuses.\n[Skill 1]\n% Damage Bonus on Target's Max HP: 1.5%4% >> 2.5%-4%\nCooldown: 10s >> 9s",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Khaleed",
+     "type": "adjust",
+     "summary": null,
+     "body": "Khaleed shines with more flexibility, so we decided to focus on reducing his mid game damage to partially nerf his potential to achieve the snowball effect.\n[Skill 1]\nBase Damage: 200-525 >> 200-400\nSlightly reduced Khaleed's Energy Regen per jump.",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Nolan",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increasing Nolan's Ultimate CD has suppressed him from achieving the snowball effect, but his farm speed and high mobility are still quite strong in the early and mid game. We hope to change this with a small nerf.\n[Skill 1]\nCooldown: 1.5-1s >> 2-1s\n[Skill 2]\nCooldown: 1.5-1s >> 2-1s",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the actual range of Edith's Skill 2 didn't match the indicator.(Reverted the width to match the pre",
+     "type": "fix",
+     "summary": "Fixed an issue where the actual range of Edith's Skill 2 didn't match the indicator.(Reverted the width to match the previous patch and shortened the length slightly.)",
+     "body": "Fixed an issue where the actual range of Edith's Skill 2 didn't match the indicator.(Reverted the width to match the previous patch and shortened the length slightly.)",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  }
+ }
+}

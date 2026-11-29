@@ -1,0 +1,732 @@
+{
+ "server": "live",
+ "version": "2.1.90",
+ "slug": "2-1-90-original",
+ "title": "Patch Notes 2.1.90 — Original Server",
+ "summary": "",
+ "released": "2026-07-02",
+ "sourceUpdated": "2026-10-30T10:02:06.565Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on July 2, 2026",
+     "type": "new",
+     "summary": "Original server update released on July 2, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We've noticed that the jungle area changes in the new patch have benefited some Tank Junglers too much. Therefore, we're",
+     "type": "new",
+     "summary": "We've noticed that the jungle area changes in the new patch have benefited some Tank Junglers too much. Therefore, we're reducing their jungling speed while boosting some underpicked Exp Lane and Jungling heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Baxia",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced Baxia's damage output and jungling speed.\n[Skill 2] (↓)\nDamage: 140-265 (+ 120% Magic Power) (+ 6% target's Max HP) >> 120-220 (+ 100% Magic Power) (+ 5% target's Max HP)\nNew Effect: Max Damage to Creeps: 350-800 >> 250-575",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Fredrinn",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced Fredrinn's jungle clear speed and early-game durability.\n[Attribute] (↓)\nBase HP: 2600 >> 2500\n[Skill 1] (↓)\nDamage Increase Against Creeps: 200% >> 170%",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Akai",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced Akai's jungling speed, but increased his burst damage as compensation.\n[Passive] (↓)\nNew Effect: Basic Attacks against marked targets remove the mark.\nExtra Damage: 25 (+ 5% Total HP) >> 35 (+ 6% Total HP)",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Esmeralda",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Esmeralda's early-to-mid game performance.\n[Attributes] (↑)\nBase HP: 2464 >> 2660\nBase Physical Defense: 21 >> 25\n[Skill 1] (↑)\nCooldown: 8.5s >> 8s\nBase Shield: 400-900 >> 500-1000\n[Skill 2] (↑)\nSlow Effect: 10% >> 20%",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Nolan",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Nolan's sustainability.\n[Passive] (↑)\nEnergy Regen Upon Hitting an Enemy with a Rift: 20 >> 25",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": null,
+     "body": "To reinforce his role as a Fighter reliant on sustained Basic Attacks, we've improved Aulus's sustainability and ability to stay on targets, while slightly reducing his mid-to-late game damage for balance.\n[Passive] (~)\nNew Effect: Enhanced Basic Attack reduces the target's Movement Speed by 15% for 1s.\nEnhanced Basic Attack's Base Damage: 135 (+ 20*Hero Level) >> 135 (+ 15*Hero Level)\n[Skill 2] (~)\nNew Effect: The first phase of fan-shaped damage grants 20% Hybrid Lifesteal for 2.5s on hit.\nRemoved Effect: The first phase of fan-shaped damage reduces the target's Movement Speed on hit.\nCooldown: 5s >> 7s\n[Ultimate] (↑)\nNote: Slightly reduced the backswing time.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-7",
+     "title": "Minsitthar",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.\n[Ultimate] (↑)\nCooldown: 55-45s >> 45s at all levels\nUltimate's Physical Bonus & Attack Effect Ratio: 40% at all levels >> 30%-50%",
+     "link": {
+      "type": "hero",
+      "slug": "minsitthar",
+      "name": "Minsitthar"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/63c56429-bae8-4ad7-b738-39302ebfb6e4-minsitthar-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-8",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "We've decided to improve Argus's early-to-mid game combat and laning capabilities. The mighty \"Fallen Angel\" shouldn't be limited to the late game.\n[Passive] (~)\nDemonic Slash Damage: 80 (+ 50% Total Physical Attack) >> 120 (+ 25% Total Physical Attack)\nDemonic Slash Regen: 100 (+ 10% Total Physical Attack) >> 140\n[Skill 2] (↑)\nBase Damage: 60-180 >> 120-180",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-9",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced Skill 2's cast range.\n[Skill 2] (↓)\nCast Range: 4.5 >> 4.2",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-10",
+     "title": "Eudora",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly reduced the hero's Mana Cost.\n[Skill 1] (↑)\nMana Cost: 60-90 >> 40-65",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-11",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly reduced the hero's Mana Cost.\n[Skill 2] (↑)\nMana Cost: 90 >> 70",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-creeps",
+   "title": "Creeps (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-creeps-1",
+     "title": "Slightly increased the early",
+     "type": "buff",
+     "summary": "to-mid game Gold from Jungle Area resources.",
+     "body": "to-mid game Gold from Jungle Area resources.\nIncreased the Base Gold reward of the Thunder Fenrir and Molten Fiend by 20%.\nIncreased the Base Gold reward of the Horned Lizard, Fire Beetle, and Lava Golem by 15%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-skill-1",
+   "title": "Skill 1 (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-skill-1-1",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "4.5-3s >> 4-2.5s",
+     "body": "4.5-3s >> 4-2.5s",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "We noticed an issue with Atlas's Skill 1 cooldown and have fixed it to match the previous patch.",
+     "type": "fix",
+     "summary": "We noticed an issue with Atlas's Skill 1 cooldown and have fixed it to match the previous patch.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight",
+   "title": "StarLight",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-1",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Belerick \"Smouldering Fortress\", will be available from 07/01 to 07/31 (Server Time).",
+     "body": "new StarLight skin, Belerick \"Smouldering Fortress\", will be available from 07/01 to 07/31 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-starlight-2",
+     "title": "StarLight Privileges",
+     "type": "info",
+     "summary": "Weekly Free Heroes & Skins refreshed! You can now try out Arlott, Ixia, Nolan, Cici, Chip, and Zhuxin, as well as skins including Faramis \"Summer Sparks\" and Benedetta \"Quantum Edge\" for free!",
+     "body": "Weekly Free Heroes & Skins refreshed! You can now try out Arlott, Ixia, Nolan, Cici, Chip, and Zhuxin, as well as skins including Faramis \"Summer Sparks\" and Benedetta \"Quantum Edge\" for free!\nFor your convenience, starting 07/01, match tasks in StarLight Tasks can be completed in Arcade Mode (excluding Magic Chess: Go Go).\nFrom 07/01 to 07/31, activate StarLight Membership and recharge a total of 250 base Diamonds to get an extra Resplendent Dragonshard - Verdelite ×1 (worth 350 Diamonds)!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-exquisite-collection-draw",
+   "title": "Exquisite Collection Draw",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-exquisite-collection-draw-1",
+     "title": "New Collector skin, Helcurt \"Kaiju of the Deep\", will be available for a limited time from 07/01 (Server Time). During t",
+     "type": "new",
+     "summary": "New Collector skin, Helcurt \"Kaiju of the Deep\", will be available for a limited time from 07/01 (Server Time). During the event, the first 10X Draw is 30% OFF (350 Diamonds), and the daily first 1X Draw is 50% OFF (25 Diamonds).",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-the-following-skins-will-return-during-the-event",
+   "title": "The following skins will return during the event",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-the-following-skins-will-return-during-the-event-1",
+     "title": "Collector Skins",
+     "type": "info",
+     "summary": "Lesley \"Falcon Mistress\", Aldous \"Realm Watcher\", Aurora \"Veil of the Celestials\", and Esmeralda \"Light Envoy\".",
+     "body": "Lesley \"Falcon Mistress\", Aldous \"Realm Watcher\", Aurora \"Veil of the Celestials\", and Esmeralda \"Light Envoy\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-the-following-skins-will-return-during-the-event-2",
+     "title": "Luckybox Skins",
+     "type": "info",
+     "summary": "Franco \"Valhalla Ruler\", Fanny \"Skylark\", and Martis \"God of War\".",
+     "body": "Franco \"Valhalla Ruler\", Fanny \"Skylark\", and Martis \"God of War\".",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-epic-treasure-rush",
+   "title": "Epic Treasure Rush",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-epic-treasure-rush-1",
+     "title": "On 07/17 (Server Time), the new Epic skin, Alpha \"Edict of the Sands\", will be available in the Epic Treasure Rush event",
+     "type": "new",
+     "summary": "On 07/17 (Server Time), the new Epic skin, Alpha \"Edict of the Sands\", will be available in the Epic Treasure Rush event for a limited time! First draw is FREE! StarLight Members can enjoy a discount of up to 40 Diamonds! The skin will be available in the Shop at its original price after the event ends. Don't miss out!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mlbb-street-fighter-6-recharge-gift",
+   "title": "MLBB × STREET FIGHTER 6 Recharge Gift",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mlbb-street-fighter-6-recharge-gift-1",
+     "title": "From 07/03 to 07/06 (Server Time), the MLBB × STREET FIGHTER 6 Recharge Gift event is available. Recharge specific amoun",
+     "type": "info",
+     "summary": "From 07/03 to 07/06 (Server Time), the MLBB × STREET FIGHTER 6 Recharge Gift event is available. Recharge specific amounts to get MLBB × STREET FIGHTER 6 Tokens, Crystals of Aurora, Custom Action, and more!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mlbb-street-fighter-6-collab-draw",
+   "title": "MLBB × STREET FIGHTER 6 Collab Draw",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mlbb-street-fighter-6-collab-draw-1",
+     "title": "From 07/03 to 08/18 (Server Time), new exclusive MLBB × STREET FIGHTER 6 collab skins",
+     "type": "new",
+     "summary": "Paquito \"Ryu\", Chou \"Ken\", Guinevere \"Chun-Li\", and Dyrroth \"Guile\" will be available!",
+     "body": "Paquito \"Ryu\", Chou \"Ken\", Guinevere \"Chun-Li\", and Dyrroth \"Guile\" will be available!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-street-fighter-6-collab-draw-2",
+     "title": "Draw Phase",
+     "type": "info",
+     "summary": "07/03/2026 00:00:00 - 08/16/2026 23:59:59 (Server Time). During this period, you can draw and exchange for rewards.",
+     "body": "07/03/2026 00:00:00 - 08/16/2026 23:59:59 (Server Time). During this period, you can draw and exchange for rewards.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-street-fighter-6-collab-draw-3",
+     "title": "Extended Claim Phase",
+     "type": "info",
+     "summary": "08/17/2026 00:00:00 - 08/18/2026 23:59:59 (Server Time). During this period, you can still exchange for rewards but cannot draw or claim Daily Surprise rewards.",
+     "body": "08/17/2026 00:00:00 - 08/18/2026 23:59:59 (Server Time). During this period, you can still exchange for rewards but cannot draw or claim Daily Surprise rewards.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-street-fighter-6-collab-draw-4",
+     "title": "Complete your first 10 draws in total to randomly get a guaranteed MLBB × STREET FIGHTER 6 collab reward (Skin, Battle E",
+     "type": "info",
+     "summary": "Complete your first 10 draws in total to randomly get a guaranteed MLBB × STREET FIGHTER 6 collab reward (Skin, Battle Effect, Battle Emote, or Avatar Border).",
+     "body": "Complete your first 10 draws in total to randomly get a guaranteed MLBB × STREET FIGHTER 6 collab reward (Skin, Battle Effect, Battle Emote, or Avatar Border).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-street-fighter-6-collab-draw-5",
+     "title": "Daily first 1X Draw is 50% OFF. Each 10X Draw is 10% OFF.",
+     "type": "info",
+     "summary": "Daily first 1X Draw is 50% OFF. Each 10X Draw is 10% OFF.",
+     "body": "Daily first 1X Draw is 50% OFF. Each 10X Draw is 10% OFF.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-street-fighter-6-collab-draw-6",
+     "title": "Enjoy the Premium Supply event from 07/10 to 07/14 and 07/17 to 07/21 (Server Time). Log in to claim a Token for FREE an",
+     "type": "info",
+     "summary": "Enjoy the Premium Supply event from 07/10 to 07/14 and 07/17 to 07/21 (Server Time). Log in to claim a Token for FREE and complete tasks to get extra ones!",
+     "body": "Enjoy the Premium Supply event from 07/10 to 07/14 and 07/17 to 07/21 (Server Time). Log in to claim a Token for FREE and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-mlbb-street-fighter-6-collab-events",
+   "title": "MLBB × STREET FIGHTER 6 Collab Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-1",
+     "title": "Free Guile Battle Emote",
+     "type": "info",
+     "summary": "From 06/29 (Server Time), collect Challenge Letters in the event to get Guile's Battle Emote \"Still Standing\".",
+     "body": "From 06/29 (Server Time), collect Challenge Letters in the event to get Guile's Battle Emote \"Still Standing\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-2",
+     "title": "Shining Album",
+     "type": "new",
+     "summary": "From 07/03 (Server Time), collect Holo Cards in the event to get Joy's new skin or a Random Special Skin Chest, along with the new Guile Exclusive Quick Chat Choice Pack!",
+     "body": "From 07/03 (Server Time), collect Holo Cards in the event to get Joy's new skin or a Random Special Skin Chest, along with the new Guile Exclusive Quick Chat Choice Pack!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-3",
+     "title": "Daily Sign",
+     "type": "info",
+     "summary": "In Gifts: From 07/03 (Server Time), sign in daily for a chance to get a Chest. Collect 6 Chests to guarantee a Scratchcard Elite Skin Selection Chest. Log in every Friday to enjoy an extra sign-in opportunity!",
+     "body": "In Gifts: From 07/03 (Server Time), sign in daily for a chance to get a Chest. Collect 6 Chests to guarantee a Scratchcard Elite Skin Selection Chest. Log in every Friday to enjoy an extra sign-in opportunity!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-4",
+     "title": "Crazy Monday",
+     "type": "buff",
+     "summary": "From 07/06 to 07/27 (Server Time), log in every Monday to claim a random number of Shining Card Packs, helping you to get Joy's new skin faster!",
+     "body": "From 07/06 to 07/27 (Server Time), log in every Monday to claim a random number of Shining Card Packs, helping you to get Joy's new skin faster!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-5",
+     "title": "Free MLBB × STREET FIGHTER 6 Spawn Effect",
+     "type": "info",
+     "summary": "From 07/10 (Server Time), collect Arcade Coins in the event to exchange for the limited-time MLBB × STREET FIGHTER 6 Banner, Ring Entry Spawn Effect, and other rewards.",
+     "body": "From 07/10 (Server Time), collect Arcade Coins in the event to exchange for the limited-time MLBB × STREET FIGHTER 6 Banner, Ring Entry Spawn Effect, and other rewards.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-6",
+     "title": "Bingo Board",
+     "type": "info",
+     "summary": "From 07/17 (Server Time), log in and complete matches to light up Bingo Board tiles. Light up all tiles to get Resplendent Dragonshard - Verdelite ×2 and a large number of Lucky Tickets!",
+     "body": "From 07/17 (Server Time), log in and complete matches to light up Bingo Board tiles. Light up all tiles to get Resplendent Dragonshard - Verdelite ×2 and a large number of Lucky Tickets!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-street-fighter-6-collab-events-7",
+     "title": "Champion Catch",
+     "type": "info",
+     "summary": "up: From 07/24 (Server Time), complete login and match tasks to get a large number of Shining Card Packs and MLBB × STREET FIGHTER 6 Graffiti (30-Day). This is your last chance to catch up on the Shining Album event p...",
+     "body": "up: From 07/24 (Server Time), complete login and match tasks to get a large number of Shining Card Packs and MLBB × STREET FIGHTER 6 Graffiti (30-Day). This is your last chance to catch up on the Shining Album event progress!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-promo-carnival",
+   "title": "Promo Carnival",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-promo-carnival-1",
+     "title": "On 07/06 (Server Time), the Promo Carnival begins. Complete daily tasks to obtain Promo Diamonds!",
+     "type": "info",
+     "summary": "On 07/06 (Server Time), the Promo Carnival begins. Complete daily tasks to obtain Promo Diamonds!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-viii-msc-pass",
+   "title": "VIII. MSC Pass",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-viii-msc-pass-1",
+     "title": "MSC Pass is here from 07/19 to 08/08 (Server Time)! The new skin Baxia \"Aegis of Honor\" is available for a limited time!",
+     "type": "new",
+     "summary": "MSC Pass is here from 07/19 to 08/08 (Server Time)! The new skin Baxia \"Aegis of Honor\" is available for a limited time! Reach full Activity throughout the event and get all Guesses correct for a chance to get this new skin for free!",
+     "body": "Previous MSC skins such as Valentina \"Dark Nexus\" and Atlas \"Rune Sentinel\" are available in the MSC Event Shop! There are also new Avatar Borders and Battle Emotes available!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mega-sale",
+   "title": "Mega Sale",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mega-sale-1",
+     "title": "From 07/21 to 07/27 (Server Time), check out the Shop Mega Sale with up to 50% OFF! Use Promo Diamonds to buy skins for",
+     "type": "info",
+     "summary": "From 07/21 to 07/27 (Server Time), check out the Shop Mega Sale with up to 50% OFF! Use Promo Diamonds to buy skins for as low as 1 Diamond!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-magic-wheel-20-off",
+   "title": "Magic Wheel 20% OFF",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-magic-wheel-20-off-1",
+     "title": "Enjoy 20% OFF on the Magic Wheel from 07/21 to 07/27 (Server Time).",
+     "type": "info",
+     "summary": "Enjoy 20% OFF on the Magic Wheel from 07/21 to 07/27 (Server Time).",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zodiac-summon",
+   "title": "Zodiac Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zodiac-summon-1",
+     "title": "On 07/23 (Server Time), Badang \"Leo\" will return for a limited time. It will be available for 30% OFF for the first week",
+     "type": "info",
+     "summary": "On 07/23 (Server Time), Badang \"Leo\" will return for a limited time. It will be available for 30% OFF for the first week.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-exclusive-items-return-for-a-limited-time",
+   "title": "Exclusive Items Return for a Limited Time",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-exclusive-items-return-for-a-limited-time-1",
+     "title": "From 07/21 to 07/27 (Server Time), Karrie \"Gill",
+     "type": "info",
+     "summary": "girl\" and Selena \"Virus\" will return for a limited time. Stay tuned!",
+     "body": "girl\" and Selena \"Virus\" will return for a limited time. Stay tuned!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "Server Time 07/03/2026 05",
+     "type": "info",
+     "summary": "01:00 to 07/10/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/10/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Belerick, Fanny, Ruby, Gatotkaca, Jawhead, Leomord, Atlas, and Arlott.",
+     "body": "Belerick, Fanny, Ruby, Gatotkaca, Jawhead, Leomord, Atlas, and Arlott.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-3",
+     "title": "Server Time 07/10/2026 05",
+     "type": "info",
+     "summary": "01:00 to 07/17/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/17/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-4",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Helcurt, Natalia, Hilda, Diggie, Chang'e, Kadita, Mathilda, and Lukas.",
+     "body": "Helcurt, Natalia, Hilda, Diggie, Chang'e, Kadita, Mathilda, and Lukas.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-5",
+     "title": "Server Time 07/17/2026 05",
+     "type": "info",
+     "summary": "01:00 to 07/24/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/24/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-6",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Dyrroth, Chou, Guinevere, Paquito, Aldous, Esmeralda, Aamon, and Sora.",
+     "body": "Dyrroth, Chou, Guinevere, Paquito, Aldous, Esmeralda, Aamon, and Sora.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-7",
+     "title": "Server Time 07/24/2026 05",
+     "type": "info",
+     "summary": "01:00 to 07/31/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 07/31/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Baxia, Yi Sun-shin, Irithel, Valir, Hanzo, Ling, Edith, and Zhuxin.",
+     "body": "Baxia, Yi Sun-shin, Irithel, Valir, Hanzo, Ling, Edith, and Zhuxin.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-9",
+     "title": "Server Time 07/31/2026 05",
+     "type": "info",
+     "summary": "01:00 to 08/07/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "01:00 to 08/07/2026 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-10",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Badang, Johnson, Argus, Uranus, Harith, Masha, Melissa, and Kalea.",
+     "body": "Badang, Johnson, Argus, Uranus, Harith, Masha, Melissa, and Kalea.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "minsitthar": {
+   "passive": "Mark of the King",
+   "skill_1": "Spear of Glory",
+   "skill_2": "Shield Assault",
+   "ultimate": "King's Calling"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  }
+ }
+}

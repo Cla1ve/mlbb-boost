@@ -27,7 +27,7 @@ Ban rate
 
 1.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -323,6 +323,46 @@ Cooldown **48 Mana Cost: 100 s**
 
 Novaria scatters Astral Echo in the target direction, briefly slowing enemy heroes hit by 50% and applying Astral Ring on them. This increases their hitbox by 2.5 times and reveals their position for 5s.
 
+## Novaria patch history
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#novaria)August 4, 2026_▲_Buff
+
+We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.
+
+#### ![](/images/mlbb/skills/novaria-2.webp)Skill 2_▲_
+
+-   Movement Speed Boost20% initially and 60% after passing through obstacles→80% initially, then gradually decays to 30%
+-   Base Damage230-380 (+90% Total Magic Power) (+ 4% target's Max HP)→260-410 (+95% Total Magic Power) (+ 5% target's Max HP)
+-   Max Extra Damage Increase150%→120% (damage increase per buff stack remains at 15%)
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#novaria)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have increased the slow effect of Skill 1 and the late-game damage of Skill 2.
+
+#### Attributes_▼_
+
+-   Base HP2280→2260
+-   HP Growth143→135
+-   Base Physical Defense12→15
+-   Physical Defense Growth3.6→3.5
+
+#### ![](/images/mlbb/skills/novaria-1.webp)Skill 1_◆_
+
+-   Slow Effect20% (base)/50% (explosion)→20%-50% (increases over time)
+-   Explosion Damage Based on Target's Max HP4%-6%→4% at all levels
+-   Mana Cost60-110→60-100
+
+#### ![](/images/mlbb/skills/novaria-2.webp)Skill 2_▲_
+
+-   Damage230-340 (+ 70% Total Magic Power) (+4%-6% of target's Max HP)→230-380 (+90% Total Magic Power) (+ 4% of target's Max HP)
+-   Mana Cost100-200→60-110
+
+#### ![](/images/mlbb/skills/novaria-3.webp)Ultimate_▼_
+
+-   Mana Cost100-0→100 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Novaria counters
 
 ### Who counters Novaria
@@ -370,3 +410,7 @@ Tier B, #59 of 133 heroes and #15 among mages. The tier counts how often the her
 What is the best build for Novaria?
 
 The most popular ranked build: Sky Piercer, Lightning Truncheon and Holy Crystal as core items, the Assassin emblem with Rupture, Wilderness Blessing and Impure Rage, and Flameshot. It wins 53.72% of matches.
+
+When was Novaria last changed?
+
+In patch 2.1.95 (August 4, 2026) Novaria was buffed.

@@ -27,7 +27,7 @@ Ban rate
 
 8.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -335,6 +335,27 @@ After 1.5s, she descends from above, dealing 500 (+200% Total Magic Power) (+20%
 
 While charging her Ultimate, Alice cannot use any hero skills other than Scarlet Shadow.
 
+## Alice patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#alice)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/alice-2.webp)Skill 2_▲_
+
+-   Base Damage350/390/430/470/510/550→300/360/430/510/600/700
+
+#### ![](/images/mlbb/skills/alice-3.webp)Ultimate_◆_
+
+-   Base Damage500/600/700→475/650/950
+-   Damage Based on Extra HP20%→15%
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#alice)June 17, 2026_▼_Nerf
+
+New: Damage Dealt -6%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Alice counters
 
 ### Who counters Alice
@@ -386,3 +407,7 @@ Tier A, #14 of 133 heroes and #6 among tanks. The tier counts how often the hero
 What is the best build for Alice?
 
 The most popular ranked build: Brute Force Breastplate, Oracle and Concentrated Energy as core items, the Tank emblem with Vitality, Seasoned Hunter and Impure Rage, and Revitalize. It wins 54.85% of matches.
+
+When was Alice last changed?
+
+In patch 2.1.88 (June 17, 2026) Alice was nerfed. The test server (2.2.34) already has another buff coming.

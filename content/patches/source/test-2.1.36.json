@@ -1,0 +1,475 @@
+{
+ "server": "test",
+ "version": "2.1.36",
+ "slug": "2-1-36-advanced",
+ "title": "Patch Notes 2.1.36",
+ "summary": "Advanced Server update adjusting Revamped Eudora and tuning Barats, Estes, Freya, Hilda, Kimmy, Lylia, Sora and Zilong.",
+ "released": "2025-11-20",
+ "sourceUpdated": "2026-06-25T03:58:40.374Z",
+ "sections": [
+  {
+   "key": "overview",
+   "title": "Overview",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "overview-overview-0-0",
+     "title": "Overview Overview",
+     "type": "info",
+     "summary": "Advanved server update released on November 20, 2025 (Server Time)",
+     "body": "Advanved server update released on November 20, 2025 (Server Time)",
+     "link": {
+      "type": "other",
+      "slug": "overview-overview",
+      "name": "Overview Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "adjust",
+     "summary": "To help Eudora leverage Superconductor through different skill orders, we've reduced the Ultimate's cooldown. At the same time, we've adjusted the difficulty of landing Lightning Chain and the rewards for doing so. To balance this, Skill 2 now primarily provides crowd control, so it only deals single-target damage when hitting targets without Superconductor.",
+     "body": "To help Eudora leverage Superconductor through different skill orders, we've reduced the Ultimate's cooldown.\nAt the same time, we've adjusted the difficulty of landing Lightning Chain and the rewards for doing so.\nTo balance this, Skill 2 now primarily provides crowd control, so it only deals single-target damage when hitting targets without Superconductor.\n[Skill 1] (~)\nCooldown: Fixed 5s >> 7-5s\nDelayed Damage: 280-400 (+50% Total Magic Power) >> 280-530 (+130% Total Magic Power)\nMovement Speed is only increased when the lightning chain is connected to a target.\nAdjusted the skill description. Skill 1 only deals increased damage to minions.\n[Skill 2] (↓)\nWhen hitting a non-Superconductor unit, it deals single-target damage.\n[Ultimate] (↑)\nCooldown: 32-26s >> 26-20s",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "nerf",
+     "summary": "To encourage coordinated combat with allies rather than emergency rescues, we have reverted the previous adjustment to the shield of Angela's Ultimate. [Ultimate] (↓) Reverted the previous adjustment that increased the shield value.",
+     "body": "To encourage coordinated combat with allies rather than emergency rescues, we have reverted the previous adjustment to the shield of Angela's Ultimate.\n[Ultimate] (↓)\nReverted the previous adjustment that increased the shield value.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": "Aurora was slightly underperforming among Mages. We've enhanced her overall ability scaling. [Skill 2] (↑) New Effect: Gain 0.1s additional freezing time for every 100 Magic Power.",
+     "body": "Aurora was slightly underperforming among Mages. We've enhanced her overall ability scaling.\n[Skill 2] (↑)\nNew Effect: Gain 0.1s additional freezing time for every 100 Magic Power.",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "barats",
+     "title": "Barats",
+     "type": "buff",
+     "summary": "The payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this. [Ultimate] (↑) New Effect: If the Ultimate misses, its cooldown will be reduced by 50%.",
+     "body": "The payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.\n[Ultimate] (↑)\nNew Effect: If the Ultimate misses, its cooldown will be reduced by 50%.\nNew Effect: If the Ultimate hits, Detona immediately gains max stacks of Big Guy.\nEffect Change: 60% cooldown refund when the cast is canceled >> 50% cooldown refund when the cast is canceled\nRemoved Effect: Detona gains Big Guy stacks upon respawn.",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "cecilion",
+     "title": "Cecilion",
+     "type": "adjust",
+     "summary": "Optimized Cecilion's early-game skill casting experience, allowing him to cast skills more frequently. [Skill 1] (~) Mana Cost Increase Per Cast: 1.5 times at all levels >> 1.3-1.8 times",
+     "body": "Optimized Cecilion's early-game skill casting experience, allowing him to cast skills more frequently.\n[Skill 1] (~)\nMana Cost Increase Per Cast: 1.5 times at all levels >> 1.3-1.8 times\nMana Cost: 75-150 >> 75 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "adjust",
+     "summary": "Cici's Passive Delight grants her higher mobility than other Fighters. With the optimized decays, she could maintain high Movement Speed to support teammates. Therefore, we've reduced Cici's base Movement Speed and reverted last week's reduction to the Passive's Movement Speed boost. [Attributes] (↓)",
+     "body": "Cici's Passive Delight grants her higher mobility than other Fighters. With the optimized decays, she could maintain high Movement Speed to support teammates.\nTherefore, we've reduced Cici's base Movement Speed and reverted last week's reduction to the Passive's Movement Speed boost.\n[Attributes] (↓)\nMovement Speed: 260 >> 250\n[Passive] (↑)\nReverted last week's reduction to the Movement Speed boost.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "estes",
+     "title": "Estes",
+     "type": "buff",
+     "summary": "Enhanced Estes' ability to protect backline heroes. [Passive] (↑) Estes' healing scales with the target's Extra Attack (the higher of Extra Physical Attack or Extra Magic Power). Every 7 extra attack increases healing to that target by 1%.",
+     "body": "Enhanced Estes' ability to protect backline heroes.\n[Passive] (↑)\nEstes' healing scales with the target's Extra Attack (the higher of Extra Physical Attack or Extra Magic Power). Every 7 extra attack increases healing to that target by 1%.\n[Skill 1] (↓)\nInstant Healing: 200-325 (+110% Total Magic Power) >> 200-325 (+75% Total Magic Power)\nSustained Healing: 250-400 (+60% Total Magic Power) >> 250-400 (+80% Total Magic Power)\nEnhanced Skill 1 Instant Healing: 400-650 (+220% Total Magic Power) >> 400-650 (+150% Total Magic Power)\nEnhanced Skill 1 Sustained Healing: 1020-1500 (+225% Total Magic Power) >> 1020-1500 (+ 300% Total Magic Power)\n[Ultimate] (↑)\nSelf Healing: 1020-1500 (+225% Total Magic Power) >> 1020-1500 + (300% Total Magic Power)\nEnhanced Moonlight Immersion doubles the Hybrid Defense increase.\nOptimized the skill description.",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": "Enhanced the hero's combat ability without Ultimate. Ultimate now serves as a skill to engage in combat. [Passive] (↑) When consuming a Sacred Orb, the next Basic Attack Damage is increased by 20 (+ 2* Hero Level).",
+     "body": "Enhanced the hero's combat ability without Ultimate. Ultimate now serves as a skill to engage in combat.\n[Passive] (↑)\nWhen consuming a Sacred Orb, the next Basic Attack Damage is increased by 20 (+ 2* Hero Level).\n[Skill 1] (~)\nAirborne Duration: 0.4s >> 0.6s\nRemoved the shield effect.\n[Skill 2] (↑)\nUpon use, it gains a shield (up to 3 stacks).\nOptimized Skill 2's control handling. It no longer hits targets behind the caster, which could cause the charge to fail.\n[Ultimate] (↓)\nGain 50% damage reduction while diving down.\nSlightly increased the speed when diving down.\nRemoved Basic Attack damage increase and HP recovery after activating Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": "We found that there was an issue with Hilda's enhanced Basic Attack. As compensation, we've increased its damage and balanced her lane clearing efficiency and combat power in the early and late game. [Passive] (↑) Fixed an issue where the enhanced Basic Attack could ignore enemy Physical Defense.",
+     "body": "We found that there was an issue with Hilda's enhanced Basic Attack. As compensation, we've increased its damage and balanced her lane clearing efficiency and combat power in the early and late game.\n[Passive] (↑)\nFixed an issue where the enhanced Basic Attack could ignore enemy Physical Defense.\nEnhanced Basic Attack Base Damage: 140 (+ 70% Total Physical Attack) (+ 9* Hero Level) >> 160 (+130% Total Physical Attack) (+12* Hero Level)\nPiercing Base Damage: 70 (+50% Total Physical Attack) (+7* Hero Level) >> 70 (+ 100% Total Physical Attack) (+ 10* Hero Level)\n[Ultimate] (~)\nAdded a [Target's HP Percentage] row to the Ultimate's stats table, showing the extra damage per Wilderness Mark stack at each level.",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": "Slightly reduced Kimmy's dominance in the early to mid game. [Passive] (↓) Basic Attack Damage: 21% of Total Physical Attack + 26% of Total Magic Power >> 15% of Total Physical Attack + 25% of Total Magic Power",
+     "body": "Slightly reduced Kimmy's dominance in the early to mid game.\n[Passive] (↓)\nBasic Attack Damage: 21% of Total Physical Attack + 26% of Total Magic Power >> 15% of Total Physical Attack + 25% of Total Magic Power\nEnhanced Basic Attack Damage: 26% of Total Physical Attack + 31% of Total Magic Power >> 20% of Total Physical Attack + 30% of Total Magic Power\nAttack Effects: 21% >> 25%\nEnhanced Basic Attack Effects: 26% >> 30%\n[Skill 2] (↓)\nCooldown: 10-8s >> 12-10s",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "lancelot",
+     "title": "Lancelot",
+     "type": "nerf",
+     "summary": "Reduced the hero's margin for error in the mid to late game. [Skill 2] (↓) Cooldown: 10-7s >> 11-9s",
+     "body": "Reduced the hero's margin for error in the mid to late game.\n[Skill 2] (↓)\nCooldown: 10-7s >> 11-9s",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "We've slightly increased the efficiency of Oath Keeper energy gain, allowing Leomord to trigger Critical Basic Attacks faster against a single target. [Passive] (↑) Oath Keeper Energy from Dealing Damage: 20 >> 25",
+     "body": "We've slightly increased the efficiency of Oath Keeper energy gain, allowing Leomord to trigger Critical Basic Attacks faster against a single target.\n[Passive] (↑)\nOath Keeper Energy from Dealing Damage: 20 >> 25",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "nerf",
+     "summary": "[Passive] (↓) Reverted the previous adjustment that increased the shield value.",
+     "body": "[Passive] (↓)\nReverted the previous adjustment that increased the shield value.",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "lylia",
+     "title": "Lylia",
+     "type": "buff",
+     "summary": "Experimental Adjustments: Due to Lylia's Skill 2 short casting range and Gloom's small area of effect after devouring Shadow Energy, she has struggled in the current meta. Therefore, we've increased the cast range of her Skills 1 and 2, and increased the area of effect after Gloom devours Shadow Energy. As this adjustment involves updates to skill effects and skin optimizations, all of Lylia's skins are temporarily unavailable. Please understand.",
+     "body": "Experimental Adjustments: Due to Lylia's Skill 2 short casting range and Gloom's small area of effect after devouring Shadow Energy, she has struggled in the current meta.\nTherefore, we've increased the cast range of her Skills 1 and 2, and increased the area of effect after Gloom devours Shadow Energy.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Lylia's skins are temporarily unavailable. Please understand.\n[Skill 1] (↑)\nCast Range: 7 >> 8\n[Skill 2] (↑)\nCast Range: 5 >> 6\nArea of Effect After Gloom Devours Shadow Energy: 5 >> 6",
+     "link": {
+      "type": "hero",
+      "slug": "lylia",
+      "name": "Lylia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9d1b8919-c5e4-4f8f-a284-3900a94d8802-lylia-head-icon-1242-1.png"
+    },
+    {
+     "id": "nolan",
+     "title": "Nolan",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Passive] (↓) Energy Regen: 25 >> 20",
+     "body": "Reverted some buffs from the previous patch.\n[Passive] (↓)\nEnergy Regen: 25 >> 20",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "adjust",
+     "summary": "Reverted adjustments to healing targets and healing amount. [Skill 2] (~) HP Regen for Self and the Most Injured Nearby Allied Hero: 150-250 (+90% Total Magic Power) >> 150-250 (+45% Total Magic Power)",
+     "body": "Reverted adjustments to healing targets and healing amount.\n[Skill 2] (~)\nHP Regen for Self and the Most Injured Nearby Allied Hero: 150-250 (+90% Total Magic Power) >> 150-250 (+45% Total Magic Power)\nRe-added Effect: Recover HP for other nearby allied heroes.",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "buff",
+     "summary": "Reverted last week's nerfs and optimized the Ultimate's skill performance when in cloud form. [Skill 2] (~) Additional Slam Damage Bonus: 6% Total HP >> 8% Total HP",
+     "body": "Reverted last week's nerfs and optimized the Ultimate's skill performance when in cloud form.\n[Skill 2] (~)\nAdditional Slam Damage Bonus: 6% Total HP >> 8% Total HP\nTorrent Form Adjustment: Leaping forward now knocks enemies airborne instead of back.\nTorrent Form Adjustment: Ground Smash Stun Duration 1s >> 0.4s\n[Ultimate] (↑)\nCooldown: 32-18s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "zilong",
+     "title": "Zilong",
+     "type": "buff",
+     "summary": "Improved Zilong's early and mid game combat ability and adjusted the skill reset mechanics to give players more control. [Attributes] (↑) Basic Attack Speed: 1.2 >> 1.05",
+     "body": "Improved Zilong's early and mid game combat ability and adjusted the skill reset mechanics to give players more control.\n[Attributes] (↑)\nBasic Attack Speed: 1.2 >> 1.05\nPhysical Attack Growth: 6.65 >> 10\n[Passive] (↑)\nBasic Attack Damage: 100% Total Physical Attack >> 100 (+ 80% Total Physical Attack)\nDragon Flurry Damage: 30 (+40% Total Physical Attack) >> 80 (+ 30% Total Physical Attack)\nDragon Flurry Trigger Condition: Deal damage 3 times with Basic Attacks >> Deal damage 3 times with Basic Attacks or skills\nNew Effect: Triggering Dragon Flurry reduces the cooldown of Skills 1 & 2 by 2s.\nRemoved Effect: When the target's HP is below 50%, Zilong's skills and Basic Attacks deal increased damage.\n[Skill 2] (↓)\nRemoved Effect: Zilong resets the skill cooldown when killing an enemy.\nRemoved Effect: Launches a Basic Attack after casting the skill.",
+     "link": {
+      "type": "hero",
+      "slug": "zilong",
+      "name": "Zilong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/56c55d08-ca2c-4cd6-a1c5-b2e7dd8da2eb-zilong-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "mythic-battlefield-has-been-renamed-to-mythical-honor-battlefield",
+     "title": "Mythic Battlefield] has been renamed to [Mythical Honor Battlefield",
+     "type": "info",
+     "summary": "Mythic Battlefield's exclusive stat adjustments now only take effect after reaching Mythical Honor.",
+     "body": "Mythic Battlefield's exclusive stat adjustments now only take effect after reaching Mythical Honor.",
+     "link": {
+      "type": "system",
+      "slug": "mythic-battlefield-has-been-renamed-to-mythical-honor-battlefield",
+      "name": "Mythic Battlefield] has been renamed to [Mythical Honor Battlefield"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessing",
+     "title": "Roaming Blessing",
+     "type": "buff",
+     "summary": "Dealing damage to enemies in the mid-to-late game occurs less frequently, so we've increased the bonus per instance. [Conceal] & [Dire Hit] Gold from Dealing Damage to Enemy Heroes: 20 >> 30 (+ 2 * Hero Level)",
+     "body": "Dealing damage to enemies in the mid-to-late game occurs less frequently, so we've increased the bonus per instance.\n[Conceal] & [Dire Hit]\nGold from Dealing Damage to Enemy Heroes: 20 >> 30 (+ 2 * Hero Level)",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessing",
+      "name": "Roaming Blessing"
+     },
+     "image": null
+    },
+    {
+     "id": "battle-spell-adjustment",
+     "title": "Battle Spell Adjustment",
+     "type": "info",
+     "summary": "Vengeance (↓) We found that some offensive Fighters using Vengeance posed too great a threat to the backline, so we've reduced its damage to the attacker. Damage: 35% of damage taken (before reduction) >> 25% of damage taken (before reduction)",
+     "body": "Vengeance (↓)\nWe found that some offensive Fighters using Vengeance posed too great a threat to the backline, so we've reduced its damage to the attacker.\nDamage: 35% of damage taken (before reduction) >> 25% of damage taken (before reduction)",
+     "link": {
+      "type": "system",
+      "slug": "battle-spell-adjustment",
+      "name": "Battle Spell Adjustment"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl-mode",
+     "title": "Brawl Mode",
+     "type": "info",
+     "summary": "> Based on recent Brawl hero win and pick rates, we've made balance adjustments.",
+     "body": ">\nBased on recent Brawl hero win and pick rates, we've made balance adjustments.",
+     "link": {
+      "type": "other",
+      "slug": "brawl-mode",
+      "name": "Brawl Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "hero-balance-adjustments",
+     "title": "Hero Balance Adjustments",
+     "type": "info",
+     "summary": "Alice (↓): DMG Taken -6% >> +10% Fanny (↑): DMG Taken -12% >> -16% Franco (↑): DMG Taken -20% >> -24%",
+     "body": "Alice (↓): DMG Taken -6% >> +10%\nFanny (↑): DMG Taken -12% >> -16%\nFranco (↑): DMG Taken -20% >> -24%\nGrock (↓): DMG +10% >> +4%\nHanzo (↑): DMG +12% >> +16%\nKalea (↑): Added DMG Taken -6%\nLapu-Lapu (↓): Added DMG Taken +12\nValentina (↑): DMG +16% >> +20%",
+     "link": {
+      "type": "other",
+      "slug": "hero-balance-adjustments",
+      "name": "Hero Balance Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "hyper-blend-mode",
+     "title": "Hyper Blend Mode",
+     "type": "new",
+     "summary": "> New Random Heroes and Skills Added to Hyper Blend Mode New Heroes: Alice, Nana, Minotaur, Hayabusa, Vale, X.Borg, Lylia, and Sora.",
+     "body": ">\nNew Random Heroes and Skills Added to Hyper Blend Mode\nNew Heroes: Alice, Nana, Minotaur, Hayabusa, Vale, X.Borg, Lylia, and Sora.\nNew Skills: Black Boots, Ejector, and Violet Requiem.",
+     "link": {
+      "type": "other",
+      "slug": "hyper-blend-mode",
+      "name": "Hyper Blend Mode"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "lylia": {
+   "passive": "Angry Gloom",
+   "skill_1": "Magic Shockwave",
+   "skill_2": "Shadow Energy",
+   "ultimate": "Black Shoes"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "zilong": {
+   "passive": "Dragon Flurry",
+   "skill_1": "Spear Flip",
+   "skill_2": "Spear Strike",
+   "ultimate": "Supreme Warrior"
+  }
+ }
+}

@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,46 @@ Chang'e gains 10% Movement Speed for 4s. During this time, she fires 30 meteors 
 
 **Crescent Moon:** Fires meteors alongside Chang'e, each dealing 33% damage.
 
+## Chang'e patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#change)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
+
+#### Attributes_▼_
+
+-   Base HP2380→2320
+-   HP Growth145.5→145
+-   Base Physical Defense16→17
+-   Physical Defense Growth3.7→4
+-   Movement Speed250→240
+
+#### ![](/images/mlbb/skills/change-1.webp)Skill 1_▲_
+
+-   Mana Cost70-95→60-85
+
+#### ![](/images/mlbb/skills/change-2.webp)Skill 2_▲_
+
+-   Mana Cost60-110→60 at all levels
+
+#### ![](/images/mlbb/skills/change-3.webp)Ultimate_▲_
+
+-   Mana Cost150-250→120-160
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#change)November 4, 2025_◆_Adjusted
+
+Chang'e's tower pushing efficiency in the early-mid game is too high compared to other Mages, so we reduced her enhanced Basic Attack Damage and balanced it by reducing Skill 1's mid-late game cooldown.
+
+#### ![](/images/mlbb/skills/change-1.webp)Skill 1_▲_
+
+-   Cooldown7s at all levels→7-5s
+
+#### ![](/images/mlbb/skills/change-2.webp)Skill 2_▼_
+
+-   Crescent Moon Damage20 (+ 35% Total Physical Attack) (+35% Total Magic Power)→20 (+35% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Chang'e counters
 
 ### Who counters Chang'e
@@ -380,3 +420,7 @@ Tier C, #120 of 133 heroes and #30 among mages. The tier counts how often the he
 What is the best build for Chang'e?
 
 The most popular ranked build: Lightning Truncheon, Glowing Wand and Divine Glaive as core items, the Mage emblem with Thrill, Bargain Hunter and Impure Rage, and Flicker. It wins 54.27% of matches.
+
+When was Chang'e last changed?
+
+In patch 2.1.61 (March 11, 2026) Chang'e was adjusted.

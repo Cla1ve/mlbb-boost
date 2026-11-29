@@ -1,0 +1,941 @@
+{
+ "server": "test",
+ "version": "2.2.28",
+ "slug": "2-2-28-advanced",
+ "title": "Patch Notes 2.2.28 — Advance Server",
+ "summary": "",
+ "released": "2026-10-24",
+ "sourceUpdated": "2026-10-30T10:02:09.995Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on October 24, 2026",
+     "type": "new",
+     "summary": "Advanced server update released on October 24, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted last week's Skill 1 damage buff. Instead, we've increased Skill 2's Damage Reduction and reduced its early-game downtime.\n[Skill 1] (↓)\nBase Damage: 300-500 >> 200-450\n[Skill 2] (↑)\nCooldown: 12-9.5s >> 9.5s at all levels\nDamage Reduction: 30% at all levels >> 30%-55%",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Atlas",
+     "type": "nerf",
+     "summary": null,
+     "body": "Atlas's Passive was freezing enemies too frequently, so we've reduced Frigid Breath's duration.\n[Passive] (↓)\nFrigid Breath Duration: 5s >> 4s",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted the experimental changes to Gloo.\n[Skill 1] (↑)\nExplosion Damage: 200-350 >> 230-380",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Kagura",
+     "type": "adjust",
+     "summary": null,
+     "body": "Optimized the visual indicator for the maximum separation distance between the Seimei Umbrella and Kagura.",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Kaja",
+     "type": "buff",
+     "summary": null,
+     "body": "We've added more ways for Kaja to stay in his Soaring state longer and increased his mobility while Soaring.\n[Skill 2] (↑)\nNote: Increased Kaja's turning speed while Soaring for more responsive controls.\nNew Effect: While Soaring, enhanced Basic Attacks extend the state's duration slightly when they hit enemies.\nNew Effect: While Soaring, hitting enemy minions with Skill 2 now also extends the state's duration.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced the sustained high damage from Masha's Passive in the late game.\n[Passive] (↓)\nExtra Physical Attack Bonus: 1% Extra Physical Attack >> 0.5% Extra Physical Attack\nLevel Bonus: 0.3%* Hero Level >> 0.2%* Hero Level\n[Ultimate] (↑)\nNote: Reverted the previous reduction to her Ultimate.\nBase Damage: 240-480 >> 300-600",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-7",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "The adjustments to Melissa in the previous patch were more severe than intended. We sincerely apologize to Melissa players. We've partially reverted these changes to help her restore some of her late-game damage.\n[Skill 2] (↑)\nMuddles's Damage Transfer: 52% at all levels >> 50%-60%\nAttack Effect Inheritance Ratio: 52% at all levels >> 50%-60% (matches the Basic Attack damage transfer ratio)",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-1",
+     "title": "Antique Cuirass",
+     "type": "buff",
+     "summary": null,
+     "body": "This equipment underperformed compared to Chastise Pauldron.\n[Unique Passive - Deter] (↑)\nEffect: Reduces the attacker's Physical Damage by 6% >> 8%.",
+     "link": {
+      "type": "item",
+      "slug": "antique-cuirass",
+      "name": "Antique Cuirass"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1fd3c5df-c6a8-4382-ac1a-4484aa92013a-antique-cuirass-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-2",
+     "title": "Chastise Pauldron",
+     "type": "nerf",
+     "summary": null,
+     "body": "This equipment was too effective at countering Attack Speed-based heroes.\n[Unique Passive - Chastise] (↓)\nEffect: Reduces the attacker's Attack Speed and Attack Speed cap to 75% >> 80%.",
+     "link": {
+      "type": "item",
+      "slug": "chastise-pauldron",
+      "name": "Chastise Pauldron"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/8b424865-c6f5-4068-9a77-c22b21c916d7-chastise-pauldron-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-ii-equipment-adjustments",
+   "title": "II. Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-3",
+     "title": "Gold Lane Siege Minion",
+     "type": "buff",
+     "summary": null,
+     "body": "We've noticed that Fighters have been taking over the Gold Lane in both high-tier Ranked and professional matches. To help Marksmen farm faster, we've increased the Gold provided by the Gold Lane in the early game. Extra Gold: 40% >> 60%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-4",
+     "title": "Golden Turret",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted last week's changes and adjusted the values of the original mechanics. Base Turret's HP Increase: 1000 >> 2000 Team Gold provided by the Outer Turret: 100 >> 90 Team Gold provided by the Inner Turret: 140 >> 120",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-auction-house-optimizations",
+   "title": "Auction House Optimizations",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-auction-house-optimizations-1",
+     "title": "Added an Auction House Item Sources entry to the Auction House screen, showing a list of Auction House items available f",
+     "type": "new",
+     "summary": "Added an Auction House Item Sources entry to the Auction House screen, showing a list of Auction House items available from the Bang Bang Card event.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-community-academy",
+   "title": "Community Academy",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-community-academy-1",
+     "title": "The trial version of Community Academy has been temporarily disabled and will return in a future patch after further opt",
+     "type": "info",
+     "summary": "The trial version of Community Academy has been temporarily disabled and will return in a future patch after further optimization.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-left-hand-medium-and-large-button-custom-setups-temporarily-disabled",
+   "title": "Left-Hand Medium and Large Button Custom Setups Temporarily Disabled",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-left-hand-medium-and-large-button-custom-setups-temporar-5-0",
+     "title": "In the Custom UI, we've temporarily disabled the custom setups for the left",
+     "type": "info",
+     "summary": "hand medium and large buttons. These two setups will return in a future patch.",
+     "body": "hand medium and large buttons. These two setups will return in a future patch.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-tablet-support",
+   "title": "Tablet Support",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-tablet-support-1",
+     "title": "Optimized interface layouts on tablet devices.",
+     "type": "adjust",
+     "summary": "Optimized interface layouts on tablet devices.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-increased-the-stats-of-the-following-cards-legend-gold-quality",
+   "title": "Increased the stats of the following cards. Legend (Gold) Quality",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-increased-the-stats-of-the-following-cards-legend-gold-quality-1",
+     "title": "Concussive Strike and Bounce.",
+     "type": "info",
+     "summary": "Concussive Strike and Bounce.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-bounce-bang-epic-purple-quality",
+   "title": "Bounce, Bang!. Epic (Purple) Quality",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-bounce-bang-epic-purple-quality-1",
+     "title": "Tiny Assassin, Robust Physique, Big Guy, Tiny Build, Slow but Deadly, Hidden Moonlight, Dominance Barricade, Barrel Bash",
+     "type": "info",
+     "summary": "Tiny Assassin, Robust Physique, Big Guy, Tiny Build, Slow but Deadly, Hidden Moonlight, Dominance Barricade, Barrel Bash, Cozy Bush, Death's Discount, Second Wind, and Come With Me. Premium (Blue) Quality: Fortitude, Frontline Emblem Set, and Life Surge.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-reduced-the-stats-of-the-following-cards-legend-gold-quality",
+   "title": "Reduced the stats of the following cards. Legend (Gold) Quality",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-reduced-the-stats-of-the-following-cards-legend-gold-quality-1",
+     "title": "Evolving Malefic Gun, Critical Salvo, Tai Chi, Windrider, Crits Go Boom, and Planets Attack. Epic (Purple) Quality: Male",
+     "type": "info",
+     "summary": "Evolving Malefic Gun, Critical Salvo, Tai Chi, Windrider, Crits Go Boom, and Planets Attack. Epic (Purple) Quality: Malefic Energy Boost, Berserker, Ultimate Frenzy, Crit Combo, and Critical Might.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-increased-the-stats-of-the-following-heroes",
+   "title": "Increased the stats of the following heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-increased-the-stats-of-the-following-heroes-1",
+     "title": "Aulus, Kalea, Zilong, Esmeralda, Joy, Nolan, Aurora, Minsitthar, Zhuxin, Alpha, Diggie, Khufra, Akai, Grock, Guinevere,",
+     "type": "info",
+     "summary": "Aulus, Kalea, Zilong, Esmeralda, Joy, Nolan, Aurora, Minsitthar, Zhuxin, Alpha, Diggie, Khufra, Akai, Grock, Guinevere, Khaleed, Barats, Yi Sun-shin, Eudora, Fanny, Gatotkaca, Angela, Kadita, Mathilda, Popol and Kupa, Lapu-Lapu, Sun, Granger, Sora, Atlas, Helcurt, Johnson, Selena, Benedetta, Dyrroth, Paquito, Harley, Arlott, Hirara, Hylos, Harith, Franco, Leomord, Badang, Tigreal, Martis, Chou, Hanzo, Thamuz, Jawhead, Natalia, Freya, and Yin.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-reduced-the-stats-of-the-following-heroes",
+   "title": "Reduced the stats of the following heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-reduced-the-stats-of-the-following-heroes-1",
+     "title": "Obsidia, Cici, Cyclops, Natan, Irithel, Hanabi, Claude, Valir, and Moskov.",
+     "type": "info",
+     "summary": "Obsidia, Cici, Cyclops, Natan, Irithel, Hanabi, Claude, Valir, and Moskov.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-turret-mechanics-and-battle-spell-adjustments",
+   "title": "Turret Mechanics and Battle Spell Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-turret-mechanics-and-battle-spell-adjustments-1",
+     "title": "Protection Duration of the Second Turret and Base",
+     "type": "info",
+     "summary": "2 min >> 1 min. Damage Reduction While Protected: 80% >> 50%",
+     "body": "2 min >> 1 min. Damage Reduction While Protected: 80% >> 50%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-turret-mechanics-and-battle-spell-adjustments-2",
+     "title": "Shield Granted by Aegis",
+     "type": "info",
+     "summary": "750 (+90* Hero Level) >> 1,500 (+180* Hero Level)",
+     "body": "750 (+90* Hero Level) >> 1,500 (+180* Hero Level)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-balance-adjustments",
+   "title": "Hero Balance Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-1",
+     "title": "Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "type": "info",
+     "summary": "Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-aamon",
+   "title": "Aamon (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-aamon-1",
+     "title": "(New) DMG Taken",
+     "type": "new",
+     "summary": "2%",
+     "body": "2%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-aulus",
+   "title": "Aulus (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-aulus-1",
+     "title": "DMG Taken +4% >> +8%",
+     "type": "info",
+     "summary": "DMG Taken +4% >> +8%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-barats",
+   "title": "Barats (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-barats-1",
+     "title": "(New) DMG",
+     "type": "new",
+     "summary": "2%",
+     "body": "2%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-brody",
+   "title": "Brody (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-brody-1",
+     "title": "(New) DMG Taken +2%",
+     "type": "new",
+     "summary": "(New) DMG Taken +2%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-bruno",
+   "title": "Bruno (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-bruno-1",
+     "title": "DMG",
+     "type": "new",
+     "summary": "10% >> -12%; (New) DMG Taken +4%",
+     "body": "10% >> -12%; (New) DMG Taken +4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-chip",
+   "title": "Chip (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-chip-1",
+     "title": "DMG +6% >> +8%",
+     "type": "info",
+     "summary": "DMG +6% >> +8%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-cici",
+   "title": "Cici (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-cici-1",
+     "title": "DMG Taken",
+     "type": "info",
+     "summary": "8% >> -4%",
+     "body": "8% >> -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-cyclops",
+   "title": "Cyclops (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-cyclops-1",
+     "title": "DMG Taken +6% >> +10%",
+     "type": "info",
+     "summary": "DMG Taken +6% >> +10%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-edith",
+   "title": "Edith (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-edith-1",
+     "title": "DMG Taken +4% >> +8%",
+     "type": "info",
+     "summary": "DMG Taken +4% >> +8%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-franco",
+   "title": "Franco (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-franco-1",
+     "title": "Skill DMG +10%",
+     "type": "info",
+     "summary": "Skill DMG +10%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-gatotkaca",
+   "title": "Gatotkaca (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-gatotkaca-1",
+     "title": "DMG Taken +10% >> +8%",
+     "type": "info",
+     "summary": "DMG Taken +10% >> +8%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-helcurt",
+   "title": "Helcurt (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-helcurt-1",
+     "title": "DMG +10% >> +12%",
+     "type": "info",
+     "summary": "DMG +10% >> +12%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-hilda",
+   "title": "Hilda (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-hilda-1",
+     "title": "DMG Taken",
+     "type": "info",
+     "summary": "8% >> -6%",
+     "body": "8% >> -6%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-joy",
+   "title": "Joy (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-joy-1",
+     "title": "DMG +10% >> +12%",
+     "type": "info",
+     "summary": "DMG +10% >> +12%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lancelot",
+   "title": "Lancelot (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lancelot-1",
+     "title": "DMG Taken",
+     "type": "info",
+     "summary": "4% >> -6%",
+     "body": "4% >> -6%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lukas",
+   "title": "Lukas (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lukas-1",
+     "title": "DMG",
+     "type": "info",
+     "summary": "2% >> -6%",
+     "body": "2% >> -6%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lunox",
+   "title": "Lunox (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lunox-1",
+     "title": "(New) DMG Taken",
+     "type": "new",
+     "summary": "2%",
+     "body": "2%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-luo-yi",
+   "title": "Luo Yi (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-luo-yi-1",
+     "title": "DMG Taken",
+     "type": "info",
+     "summary": "2% >> -4%",
+     "body": "2% >> -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-martis",
+   "title": "Martis (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-martis-1",
+     "title": "DMG +6% >> +4%",
+     "type": "info",
+     "summary": "DMG +6% >> +4%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-masha",
+   "title": "Masha (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-masha-1",
+     "title": "(New) DMG Taken",
+     "type": "new",
+     "summary": "4%",
+     "body": "4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-melissa",
+   "title": "Melissa (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-melissa-1",
+     "title": "DMG",
+     "type": "info",
+     "summary": "12% >> -10%",
+     "body": "12% >> -10%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-minotaur",
+   "title": "Minotaur (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-minotaur-1",
+     "title": "DMG Taken +8% >> +4%; (New) Healing",
+     "type": "new",
+     "summary": "6%",
+     "body": "6%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-natan",
+   "title": "Natan (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-natan-1",
+     "title": "DMG Taken +8% >> +10%",
+     "type": "info",
+     "summary": "DMG Taken +8% >> +10%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-nolan",
+   "title": "Nolan (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-nolan-1",
+     "title": "Reduced the Energy Cost of Skills 1 and 2",
+     "type": "info",
+     "summary": "Reduced the Energy Cost of Skills 1 and 2",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-phoveus",
+   "title": "Phoveus (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-phoveus-1",
+     "title": "DMG Taken +6% >> +10%",
+     "type": "info",
+     "summary": "DMG Taken +6% >> +10%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-popol-and-kupa",
+   "title": "Popol and Kupa (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-popol-and-kupa-1",
+     "title": "(New) DMG Taken +2%",
+     "type": "new",
+     "summary": "(New) DMG Taken +2%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-rafaela",
+   "title": "Rafaela (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-rafaela-1",
+     "title": "DMG Taken +10% >> +12%",
+     "type": "info",
+     "summary": "DMG Taken +10% >> +12%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-roger",
+   "title": "Roger (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-roger-1",
+     "title": "DMG Taken",
+     "type": "info",
+     "summary": "6% >> -4%",
+     "body": "6% >> -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-terizla",
+   "title": "Terizla (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-terizla-1",
+     "title": "DMG Taken +14% >> +18%",
+     "type": "info",
+     "summary": "DMG Taken +14% >> +18%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-valir",
+   "title": "Valir (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-valir-1",
+     "title": "(New) DMG Taken +2%",
+     "type": "new",
+     "summary": "(New) DMG Taken +2%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-yi-sun-shin",
+   "title": "Yi Sun-shin (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-yi-sun-shin-1",
+     "title": "(New) DMG Taken",
+     "type": "new",
+     "summary": "4%",
+     "body": "4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-yu-zhong",
+   "title": "Yu Zhong (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-yu-zhong-1",
+     "title": "DMG Taken",
+     "type": "info",
+     "summary": "4% >> -2%",
+     "body": "4% >> -2%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zhuxin",
+   "title": "Zhuxin (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zhuxin-1",
+     "title": "DMG +16% >> +20%",
+     "type": "info",
+     "summary": "DMG +16% >> +20%",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  }
+ }
+}

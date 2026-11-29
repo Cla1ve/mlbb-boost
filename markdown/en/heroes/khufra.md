@@ -27,7 +27,7 @@ Ban rate
 
 4.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -324,6 +324,26 @@ Cooldown **50 Mana Cost: 150 s**
 
 Khufra pushes back all enemy targets around him toward his front (this skill can only be interrupted by Suppression), dealing 300 (+100% Total Physical Attack) Physical Damage and slowing them down for 1.25s. If the enemies are knocked against walls, extra Physical Damage equal to 150% of this skill's damage will be inflicted upon them, and they will be stunned, instead of slowed.
 
+## Khufra patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#khufra)June 17, 2026_▲_Buff
+
+Slightly increased Khufra's early-to-mid game damage.
+
+#### ![](/images/mlbb/skills/khufra-0.webp)Passive_▲_
+
+-   The enhanced Basic Attack deals 100 extra Base Damage.
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#khufra)December 25, 2025_▲_Buff
+
+Improved Khufra's poke capability in the early to mid game.
+
+#### ![](/images/mlbb/skills/khufra-0.webp)Passive_▲_
+
+-   Cooldown12s→8s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Khufra counters
 
 ### Who counters Khufra
@@ -375,3 +395,7 @@ Tier B, #48 of 133 heroes and #11 among tanks. The tier counts how often the her
 What is the best build for Khufra?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Cursed Helmet as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 61.72% of matches.
+
+When was Khufra last changed?
+
+In patch 2.1.88 (June 17, 2026) Khufra was buffed.

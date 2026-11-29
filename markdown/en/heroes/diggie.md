@@ -27,7 +27,7 @@ Ban rate
 
 5.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -324,6 +324,29 @@ Cooldown **76 Mana Cost: 130 s**
 
 Diggie removes all debuffs on nearby allied heroes (including himself) and grants them a 650 (+300% Total Magic Power) shield and Control Immunity for 2s. He also gains 50% Movement Speed for 0.5s.
 
+## Diggie patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#diggie)June 17, 2026_◆_Adjusted
+
+Adjusted the hero to align with Roaming hero attribute changes, and adjusted skill Mana costs.
+
+#### Attributes_◆_
+
+-   Base HP2347→2320
+-   HP Growth135→140
+-   Base Physical Defense20→15
+-   Physical Defense Growth3→4
+
+#### ![](/images/mlbb/skills/diggie-1.webp)Skill 1_▲_
+
+-   Mana Cost70-120→70-95
+
+#### ![](/images/mlbb/skills/diggie-2.webp)Skill 2_▼_
+
+-   Mana Cost90 at all levels→90-115
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Diggie counters
 
 ### Who counters Diggie
@@ -375,3 +398,7 @@ Tier B, #57 of 133 heroes and #10 among supports. The tier counts how often the 
 What is the best build for Diggie?
 
 The most popular ranked build: Flask of the Oasis, Fleeting Time and Guardian Helmet as core items, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark, and Revitalize. It wins 63.24% of matches.
+
+When was Diggie last changed?
+
+In patch 2.1.88 (June 17, 2026) Diggie was adjusted.

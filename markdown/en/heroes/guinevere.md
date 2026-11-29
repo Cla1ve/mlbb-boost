@@ -27,7 +27,7 @@ Ban rate
 
 1.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,24 @@ Guinevere creates a force field around her, gaining Control Immunity while attac
 
 Airborne enemies hit will be knocked airborne again, up to 8 additional times.
 
+## Guinevere patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#guinevere)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/guinevere-1.webp)Skill 1_▲_
+
+-   Base Damage300/345/390/435/480/525→280/325/380/445/520/605
+
+#### ![](/images/mlbb/skills/guinevere-3.webp)Ultimate_▲_
+
+-   Total Base Damage880/1,100/1,320→880/1,210/1,760
+
+Guinevere has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Guinevere counters
 
 ### Who counters Guinevere
@@ -381,3 +399,7 @@ Tier B, #53 of 133 heroes and #16 among fighters. The tier counts how often the 
 What is the best build for Guinevere?
 
 The most popular ranked build: Concentrated Energy, Brute Force Breastplate and Queen's Wings as core items, the Mage emblem with Thrill, Bargain Hunter and Temporal Reign, and Flicker. It wins 57.26% of matches.
+
+When was Guinevere last changed?
+
+The test server (2.2.34) already has another buff coming.

@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,31 @@ Cooldown **50 s**
 
 Terizla jumps to the designated area, dealing 300 (+100% Total Physical Attack) Physical Damage and knocking enemies airborne for 0.6s. He then summons Scaffold and slows enemies by 25%. Scaffold will send out a hook at enemy heroes in range and pull them several times while dealing 150 (+30% Total Physical Attack) Physical Damage each time.
 
+## Terizla patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#terizla)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/terizla-2.webp)Skill 2_▲_
+
+-   Third Strike Base Damage225/270/315/360/405/450→225/270/320/375/435/500
+
+#### ![](/images/mlbb/skills/terizla-3.webp)Ultimate_▲_
+
+-   Ground Slam Base Damage300/450/600→300/450/700
+-   Pull Base Damage150/200/250→150/200/300
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#terizla)April 22, 2026_▲_Buff
+
+We've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.
+
+#### Attribute_▲_
+
+-   Note: Removed Mana.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Terizla counters
 
 ### Who counters Terizla
@@ -376,3 +401,7 @@ Tier C, #108 of 133 heroes and #19 among tanks. The tier counts how often the he
 What is the best build for Terizla?
 
 The most popular ranked build: War Axe, Queen's Wings and Oracle as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Flicker. It wins 57.11% of matches.
+
+When was Terizla last changed?
+
+In patch 2.1.67 (April 22, 2026) Terizla was buffed. The test server (2.2.34) already has another buff coming.

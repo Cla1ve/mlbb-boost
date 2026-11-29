@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,26 @@ Ling leaps into the air, becoming invincible and gaining 10% extra Movement Spee
 
 Four Tempest of Blades will also appear on the edge of the Sword Field. Ling can touch them to reduce the cooldown of Finch Poise by 4s, reset the cooldown of Defiant Sword, and gain 25 Lightness Points.
 
+## Ling patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#ling)June 17, 2026_▲_Buff
+
+Slightly improved the hero's early-to-mid game jungling clear speed and damage.
+
+#### Attribute_▲_
+
+-   Basic Attack Speed1.02→1.15
+
+#### ![](/images/mlbb/skills/ling-2.webp)Skill 2_▲_
+
+-   Cooldown2.5s at all levels→2.5-2s
+
+#### ![](/images/mlbb/skills/ling-3.webp)Ultimate_▲_
+
+-   Briefly reveals the position of enemy heroes hit.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Ling counters
 
 ### Who counters Ling
@@ -382,3 +402,7 @@ Tier B, #61 of 133 heroes and #11 among assassins. The tier counts how often the
 What is the best build for Ling?
 
 The most popular ranked build: Berserker's Fury, Haas's Claws and Endless Battle as core items, the Assassin emblem with Fatal, Seasoned Hunter and War Cry, and Retribution. It wins 57.78% of matches.
+
+When was Ling last changed?
+
+In patch 2.1.88 (June 17, 2026) Ling was buffed.

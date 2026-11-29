@@ -1,0 +1,316 @@
+{
+ "server": "test",
+ "version": "2.1.52",
+ "slug": "2-1-52-advanced",
+ "title": "Patch Notes 2.1.52",
+ "summary": "Advanced server update revamping Aulus and testing Floryn, Lukas, Miya, Aamon, Sora and multiple battlefield adjustments.",
+ "released": "2026-01-17",
+ "sourceUpdated": "2026-06-25T03:58:34.727Z",
+ "sections": [
+  {
+   "key": "revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "info",
+     "summary": "> Hero Feature: A sustained Fighter who weaves Basic Attacks between skills. In this revamp design for Aulus, we aim to resolve the following issues and make optimizations:",
+     "body": ">\nHero Feature: A sustained Fighter who weaves Basic Attacks between skills.\nIn this revamp design for Aulus, we aim to resolve the following issues and make optimizations:\n1- Aulus was too reliant on Basic Attacks and lacked pursuit ability. Therefore, we have added a high-damage movement skill to improve his early-game strength and late-game pursuit ability.\n2- Aulus's Ultimate feels disconnected from his other skills. In this revamp, we've given him a brand-new Ultimate to improve his ability to charge into battle and slay enemies.\n3- We've added new mechanics to Skill 1 to give it higher potential.\n[Passive - Fighting Spirit]\nEach time Aulus casts a skill, he gains an enhanced Basic Attack. This effect can stack up to 3 times.\n[Skill 1 - Aulus, Charge!]\nAulus increases his Movement Speed for 5s. If Aulus does not perform a Basic Attack or receive high-level control effects within 2s, he gains Control Immunity for the remaining duration.\n[Skill 2 - The Power of Axe]\nAulus dashes forward and slashes enemies in front, dealing damage. If he hits an enemy, he can cast this skill again.\n[Ultimate - Undying Fury]\nAulus continuously swings his axe to slash nearby enemies, then into the air and smashes the target direction, dealing massive damage to enemies in a large area. During this skill, Aulus gains Damage Reduction and Movement Speed.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aamon",
+     "title": "Aamon",
+     "type": "nerf",
+     "summary": "Fixed some issues and reduced his damage against high-HP targets. [Ultimate] (↓) Fixed an issue where the actual damage and shard count of Aamon's Ultimate did not match the displayed values.",
+     "body": "Fixed some issues and reduced his damage against high-HP targets.\n[Ultimate] (↓)\nFixed an issue where the actual damage and shard count of Aamon's Ultimate did not match the displayed values.\nMinimum Damage Per Shard: 45-55 (+12% Total Magic Power) >> 35-45 (+10% Total Magic Power)\nMaximum Damage Per Shard: 75-90 (+20% Total Magic Power) >> 70-90 (+20% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": "Increased the bonus that Equipment [Flower of Hope] grants to teammates. [Passive] (↑) Flower of Hope: +5% Adaptive Attack >> +8% Adaptive Attack",
+     "body": "Increased the bonus that Equipment [Flower of Hope] grants to teammates.\n[Passive] (↑)\nFlower of Hope: +5% Adaptive Attack >> +8% Adaptive Attack\nFlower of Hope Damage: 60 (+ 30% Total Physical Attack) (+ 30% Total Magic Power) >> 60 (+ 4* Hero Level) (+40% Total Physical Attack) (+ 30% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "nerf",
+     "summary": "After the buff, Hanzo's Ultimate posed too great a threat to the backline in the mid to late game, so we've reduced its cooldown growth. [Ultimate] (↓) Cooldown: 24-12s >> 24-16s",
+     "body": "After the buff, Hanzo's Ultimate posed too great a threat to the backline in the mid to late game, so we've reduced its cooldown growth.\n[Ultimate] (↓)\nCooldown: 24-12s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "Reverted some adjustments from the last patch. [Skill 1] (↑) Extra Damage Against Creeps: 180% >> 160%",
+     "body": "Reverted some adjustments from the last patch.\n[Skill 1] (↑)\nExtra Damage Against Creeps: 180% >> 160%",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": "Lukas's strength has improved significantly since the last buff, but his laning ability is still slightly weak, especially his HP Regen. [Skill 1] (↑) Effect Adjustment: Recover 8% Max HP when hitting a hero >> Recover 8% Max HP when hitting a hero or minion.",
+     "body": "Lukas's strength has improved significantly since the last buff, but his laning ability is still slightly weak, especially his HP Regen.\n[Skill 1] (↑)\nEffect Adjustment: Recover 8% Max HP when hitting a hero >> Recover 8% Max HP when hitting a hero or minion.",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "buff",
+     "summary": "Adjusted Marcel's stats in the early and late game. [Passive] (↑) Clemar's True Damage & Shield: 3-6% Max HP >> 5% Max HP",
+     "body": "Adjusted Marcel's stats in the early and late game.\n[Passive] (↑)\nClemar's True Damage & Shield: 3-6% Max HP >> 5% Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "miya",
+     "title": "Miya",
+     "type": "buff",
+     "summary": "Further increased Miya's survivability. [Ultimate] (↑) Cooldown: 46-26s >> 30-20s",
+     "body": "Further increased Miya's survivability.\n[Ultimate] (↑)\nCooldown: 46-26s >> 30-20s",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": "To improve the low pick rate of Obsidia's Attack Speed build, we've increased the growth of Bone Shard speed based on Attack Speed, allowing Attack Speed to boost Bone Shard's performance. Meanwhile, to balance her late-game strength, we've reduced Bone Shard Base Damage. [Passive] (~)",
+     "body": "To improve the low pick rate of Obsidia's Attack Speed build, we've increased the growth of Bone Shard speed based on Attack Speed, allowing Attack Speed to boost Bone Shard's performance.\nMeanwhile, to balance her late-game strength, we've reduced Bone Shard Base Damage.\n[Passive] (~)\nBone Shard Speed: 18-22 >> 15-45 (scales with Attack Speed, capped at 5.0)\nBone Shard Speed Growth: Every 10% Attack Speed increases Bone Shard speed by 0.1 >> Every 10% Attack Speed increases Bone Shard speed by 0.75\nBone Shard Damage: 7% Total Physical Attack (inherits 7% Attack Effects) >> 6% Total Physical Attack (inherits 6% Attack Effects)",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "nerf",
+     "summary": "Sora's Crowd Control should be decisive and used at key moments, while his entry capabilities should be frequent and fatal. Therefore, we've adjusted the cooldown of his Ultimate in different forms. [Ultimate] (↓) Thunder Form's Cooldown: 24-16s >> 20-14s",
+     "body": "Sora's Crowd Control should be decisive and used at key moments, while his entry capabilities should be frequent and fatal. Therefore, we've adjusted the cooldown of his Ultimate in different forms.\n[Ultimate] (↓)\nThunder Form's Cooldown: 24-16s >> 20-14s\nTorrent Form's Cooldown: 24-16s >> 32-24s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "suyou",
+     "title": "Suyou",
+     "type": "buff",
+     "summary": "Improved the hero's skill casting flexibility in the mid to late game. [Skill 1] (↑) Cooldown: 8s at all levels >> 9-7s",
+     "body": "Improved the hero's skill casting flexibility in the mid to late game.\n[Skill 1] (↑)\nCooldown: 8s at all levels >> 9-7s\n[Skill 2] (↑)\nCooldown: 8s at all levels >> 9-7s\n[Ultimate] (↑)\nCooldown: 8s at all levels >> 9-7s",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "yu-zhong",
+     "title": "Yu Zhong",
+     "type": "nerf",
+     "summary": "Slightly reduced his dominance in the early to mid game. [Passive] (↓) Base Damage per Sha Residue Stack: 30 >> 10",
+     "body": "Slightly reduced his dominance in the early to mid game.\n[Passive] (↓)\nBase Damage per Sha Residue Stack: 30 >> 10",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "war-axe",
+     "title": "War Axe",
+     "type": "buff",
+     "summary": "Revamped Aulus returns with the reforged War Axe. [Attribute] (↑) 8% Spell Vamp >> 8% Hybrid Lifesteal",
+     "body": "Revamped Aulus returns with the reforged War Axe.\n[Attribute] (↑)\n8% Spell Vamp >> 8% Hybrid Lifesteal",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustment",
+   "title": "System Adjustment",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "in-match-system-adjustments",
+     "title": "In-Match System Adjustments",
+     "type": "info",
+     "summary": "[In-Match Features] 1- Added an Equipment Pre-Order feature when you have 6 pieces of equipment. You can pre-order a 7th item and select a current item to replace. The Gold cost for the replacement is displayed next to the button. Once pre-ordered, a Quick Buy button will appear on the main screen when you have enough Gold. Tap to replace instantly. 2- You can now instantly replace Boots and Active Equipment on the Equipment screen.",
+     "body": "[In-Match Features]\n1- Added an Equipment Pre-Order feature when you have 6 pieces of equipment. You can pre-order a 7th item and select a current item to replace. The Gold cost for the replacement is displayed next to the button. Once pre-ordered, a Quick Buy button will appear on the main screen when you have enough Gold. Tap to replace instantly.\n2- You can now instantly replace Boots and Active Equipment on the Equipment screen.",
+     "link": {
+      "type": "system",
+      "slug": "in-match-system-adjustments",
+      "name": "In-Match System Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustment",
+   "title": "Mode Adjustment",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "mode-update-frozen-sea-showdown",
+     "title": "Mode Update: [Frozen Sea Showdown",
+     "type": "info",
+     "summary": "[Update Content] 1- Hooks will no longer be blocked by allies on your side. 2- Added a new type of Crab: White Speed Crab. Defeating it to gain Black Shoes and Deflection Shield skills.",
+     "body": "[Update Content]\n1- Hooks will no longer be blocked by allies on your side.\n2- Added a new type of Crab: White Speed Crab. Defeating it to gain Black Shoes and Deflection Shield skills.\n3- Defeating the original Blue Crab still grants Thunderbolt and Gravity Hammer. Destroy Chests still grants Ale and Mystic Reach.\n4- Glacial Chests will now always show their HP bars.\n5- In addition to increasing hero size, hook range, and hook size, each stack of Glacial Hook now grants an extra 5% Movement Speed.\n6- Reduced Flicker's blink distance by 1 unit. It can no longer be used to cross the river.\n7- Reduced hero's Base HP by 25%. Shortened the knockback duration and Control Duration.\n8- When either side's score exceeds 25, every score change will trigger a global notification that the match is ending soon.",
+     "link": {
+      "type": "other",
+      "slug": "mode-update-frozen-sea-showdown",
+      "name": "Mode Update: [Frozen Sea Showdown"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  }
+ }
+}

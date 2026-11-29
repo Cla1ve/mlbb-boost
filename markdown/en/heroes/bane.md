@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -336,6 +336,22 @@ Bane summons a school of sharks to charge in the target direction, dealing 700 (
 
 This skill deals 40% damage to turrets.
 
+## Bane patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#bane)April 22, 2026_◆_Adjusted
+
+We have revamped the art concept for the skill Ale so its new visual effects better fit Bane's background story. The skill has also been renamed to Sea Ink.
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#bane)November 4, 2025_▼_Nerf
+
+We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in Magic builds and is difficult to counter. To address this, we've reduced its Magic Power Bonus when fully charged.
+
+#### ![](/images/mlbb/skills/bane-2.webp)Skill 2_▼_
+
+-   Magic Power Bonus When Fully Charged250%→200%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Bane counters
 
 ### Who counters Bane
@@ -387,3 +403,7 @@ Tier C, #97 of 133 heroes and #31 among fighters. The tier counts how often the 
 What is the best build for Bane?
 
 The most popular ranked build: Hunter Strike, War Axe and Sea Halberd as core items, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition, and Flicker. It wins 50.46% of matches.
+
+When was Bane last changed?
+
+In patch 2.1.67 (April 22, 2026) Bane was adjusted.

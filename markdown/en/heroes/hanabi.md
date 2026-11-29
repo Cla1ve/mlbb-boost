@@ -27,7 +27,7 @@ Ban rate
 
 1.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,34 @@ Cooldown **40 Mana Cost: 120 s**
 
 Hanabi throws Higanbana in the targeted direction, dealing 300 (+50% Total Physical Attack) Physical Damage to the first enemy hero hit and immobilizing them for 0.8s. After 1s, Higanbana will bloom at the location of the first hit, dealing 300 (+50% Total Physical Attack) Physical Damage to nearby enemies. Subsequent hits on the same target decay to 30% damage.
 
+## Hanabi patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#hanabi)September 16, 2026_▼_Nerf
+
+Hanabi dealt excessive damage to a single target through consecutive Petal Blade bounces in small-scale team fights. To preserve her single-target poke during the laning phase, we haven't changed her base bounce damage. Instead, we've added a bounce damage falloff: when a Basic Attack or skill bounces repeatedly hits the same target, subsequent bounces deal less damage, limiting her sustained output against a single target within a short time.
+
+#### ![](/images/mlbb/skills/hanabi-0.webp)Passive_▼_
+
+-   New Effect: When Hanabi's Basic Attack or skill bounces hit the same target repeatedly, subsequent bounces deal 30% less damage.
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#hanabi)April 22, 2026_▼_Nerf
+
+Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
+
+#### Attribute_▲_
+
+-   HP Growth128→130
+
+#### ![](/images/mlbb/skills/hanabi-1.webp)Skill 1_▼_
+
+-   Mana Cost35-60→75-100
+
+#### ![](/images/mlbb/skills/hanabi-2.webp)Skill 2_▼_
+
+-   Mana Cost35-60→50-75
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Hanabi counters
 
 ### Who counters Hanabi
@@ -377,3 +405,7 @@ Tier B, #44 of 133 heroes and #7 among marksmen. The tier counts how often the h
 What is the best build for Hanabi?
 
 The most popular ranked build: Corrosion Scythe, Golden Staff and Demon Hunter Sword as core items, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder, and Aegis. It wins 59.44% of matches.
+
+When was Hanabi last changed?
+
+In patch 2.2.16 (September 16, 2026) Hanabi was nerfed.

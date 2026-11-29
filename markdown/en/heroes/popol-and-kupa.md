@@ -27,7 +27,7 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -348,6 +348,92 @@ Popol and Kupa enter the Enraged state for 9s.
 
 During this time, Kupa turns into Alpha Wolf Form.
 
+## Popol and Kupa patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#popol-and-kupa)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1_▲_
+
+-   Popol loses the Attack Speed bonus on this skill.
+-   Spear base damage80–125→120–180
+-   Kupa’s bite base damage40–100→100–160
+
+#### ![](/images/mlbb/skills/popol-and-kupa-2.webp)Skill 2_▲_
+
+-   Base shield240–330→350 at all levels
+-   When Kupa returns, he removes slow effects from Popol.
+
+#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#popol-and-kupa)November 12, 2026_▼_Nerf
+
+Slightly reduced Popol and Kupa's strength as a Jungler.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-0.webp)Passive_▼_
+
+-   Kupa's Extra Damage to Creeps77 + 3\*Hero Level→70
+
+#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1_▼_
+
+-   Attack Speed Gained per Mark Stack6%-10%→6%
+
+#### ![](/images/mlbb/skills/popol-and-kupa-2.webp)Skill 2_▼_
+
+-   Extra Movement Speed250-400→250-355
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#popol-and-kupa)November 11, 2026_✦_Revamp
+
+Hero Feature: A marksman who fights alongside Kupa and uses traps to control the battlefield. With this revamp, we aim to address the following issues and improve Popol and Kupa's overall gameplay experience:
+
+Popol and Kupa previously lacked mobility and had limited skill combo potential. To address this, we've enhanced their coordinated attacks and enabled Popol to ride Kupa to pursue enemies or retreat.
+
+Previously, Popol had to fight without his companion for too long after Kupa was defeated. To address this, we've enhanced Kupa's scaling and HP Regen.
+
+We've enhanced the traps' area denial and utility, enabling them to reduce enemies' Physical Defense. We've also increased the maximum number of traps that can be active at the same time.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-0.webp)Passive - We Are Friends
+
+-   Kupa's HP scales with Popol's level, and it inherits Popol's other attributes and equipment effects.
+-   Kupa continuously recovers HP while out of combat. If Kupa falls, Popol can pray to bring Kupa back to the battlefield. Kupa deals extra True Damage to creeps.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1 - Bite 'em, Kupa!
+
+-   Popol throws a spear at the target enemy, dealing damage, and commands Kupa to lunge at the target and bite them, greatly slowing them.
+-   In Alpha Wolf Form, Kupa strikes the target area, knocking nearby enemies airborne and dealing increased damage.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-2.webp)Skill 2 - Kupa, Help!
+
+-   Popol calls Kupa back to his side, gaining a shield. He can then ride Kupa to move rapidly, during which Kupa continuously recovers HP.
+-   In Alpha Wolf Form, Popol gains a stronger shield, and Kupa recovers to full HP while mounted.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-3.webp)Skill 3 - Popol's Surprise
+
+-   Popol sets a trap at the target location that briefly immobilizes the enemy who steps on it. It then explodes and creates a frost zone that slows enemies within.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-4.webp)Ultimate - We Are Angry!
+
+-   Popol and Kupa enter the Enraged state for 9s.
+-   Kupa immediately recovers to full HP and transforms into Alpha Wolf Form, gaining extra Max HP and enhancing his other skills.
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#popol-and-kupa)April 22, 2026_◆_Adjusted
+
+Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
+
+#### Attributes_▼_
+
+-   Base HP2300→2260
+-   Base Physical Defense17→16
+
+#### ![](/images/mlbb/skills/popol-and-kupa-2.webp)Skill 2_▲_
+
+-   Mana Cost80-110→50-80
+
+#### ![](/images/mlbb/skills/popol-and-kupa-4.webp)Ultimate_◆_
+
+-   Mana Cost60-30→50 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Popol and Kupa counters
 
 ### Who counters Popol and Kupa
@@ -399,3 +485,7 @@ Tier C, #111 of 133 heroes and #21 among marksmen. The tier counts how often the
 What is the best build for Popol and Kupa?
 
 The most popular ranked build: Sea Halberd, Windtalker and Blade of Despair as core items, the Assassin emblem with Thrill, Weapons Master and Quantum Charge, and Flicker. It wins 52.91% of matches.
+
+When was Popol and Kupa last changed?
+
+In patch 2.2.23 (November 11, 2026) Popol and Kupa was revamped. The test server (2.2.36) already has another buff coming.

@@ -1,0 +1,387 @@
+{
+ "server": "test",
+ "version": "1.9.78",
+ "slug": "1-9-78-advanced",
+ "title": "Patch Notes 1.9.78",
+ "summary": "Advanced Server update changing Resilience and healing-reduction rules, then retuning sustain heroes, equipment and Revitalize.",
+ "released": "2025-04-18",
+ "sourceUpdated": "2026-06-25T04:40:17.783Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we've enhanced the Resilience attribute to reduce the duration of Airborne control effects. However, we've also decreased the Resilience provided by certain equipment. Additionally, we find that the Healing Reduction effect from equipment is currently too strong, creating a large performance gap for heroes who heavily rely on healing based on whether the enemies purchase equipment with this effect. Therefore, we are reducing the Healing Reduction effect, whi...",
+     "body": "In this patch, we've enhanced the Resilience attribute to reduce the duration of Airborne control effects. However, we've also decreased the Resilience provided by certain equipment. Additionally, we find that the Healing Reduction effect from equipment is currently too strong, creating a large performance gap for heroes who heavily rely on healing based on whether the enemies purchase equipment with this effect. Therefore, we are reducing the Healing Reduction effect, while also adjusting heroes, equipment, and skills with overly high healing to maintain balance.\nWe will continue to monitor the effects of these two changes in the Advanced Server and make corresponding adjustments.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "kalea",
+     "title": "Kalea",
+     "type": "nerf",
+     "summary": "Following the Resilience adjustments, this attribute now reduces the duration of most Airborne control effects (except for Kalea). For balance, we'll be implementing other nerfs to Kalea. [Passive] (↓) Removed the knocking back effect from the first Enhanced Basic Attack.",
+     "body": "Following the Resilience adjustments, this attribute now reduces the duration of most Airborne control effects (except for Kalea). For balance, we'll be implementing other nerfs to Kalea.\n[Passive] (↓)\nRemoved the knocking back effect from the first Enhanced Basic Attack.\n[Skill 2) (↓)\nLeaping Distance after Colliding with an Obstacle during Charge: 5 >> 4.5\n[Ultimate] (↓)\nSlamming Distance: 5.5 >> 5\n[Lylia] (↑)\nWe hope the Ultimate can better serve as a survival skill. Meanwhile, we've narrowed the gap in skill frequency between early and late game, as well as reduced the damage difference of Gloom across levels.\n[Skill 2] (↑)\nCooldown: 9.8-5s >> 6s at all levels\nDamage: 220-370 + 100% of Magic Power >> 220-430 + 115% of Total Magic Power Gloom Damage Growth per Level: 30% >> 20%\n[Ultimate] (↑)\nNew Effect: Removes debuffs from self when casting this skill.\n[Kadita] (↑)\nOptimized the control experience of each skill to make it more comfortable for her to chain combos.\n[Skill 1] (~)\nDashing Speed: 10 > 8\nMana Cost: 80-130 >> 55-80\n[Skill 2] (↑)\nAirborne Delay: 1.1s >> 0.8s\nMana Cost: 90-140 >> 75-100\n[Ultimate] (↑)\nForeswing: 0.7s >> 0.5s\n[Chang'e] (~)\nIncreased Ultimate casting frequency while reducing Magic Bonus.\n[Ultimate] (~)\nCooldown: 36-30s >> 24-20s\nMagic Bonus: 33% >> 21%\n[Estes] (~)\nFollowing adjustments to the equipment with Healing Reduction effect, reduced the HP Regen of this skill.\nWe want to expand Estes's utility beyond healing, so we've added an effect that increases an ally's Hybrid Defense.\n[Skill 1] (↑)\nBasic Healing: 250-325 + 110% of Total Magic Power >> 200-325 + 110% of Total Magic Power Sustained Healing: 325-400 + 60% of Total Magic Power >> 250-400 + 60% of Total Magic Power\nNew Effect: Increases the linked ally's Hybrid Defense by 20-45.\n[Ultimate] (↓)\nEnhanced Skill 1 Basic Healing: 500-700 + 220% of Total Magic Power >> 400-650 + 220% of Total Magic Power\nEnhanced Skill 1 Sustained Healing: 1170-1470 + 210% of Total Magic Power >> 900-1500 + 225% of Total Magic Power\nSelf Healing: 1230-1470 + 210% of Total Magic Power >> 1020-1500 + 225% of Total Magic Power\n[Mathilda] (↓)\nFollowing adjustments to the equipment with Healing Reduction effect, reduced Skill 2 Shield value.\n[Skill 2]\nSelf Shield: 350-800 >> 350-600\nAllied Hero Shield: 60% >> 50%\n[Floryn] (~)\nWe want Floryn's Ultimate to be more counterable for enemies, while still preserving its uniqueness as a healing skill.\n[Ultimate] (~)\nRemoved Effect: Removes all allies' Healing Reduction effects upon activation.\nNew Effect: Increases all allies Healing Received by 20% upon activation",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system",
+   "title": "Battlefield & System",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "major-adjustments-battlefield-effect-test",
+     "title": "Major Adjustments (Battlefield Effect Test)",
+     "type": "info",
+     "summary": "The 2025 New Battlefield Effects are coming again!!! The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We will also test 2 new battlefield effects this time. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through (Layia's Workshop). The battlefield effect rules are as follows: The battlefield effect gameplay is only availa...",
+     "body": "The 2025 New Battlefield Effects are coming again!!! The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We will also test 2 new battlefield effects this time. We hope you'll try them out and share your feedback with us. We'll keep communicating with you through (Layia's Workshop).\nThe battlefield effect rules are as follows:\nThe battlefield effect gameplay is only available in Pick & Ban matches in the Ranked mode, and the battlefield effect for each match is random.\nAfter matchmaking is successful, you'll be notified of the battlefield effect for the current match. The battlefield effect description can still be viewed during the Pick & Ban phase.\nThe battlefield effect will activate immediately when the match starts and remain active until the end of the match.\nThe Battlefield Effects tested in this patch are as follows:\nBoulder Shatter: Multiple obstacles on the map become thinned or broken, making them easier to pass through. Heroes without movement skills can now move more freely.\nDanger at Every Turn: Existing bushes on the map are extended and new ones are added, providing more opportunities for ambush.\nFree Roaming: Two rapid movement devices have been added near the Base, enabling quick returns to lanes or flanking enemies during Base defense.\nRushing Torrent: The River's speed-up effect now extends into parts of the Jungle Area. When the Turtle/Lord is alive, the river will permanently flow toward their location, making it easier for heroes to participate in contests for the neutral map objectives.\nLing will be temporarily unavailable when this feature is enabled. We will fix the related issues as soon as possible and make this hero available in a future Patch.",
+     "link": {
+      "type": "system",
+      "slug": "major-adjustments-battlefield-effect-test",
+      "name": "Major Adjustments (Battlefield Effect Test)"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "glowing-wand-sea-halberd-dominance-ice",
+     "title": "Glowing Wand] & [Sea Halberd] & [Dominance Ice",
+     "type": "nerf",
+     "summary": "We find that the Healing Reduction effect from equipment is currently too strong, creating a large performance gap for heroes who heavily rely on healing based on whether the enemies purchase equipment with this effect. Therefore, we are reducing the Healing Reduction effect, while also adjusting heroes, equipment, and skills with overly high healing to maintain balance. Healing Reduction Effect: 50% >> 40%",
+     "body": "We find that the Healing Reduction effect from equipment is currently too strong, creating a large performance gap for heroes who heavily rely on healing based on whether the enemies purchase equipment with this effect. Therefore, we are reducing the Healing Reduction effect, while also adjusting heroes, equipment, and skills with overly high healing to maintain balance.\nHealing Reduction Effect: 50% >> 40%",
+     "link": {
+      "type": "item",
+      "slug": "glowing-wand-sea-halberd-dominance-ice",
+      "name": "Glowing Wand] & [Sea Halberd] & [Dominance Ice"
+     },
+     "image": null
+    },
+    {
+     "id": "ares-belt",
+     "title": "Ares Belt",
+     "type": "adjust",
+     "summary": "Price: 900 >> 700 Max HP: 770 >> 600",
+     "body": "Price: 900 >> 700\nMax HP: 770 >> 600",
+     "link": {
+      "type": "item",
+      "slug": "ares-belt",
+      "name": "Ares Belt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/dbcbf1b6-39d6-48e7-a19e-eb62e6e1239b-ares-belt-icon-1242-1.png"
+    },
+    {
+     "id": "brute-force-breastplate",
+     "title": "Brute Force Breastplate",
+     "type": "buff",
+     "summary": "While this equipment has been underperforming in the current patch, we believe its intended role is appropriate. Therefore, we have significantly enhanced its effects. [Attributes] (~) Max HP: 600 >> 800",
+     "body": "While this equipment has been underperforming in the current patch, we believe its intended role is appropriate. Therefore, we have significantly enhanced its effects.\n[Attributes] (~)\nMax HP: 600 >> 800\nPrice: 1870 >> 2070\n[Unique Passive - Brute Force] (↑)\nResilience at Max Stacks: 15% >> 25%\nAdjusted build path; now requires an Ares Belt to build.",
+     "link": {
+      "type": "item",
+      "slug": "brute-force-breastplate",
+      "name": "Brute Force Breastplate"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7655d446-68e2-4a02-9758-05489ab858ce-brute-force-breastplate-icon-1242-1.png"
+    },
+    {
+     "id": "queen-s-wings",
+     "title": "Queen's Wings",
+     "type": "adjust",
+     "summary": "Max HP: 600 >> 750 Adaptive Attack: 40 >> 30 Adjusted build path; now requires an Ares Belt to build.",
+     "body": "Max HP: 600 >> 750\nAdaptive Attack: 40 >> 30\nAdjusted build path; now requires an Ares Belt to build.",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    },
+    {
+     "id": "cursed-helmet",
+     "title": "Cursed Helmet",
+     "type": "adjust",
+     "summary": "Adjusted build path; now requires an Ares Belt to build.",
+     "body": "Adjusted build path; now requires an Ares Belt to build.",
+     "link": {
+      "type": "item",
+      "slug": "cursed-helmet",
+      "name": "Cursed Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4a0c4dab-752f-4146-b5de-6226ff138f8b-cursed-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "twilight-armor",
+     "title": "Twilight Armor",
+     "type": "buff",
+     "summary": "Adjusted build path; now requires 2 Ares Belts to build. [Unique Passive - Redemption] (New) When incoming damage reduces HP below 30%, recover 20% Max HP over the next 4s. This effect has a 60s cooldown.",
+     "body": "Adjusted build path; now requires 2 Ares Belts to build.\n[Unique Passive - Redemption] (New)\nWhen incoming damage reduces HP below 30%, recover 20% Max HP over the next 4s. This effect has a 60s cooldown.",
+     "link": {
+      "type": "item",
+      "slug": "twilight-armor",
+      "name": "Twilight Armor"
+     },
+     "image": null
+    },
+    {
+     "id": "guardian-helmet",
+     "title": "Guardian Helmet",
+     "type": "buff",
+     "summary": "Max HP: 1550 >> 1800 Price: 2200 > 2500 Adjusted build path; now requires 3 Ares Belts to build.",
+     "body": "Max HP: 1550 >> 1800\nPrice: 2200 > 2500\nAdjusted build path; now requires 3 Ares Belts to build.",
+     "link": {
+      "type": "item",
+      "slug": "guardian-helmet",
+      "name": "Guardian Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a20aeb60-9532-487a-ac4b-cd081c980028-guardian-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "thunder-belt",
+     "title": "Thunder Belt",
+     "type": "nerf",
+     "summary": "As this equipment provides high Hybrid Defense, we have slightly reduced its Max HP. Max HP: 800 >> 600",
+     "body": "As this equipment provides high Hybrid Defense, we have slightly reduced its Max HP.\nMax HP: 800 >> 600",
+     "link": {
+      "type": "item",
+      "slug": "thunder-belt",
+      "name": "Thunder Belt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/175b5d05-d705-4d95-956e-78013df1b6f4-thunder-belt-icon-1242-1.png"
+    },
+    {
+     "id": "immortality",
+     "title": "Immortality",
+     "type": "buff",
+     "summary": "Max HP: 800 >> 850 Adjusted build path, now requires an additional [Vitality Crystal] to build.",
+     "body": "Max HP: 800 >> 850\nAdjusted build path, now requires an additional [Vitality Crystal] to build.",
+     "link": {
+      "type": "item",
+      "slug": "immortality",
+      "name": "Immortality"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c63605df-9be1-4442-a2d1-8044438bd9a8-immortality-icon-1242-1.png"
+    },
+    {
+     "id": "tough-boots",
+     "title": "Tough Boots",
+     "type": "nerf",
+     "summary": "Reduced the Resilience provided to align with the Resilience rule adjustments. [Unique Passive - Fortitude] (↓) CC Duration Reduction: 30% >> 25%",
+     "body": "Reduced the Resilience provided to align with the Resilience rule adjustments.\n[Unique Passive - Fortitude] (↓)\nCC Duration Reduction: 30% >> 25%",
+     "link": {
+      "type": "item",
+      "slug": "tough-boots",
+      "name": "Tough Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/43a21b3e-693c-4ab8-8172-870a0d0c7902-tough-boots-icon-1242-1.png"
+    },
+    {
+     "id": "rapid-boots",
+     "title": "Rapid Boots",
+     "type": "buff",
+     "summary": "We aim to enhance this equipment's utility by providing additional HP Regen to help roaming heroes maintain their condition better.",
+     "body": "We aim to enhance this equipment's utility by providing additional HP Regen to help roaming heroes maintain their condition better.",
+     "link": {
+      "type": "item",
+      "slug": "rapid-boots",
+      "name": "Rapid Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/49ae4431-7d93-46b9-a05a-d2edb56711f6-rapid-boots-icon-1242-1.png"
+    },
+    {
+     "id": "attributes",
+     "title": "Attributes",
+     "type": "buff",
+     "summary": "New Effect: +12 HP Regen Price: 750 >> 700 Adjusted build path, now requires two additional Healing Necklaces.",
+     "body": "New Effect: +12 HP Regen\nPrice: 750 >> 700\nAdjusted build path, now requires two additional Healing Necklaces.",
+     "link": {
+      "type": "item",
+      "slug": "attributes",
+      "name": "Attributes"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessing-dire-hit",
+     "title": "Roaming Blessing - Dire Hit",
+     "type": "buff",
+     "summary": "Significantly increased trigger frequency. Cooldown: 30s >> 15s",
+     "body": "Significantly increased trigger frequency.\nCooldown: 30s >> 15s",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    },
+    {
+     "id": "roaming-blessing-favor",
+     "title": "Roaming Blessing - Favor",
+     "type": "nerf",
+     "summary": "Following adjustments to the equipment with Healing Reduction effect, slightly reduced trigger frequency. Cooldown: 10s > 15s",
+     "body": "Following adjustments to the equipment with Healing Reduction effect, slightly reduced trigger frequency.\nCooldown: 10s > 15s",
+     "link": {
+      "type": "item",
+      "slug": "favor",
+      "name": "Favor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c127e786-af7a-4e60-972b-28c5730e1ae4-favor-icon-1242-1.png"
+    },
+    {
+     "id": "rock-potion",
+     "title": "Rock Potion",
+     "type": "adjust",
+     "summary": "Removed Effect: 25% CC Duration Reduction New Effect: 10% Damage Reduction",
+     "body": "Removed Effect: 25% CC Duration Reduction\nNew Effect: 10% Damage Reduction",
+     "link": {
+      "type": "item",
+      "slug": "rock-potion",
+      "name": "Rock Potion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/641645b9-7c52-4a8b-9f4c-6df78bedea73-rock-potion-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-battlefield-adjustments",
+   "title": "Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battle-spell",
+     "title": "Battle Spell",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Spell",
+     "link": {
+      "type": "system",
+      "slug": "battle-spell",
+      "name": "Battle Spell"
+     },
+     "image": null
+    },
+    {
+     "id": "resilience",
+     "title": "Resilience",
+     "type": "buff",
+     "summary": "This attribute now reduces the duration of Airborne control effects (except for Saber and Kalea, whose Airborne durations are closely tied to their skill mechanics). Kalea has been performing a bit too well in the current patch, and we plan to tone her down.",
+     "body": "This attribute now reduces the duration of Airborne control effects (except for Saber and Kalea, whose Airborne durations are closely tied to their skill mechanics).\nKalea has been performing a bit too well in the current patch, and we plan to tone her down.",
+     "link": {
+      "type": "system",
+      "slug": "resilience",
+      "name": "Resilience"
+     },
+     "image": null
+    },
+    {
+     "id": "other",
+     "title": "Other",
+     "type": "fix",
+     "summary": "Optimized the red-flash hit indicator feature: When players successfully hit a target, the target’s model will briefly change color to provide better visual feedback for successful hits The changes for Helcurt, Aamon, Arlott, Minsitthar, Rafaela, Lesley, and Ixia have been re-launched on the Advanced Server. Fixed an issue where the enhanced Basic Attack indicators for certain heroes and their skins wouldn't expand after purchasing Malefic Gun. Affected heroes: Lesley, Khu...",
+     "body": "Optimized the red-flash hit indicator feature: When players successfully hit a target, the target’s model will briefly change color to provide better visual feedback for successful hits\nThe changes for Helcurt, Aamon, Arlott, Minsitthar, Rafaela, Lesley, and Ixia have been re-launched on the Advanced Server.\nFixed an issue where the enhanced Basic Attack indicators for certain heroes and their skins wouldn't expand after purchasing Malefic Gun. Affected heroes: Lesley, Khufra, Khaleed, Nolan, Chip, Lukas, Layla, Saber, Yu Zhong, Kimmy, and Kalea.",
+     "link": {
+      "type": "system",
+      "slug": "other",
+      "name": "Other"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "revitalize",
+     "title": "Revitalize",
+     "type": "nerf",
+     "summary": "Following adjustments to the equipment with Healing Reduction effect, slightly reduced this skill's healing effect. Healing Received: 25% >> 20%",
+     "body": "Following adjustments to the equipment with Healing Reduction effect, slightly reduced this skill's healing effect.\nHealing Received: 25% >> 20%",
+     "link": {
+      "type": "spell",
+      "slug": "revitalize",
+      "name": "Revitalize"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/761d061e-b4db-47b3-b15b-0d692ddae188-revitalize-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "lobby-id",
+     "title": "Lobby ID",
+     "type": "info",
+     "summary": "The Lobby ID feature is live: You can now instantly generate a Lobby ID in your lobby. Other players can join your lobby directly by entering the corresponding Lobby ID The generated Lobby ID will be displayed at the top of the lobby and can be copied with one tap.",
+     "body": "The Lobby ID feature is live:\nYou can now instantly generate a Lobby ID in your lobby. Other players can join your lobby directly by entering the corresponding Lobby ID\nThe generated Lobby ID will be displayed at the top of the lobby and can be copied with one tap.\nOther players can also join by pasting the Lobby ID directly.",
+     "link": {
+      "type": "system",
+      "slug": "lobby-id",
+      "name": "Lobby ID"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/25/2025 05:01:00 to 05/02/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Kimmy, Gatotkaca, Natan, Zhuxin, Minsitthar, Lolita, Khufra, Faramis 6 Extra StarLight Member Heroes: Minotaur, Alucard, Ruby, Suyou, Paquito, Carmilla",
+     "body": "Server Time 04/25/2025 05:01:00 to 05/02/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Kimmy, Gatotkaca, Natan, Zhuxin, Minsitthar, Lolita, Khufra, Faramis\n6 Extra StarLight Member Heroes: Minotaur, Alucard, Ruby, Suyou, Paquito, Carmilla",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  }
+ }
+}

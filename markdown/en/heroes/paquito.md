@@ -27,7 +27,7 @@ Ban rate
 
 10.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -337,6 +337,70 @@ He then throws a haymaker, dealing 300 (+90% Total Physical Attack) Physical Dam
 
 **Champ Stance:** After knocking enemies back to the destination, Paquito launches an uppercut instead, dealing 400 (+120% Total Physical Attack) Physical Damage and knocking them airborne for 0.5s.
 
+## Paquito patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#paquito)November 19, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/paquito-2.webp)Skill 2_◆_
+
+-   Jab Base Damage200/250/300/350/400/450→300/330/360/390/420/450
+-   Physical Bonus165%→80%/95%/113%/134%/158%/185%
+-   Enhanced Jab Base Damage300/400/500/600/700/800→450/520/590/660/730/800
+-   Physical Bonus210%→100%/120%/144%/172%/204%/240%
+
+#### ![](/images/mlbb/skills/paquito-3.webp)Ultimate_▼_
+
+-   Cooldown15-12s→18-12s
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#paquito)September 16, 2026_▼_Nerf
+
+To prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage.
+
+#### Enhanced Skill 2_▼_
+
+-   Base Damage350-750→300-800
+-   Damage Bonus230% Total Physical Attack→210% Total Physical Attack
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#paquito)June 17, 2026_▼_Nerf
+
+We're happy to see Paquito back in action, but he's currently a bit too strong. We've slightly reduced his early-to-mid game combat and lane-clearing power, but he remains a strong pick.
+
+#### ![](/images/mlbb/skills/paquito-0.webp)Passive_▼_
+
+-   Enhanced Skill's Extra Damage to Minions(10 + 1.3\*Hero Level)%→(2\*Hero Level)%
+-   Damage Reduction After Casting Enhanced Skill(10 + 1.3\*Hero Level)%→(2\*Hero Level)%
+
+#### [Patch 2.1.67a](https://boostmlbb.ru/en/patches/2-1-67a.html#paquito)May 14, 2026_▲_Buff
+
+As an agile boxer, Paquito is meant to excel at kiting in lane and engaging teamfights in the late game. Therefore, we've increased his skill ceiling and lane-pushing capabilities.
+
+#### ![](/images/mlbb/skills/paquito-0.webp)Passive_▲_
+
+-   Removed Effect: Each Basic Attack only deals 85% Total Physical Attack.
+-   New Effect: Paquito's enhanced skills deal 10%-30% extra damage (scales with level) to minions.
+-   Enhanced Skill Movement Speed Boost60% extra Movement Speed that decays over 1.8s→60% extra Movement Speed that decays over 1.2s
+-   New Effect: Using an enhanced skill grants 10%-30% Damage Reduction (scales with level) for 1.2s.
+
+#### ![](/images/mlbb/skills/paquito-1.webp)Skill 1_▲_
+
+-   AdjustmentHitting a hero or creep grants a shield→Hitting an enemy grants a shield
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#paquito)December 25, 2025_▲_Buff
+
+To let this skill‑based Fighter unleash combos more frequently, we've made adjustments.
+
+#### ![](/images/mlbb/skills/paquito-2.webp)Skill 2_▲_
+
+-   Cooldown8-6s→7-5.5s
+
+#### ![](/images/mlbb/skills/paquito-3.webp)Ultimate_▲_
+
+-   Cooldown17-13s→15-12s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Paquito counters
 
 ### Who counters Paquito
@@ -384,3 +448,7 @@ Tier A, #11 of 133 heroes and #5 among fighters. The tier counts how often the h
 What is the best build for Paquito?
 
 The most popular ranked build: Hunter Strike, Sea Halberd and Malefic Roar as core items, the Assassin emblem with Rupture, Master Assassin and Lethal Ignition, and Flicker. It wins 53.54% of matches.
+
+When was Paquito last changed?
+
+In patch 2.2.16 (September 16, 2026) Paquito was nerfed. The test server (2.2.34) already has another nerf coming.

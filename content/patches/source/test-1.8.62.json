@@ -1,0 +1,585 @@
+{
+ "server": "test",
+ "version": "1.8.62",
+ "slug": "1-8-62-advanced",
+ "title": "Patch Notes 1.8.62 — Advance Server",
+ "summary": "",
+ "released": "2024-02-24",
+ "sourceUpdated": "2026-11-17T12:08:35.665Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we continue to optimize several heroes that have been adjusted significantly, as well as the new hero on",
+     "type": "new",
+     "summary": "In this patch, we continue to optimize several heroes that have been adjusted significantly, as well as the new hero on the Advanced Server. At the same time, we have made some additional adjustments to some of the Marksmen heroes that were adjusted in the previous patch.",
+     "body": "At the same time, we have removed the 10% base Attack Speed reduction for all heroes that was used in conjunction with the control optimization in the previous patch. Instead, we're balancing the adjustments with equipment.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Chip",
+     "type": "adjust",
+     "summary": null,
+     "body": "The mini-map will now show the Main Portal's location. After teleporting to the Main Portal, the mini-map will show the corresponding Connecting Portal's location.\n[Ultimate] (~)\nNew Effect: Casting skills or launching Basic Attacks while standing on the Main Portal, will reset the wait time for teleportation.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Helcurt",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced the extra Movement Speed from his Passive.\n[Passive] (↓)\nMovement Speed Boost in Stealth: 20% >> 15%\nMovement Speed (decreasing over time) and Attack Speed Boost upon Being Spotted: 60% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Edith",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted some of the previous adjustments.\n[Passive] (↓)\nDamage on Minions: 200% >> 150% (a buff during laning)",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "With so many new mechanics, Masha's Resilience and Control Immunity seemed overwhelmingly powerful, and her Mana-free skills cast on her last HP with Control Immunity all the time made it impossible for Masha's opponents to fight her. We decided to remove this passive.\n[Passive] (↓)\nRemoved Effect: Masha no longer gains extra Resilience and Control Immunity by lowering HP.",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Nana",
+     "type": "nerf",
+     "summary": null,
+     "body": "Nana's passive currently has a nearly 100% escape rate when activated, making it impossible for many Assassins and Fighters to catch up to her. We've decided to reduce Nana's Movement Speed bonus when her Passive is active, allowing her to be caught by Assassins and Fighters in some situations.\n[Passive] (↓)\nMovement Speed Boost: 70% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "Further enhance Hayabusa's game performance without Ultimate.\n[Skill 1] (↑)\nBase Damage: 180-250 >> 190-260",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Aurora",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 2] (↓)\nRemoved the effects of surrounding freezing.",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Fredrinn",
+     "type": "buff",
+     "summary": null,
+     "body": "We want Fredrinn to clear lanes a little faster in the early game.\n[Skill 1] (↑)\nCooldown: 8.5-7.5s >> 7.5-6.5s\n[Skill 2] (↑)\nCooldown: 8.5-7.5s >> 7.5-6.5s",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Miya",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase Physical Attack: 120 >> 115\nPhysical Attack Growth: 12 >> 10\n[Skill 2] (↑)\nBase Damage: 180-330 >> 270-420 (Applied in the last Patch)",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Layla",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Attack Growth: 10 >> 12",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Irithel",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase Physical Attack: 130 >> 125\nPhysical Attack Growth: 10 >> 8.5",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Clint",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase Physical Attack: 127 >> 120\nPhysical Attack Growth: 13.5 >> 14",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase Physical Attack: 120 >> 112",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Bruno",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nBase Physical Attack: 140 >> 145",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Attack Growth: 3.5 >> 6",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-attack-speed",
+   "title": "System: Attack Speed",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-attack-speed-1",
+     "title": "In this patch, we have optimized the growth of Attack Speed by removing the Attack Speed Threshold limitation, and now e",
+     "type": "adjust",
+     "summary": "In this patch, we have optimized the growth of Attack Speed by removing the Attack Speed Threshold limitation, and now every 1% of Attack Speed will result in an actual Attack Speed gain. With this optimization, the growth of Attack Speed will be smoother instead of abruptly changing after reaching a certain Attack Speed. This also solves the problem of some heroes actually gaining 5.0 Attack Speed at 4.0 Attack Speed in the panel.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-system-equipment-adjustments",
+   "title": "System: Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-1",
+     "title": "Since \"Move and Attack\" is more beneficial at high Attack Speed, we have removed the base Attack Speed reduction adjustm",
+     "type": "removed",
+     "summary": "Since \"Move and Attack\" is more beneficial at high Attack Speed, we have removed the base Attack Speed reduction adjustment for all heroes from the previous patch, but have nerfed some Attack Speed equipment.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-7",
+     "title": "Haas' Claws",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nAttack Speed: 20% >> 15%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-8",
+     "title": "Twilight Armor",
+     "type": "buff",
+     "summary": null,
+     "body": "We want to improve the versatility of Twilight Armor against burst damage.\n[Unique Passive - Twilight] (Reworked) (↑)\nUpon taking more than 800 damage in a single instance, the excess damage beyond that amount is reduced by 50% without cooldown.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-2",
+     "title": "Corrosion Scythe",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nAttack Speed: 35% >> 30%",
+     "link": {
+      "type": "item",
+      "slug": "corrosion-scythe",
+      "name": "Corrosion Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/32abef4f-4b26-43f1-91c8-7b33929bf60a-corrosion-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-3",
+     "title": "Demon Hunter Sword",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nAttack Speed: 25% >> 20%",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-4",
+     "title": "Golden Staff",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Unique Passive - Endless Strike] (↓)\nIncrease Attack Speed of Basic Attack: 100% >> 80%",
+     "link": {
+      "type": "item",
+      "slug": "golden-staff",
+      "name": "Golden Staff"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/02f2c976-6526-477e-ab06-4875f360cbfe-golden-staff-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-5",
+     "title": "Sea Halberd",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nAttack Speed: 25% >> 20%",
+     "link": {
+      "type": "item",
+      "slug": "sea-halberd",
+      "name": "Sea Halberd"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/fde4316d-8601-49c2-81fc-a8d528f19bc8-sea-halberd-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-6",
+     "title": "Windtalker",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nAttack Speed: 40% >> 35%",
+     "link": {
+      "type": "item",
+      "slug": "windtalker",
+      "name": "Windtalker"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/e556bd4c-f51f-4b33-bdb9-d8e54fa1e16e-windtalker-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-9",
+     "title": "Oracle",
+     "type": "buff",
+     "summary": null,
+     "body": "[Price] (↑)\n2060 >> 1860",
+     "link": {
+      "type": "item",
+      "slug": "oracle",
+      "name": "Oracle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48c1019e-e2e9-488b-a697-d3ecf886ea92-oracle-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-system-equipment-adjustments-10",
+     "title": "Radiant Armor",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Price] (↓)\n1880 >> 2020",
+     "link": {
+      "type": "item",
+      "slug": "radiant-armor",
+      "name": "Radiant Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f22fe3c2-4dc6-42b9-9a4c-d9e1f81a84b9-radiant-armor-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "entry-spell-adjustments-system-spells-1",
+     "title": "Inspire",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attack Speed Boost: 1.55 times >> 1.5 times] (↓)",
+     "link": {
+      "type": "spell",
+      "slug": "inspire",
+      "name": "Inspire"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/33eefc8b-e521-4cca-93c7-ea36fd9579ca-inspire-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-controls",
+   "title": "Controls",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-controls-1",
+     "title": "Added the following Control settings:",
+     "type": "new",
+     "summary": "Added the following Control settings:",
+     "body": "Added the following Control settings:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-controls-2",
+     "title": "Close Pursue",
+     "type": "info",
+     "summary": "When enabled, the pursuit distance is the shortest distance outside the attack range.",
+     "body": "When enabled, the pursuit distance is the shortest distance outside the attack range.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-controls-3",
+     "title": "Pause Movement at Joystick Center",
+     "type": "info",
+     "summary": "When enabled, the hero stops moving when the Joystick stays in the center.",
+     "body": "When enabled, the hero stops moving when the Joystick stays in the center.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-controls-4",
+     "title": "Filter Active Creeps",
+     "type": "info",
+     "summary": "When enabled, active Creeps are attacked before inactive Creeps.",
+     "body": "When enabled, active Creeps are attacked before inactive Creeps.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-controls-5",
+     "title": "Attack Activation Distance",
+     "type": "fix",
+     "summary": "Provides options such as Distant, Close, and Fixed Position Based on Range.",
+     "body": "Provides options such as Distant, Close, and Fixed Position Based on Range.\nChanged Attack Assist to Move and Pursue.\nChanged Skill Smart Targeting to Accurate Indicator.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other",
+   "title": "Other",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-1",
+     "title": "Removed the display of the skill icons being disabled when under control for 66ms or less, allowing for more timely skil",
+     "type": "removed",
+     "summary": "Removed the display of the skill icons being disabled when under control for 66ms or less, allowing for more timely skill release when control is stopped.",
+     "body": "Improved the detection of Creeps as inactive.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/23/2024 05:00:00 to 03/01/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/23/2024 05:00:00 to 03/01/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nGrock, Hilda, Vale, Novaria, Benedetta, Gloo, Floryn, Joy",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Argus, Beatrix, Paquito, Johnson, Harith, Thamuz",
+     "body": "Argus, Beatrix, Paquito, Johnson, Harith, Thamuz",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  }
+ }
+}

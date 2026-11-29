@@ -1,0 +1,490 @@
+{
+ "server": "test",
+ "version": "2.1.12",
+ "slug": "2-1-12-advanced",
+ "title": "Patch Notes 2.1.12",
+ "summary": "Advanced Server update redesigning Hilda and Xavier, balancing Minotaur, buffing Bane, Yve, Lylia, Chip and Obsidia, and adjusting Annual Map, Gold and system features.",
+ "released": "2025-08-14",
+ "sourceUpdated": "2026-06-25T03:58:49.121Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": "Experimental Adjustments: Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane. So this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boo...",
+     "body": "Experimental Adjustments: Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane.\nSo this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boost, reducing her dependence on bushes.\nWe've also optimized the control experience of Basic Attacks after Skill 2, improving passive stacking efficiency and combo smoothness.\nTo balance this, we've reduced how much the Passive Wilderness Mark reduces Physical & Magic Defense.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Hilda's skins are temporarily unavailable. Please understand.\n[Passive] (Revamped)\nWhen entering a Bush, she gains a shield equal to 15% of her Max HP. The shield lasts for 5 seconds after leaving the Bush. This effect has a 10-second cooldown. >> When entering a Bush, Hilda enhances her next Basic Attack to deal 200 (+100% Total Physical Attack) (+7 *hero level) Physical Damage and slow the target by 40% for 3 seconds. Enemies behind the target take 120 (+60% Total Physical Attack) (+5 *hero level) Physical Damage. After using this enhanced Basic Attack, it enters a 6-second cooldown.\nEach stack reduces the target's Physical Defense and Magic Defense by: 4% >> 3%\n[Skill 1] (Revamped)\nHilda activates the runic power of her giant axe, increasing her Movement Speed by 60% for 3 seconds and enhancing her next Basic Attack to deal 200-300 (+100% Total Physical Attack)\nPhysical Damage and slow the target by 40% for 3 seconds. Deals 120-180 (+60% Total Physical Attack) Physical Damage to enemies behind the target. >> Hilda activates the runic power of her giant axe, increasing her Movement Speed by 60% and gaining a shield equal to 15% of her Max HP for 3 seconds.\n[Skill 2] (↑)\nReduced the foreswing of Skill 2's third attack by 33%.",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": "Experimental Adjustments: Xavier relied on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations. Therefore, we've increased the width of Skills 1 and 2, changed Stage I to a permanent passive, and removed the original Stage II effect, allowing Xavier to enter the Transcendence state more quickly. As this adjustment involves updates to skill effects and skin...",
+     "body": "Experimental Adjustments: Xavier relied on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations. Therefore, we've increased the width of Skills 1 and 2, changed Stage I to a permanent passive, and removed the original Stage II effect, allowing Xavier to enter the Transcendence state more quickly.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Xavier's skins are temporarily unavailable. Please understand!\n[Passive] (~)\nWhen Xavier hits an enemy hero with his skills, he gains 406 Movement Speed that decays over 1.2 seconds. Each enemy hero hit by Xavier's skills generates one Energy charge. Upon reaching three charges, his next skill cast will enter the Transcendence state.\nTranscendence: While in this state, Xavier's Skill 1 and Skill have their cooldowns reduced by 4 seconds, and his Ultimate's cooldown is reduced by 36 seconds. Transcendence lasts 5 seconds and can be extended by 1 second each time his skill hits an enemy.\n[Skill 1] (↑)\nSkill Width in Normal State: 0.6 >> 0.9\n[Skill 2] (~)\nSkill Width in Normal State: 3.5 >> 4.3\nSkill Width in Transcendence State: 5.0 >> 4.3\n[Ultimate] (~)\nSkill Width in Normal State: 2.2 >> 3.0\nSkill Width in Transcendence State: 3.8 >> 3.0",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "minotaur",
+     "title": "Minotaur",
+     "type": "nerf",
+     "summary": "After last week's adjustments, Minotaur's passive HP Regen in the early-mid game exceeded our expectations, so we've balanced the overall Regen effect. [Passive] (↓) HP Regen Ratio: 20% >> 10%+1%*Hero Level",
+     "body": "After last week's adjustments, Minotaur's passive HP Regen in the early-mid game exceeded our expectations, so we've balanced the overall Regen effect.\n[Passive] (↓)\nHP Regen Ratio: 20% >> 10%+1%*Hero Level\n[Skill 2] (↓)\nRemoved the effect of HP Regen boost when Enraged.",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "buff",
+     "summary": "[Skill 2] (↑) Venom Damage: 100-300 (+ 130% of Total Magic Power) >> 150-350 (+ 130% of Total Magic Power) [Ultimate] (↑)",
+     "body": "[Skill 2] (↑)\nVenom Damage: 100-300 (+ 130% of Total Magic Power) >> 150-350 (+ 130% of Total Magic Power)\n[Ultimate] (↑)\nReduced Ultimate's foreswing time by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "buff",
+     "summary": "Slightly increased the damage of Swipe in the Ultimate. [Skill 2] (↑) Sustained Damage: 50-125 >> 75-125",
+     "body": "Slightly increased the damage of Swipe in the Ultimate.\n[Skill 2] (↑)\nSustained Damage: 50-125 >> 75-125\n[Ultimate] (↑)\nDamage of Swipe: 65-125 >> 85-125\nNew Effect: Reveals the position of targets within range.",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "lylia",
+     "title": "Lylia",
+     "type": "buff",
+     "summary": "As a Mage with sustained damage output but lacking burst capability, we have increased her Spell Vamp ratio. [Skill 2] (↑) Spell Vamp Ratio: 50% >> 100%",
+     "body": "As a Mage with sustained damage output but lacking burst capability, we have increased her Spell Vamp ratio.\n[Skill 2] (↑)\nSpell Vamp Ratio: 50% >> 100%",
+     "link": {
+      "type": "hero",
+      "slug": "lylia",
+      "name": "Lylia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9d1b8919-c5e4-4f8f-a284-3900a94d8802-lylia-head-icon-1242-1.png"
+    },
+    {
+     "id": "chip",
+     "title": "Chip",
+     "type": "buff",
+     "summary": "Slightly improved Base Attributes to enhance the ability to help allies clear minions and creeps. [Attributes] (↑) Physical Defense Growth: 5.5 >> 6",
+     "body": "Slightly improved Base Attributes to enhance the ability to help allies clear minions and creeps.\n[Attributes] (↑)\nPhysical Defense Growth: 5.5 >> 6\n[Skill 1] (↑)\nNew Effect: Marks can now be applied to minions and creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": "Optimized the control experience of each skill. [Skill 2] (~) Skill 2 now stops when hitting enemy heroes or creeps.",
+     "body": "Optimized the control experience of each skill.\n[Skill 2] (~)\nSkill 2 now stops when hitting enemy heroes or creeps.\n[Ultimate] (↑)\nReduced the foreswing time by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "buff",
+     "summary": "Slightly improved the strength in the early to mid game. [Skill 1] (↑) Base Damage: 250-500 >> 325-500",
+     "body": "Slightly improved the strength in the early to mid game.\n[Skill 1] (↑)\nBase Damage: 250-500 >> 325-500",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "adjust",
+     "summary": "We noticed that after Cici's Basic Attack range was increased in previous patches, the current splash area doesn't match the visual effects. Therefore, we've optimized the shape of Cici's Basic Attack splash so that the new range better matches the visuals. We will monitor this adjustment to prevent significant impacts on Cici's actual strength. [Basic Attack] (~)",
+     "body": "We noticed that after Cici's Basic Attack range was increased in previous patches, the current splash area doesn't match the visual effects. Therefore, we've optimized the shape of Cici's Basic Attack splash so that the new range better matches the visuals.\nWe will monitor this adjustment to prevent significant impacts on Cici's actual strength.\n[Basic Attack] (~)\nOptimized splash range.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "silvanna",
+     "title": "Silvanna",
+     "type": "adjust",
+     "summary": "Experimental Changes: We've been receiving feedback requesting Control Immunity for Silvanna's Skill 2. But as a high-damage skill with pulling controls that can be cast frequently, adding Control Immunity would make it impossible for enemies to counter. Therefore, we will try a solution where it can only be interrupted by high-level CC, but its damage will be reduced for balance. [Skill 2] (~)",
+     "body": "Experimental Changes: We've been receiving feedback requesting Control Immunity for Silvanna's Skill 2. But as a high-damage skill with pulling controls that can be cast frequently, adding Control Immunity would make it impossible for enemies to counter.\nTherefore, we will try a solution where it can only be interrupted by high-level CC, but its damage will be reduced for balance.\n[Skill 2] (~)\nNew Effect: Can only be interrupted by high-level CC (Airborne, Petrify, Transform, Freeze, and Suppress).\nDamage: 165-255 + 45% Total Magic Power >> 150-225+40% Total Magic Power\nPortion of Attack Effect inherited: 45% >> 40%\nDamage to Minions: 50% >> 55%",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "alice",
+     "title": "Alice",
+     "type": "nerf",
+     "summary": "Alice's passive can be triggered too easily when laning or jungling in the early-mid game, so we've added some restrictions. [Passive] (↓) Trigger Condition Adjustment: Each skill hit grants 1 stack. Blood Banquet activates when reaching 2 stacks.",
+     "body": "Alice's passive can be triggered too easily when laning or jungling in the early-mid game, so we've added some restrictions.\n[Passive] (↓)\nTrigger Condition Adjustment: Each skill hit grants 1 stack. Blood Banquet activates when reaching 2 stacks.",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "nerf",
+     "summary": "After last week's adjustments, Angela's short Ultimate cooldown gives her more time to battle side-by-side with allies. Since she doesn't consume Mana when using skills while possessing an ally, we've slightly reduced her Skill 1's healing for balance. [Skill 1] (↓) Basic Healing: 150-200 (+75% Total Magic Power) >> 120-170 (+60% Total Magic Power)",
+     "body": "After last week's adjustments, Angela's short Ultimate cooldown gives her more time to battle side-by-side with allies. Since she doesn't consume Mana when using skills while possessing an ally, we've slightly reduced her Skill 1's healing for balance.\n[Skill 1] (↓)\nBasic Healing: 150-200 (+75% Total Magic Power) >> 120-170 (+60% Total Magic Power)\n[Ultimate] (↓)\nBase Shield: 600-1000 (+150% Total Magic Power) >> 600-1000(+100% Total Magic Power)\nShield Duration: 6s >> 3s",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "nerf",
+     "summary": "After last week's adjustments, the expanded range of Atlas's passive has made it easier to freeze enemies, so we've reverted part of the previous passive enhancements. We've also adjusted the Ultimate's chain range to match the Passive and Skill 2's damage range after Atlas returns to the Mecha, enabling better timing decisions for Ultimate. [Passive] (↓)",
+     "body": "After last week's adjustments, the expanded range of Atlas's passive has made it easier to freeze enemies, so we've reverted part of the previous passive enhancements.\nWe've also adjusted the Ultimate's chain range to match the Passive and Skill 2's damage range after Atlas returns to the Mecha, enabling better timing decisions for Ultimate.\n[Passive] (↓)\nTime Before Freeze Takes Effect: 2s >> 3s\n[Ultimate] (↓)\nChain Range Before Channeling: 3.5 >> 3",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "annual-map-change",
+     "title": "Annual Map Change",
+     "type": "info",
+     "summary": "We have optimized the visuals of certain modes and made improvements to the following two to create greater distinction.",
+     "body": "We have optimized the visuals of certain modes and made improvements to the following two to create greater distinction.",
+     "link": {
+      "type": "system",
+      "slug": "annual-map-change",
+      "name": "Annual Map Change"
+     },
+     "image": null
+    },
+    {
+     "id": "flying-cloud",
+     "title": "Flying Cloud",
+     "type": "info",
+     "summary": "Touching the cloud now immediately starts flight, removing the wait time. Flying Cloud's cooldown will now start from takeoff instead of landing. Flying Cloud Cooldown: 60s >> 45s",
+     "body": "Touching the cloud now immediately starts flight, removing the wait time.\nFlying Cloud's cooldown will now start from takeoff instead of landing.\nFlying Cloud Cooldown: 60s >> 45s",
+     "link": {
+      "type": "system",
+      "slug": "flying-cloud",
+      "name": "Flying Cloud"
+     },
+     "image": null
+    },
+    {
+     "id": "expanding-rivers",
+     "title": "Expanding Rivers",
+     "type": "info",
+     "summary": "River duration after Turtle and Lord death: 15s >> 30s",
+     "body": "River duration after Turtle and Lord death: 15s >> 30s",
+     "link": {
+      "type": "system",
+      "slug": "expanding-rivers",
+      "name": "Expanding Rivers"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-3-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": ">",
+     "body": ">",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "gold",
+     "title": "Gold",
+     "type": "buff",
+     "summary": "We've noticed that in recent Ranked matches, the leading team's economic advantage has grown increasingly significant. We want to limit this and give the disadvantaged team more opportunities to make a comeback. We've reverted the earlier reduction in Gold gain throughout the match on the Advanced Server.",
+     "body": "We've noticed that in recent Ranked matches, the leading team's economic advantage has grown increasingly significant. We want to limit this and give the disadvantaged team more opportunities to make a comeback.\nWe've reverted the earlier reduction in Gold gain throughout the match on the Advanced Server.",
+     "link": {
+      "type": "system",
+      "slug": "gold",
+      "name": "Gold"
+     },
+     "image": null
+    },
+    {
+     "id": "passive-income",
+     "title": "Passive Income",
+     "type": "buff",
+     "summary": "Gold gained every 2s: 5 >> 6, increased to 8 after 8 minutes into the match.",
+     "body": "Gold gained every 2s: 5 >> 6, increased to 8 after 8 minutes into the match.",
+     "link": {
+      "type": "system",
+      "slug": "passive-income",
+      "name": "Passive Income"
+     },
+     "image": null
+    },
+    {
+     "id": "minions-and-creeps",
+     "title": "Minions and Creeps",
+     "type": "nerf",
+     "summary": "Gold gained from minions and creeps is reduced by 12.5%.",
+     "body": "Gold gained from minions and creeps is reduced by 12.5%.",
+     "link": {
+      "type": "system",
+      "slug": "minions-and-creeps",
+      "name": "Minions and Creeps"
+     },
+     "image": null
+    },
+    {
+     "id": "medal-points-optimizations",
+     "title": "Medal Points Optimizations",
+     "type": "info",
+     "summary": "Support and Tank heroes are at a disadvantage when calculating Medal Points due to their team positioning. This optimization will include active healing and control performed by heroes in matches in Medal Points calculations.",
+     "body": "Support and Tank heroes are at a disadvantage when calculating Medal Points due to their team positioning. This optimization will include active healing and control performed by heroes in matches in Medal Points calculations.",
+     "link": {
+      "type": "system",
+      "slug": "medal-points-optimizations",
+      "name": "Medal Points Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "skins-disabled",
+     "title": "Skins Disabled",
+     "type": "info",
+     "summary": "Skins disabled this week: Aldous \"Realm Watcher\"",
+     "body": "Skins disabled this week: Aldous \"Realm Watcher\"",
+     "link": {
+      "type": "system",
+      "slug": "skins-disabled",
+      "name": "Skins Disabled"
+     },
+     "image": null
+    },
+    {
+     "id": "mastery-code",
+     "title": "Mastery Code",
+     "type": "info",
+     "summary": "Adjusted some Mastery Code task targets of certain heroes.",
+     "body": "Adjusted some Mastery Code task targets of certain heroes.",
+     "link": {
+      "type": "system",
+      "slug": "mastery-code",
+      "name": "Mastery Code"
+     },
+     "image": null
+    },
+    {
+     "id": "main-interface",
+     "title": "Main Interface",
+     "type": "info",
+     "summary": "Made some adjustments to the Main Interface layout and visuals. These adjustments will first roll out on select servers before reaching all Advanced Servers.",
+     "body": "Made some adjustments to the Main Interface layout and visuals. These adjustments will first roll out on select servers before reaching all Advanced Servers.",
+     "link": {
+      "type": "system",
+      "slug": "main-interface",
+      "name": "Main Interface"
+     },
+     "image": null
+    },
+    {
+     "id": "surprise-flip",
+     "title": "Surprise Flip",
+     "type": "info",
+     "summary": "Adjusted the daily events. You can now earn rewards from fewer matches. Battle Chest, Free Chest, and Daily Quest will be included in the Bang Bang Card system. You'll get a Bang Bang Card after each match and obtain a random reward from it. There are also chances to directly obtain a skin or a hero.",
+     "body": "Adjusted the daily events. You can now earn rewards from fewer matches.\nBattle Chest, Free Chest, and Daily Quest will be included in the Bang Bang Card system.\nYou'll get a Bang Bang Card after each match and obtain a random reward from it. There are also chances to directly obtain a skin or a hero.\nThe feature will first be launched in some servers before reaching all Advanced Servers.",
+     "link": {
+      "type": "system",
+      "slug": "surprise-flip",
+      "name": "Surprise Flip"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "dire-hit",
+     "title": "Dire Hit",
+     "type": "adjust",
+     "summary": "Allies can now see the damage numbers from Dire Hit.",
+     "body": "Allies can now see the damage numbers from Dire Hit.",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 08/15/2025 05:01:00 to 08/22/2025 05:00:00 (Tap the Settings button in the top-right corner of the Main Interface to check.) 8 Free Heroes: Ixia, Lukas, Thamuz, Roger, Argus, Estes, Aldous, and Leomord.",
+     "body": "Server Time 08/15/2025 05:01:00 to 08/22/2025 05:00:00 (Tap the Settings button in the top-right corner of the Main Interface to check.)\n8 Free Heroes: Ixia, Lukas, Thamuz, Roger, Argus, Estes, Aldous, and Leomord.",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "lylia": {
+   "passive": "Angry Gloom",
+   "skill_1": "Magic Shockwave",
+   "skill_2": "Shadow Energy",
+   "ultimate": "Black Shoes"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  }
+ }
+}

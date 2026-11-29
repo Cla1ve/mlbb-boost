@@ -1,0 +1,720 @@
+{
+ "server": "test",
+ "version": "2.2.34",
+ "slug": "2-2-34-advanced",
+ "title": "Patch Notes 2.2.34 — Advance Server",
+ "summary": "An EXP Lane patch: 22 heroes get stronger skill-level scaling, with major changes to Revamped Natalia, Ruby and Argus. Ixia, Paquito and Cici are nerfed. Retribution, bounty and Golden Turret rework, new Custom Tournaments and Bang Bang Mode: Physique.",
+ "released": "2026-11-19",
+ "sourceUpdated": "2026-11-19T15:08:57.537Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-from-the-designers",
+     "title": "From the Designers",
+     "type": "info",
+     "summary": null,
+     "body": "We've noticed that EXP Lane heroes often weren't the highest-level heroes in the current meta, trailing Junglers. We'll significantly increase EXP from the EXP Lane and reduce EXP gained by Junglers (with other changes to compensate). We'll also increase the benefits most EXP Lane heroes gain from higher Skill Levels.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-ixia",
+     "title": "Ixia",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've reduced some of Ixia's stats to balance last week's adjustments.\n[Skill 1] (↓)\nMovement Speed: 50% >> 35%\n[Skill 3] (↓)\nExtra Movement Speed to Attack Speed Conversion: Every 2 points of extra Movement Speed converts to 1% Attack Speed (up to 100%) >> Every 3 points of extra Movement Speed converts to 1% Attack Speed (up to 50%)",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-x-borg",
+     "title": "X.Borg",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 25/40/55/70/85/100 >> 50/65/85/110/140/175\nPhysical Bonus: 60% Physical Attack >> 40% Physical Attack\n[Ultimate] (~)\nDamage per Fire Slash: 90/100/110 (+ 60% Extra Physical Attack) (+ 45% Magic Power) >> 24/33/48 (+ 40% Total Physical Attack) (+ 40% Magic Power)\nExplosion Base True Damage: 300/500/700 >> 300/500/800",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-dyrroth",
+     "title": "Dyrroth",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive] (~)\nEnhanced Basic Attack Circle Strike Damage: 152%-180% Total Physical Attack >> 100 (+ 25 * Hero Level) (+ 75% Total Physical Attack)\nHP Recovery on Hitting Heroes: 7.2%-10% of Dyrroth's Max HP >> 5.8%-10% of Dyrroth's Max HP (scales with hero level)\n[Skill 1] (↓)\nBase Damage: 240/296/352/408/464/520 >> 220/270/325/385/450/520",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-silvanna",
+     "title": "Silvanna",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nBase Damage: 165/183/201/219/237/255 >> 150/170/195/225/260/300\n[Ultimate] (↑)\nBase Damage: 350/500/650 >> 350/500/700",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-yu-zhong",
+     "title": "Yu Zhong",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (~)\nInner Circle Base Damage: 220/280/340/400 >> 200/260/340/440\n[Ultimate] (↑)\nBase Max HP Increase: 1,000/1,500/2,000 >> 1,000/1,500/2,250",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-barats",
+     "title": "Barats",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (~)\nOil Base Damage: 60/80/100/120/140/160 >> 60/75/95/120/150/185\nDetonation Damage: 120/160/200/240/280/320 (+ 180% Total Physical Attack) >> 120/150/190/240/300/370 (+ 150% Total Physical Attack)\n[Ultimate] (↑)\nImpact Base Damage: 120/160/200 >> 120/160/240\nExplosion Base Damage: 180/240/300 >> 180/240/360",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-paquito",
+     "title": "Paquito",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 2] (~)\nJab Base Damage: 200/250/300/350/400/450 >> 300/330/360/390/420/450\nPhysical Bonus: 165% >> 80%/95%/113%/134%/158%/185%\nEnhanced Jab Base Damage: 300/400/500/600/700/800 >> 450/520/590/660/730/800\nPhysical Bonus: 210% >> 100%/120%/144%/172%/204%/240%\n[Ultimate] (↓)\nCooldown: 15-12s >> 18-12s",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-phoveus",
+     "title": "Phoveus",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nEnhanced Basic Attack Bonus Damage: Approx. 4%-6% >> 4%-8% of the target's Max HP (scales with hero level)\nShield: Approx. 8%-12% >> 8%-16% of the hero's Max HP (scales with hero level)\n[Skill 1] (↑)\nBase Damage: 200/260/320/380/440/500 >> 200/250/310/380/460/550\nPhantom Seer Base Damage: 100/130/160/190/220/250 >> 100/125/155/190/230/275\n[Ultimate] (~)\nBase Damage: 250/375/500 >> 250/325/525\nBonus Damage Based on Target's Max HP: 5%/7.5%/10% >> 5%/7%/10%\nBase Regen: 50/50/50 >> 50/70/100",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-edith",
+     "title": "Edith",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 225/270/315/360/405/450 >> 210/255/308/369/438/515\n[Ultimate] (↑)\nBasic Attack Damage: 35/50/65 (+ 75% Total Physical Attack) (+ 25% Magic Power) >> 120/165/240 (+ 25% Magic Power)\nBase Shield: 350/500/650 >> 350/500/750\nCooldown: 40/37/34s >> 40/33/26s",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-arlott",
+     "title": "Arlott",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nBase Damage: 135/165/195/225/255/285 >> 135/160/190/225/265/310\nBasic Regen: 70/110/150/190/230/270 >> 70/100/135/175/220/270\n[Ultimate] (~)\nDamage: 400/600/800 (+ 80% Total Physical Attack) >> 325/445/650 (+ 100% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-cici",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (~)\nBase Damage: 65/70/75/80/85/90 >> 50/56/64/74/86/100\nDamage Based on Target's Max HP: 3.5%/3.8%/4.1%/4.4%/4.7%/5% >> 3%/3.3%/3.7%/4.2%/4.8%/5.5%\n[Ultimate] (↓)\nSecond Hit Damage Ratio (Single Target): 25%/35%/45% >> 25%/32.5%/45%",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-sora",
+     "title": "Sora",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1] (~)\nStrike's Base Damage: 140/156/172/188/204/220 >> 130/150/175/205/240/280\nLunge's Base Damage: 240/280/320/360/400/440 >> 220/260/308/364/428/500\n[Ultimate] (~)\nBase Damage per Hit When Ascending Into Thunder: 140/170/200 >> 120/165/240\nStrike Damage Per Hit (Thunder Form): 60/80/100 (+ 40% Total Physical Attack) >> 88/121/176 (+ 30% Total Physical Attack)\nBase Damage per Hit When Ascending Into Torrent: 250/350/450 >> 250/350/500\nStrike Damage Per Hit (Torrent Form): 100/125/150 (+ 6% Total HP) >> 120/165/240 (+ 5% Total HP)",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-alice",
+     "title": "Alice",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nBase Damage: 350/390/430/470/510/550 >> 300/360/430/510/600/700\n[Ultimate] (~)\nBase Damage: 500/600/700 >> 475/650/950\nDamage Based on Extra HP: 20% >> 15%",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-zilong",
+     "title": "Zilong",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nBasic Attack Damage: 100 (+ 80% Total Physical Attack) >> 100 (+ 7 * Hero Level) (+ 60% Total Physical Attack)\nEnhanced Basic Attack Damage per Hit: 80 (+ 30% Total Physical Attack) >> 70 (+ 5 * Hero Level) (+ 20% Total Physical Attack)\nEnhanced Basic Attack HP Regen per Hit: 50 (+ 20% Total Physical Attack) >> 50 (+ 3 * Hero Level) (+ 15% Total Physical Attack)\n[Skill 1] (↓)\nPhysical Bonus: 80% Total Physical Attack >> 60% Total Physical Attack\n[Skill 2] (↑)\nDamage: 250/290/330/370/410/450 (+ 60% Total Physical Attack) >> 250/290/340/400/470/550 (+ 80% Total Physical Attack)\n[Ultimate] (↑)\nAttack Speed Bonus: 35%/45%/55% >> 35%/50%/75%",
+     "link": {
+      "type": "hero",
+      "slug": "zilong",
+      "name": "Zilong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/56c55d08-ca2c-4cd6-a1c5-b2e7dd8da2eb-zilong-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-freya",
+     "title": "Freya",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 2] (↓)\nBase Damage: 150/180/210/240/270/300 >> 130/155/185/220/260/305\n[Ultimate] (↑)\nBase Damage: 300/425/550 >> 300/425/600\nEnhanced Basic Attack Damage: 100/150/200 (+ 70% Total Physical Attack) >> 100/150/240 (+ 60% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-sun",
+     "title": "Sun",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted Sun's skill level scaling to balance the benefits he gains from EXP.\n[Skill 1 & 2] (~)\nDoppelganger Damage: 60% >> 35%/39%/44%/50%/57%/65%\nCast Range: 5 >> 4.5\n[Skill 3] (↑)\nAttack Bonus: 40%/43%/46%/49%/52%/55% >> 100%\n[Ultimate] (↓)\nDoppelganger Damage: 80%/90%/100% >> 50%/70%/100%",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-chou",
+     "title": "Chou",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage Per Hit: 180/200/220/240/260/280 >> 165/190/220/255/295/340\n[Ultimate] (~)\nRoundhouse Kick Damage: 400/500/600 (+ 200% Extra Physical Attack) >> 175/240/350 (+ 160% Total Physical Attack)\nChase Damage: 480/580/680 (+ 240% Extra Physical Attack) >> 215/280/390 (+ 200% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-ruby",
+     "title": "Ruby",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nHybrid Defense Per Stack: 8-25 >> 8-36 (scales with hero level)\n[Skill 1] (↑)\nScythe Damage: 280/320/360/400/440/480 (+ 110% Total Physical Attack) >> 250/300/360/430/510/600 (+ 120% Total Physical Attack)\nShockwave Damage: 140/160/180/200/220/240 (+ 55% Total Physical Attack) >> 125/150/180/215/255/300 (+ 60% Total Physical Attack)\n[Skill 2] (↓)\nDamage Per Hit: 60-185 (+ 55% Total Physical Attack) >> 85-185 (+ 35% Total Physical Attack)\n[Ultimate] (↑)\nBase Damage: 600/900/1,200 >> 600/825/1,200\nCooldown: 40-30s >> 36-24s",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-lapu-lapu",
+     "title": "Lapu-Lapu",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 140/165/190/215/240/265 >> 130/155/185/220/260/305\nEnhanced Skill 1's Base Damage: 250/280/310/340/370/400 >> 230/280/330/380/430/480\n[Ultimate] (↑)\nLeaping Slash Base Damage: 300/400/500 >> 300/420/600\nHeavy Sword Slash Damage (First 2 Hits): 345/445/545 >> 340/470/680\nHeavy Sword Slash Damage (Third Hit): 440/580/720 >> 440/605/880",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-argus",
+     "title": "Argus",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (~)\nDemonic Slash Damage: 90 (+ 25% Total Physical Attack) >> 6% of the target's Max HP\nRemoved the effect that ignored 30% of the target's Physical Defense.\nCrit Chance: 30% at all levels >> 20% + 2% * Hero Level\n[Skill 1] (↑)\nSlow Effect: 40% for 2s >> 30% for 3s\n[Skill 2] (~)\nDamage: 120/132/144/156/168/180 (+ 100% Total Physical Attack) >> 130/155/185/220/260/305 (+ 80% Total Physical Attack)\nAttack Speed Bonus: 30%/35%/40%/45%/50%/55% >> 30%/35%/41%/48%/56%/65%\n[Ultimate] (↑)\nBase Damage: 300/450/600 >> 300/450/700",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-jawhead",
+     "title": "Jawhead",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nDamage Per Hit: 135/160/185/210/235/260 (+ 30% Total Physical Attack) >> 115/140/170/205/245/290 (+ 50% Total Physical Attack)\n[Ultimate] (↑)\nBase Damage: 350/475/600 >> 350/480/700",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-uranus",
+     "title": "Uranus",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 155/175/195/215/235/255 >> 140/165/195/230/270/315\nMagic Bonus: 30% >> 60%\n[Ultimate] (↑)\nBasic Regen: 200/300/400 >> 200/350/600",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-aldous",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 200/250/300/350/400/450 >> 200/250/310/380/460/550",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-thamuz",
+     "title": "Thamuz",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nLava Damage: 55 (+ 8 * Hero Level) (+ 60% Total Physical Attack) >> 60 (+ 10 * Hero Level) (+ 50% Total Physical Attack)\n[Skill 1] (↑)\nThrow Base Damage: 120/150/180/210/240/270 >> 120/140/165/195/230/270\nContinuous Base Damage: 45/52/59/66/73/80 >> 40/48/58/70/84/100\n[Ultimate] (↑)\nBurst Base Damage: 300/390/480 >> 300/425/600\nContinuous Base Damage: 30/45/60 >> 30/42/60\nMax HP Increase: 800/1,000/1,200 >> 800/1,100/1,600\nAttack Speed Bonus: 60%/80%/100% >> 50%/70%/100%",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-minsitthar",
+     "title": "Minsitthar",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nDetonation Damage: 400 (+ 6% of own Max HP) >> 300 (+ 20 * Hero Level) (+ 6% of own Max HP)\n[Skill 2] (↑)\nSkill and Enhanced Basic Attack Base Damage: 100/120/140/160/180/200 >> 100/120/145/175/210/250",
+     "link": {
+      "type": "hero",
+      "slug": "minsitthar",
+      "name": "Minsitthar"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/63c56429-bae8-4ad7-b738-39302ebfb6e4-minsitthar-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-guinevere",
+     "title": "Guinevere",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase Damage: 300/345/390/435/480/525 >> 280/325/380/445/520/605\n[Ultimate] (↑)\nTotal Base Damage: 880/1,100/1,320 >> 880/1,210/1,760",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-esmeralda",
+     "title": "Esmeralda",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nBase Physical Damage: 240/280/320/360/400/440 >> 220/265/320/385/460/545\nBase Magic Damage: 300/350/400/450/500/550 >> 280/335/400/475/560/655\n[Ultimate] (↑)\nBase Physical and Magic Damage: 350/500/650 >> 350/500/750",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-terizla",
+     "title": "Terizla",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nThird Strike Base Damage: 225/270/315/360/405/450 >> 225/270/320/375/435/500\n[Ultimate] (↑)\nGround Slam Base Damage: 300/450/600 >> 300/450/700\nPull Base Damage: 150/200/250 >> 150/200/300",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-natalia",
+     "title": "Natalia",
+     "type": "buff",
+     "summary": null,
+     "body": "We've improved revamped Natalia's Conceal visuals, skill transitions, and smoke interactions.\nWe've also adjusted how her state is displayed during her Ultimate to help her move more smoothly between stealth and ambushes.\n[Passive] (↑)\nEffect Optimization: Improved the visual transitions when entering and exiting Conceal.\nDash Damage: 300 + 25 * Hero Level (+ 80% Total Physical Attack) >> 360 + 30 * Hero Level (+ 80% Total Physical Attack)\n[Skill 1] (↓)\nSkill Damage: 250-350 (+ 50% Total Physical Attack) >> 200-300 (+ 50% Total Physical Attack)\n[Skill 2] (↑)\nNew Effect: The Ultimate can now expand the smoke area. Other skills now expand it significantly more.\nCooldown: 12-8s >> 8s at all levels\n[Skill 3] (↑)\nEffect Adjustment: Removed invincibility during the Ultimate. Natalia now remains in Conceal throughout the Ultimate and returns to her pre-cast state when it ends.\nCooldown: 34-26s >> 28-16s",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-golden-turret",
+     "title": "Golden Turret",
+     "type": "adjust",
+     "summary": null,
+     "body": "Experimental Adjustment (~)\nWe're aiming to maintain this mode's high Gold gains while further slowing the leading team's snowballing.\nRemoved Effect: Extra HP for Inner Turrets and Base Turrets.\nNew Effect: Greatly increased the Hybrid Defense of all Turrets. This bonus gradually decreases as the match progresses, reaching 0 near the 20-minute mark.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-bounty-calculation",
+     "title": "Bounty Calculation",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted bounty calculations to reduce the chance of bounty rewards quickly erasing small Gold leads, while preserving comeback opportunities for teams that are far behind.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-potions",
+     "title": "Potions",
+     "type": "new",
+     "summary": null,
+     "body": "Added potion recommendations for full builds. After buying 6 advanced equipment items, players can view current potion recommendations in the Equipment Shop's [Recommended] tab.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-exp-lane-siege-minion",
+     "title": "Exp Lane Siege Minion",
+     "type": "buff",
+     "summary": null,
+     "body": "Significantly increased EXP from Exp Lane Siege Minions between 2 and 5 minutes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-hero-skill-vision-bug-fixes",
+     "title": "Hero Skill Vision Bug Fixes",
+     "type": "fix",
+     "summary": null,
+     "body": "Yu Zhong: Fixed an issue where Skill 2 unexpectedly revealed targets in bushes on hit.\nBarats: Fixed an issue where Skill 2's missiles unexpectedly revealed enemies in bushes.\nIxia: Fixed an issue where targets in bushes remained revealed after her Passive's 3-stack effect triggered. This allowed her to keep attacking them with Basic Attacks from outside the bushes.\nBeatrix: Fixed an issue where her Sniper Rifle Ultimate unexpectedly revealed targets in bushes on hit.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-skill-description-optimization",
+     "title": "Skill Description Optimization",
+     "type": "info",
+     "summary": null,
+     "body": "Cici: Clarified that her Ultimate keeps targets revealed while they are linked.\nGloo: Clarified that Sticky keeps targets revealed for its duration.\nXavier: Clarified that his Ultimate reveals targets on hit.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "battlefield-adjustments-fixed-panning",
+     "title": "Fixed Panning",
+     "type": "adjust",
+     "summary": null,
+     "body": "Moderately increased the fixed camera's vertical and diagonal offset range, making the battlefield easier to view in those directions.\nReduced the transition time for camera offset and recentering from 0.25 seconds to 0.2 seconds for faster switching.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-retribution",
+     "title": "Retribution",
+     "type": "adjust",
+     "summary": null,
+     "body": "Active Damage: 750 (+ 150 * Hero Level) >> 1,000 (+ 200 * Match Duration) (rounded down to whole minutes)\nRemoved Effect: Creep rewards increased by 60% after 5 minutes.\nBlessing Adjustment: Gain 10 Physical Attack, 10 Magic Power, and 100 Max HP after 15 total Creep kills, Hero kills, or assists >> Gain 2 Adaptive Attack (Marksman / Mage / Fighter / Assassin) or 25 Max HP (Tank / Support) for each creep killed.",
+     "link": {
+      "type": "spell",
+      "slug": "retribution",
+      "name": "Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/49c6222e-b634-41ed-8723-909e1da42baf-retribution-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "system-adjustments-custom-tournament",
+     "title": "Custom Tournament",
+     "type": "new",
+     "summary": null,
+     "body": "Custom tournament is now available. Access it from the mode entrance.\nPlayers can create their own tournaments and receive a tournament ID upon creation. They can share it with other players to invite them to sign up.\nPlayers can register for tournaments hosted by others. The [Tournament Center] lists tournaments open for registration. Players can search by tournament ID to register, then form a team with other players to compete.\nTeams qualify once all slots are filled. The tournament schedule is generated automatically when registration closes. Match times are agreed upon by the opposing teams.\nPlayers can spectate ongoing public tournaments.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "mode-adjustments-bang-bang-mode",
+     "title": "Bang Bang Mode",
+     "type": "adjust",
+     "summary": null,
+     "body": "1. Reduced Gold and EXP gains throughout the mode.\n2. Changed the Golem Duel phase to start at the 9-minute mark.\n3. Added brief invincibility and untargetability when players respawn during Golem Duel. These last until they move or cast a skill.\n4. [Bang Bang Mode: Skill Draft] Changed skill selection from 3 rounds to once each at minutes 0 and 6.\n5. [Bang Bang Mode: Skill Draft] Lylia's Ultimate can now return X.Borg to his state before armor loss, or Masha to a state with multiple HP bars, depending on the situation.\n6. [Bang Bang Mode: Skill Draft] Changed extra selected skills to scale with both Physical Attack and Magic Power. They now deal Adaptive Damage.\n7. [Bang Bang Mode: Skill Draft] Added an Adaptive Attack or HP boost when selecting a skill.\n8. Slightly adjusted Golem stats and skill damage.\n9. Adjusted some heroes for balance.\n10. Turret Protection Mechanic Adjustments\n11. Moved the Lord's spawn time forward to 6 minutes.\n12. Moved the start of minion movement speed scaling forward to 6 minutes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-mode-physique",
+     "title": "Bang Bang Mode: Physique",
+     "type": "new",
+     "summary": null,
+     "body": "We've also added [Bang Bang Mode: Physique] to the mode rotation for more varied 5VS5 fun.\nKeep completing the tasks chosen at the start of the match to earn points. Drink Physique Potions to keep boosting attributes without limit.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "zilong": {
+   "passive": "Dragon Flurry",
+   "skill_1": "Spear Flip",
+   "skill_2": "Spear Strike",
+   "ultimate": "Supreme Warrior"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "minsitthar": {
+   "passive": "Mark of the King",
+   "skill_1": "Spear of Glory",
+   "skill_2": "Shield Assault",
+   "ultimate": "King's Calling"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  }
+ }
+}

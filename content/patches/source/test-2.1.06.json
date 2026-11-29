@@ -1,0 +1,72 @@
+{
+ "server": "test",
+ "version": "2.1.06",
+ "slug": "2-1-06-advanced",
+ "title": "Patch Notes 2.1.06",
+ "summary": "Advanced Server update partially reverting Yve Skill 2 nerfs, reverting several hero and equipment tests, and adding MLBB Rising Open team-up support.",
+ "released": "2025-07-25",
+ "sourceUpdated": "2026-06-25T03:58:51.549Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "buff",
+     "summary": "Partially reverted the nerfs to Skill 2 and added a new effect to the Ultimate that increases camera height. This helps reduce mistaps near the edge of the Ultimate area. [Skill 2] (↑) Damage of the summoned Void Crystal: 50-125 +10% Magic Power >> 220-420 +40% Magic Power",
+     "body": "Partially reverted the nerfs to Skill 2 and added a new effect to the Ultimate that increases camera height. This helps reduce mistaps near the edge of the Ultimate area.\n[Skill 2] (↑)\nDamage of the summoned Void Crystal: 50-125 +10% Magic Power >> 220-420 +40% Magic Power\n[Ultimate] (↑)\nNew Effect: Increase camera height when casting the Ultimate.\nWe believe that Lancelot and Roger are currently balanced on the Official Servers. As such, their previous nerfs have been temporarily reverted, and we will continue monitoring their performance data.\nWe're reverting the nerfs applied to Revamped Alice, Revamped Thamuz, Vexana, Benededetta, Floryn, and Bane for further evaluation. Adjustments will be introduced in upcoming Advanced Server updates",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "equipment-adjustments",
+     "title": "Equipment Adjustments",
+     "type": "info",
+     "summary": "The recent adjustments have been temporarily reverted. Adjustments will be introduced in a future update on the Advanced Server.",
+     "body": "The recent adjustments have been temporarily reverted. Adjustments will be introduced in a future update on the Advanced Server.",
+     "link": {
+      "type": "system",
+      "slug": "equipment-adjustments",
+      "name": "Equipment Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "other-system-adjustments",
+     "title": "Other System Adjustments",
+     "type": "info",
+     "summary": "1- During the Breakout and Knockout phases of the MLBB Rising Open, players can now invite others to team up and participate in matches together. 2- Optimized Indonesian voiceovers for the base skins of certain heroes.",
+     "body": "1- During the Breakout and Knockout phases of the MLBB Rising Open, players can now invite others to team up and participate in matches together.\n2- Optimized Indonesian voiceovers for the base skins of certain heroes.",
+     "link": {
+      "type": "system",
+      "slug": "other-system-adjustments",
+      "name": "Other System Adjustments"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "server": "test",
+ "version": "1.9.92",
+ "slug": "1-9-92-advanced",
+ "title": "Patch Notes 1.9.92",
+ "summary": "Advanced Server update adding new hero Obsidia and tuning Carmilla, Selena, Revamped Grock and Benedetta.",
+ "released": "2025-06-15",
+ "sourceUpdated": "2026-06-25T04:40:16.232Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "new-revamped-hero",
+     "title": "New & Revamped Hero",
+     "type": "new",
+     "summary": "[New Hero: Obsidia, Sovereign of Dark's End] Hero Feature: An Abyss Marksman who enhances her weapon by collecting Bone Shards as she traverses the battlefield. [Passive - Return to Bone]",
+     "body": "[New Hero: Obsidia, Sovereign of Dark's End]\nHero Feature: An Abyss Marksman who enhances her weapon by collecting Bone Shards as she traverses the battlefield.\n[Passive - Return to Bone]\nObsidia accumulates Bone Shards by attacking enemy heroes or Minions. Each Bone Shard assists her attacks to deal extra damage.\nBone Shards count as Basic Attacks and can trigger Attack Effects, Lifesteal, and Crit.\n[Skill 1 - Abyssal Bone Needle]\nObsidia fires a Bone Needle, triggering the Passive on the first enemy hero hit.\n[Skill 2 - Phantom Shadowmeld]\nObsidia enters Shadowmeld state, gaining 500% Movement Speed for a short time.\n[Ultimate - Hunt of Bone]\nObsidia launches Bones of Wrath and pulls herself near the enemy hit. Afterward, she can move away from the enemy, and the enemy cannot use displacement skills. Enemy's movement will also drag Obsidia along.\nDuring her Ultimate, Obsidia ignores obstacles and gains access to an enhanced Skill 2 with a longer duration and shorter cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "new-revamped-hero",
+      "name": "New & Revamped Hero"
+     },
+     "image": null
+    },
+    {
+     "id": "carmilla",
+     "title": "Carmilla",
+     "type": "buff",
+     "summary": "We noticed that Carmilla's Skill had too much variance in the number of hits it could land. To address this, we've increased its circling speed and the number of Crimson Flowers to make the skill's performance more consistent. To balance the overall power of the adjusted Skill 1, we've reduced the effect of each individual hit. We've also optimized Carmilla's Passive and Skill 2 to help her adapt to more team compositions and combat scenarios. We hope these adjustments wil...",
+     "body": "We noticed that Carmilla's Skill had too much variance in the number of hits it could land. To address this, we've increased its circling speed and the number of Crimson Flowers to make the skill's performance more consistent. To balance the overall power of the adjusted Skill 1, we've reduced the effect of each individual hit.\nWe've also optimized Carmilla's Passive and Skill 2 to help her adapt to more team compositions and combat scenarios.\nWe hope these adjustments will make Carmilla a more viable pick.\n[Passive] (↑)\nCooldown on the Same Hero: 5s >> 3s. Now you can stack effects even in 1v1 combat.\n[Skill 1] (~)\nNumber of Crimson Flowers: 2 >> 3\nRemoved the circling speed increase mechanic. Flowers now circle at the increased speed default.\nDamage: 100-200 + 50% Magic Power >> 60-120+30% Magic Power\nSlow Effect: 10% >> 6%, Cap: 50% >> >> 30%\nHP Regen: 75-150 + 35% Magic Power >> 45-90 + 21% Magic Power\n[Skill 2] (↑)\nThe Movement Speed now decays more slowly and will only start decaying after 2.5s.",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "selena",
+     "title": "Selena",
+     "type": "nerf",
+     "summary": "After last week's adjustments. Selena has become too strong, so we've decided to revert some of the buffs. [Ultimate] (↓) Magic Power: 10-40 >> 5-20",
+     "body": "After last week's adjustments. Selena has become too strong, so we've decided to revert some of the buffs.\n[Ultimate] (↓)\nMagic Power: 10-40 >> 5-20",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "buff",
+     "summary": "Grock's Ultimate has a long cooldown, making missed skills too punishing. [Passive] (↑) Empowered Attack Extra Damage: 5% of Max HP >> 8% of Max HP",
+     "body": "Grock's Ultimate has a long cooldown, making missed skills too punishing.\n[Passive] (↑)\nEmpowered Attack Extra Damage: 5% of Max HP >> 8% of Max HP\n[Skill 1] (↑)\nCollision Extra Damage: 5% of Max HP >> 8% of Max HP\n[Ultimate] (↑)\nNew Effect: If the charge doesn't collide with terrain, its cooldown will be reduced by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "adjust",
+     "summary": "We will continue to observe Benedetta's performance for a while longer, so we are temporarily reverting the previous adjustments. Stay tuned for updates. [Passive] (~) Reverting the adjustment to the detection time for entering Benedetta's Swordout state when holding the Basic Attack button.",
+     "body": "We will continue to observe Benedetta's performance for a while longer, so we are temporarily reverting the previous adjustments. Stay tuned for updates.\n[Passive] (~)\nReverting the adjustment to the detection time for entering Benedetta's Swordout state when holding the Basic Attack button.",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "blade-armor",
+     "title": "Blade Armor",
+     "type": "adjust",
+     "summary": "As a defensive item against Marksmen with Crit, we aim to balance its damage-returning effect between multiple Basic Attacks and single high-damage Basic Attacks. [Unique Passive - Bladed Armor] (~) Damage: 30% Original Damage + 20% Total Physical Defense >> (30+ 2% Total Physical",
+     "body": "As a defensive item against Marksmen with Crit, we aim to balance its damage-returning effect between multiple Basic Attacks and single high-damage Basic Attacks.\n[Unique Passive - Bladed Armor] (~)\nDamage: 30% Original Damage + 20% Total Physical Defense >> (30+ 2% Total Physical\nDefense)% Original Damage",
+     "link": {
+      "type": "item",
+      "slug": "blade-armor",
+      "name": "Blade Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4e199f79-9e9a-4389-8afc-8cb2174ee7b4-blade-armor-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/13/2025 05:01:00 to 06/20/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Suyou, Fredrinn, Thamuz, Hilda, Ling, Floryn, Vale, Hayabusa 6 Extra StarLight Member Heroes: Aulus, Lunox, Barats, Hanzo, Brody, Minotaur",
+     "body": "Server Time 06/13/2025 05:01:00 to 06/20/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Suyou, Fredrinn, Thamuz, Hilda, Ling, Floryn, Vale, Hayabusa\n6 Extra StarLight Member Heroes: Aulus, Lunox, Barats, Hanzo, Brody, Minotaur",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "server": "test",
+ "version": "1.9.96",
+ "slug": "1-9-96-advanced",
+ "title": "Patch Notes 1.9.96",
+ "summary": "Advanced Server update nerfing Roger and Kimmy, buffing Bane and X.Borg, and slowing the high-rank pushing pace.",
+ "released": "2025-06-26",
+ "sourceUpdated": "2026-06-25T03:58:54.437Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "roger",
+     "title": "Roger",
+     "type": "nerf",
+     "summary": "After improving Roger's controls, his damage output has increased significantly. We plan to slightly reduce his damage from mid to late game. [Attributes] (↓) Physical Attack Growth: 13.5 >> 11",
+     "body": "After improving Roger's controls, his damage output has increased significantly. We plan to slightly reduce his damage from mid to late game.\n[Attributes] (↓)\nPhysical Attack Growth: 13.5 >> 11",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": "Kimmy is still a bit too dominant in the new patch. We're slightly tuning down her damage and the control on her Ultimate. [Attributes] (↓) Movement Speed: 255 >> 245",
+     "body": "Kimmy is still a bit too dominant in the new patch. We're slightly tuning down her damage and the control on her Ultimate.\n[Attributes] (↓)\nMovement Speed: 255 >> 245\n[Passive] (↓)\nBasic Attack Damage: 21% of Total Physical Attack + 26% of Total Magic Power >> 20% of Total Physical Attack + 25% of Total Magic Power\nEnhanced Basic Attack Damage: 26% of Total Physical Attack + 31% of Total Magic Power >> 25% of Total Physical Attack + 30% of Total Magic Power\n[Ultimate] (↓)\nSlow Effect: 75% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "buff",
+     "summary": "Bane's Ultimate used to knock enemies back on hit, which often made it harder for him to follow up. We've removed the knockback effect and improved the airborne and slow effects instead. Meanwhile, Bane has been too reliant on Gold to scale in the current patch. We want him to have more impact in team fights, so we've adjusted his damage curve, boosting his early and mid-game power while dialing back his late-game strength for better balance. [Skill 2] (↑)",
+     "body": "Bane's Ultimate used to knock enemies back on hit, which often made it harder for him to follow up.\nWe've removed the knockback effect and improved the airborne and slow effects instead. Meanwhile, Bane has been too reliant on Gold to scale in the current patch. We want him to have more impact in team fights, so we've adjusted his damage curve, boosting his early and mid-game power while dialing back his late-game strength for better balance.\n[Skill 2] (↑)\nDamage: 250-450 (+180% Total Magic Power) >> 100-300 (+160% Total Magic Power)\nCharged Damage Multiplier: 150% >> 250%\nAdjusted the decay rate of the Movement Speed increase.\n[Ultimate] (↑)\nAirborne Duration: O.4s >> 0.6s (Also fixed a bug where the Ultimate's described airborne duration didn't match its actual effect.)\nRemoved the knockback effect from the Ultimate's hit and improved the slow effect on hit.\nDamage: 600-1000 (+100% Total Physical Attack) (+170% Total Magic Power) >> 700-1100 (+80% Total Physical Attack) (+150% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "x-borg",
+     "title": "X.Borg",
+     "type": "buff",
+     "summary": "X.Borg's Firaga Armor has received a full upgrade. Now all skill mage dealt to enemies in the \"Overheated\" state will be converted to True Damage! [Passive] (↑) New Effect: All skills now deal True Damage to enemies in the \"Overheated\" state. Previously, only Skill 1 could do this.",
+     "body": "X.Borg's Firaga Armor has received a full upgrade. Now all skill mage dealt to enemies in the \"Overheated\" state will be converted to True Damage!\n[Passive] (↑)\nNew Effect: All skills now deal True Damage to enemies in the \"Overheated\" state. Previously, only Skill 1 could do this.",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "lapu-lapu",
+     "title": "Lapu-Lapu",
+     "type": "nerf",
+     "summary": "After the previous buffs, Lapu-Lapu's tankiness has gone beyond our expectations. We're planning to slightly reduce his sustained damage absorption in team fights. [Skill 2 - Great Sword Stance] (↓) Damage Reduction on Hit: 30% + 8% per additional enemy hit >> 20% + 4% per additional enemy hit",
+     "body": "After the previous buffs, Lapu-Lapu's tankiness has gone beyond our expectations. We're planning to slightly reduce his sustained damage absorption in team fights.\n[Skill 2 - Great Sword Stance] (↓)\nDamage Reduction on Hit: 30% + 8% per additional enemy hit >> 20% + 4% per additional enemy hit",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    },
+    {
+     "id": "uranus",
+     "title": "Uranus",
+     "type": "nerf",
+     "summary": "Uranus has been dealing too much damage in the new patch, so we're slightly reducing the extra damage of his Skill 1. [Skill 1] (↓) Radiance Stack Damage Bonus: 8-16 >> 6-14",
+     "body": "Uranus has been dealing too much damage in the new patch, so we're slightly reducing the extra damage of his Skill 1.\n[Skill 1] (↓)\nRadiance Stack Damage Bonus: 8-16 >> 6-14",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "lancelot",
+     "title": "Lancelot",
+     "type": "nerf",
+     "summary": "The increased flexibility of Lancelot's Skill has greatly boosted his potential. To keep things balanced, we're slightly reducing his damage in the mid to late game. [Skill 2] (↓)",
+     "body": "The increased flexibility of Lancelot's Skill has greatly boosted his potential. To keep things\nbalanced, we're slightly reducing his damage in the mid to late game.\n[Skill 2] (↓)\nExtra Physical Attack Bonus: 130% >> 120%",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "joy",
+     "title": "Joy",
+     "type": "nerf",
+     "summary": "Reduced damage output in mid-to-late game when Ultimate is unavailable. [Skill 2] (↓) Magic Bonus: 55% >> 40%",
+     "body": "Reduced damage output in mid-to-late game when Ultimate is unavailable.\n[Skill 2] (↓)\nMagic Bonus: 55% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "granger",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": "Slightly reduced his Skill 1 damage and mobility. [Skill 1] (↓) Physical Attack Bonus: 50% >> 45%",
+     "body": "Slightly reduced his Skill 1 damage and mobility.\n[Skill 1] (↓)\nPhysical Attack Bonus: 50% >> 45%\nMovement Speed Bonus While Shooting: 15% >> 10%",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-battlefield-adjustments",
+   "title": "Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-optimizations",
+     "title": "Battlefield Optimizations",
+     "type": "info",
+     "summary": "Enhanced Crowd Control Effects: Optimized the UI display when heroes are under crowd control effects to improve clarity during combat. New Skill Duration Timer: A timer will now appear to the left of the HP bar when crucial persistent skills are activated to improve combat clarity. Updated art resources for Thamuz and his \"Lord of Wraith\" skin.",
+     "body": "Enhanced Crowd Control Effects: Optimized the UI display when heroes are under crowd control effects to improve clarity during combat.\nNew Skill Duration Timer: A timer will now appear to the left of the HP bar when crucial persistent skills are activated to improve combat clarity.\nUpdated art resources for Thamuz and his \"Lord of Wraith\" skin.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-optimizations",
+      "name": "Battlefield Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "other-battlefield-adjustments",
+     "title": "Other Battlefield Adjustments",
+     "type": "info",
+     "summary": "We've noticed that high-rank matches in this new patch have become too fast-paced, so we're slowing down the pushing pace slightly for both sides. Inner Turret HP in Mythic Battlefield: 6200 >> 6700 For testing purposes, this feature will be active in Ranked matches for Master rank and above on the Advanced Server.",
+     "body": "We've noticed that high-rank matches in this new patch have become too fast-paced, so we're slowing down the pushing pace slightly for both sides.\nInner Turret HP in Mythic Battlefield: 6200 >> 6700\nFor testing purposes, this feature will be active in Ranked matches for Master rank and above on the Advanced Server.\nVisual Clarity Improvements: All in-match indicators have been revamped with a new design for enhanced clarity. Additionally, we have redesigned and optimized the visual effects for Blade of the Heptaseas, Starlium Scythe, Athena's Shield, and Cursed Helmet.",
+     "link": {
+      "type": "system",
+      "slug": "other-battlefield-adjustments",
+      "name": "Other Battlefield Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where [Suppress] effects sometimes failed to interrupt Fanny's Skill 2.",
+     "body": "Fixed an issue where [Suppress] effects sometimes failed to interrupt Fanny's Skill 2.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/27/2025 05:01:00 to 07/04/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Cyclops, Edith, Khufra, Yin, Zhask, X.Borg, Uranus, Granger 6 Extra StarLight Member Heroes: Clint, Luo Yi, Johnson, Mathilda, Harith, Kadita",
+     "body": "Server Time 06/27/2025 05:01:00 to 07/04/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Cyclops, Edith, Khufra, Yin, Zhask, X.Borg, Uranus, Granger\n6 Extra StarLight Member Heroes: Clint, Luo Yi, Johnson, Mathilda, Harith, Kadita",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  }
+ }
+}

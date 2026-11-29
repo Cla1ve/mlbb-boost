@@ -1,0 +1,381 @@
+{
+ "server": "test",
+ "version": "2.1.72",
+ "slug": "2-1-72-advanced",
+ "title": "Patch Notes 2.1.72",
+ "summary": "Advanced server update adjusting Cici, reverting several temporary hero tests, changing lane tags, testing Tidal Gold Rush, adding Auction House rules, and tuning Brawl plus Tide Siege.",
+ "released": "2026-04-10",
+ "sourceUpdated": "2026-06-25T03:58:26.509Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "adjust",
+     "summary": "Fixed several issues and made adjustments to improve overall balance. [Skill 1] (~) Base Damage: 60-85 >> 65-90",
+     "body": "Fixed several issues and made adjustments to improve overall balance.\n[Skill 1] (~)\nBase Damage: 60-85 >> 65-90\nFixed an issue where the damage of Skill 1 during the Ultimate, as well as its damage against creeps and minions, was higher than described.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "info",
+     "summary": "Temporarily reverted the related adjustments.",
+     "body": "Temporarily reverted the related adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": "After the buff last week, Harith's single-hit damage against creeps in the mid to late game became too high. To preserve his jungle clearing speed in the early to mid game, we have added a cap to his damage against creeps. [Skill 1] (↓) Added a 1500 max damage limit against creeps.",
+     "body": "After the buff last week, Harith's single-hit damage against creeps in the mid to late game became too high. To preserve his jungle clearing speed in the early to mid game, we have added a cap to his damage against creeps.\n[Skill 1] (↓)\nAdded a 1500 max damage limit against creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "info",
+     "summary": "Temporarily disabled for a week. The hero will be available again next week.",
+     "body": "Temporarily disabled for a week. The hero will be available again next week.",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "nerf",
+     "summary": "To balance the improved experience Marcel provides to his allies, we've slightly reduced his strength. [Passive] (↓) Frozen Moment's Duration: 0.5s >> 0.4s",
+     "body": "To balance the improved experience Marcel provides to his allies, we've slightly reduced his strength.\n[Passive] (↓)\nFrozen Moment's Duration: 0.5s >> 0.4s",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "info",
+     "summary": "Temporarily reverted the related adjustments.",
+     "body": "Temporarily reverted the related adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "info",
+     "summary": "Temporarily reverted the related adjustments.",
+     "body": "Temporarily reverted the related adjustments.",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-hero-adjustments",
+   "title": "Battlefield Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "badang",
+     "title": "Badang",
+     "type": "info",
+     "summary": "Lane: Exp Lane/Roaming >> Roaming/Exp Lane",
+     "body": "Lane: Exp Lane/Roaming >> Roaming/Exp Lane",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    },
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "info",
+     "summary": "Lane: Exp Lane/Roaming >> Roaming/Exp Lane",
+     "body": "Lane: Exp Lane/Roaming >> Roaming/Exp Lane",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "info",
+     "summary": "Lane: Gold Lane/Mid Lane >> Gold Lane/Jungling",
+     "body": "Lane: Gold Lane/Mid Lane >> Gold Lane/Jungling",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "buff",
+     "summary": "Optimized the build path, allowing heroes like Harith to gain cooldown reduction from this equipment faster, while slightly increasing its early to mid game damage. [Unique Passive - Crisis] (↑) Base Damage: 75 >> 90",
+     "body": "Optimized the build path, allowing heroes like Harith to gain cooldown reduction from this equipment faster, while slightly increasing its early to mid game damage.\n[Unique Passive - Crisis] (↑)\nBase Damage: 75 >> 90\n[Build Path] (~)\nAzure Blade + Mystic Container + Magic Wand >> Azure Blade + Book of Sages + Magic Wand",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "roaming-blessings",
+     "title": "Roaming Blessings",
+     "type": "info",
+     "summary": "Temporarily reverted the related adjustments.",
+     "body": "Temporarily reverted the related adjustments.",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessings",
+      "name": "Roaming Blessings"
+     },
+     "image": null
+    },
+    {
+     "id": "c-tidal-gold-rush-gameplay",
+     "title": "C. Tidal Gold Rush Gameplay",
+     "type": "info",
+     "summary": "We will be testing Tidal Gold Rush again for about a week. During this time, matches in Classic, Ranked, and MLBB Rising Open modes will drop extra Chests and Treasure Hunt Coins, which can be exchanged for event rewards.",
+     "body": "We will be testing Tidal Gold Rush again for about a week. During this time, matches in Classic, Ranked, and MLBB Rising Open modes will drop extra Chests and Treasure Hunt Coins, which can be exchanged for event rewards.",
+     "link": {
+      "type": "system",
+      "slug": "c-tidal-gold-rush-gameplay",
+      "name": "C. Tidal Gold Rush Gameplay"
+     },
+     "image": null
+    },
+    {
+     "id": "how-to-obtain-treasure-hunt-coins",
+     "title": "How to Obtain Treasure Hunt Coins",
+     "type": "info",
+     "summary": "1. Team Rewards: Treasure Hunt Coin amount varies by action a. Each time your team kills the Turtle. b. Each time your team kills the Lord (starting from the 2nd kill).",
+     "body": "1. Team Rewards: Treasure Hunt Coin amount varies by action\na. Each time your team kills the Turtle.\nb. Each time your team kills the Lord (starting from the 2nd kill).\nc. Each time your team destroys a Turret.\nd. When your team picks up Treasure Hunt Coins dropped on the map.\ne. For every 5,000 Gold increase in your team's total Gold.\n2. Individual Rewards: Treasure Hunt Coin amount varies by action\na.Each time you kill an enemy hero.\nb.Each time you get an assist.\nc.Each time you trigger an in-match Highlight Notification.\n3. Winning the match grants 100% of the Treasure Hunt Coins, while losing grants only 50%",
+     "link": {
+      "type": "system",
+      "slug": "how-to-obtain-treasure-hunt-coins",
+      "name": "How to Obtain Treasure Hunt Coins"
+     },
+     "image": null
+    },
+    {
+     "id": "how-to-obtain-chests",
+     "title": "How to Obtain Chests",
+     "type": "info",
+     "summary": "When your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.",
+     "body": "When your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.",
+     "link": {
+      "type": "system",
+      "slug": "how-to-obtain-chests",
+      "name": "How to Obtain Chests"
+     },
+     "image": null
+    },
+    {
+     "id": "match-drop-limits",
+     "title": "Match Drop Limits",
+     "type": "info",
+     "summary": "1. Up to 3 Chests per day. 2. Up to 300 Treasure Hunt Coins per match, and up to 600 Treasure Hunt Coins per day (excluding those obtained from Chests).",
+     "body": "1. Up to 3 Chests per day.\n2. Up to 300 Treasure Hunt Coins per match, and up to 600 Treasure Hunt Coins per day (excluding those obtained from Chests).",
+     "link": {
+      "type": "system",
+      "slug": "match-drop-limits",
+      "name": "Match Drop Limits"
+     },
+     "image": null
+    },
+    {
+     "id": "d-art-asset-adjustments",
+     "title": "D. Art Asset Adjustments",
+     "type": "info",
+     "summary": "Adjusted the visual display for Bane \"Castle Master\", Bane \"Warlord\", Bane \"Underworld Outlaw\", Bane \"Soul Defiler\", Bane \"Lord of Scalding Seas\", Bane \"Lord of Night's Gloom\", Bane \"Lord of Nether Fire\", Roger \"Dr Beast\", Balmond \"Bioroid\", Chou \"Dragon Boy\", Yi Sun-shin \"Apocalypse Agent\", Akai \"Monk\", Akai \"Kung Fu Monk\", Akai \"Stream Recluse\", Karina \"Black Pearl\", Grock \"V.Ε.Ν.Ο.Μ. Monitor Lizard\", and Baxia \"Ba-rista\".",
+     "body": "Adjusted the visual display for Bane \"Castle Master\", Bane \"Warlord\", Bane \"Underworld Outlaw\", Bane \"Soul Defiler\", Bane \"Lord of Scalding Seas\", Bane \"Lord of Night's Gloom\", Bane \"Lord of Nether Fire\", Roger \"Dr Beast\", Balmond \"Bioroid\", Chou \"Dragon Boy\", Yi Sun-shin \"Apocalypse Agent\", Akai \"Monk\", Akai \"Kung Fu Monk\", Akai \"Stream Recluse\", Karina \"Black Pearl\", Grock \"V.Ε.Ν.Ο.Μ. Monitor Lizard\", and Baxia \"Ba-rista\".",
+     "link": {
+      "type": "system",
+      "slug": "d-art-asset-adjustments",
+      "name": "D. Art Asset Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "e-text-adjustments",
+     "title": "E. Text Adjustments",
+     "type": "info",
+     "summary": "1. Adjusted the descriptions of some texts. 2. Temporarily removed some voice lines. They will be adjusted and brought back in future patches.",
+     "body": "1. Adjusted the descriptions of some texts.\n2. Temporarily removed some voice lines. They will be adjusted and brought back in future patches.",
+     "link": {
+      "type": "system",
+      "slug": "e-text-adjustments",
+      "name": "E. Text Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "auction-house",
+     "title": "Auction House",
+     "type": "info",
+     "summary": "> [Feature Overview] 1. Participate in events like Bang Bang Card for a chance to get tradable items.",
+     "body": ">\n[Feature Overview]\n1. Participate in events like Bang Bang Card for a chance to get tradable items.\n2. Only tradable items can be listed in the Auction House.\n3. Supports both bid and buyout trading methods.\n[Unlock Requirements]\n1. Account must be created ≥ 3 days ago.\n2. Character Level ≥ Lv. 16.\n3. Highest Rank Reached ≥ Elite.\n[Feature Entrance]\nGo to the Shop and tap [Auction] in the upper-left corner.",
+     "link": {
+      "type": "system",
+      "slug": "auction-house",
+      "name": "Auction House"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl",
+     "title": "Brawl",
+     "type": "info",
+     "summary": "> [Update Content] Temporarily reverted the features that allow buying equipment after leaving the base, picking up barrels, and using interaction skills. Please stay tuned for future announcements regarding their availability.",
+     "body": ">\n[Update Content]\nTemporarily reverted the features that allow buying equipment after leaving the base, picking up barrels, and using interaction skills. Please stay tuned for future announcements regarding their availability.\nUnlocked heroes Yi Sun-shin and Popol and Kupa.",
+     "link": {
+      "type": "other",
+      "slug": "brawl",
+      "name": "Brawl"
+     },
+     "image": null
+    },
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "> [Update Content] 1. Slightly reduced the attributes of monsters in wave 5.",
+     "body": ">\n[Update Content]\n1. Slightly reduced the attributes of monsters in wave 5.\n2. Added a healing reduction effect to the basic attacks and skills of most bosses.\n3. Slightly increased the movement speed of boss Bane and boss Alice.\n4. Adjusted the skill cooldowns and damage bonuses of Benedetta, Gord, Alpha, Karrie, Kimmy, and Balmond (mostly buffs).",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  }
+ }
+}

@@ -57,6 +57,16 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/julian.webp)Julian52.8%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/joy.webp)Joy54.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▲_Buff
+
+Slightly increased its Magic Power bonus.
+
+#### Attribute_▲_
+
+-   Magic Power70→75
+
 ## Story
 
 > Inspired by the explosion of the Infinite Gateway, scientists built it on the laws of condensing and amplifying energy.

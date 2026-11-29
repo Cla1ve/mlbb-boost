@@ -1,0 +1,1094 @@
+{
+ "server": "live",
+ "version": "2.2.23",
+ "slug": "2-2-23-original",
+ "title": "Patch Notes 2.2.23 — Original Server",
+ "summary": "Popol and Kupa revamp; buffs for Freya, Lunox and Xavier; hero, equipment, emblem and battlefield balance changes; system improvements, Card Brawl and Brawl-only adjustments.",
+ "released": "2026-11-11",
+ "sourceUpdated": "2026-11-12T20:09:37.651Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-from-the-designers",
+     "title": "From the Designers",
+     "type": "info",
+     "summary": null,
+     "body": "In this patch, we've made adjustments to some overly strong heroes and optimized a few underused heroes.\nWe've also made changes in response to a growing trend in high-rank matches, where Fighters take the Gold Lane and Roaming Tanks take the EXP Lane. These changes aim to help the traditional heroes in both lanes reclaim their positions. We'll continue to monitor the impact of these changes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "revamped-hero-popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "rework",
+     "summary": null,
+     "body": "Hero Feature: A marksman who fights alongside Kupa and uses traps to control the battlefield. With this revamp, we aim to address the following issues and improve Popol and Kupa's overall gameplay experience:\n\nPopol and Kupa previously lacked mobility and had limited skill combo potential. To address this, we've enhanced their coordinated attacks and enabled Popol to ride Kupa to pursue enemies or retreat.\nPreviously, Popol had to fight without his companion for too long after Kupa was defeated. To address this, we've enhanced Kupa's scaling and HP Regen.\n\nWe've enhanced the traps' area denial and utility, enabling them to reduce enemies' Physical Defense. We've also increased the maximum number of traps that can be active at the same time.\n\n[Passive - We Are Friends]\n\nKupa's HP scales with Popol's level, and it inherits Popol's other attributes and equipment effects.\nKupa continuously recovers HP while out of combat. If Kupa falls, Popol can pray to bring Kupa back to the battlefield. Kupa deals extra True Damage to creeps.\n\n[Skill 1 - Bite 'em, Kupa!]\n\nPopol throws a spear at the target enemy, dealing damage, and commands Kupa to lunge at the target and bite them, greatly slowing them.\n\nIn Alpha Wolf Form, Kupa strikes the target area, knocking nearby enemies airborne and dealing increased damage.\n\n[Skill 2 - Kupa, Help!]\nPopol calls Kupa back to his side, gaining a shield. He can then ride Kupa to move rapidly, during which Kupa continuously recovers HP.\n\nIn Alpha Wolf Form, Popol gains a stronger shield, and Kupa recovers to full HP while mounted.\n\n[Skill 3 - Popol's Surprise]\n\nPopol sets a trap at the target location that briefly immobilizes the enemy who steps on it. It then explodes and creates a frost zone that slows enemies within.\n\n[Ultimate - We Are Angry!]\n\nPopol and Kupa enter the Enraged state for 9s.\nKupa immediately recovers to full HP and transforms into Alpha Wolf Form, gaining extra Max HP and enhancing his other skills.",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-aldous",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced Aldous's downtime between trades during the laning phase and increased his late-game Damage Reduction.\n\n[Skill 2] (↑)\n\nCooldown: 12-9.5s >> 8s at all levels\n\nDamage Reduction: 30% at all levels >> 30%-55%",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-atlas",
+     "title": "Atlas",
+     "type": "nerf",
+     "summary": null,
+     "body": "Atlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown. To compensate, we've increased his Physical and Magic Defense bonuses to help him withstand more damage after engaging.\n\n[Passive] (↓)\n\nFrigid Breath Duration: 5s >> 4s\n\nFreeze Cooldown: 2.5s >> 4s\n\nPhysical & Magic Defense gained during Frigid Breath: 20 (+0.5% Extra HP) >> 20 (+0.7% Extra HP)",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": null,
+     "body": "To help Freya shine in the Exp Lane, we've increased her strength outside of her Ultimate while reducing how frequently she can use it.\n\n[Passive] (↑)\n\nConsuming a Sacred Orb causes the next Basic Attack to recover 20 (+ 3* Hero Level) (+20% Total Physical Attack) HP.\n\n[Ultimate] (↓)\n\nCooldown: 44-28s >> 60-44s\n\nRemoved the HP Regen effect from Basic Attacks during the Ultimate.\nDamage of Enhanced Basic Attack (During Ultimate): 30-60 (+ 100% Total Physical Attack) >> 100-200 (+70% Total Physical Attack)\n\nNew Effect: Gains 30 Movement Speed while the Ultimate is active.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-gloo",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've noticed that Gloo was somewhat too strong, making it difficult for opponents to counter him. We've decided to reduce his strength.\n\n[Skill 1] (↓)\n\nImmobilizing Time: 0.8s >> 0.6s\n\nExplosion Damage: 250-400 (+12% Extra HP) >> 230-380 (+11% Extra HP)\n\n[Skill 3] (↓)\nDamage Transfer Ratio: 80% >> 60%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-kagura",
+     "title": "Kagura",
+     "type": "adjust",
+     "summary": null,
+     "body": "Optimized the visual indicator for the maximum separation distance between the Seimei Umbrella and Kagura.",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-kaja",
+     "title": "Kaja",
+     "type": "buff",
+     "summary": null,
+     "body": "Adjusted how enemy heroes can respond to Kaja's Ultimate. They now have more time to leave the area before the Ultimate takes effect, but can no longer use Control Immunity skills to avoid the area restriction.\nWe've added more ways for Kaja to stay in his Soaring state longer and increased his mobility while Soaring.\n\n[Skill 2] (↑)\n\nIncreased Kaja's turning speed while Soaring for more responsive controls.\n\nNew Effect: While Soaring, enhanced Basic Attacks extend the state's duration slightly when they hit enemies.\n\nNew Effect: While Soaring, hitting enemy minions with Skill 2 now also extends the state's duration.\n\n[Ultimate] (~)\n\nSlightly increased the Ultimate's delay.\nNew Effect: Targets with Control Immunity can no longer escape the Ultimate's area when it takes effect.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-karrie",
+     "title": "Karrie",
+     "type": "adjust",
+     "summary": null,
+     "body": "Improved Karrie's combat ability during her Ultimate, and adjusted Skill 1 to focus more on slowing enemies and forcing them to reposition in the late game. We also improved the clarity and trigger logic of some of her skills.\n\n[Skill 1] (↓)\nOptimized the sphere's visual effects and collision detection frequency, making it easier for both allies and enemies to tell whether Skill 1 will hit them.\n\nPhysical Attack Bonus (Base Damage): 90% >> 20%; Physical Attack Bonus (Sustained Damage): 20% >> 10%\n\n[Skill 2] (↑)\n\nNow detects nearby enemy heroes throughout the dash. If no enemy heroes are detected, it detects creeps and minions at the end of the dash.\n\n[Ultimate] (↑)\n\nBase Damage per Lightwheel: 40 >> 50\nMovement Speed Boost during Ultimate: 20% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-lukas",
+     "title": "Lukas",
+     "type": "adjust",
+     "summary": null,
+     "body": "Despite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin. We've increased his base damage and reduced his Physical Attack scaling to make defensive builds more viable and encourage a fighter playstyle.\n\n[Attributes] (↑)\n\nBase HP: 2550 >> 2620\n\nBase Physical Defense: 21 >> 23\n\n[Skill 1] (~)\nPulverize Damage: 280-580 (+ 120% Total Physical Attack) >> 400-800 (+ 60% Total Physical Attack)\n\nSpin Damage: 80-180 (+45% Total Physical Attack) >> 95-235 (+25% Total Physical Attack)\n\nHP Regen: 6% of Max HP >> 8% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-lunox",
+     "title": "Lunox",
+     "type": "buff",
+     "summary": null,
+     "body": "Lunox's Passive had little impact until the late game, and few equipment options worked well with its stat conversion. We've adjusted it accordingly.\nWe've also increased the early-game damage of Lunox's Skill 2 and improved the control feel of her Ultimate. These changes aim to ensure she has enough damage output in the early-to-mid game.\n\n[Passive] (↑)\n\nWhen the balance is shifted to the Power of Order, immediately gain 10% Spell Vamp.\n\nWhen the balance is shifted to the Power of Chaos, immediately gain 10% Magic Penetration.\n\n[Skill 2 (Power of Chaos)] (↑)\n\nExtra Percentage Damage: 2.5%-5% >> 3.5%-5%\nPercentage of Extra Damage to Creeps: 1.5%-3% >> 2.1%-3%\n\n[Ultimate (Power of Chaos)] (↓)\n\nReduced the dash's foreswing time by 50%.\n\nDamage: 250-450 (+ 100% Total Magic Power) >> 150-300 (+135% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "To improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2. This lets her keep chasing after dashing to an enemy and follow up with Basic Attacks to deal damage by breaking Wounds. We've also narrowed Skill 2's path to reduce cases where nearby enemies block her dash when retreating. To balance this, we've reduced Skill 1's and Skill 2's damage. We've also optimized how Wounds are triggered. We've slightly reduced the effectiveness of her claw strikes.\n[Passive] (~)\n\nNew Effect: Skill hits randomly replace one of the target's existing Wounds with a new one in the direction of the hit.\n\nExtra Physical Damage: (3 + 1% Extra Physical Attack + 0.3 * Hero Level)% Max HP >> (2 +0.5% Extra Physical Attack + 0.2 * Hero Level)% Max HP\n\nHP Regen: 4-10% Max HP >> 3-6% Max HP\n\n[Skill 1] (~)\n\nDamage Bonus: 70% >> 55%\n\nDamage to Minions: 100%-150% >> 150%-200%\n\nRemoved Effect: Hitting an enemy hero slowed them by 50% for 1s.\n\n[Skill 2] (↑)\nNew Effect: Hitting an enemy hero with the slash slows them by 50% for 1s.\n\nEffect Adjustment: Reduced Skill 2's path width by 20%.\n\nDamage: 120-240 (+ 80% Extra Physical Attack) >> 60-240 (+40% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-melissa",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "Last patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.\n\n[Skill 2] (↑)\nMuddles's Damage Transfer: 52% at all levels >> 50%-60%\n\nAttack Effect Inheritance Ratio: 52% at all levels >> 50%-60% (matches the Basic Attack Damage transfer ratio)",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-uranus",
+     "title": "Uranus",
+     "type": "adjust",
+     "summary": null,
+     "body": "Changed Basic Attack's Splash Damage to Magic Damage.",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-xavier",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": null,
+     "body": "To help Xavier deal more substantial AOE damage in team fights, we've shifted the damage of Skill 2 (Mystic Barrier) to the activation of Mystic Field. We've also smoothed out the feel of his skills to improve his mobility.\n[Passive] (↑)\n\nMovement Speed Bonus: 50% >> 60%. The bonus now decays more slowly.\n\n[Skill 1] (↑)\n\nReduced the backswing time by 50%.\n\n[Skill 2] (↑)\n\nReduced the backswing time by 50%.\n\nRemoved Mystic Barrier's direct damage.\n\nMystic Field Damage: 220-345 (+65% Total Magic Power) >> 440-690 (+130% Total Magic Power)\n\nFixed an issue where Mystic Field Damage could not trigger the passive's Movement Speed bonus.",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "equipment-adjustments-chastise-pauldron",
+     "title": "Chastise Pauldron",
+     "type": "nerf",
+     "summary": null,
+     "body": "This equipment was too effective at countering Attack Speed-based heroes.\n\n[Unique Passive - Chastise] (↓)\n\nReduces the attacker's Attack Speed and Attack Speed cap to 75% >> 80%.",
+     "link": {
+      "type": "item",
+      "slug": "chastise-pauldron",
+      "name": "Chastise Pauldron"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/8b424865-c6f5-4068-9a77-c22b21c916d7-chastise-pauldron-icon-1242-1.png"
+    },
+    {
+     "id": "equipment-adjustments-antique-cuirass",
+     "title": "Antique Cuirass",
+     "type": "buff",
+     "summary": null,
+     "body": "This equipment underperformed compared to Chastise Pauldron.\n\n[Unique Passive - Deter] (↑)\n\nReduces the attacker's Physical Damage by 6% >> 8%.",
+     "link": {
+      "type": "item",
+      "slug": "antique-cuirass",
+      "name": "Antique Cuirass"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1fd3c5df-c6a8-4382-ac1a-4484aa92013a-antique-cuirass-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "emblem-adjustments-concussive-blast",
+     "title": "Concussive Blast",
+     "type": "adjust",
+     "summary": null,
+     "body": "We found that an increasing number of roaming tank heroes are moving to the Exp Lane. In the early-to-mid game, they have stronger control and durability than most fighters, while dealing nearly as much damage.\n\nWe're reducing certain tank heroes' minion-clearing ability to bring fighters back to the Exp Lane.\n\nDamage: 100 (+7% Total HP) >> 100 (+8% Total HP) (deals 50% less damage to minions)",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "concussive-blast",
+      "name": "Concussive Blast"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/c26839d5-10ba-4654-87a5-8bc7521cbbee-concussive-blast-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "battle-spells-sprint",
+     "title": "Sprint",
+     "type": "buff",
+     "summary": null,
+     "body": "Cooldown: 100s >> 75s",
+     "link": {
+      "type": "spell",
+      "slug": "sprint",
+      "name": "Sprint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/c2a35d1b-4138-4f77-b5b3-adb91db932df-sprint-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mythical-honor-battlefield",
+   "title": "Mythical Honor Battlefield",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "mythical-honor-battlefield-gold-lane-siege-minion",
+     "title": "Gold Lane Siege Minion",
+     "type": "buff",
+     "summary": null,
+     "body": "We've noticed that fighters have been taking over the Gold Lane in both high-tier Ranked and professional matches. To help marksmen farm faster, we've increased the Gold provided by the Gold Lane in the early game.\n\nExtra Gold: 40% >> 60%",
+     "link": {
+      "type": "battlefield",
+      "slug": "gold-lane-siege-minion",
+      "name": "Gold Lane Siege Minion"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-effects",
+   "title": "Battlefield Effects",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effects-golden-turret",
+     "title": "Golden Turret",
+     "type": "adjust",
+     "summary": null,
+     "body": "We've noticed that teams that are behind have difficulty making a comeback with this battlefield effect. We've adjusted some values while preserving its unique features.\n\nBase Turret's HP Increase: 1,000 >> 2,000\n\nTeam Gold provided by the Outer Turret: 100 >> 90\n\nTeam Gold provided by the Inner Turret: 140 >> 120",
+     "link": {
+      "type": "battlefield",
+      "slug": "golden-turret",
+      "name": "Golden Turret"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-effects-healing-turtle",
+     "title": "Healing Turtle",
+     "type": "adjust",
+     "summary": null,
+     "body": "We've noticed that the income from killing the Turtle in a lane was significantly lower than that from a minion wave, leaving the defending team at an additional economic disadvantage. Therefore, we've significantly increased the Gold and EXP from killing an enemy Turtle. This income is shared among allied heroes within range and now roughly matches that of a minion wave.",
+     "link": {
+      "type": "battlefield",
+      "slug": "healing-turtle",
+      "name": "Healing Turtle"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "system-adjustments-auction-house-optimizations",
+     "title": "Auction House Optimizations",
+     "type": "info",
+     "summary": null,
+     "body": "Added an Auction House Item Sources entry to the Auction House screen, showing a list of Auction House items available from the Bang Bang Card event.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-new-mode-selection-screen-available",
+     "title": "New Mode Selection Screen Available",
+     "type": "info",
+     "summary": null,
+     "body": "To make it easier to enjoy Arcade mode, we've optimized the mode selection screen. The new interface still lets you quickly access standard modes, as well as easily find the Arcade mode you want to play.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-tablet-support",
+     "title": "Tablet Support",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized interface layouts on tablet devices.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "card-brawl",
+   "title": "Card Brawl",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "card-brawl-card-brawl",
+     "title": "Card Brawl",
+     "type": "new",
+     "summary": null,
+     "body": "[Guide]\n\nWelcome to Card Brawl! In Necrokeep, choose from randomly offered cards at specific hero levels, up to five times. Combine cards to power up, shape your playstyle, and pull off exciting plays! Card Brawl also lets you complete activity tasks, earn Bangbang Cards, and increase your StarLight level!\n\n[Available Time]\n\n11/20 00:00:00 - 12/15 00:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "brawl-hero-adjustments",
+   "title": "Brawl Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "brawl-hero-adjustments-aulus",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +4% >> +8%",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-barats",
+     "title": "Barats",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG -2%",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-brody",
+     "title": "Brody",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-bruno",
+     "title": "Bruno",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG -10% >> -12%\n(New) DMG Taken +4%",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-cici",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -8% >> -4%",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-cyclops",
+     "title": "Cyclops",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +6% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "cyclops",
+      "name": "Cyclops"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6764f6bf-d898-48ae-99a8-b57e5a69e8c9-cyclops-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-edith",
+     "title": "Edith",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +4% >> +8%",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-hilda",
+     "title": "Hilda",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -8% >> -6%",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-lukas",
+     "title": "Lukas",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG -2% >> -6%",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-martis",
+     "title": "Martis",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG +6% >> +4%",
+     "link": {
+      "type": "hero",
+      "slug": "martis",
+      "name": "Martis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1ff48b9d-ee3f-43da-a4d3-bdc4068377b4-martis-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-minotaur",
+     "title": "Minotaur",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +8% >> +4%\n(New) Healing -6%",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-natan",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +8% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-phoveus",
+     "title": "Phoveus",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +6% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-rafaela",
+     "title": "Rafaela",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +10% >> +12%",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-roger",
+     "title": "Roger",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -6% >> -4%",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-terizla",
+     "title": "Terizla",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken +14% >> +18%",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-valir",
+     "title": "Valir",
+     "type": "nerf",
+     "summary": null,
+     "body": "(New) DMG Taken +2%",
+     "link": {
+      "type": "hero",
+      "slug": "valir",
+      "name": "Valir"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fc2516a8-675d-4f8b-bc49-dadafba20a29-valir-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-yu-zhong",
+     "title": "Yu Zhong",
+     "type": "nerf",
+     "summary": null,
+     "body": "DMG Taken -4% >> -2%",
+     "link": {
+      "type": "hero",
+      "slug": "yu-zhong",
+      "name": "Yu Zhong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/376ad3e4-df73-43ae-b0ef-80cd795a46e5-yu-zhong-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-aamon",
+     "title": "Aamon",
+     "type": "buff",
+     "summary": null,
+     "body": "(New) DMG Taken -2%",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-chip",
+     "title": "Chip",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +6% >> +8%",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-franco",
+     "title": "Franco",
+     "type": "buff",
+     "summary": null,
+     "body": "Skill DMG +10%",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-gatotkaca",
+     "title": "Gatotkaca",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken +10% >> +8%",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-helcurt",
+     "title": "Helcurt",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +10% >> +12%",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-joy",
+     "title": "Joy",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +10% >> +12%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-lancelot",
+     "title": "Lancelot",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken -4% >> -6%",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-lunox",
+     "title": "Lunox",
+     "type": "buff",
+     "summary": null,
+     "body": "(New) DMG Taken -2%",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-luo-yi",
+     "title": "Luo Yi",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG Taken -2% >> -4%",
+     "link": {
+      "type": "hero",
+      "slug": "luo-yi",
+      "name": "Luo Yi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c091443-f27b-46bc-8127-90b510b5143c-luo-yi-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-masha",
+     "title": "Masha",
+     "type": "buff",
+     "summary": null,
+     "body": "(New) DMG Taken -4%",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-melissa",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG -12% >> -10%",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-nolan",
+     "title": "Nolan",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Energy Cost of Skills 1 and 2",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "buff",
+     "summary": null,
+     "body": "(New) DMG Taken -4%",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "brawl-hero-adjustments-zhuxin",
+     "title": "Zhuxin",
+     "type": "buff",
+     "summary": null,
+     "body": "DMG +16% >> +20%",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "cyclops": {
+   "passive": "Starlit Hourglass",
+   "skill_1": "Stardust Shock",
+   "skill_2": "Planets Attack",
+   "ultimate": "Star Power Lockdown"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "martis": {
+   "passive": "Asura's Wrath",
+   "skill_1": "Asura Aura",
+   "skill_2": "Mortal Coil",
+   "ultimate": "Decimation"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "valir": {
+   "passive": "Ashing",
+   "skill_1": "Burst Fireball",
+   "skill_2": "Searing Torrent",
+   "ultimate": "Vengeance Flame"
+  },
+  "yu-zhong": {
+   "passive": "Cursing Touch",
+   "skill_1": "Dragon Tail",
+   "skill_2": "Soul Grip",
+   "ultimate": "Furious Dive",
+   "skill_4": "Black Dragon Form"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "luo-yi": {
+   "passive": "Duality",
+   "skill_1": "Dispersion",
+   "skill_2": "Rotation",
+   "ultimate": "Diversion"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  }
+ }
+}

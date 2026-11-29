@@ -36,6 +36,22 @@ Tome of Evil
 
 [![](/images/mlbb/items/2106.webp)2 070Зачарованный талисманМана и перезарядка](https://boostmlbb.ru/items/enchanted-talisman.html)
 
+## Изменения в патчах
+
+#### [Патч 2.1.61](https://boostmlbb.ru/patches/2-1-61.html)11 марта 2026_◆_Изменён
+
+Изменены характеристики и сборка: восстановление маны растёт плавнее.
+
+#### Характеристики_◆_
+
+-   Магическая сила35→30
+-   Сокращение перезарядки8%→10%
+-   Восстановление маны4→2
+
+#### Сборка предмета_◆_
+
+-   ЭффектМагическая книга + Книга мудрости→Магическое ожерелье + Книга мудрости
+
 ## Другие предметы магии
 
 [![](/images/mlbb/items/2105.webp)700Элегантный самоцвет](https://boostmlbb.ru/items/elegant-gem.html)[![](/images/mlbb/items/2104.webp)600Иноземная маска](https://boostmlbb.ru/items/exotic-veil.html)[![](/images/mlbb/items/2103.webp)600Лазурный клинок](https://boostmlbb.ru/items/azure-blade.html)[![](/images/mlbb/items/2101.webp)820Волшебная палочка](https://boostmlbb.ru/items/magic-wand.html)[![](/images/mlbb/items/1105.webp)500Загадочный сосуд](https://boostmlbb.ru/items/mystic-container.html)[![](/images/mlbb/items/1008.webp)500Перчатки эксперта](https://boostmlbb.ru/items/expert-gloves.html)[![](/images/mlbb/items/1104.webp)450Книга мудрости](https://boostmlbb.ru/items/book-of-sages.html)[![](/images/mlbb/items/1103.webp)120Магическое ожерелье](https://boostmlbb.ru/items/magic-necklace.html)

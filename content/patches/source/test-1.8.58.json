@@ -1,0 +1,208 @@
+{
+ "server": "test",
+ "version": "1.8.58",
+ "slug": "1-8-58-advanced",
+ "title": "Patch Notes 1.8.58 — Advance Server",
+ "summary": "",
+ "released": "2024-02-02",
+ "sourceUpdated": "2026-11-02T13:46:07.181Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-revamped-heroes-shadowbringer-helcurt",
+   "title": "Revamped Heroes: Shadowbringer - Helcurt",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-revamped-heroes-shadowbringer-helcurt-1",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "A hunter that strikes from the shadows.",
+     "body": "A hunter that strikes from the shadows.\nWe have kept Helcurt's stinger stacks and sight range reduction as they are his core skills and made optimizations for the revamp.\nWe also plan to completely redesign his passive to allow him to prepare quickly before being spotted, so he can deal deadly damage the moment he enters the enemy's line of sight. Helcurt's model and VFXs will also be updated, and we'll be making adjustments to his portrait and other art assets in upcoming patches.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Aurora",
+     "type": "nerf",
+     "summary": null,
+     "body": "Aurora not only has powerful Crowd Control, but also massive late-game damage. After gaining high Magic Power, she also gets increased Control Duration from her Ultimate, and has great Magic Bonuses for her skills and Ultimate. Therefore, we're lowering her Skill 1 Bonus Damage slightly while maintaining her Base Damage in the early and mid game to ensure she can still clear lanes.\n[Hailstone Blast (Updated on All Servers)] (↓)\nBase Damage: (+100% Total Magic Power) >> (+90% Total Magic Power)\nBonus Damage: 40-80 (+15% Total Magic Power) >> 40-60 (+10% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "We reduced the costs of Mana for certain Marksmen relying on Attack Speed.\n[Skill 1] (↑)\nMana Cost: 60-85 >> 30-55",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Moskov",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nMana Cost: 45-70 >> 25-50",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Miya",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nMana Cost: 60-110 >> 50-75",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Natan",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nMana Cost: 65-95 >> 50-75\n[Skill 2] (↑)\nMana Cost: 80-120 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Chip",
+     "type": "adjust",
+     "summary": null,
+     "body": "Chip has Control Effect in all of his skills and Ultimate. We decided to make him have less Control Effect, and also to make it more rewarding when allied heroes go through his Connecting Portal.\n[Passive] (↑)\nA bag of chips: 5 >> 4 Bites\nHP Regen: 10% Max HP >> 150 (+15% Lost HP)\n[Ultimate] (↑)\nNew Effect: Allied hero will receive a burst Speed Boost when teleporting from the Connecting Portal to the Main Portal.\n[Main Portal]: Knocks enemy airborne after a delay >> Slows enemy after a delay\n[Main Portal] Inherits Chip's HP: 80% >> 70%\n[Special Skill] (↓)\nRemove the effect of getting a view around other Beacons when using a Beacon to teleport.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-adjustments-1",
+     "title": "Optimized certain heroes' default Battle Setups to make the Equipment, Emblems, and Battle Spells better match their rol",
+     "type": "adjust",
+     "summary": "Optimized certain heroes' default Battle Setups to make the Equipment, Emblems, and Battle Spells better match their roles.",
+     "body": "Removed the restriction that the losing team could only have up to 2 gold medals, and now all players will be rated for medals according to the same rules, regardless of whether they win or lose.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the description of the distance required to move with Chou's Only Fast didn't match the actual effe",
+     "type": "fix",
+     "summary": "Fixed an issue where the description of the distance required to move with Chou's Only Fast didn't match the actual effect.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/02/2024 05:00:00 to 02/09/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/02/2024 05:00:00 to 02/09/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nKarrie, Dyrroth, Aurora, Martis, Yin, Claude, Fanny, Novaria",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Barats, Atlas, Ruby, Leomord, Hayabusa, Luo Yi",
+     "body": "Barats, Atlas, Ruby, Leomord, Hayabusa, Luo Yi",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  }
+ }
+}

@@ -66,6 +66,16 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/chip.webp)Chip53.0%](https://boostmlbb.ru/en/heroes/chip.html#build)
 -   [![](/images/heroes/baxia.webp)Baxia54.9%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 
+## Patch changes
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html)November 11, 2026_▼_Nerf
+
+This equipment was too effective at countering Attack Speed-based heroes.
+
+#### Unique Passive - Chastise_▼_
+
+-   Reduces the attacker's Attack Speed and Attack Speed cap to 75% → 80%.
+
 ## Story
 
 > In the western reaches of the Land of Dawn, among the Misty Mountains, a centaur guardian dons the sacred pauldron to punish any invader.

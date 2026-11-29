@@ -1,0 +1,457 @@
+{
+ "server": "test",
+ "version": "1.8.90",
+ "slug": "1-8-90-advanced",
+ "title": "Patch Notes 1.8.90 — Advance Server",
+ "summary": "",
+ "released": "2024-06-06",
+ "sourceUpdated": "2026-11-02T13:46:26.474Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-new-hero-suyou-mask-of-the-immortal",
+   "title": "New Hero: Suyou, Mask of the Immortal",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-hero-suyou-mask-of-the-immortal-1",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "An exorcist from Zhu'an who has inherited the power of the Immortal Nuo. This hero is free to use for a limited time and currently not for sale on the Advanced Server.",
+     "body": "An exorcist from Zhu'an who has inherited the power of the Immortal Nuo. This hero is free to use for a limited time and currently not for sale on the Advanced Server.\nThis hero is free to use for a limited time and currently not for sale on the Advanced Server.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Novaria",
+     "type": "nerf",
+     "summary": null,
+     "body": "The Astral Echo's long-lasting vision makes it difficult for enemies to react. We reduced Novaria's tactical value slightly without weakening her damage.\n[Ultimate] (↓)\nDuration: 8s >> 5s",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Kagura",
+     "type": "buff",
+     "summary": null,
+     "body": "Compared to the risk Kagura takes when performing combos, her burst damage is relatively low. Therefore, we greatly increased the benefit of the Yin Yang Overturn to make her more competitive.\n[Ultimate] (↑)\nPulling Damage: 400-600 (+145% Total Magic Power) >> 550-800 (+170% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "We have increased Hayabusa's Jungling Speed, as well as his laning, pushing, and combat capabilities in the late game.\n[Skill 1] (↑)\nEnergy Cost: 30 >> 30-20\nReduced Multiple Shurikens Damage: 70% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Fredrinn",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced Fredrinn's advantage in early and mid game team fights.\n[Ultimate 2] (↓)\nConversion Ratio from Crystal Energy: 35% at all levels >> 21%-35%",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Baxia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Lowered early game Damage Reduction and late game skill cooldown.\n[Skill 2] (↑)\nMana Cost: 25-50 >> 20-40\n[Ultimate] (~)\nDamage Reduction Increased: 240% at all levels >> 160%-240%\nCooldown: 40-35s >> 40-30s",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Gusion",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the skill cooldown.\n[Skill 2] (↑)\nCooldown: 11-9s >> 10-7.5s\n[Ultimate] (↑)\nCooldown: 28-20s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "gusion",
+      "name": "Gusion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bf810f29-1f63-4939-b276-7709d6ffdd0e-gusion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Yi Sun-shin",
+     "type": "adjust",
+     "summary": null,
+     "body": "We believe the adjustments to Yi Sun-shin did not meet expectations, so we are reverting his skills back to the Official Server version.",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Jawhead",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased Jawhead's sustained damage capabilities to make his fighting style more like a Fighter rather than an Assassin.\n[Skill 1] (↑)\nCooldown: 5s at all levels >> 3s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased the damage of Undying Fury in the late game.\n[Ultimate] (↑)\nBase Damage: 210-290 >> 210-350\nSustained Damage: 90-130 >> 90-150",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Chou",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reverted the buff from the previous patch.\n[Passive] (↓)\nReduced Physical Defense of Enemies: 15 +(Hero Level × 1) >> 10 +(Hero Level × 1)\n[Skill 1] (↓)\nCooldown: 9-7s >> 9.5-8s",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Natan",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly reverted the nerf from the previous patch.\n[Ultimate] (↑)\nDamage Inherited by Shadow: 30%-40% >> 35%-40%",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Moskov",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nAttack Speed Boost: 1.15-1.5x >> 1.15-1.4x\n[Skill 2] (↓)\nEnemy Revealed Duration Upon Hit: 5s >> 2s",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Flask of the Oasis",
+     "type": "nerf",
+     "summary": null,
+     "body": "Sometimes, after an ally healed you and left for a while, you would still get a shield when attacked, which was unexpected and confusing to enemies. As a result, we have shortened the duration of the Passive of Vial of the Oasis.\n[Unique Passive - Blessing] (↓)\nWithin 5s >> 3s of using a healing or shield skill, targets with less than 35% HP gain a shield",
+     "link": {
+      "type": "item",
+      "slug": "flask-of-the-oasis",
+      "name": "Flask of the Oasis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/b607eb24-99d1-4bc9-84db-ca5b954c1b46-flask-of-the-oasis-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Sky Piercer",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↓)\nMovement Speed: 20 >> 15\n[Unique Passive - Lethality] (↑)\nExecution Threshold: 5% >> 6%\nMax Stacks: 50 >> 60",
+     "link": {
+      "type": "item",
+      "slug": "sky-piercer",
+      "name": "Sky Piercer"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7934a3c8-1ee2-43cb-b3f4-5b45a92d3786-sky-piercer-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Queen's Wings",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Unique Passive - Demonize] (↓)\nDamage Reduction: 40% >> 30%",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Malefic Gun",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Unique Passive - Zeal] (↓)\nMovement Speed Boost: 15% >> 10%",
+     "link": {
+      "type": "item",
+      "slug": "malefic-gun",
+      "name": "Malefic Gun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c38e38d0-2347-45e9-a6f5-68aa25a4bc8c-malefic-gun-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-minion-and-creeps-adjustments",
+   "title": "Battlefield: Minion and Creeps Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-and-creeps-adjustments-1",
+     "title": "Based on last week's adjustments, the advantage gained by the team that captures the Lord has been increased slightly.",
+     "type": "buff",
+     "summary": "Based on last week's adjustments, the advantage gained by the team that captures the Lord has been increased slightly.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-and-creeps-adjustments-2",
+     "title": "Lord",
+     "type": "adjust",
+     "summary": null,
+     "body": "Exp Provided: -37.5% >> -25%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-and-creeps-adjustments-3",
+     "title": "Lord",
+     "type": "adjust",
+     "summary": null,
+     "body": "HP: +20% >> +30%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments-emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "Slightly reduced the cooldown of the War Cry talent, and adjusted the damage distribution ratio of the Impure Rage talen",
+     "type": "buff",
+     "summary": "Slightly reduced the cooldown of the War Cry talent, and adjusted the damage distribution ratio of the Impure Rage talent to increase its damage against Tank heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-2",
+     "title": "War Cry",
+     "type": "nerf",
+     "summary": null,
+     "body": "Cooldown: 4s >> 6s",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "war-cry",
+      "name": "War Cry"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/b3f62a75-9c43-48aa-9fab-95ec54d80e99-war-cry-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-3",
+     "title": "Impure Rage",
+     "type": "adjust",
+     "summary": null,
+     "body": "Extra Adaptive Damage: 44-240 (scales with level) >> 4% of target's Max HP",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "impure-rage",
+      "name": "Impure Rage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/36a820b3-f207-466d-ad6c-43898038233b-impure-rage-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Improved visuals in large",
+     "type": "buff",
+     "summary": "scale team fights with high graphics settings.",
+     "body": "scale team fights with high graphics settings.\nThe visual update for Yu Zhong, Yin, and Ling on the Advanced Server is now complete. We will remove the restriction on the use of these heroes' skins. Feel free to try them out!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "Server Time 06/07/2024 05",
+     "type": "info",
+     "summary": "00:00 to 06/14/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "00:00 to 06/14/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Martis, Popol and Kupa, Ruby, Lesley, Roger, Akai, Vexana, Pharsa",
+     "body": "Martis, Popol and Kupa, Ruby, Lesley, Roger, Akai, Vexana, Pharsa",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Estes, Granger, Rafaela, Faramis, Atlas, Jawhead",
+     "body": "Estes, Granger, Rafaela, Faramis, Atlas, Jawhead",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "gusion": {
+   "passive": "Dagger Specialist",
+   "skill_1": "Sword Spike",
+   "skill_2": "Shadowblade Slaughter",
+   "ultimate": "Incandescence"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  }
+ }
+}

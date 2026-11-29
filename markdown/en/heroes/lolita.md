@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,32 @@ Cooldown **55 Mana Cost: 100 s**
 
 **Use Again:** Lolita immediately stops charging and slams her hammer on the ground.
 
+## Lolita patch history
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#lolita)December 25, 2025_▲_Buff
+
+Increased the frequency of Lolita's shield in the mid and late game, and increased the damage and slow effect of her Ultimate.
+
+To balance this, we've reduced the shield effect granted to allies.
+
+#### ![](/images/mlbb/skills/lolita-0.webp)Passive_◆_
+
+-   Removed the effect where the shield is periodically granted to nearby allied heroes. Shield can still be granted to nearby allied heroes when using skills.
+-   Shield FrequencyEvery 6s→Every 6-3s (scales with the Noumenon Blast level)
+
+#### ![](/images/mlbb/skills/lolita-1.webp)Skill 1_▲_
+
+-   CooldownFixed at 10s→10-8s
+-   Base Damage300-550→400-650
+
+#### ![](/images/mlbb/skills/lolita-3.webp)Ultimate_▲_
+
+-   Slow Effect50%→60%
+-   Base Damage500-900→600-1200
+-   New Passive: Each level-up reduces the interval of the shield granted by the Noumenon Energy Core by 1s.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lolita counters
 
 ### Who counters Lolita
@@ -378,3 +404,7 @@ Tier D, #122 of 133 heroes and #22 among tanks. The tier counts how often the he
 What is the best build for Lolita?
 
 The most popular ranked build: Flask of the Oasis, Chastise Pauldron and Guardian Helmet as core items, the Tank emblem with Firmness, Pull Yourself Together and Focusing Mark, and Revitalize. It wins 58.35% of matches.
+
+When was Lolita last changed?
+
+In patch 2.1.40 (December 25, 2025) Lolita was buffed.

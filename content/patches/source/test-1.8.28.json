@@ -1,0 +1,414 @@
+{
+ "server": "test",
+ "version": "1.8.28",
+ "slug": "1-8-28-advanced",
+ "title": "Patch Notes 1.8.28 — Advance Server",
+ "summary": "",
+ "released": "2023-10-21",
+ "sourceUpdated": "2026-11-02T13:30:39.097Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-new-hero-cici-the-buoyant-performer",
+   "title": "New Hero: Cici, the Buoyant Performer",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-hero-cici-the-buoyant-performer-1",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "A cheerful performer who spreads fun and wonderment wherever she goes. This hero is free to use for a limited time and currently not for sale on the Advanced Server.",
+     "body": "A cheerful performer who spreads fun and wonderment wherever she goes. This hero is free to use for a limited time and currently not for sale on the Advanced Server.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Kimmy",
+     "type": "buff",
+     "summary": null,
+     "body": "We don't want Kimmy to focus too much on energy management, so we enhanced her sustained damage in the mid-to-late game and slightly lowered her damage growth.\n[Attributes] (↑)\nMax Energy: 100 >> 200\nEnergy Regen per Second: 5 >> 10\n[Passive] (↓)\nBasic Attack Damage: 22% Total Physical Attack + 24% Total Magic Power, 1% increase per level >> 15% Total Physical Attack + 15% Total Magic Power at all levels\nAttack Effect: 22% >> 15%\nEnergy Regen per Kill: 15 >> 30\n[Skill 1] (↑)\nDamage: 20 + 22%-27% Total Physical Attack + 24%-29% Total Magic Power >> 30 + 20% Total Physical Attack + 20% Total Magic Power at all levels\nEnergy Cost: 5 at all levels >> 10-5\n[Skill 2] (↑)\nEnergy Regen: 30-40 >> 50-75\n[Ultimate] (↓)\nRemoved Effect: Energy Regen.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Gusion",
+     "type": "buff",
+     "summary": null,
+     "body": "Most of Gusion's combos rely on him recalling his daggers, and we don't want Gusion players to go through a series of complicated manoeuvres only to have the final step interrupted by factors beyond their control, making it all go to waste!\n[Skill 1] (↑)\nGusion is immune to control effects when he moves behind the marked target.",
+     "link": {
+      "type": "hero",
+      "slug": "gusion",
+      "name": "Gusion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bf810f29-1f63-4939-b276-7709d6ffdd0e-gusion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Yve",
+     "type": "buff",
+     "summary": null,
+     "body": "The nerf on Yve's lane-clearing ability and on the Ice Queen's Wand were too much for Yve. We're giving back some of her slowing ability.\n[Skill 2] (↑)\nSlow Effect: Initial 15%, up to 40% >> Initial 25%, up to 50%\n[Ultimate] (↑)\nSlow Effect from Swipe: 40% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Valentina",
+     "type": "nerf",
+     "summary": null,
+     "body": "After several rounds of nerfs, Valentina's powerful Ultimate still makes her an irreplaceable choice in high-level matches and tournaments. This time around, we're increasing her Ultimate's cooldown once again in hopes of improving the usage rate of other Mages in high-rank plays.\n[Ultimate] (↓)\nCooldown: The stolen Ultimate's cooldown is 120%-100% >> 130% (at all levels) of the target's cooldown",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Julian",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted some buffs from the previous patch.\n[Skill 3] (↓)\nCast Range: 4 >> 3.5",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Nolan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly nerfed Nolan's combos in early and mid game.\n[Ultimate] (↓)\nCooldown: 20-16s >> 28-20s\nBase Damage: 130-210 >> 120-180",
+     "link": {
+      "type": "hero",
+      "slug": "nolan",
+      "name": "Nolan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c85982ec-d018-4fcc-8139-b089f55ba0de-nolan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Thamuz",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nCooldown: 11-8s >> 8-6s\n[Ultimate] (↑)\nCooldown: 45-37s >> 42-32S",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Guinevere",
+     "type": "buff",
+     "summary": null,
+     "body": "We'd like to make Guinevere's Skill 2 more \"reliable\" so that players can clearly see whether or not they've hit the target. We've noticed that in certain cases, the skill doesn't knock enemies airborne.\n[Skill 2] (↑)\nNew Effect: The first strike now briefly stuns the target hit (to better ensure that the second strike hits and knocks the target airborne).",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Moskov",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Ultimate] (↓)\nCooldown: 46-40s >> 60-50s",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Natan",
+     "type": "buff",
+     "summary": null,
+     "body": "[Ultimate] (↑)\nCooldown: 38-28s >> 30-24s",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Tigreal",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Ultimate] (↓)\nCooldown: 45-37s >> 55-45s",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Khaleed",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nPhysical Attack Bonus: 145% >> 140%",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-gold-income",
+   "title": "Battlefield: Gold Income",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-gold-income-1",
+     "title": "Reverted some of the adjustments from the last patch.",
+     "type": "info",
+     "summary": "Reverted some of the adjustments from the last patch.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-gold-income-2",
+     "title": "Gold Lane Siege Minion",
+     "type": "info",
+     "summary": "Gold Boost 25% >> 35%",
+     "body": "Gold Boost 25% >> 35%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-lord",
+   "title": "Battlefield: Lord",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-1",
+     "title": "The Lord is angry! It's time to show those Tanks who's boss! As for the squishy heroes, they have a hard time already, s",
+     "type": "info",
+     "summary": "The Lord is angry! It's time to show those Tanks who's boss! As for the squishy heroes, they have a hard time already, so just leave them be this time.",
+     "body": "Basic Attack\nFixed an issue where the True Damage text is displayed when dealing Physical Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-2",
+     "title": "Physical Damage",
+     "type": "info",
+     "summary": "100% Physical Attack >> 80% Physical Attack + 8% Target's Max HP",
+     "body": "100% Physical Attack >> 80% Physical Attack + 8% Target's Max HP\nThunder Strike",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-3",
+     "title": "True Damage",
+     "type": "info",
+     "summary": "150% Physical Attack >> 450 + 12% Target's Max HP",
+     "body": "150% Physical Attack >> 450 + 12% Target's Max HP",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 10/20/2023 05:00:00 to 10/27/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 10/20/2023 05:00:00 to 10/27/2023 05:01:00 (Tap the Settings button on the top-right corner of the main page to check.)\nValentina, Hayabusa, Helcurt, Khufra, Minsitthar, Akai, Yve, Kadita",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Estes, Atlas, Aldous, Selena, Gatotkaca, Lylia",
+     "body": "Estes, Atlas, Aldous, Selena, Gatotkaca, Lylia",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-training-camp",
+   "title": "System: Training Camp",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-training-camp-1",
+     "title": "Dear Players, Over the years, we've received many requests for a hero training and testing feature. Finally, we are exci",
+     "type": "info",
+     "summary": "Dear Players, Over the years, we've received many requests for a hero training and testing feature. Finally, we are excited to announce that you can now playbaround with any hero more conveniently! Feel free to check out the changes in Training Camp. Below are the details of the changes:",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-training-camp-2",
+     "title": "Added the \"Change Ally Hero\" button. Now you don't have to leave and re",
+     "type": "new",
+     "summary": "enter the battle. Just tap the button and pick the hero, skin and preparation to quickly switch between different Battle Setups, Emblems, and Battle Spells.",
+     "body": "enter the battle. Just tap the button and pick the hero, skin and preparation to quickly switch between different Battle Setups, Emblems, and Battle Spells.\nAdded the \"Change AI Enemy Hero\" button. Similar to the first feature, you can also customize your Al opponent in battle.\nAdded the \"Buy Equipment for bots\" button. After summoning a dummy bot, you can tap the button to buy any equipment for them. All dummy bots share the same set of equipment (AI enemy heroes won't share the equipment set. Al heroes will buy equipment based on the selected Battle Setup and the amount the Gold they have.)\nAdded the \"'Sell All Equipment\" button. This button will be on the left of the Purchase button in the Shop. You can tap it to sell all purchased equipment.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-training-camp-3",
+     "title": "Added the \"Relocate Ally Hero\" button. You can tap the button and then tap the mini",
+     "type": "new",
+     "summary": "map to relocate an ally hero.",
+     "body": "map to relocate an ally hero.\nOptimized the 'Max Level\" button. The first time you tap the button, the hero will be upgraded to Lv. 15, but won't learn all the skills, so you can test their skills at different levels. If you tap the button again, the hero will upgrade all the skills to the max level.\nOptimized the \"Reset Ally & Enemy Levels\" button. Tapping the button also resets the heroes' Gold to 300.\nOptimized the \"Add Gold (Ally & Enemy)\" button. The Gold added is raised from 2000 to 10000.\nOptimized the \"Close Lane\" button. Tapping the button now also kills all the Minions on the battlefield.\nOptimized the \"Damage Dummy\" button. Now the dummy bots' HP are reduced to a reasonable range, but they cannot be killed and will recover their HP after a certain amount of time without taking damage.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-system-laylas-workshop",
+   "title": "System: Layla's Workshop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-system-laylas-workshop-1",
+     "title": "Added \"Personal Center\", where you can view your comments, likes and voting history that are recorded after the feature",
+     "type": "new",
+     "summary": "Added \"Personal Center\", where you can view your comments, likes and voting history that are recorded after the feature launches.",
+     "body": "Removed \"Comment Filter\" and added the \"Translate Comment\" feature.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-other",
+   "title": "System: Other",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-other-1",
+     "title": "We are adding a teammate recommendation feature to the Friend List on the Advanced Server, where you can find suitable p",
+     "type": "info",
+     "summary": "We are adding a teammate recommendation feature to the Friend List on the Advanced Server, where you can find suitable players to team up with when you don't have enough friends online.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "gusion": {
+   "passive": "Dagger Specialist",
+   "skill_1": "Sword Spike",
+   "skill_2": "Shadowblade Slaughter",
+   "ultimate": "Incandescence"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "nolan": {
+   "passive": "Dimensional Rift",
+   "skill_1": "Expansion",
+   "skill_2": "Gauge",
+   "ultimate": "Fracture"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  }
+ }
+}

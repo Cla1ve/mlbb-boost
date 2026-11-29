@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,30 @@ Hylos creates a huge pathway in the target direction, reducing enemies' Movement
 
 When on the pathway, Hylos gains Slow Immunity and recovers 3% per second. Allied heroes moving along the pathway gain 60% extra Movement Speed, while enemy heroes on the pathway will be slowed by 25%.
 
+## Hylos patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#hylos)September 16, 2026_◆_Adjusted
+
+Hylos's previous passive effects were underwhelming, so we've adjusted them to make his growth attributes more consistent.
+
+#### ![](/images/mlbb/skills/hylos-0.webp)Passive_◆_
+
+-   Removed Effect: Hylos gains 1.5 extra Max HP for every 1 extra Max Mana gained from equipment or emblems.
+-   New Effect: Hylos gains 1 extra Max Mana for every 2.5 Extra HP gained.
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#hylos)June 17, 2026_▲_Buff
+
+Increased Hylos's survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_▲_
+
+-   Base HP2600→2700
+-   HP Growth310→300
+-   Base Physical Defense17→22
+-   Magic Defense Growth2.5→4
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Hylos counters
 
 ### Who counters Hylos
@@ -380,3 +404,7 @@ Tier C, #117 of 133 heroes and #20 among tanks. The tier counts how often the he
 What is the best build for Hylos?
 
 The most popular ranked build: Thunder Belt, Clock of Destiny and Dominance Ice as core items, the Tank emblem with Firmness, Tenacity and Concussive Blast, and Revitalize. It wins 54.90% of matches.
+
+When was Hylos last changed?
+
+In patch 2.2.16 (September 16, 2026) Hylos was adjusted.

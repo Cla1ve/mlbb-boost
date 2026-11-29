@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -279,6 +279,28 @@ Wanwan leaps into the air and becomes untargetable, firing arrows at the target 
 
 Crossbow of Tang can only be cast on enemy heroes with all their weaknesses hit and Wanwan gains 100% Movement Speed during the duration. This damage is regarded as Basic Attack damage, and the firing rate scales with Wanwan's Attack Speed.
 
+## Wanwan patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)April 22, 2026_▲_Buff
+
+Slightly increased the hero's early-game laning capability.
+
+#### Attributes_◆_
+
+-   Movement Speed245→240
+-   Base HP2300→2320
+-   Base Physical Defense15→17
+
+#### ![](/images/mlbb/skills/wanwan-1.webp)Skill 1_▲_
+
+-   Swallow Dagger Damage60-120 (+ 65% Total Physical Attack)→120-220 (+ 40% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/wanwan-2.webp)Skill 2_▼_
+
+-   Mana Cost100-75→125 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Wanwan counters
 
 ### Who counters Wanwan
@@ -330,3 +352,7 @@ Tier D, #126 of 133 heroes and #23 among marksmen. The tier counts how often the
 What is the best build for Wanwan?
 
 The most popular ranked build: Corrosion Scythe, Windtalker, Rose Gold Meteor and Haas's Claws as core items, the Marksman emblem with Swift, Master Assassin and Weakness Finder, and Inspire. It wins 57.47% of matches.
+
+When was Wanwan last changed?
+
+In patch 2.1.67 (April 22, 2026) Wanwan was buffed.

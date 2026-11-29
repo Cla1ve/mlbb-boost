@@ -27,7 +27,7 @@ Ban rate
 
 1.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -340,6 +340,22 @@ Fredrinn slams his sword in the target direction (this skill can only be interru
 
 This skill costs 3 Combo Points.
 
+## Fredrinn patch history
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#fredrinn)July 2, 2026_▼_Nerf
+
+Slightly reduced Fredrinn's jungle clear speed and early-game durability.
+
+#### Attribute_▼_
+
+-   Base HP2600→2500
+
+#### ![](/images/mlbb/skills/fredrinn-1.webp)Skill 1_▼_
+
+-   Damage Increase Against Creeps200%→170%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Fredrinn counters
 
 ### Who counters Fredrinn
@@ -391,3 +407,7 @@ Tier C, #73 of 133 heroes and #13 among tanks. The tier counts how often the her
 What is the best build for Fredrinn?
 
 The most popular ranked build: Brute Force Breastplate, Oracle and Queen's Wings as core items, the Support emblem with Vitality, Seasoned Hunter and Impure Rage, and Retribution. It wins 61.12% of matches.
+
+When was Fredrinn last changed?
+
+In patch 2.1.90 (July 2, 2026) Fredrinn was nerfed.

@@ -1,0 +1,464 @@
+{
+ "server": "test",
+ "version": "2.1.76",
+ "slug": "2-1-76-advanced",
+ "title": "Patch Notes 2.1.76",
+ "summary": "Advanced server update revamping Masha, adjusting early-to-mid roamer damage, buffing several Tank and Fighter heroes, tuning jungle routes, and testing Brawl barrel rules.",
+ "released": "2026-04-23",
+ "sourceUpdated": "2026-06-25T03:58:25.016Z",
+ "sections": [
+  {
+   "key": "from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "from-the-designers-overview-0-0",
+     "title": "From the Designers Overview",
+     "type": "info",
+     "summary": "In this patch, we've toned down certain Roamers with excessive early-to-mid game damage, and boosted the damage of several Tank heroes whose damage was too low.",
+     "body": "In this patch, we've toned down certain Roamers with excessive early-to-mid game damage, and boosted the damage of several Tank heroes whose damage was too low.",
+     "link": {
+      "type": "other",
+      "slug": "from-the-designers-overview",
+      "name": "From the Designers Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "info",
+     "summary": "Hero Feature: A Berserker who enters the Feral state by breaking the enemy's wound. Masha's core gameplay has been revamped. We want her to thrive as a high-skill ceiling Berserker capable of sustained combat, rather than an Assassin limited to split-pushing or burst damage. [Passive - Primal Pact]",
+     "body": "Hero Feature: A Berserker who enters the Feral state by breaking the enemy's wound.\nMasha's core gameplay has been revamped. We want her to thrive as a high-skill ceiling Berserker capable of sustained combat, rather than an Assassin limited to split-pushing or burst damage.\n[Passive - Primal Pact]\nMasha has 3 HP bars and dies only when the last one is depleted. Masha gains Fury when dealing damage to heroes or creeps. Fury converts to HP when out of combat. Masha leaves a Wound on the enemy when dealing damage to them. Attacking from the direction of the Wound will break it, dealing extra damage and recovering HP. After breaking 3 Wounds consecutively, Masha enters the Feral state, gaining massive Resilience, Attack Speed, and Movement Speed. Each attack counts as breaking a Wound.\n[Skill 1 - Feral Swipe]\nMasha releases energy forward, dealing Physical Damage to enemies in its path and slowing enemy heroes.\n[Skill 2 - Claw Strike]\nMasha dashes in the target direction and enhances her next Basic Attack, launching a shockwave at nearby enemies.\n[Skill 3 - Savage Maul]\nMasha charges toward the target hero, dealing Physical Damage and stunning them, while knocking back nearby enemies.",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": ". Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": "Increased Atlas's early-to-mid-game damage frequency. [Skill 1] (↑) Cooldown: 7-4.5s >> 4.5s at all levels",
+     "body": "Increased Atlas's early-to-mid-game damage frequency.\n[Skill 1] (↑)\nCooldown: 7-4.5s >> 4.5s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": "Moved Skill 1's physical defense reduction effect to Skill 2 to make it easier to trigger. [Passive] (~) HP Regen Upon a Kill: 20% Max HP >> HP Regen Upon a Kill or Assist: 10% Max HP",
+     "body": "Moved Skill 1's physical defense reduction effect to Skill 2 to make it easier to trigger.\n[Passive] (~)\nHP Regen Upon a Kill: 20% Max HP >> HP Regen Upon a Kill or Assist: 10% Max HP\n[Skill 1] (↑)\nRemoved Effect: Reduces the target's Physical Defense.\n[Skill 2] (↑)\nNew Effect: Each hit reduces the target's Physical Defense by 5% (up to 8 stacks).\nRemoved Effect: Hitting the same target increases subsequent damage from this skill.\nMovement Speed Boost: 15% that decays over time >> 15% that no longer decays\nDamage Bonus: 25% Total Physical Attack + 2% Extra HP (Physical Attack bonus can Crit) >> 20% Total Physical Attack + 1.3% Max HP (cannot Crit)",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "belerick",
+     "title": "Belerick",
+     "type": "buff",
+     "summary": "Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly reduced its delay to improve the hit rate. [Skill 1] (↑) Taunt Delay: 1s >> 0.8s",
+     "body": "Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly reduced its delay to improve the hit rate.\n[Skill 1] (↑)\nTaunt Delay: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "carmilla",
+     "title": "Carmilla",
+     "type": "buff",
+     "summary": "Greatly increased Carmilla's threat when closing in on enemies in the early game and optimized the growth curve of her Passive. [Skill 1] (↑) Base Damage: 65-130 >> 100-150",
+     "body": "Greatly increased Carmilla's threat when closing in on enemies in the early game and optimized the growth curve of her Passive.\n[Skill 1] (↑)\nBase Damage: 65-130 >> 100-150\n[Passive] (↑)\nStolen Hybrid Defense: 7-11 >> 6-13",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "chou",
+     "title": "Chou",
+     "type": "buff",
+     "summary": "We've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can immediately follow up with an enhanced Basic Attack. [Attribute] (↑) Basic Attack Range: 1.4 >> 1.6",
+     "body": "We've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can immediately follow up with an enhanced Basic Attack.\n[Attribute] (↑)\nBasic Attack Range: 1.4 >> 1.6\n[Skill 1] (↑)\nRemoved the backswing. A Basic Attack can now be used immediately after the skill.\n[Ultimate] (↑)\nCooldown: 34s at all levels >> 36-30s\nBase Damage: 400-500 >> 400-600\nChase Damage: 480-580 >> 480-680\nSecond-Phase Knockback Distance: 1.5 >> 1.15",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "nerf",
+     "summary": "Reduced the hero's HP Regen in the early-to-mid-game. [Ultimate] (↓) Base HP Regen per Basic Attack: 40-80 >> 10-80",
+     "body": "Reduced the hero's HP Regen in the early-to-mid-game.\n[Ultimate] (↓)\nBase HP Regen per Basic Attack: 40-80 >> 10-80",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "harley",
+     "title": "Harley",
+     "type": "nerf",
+     "summary": "Reduced the hero's mid-game burst damage to lower his snowball potential. [Skill 1] (↓) Base Damage per Card: 130-210 >> 130-190",
+     "body": "Reduced the hero's mid-game burst damage to lower his snowball potential.\n[Skill 1] (↓)\nBase Damage per Card: 130-210 >> 130-190",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "nerf",
+     "summary": "Reduced the hero's early to mid game burst capability, and increased her durability to improve overall balance. [Attributes] (↓) Base Physical Attack: 123 >> 103",
+     "body": "Reduced the hero's early to mid game burst capability, and increased her durability to improve overall balance.\n[Attributes] (↓)\nBase Physical Attack: 123 >> 103\nPhysical Attack Growth: 6.85 >> 8\n[Skill 1] (↑)\nShield: 10%-20% of Max HP >> 10%-30% of Max HP\n[Skill 2] (↓)\nDamage: 220-420 (+ 100% of Total Physical Attack) >> 200-400 (+ 90% of Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "khaleed",
+     "title": "Khaleed",
+     "type": "adjust",
+     "summary": "Reduced the hero's early to mid game burst capability, and increased his durability to improve overall balance. [Skill 1] (↓) Damage: 200-400 (+140% of Total Physical Attack) >> 175-400 (+120% of Total Physical Attack)",
+     "body": "Reduced the hero's early to mid game burst capability, and increased his durability to improve overall balance.\n[Skill 1] (↓)\nDamage: 200-400 (+140% of Total Physical Attack) >> 175-400 (+120% of Total Physical Attack)\nDamage on Minions: 50%-75% >> 60%-85%\n[Skill 2] (↑)\nCooldown: 22-17s >> 18-13s",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "khufra",
+     "title": "Khufra",
+     "type": "buff",
+     "summary": "Slightly increased Khufra's early-to-mid-game damage. [Passive] (↑) The enhanced Basic Attack deals 100 extra Base Damage.",
+     "body": "Slightly increased Khufra's early-to-mid-game damage.\n[Passive] (↑)\nThe enhanced Basic Attack deals 100 extra Base Damage.",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": "Increased Lolita's offensive potential. [Skill 1] (↑) Cooldown: 10-8s >> 7-5.5s",
+     "body": "Increased Lolita's offensive potential.\n[Skill 1] (↑)\nCooldown: 10-8s >> 7-5.5s\n[Skill 2] (↓)\nReflected Projectile Damage: 100% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "adjust",
+     "summary": "We aim to reduce the negative experience of facing Marcel's excessive crowd control, while giving him more chances to showcase his individual skills. [Attributes] (~) Base Physical Defense: 25 >> 30",
+     "body": "We aim to reduce the negative experience of facing Marcel's excessive crowd control, while giving him more chances to showcase his individual skills.\n[Attributes] (~)\nBase Physical Defense: 25 >> 30\nBase Magic Defense: 15 >> 20\nBase HP: 2740 >> 2950\nPhysical Defense Growth: 2 >> 1.4\nMagic Defense Growth: 1 >> 0.5\nHP Growth: 200 >> 160\n[Passive] (~)\nRemoved Effect: Basic Attack cannot Crit.\nRemoved Effect: Cannot benefit from extra Attack Speed >> Can partially benefit from extra Attack Speed.\nRemoved Effect: Basic Attacks reduce Platinum Snap's cooldown by 1s per target.\nNew Effect: Marcel gains 300% HP Regen when out of combat.\n[Skill 1] (~)\nRemoved the immobilize effect.\nSlow Effect: 20% >> 60%\nBase Damage: 370-520 >> 450-700\nDamage Bonus: (50% Total Physical Attack) (+ 100% Total Magic Defense) (+ 100% Total Physical Defense) >> (50% Total Physical Attack) (+ 120% Total Magic Defense) (+ 120% Total Physical Defense)\n[Ultimate] (~)\nReverted last week's changes to the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "minotaur",
+     "title": "Minotaur",
+     "type": "buff",
+     "summary": "Increased Minotaur's damage. [Skill 1] (↑) Base Damage: 280-355 >> 325-500",
+     "body": "Increased Minotaur's damage.\n[Skill 1] (↑)\nBase Damage: 280-355 >> 325-500\nEnhanced Basic Attack Damage: 3% Total HP >> 25 (+5% Total HP)\nBonus Damage in Enraged State: 3% Total HP >> 25 (+5% Total HP).",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "paquito",
+     "title": "Paquito",
+     "type": "buff",
+     "summary": "As an agile boxer, Paquito is meant to excel at kiting in lane and engaging teamfights in the late game. Therefore, we've increased his skill ceiling and lane-pushing capabilities. [Passive] (↑) Removed Effect: Each Basic Attack only deals 85% Total Physical Attack.",
+     "body": "As an agile boxer, Paquito is meant to excel at kiting in lane and engaging teamfights in the late game. Therefore, we've increased his skill ceiling and lane-pushing capabilities.\n[Passive] (↑)\nRemoved Effect: Each Basic Attack only deals 85% Total Physical Attack.\nNew Effect: Paquito's enhanced skills deal 10%-40% extra damage (scales with level) to minions.\nEnhanced Skill Movement Speed Boost: 60% extra Movement Speed that decays over 1.8s >> 60% extra Movement Speed that decays over 1.2s\nNew Effect: Using an enhanced skill grants 10%-40% Damage Reduction (scales with level) for 1.2s.\n[Skill 1] (↑)\nAdjustment: Hitting a hero or creep grants a shield >> Hitting an enemy grants a shield",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "saber",
+     "title": "Saber",
+     "type": "buff",
+     "summary": "Saber relied too much on one-shot combos. Therefore, we've made adjustments to increase his sustained damage capabilities before and after casting his Ultimate. We have also adjusted Saber's base attributes and damage bonuses to allow him to build Fighter equipment. [Attributes] (↑)",
+     "body": "Saber relied too much on one-shot combos. Therefore, we've made adjustments to increase his sustained damage capabilities before and after casting his Ultimate.\nWe have also adjusted Saber's base attributes and damage bonuses to allow him to build Fighter equipment.\n[Attributes] (↑)\nBase HP: 2440 >> 2500\nHP Growth: 180 >> 195\nPhysical Defense Growth: 4.1 >> 4.5\n[Skill 1] (~)\nOrbiting Sword Damage: 75-105 (+ 30% Extra Physical Attack) >> 75-125 (+25% Extra Physical Attack)\nExtra Damage: 210-260 (+60% Extra Physical Attack) >> 200-300 (+50% Extra Physical Attack)\nMana Cost: 80-105 >> 60-85\nOrbiting sword attack reduces Skill 2 cooldown by 1s >> Reduces Skill 1 cooldown by 0.5s and Skill 2 cooldown by 1s\nCooldown: 9s >> 10s\nDuration: 5s >> 4s\n[Skill 2] (~)\nMana Cost: 70-45 >> 40-60\n[Ultimate] (↑)\nFirst Two Strikes: 120-180 (+ 100% Extra Physical Attack) >> 120-220 (+ 80% Extra Physical Attack)\nThe Third Strike: 240-360 (+200% Extra Physical Attack) >> 240-440 (+ 160% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustment",
+   "title": "Battlefield Adjustment",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "a-battlefield-effect-test",
+     "title": "A. Battlefield Effect Test",
+     "type": "info",
+     "summary": "[Nowhere to Hide] Adjusted the locations of some Pickable Crystals for further testing and data collection.",
+     "body": "[Nowhere to Hide]\nAdjusted the locations of some Pickable Crystals for further testing and data collection.",
+     "link": {
+      "type": "system",
+      "slug": "a-battlefield-effect-test",
+      "name": "A. Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessings",
+     "title": "Roaming Blessings",
+     "type": "nerf",
+     "summary": "We acknowledge that damage-oriented Roamers can generate Gold for the team by harassing enemies. However, we do not encourage the playstyle of boosting themselves by taking gold from minions and creeps killed by their allies. Therefore, we have extended the duration during which heroes with Roaming Blessings receive reduced Gold from minions and creeps when alone. Duration of Reduced Gold from Minions and Creeps When Alone: 5 min >> 8 min",
+     "body": "We acknowledge that damage-oriented Roamers can generate Gold for the team by harassing enemies. However, we do not encourage the playstyle of boosting themselves by taking gold from minions and creeps killed by their allies. Therefore, we have extended the duration during which heroes with Roaming Blessings receive reduced Gold from minions and creeps when alone.\nDuration of Reduced Gold from Minions and Creeps When Alone: 5 min >> 8 min",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessings",
+      "name": "Roaming Blessings"
+     },
+     "image": null
+    },
+    {
+     "id": "c-other-adjustments",
+     "title": "C. Other Adjustments",
+     "type": "info",
+     "summary": "[UI Optimizations for Resplendent Skins in the Hero Selection Screen] Optimized the UI for Resplendent Skins in the Hero Selection Screen. During the Pick & Ban phase, once a player confirms a Resplendent Skin, all players in the match will immediately see its visual effects. Different dragonshard colors correspond to exclusive visual effects.",
+     "body": "[UI Optimizations for Resplendent Skins in the Hero Selection Screen]\nOptimized the UI for Resplendent Skins in the Hero Selection Screen. During the Pick & Ban phase, once a player confirms a Resplendent Skin, all players in the match will immediately see its visual effects. Different dragonshard colors correspond to exclusive visual effects.",
+     "link": {
+      "type": "system",
+      "slug": "c-other-adjustments",
+      "name": "C. Other Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "roaming-blessing-dire-hit",
+     "title": "Roaming Blessing - Dire Hit",
+     "type": "adjust",
+     "summary": "Trigger Condition of Extra Damage: Basic Attack >> Basic Attack or Skill",
+     "body": "Trigger Condition of Extra Damage: Basic Attack >> Basic Attack or Skill",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl",
+     "title": "Brawl",
+     "type": "new",
+     "summary": "Update Content [Hero Pool Updates] New Hero Added to the Brawl Random Hero Pool: Faramis.",
+     "body": "Update Content\n[Hero Pool Updates]\nNew Hero Added to the Brawl Random Hero Pool: Faramis.",
+     "link": {
+      "type": "other",
+      "slug": "brawl",
+      "name": "Brawl"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "faramis",
+     "title": "Faramis",
+     "type": "info",
+     "summary": "Faramis is too dominant in Brawl's compact terrain. While adding him to the random hero pool, we've adjusted his wave-clearing ability for better balance. [Skill 2] (↓) New Decay Mechanic: After hitting the same target more than 3 times with a single skill cast, subsequent damage decays to 50%.",
+     "body": "Faramis is too dominant in Brawl's compact terrain. While adding him to the random hero pool, we've adjusted his wave-clearing ability for better balance.\n[Skill 2] (↓)\nNew Decay Mechanic: After hitting the same target more than 3 times with a single skill cast, subsequent damage decays to 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "khufra": {
+   "passive": "Spell Curse",
+   "skill_1": "Tyrant's Revenge",
+   "skill_2": "Bouncing Ball",
+   "ultimate": "Tyrant's Rage"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  }
+ }
+}

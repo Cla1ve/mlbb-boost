@@ -27,7 +27,7 @@ Ban rate
 
 1.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,38 @@ Brody locks onto all enemies within 8 unit(s), dealing 216 (+165% Extra Physical
 
 For each target with Abyss Mark stacks, all stacks are consumed, dealing additional Physical Damage equal to 94 (+72% Extra Physical Attack) (+ 4% of the target's lost ) per stack.
 
+## Brody patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#brody)April 22, 2026_◆_Adjusted
+
+Adjusted Brody's power curve by buffing his early and late game while slightly tuning down his mid-game strength. Also optimized Skill 1's mechanics to make its logic more intuitive.
+
+#### Attributes_▼_
+
+-   Movement Speed253→250
+-   Base HP2290→2260
+-   HP Growth165→160
+-   Base Physical Defense20→16
+-   Physical Attack Growth12→14
+
+#### ![](/images/mlbb/skills/brody-1.webp)Skill 1_◆_
+
+-   Base Damage150-550→200-500
+-   Removed Effect: Hitting a target increases subsequent damage.
+-   New Effect: This damage also benefits from the passive stack's damage increase.
+-   Mana Cost40-90→50-75
+
+#### ![](/images/mlbb/skills/brody-2.webp)Skill 2_▲_
+
+-   Mana Cost75-100→90 at all levels
+
+#### ![](/images/mlbb/skills/brody-3.webp)Ultimate_▲_
+
+-   Base Damage300-540→216-540
+-   Damage per Stack136-232 (+72% Extra Physical Attack) (+ 4%-6% of target's lost HP)→94-232 (+72% Extra Physical Attack) (+ 4%-10% of target's lost HP)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Brody counters
 
 ### Who counters Brody
@@ -382,3 +414,7 @@ Tier B, #42 of 133 heroes and #6 among marksmen. The tier counts how often the h
 What is the best build for Brody?
 
 The most popular ranked build: Blade of the Heptaseas, Sky Piercer and Malefic Gun as core items, the Assassin emblem with Rupture, Tenacity and Quantum Charge, and Flicker. It wins 53.34% of matches.
+
+When was Brody last changed?
+
+In patch 2.1.67 (April 22, 2026) Brody was adjusted.

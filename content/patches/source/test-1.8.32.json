@@ -1,0 +1,323 @@
+{
+ "server": "test",
+ "version": "1.8.32",
+ "slug": "1-8-32-advanced",
+ "title": "Patch Notes 1.8.32 — Advance Server",
+ "summary": "",
+ "released": "2023-11-10",
+ "sourceUpdated": "2026-11-02T13:30:43.825Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We'll keep improving the battlefield experience in the current and next patch by giving every player a choice whether to",
+     "type": "info",
+     "summary": "We'll keep improving the battlefield experience in the current and next patch by giving every player a choice whether to fight for the Turtle (even if it didn't spawn on their side) and making the competition on Gold and Exp Lanes more intense in early to mid game.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": null,
+     "body": "Aurora's damage pacing is somewhat slow, so we're aiming to quicken her burst potential.\n[Passive] (↑)\nCooldown: 180s >> 150s\n[Skill 1] (~)\nSkill Revamp: Aurora fires an icy meteorite at the target location, dealing Magic Damage and reducing targets' Movement Speed. The meteorite then explodes 5 times, dealing Magic Damage each time.",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Alice",
+     "type": "buff",
+     "summary": null,
+     "body": "Experimental Changes: The blood orb mechanic is fun, but it forces the Alice player to play multiple lanes to maximize their gains. We're trying to change the Passive mechanic and adjusting the pacing of her active skills. Her Skill 2 can now be used more frequently, while her Ultimate grants more survivability and enhances the burst of her Skill 2, enabling Alice to farm faster.\n[Attributes] (↑)\nMax Mana Growth per Level: 0 >> 100\n[Passive] (~)\nRevamped Effect: Restore 1.5% Max Mana every second (doubled while fighting enemy heroes). Gain 3 Movement Speed and 1% Healing Received per level.\n[Skill 1] (↓)\nCooldown: 5s >> 8s\n[Skill 2] (↑)\nCooldown: 7s >> 6s\nImmobilizing Time: 1.2s >> 0.5s\nMana Cost: 50-75 >> 100\nDamage: 270-395 + 90% Magic Power >> (200-400) + 75% Magic Power + ((5-15%) + 0.3% Max Mana)% Enemy's Max HP\n[Ultimate] (↑)\nNew Effect: Reduce the cooldown of Skills 1 & 2 by 0.2s and 0.5s respectively upon hitting 1 enemy hero\nBase Damage: 90 >> 60-100 (no longer scales with Mana growth)\nMana Cost: 50-160 >> 40-120\nHP Regen Bonus from Magic Power: 10% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Barats",
+     "type": "buff",
+     "summary": null,
+     "body": "Experimental Changes: Most Barats players struggle to maintain his Passive, slow skills, and enemies can easily break out of his Ultimate. We want to address these issues by increasing the utility of his Ultimate, making him a great initiator in teamfights.\n[Passive] (↑)\nStacks: Each enemy hit >> Each time a skill hits a target (hitting multiple targets still only grant 1 stack).\nMax Stacks: 25 >> 10\nNumber of Stacks Required for Enhanced Basic Attack: 15 >> 10\nNew Effect: Enhanced Basic Attack also helps maintain the Passive effect.\n[Skill 1] (~)\nNo longer slows enemies hit.\nSecond Stage Damage Interval: 1s >> 0.5s\n[Skill 2] (↑)\nNew Effect: The first missile launched also deals damage and slows enemies by 40% for 1s.\nRevamped Effect: The missile is now guaranteed to pull enemies toward Barats.\nStun Duration: 0.5s >> 0.8s\n[Ultimate] (↑)\nRevamped Effect: Pressing the Ultimate button charges up the skill, during which Barats is immune to CC. When released, Barats sprints in the target direction, devouring the first enemy hit. (The distance of the sprint increases with the charge time; cancelling the cast refunds 60% cooldown time.)",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Kimmy",
+     "type": "buff",
+     "summary": null,
+     "body": "We don't want Kimmy to focus too much on energy management, so we've extended her damage window in the mid and late game. We're also slightly lowering her damage scaling.\nMeanwhile, we want to boost her Crit Chance to reduce the extent at which Radiant Armor counters her.\n[Passive] (↑)\nBasic Attack Damage: 22% Total Physical Attack + 24% Total Magic Power, 1% per level >> 20% Total Physical Attack + 15% Total Magic Power at all levels\nAttack Effect: 22% >> 20%\n[Skill 1] (↑)\nDamage: 20 + 22%-27% Total Physical Attack + 24%-29% Total Magic Power >> 30 + 20% Total Physical Attack at all levels + 20% Total Magic Power\nEnergy Cost: 5 at all levels >> 5-3\nNew Effect: Leveling up the skill grants Kimmy 5%-20% extra Crit Chance.\n[Ultimate] (↓)\nRemoved Effect: Energy Regen.\nSlightly reduced backswing time.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced her attack range to make it shorter than that of Marksman heroes.\n[Skill 1] (↓)\nAttack Range: 4.2 >> 3.5\n[Skill 2] (↑)\nImproved the control experience of Cici's jumps.\nNew Effect: Hitting an ally now allows her to jump twice as well.\nCasting Range: 4.2 >> 4\n[Ultimate] (↓)\nCasting Range: 5 >> 4.5\nDuration: 3s >> 4s\nSlow Effect: 40% >> 20%\nNew Effect: The effect can now be removed by Purify.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Selena",
+     "type": "buff",
+     "summary": null,
+     "body": "We've decided to stop adjusting Selena's marks and only keep some of the simple gameplay optimizations for future testing. The following are the adjustments made based on the Official Server version.\n[Elven Form - Skill 1] (~)\nNew Effect: Marks can now be applied to Minions.\nDamage adjustments to non-hero units are the same as to heroes.\nSlightly increased the radius of Explosion.\nFixed an issue where the slow effect of the first stage doesn't match the skill description.\n[Abyssal Form - Skill 1] (↑)\nNew Effect: Hitting a marked enemy now refreshes the cooldown of her Garotte (Abyssal).\nRemoved the Mana cost.\n[Abyssal Form - Skill 2] (↑)\nRemoved the Mana cost.\n[Ultimate] (~)\nCooldown: 5.5-4s (unaffected by CD Reduction) >> 4s (affected by CD Reduction)",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": null,
+     "body": "The following are the adjustments made based on the Official Server version.\n[Skill 2] (↑)\nNew Effect: Cyclone Sweep can no longer be interrupted by CC (Balmond can be knocked airborne during Cyclone Sweep before).\nNew Effect: Gains 15% Movement Speed Bonus during skill cast, which decays over time.\nBase Damage: 50-200 + 50% Total Physical Attack >> 25-100 + 25% Total Physical Attack, double the Attack Speed (Total Damage remains unchanged).\n[Ultimate] (↑)\nIncreased skill range and optimized visual effects.\nNew Effect: The skill cannot be interrupted by CC.\nCooldown: 28-18s >> 34-24s",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Vale",
+     "type": "buff",
+     "summary": null,
+     "body": "Vale's skill effects have been fully upgraded! The overall effects are more in line with the current gameplay.\n[Skill 2]\nRemaining whirlwind duration: 2s >> 1.6s (total damage remains unchanged)\n[Ultimate] (↑)\nNew Effect: While the Windstorm lasts, it will continue to deal small amounts of damage to enemies in range.\nWindstorm Duration: 2s >> 1.6s",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Dyrroth",
+     "type": "buff",
+     "summary": null,
+     "body": "The following are the adjustments made based on the Official Server version.\n[Passive] (↑)\nRemoved Effect: Dyrroth enhances his skills when his Rage reaches 50%.\nNew Effect: After every 2 Basic Attacks or skill casts, his next Basic Attack is guaranteed to be a Circle Strike.\n[Skill 1] (↑)\nCooldown: 5s >> 8-6s\nSlow Effect: 25% >> 50%\nDuration: 1.5s >> 1s\n[Skill 2] (~)\nTarget's Defense Reduction: 50% >> 30-80%\nSlow Effect: 90% >> 50%\nSlow Duration: 0.5s >> 2s\n[Ultimate] (↑)\nNew Effect: The Ultimate cannot be interrupted.\nRemoved Effect: 55% Slow Effect for 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Other",
+     "type": "adjust",
+     "summary": null,
+     "body": "Changed name=Lunox to Lunox.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-turtles",
+   "title": "Turtles",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-turtles-1",
+     "title": "Turtles will make a more shocking entrance and exit!",
+     "type": "info",
+     "summary": "Turtles will make a more shocking entrance and exit!",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-turtles-2",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "10s prior to/after the Turtles spawn or exit, the River generates a strong current flowing toward/away from them. Follow the flow to gain 30% extra Movement Speed.",
+     "body": "10s prior to/after the Turtles spawn or exit, the River generates a strong current flowing toward/away from them. Follow the flow to gain 30% extra Movement Speed.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-scavenger-crabs",
+   "title": "Scavenger Crabs",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-scavenger-crabs-1",
+     "title": "Easier to kill and more rewarding!",
+     "type": "info",
+     "summary": "Easier to kill and more rewarding!",
+     "body": "Crabs now have much lower HP, and Little Crabs no longer spawn in the first 2 minutes. (Scavenger Crabs continue to spawn instead)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-scavenger-crabs-2",
+     "title": "Revamped Effect",
+     "type": "info",
+     "summary": "Gain extra Gold from kills >> Half Gold granted upon kills, the other drops to the ground and has to be picked up",
+     "body": "Gain extra Gold from kills >> Half Gold granted upon kills, the other drops to the ground and has to be picked up",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "We optimized the experience when quickly tapping multiple hero skills at once.",
+     "type": "adjust",
+     "summary": "We optimized the experience when quickly tapping multiple hero skills at once.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 11/10/2023 05:01:00 to 11/17/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 11/10/2023 05:01:00 to 11/17/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nHanzo, Floryn, Popol and Kupa, Lolita, Aulus, Franco, X.Borg, Karina",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Aamon, Lesley, Terizla, Karrie, Yve, Chang'e",
+     "body": "Aamon, Lesley, Terizla, Karrie, Yve, Chang'e",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-adjustments-1",
+     "title": "Due to this round of hero adjustments, we'll be temporarily taking down all the skins of Balmond and Vale.",
+     "type": "info",
+     "summary": "Due to this round of hero adjustments, we'll be temporarily taking down all the skins of Balmond and Vale.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  }
+ }
+}

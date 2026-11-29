@@ -88,7 +88,7 @@ export function rateHeroes(list, key = DEFAULT_RANK) {
   return sorted;
 }
 
-export function heroGuides(data, academy = null, storyFallbacks = {}, { play = null, comboRu = {}, cases = {}, skins = null } = {}) {
+export function heroGuides(data, academy = null, storyFallbacks = {}, { play = null, comboRu = {}, cases = {}, skins = null, patches = null } = {}) {
   const heroes = rateHeroes(data.heroes);
   const acad = academy?.heroes || {};
   const dict = academy || { items: {}, spells: {}, talents: {}, emblems: {} };
@@ -254,6 +254,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
         add('skins', t(`Скины ${gen(hero)}`, `${hero.en} skins`), `<div class="rail rail--profile">${heroSkins.slice(0, 12).map(skin => skins.card(skin, lang)).join('')}</div><p class="list-more"><a href="/skins/${hero.slug}.html">${t(`Все ${count} ${word} ${gen(hero)}: цены и как получить`, `All ${count} ${hero.en} ${word}: prices and how to get them`)}</a></p>`, t('Скины', 'Skins'));
       }
 
+      // Patches: this hero's balance changes on the live server and what the test server is preparing (scripts/patch-pages.mjs).
+      if (patches) { const tab = patches.heroTab(hero, lang); add('patches', tab.title, tab.inner, tab.tab); }
       const official = `https://www.mobilelegends.com/hero/detail?heroid=${ac?.id || heroes.length + 1 - hero.releaseOrder}`;
       const fallback = storyFallbacks[hero.slug];
       const loreSource = ac?.lore || (fallback ? `https://kazukiofficial.com/stories/${fallback}` : '');
@@ -263,7 +265,7 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
         ${loreSource ? `<a class="arena-lore-primary" href="${esc(loreSource)}" target="_blank" rel="noopener">${t('Читать полную историю', 'Read the full story')} <span aria-hidden="true">↗</span></a><small>${sourceName}</small>` : ''}
         <a class="arena-lore-official" href="${official}" target="_blank" rel="noopener">${t('Характеристики на сайте игры', 'Hero stats on the game site')} <span aria-hidden="true">↗</span></a></div>`);
       const heroName = en ? hero.en : `«${hero.ru}»`;
-      const wanted = ['overview', 'build', 'howto', 'skills', 'draft', 'skins', 'lore'];
+      const wanted = ['overview', 'build', 'howto', 'skills', 'patches', 'draft', 'skins', 'lore'];
       sections.sort((a, b) => wanted.indexOf(a.id) - wanted.indexOf(b.id));
       return `<nav class="atlas-nav" aria-label="${t('Разделы профиля', 'Profile sections')}">${sections.map(({ id, tab }, i) => `<a href="#${id}"${i === 0 ? ' aria-current="location"' : ''}>${tab}</a>`).join('')}</nav>
         <div class="atlas-chapters">${sections.map(({ id, title, inner }) => section(id, title, inner)).join('')}</div>
@@ -307,7 +309,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
         [en ? `Is ${hero.en} strong in the current meta?` : `Стоит ли брать ${acc(hero)} в текущей мете?`, en
           ? `Tier ${hero.tier}, #${hero.rank} of ${heroes.length} heroes and #${roleRank(hero.roles[0])} among ${ROLE[hero.roles[0]].enPlural}. The tier counts how often the hero is picked and banned and how well it wins${hasTop ? ` ${rankIn('en')} over 7 days` : ''}: banned in ${pct1(m.ban, 'en')} of matches, ${pct1(m.win, 'en')} win rate.${hero.pro?.presence >= 0 && heroes.some(item => item.pro?.presence > 0) ? ` In professional games over the last month the hero is drafted in ${pct1(hero.pro.presence, 'en')} of them.` : ''}`
           : `Тир ${hero.tier}, ${hero.rank}-е место из ${heroes.length} героев и ${roleRank(hero.roles[0])}-е среди ${ROLE[hero.roles[0]].gen}. Тир учитывает, как часто героя берут и банят и как он выигрывает${hasTop ? ` ${rankIn('ru')} за 7 дней` : ''}: бан в ${pct1(m.ban, 'ru')} матчей, ${pct1(m.win, 'ru')} побед.${hero.pro?.presence >= 0 && heroes.some(item => item.pro?.presence > 0) ? ` В профессиональных матчах за месяц героя драфтуют в ${pct1(hero.pro.presence, 'ru')} катков.` : ''}`],
-        ...buildFaq(lang)
+        ...buildFaq(lang),
+        ...(patches ? patches.heroFaq(hero, lang) : [])
       ];
     };
     const metaTags = lang => lang === 'en'

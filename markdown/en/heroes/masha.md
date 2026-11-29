@@ -27,7 +27,7 @@ Ban rate
 
 66.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -333,6 +333,60 @@ Cooldown **42 s**
 
 Masha charges toward an enemy hero, dealing 300 (+50% Extra Max HP) Physical Damage and stunning them for 1s while knocking back nearby enemies.
 
+## Masha patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#masha)November 26, 2026_▼_Nerf
+
+Masha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.
+
+#### ![](/images/mlbb/skills/masha-0.webp)Passive_▲_
+
+-   Masha loses the Resilience bonus while Feral.
+-   Feral Movement Speed bonus15% + (1% × hero level)→15% at all levels
+-   Feral Attack Speed bonus15% + (1% × hero level)→30% at all levels
+
+#### ![](/images/mlbb/skills/masha-1.webp)Skill 1_◆_
+
+-   Damage250/290/330/370/410/450 (+55% Total Physical Attack)→200/230/270/320/380/450 (+80% Total Physical Attack)
+-   This skill loses its extra damage to minions.
+
+#### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▼_
+
+-   Losing an HP bar no longer resets skill cooldowns.
+-   Slow50% for 1s→30% for 1.5s
+-   Damage60/96/132/168/204/240 (+40% Extra Physical Attack)→60/70/80/90/100/110 (+25% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/masha-3.webp)Ultimate_▼_
+
+-   Damage300/450/600 (+50% Extra HP)→200/350/600 (+120% Total Physical Attack)
+-   Stun duration1s→0.5s
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#masha)November 11, 2026_▼_Nerf
+
+To improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2. This lets her keep chasing after dashing to an enemy and follow up with Basic Attacks to deal damage by breaking Wounds. We've also narrowed Skill 2's path to reduce cases where nearby enemies block her dash when retreating. To balance this, we've reduced Skill 1's and Skill 2's damage. We've also optimized how Wounds are triggered. We've slightly reduced the effectiveness of her claw strikes.
+
+#### ![](/images/mlbb/skills/masha-0.webp)Passive_◆_
+
+-   New Effect: Skill hits randomly replace one of the target's existing Wounds with a new one in the direction of the hit.
+-   Extra Physical Damage(3 + 1% Extra Physical Attack + 0.3 \* Hero Level)% Max HP→(2 +0.5% Extra Physical Attack + 0.2 \* Hero Level)% Max HP
+-   HP Regen4-10% Max HP→3-6% Max HP
+
+#### ![](/images/mlbb/skills/masha-1.webp)Skill 1_◆_
+
+-   Damage Bonus70%→55%
+-   Damage to Minions100%-150%→150%-200%
+-   Removed Effect: Hitting an enemy hero slowed them by 50% for 1s.
+
+#### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▲_
+
+-   New Effect: Hitting an enemy hero with the slash slows them by 50% for 1s.
+-   Effect Adjustment: Reduced Skill 2's path width by 20%.
+-   Damage120-240 (+ 80% Extra Physical Attack)→60-240 (+40% Extra Physical Attack)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Masha counters
 
 ### Who counters Masha
@@ -384,3 +438,7 @@ Tier S, #1 of 133 heroes and #1 among tanks. The tier counts how often the hero 
 What is the best build for Masha?
 
 The most popular ranked build: Thunder Belt, Corrosion Scythe and Guardian Helmet as core items, the Tank emblem with Swift, Wilderness Blessing and War Cry, and Petrify. It wins 63.05% of matches.
+
+When was Masha last changed?
+
+In patch 2.2.23 (November 11, 2026) Masha was nerfed. The test server (2.2.36) already has another nerf coming.

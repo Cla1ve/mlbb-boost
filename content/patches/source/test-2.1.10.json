@@ -1,0 +1,374 @@
+{
+ "server": "test",
+ "version": "2.1.10",
+ "slug": "2-1-10-advanced",
+ "title": "Patch Notes 2.1.10",
+ "summary": "Advanced Server update adding Revamped Freya, nerfing Yi Sun-shin, Lancelot and Guinevere, and tuning Vexana, Alice and Minotaur.",
+ "released": "2025-08-08",
+ "sourceUpdated": "2026-06-25T04:40:15.509Z",
+ "sections": [
+  {
+   "key": "revamped-hero-hero-adjustments",
+   "title": "Revamped Hero & Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "info",
+     "summary": "Hero Feature: A female warrior who infuses weapons with the Power of Einherjar for sustained combat. In this revamp design for Freya, we aim to resolve the following issues and make optimizations: 1- We've noticed that Freya has to cast her Skill 2 to increase Attack Speed when jungling or clearing minions, which leaves her unprepared for sudden teamfights, so we aim to to lower the cast condition for her Skill 2.",
+     "body": "Hero Feature: A female warrior who infuses weapons with the Power of Einherjar for sustained combat.\nIn this revamp design for Freya, we aim to resolve the following issues and make optimizations:\n1- We've noticed that Freya has to cast her Skill 2 to increase Attack Speed when jungling or clearing minions, which leaves her unprepared for sudden teamfights, so we aim to to lower the cast condition for her Skill 2.\n2- Freya's dominance in the early to mid-game was too powerful. Once she gained momentum, enemies found it difficult to counter her. Therefore, we will reduce the Attack Speed provided by her passive, making certain Attack Speed equipment more beneficial for Freya.\n3- Redesigned Skill 1, integrating the original mobility into the enhanced Skill 2, while giving her Ultimate the capability to enter teamfights. This should allow her to quickly enter the Valkyrie state and enter combat when allies initiate teamfights.\n[Passive - Power of Einherjar]\nFreya can store up to 6 Sacred Orbs. Each Basic Attack grants 1 Sacred Orb, and they gradually recover when out of combat. Consuming 1 Sacred Orb grants Freya 100% Attack Speed Bonus for her next Basic Attack.\n[Skill 1 - Valkyrie Shieldbind]\nFreya hurls her shield at the target enemy, dealing Physical Damage and gaining shield when it returns. After hitting the target, Freya gains 2 Sacred Orbs and enhances her next Skill 2.\n[Skill 2 - Valkyrie Slash]\nFreya charges forward and slashes, dealing Physical Damage. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.\n[Enhanced Skill 2 - Leap of Faith]\nFreya leaps to the target area and strikes the ground with her shield, dealing Physical Damage to enemies within and knocking them airborne.\n[Ultimate - Valkyrie Descent]\nFreya selects a target area and dives down, dealing Physical Damage and slowing enemies along the path and at the landing point. Upon landing, Freya enters the Valkyrie state, during which her Basic Attacks recover HP and deal splash damage.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "nerf",
+     "summary": "Decreased early-to-mid game HP and mid-to-late game burst potential. [Attributes] (↓) Base HP: 2570 >> 2320",
+     "body": "Decreased early-to-mid game HP and mid-to-late game burst potential.\n[Attributes] (↓)\nBase HP: 2570 >> 2320\nHP Growth: 13.25 >> 15\n[Ultimate] (↓)\nDamage: 160-320 +65% Total Physical Attack >> 160-240 +50% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "lancelot",
+     "title": "Lancelot",
+     "type": "nerf",
+     "summary": "Decreased mid-to-late game burst potential. [Ultimate] (↓) Total Physical Attack Bonus: 170%-200% >> 170% at all levels",
+     "body": "Decreased mid-to-late game burst potential.\n[Ultimate] (↓)\nTotal Physical Attack Bonus: 170%-200% >> 170% at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "guinevere",
+     "title": "Guinevere",
+     "type": "nerf",
+     "summary": "Last week's changes significantly increased the trigger frequency of Enhanced Basic Attacks, so this week we will slightly reduce the damage of Enhanced Basic Attacks in the mid-to-late game. [Passive] (↓) Enhanced Magic Power Bonus: 120% >> 90%",
+     "body": "Last week's changes significantly increased the trigger frequency of Enhanced Basic Attacks, so this week we will slightly reduce the damage of Enhanced Basic Attacks in the mid-to-late game.\n[Passive] (↓)\nEnhanced Magic Power Bonus: 120% >> 90%",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "vexana",
+     "title": "Vexana",
+     "type": "buff",
+     "summary": "Optimized skill Mana Cost and increased the hit rate of the Eternal Guard's first strike damage after Ultimate hits. [Skill 2] (↑) Mana Cost: 80-120 >> 60-90",
+     "body": "Optimized skill Mana Cost and increased the hit rate of the Eternal Guard's first strike damage after Ultimate hits.\n[Skill 2] (↑)\nMana Cost: 80-120 >> 60-90\n[Ultimate] (↑)\nMana Cost: 200-400 >> 120-200\nReduced Eternal Guard's summoning backswing by 50%.\nAirborne Duration: 0.6s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "alice",
+     "title": "Alice",
+     "type": "adjust",
+     "summary": "Thanks to her extremely high efficiency in clearing jungle creeps, Alice has become very dominant in the Jungle Area. We've decided to reduce her early-to-mid game jungling efficiency while improving her laning capabilities. [Attributes] (↑) Base Physical Defense: 21 >> 25",
+     "body": "Thanks to her extremely high efficiency in clearing jungle creeps, Alice has become very dominant in the Jungle Area. We've decided to reduce her early-to-mid game jungling efficiency while improving her laning capabilities.\n[Attributes] (↑)\nBase Physical Defense: 21 >> 25\nPhysical Defense Growth: 4.3 >> 4\n[Passive] (↓)\nNew Effect: Non-hero unit damage cap: 70+10*hero level\nMax HP Damage dealt: 0.5%-1.5% >> 0.5%-2.5%",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "minotaur",
+     "title": "Minotaur",
+     "type": "adjust",
+     "summary": "Experimental Adjustments: As a tank-roaming hero, Minotaur's ability to provide healing and to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character. We've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat. For balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability...",
+     "body": "Experimental Adjustments: As a tank-roaming hero, Minotaur's ability to provide healing and to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character.\nWe've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat.\nFor balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability to heal teammates.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Minotaur's skins are temporarily unavailable. Please understand!\n[Passive] (Revamped)\nMinotaur motivates for 3s after using the skill. When Enraged, the Regen effect is doubled.\n[Motivation]: Recover HP equal to 20% of damage taken from enemy heroes.\n[Skill 2] (Revamped)\nMinotaur motivates himself and nearby allied heroes, restoring 220-320 (+60% Total Magic Power) HP for them and healing himself an additional 5% Lost HP >> Minotaur motivates himself and the nearby ally with the lowest HP, restoring 220-320 (+60% Total Magic Power) HP for them and healing himself an additional 8% Lost HP\nEnraged: Minotaur gains Enraged Regen effect for 2s >> Minotaur motivates himself and all nearby allied heroes, Regen effect increased to 150%\n[Ultimate] (~)\nSlow Effect: 40% >> 60%\nAirborne Duration: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": "Experimental Adjustments: Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies. So we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's first-stage immobilize effect to be more consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate.",
+     "body": "Experimental Adjustments: Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies.\nSo we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's\nfirst-stage immobilize effect to be more consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate.\nTo balance this change, we've slightly reduced the stun duration after Allas returns to Mecha in Skill 2.\nAs this adjustment involves updates to skill effects and skin optimizations, all of Attas's skins are temporarily unavailable. We appreciate your understanding!\n[Passive] (↑)\nFrigid Breath Range: 2 >> 3\n[Skill 2] (~)\nDamage and Stun Range after Atlas Returns to Mecha: 2.5 >> 3\nStun Duration after Atlas Returns to Mecha: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": "Experimental Adjustments: We expected Angela to fight side-by-side with allied heroes, but in actual matches, Angela spent most of her time away from allies. So we want to enhance Angela's distinct characteristics. We've significantly reduced her Ultimate's cooldown and channeling time, as well as added an ally call feature to increase players' Ultimate usage frequency and support efficiency. For balance, we've reduced the shield value provided by her Ultimate and removed...",
+     "body": "Experimental Adjustments: We expected Angela to fight side-by-side with allied heroes, but in actual matches, Angela spent most of her time away from allies. So we want to enhance Angela's distinct characteristics.\nWe've significantly reduced her Ultimate's cooldown and channeling time, as well as added an ally call feature to increase players' Ultimate usage frequency and support efficiency.\nFor balance, we've reduced the shield value provided by her Ultimate and removed the effect where completing channeling would reset her other skills.\n[Passive] (~)\nNew Effect: Added stack indicator for gained Movement Speed.\nFixed an issue where Ultimate could not trigger the passive's Movement Speed bonus.\n[Skill 2] (~)\nUnable to target minion units (can only target creeps and hero units).\nAdded a countdown bar for the connected string.\n[Ultimate] (~)\nBase Shield: 800-1300 (+250% Total Magic Power) >> 600-1000 (+150% Total Magic Power)\nCooldown: Fixed at 70s >> Fixed at 20s\nCooldown now starts when detaching an ally (previously started when attaching to an ally).\nAdded Ultimate consecutive use protection and removed the effect that resets other skill cooldowns after channeling.\nAlso added a Quick Chat feature for allies to call Angela. When Angela responds to an ally, that ally's avatar on the Ultimate button will light up. Tapping the lit avatar allows Ultimate to attach to that ally, enabling more frequent and timely support for allies in need.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "thamuz",
+     "title": "Thamuz",
+     "type": "adjust",
+     "summary": "Reverted the adjustments made on Thamuz's Lava Energy burst speed, yet increased the damage. [Passive] (~) Reduced the Lava Energy burst speed.",
+     "body": "Reverted the adjustments made on Thamuz's Lava Energy burst speed, yet increased the damage.\n[Passive] (~)\nReduced the Lava Energy burst speed.\nDamage: 45 + 50% Total Physical Attack + 8* Hero Level >> 60+70% Total Physical Attack + 8* Hero Level",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "roam-shoes",
+     "title": "Roam Shoes",
+     "type": "adjust",
+     "summary": "Reduced early to mid-game gains, while increasing mid to late-game gains.",
+     "body": "Reduced early to mid-game gains, while increasing mid to late-game gains.",
+     "link": {
+      "type": "item",
+      "slug": "roam-shoes",
+      "name": "Roam Shoes"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-thriving",
+     "title": "Unique Passive - Thriving",
+     "type": "adjust",
+     "summary": "Gain 10 Gold and 20 EXP every 5s >> Gain 8 Gold and 16 EXP every 5s. After 8 minutes into the match, this increases to 12 Gold and 24 EXP every 5s.",
+     "body": "Gain 10 Gold and 20 EXP every 5s >> Gain 8 Gold and 16 EXP every 5s. After 8 minutes into the match, this increases to 12 Gold and 24 EXP every 5s.",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-thriving",
+      "name": "Unique Passive - Thriving"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-devotion",
+     "title": "Unique Passive - Devotion",
+     "type": "adjust",
+     "summary": "Fixed an issue where the Gold could not be gained from vision reveals in certain situations. Gold Gained from Single Vision Reveal: 25-50 >> 25-30 Vision Reveal Gold Guide: Enemy targets that disappear from allied vision for more than 5s are marked as vision lost units. When a hero first reveals such targets using vision or skills, they will start gaining vision reveals Gold (starting at 25 Gold, gaining 1 Gold for each additional second the target remains revealed, up to...",
+     "body": "Fixed an issue where the Gold could not be gained from vision reveals in certain situations.\nGold Gained from Single Vision Reveal: 25-50 >> 25-30\nVision Reveal Gold Guide: Enemy targets that disappear from allied vision for more than 5s are marked as vision lost units. When a hero first reveals such targets using vision or skills, they will start gaining vision reveals Gold (starting at 25 Gold, gaining 1 Gold for each additional second the target remains revealed, up to a maximum of 30 Gold).",
+     "link": {
+      "type": "item",
+      "slug": "unique-passive-devotion",
+      "name": "Unique Passive - Devotion"
+     },
+     "image": null
+    },
+    {
+     "id": "magic-boots",
+     "title": "Magic Boots",
+     "type": "buff",
+     "summary": "New Attribute: +150 Max HP Price: 710 >> 720 Build Path now includes Hero's Ring.",
+     "body": "New Attribute: +150 Max HP\nPrice: 710 >> 720\nBuild Path now includes Hero's Ring.",
+     "link": {
+      "type": "item",
+      "slug": "magic-boots",
+      "name": "Magic Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/99c20d81-b6be-46bd-9f7f-044f73f4c515-magic-boots-icon-1242-1.png"
+    },
+    {
+     "id": "arcane-boots",
+     "title": "Arcane Boots",
+     "type": "buff",
+     "summary": "New Attribute: +15 Magic Power Price: 690 >> 720 Build Path now includes Mystery Codex.",
+     "body": "New Attribute: +15 Magic Power\nPrice: 690 >> 720\nBuild Path now includes Mystery Codex.",
+     "link": {
+      "type": "item",
+      "slug": "arcane-boots",
+      "name": "Arcane Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/beea5d99-9e37-4a5f-b968-8a2c19ef788b-arcane-boots-icon-1242-1.png"
+    },
+    {
+     "id": "rapid-boots",
+     "title": "Rapid Boots",
+     "type": "adjust",
+     "summary": "Price: 700 >> 720 Reduce Movement Speed upon entering combat: 25 >> 20",
+     "body": "Price: 700 >> 720\nReduce Movement Speed upon entering combat: 25 >> 20",
+     "link": {
+      "type": "item",
+      "slug": "rapid-boots",
+      "name": "Rapid Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/49ae4431-7d93-46b9-a05a-d2edb56711f6-rapid-boots-icon-1242-1.png"
+    },
+    {
+     "id": "tough-boots",
+     "title": "Tough Boots",
+     "type": "nerf",
+     "summary": "Price: 700 >> 720",
+     "body": "Price: 700 >> 720",
+     "link": {
+      "type": "item",
+      "slug": "tough-boots",
+      "name": "Tough Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/43a21b3e-693c-4ab8-8172-870a0d0c7902-tough-boots-icon-1242-1.png"
+    },
+    {
+     "id": "swift-boots",
+     "title": "Swift Boots",
+     "type": "nerf",
+     "summary": "Price: 710 >> 720",
+     "body": "Price: 710 >> 720",
+     "link": {
+      "type": "item",
+      "slug": "swift-boots",
+      "name": "Swift Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/26b749ae-1f39-44ad-af7a-3f60f85c3a16-swift-boots-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-features",
+   "title": "System Features",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-loading",
+     "title": "Battlefield Loading",
+     "type": "info",
+     "summary": "Battlefield Loading Interface upgraded! Multiple features are now live! Visual Upgrade: Loading interface features brand-new visual effects with optimized hero portrait layouts. Convenient Communication: Chat and real-time voice functions are now available during the battlefield loading phase.",
+     "body": "Battlefield Loading Interface upgraded! Multiple features are now live!\nVisual Upgrade: Loading interface features brand-new visual effects with optimized hero portrait layouts.\nConvenient Communication: Chat and real-time voice functions are now available during the battlefield loading phase.\nHonor Badges: The all-new Honor Badge system is here! Customize your honor badges freely and showcase them on the loading interface.\nSacred Statue Cards: The battlefield loading interface now features a rotating display of exclusive card effects for Advanced Sacred Statues used in the current match.\nInteractive Effects: New Interactive Effect feature available! Send stunning Interactive Effects to other players during lobby, hero selection, and battlefield loading phases.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-loading",
+      "name": "Battlefield Loading"
+     },
+     "image": null
+    },
+    {
+     "id": "team-up-group",
+     "title": "Team-up Group",
+     "type": "info",
+     "summary": "Team-up Group feature is now live! Create your own Team-up Group, and enjoy a new way to team up! Join Freely: Join a variety of groups - friend, local, and rank-up groups. There's always one that suits you! Favorite Groups Priority: Set your Favorite Groups to get team-up updates instantly. After creating a lobby, make it public for teammates to join immediately.",
+     "body": "Team-up Group feature is now live! Create your own Team-up Group, and enjoy a new way to team up!\nJoin Freely: Join a variety of groups - friend, local, and rank-up groups. There's always one that suits you!\nFavorite Groups Priority: Set your Favorite Groups to get team-up updates instantly. After creating a lobby, make it public for teammates to join immediately.\nJoin with One-Tap: Group members can directly join the team-up lobby without invitations or reservations, making team-up easier!\nGo to [Lobby] - [Team-up Group] - create or join a group to try this feature!\nThis feature will be available on selected Advanced Servers, with the official launch schedule to be announced at a later date.",
+     "link": {
+      "type": "system",
+      "slug": "team-up-group",
+      "name": "Team-up Group"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 08/08/2025 05:01:00 to 08/15/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Grock, Franco, Kagura, Clint, Harith, Hayabusa, Guinevere, and Ixia.",
+     "body": "Server Time 08/08/2025 05:01:00 to 08/15/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Grock, Franco, Kagura, Clint, Harith, Hayabusa, Guinevere, and Ixia.",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  }
+ }
+}

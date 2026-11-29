@@ -1,0 +1,431 @@
+{
+ "server": "test",
+ "version": "1.8.80",
+ "slug": "1-8-80-advanced",
+ "title": "Patch Notes 1.8.80 — Advance Server",
+ "summary": "",
+ "released": "2024-04-26",
+ "sourceUpdated": "2026-11-02T13:46:19.791Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we will continue to optimize the Equipment.",
+     "type": "info",
+     "summary": "In this patch, we will continue to optimize the Equipment.",
+     "body": "Meanwhile, we will also be adjusting those heroes whose strength has been greatly increased or reduced due to Equipment adjustments.\nThese hero adjustments will be made in batches and will continue over several Advanced Server updates.\nWe will compensate heroes who have become too weak due to Equipment adjustments.\nWe will also be nerfing heroes that are currently strong or balanced, but have received a significant power boost due to Equipment adjustments.\nAs for the heroes who are currently weak, we will not adjust them until we evaluate how much the Equipment adjustments have strengthened them. We hope that the equipment adjustments can give them more opportunities to shine.\nIn addition, we reduced some Jungle Tanks' Jungling Speed, because they can easily clear their own Jungle and invade the enemy's Jungle. However, the Jungling Speed of some Assassin Junglers will be increased to some extent. We will continue to monitor the effects of this modification.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Kagura",
+     "type": "buff",
+     "summary": null,
+     "body": "As a representative of high-level Mages, Kagura's high Mana Cost and poor lane-clearing ability have made her uncompetitive in tournaments. In this regard, we have optimized Kagura's casting and lane-clearing experience.\n[Skill 1] (↑)\nMana Cost: 60-110 >> 50-80\nNew Effect: Increased Max damage to the non-hero unit to 130%",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Nana",
+     "type": "nerf",
+     "summary": null,
+     "body": "Nana can deal extremely high damage with a single skill in the late game, which often results in squishy heroes getting one shot by Nana before they can react. We have reduced Nana's single-target burst damage while increasing her AOE damage to balance it out.\n[Skill 1] (↓)\nBase Damage: 320-440 >> 300-400\nMagic Bonus: (+100% Total Magic Power) >> 90% of (+90% Total Magic Power)\nDamage to enemy hit reduced by: 20% >> 10%\nMax Reduction: 60% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Alucard",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly improved his power in the early and mid game.\n[Passive] (~)\nPhysical Damage: 140% of Total Physical Attack >> 80 +125% of Total Physical Attack\n[Ultimate] (↑)\nHybrid Lifesteal Gained: 10%-30% >> 15%-30%",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "X.Borg",
+     "type": "nerf",
+     "summary": null,
+     "body": "As an excellent Fighter with both recovery and burst potential, X.Borg's current sustainability is a bit too strong. We hope to reduce the recovery that X.Borg gains from Spell Vamp to reduce his sustainability.\n[Skill 1] (↓)\nSpell Vamp Ratio: 100% >> 50%\n[Ultimate] (↓)\nSpell Vamp Ratio: 100% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Roger",
+     "type": "nerf",
+     "summary": null,
+     "body": "Roger dominated when laning against other Marksmen with his extremely high Lifesteal in the early game, while others were nerfed. We reduced his Lifesteal, but also ensured his survivability in Wolf form in the early game.\n[Attributes] (↓)\nBase HP: 2730 >> 2430\n[Ultimate] (↑)\nIncreased Hybrid Defense (Wolf): 25-70 >> 40-70",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Diggie",
+     "type": "nerf",
+     "summary": null,
+     "body": "Diggie's Ultimate counters a lot of heroes who are good at control. We want to slightly nerf that.\n[Ultimate] (↓)\nDuration: 3s >> 2s",
+     "link": {
+      "type": "hero",
+      "slug": "diggie",
+      "name": "Diggie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd37ec98-c7ca-4314-b5b0-cfa8404e542a-diggie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Gusion",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased his Jungling Speed.\n[Passive] (↑)\nDamage: (+target's 3% Lost HP) >> (+target's 3% Max HP)",
+     "link": {
+      "type": "hero",
+      "slug": "gusion",
+      "name": "Gusion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bf810f29-1f63-4939-b276-7709d6ffdd0e-gusion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Aamon",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased his Jungling Speed.\n[Passive] (↑)\nDuration: 2.5s >> 3s\n[Skill 1]\nCooldown: 9-6.5s >> 7s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Bane",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased his Jungling Speed and ability to fight Jungle Tanks.\n[Passive] (↑)\nDamage : 3.5 (+0.3 × Hero Level) of target's HP >> 4 (+0.4 × Hero Level) of target's HP",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Barats",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced his Jungling Speed\n[Skill 1] (↓)\nFirecracker only deals 50% damage to Creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-minion-adjustments",
+   "title": "Battlefield: Minion Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-minion-adjustments-1",
+     "title": "We've noticed that Mages are now having difficulty on clearing lanes in the late game (especially when facing Super Mini",
+     "type": "info",
+     "summary": "We've noticed that Mages are now having difficulty on clearing lanes in the late game (especially when facing Super Minions after Base Turrets have been destroyed). To change this, we've reduced the Magic Defense of some Minions while increasing the defense of the allied Lord in the late game to balance out the overall duration of the match.",
+     "body": "Reduced the base Magic Defense of Siege Minions and Special Siege Minions by 20, and their Magic Defense growth per minute by 1.\nReduced the base Magic Defense of Advanced Melee Minions and Advanced Ranged Minions by 30.\nIncreased the Physical and Magic Defense growth per minute of allied Lord by 1.5.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments-emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "Adjusted the unlock level of the two new Talents. Original Battle Spells that include the new Talents may have their Tal",
+     "type": "new",
+     "summary": "Adjusted the unlock level of the two new Talents. Original Battle Spells that include the new Talents may have their Talents changed, please adjust them manually.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-2",
+     "title": "Emblem Level to unlock Talent",
+     "type": "info",
+     "summary": "War Cry: 50 >> 45",
+     "body": "War Cry: 50 >> 45",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-3",
+     "title": "Emblem Level to unlock Talent",
+     "type": "info",
+     "summary": "Temporal Reign: 45 >> 50",
+     "body": "Temporal Reign: 45 >> 50",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-appearance-order-of-purchasable-equipment",
+   "title": "Appearance Order of Purchasable Equipment",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-appearance-order-of-purchasable-equipment-1",
+     "title": "Experimental Adjustment",
+     "type": "adjust",
+     "summary": "Previously, without \"Pre-Order\", the cheapest Equipment would always appear in the top right corner of the game, but in most cases, it is more cost-effective to build high-level Equipment than to buy a lot of cheaper ...",
+     "body": "Previously, without \"Pre-Order\", the cheapest Equipment would always appear in the top right corner of the game, but in most cases, it is more cost-effective to build high-level Equipment than to buy a lot of cheaper individual parts, so we have adjusted the order in which the purchasable Equipment appears.\nFor example, if a player purchases Corrosion Scythe, the optimal choice would be to purchase Swift Crossbow, which will now appear in the \"'left to right\" order of the Equipment Build Path, and no other low-level purchasable Equipment will appear until the Swift Crossbow is obtained.\nAt the same time, we've changed the order of some Equipment build paths to ensure that in most cases the optimal order of build pieces is \"left to right\".",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Sky Piercer",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Unique Passive - Lethality] (↓)\nMax Stacks: 70 >> 50\nFixed an issue where excess damage was counted in statistics.",
+     "link": {
+      "type": "item",
+      "slug": "sky-piercer",
+      "name": "Sky Piercer"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7934a3c8-1ee2-43cb-b3f4-5b45a92d3786-sky-piercer-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Queen's Wings",
+     "type": "adjust",
+     "summary": null,
+     "body": "Based on the feedback and suggestions we received, we have optimized this equipment with new effects that are more suited to Fighters and give them stronger counterattack capabilities.\n[Unique Passive - Demonize] (~)\nWhen HP drops below 40%, gains 40% of Damage Reduction for 3s and reduces the skill cooldown by 2s. Cooldown: 60s.\n[Unique Passive - Defiance] (~)\nFor every 1% HP lost, damage is increased by 0.25%, up to 15%.",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Thunder Belt",
+     "type": "nerf",
+     "summary": null,
+     "body": "Some ranged heroes can get much better survivability from this Equipment compared to other squishy heroes, while still dealing high damage. We have reduced this for balance.\n[Unique Passive - Thunderbolt] (↓)\nThis effect is reduced to 50% for Marksmen and Mages.",
+     "link": {
+      "type": "item",
+      "slug": "thunder-belt",
+      "name": "Thunder Belt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/175b5d05-d705-4d95-956e-78013df1b6f4-thunder-belt-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Glowing Wand & Necklace of Durance",
+     "type": "adjust",
+     "summary": null,
+     "body": "Glowing Wand now includes the healing reduction effect from Necklace of Durance and returns with a brand new icon!\n[Unique Passive - Lifebane] (~)\nDealing damage to a target will reduce the Shield and HP Regen effects on them by 50% for 3s.\n[Price] (↓)\n1950 >> 2150",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Twilight Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "Improved the versatility of Twilight Armor against burst damage.\n[Unique Passive - Twilight] (~)\nUpon taking more than 800 damage in a single instance, the excess damage beyond that amount is reduced by (+0.4%% Max HP) without cooldown (applies to enemy damage only).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-adjustments-1",
+     "title": "Fixed an issue where Zhask's summons would occasionally lose their Spawn Effect.",
+     "type": "fix",
+     "summary": "Fixed an issue where Zhask's summons would occasionally lose their Spawn Effect.",
+     "body": "Fixed an issue in Training Camp where the infinite skill option would not carry over when switching heroes.\nOptimized the character movement logic in battles and fixed an issue where characters could twitch or lag when moving.\nOptimized the default Battle Setup for some heroes.\nAdjusted the lane assignment icon of some heroes to match their main roles.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-adjustments-2",
+     "title": "Painted Skins can now use Skin",
+     "type": "info",
+     "summary": "exclusive Custom Actions in battles.",
+     "body": "exclusive Custom Actions in battles.\nOptimized the visual effect of each interface within the battle, with a clearer visual order and a more consistent icon design element and art style.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/26/2024 05:00:00 to 05/03/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 04/26/2024 05:00:00 to 05/03/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nTerizla, Karrie, Lesley, Nolan, Bane, Diggie, Lylia, Lancelot",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Leomord, Ruby, Hilda, Belerick, Carmilla, Aamon",
+     "body": "Leomord, Ruby, Hilda, Belerick, Carmilla, Aamon",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/03/2024 05:00:00 to 05/10/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/03/2024 05:00:00 to 05/10/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nFloryn, Sun, Khaleed, Alpha, Faramis, Clint, Aulus, Leomord",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-4",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Aurora, Yu Zhong, Cici, Claude, Irithel, Masha",
+     "body": "Aurora, Yu Zhong, Cici, Claude, Irithel, Masha",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "diggie": {
+   "passive": "Young Again",
+   "skill_1": "Auto Alarm Bomb",
+   "skill_2": "Reverse Time",
+   "ultimate": "Time Journey"
+  },
+  "gusion": {
+   "passive": "Dagger Specialist",
+   "skill_1": "Sword Spike",
+   "skill_2": "Shadowblade Slaughter",
+   "ultimate": "Incandescence"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  }
+ }
+}

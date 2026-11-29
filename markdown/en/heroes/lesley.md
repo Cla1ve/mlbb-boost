@@ -27,7 +27,7 @@ Ban rate
 
 5.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,19 @@ Cooldown **40 s**
 
 If this skill is interrupted, each remaining bullet reduces this skill's cooldown by 10%.
 
+## Lesley patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#lesley)April 22, 2026_◆_Adjusted
+
+Adjusted the hero to align with Marksman attribute adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2280→2260
+-   Base Physical Defense14→15
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lesley counters
 
 ### Who counters Lesley
@@ -382,3 +395,7 @@ Tier B, #37 of 133 heroes and #8 among assassins. The tier counts how often the 
 What is the best build for Lesley?
 
 The most popular ranked build: Berserker's Fury, Malefic Gun and Blade of Despair as core items, the Marksman emblem with Fatal, Weapons Master and Quantum Charge, and Flicker. It wins 56.95% of matches.
+
+When was Lesley last changed?
+
+In patch 2.1.67 (April 22, 2026) Lesley was adjusted.

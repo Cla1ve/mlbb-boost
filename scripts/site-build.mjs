@@ -11,6 +11,8 @@ import reviewText from '../js/review-text.js';
 import { heroGuides, rateHeroes } from './hero-pages.mjs';
 import { itemGuides, itemIndex } from './item-pages.mjs';
 import { skinGuides } from './skin-pages.mjs';
+import { patchModel } from './patch-model.mjs';
+import { patchGuides } from './patch-pages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://boostmlbb.ru';
@@ -45,9 +47,13 @@ const heroCases = JSON.parse(await read('content/hero-cases.json')).forms;
 // Skins (content/skins.json from scripts/skins-data.mjs, Russian names in content/skins-ru.json): the /skins/ section and the hero profiles' skin tab.
 const skinsData = await read('content/skins.json').then(JSON.parse).catch(() => null);
 const skins = skinsData ? skinGuides(skinsData, JSON.parse(await read('content/skins-ru.json')), heroesData, heroCases) : null;
-config.guides.push(...heroGuides(heroesData, academyData, JSON.parse(await read('content/hero-story-fallbacks.json')), { play: playData, comboRu, cases: heroCases, skins }));
-config.guides.push(...itemGuides(itemsData, heroesData, academyData));
+// Patch notes of both servers (content/patches from scripts/patches-data.mjs, Russian in content/patches/ru.json): the /patches/
+// section and the "Patches" tab of every hero profile.
+const patches = academyData ? patchGuides(patchModel(root, { heroes: heroesData.heroes, academy: academyData.heroes, items: itemsData.items, names: JSON.parse(await read('content/mlbb-names-ru.json')) }), { root, academyData, skinsData, cases: heroCases }) : null;
+config.guides.push(...heroGuides(heroesData, academyData, JSON.parse(await read('content/hero-story-fallbacks.json')), { play: playData, comboRu, cases: heroCases, skins, patches }));
+config.guides.push(...itemGuides(itemsData, heroesData, academyData, { patches }));
 if (skins) config.guides.push(...skins.guides);
+if (patches) { config.guides.push(...patches.guides); await save('patches/rss.xml', patches.rss); }
 config.guides.push({
   file: 'nickname-generator/index.html', kind: 'tool', published: '2026-11-28',
   tool: { ru: 'Генератор ников и шрифтов для MLBB', en: 'MLBB nickname and font generator' },
@@ -124,6 +130,7 @@ const footerSections = [
   ['/heroes/', 'Тир-лист MLBB', 'MLBB tier list'],
   ['/items/', 'Предметы MLBB', 'MLBB items'],
   ['/skins/', 'Скины MLBB', 'MLBB skins'],
+  ['/patches/', 'Патчи MLBB', 'MLBB patches'],
   ['/nickname-generator/', 'Генератор ников', 'Name generator'],
   ['/news/', 'Новости и гайды', 'News and guides'],
   ['/boost/mythic.html', 'Буст Мифика', 'Mythic boost'],
@@ -324,6 +331,14 @@ function guideArticle(guide, lang) {
       ${head.html}
       ${guide[lang][2]}${faqHTML}</article>`;
   }
+  if (guide.kind === 'patch') {
+    const head = guide[lang][4];
+    const index = guide.file === 'patches/index.html';
+    return `<article class="atlas container ${index ? 'arena-directory' : 'arena-profile'} patches-page">
+      ${guide.back ? backLink(...guide.back, lang) : ''}
+      ${head.html}
+      ${guide[lang][2]}${faqHTML}</article>`;
+  }
   if (guide.layout === 'landing') {
     const hero = guide[lang][4];
     const art = guide.art ? `<div class="lp-hero__art">${uiArt(guide.art, lang)}</div>` : '';
@@ -349,6 +364,7 @@ function schema(document, file, lang, title, description, url) {
   const isArticle = guide && !['tool','service'].includes(guide.kind) && !isHeroIndex && !isList;
   const page = { '@type': isArticle ? 'Article' : file === 'about.html' ? 'AboutPage' : (isHeroIndex || isList || file === 'reviews.html') ? 'CollectionPage' : 'WebPage', '@id': `${url}#page`, url, name: title, description, inLanguage: lang, isPartOf: { '@id': web['@id'] }, publisher: { '@id': org['@id'] } };
   if (guide) { page.headline = heading; page.author = { '@id': org['@id'] }; page.image = guide.ogImage ? origin + guide.ogImage : guide.image ? `${origin}/images/guides/${guide.image}.jpg` : `${origin}/images/social-${lang}.png`; page.datePublished = guide.published || '2026-10-05'; page.dateModified = guide.updated || guide.published || '2026-10-05'; }
+  if (guide?.kind === 'patch') page.about = { '@type': 'VideoGame', name: 'Mobile Legends: Bang Bang', publisher: { '@type': 'Organization', name: 'MOONTON' } };
   if (isHeroIndex) page.mainEntity = {
     '@type': 'ItemList', numberOfItems: heroesData.heroes.length,
     itemListElement: rateHeroes(heroesData.heroes).map(hero => ({ '@type': 'ListItem', position: hero.rank,
@@ -519,11 +535,14 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     if (file === 'reviews.html') main.querySelector('.reviews-price-link')?.remove();
     if (!document.querySelector('.skip-link')) { const skip = document.createElement('a'); skip.className = 'skip-link'; skip.href = '#main-content'; skip.textContent = lang === 'en' ? 'Skip to content' : 'Перейти к содержимому'; document.body.prepend(skip); }
     if (!document.querySelector('link[href*="/styles/seo.css"]')) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/styles/seo.css'; document.head.append(style); }
-    if (['hero', 'item', 'skin'].includes(guideOf(file)?.kind)) {
+    if (['hero', 'item', 'skin', 'patch'].includes(guideOf(file)?.kind)) {
       const arenaStyle = document.createElement('link'); arenaStyle.rel = 'stylesheet'; arenaStyle.href = '/styles/arena.css?v=9';
       document.head.append(arenaStyle);
       const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=16';
       document.head.append(heroStyle);
+      document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
+      if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }
+      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = '/styles/patches.css?v=1'; document.head.append(patchStyle); }
       if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=3'; document.head.append(itemStyle); }
       // Skin cards also sit on hero profiles (the Skins tab).
       if (guideOf(file).kind === 'skin' || (guideOf(file).kind === 'hero' && skins)) { const skinStyle = document.createElement('link'); skinStyle.rel = 'stylesheet'; skinStyle.href = '/styles/skins.css?v=2'; document.head.append(skinStyle); }

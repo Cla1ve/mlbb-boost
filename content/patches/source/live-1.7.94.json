@@ -1,0 +1,1426 @@
+{
+ "server": "live",
+ "version": "1.7.94",
+ "slug": "1-7-94-original",
+ "title": "Patch Notes 1.7.94 — Original Server",
+ "summary": "",
+ "released": "2023-06-26",
+ "sourceUpdated": "2026-11-02T13:29:51.720Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Our two new systems \"Revamped Emblems\" and \"Battle Setup\" are available to all players in this patch. We hope that these",
+     "type": "new",
+     "summary": "Our two new systems \"Revamped Emblems\" and \"Battle Setup\" are available to all players in this patch. We hope that these changes are easy to learn while making the gameplay much more fun.",
+     "body": "Common Magic Emblem and Custom Jungle Emblem will be removed and all resources invested will be 100% returned. Related fragments will be converted into Magic Dust.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "The Pro Setups in Battle Setup are hero setups recommended by well",
+     "type": "info",
+     "summary": "known pro players. You can tap to copy their recommended setups without having to learn about Revamped Emblems.",
+     "body": "known pro players. You can tap to copy their recommended setups without having to learn about Revamped Emblems.\nCheck out more details in the Revamped Emblems part in Battlefield Adjustments and New Functions & Events.\nIn addition, to fit the Adaptive Attributes of the Revamped Emblems, we simplified the Lifesteal Attributes and adjusted related heroes and equipment. There are now only Lifesteal and Spell Vamp.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-revamped-heroes",
+   "title": "New & Revamped Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-1",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Marksman that makes her own weapon with unique trajectories. Launch on 7/8 (Server Time).\n[Passive]\nIxia marks enemies hit. If her Basic Attack hits an enemy marked twice, she deals extra damage and recovers an equal amount of HP.\n[Skill 1]\nIxia uses her weapon to send Starlium-charged energy beams in front, dealing physical damage to enemies in a rectangle area and slowing them while gaining extra Movement Speed. Enemies hit by two energy beams take twice the damage.\n[Skill 2]\nIxia uses her special Sand Hunter skill and sends out a canister of Starlium energy in the target direction, knocking back nearby enemies, pulling them to the middle after a short delay and dealing Physical Damage.\n[Ultimate]\nIxia disassembles her weapon into 6 smaller weapons and enters the full Barrage state. In this state, Ixia's skills can be cast in a wider range and her Basic Attack can be used on at most 6 enemy units in the fan-shaped area.",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "This hero list comes from ONE Esports' coverage of Patch 1.7.94, because the source page left it blank.",
+     "type": "info",
+     "summary": "This hero list comes from ONE Esports' coverage of Patch 1.7.94, because the source page left it blank.",
+     "body": "This hero list comes from ONE Esports' coverage of Patch 1.7.94, because the source page left it blank.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Harley",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive]\nNew: damage from Basic Attacks or skills adds 5-10% Attack Speed, up to 10 stacks\n[Skill 1]\nRemoved: Attack Speed gain on each hit\n[Skill 2]\nMovement Speed: +30% for 4s >> up to +60%, fading over 4s\nCooldown: 8.5-6.5s >> 11-8s\nMana Cost: 60-110 >> 75-0\n[Ultimate]\nNew: shows how much HP the enemy will lose\nTotal damage ratio: 50% >> 30-50%\nSecond hit damage: 100-200 +30% Magic Power >> 200 +50% Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Odette",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nCast Range: 6 >> 6.5\n[Skill 2]\nCast Range: 5.6 >> 6.2\n[Ultimate]\nNew: only hard crowd control such as Petrify, Freeze, Airborne, Transform and Suppress can interrupt it\nRemoved: second stage blink and slow",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Chang'e",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nProjectile speed slightly up\n[Skill 2]\nEnhanced Basic Attack projectile speed slightly up\nEnhanced Basic Attack damage now counts as Basic Attack damage\nNew: dealing Magic Damage lowers the cooldown",
+     "link": {
+      "type": "hero",
+      "slug": "chang-e",
+      "name": "Chang'e"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/056029cb-f861-49c5-a592-8f0d644ed7d0-chang-e-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Gord",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nNew: reveals a hit target for 1s\n[Skill 2]\nLifesteal ratio: 50% >> 100%\n[Ultimate]\nDamage: 135-225 +33% Magic Power >> 110-210 +32% Magic Power\nFixed: damage area was larger than the indicator",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Valir",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nCooldown: 9-7.5s >> 9s at all levels\nSpell Vamp ratio: 80% >> 100%\nNew: hitting minions gives 50% of a charge, hitting the Turtle or Lord gives a Fireball stack\nRemoved: Fireball restored on kill\nFixed: slow and explosion area was larger than the indicator",
+     "link": {
+      "type": "hero",
+      "slug": "valir",
+      "name": "Valir"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fc2516a8-675d-4f8b-bc49-dadafba20a29-valir-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Aamon",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nCasting improved, with no automatic Basic Attack after it\n[Ultimate]\nCast Range: 5 >> 3.5\nCooldown: 46-38s >> 55-45s\nFixed: extra damage after being countered by Vengeance",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Benedetta",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive]\nEnhanced Basic Attacks now count as Basic Attacks and trigger equipment effects\nEnhanced Basic Attack physical bonus: 210% >> 215%\n[Skill 1]\nSlash physical attack bonus: 70% >> 75%\n[Ultimate]\nPart of the slow removed\nContinuous slow: 20% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Lancelot",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 2]\nDamage: 225-400 +100% Extra Physical Attack >> 165-330 +130% Extra Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Paquito",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nHitting creeps now also gives a shield\n[Skill 2]\nNow damages minions along its path",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Tigreal",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nBase damage per hit: 270-420 >> 270-520\nSlow per hit: 10%/20%/30% >> 20%/40%/60%\nCooldown: 7-4.5s >> 7-4s\n[Skill 2]\nMana Cost: 90 >> 70",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Franco",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Ultimate]\nCooldown: 55-45s >> 62-48s",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Badang",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive]\nStun duration: 0.8s >> 0.6s",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Melissa",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nAttack Speed boost: 50-75% >> 35-75%",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Eudora",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Skill 1]\nForeswing slightly shorter\n[Skill 2]\nForeswing slightly shorter, backswing much shorter\n[Ultimate]\nForeswing slightly shorter, backswing much shorter",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Ruby",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive]\nRemoved: 115% physical lifesteal on skills\nNew: all skills trigger 125% Spell Vamp\n[Skill 1]\nDamage: 80-180 +65-90% Total Physical Attack >> 90-215 +70-95% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Alucard",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Passive]\nRemoved: 50% physical lifesteal on skills\n[Ultimate]\nLifesteal: 40-60% physical >> 28-40% hybrid",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Silvanna",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Basic Attack]\nLifesteal ratio: 80% >> 100%\n[Skill 1]\nSpell Vamp ratio: 50% >> 100%\n[Skill 2]\nLifesteal ratio: 50% >> 100%\n[Ultimate]\nSpell Vamp ratio: 30% >> 100%\nLifesteal: 80-120% magic >> 40-60%",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Beatrix",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Ultimate]\nRemoved: 25% physical lifesteal\nSpell Vamp ratio: 0 >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Faramis",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Ultimate]\nCooldown: 80s >> 86s\nCooldown now starts on cast, not after the specter state",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "Lunox \"Divine Goddess\" will be available in Magic Wheel on 6/27.",
+     "type": "info",
+     "summary": "Lunox \"Divine Goddess\" will be available in Magic Wheel on 6/27.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-2",
+     "title": "July Starlight Skin",
+     "type": "info",
+     "summary": "Minsitthar \"Crimson Lion\" will be available on 7/1 (Server Time).",
+     "body": "Minsitthar \"Crimson Lion\" will be available on 7/1 (Server Time).\nFaramis \"Summer Sparks\" will be available on 7/10. Launch week 30% OFF.\nBalmond 'Infernal Warlord\" will be available on 7/17 for 899. Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-3",
+     "title": "August Starlight Skin",
+     "type": "info",
+     "summary": "Yin \"Eternal Guardian\" will be available on 8/1 (Server Time).",
+     "body": "Yin \"Eternal Guardian\" will be available on 8/1 (Server Time).\nZhask \"Cancer\" will be available soon with a fully revamped design.\nBadang \"Leo\" will be available soon with a fully revamped design.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-4",
+     "title": "Chang'e \"Moon Artist\" will be available soon with optimized in",
+     "type": "adjust",
+     "summary": "match effects.",
+     "body": "match effects.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop-adjustments",
+   "title": "Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on 7128 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 7128 (Server Time)",
+     "body": "A. Premium Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Masha \"Spirited Gauntlet\"",
+     "body": "Masha \"Spirited Gauntlet\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-3",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Karrie \"Bladed Mantis\"",
+     "body": "Karrie \"Bladed Mantis\"\nB. Rare Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-4",
+     "title": "Added",
+     "type": "new",
+     "summary": "Franco \"Apocalypse\", Freya \"Dragon Hunter\", Karina \"Black Pearl\", Martis \"Searing Maw\"",
+     "body": "Franco \"Apocalypse\", Freya \"Dragon Hunter\", Karina \"Black Pearl\", Martis \"Searing Maw\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-5",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Aurora \"Heartbreak Empress\", Lunox \"Ash Blossom\", Yi Sun-Shin \"Azure Sentry\", Lapu-Lapu \"Special Force\"",
+     "body": "Aurora \"Heartbreak Empress\", Lunox \"Ash Blossom\", Yi Sun-Shin \"Azure Sentry\", Lapu-Lapu \"Special Force\"\nC. Hero Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-6",
+     "title": "Added",
+     "type": "new",
+     "summary": "Minsitthar, Xavier, Angela, Claude",
+     "body": "Minsitthar, Xavier, Angela, Claude",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-7",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Paquito, Bruno, Johnson, Estes",
+     "body": "Paquito, Bruno, Johnson, Estes",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-starlight-shop-updates",
+   "title": "StarLight Shop Updates",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-starlight-shop-updates-1",
+     "title": "StarLight Shop Adjustments at 23",
+     "type": "info",
+     "summary": "59 on 7/31 (Server Time)",
+     "body": "59 on 7/31 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-starlight-shop-updates-2",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Layla \"Bunny Babe\", Freya \"Dragon Hunter\", Zilong \"Eastern Warrior\", Franco \"Apocalypse\", Martis \"Searing Maw\", Wanwan \"Teen Pop\", Lapu-Lapu \"Special Force\", Khufra 'Dreadful Clown\", Pharsa \"Peony Bloom\", Cecilion \"St...",
+     "body": "Layla \"Bunny Babe\", Freya \"Dragon Hunter\", Zilong \"Eastern Warrior\", Franco \"Apocalypse\", Martis \"Searing Maw\", Wanwan \"Teen Pop\", Lapu-Lapu \"Special Force\", Khufra 'Dreadful Clown\", Pharsa \"Peony Bloom\", Cecilion \"Stargazer\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-starlight-shop-updates-3",
+     "title": "Added",
+     "type": "new",
+     "summary": "Saber \"Force Warrior\", Miya \"Captain Thorns\", Natalia \"Phantom Dancer\", Moskov \"Snake Eye Commander\", Clint \"Rock and Roll\", Aurora \"Heartbreak Empress\", Argus \"Dark Draconic\", Alucard \"Viscount\", Roger \"Anubis\", Alic...",
+     "body": "Saber \"Force Warrior\", Miya \"Captain Thorns\", Natalia \"Phantom Dancer\", Moskov \"Snake Eye Commander\", Clint \"Rock and Roll\", Aurora \"Heartbreak Empress\", Argus \"Dark Draconic\", Alucard \"Viscount\", Roger \"Anubis\", Alice \"Steam Glider\"\nAdded \"StarLight Age of Brilliance\" Killing Notification.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "06/30/2023 05",
+     "type": "info",
+     "summary": "01:00 to 07/07/2023 05:00:00 (Server Time)",
+     "body": "01:00 to 07/07/2023 05:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Benedetta, Irithel, Uranus, Gusion, Minsitthar, Roger, Joy, Natalia",
+     "body": "Benedetta, Irithel, Uranus, Gusion, Minsitthar, Roger, Joy, Natalia",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-3",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Grock, Badang, Wanwan, Gloo, Jawhead, Clint",
+     "body": "Grock, Badang, Wanwan, Gloo, Jawhead, Clint",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-4",
+     "title": "07/07/2023 05",
+     "type": "info",
+     "summary": "01:00 to 07/14/2023 05:00:00 (Server Time)",
+     "body": "01:00 to 07/14/2023 05:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-5",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Rafaela, Faramis, Hylos, Alucard, Minotaur, Melissa, Aamon, Zhask",
+     "body": "Rafaela, Faramis, Hylos, Alucard, Minotaur, Melissa, Aamon, Zhask",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-6",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Franco, Yve, Sun, Claude, Xavier, Bane",
+     "body": "Franco, Yve, Sun, Claude, Xavier, Bane",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-7",
+     "title": "07/14/2023 05",
+     "type": "info",
+     "summary": "01:00 to 07/21/2023 05:00:00 (Server Time)",
+     "body": "01:00 to 07/21/2023 05:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Uranus, Estes, Harley, Pharsa, Alice, Selena, Barats, Beatrix",
+     "body": "Uranus, Estes, Harley, Pharsa, Alice, Selena, Barats, Beatrix",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-9",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Faramis, Floryn, Johnson, Leomord, Wanwan, Phoveus",
+     "body": "Faramis, Floryn, Johnson, Leomord, Wanwan, Phoveus",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-10",
+     "title": "07/21/2023 05",
+     "type": "info",
+     "summary": "01:00 to 07/28/2023 05:00:00 (Server Time)",
+     "body": "01:00 to 07/28/2023 05:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-11",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Aamon, Lolita, Lesley, Badang, Harith, Bruno, Brody, Minsitthar",
+     "body": "Aamon, Lolita, Lesley, Badang, Harith, Bruno, Brody, Minsitthar",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-12",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Cyclops, Carmilla, Selena, Kaja, Karrie, Dyrroth",
+     "body": "Cyclops, Carmilla, Selena, Kaja, Karrie, Dyrroth",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-13",
+     "title": "07/28/2023 05",
+     "type": "info",
+     "summary": "01:00 to 08/04/2023 05:00:00 (Server Time)",
+     "body": "01:00 to 08/04/2023 05:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-14",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Vexana, Atlas, Ruby, Angela, Paquito, Martis, Franco, Yin",
+     "body": "Vexana, Atlas, Ruby, Angela, Paquito, Martis, Franco, Yin",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-15",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Benedetta, Aldous, Hayabusa, Claude, Clint, Popol and Kupa",
+     "body": "Benedetta, Aldous, Hayabusa, Claude, Clint, Popol and Kupa",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-16",
+     "title": "08/04/2023 05",
+     "type": "info",
+     "summary": "01:00 to 08/11/2023 05:00:00 (Server Time)",
+     "body": "01:00 to 08/11/2023 05:00:00 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-17",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Leomord, Kagura, Grock, Terizla, Badang, Xavier, Lesley, Clint",
+     "body": "Leomord, Kagura, Grock, Terizla, Badang, Xavier, Lesley, Clint",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-18",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Uranus, Gatotkaca, Alpha, Lapu-Lapu, Jawhead, Chang'e",
+     "body": "Uranus, Gatotkaca, Alpha, Lapu-Lapu, Jawhead, Chang'e",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-attributes",
+   "title": "Battlefield: Attributes",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-attributes-1",
+     "title": "Physical & Magic Defense",
+     "type": "adjust",
+     "summary": null,
+     "body": "After long-term observations, we've noticed that fixed Penetration is not only rewarding in the early game, but also effective enough in the late. On the one hand, squishy heroes are less durable and have to buy extra equipment for defense in high rank matches. On the other hand, the equipment choices will be limited.\nConsidering the overall increase of hero damage over the last years, we've decided to slightly enhance all heroes' late-game survivability in the hope of bringing everyone a better battle experience.\nAll Heroes' Hybrid Defense Increase at Each Level: 0.36 (Max Level: 5)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-attributes-2",
+     "title": "Lifesteal",
+     "type": "adjust",
+     "summary": null,
+     "body": "To fit the Adaptive Attributes of the Revamped Emblems, we simplified the Lifesteal Attributes and adjusted related heroes and equipment. There are now only Lifesteal and Spell Vamp. (See corresponding parts.)\nPhysical Lifesteal: Lifesteal triggered by Physical Basic Attacks (Removed)\nMagic Lifesteal: Lifesteal triggered by Magic Basic Attacks and Skills (Removed)\nSpell Vamp: Lifesteal triggered by Physical and Magic Skills (Reserved)\nLifesteal: Lifesteal triggered by Physical and Magic Basic Attacks (New)\nHybrid Lifesteal: Physical Lifesteal + Magic Lifesteal >> Spell Vamp + Lifesteal\nIn this patch, we've clarified the Spell Vamp Ratios of the heroes and skills, including 125%, 100%, 50% and 25%. Spell Vamp Ratios that aren't 100% will be directly shown in Skill Descriptions.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "To balance the changes made to heroes' late",
+     "type": "info",
+     "summary": "game Defense, we're making two Percentage Penetration equipment items more efficient against enemies with high Defense. Meanwhile, since they are also effective in the mid game, we're adjusting the equipment attribute...",
+     "body": "game Defense, we're making two Percentage Penetration equipment items more efficient against enemies with high Defense. Meanwhile, since they are also effective in the mid game, we're adjusting the equipment attributes accordingly.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Malefic Roar",
+     "type": "adjust",
+     "summary": null,
+     "body": "Now ignores fixed penetration, the effects remain the same against enemies with 200 Physical Defense.\nPhysical Penetration: 35% >> 20%\nPenetration Increase per Defense: 0.05% >> 0.125%\nMax Penetration Increase: 20% >> 40%",
+     "link": {
+      "type": "item",
+      "slug": "malefic-roar",
+      "name": "Malefic Roar"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df7263a2-44d0-4998-b901-2e5622abc1e1-malefic-roar-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Divine Glaive",
+     "type": "adjust",
+     "summary": null,
+     "body": "Magic Power: 65 >> 60\nMagic Penetration: 35% >> 40%",
+     "link": {
+      "type": "item",
+      "slug": "divine-glaive",
+      "name": "Divine Glaive"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ac55f793-c6cc-474f-b805-39bdc3ce1884-divine-glaive-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Starlium Scythe",
+     "type": "adjust",
+     "summary": null,
+     "body": "Scientists in Eruditio put the data and model of Shadow Twinblades into Calamity Reaper and made a weapon that charges on Starlium Reactor. The new equipment is a mix of the two original items, offering a better choice for heroes using Magic Basic Attacks.\nAttributes\n70 Magic Power + 10% CD Reduction + 8% Hybrid Lifesteal + 6 Mana Regen\nBuild Path: Magic Wand + Mystic Container + Azure Blade\nCost: 2,220\nUnique Passive - Crisis\nAfter casting a skill, the next Basic Attack within 3s deals 100 + 100% Magic Power as extra True Damage and grants 10% extra Movement Speed (1.5s cooldown).",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Concentrated Energy",
+     "type": "adjust",
+     "summary": null,
+     "body": "With the new Emblem system, heroes relying on Magic Damage can also equip Killing Spree to continuously finish off enemies. We changed the use of the equipment to enhance Mages' sustainability.\nUnique\n25% Magic Lifesteal >> 20% Spell Vamp\nUnique Passive - Recharge\nRevamped Effect: Dealing Magic Damage increases Magic Power by 5 (up to 6 stacks, only 1 stack every 0.4s). At full stacks, increases Magic Damage by 12% for 3s.",
+     "link": {
+      "type": "item",
+      "slug": "concentrated-energy",
+      "name": "Concentrated Energy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/d8288f54-218b-4e20-ab99-cfd8ae80f180-concentrated-energy-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-6",
+     "title": "Feather of Heaven",
+     "type": "adjust",
+     "summary": null,
+     "body": "New Attribute: 10% Lifesteal",
+     "link": {
+      "type": "item",
+      "slug": "feather-of-heaven",
+      "name": "Feather of Heaven"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/93e7008c-1105-4818-a4c6-b3a3683ad8b7-feather-of-heaven-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-7",
+     "title": "Endless Battle",
+     "type": "adjust",
+     "summary": null,
+     "body": "10% Physical Lifesteal >> 8% Hybrid Lifesteal",
+     "link": {
+      "type": "item",
+      "slug": "endless-battle",
+      "name": "Endless Battle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bc7815f5-3948-4c65-ae43-081fb0c1d363-endless-battle-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-8",
+     "title": "Mystic Container",
+     "type": "adjust",
+     "summary": null,
+     "body": "10% Magic Lifesteal >> 8% Spell Vamp",
+     "link": {
+      "type": "item",
+      "slug": "mystic-container",
+      "name": "Mystic Container"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/b3860913-6343-4eab-b567-8b8b6156885d-mystic-container-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments-revamped-emblems-adjustments",
+   "title": "Revamped Emblems Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-adjustments-1",
+     "title": "In the new Emblem system, heroes can be equipped with any skill. To make the skills suitable for each hero, we're adjust",
+     "type": "new",
+     "summary": "In the new Emblem system, heroes can be equipped with any skill. To make the skills suitable for each hero, we're adjusting the following skill effects. Check out more details such as attribute changes in-game. (For example, skills moved from Tier 3 to Tier 2 are nerfed, and those that remain at Tier 3 are also adjusted accordingly.)",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-adjustments-2",
+     "title": "Standard Talents (Tier 2)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Common - [Life Drain]: Upon Minion kills >> Upon Minion kills or assists; new effect, extra Mana Regen\nCommon - [Seasoned Hunter]: Reduces damage taken from the Lord or Turtle >> Increases damage dealt to Creeps\nTank - [Tenacity]: No gameplay changes\nAssassin - [Master Assassin]: No gameplay changes\nMage - [Bargain Hunter]: No gameplay changes\nFighter - [Festival of Blood]: No gameplay changes\nSupport - [Pull Yourself Together]: Reduces resurrection time >> Reduces Active Skill Cooldown\nMarksman - [Weapons Master]: Physical Attack Increase >> Physical Attack & Magic Power Increase",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-adjustments-3",
+     "title": "Core Talents (Tier 3)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Common - [Impure Rage]: Magic Damage based on enemy's current HP >> Adaptive Damage that scales with level; new effect, heroes without Mana recover HP instead\nCommon - [Quantum Charge]: HP Regen based on Physical Attack >> HP Regen that scales with level\nTank - [Concussive Blast: No gameplay changes\nAssassin - [Killing Spree]: No gameplay changes\nMage - [Lethal Ignition]: Magic Damage >> Adaptive Damage\nFighter - [Brave Smite]: Regen upon CCs >> Regen upon Skill Damage\nSupport - [Focusing Mark]: No gameplay changes\nMarksman - [Weakness Finder]: Only for ranged Basic Attacks >> For all Basic Attacks\n1. New Attribute Display: Basic Attack Range.\n2. Optimized the requirement for Queen's Wings. The effect can now be triggered even if the granted shield isn't broken.\n3. The timer after Battle Spell [Purify] is cast has been optimized. The buff icon now shows its duration more accurately.\n4. Adjusted the cooldown calculation of Faramis' Ultimate. It now enters cooldown immediately after being cast.\n5. Optimized the targeting method of Angela's Skill 1. It's now cast at nearby allied heroes if there's no enemy around her.\n6. Optimized the performance of Terizla's Skill 1. HP loss can now be previewed on HP bars.\n7. Optimized the status icon of Kaja's passive. If a hero takes skill damage from Kaja, the effect and stack count will now be shown below their status bar.\n8. Optimized the visuals of Hylos' Skill 1. It now has special effects for the start of casting and his weapon during Enhanced Basic Attacks. Also, added SFX for the casting.\n9. Optimized the occasional lags when Ling leaps between obstacles.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments-revamped-emblems",
+   "title": "Revamped Emblems",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-1",
+     "title": "There are 7 types of Emblems instead of 9",
+     "type": "info",
+     "summary": "Basic Common Emblems will take on the level of Common Physical Emblems.",
+     "body": "Basic Common Emblems will take on the level of Common Physical Emblems.\nThe levels of the six Role Emblems will remain the same.\nCustom Jungle Emblem and Common Magic Emblem will be deleted and the resources cost for them will be 100% refunded and sent via mail.\nPhysical Emblem Fragments will appear as Basic Emblem Fragments; Jungle Emblem Fragments and Magic Emblem Fragments will be converted into Magic Dusts.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-2",
+     "title": "Cancelled Talent Points. Now the 3 Talents on the left side of Emblems will include 2 Standard Talents and 1 Core Talent",
+     "type": "info",
+     "summary": "Cancelled Talent Points. Now the 3 Talents on the left side of Emblems will include 2 Standard Talents and 1 Core Talent.",
+     "body": "Cancelled Talent Points. Now the 3 Talents on the left side of Emblems will include 2 Standard Talents and 1 Core Talent.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-3",
+     "title": "Talents can still be unlocked by upgrading Emblems, after which they can be selected by any Emblem.",
+     "type": "info",
+     "summary": "Talents can still be unlocked by upgrading Emblems, after which they can be selected by any Emblem.",
+     "body": "Talents can still be unlocked by upgrading Emblems, after which they can be selected by any Emblem.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-4",
+     "title": "With the launch of the Battle Setup system, Talent Setups will be bound to individual heroes and Talent Pages will be re",
+     "type": "removed",
+     "summary": "With the launch of the Battle Setup system, Talent Setups will be bound to individual heroes and Talent Pages will be removed.",
+     "body": "With the launch of the Battle Setup system, Talent Setups will be bound to individual heroes and Talent Pages will be removed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-emblem-adjustments-revamped-emblems-5",
+     "title": "Battle Points needed for levelling up Emblems will be converted into Emblem Fragments according to the cost of Common Em",
+     "type": "adjust",
+     "summary": "Battle Points needed for levelling up Emblems will be converted into Emblem Fragments according to the cost of Common Emblem Chest. Emblem Fragment costs will be adjusted, but Battle Points will no longer be used.",
+     "body": "Battle Points needed for levelling up Emblems will be converted into Emblem Fragments according to the cost of Common Emblem Chest. Emblem Fragment costs will be adjusted, but Battle Points will no longer be used.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-ranked-mode",
+   "title": "Ranked Mode",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-ranked-mode-1",
+     "title": "S28 will end at 23",
+     "type": "info",
+     "summary": "59:59 on 6/30 (Server Time).",
+     "body": "59:59 on 6/30 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-mode-2",
+     "title": "S29 will start from 02",
+     "type": "info",
+     "summary": "00:00 on 7/1 (Server Time). Complete Ranked matches to claim rewards including S29 Skin- Alice \"Jade Empress\" and S29 Avatar Border \"Outlaw Tech\".",
+     "body": "00:00 on 7/1 (Server Time). Complete Ranked matches to claim rewards including S29 Skin- Alice \"Jade Empress\" and S29 Avatar Border \"Outlaw Tech\".\na. Complete rank tasks during the season to upgrade the skin's tag.\nb. After reaching Mythic in Ranked, you can complete Ranked Challenges in Road to Mythic to claim S29 Profile Namecard Background and Personal Profile Background, which will be upgraded after you reach Mythical Glory.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-mode-3",
+     "title": "For the upcoming S29, we will launch a new Mythic Rank",
+     "type": "new",
+     "summary": "Mythical Immortal for players that reach Mythic 100 Stars. Meanwhile, we optimized the main interface in Ranked for a new visual experience.",
+     "body": "Mythical Immortal for players that reach Mythic 100 Stars. Meanwhile, we optimized the main interface in Ranked for a new visual experience.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-mode-4",
+     "title": "You can watch the new story on the season interface after unlocking S29 and complete the chapters to claim corresponding",
+     "type": "new",
+     "summary": "You can watch the new story on the season interface after unlocking S29 and complete the chapters to claim corresponding rewards.",
+     "body": "You can watch the new story on the season interface after unlocking S29 and complete the chapters to claim corresponding rewards.\nWish you the best and good luck in grinding that rank!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-s29-first-recharge-event",
+   "title": "S29 First Recharge Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-s29-first-recharge-event-1",
+     "title": "Recharge 20 to claim S29 First Recharge Avatar Border for free!",
+     "type": "info",
+     "summary": "Recharge 20 to claim S29 First Recharge Avatar Border for free!",
+     "body": "Recharge 20 to claim S29 First Recharge Avatar Border for free!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-s29-first-recharge-event-2",
+     "title": "Recharge any amount to purchase the S29 First Recharge Exclusive Elite Skin Silvanna \"Verdant Lancer\". Only for 100 afte",
+     "type": "info",
+     "summary": "Recharge any amount to purchase the S29 First Recharge Exclusive Elite Skin Silvanna \"Verdant Lancer\". Only for 100 after discount!",
+     "body": "Recharge any amount to purchase the S29 First Recharge Exclusive Elite Skin Silvanna \"Verdant Lancer\". Only for 100 after discount!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-s29-first-recharge-event-3",
+     "title": "Recharge a total of 3 days to purchase a Rename Card (7",
+     "type": "info",
+     "summary": "Day). Only 50 after discount!",
+     "body": "Day). Only 50 after discount!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-s29-first-recharge-event-4",
+     "title": "New Spectating Function",
+     "type": "new",
+     "summary": "You can join a friend's game to spectate live after pre-invite.",
+     "body": "You can join a friend's game to spectate live after pre-invite.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-next-active-events",
+   "title": "NEXT Active Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-next-active-events-1",
+     "title": "Old Emblem Honor Gift",
+     "type": "info",
+     "summary": "Old Emblem Honor Gift",
+     "body": "Old Emblem Honor Gift\nFrom 6/27 to 7/31, log in to claim Emote \"The Great Harper\" for free.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-next-active-events-2",
+     "title": "Revamped Emblem Benefits",
+     "type": "info",
+     "summary": "Revamped Emblem Benefits",
+     "body": "Revamped Emblem Benefits\nFrom 6/27 to 8/7, complete Guide Tasks for Revamped Emblems to claim \"2023 Commemorative Emblem Avatar Border\" for free.\nFrom 6/27 to 7131, all Emblem Talents will be free for a limited time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-next-active-events-3",
+     "title": "Ixia's Training",
+     "type": "info",
+     "summary": "Ixia's Training",
+     "body": "Ixia's Training\nFrom 7/8 to 7121, the event for new hero lxia will be available. Participate in Ixia's Training to claim Effect Trial Cards.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-next-active-events-4",
+     "title": "Nostalgia Free Skin Giveaway",
+     "type": "info",
+     "summary": "Nostalgia Free Skin Giveaway",
+     "body": "Nostalgia Free Skin Giveaway\nFrom 7/15 to 7/30, complete Nostalgia tasks and complete the progress to claim one of the following skins for free: Harley \"Naughty Joker\", Masha \"Winter Guard\", Angela \"Dove&Love\" or Khufra \"Desert Owl\".",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-magic-wheel",
+   "title": "Magic Wheel",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-magic-wheel-1",
+     "title": "Lunox 'Divine Goddess\" will be available in Magic Wheel at 00",
+     "type": "info",
+     "summary": "00 on 6/27 (Server Time).",
+     "body": "00 on 6/27 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-magic-wheel-2",
+     "title": "20% OFF at Magic Wheel from 06/27 00",
+     "type": "info",
+     "summary": "00 to 06/30 23:59 (Server Time).",
+     "body": "00 to 06/30 23:59 (Server Time).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-mlbb-x-sanrio-characters-event",
+   "title": "MLBB x Sanrio Characters Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-1",
+     "title": "Delightful Vending Surprise Event",
+     "type": "info",
+     "summary": "Delightful Vending Surprise Event",
+     "body": "Delightful Vending Surprise Event",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-2",
+     "title": "From 7/3 to 8/2, the 4 collab skins",
+     "type": "info",
+     "summary": "Angela \"Heartstring\", Claude \"Bad Bro\", Floryn \"Fluffy Dream\" and Chang'e \"Moon Artist\" will be available in the Delightful Vending Surprise event. Come and get your exclusive vending surprise!",
+     "body": "Angela \"Heartstring\", Claude \"Bad Bro\", Floryn \"Fluffy Dream\" and Chang'e \"Moon Artist\" will be available in the Delightful Vending Surprise event. Come and get your exclusive vending surprise!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-3",
+     "title": "Vending Token",
+     "type": "info",
+     "summary": "Vending Token",
+     "body": "Vending Token",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-4",
+     "title": "Round 1",
+     "type": "info",
+     "summary": "starts on 718; Round 2: starts on 7/22",
+     "body": "starts on 718; Round 2: starts on 7/22\nLog in to claim Vending Tokens and draw in the Delightful Vending Surprise event.\nYou can also complete tasks to get more Vending Tokens!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-5",
+     "title": "Lucky Bowknot Exchange",
+     "type": "info",
+     "summary": "Lucky Bowknot Exchange",
+     "body": "Lucky Bowknot Exchange\nFrom 7/3 to 8/2, you can complete tasks to claim Lucky Bowknots and exchange them for Vending Tokens, Sanrio Characters Emote Choice Bundles, \"Fantastic Party, Cinnamoroll\" Avatar Border, \"Arrival: Hello Kitty!\" Spawn Effect and other valuable items. Don't miss out!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-6",
+     "title": "Badtz's Special Presents",
+     "type": "info",
+     "summary": "Badtz's Special Presents",
+     "body": "Badtz's Special Presents",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-mlbb-x-sanrio-characters-event-7",
+     "title": "From 7/3 to 7124, you can complete tasks to exchange for the limited",
+     "type": "info",
+     "summary": "time returning Elimination Effect and Avatar Border in the MLBB × Sanrio Characters event.",
+     "body": "time returning Elimination Effect and Avatar Border in the MLBB × Sanrio Characters event.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-power-crystal-event-shop",
+   "title": "Power Crystal Event Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-power-crystal-event-shop-1",
+     "title": "After the update, the purchase limits on some items in Power Crystal Shop will be adjusted.",
+     "type": "adjust",
+     "summary": "After the update, the purchase limits on some items in Power Crystal Shop will be adjusted.",
+     "body": "After the update, the purchase limits on some items in Power Crystal Shop will be adjusted.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-power-crystal-event-shop-2",
+     "title": "Sky Guardian 2023 Spawn Effect Lucky Bundle, Sky Guardian 2023 Recall Effect (7",
+     "type": "info",
+     "summary": "Day) and Special Effect Avatar Border - Honor Emblem Avatar Border will be available for exchange.",
+     "body": "Day) and Special Effect Avatar Border - Honor Emblem Avatar Border will be available for exchange.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-power-crystal-event-shop-3",
+     "title": "The old versions of Sky Guardian Spawn and Recall Effects will be removed, but they can still be used if you already own",
+     "type": "removed",
+     "summary": "The old versions of Sky Guardian Spawn and Recall Effects will be removed, but they can still be used if you already own them.",
+     "body": "The old versions of Sky Guardian Spawn and Recall Effects will be removed, but they can still be used if you already own them.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-adjustments-1",
+     "title": "Optimized the experience of helping a teammate get their hero during hero selection.",
+     "type": "adjust",
+     "summary": "Optimized the experience of helping a teammate get their hero during hero selection.",
+     "body": "Optimized the experience of helping a teammate get their hero during hero selection.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-2",
+     "title": "Optimized the display of the item notification interface.",
+     "type": "adjust",
+     "summary": "Optimized the display of the item notification interface.",
+     "body": "Optimized the display of the item notification interface.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-3",
+     "title": "Combined \"Log Out All Devices\" and \"Login History\" into \"Device Management\".",
+     "type": "info",
+     "summary": "Combined \"Log Out All Devices\" and \"Login History\" into \"Device Management\".",
+     "body": "Combined \"Log Out All Devices\" and \"Login History\" into \"Device Management\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-4",
+     "title": "Added display optimization for avatars and album images to prevent game crashes due to large-sized images.",
+     "type": "new",
+     "summary": "Added display optimization for avatars and album images to prevent game crashes due to large-sized images.",
+     "body": "Added display optimization for avatars and album images to prevent game crashes due to large-sized images.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-5",
+     "title": "Added an image size limit reminder for uploading avatar images. Oversized images will not be uploaded.",
+     "type": "new",
+     "summary": "Added an image size limit reminder for uploading avatar images. Oversized images will not be uploaded.",
+     "body": "Added an image size limit reminder for uploading avatar images. Oversized images will not be uploaded.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-6",
+     "title": "First Mongolian Language Version is now available.",
+     "type": "info",
+     "summary": "First Mongolian Language Version is now available.",
+     "body": "First Mongolian Language Version is now available.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-7",
+     "title": "Optimized the text of the skill description for various heroes, such as Vexana and Bruno.",
+     "type": "adjust",
+     "summary": "Optimized the text of the skill description for various heroes, such as Vexana and Bruno.",
+     "body": "Optimized the text of the skill description for various heroes, such as Vexana and Bruno.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-8",
+     "title": "Optimized the text of various Avatar Border descriptions.",
+     "type": "adjust",
+     "summary": "Optimized the text of various Avatar Border descriptions.",
+     "body": "Optimized the text of various Avatar Border descriptions.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-9",
+     "title": "New voice",
+     "type": "new",
+     "summary": "over for the following hero skins: Lunox \"Divine Goddess\", Zhask \"Bone Flamen\", Zhask \"Cancer\", Badang \"Leo\", Badang \"Fist of Zen\"",
+     "body": "over for the following hero skins: Lunox \"Divine Goddess\", Zhask \"Bone Flamen\", Zhask \"Cancer\", Badang \"Leo\", Badang \"Fist of Zen\"",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the indicator of Hanabi's Ultimate would target Creeps and not smartly follow its target.",
+     "type": "fix",
+     "summary": "Fixed an issue where the indicator of Hanabi's Ultimate would target Creeps and not smartly follow its target.",
+     "body": "Fixed an issue where the indicator of Hanabi's Ultimate would target Creeps and not smartly follow its target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Fixed an issue where the damage area of Irithel's Skill 1 sometimes didn't match the effects shown.",
+     "type": "fix",
+     "summary": "Fixed an issue where the damage area of Irithel's Skill 1 sometimes didn't match the effects shown.",
+     "body": "Fixed an issue where the damage area of Irithel's Skill 1 sometimes didn't match the effects shown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "Fixed an issue where Flicker couldn't correctly change the bullets' starting point during the casting of Odette's Skill",
+     "type": "fix",
+     "summary": "Fixed an issue where Flicker couldn't correctly change the bullets' starting point during the casting of Odette's Skill 2 and Guinevere's Skill 1.",
+     "body": "Fixed an issue where Flicker couldn't correctly change the bullets' starting point during the casting of Odette's Skill 2 and Guinevere's Skill 1.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "Fixed an issue where Grock could still knock enemies airborne even after his Ultimate was Suppressed.",
+     "type": "fix",
+     "summary": "Fixed an issue where Grock could still knock enemies airborne even after his Ultimate was Suppressed.",
+     "body": "Fixed an issue where Grock could still knock enemies airborne even after his Ultimate was Suppressed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "Fixed the incorrect airborne duration of Grock's Ultimate after using Wind of Nature.",
+     "type": "fix",
+     "summary": "Fixed the incorrect airborne duration of Grock's Ultimate after using Wind of Nature.",
+     "body": "Fixed the incorrect airborne duration of Grock's Ultimate after using Wind of Nature.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "Fixed an issue where Yi Sun",
+     "type": "fix",
+     "summary": "Shin could trigger Warship after death.",
+     "body": "Shin could trigger Warship after death.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-7",
+     "title": "Fixed an issue where the HP Regen effect of Estes's Skill 1 and 3 would remain if he died within the skill duration.",
+     "type": "fix",
+     "summary": "Fixed an issue where the HP Regen effect of Estes's Skill 1 and 3 would remain if he died within the skill duration.",
+     "body": "Fixed an issue where the HP Regen effect of Estes's Skill 1 and 3 would remain if he died within the skill duration.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-8",
+     "title": "Fixed an issue where Beatrix's Basic Attack wouldn't trigger reload in some rare situations.",
+     "type": "fix",
+     "summary": "Fixed an issue where Beatrix's Basic Attack wouldn't trigger reload in some rare situations.",
+     "body": "Fixed an issue where Beatrix's Basic Attack wouldn't trigger reload in some rare situations.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-9",
+     "title": "Fixed the incorrect number of bullets deducted after Beatrix's submachine gun attack was blocked by Lolita's Skill 2.",
+     "type": "fix",
+     "summary": "Fixed the incorrect number of bullets deducted after Beatrix's submachine gun attack was blocked by Lolita's Skill 2.",
+     "body": "Fixed the incorrect number of bullets deducted after Beatrix's submachine gun attack was blocked by Lolita's Skill 2.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-10",
+     "title": "Fixed an issue where Facebook friends wouldn't be immediately added to the Blacklist after being blocked.",
+     "type": "new",
+     "summary": "Fixed an issue where Facebook friends wouldn't be immediately added to the Blacklist after being blocked.",
+     "body": "Fixed an issue where Facebook friends wouldn't be immediately added to the Blacklist after being blocked.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "chang-e": {
+   "passive": "Trouble Maker",
+   "skill_1": "Starmoon Shockwave",
+   "skill_2": "Crescent Moon",
+   "ultimate": "Meteor Shower"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "valir": {
+   "passive": "Ashing",
+   "skill_1": "Burst Fireball",
+   "skill_2": "Searing Torrent",
+   "ultimate": "Vengeance Flame"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  }
+ }
+}

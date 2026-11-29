@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -338,6 +338,43 @@ When Carmilla is nearby, Cecilion can summon her to become a Vermil Shadow aroun
 
 Carmilla can choose to leave Cecilion and charge at the target location, gaining an equal shield while dealing 520-800 Magic Damage (scales with level) to nearby enemies and slowing them by 30% for 1s.
 
+## Cecilion patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#cecilion)June 17, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/cecilion-0.webp)Passive_▲_
+
+-   Max Mana Increase and Mana Regen Upon Skill Hit10→12
+
+#### Bush Vision Optimizations
+
+-   Optimized the delayed vision loss logic when entering or leaving bushes: The vision delay now only applies when both sides are visible to each other, ensuring a more consistent experience during bush encounters.
+
+#### Entering a Bush
+
+-   When entering a bush with an enemy hero nearby, the player will enter the Conceal state after a 330ms delay → When entering a bush with an enemy hero nearby and both sides are visible to each other, the player will enter the Conceal state after a 330ms delay
+
+#### Leaving a Bush
+
+-   New Effect: When a player leaves a bush, enemy heroes inside the bush remain visible for 330ms.
+
+#### Layla Skill Description Optimization
+
+-   Optimized the descriptions of Layla's Skill 2 and Passive to better match the actual effects and make them easier to understand.
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#cecilion)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2335→2380
+-   Base Physical Defense18→17
+-   Physical Defense Growth4.1→4
+-   Movement Speed255→250
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Cecilion counters
 
 ### Who counters Cecilion
@@ -385,3 +422,7 @@ Tier C, #78 of 133 heroes and #20 among mages. The tier counts how often the her
 What is the best build for Cecilion?
 
 The most popular ranked build: Clock of Destiny, Enchanted Talisman and Wishing Lantern as core items, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 55.40% of matches.
+
+When was Cecilion last changed?
+
+In patch 2.1.88 (June 17, 2026) Cecilion was buffed.

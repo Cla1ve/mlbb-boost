@@ -1,0 +1,327 @@
+{
+ "server": "test",
+ "version": "2.1.28",
+ "slug": "2-1-28-advanced",
+ "title": "Patch Notes 2.1.28",
+ "summary": "Advanced Server update reworking Hilda and improving Xavier, Minotaur and Atlas, plus the Nexus Sea event test.",
+ "released": "2025-10-17",
+ "sourceUpdated": "2026-06-25T03:58:43.226Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hilda",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": "Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane. So this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boost, reducing her dependenc...",
+     "body": "Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane.\nSo this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boost, reducing her dependence on bushes.\nWe've also optimized the control experience of Basic Attacks after Skill 2, improving passive stacking efficiency and combo smoothness.\nTo balance this, we've reduced how much the Passive Wilderness Mark reduces Physical & Magic Defense.\n[Passive] (Revamped):\nWhen entering a Bush, Hilda enhances her next Basic Attack to deal 140 (+ 70% Total Physical Attack) (+ 9*hero level) Physical Damage and slow the target by 40% for 3s. Enemies behind the target take 70 (+ 50% Total Physical Attack) (+ 7*hero level) Physical Damage. After using this enhanced Basic Attack, it enters a 6s cooldown.\nPursuit Speed of Enhanced Basic Attack: 10 >> 13\nEach stack reduces the target's Physical Defense and Magic Defense by: 4% >> 3%\n[Skill 1] (Revamped):\nHilda activates the runic power of her giant axe, increasing her Movement Speed by 60% and gaining a shield equal to 10-20% of her Max HP for 3s.\n[Skill 2] (↑):\nReduced the foreswing of Skill 2's third attack by 33%.\n[Ultimate] (↑):\nOptimized the Ultimate's pursuit range and increased its hit rate after locking on.",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": "Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations. Therefore, we've increased the width of all skills, changed Stage I to a permanent passive, and removed the original Stage II effect, allowing Xavier to enter the Transcendence state more quickly. To balance this change, we've reduced the duration of Skill 2's immobilization.",
+     "body": "Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and enter the Transcendence state for stronger damage output. This doesn't align with our design expectations.\nTherefore, we've increased the width of all skills, changed Stage I to a permanent passive, and removed the original Stage II effect, allowing Xavier to enter the Transcendence state more quickly.\nTo balance this change, we've reduced the duration of Skill 2's immobilization.\n[Passive] (~):\nWhen Xavier hits an enemy hero with his skills, he gains 50% Movement Speed that decays over 1.2s. Each enemy hero hit by Xavier's skills generates one Energy charge. Upon reaching three charges, his next skill cast will enter the Transcendence state.\n[Skill 1] (↑):\nSkill Width in Normal State: 0.6 >> 0.9\nMana Cost: 50-75 >> 30-55\n[Skill 2] (~):\nImmobilizing Time: 1.2s >> 0.8s\nSkill Width in Normal State: 3.5 >> 4.3\nSkill Width in Transcendence State: 5.0 >> 4.3\n[Ultimate] (~):\nSkill Width in Normal State: 2.2 >> 3.0\nSkill Width in Transcendence State: 3.8 >> 3.0",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "minotaur",
+     "title": "Minotaur",
+     "type": "buff",
+     "summary": "As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character. We've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat. We've also added Slow Effects to the first 2 hits of his Ultimate to improve the hit rate of the final hit's Airborne effect.",
+     "body": "As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character.\nWe've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat.\nWe've also added Slow Effects to the first 2 hits of his Ultimate to improve the hit rate of the final hit's Airborne effect.\nFor balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability to heal teammates.\n[Passive] (Revamped):\nMinotaur motivates for 3s after using the skill. When Enraged, the Regen effect is doubled.\n[Motivation]: Recover HP equal to 5% of damage taken from enemy heroes (+ 1%*hero level).\n[Skill 2] (Revamped):\nHealing Range: Minotaur recovers himself and all surrounding allies >> Minotaur recovers himself and the ally with the lowest HP nearby\nAdditional Lost HP Recovery: 5% >> 8%\nEnraged: Remove previous Enraged effects. Now Minotaur recovers himself and all surrounding allies.\n[Ultimate] (~):\nSlow Effect: 40% >> 60%\nAirborne Duration: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": "Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies. So we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's first-stage slow effect to be completely consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate. Additionally, the Physical & Magic Defense boost from Atlas's Passive cannot s...",
+     "body": "Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies.\nSo we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's first-stage slow effect to be completely consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate.\nAdditionally, the Physical & Magic Defense boost from Atlas's Passive cannot scale with his economic growth, so we've adjusted its numerical structure to scale based on his Extra HP.\nTo balance this change, we've slightly reduced the stun duration after Atlas returns to Mecha in Skill 2\n[Passive] (↑):\nFrigid Breath Range: 2 >> 3\nPhysical & Magic Defense Boost: 16-30 >> 20+0.5% Extra HP\n[Skill 2] (~):\nDamage and Stun Range after Atlas Returns to Mecha: 2.5 >> 3\nStun Duration after Atlas Returns to Mecha: 1s >> 0.8s\n[Ultimate] (↓):\nSlow Range of the First Stage: 3.5 >> 3",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "buff",
+     "summary": "When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash. Therefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly and improving control fluidity and responsiveness. Additionally, after...",
+     "body": "When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash.\nTherefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly and improving control fluidity and responsiveness.\nAdditionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the controls of her Swordout Slash combos.\nTherefore, we've increased the amount of Sword Intent gained from dealing damage. It now only takes 3 hits from Basic Attacks or skills to fully charge her Sword Intent.\nWe've also fixed an issue where Benedetta would continue charging Swordout Slash after being interrupted by control effects, which could cause her to cast it unintentionally once the control effect ended.\n[Passive] (↑):\nSword Intent Gained from Dealing Damage: 30 >> 34\nThe detection time for entering the Swordout state when holding the Basic Attack button has been reduced by 40%.\nWhen Benedetta is interrupted by control effects while charging Swordout Slash, the charge state will be interrupted, and her current Sword Intent will be retained. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state.\nWhen Benedetta is in Swordout state and gets controlled while Sword Intent decays, her Swordout state will be interrupted and restored to full Sword Intent. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state.",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "buff",
+     "summary": "[Skill 1] (↑): Physical Defense Reduction: 15%-30% >> 40% Movement Speed Reduction: 30% >> 40%",
+     "body": "[Skill 1] (↑):\nPhysical Defense Reduction: 15%-30% >> 40%\nMovement Speed Reduction: 30% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": "Slightly increased her durability. [Attributes] (↑): Base HP: 2500 >> 2600",
+     "body": "Slightly increased her durability.\n[Attributes] (↑):\nBase HP: 2500 >> 2600\nHP Growth: 200 >> 230",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": "Gloo can be easily poked down in the late game. To address this, we've increased the HP restored by his Skill 1 to improve his late-game sustainability. [Skill 1] (↑): HP Regen: 2.5%-5% >> 2.5%-6%",
+     "body": "Gloo can be easily poked down in the late game. To address this, we've increased the HP restored by his Skill 1 to improve his late-game sustainability.\n[Skill 1] (↑):\nHP Regen: 2.5%-5% >> 2.5%-6%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "alucard",
+     "title": "Alucard",
+     "type": "nerf",
+     "summary": "Alucard's scaling ability is too strong in the current patch, so we've reduced his mid to late-game damage to restore balance. [Passive] (↓): Enhanced Basic Attack's Total Physical Attack Bonus: 140% >> 125%",
+     "body": "Alucard's scaling ability is too strong in the current patch, so we've reduced his mid to late-game damage to restore balance.\n[Passive] (↓):\nEnhanced Basic Attack's Total Physical Attack Bonus: 140% >> 125%\n[Skill 1] (↓):\nTotal Physical Attack Bonus: 110% >> 85%",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "nerf",
+     "summary": "Yi Sun-shin's Control Immunity duration and utility have been reduced to lower his pick priority in high-rank and professional matches. [Skill 1] (↓): Control Immunity Duration: 1s >> 0.4s (matching the dash duration)",
+     "body": "Yi Sun-shin's Control Immunity duration and utility have been reduced to lower his pick priority in high-rank and professional matches.\n[Skill 1] (↓):\nControl Immunity Duration: 1s >> 0.4s (matching the dash duration)\n[Ultimate] (↓):\nMap Vision Duration: 5s >> 2s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "arlott",
+     "title": "Arlott",
+     "type": "nerf",
+     "summary": "Arlott's damage was too high with the defense build, so we've slightly reduced his Base Damage. [Skill 2] (↓): Base Damage: 135-335 >> 135-285",
+     "body": "Arlott's damage was too high with the defense build, so we've slightly reduced his Base Damage.\n[Skill 2] (↓):\nBase Damage: 135-335 >> 135-285",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "nerf",
+     "summary": "Cici's Delight stacks decay gradually when not dealing damage, granting her Movement Speed and Spell Vamp boost most of the time, making it difficult for enemies to counter. Therefore, we have increased the decay speed. [Passive] (↓): Stack Removal: 1 stack reduced every 1s >> 1 stack reduced every 0.3s",
+     "body": "Cici's Delight stacks decay gradually when not dealing damage, granting her Movement Speed and Spell Vamp boost most of the time, making it difficult for enemies to counter. Therefore, we have increased the decay speed.\n[Passive] (↓):\nStack Removal: 1 stack reduced every 1s >> 1 stack reduced every 0.3s",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-overview-0-0",
+     "title": "Battlefield Adjustments Overview",
+     "type": "info",
+     "summary": "Equipment Adjustment: Twilight Armor replaced by Chastise Pauldron (↑)",
+     "body": "Equipment Adjustment: Twilight Armor replaced by Chastise Pauldron (↑)",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments-overview",
+      "name": "Battlefield Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "twilight-armor-replaced-by-chastise-pauldron",
+     "title": "Twilight Armor replaced by Chastise Pauldron",
+     "type": "buff",
+     "summary": "[Attributes] (↑): HP: 800 >> 900 Physical Defense: 35 >> 40",
+     "body": "[Attributes] (↑):\nHP: 800 >> 900\nPhysical Defense: 35 >> 40\n[Unique Passive - Chastise] (↑):\nReduces the attacker's Attack Speed and Attack Speed cap to 80% >> 75%.\nAttack Speed Reduction Duration: 1s >> 2s",
+     "link": {
+      "type": "system",
+      "slug": "twilight-armor-replaced-by-chastise-pauldron",
+      "name": "Twilight Armor replaced by Chastise Pauldron"
+     },
+     "image": null
+    },
+    {
+     "id": "optimizations",
+     "title": "Optimizations",
+     "type": "info",
+     "summary": "1- Revamped Balmond's in-match and out-of-match art assets for an improved visual presentation. 2- Optimized the visual clarity of in-match indicators. 3- Optimized the visual effects of the following Equipment: Lord of the Heptaseas, Starlium Scythe, Athena's Shield, and Cursed Helmet.",
+     "body": "1- Revamped Balmond's in-match and out-of-match art assets for an improved visual presentation.\n2- Optimized the visual clarity of in-match indicators.\n3- Optimized the visual effects of the following Equipment: Lord of the Heptaseas, Starlium Scythe, Athena's Shield, and Cursed Helmet.",
+     "link": {
+      "type": "system",
+      "slug": "optimizations",
+      "name": "Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fix",
+     "title": "Bug Fix",
+     "type": "fix",
+     "summary": "Fixed an issue where Wanwan would still dash if her Basic Attack missed a target while Tiger Pace was active, but no stacks were consumed.",
+     "body": "Fixed an issue where Wanwan would still dash if her Basic Attack missed a target while Tiger Pace was active, but no stacks were consumed.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fix",
+      "name": "Bug Fix"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "event-adjustment",
+   "title": "Event Adjustment",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "new-event",
+     "title": "New Event",
+     "type": "info",
+     "summary": "[Nexus Sea] This week on the Advanced Server, we've launched the Nexus Sea draw event, where you can get Alpha \"Revenant of Roses\", Dynamic Portrait, and other rewards. Due to the unique nature of ID Tags, the Revenant of Roses ID Tag obtained in this event will be removed after the event ends. Skins, Dynamic Portrait, and other rewards will be distributed and can be kept as usual. In the Nexus Sea event on the Official Server, the exclusive ID Tag will be distributed and...",
+     "body": "[Nexus Sea]\nThis week on the Advanced Server, we've launched the Nexus Sea draw event, where you can get Alpha \"Revenant of Roses\", Dynamic Portrait, and other rewards.\nDue to the unique nature of ID Tags, the Revenant of Roses ID Tag obtained in this event will be removed after the event ends. Skins, Dynamic Portrait, and other rewards will be distributed and can be kept as usual. In the Nexus Sea event on the Official Server, the exclusive ID Tag will be distributed and can be kept as usual.\nThank you for your support of MLBB. Enjoy the game!",
+     "link": {
+      "type": "event",
+      "slug": "new-event",
+      "name": "New Event"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  }
+ }
+}

@@ -27,7 +27,7 @@ Ban rate
 
 0.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -268,6 +268,42 @@ Nana summons Molina to strike the target area 3 times, each dealing 440 (+140% T
 
 Consecutive hits from Molina Blitz on the same enemy stun them for 1s.
 
+## Nana patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#nana)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have increased Skill 2's damage and cast frequency in the late game.
+
+#### Attributes_▲_
+
+-   HP Growth142.5→155
+-   Physical Defense Growth3.9→4
+
+#### ![](/images/mlbb/skills/nana-1.webp)Skill 1_▼_
+
+-   Cooldown5.5-4s→6-4.5s
+-   Mana Cost50-75→55-80
+
+#### ![](/images/mlbb/skills/nana-2.webp)Skill 2_▲_
+
+-   Cooldown14.5-12s→12-9s
+-   Damage150-275 (+ 30% Total Magic Power)→250-375 (+50% Total Magic Power)
+-   Magic Defense Reduction30%-40%→30% at all levels
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#nana)December 25, 2025_◆_Adjusted
+
+Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) and decreasing Skill 2 (control skill).
+
+#### ![](/images/mlbb/skills/nana-1.webp)Skill 1_▲_
+
+-   Damage300-400 (+ 90% Total Magic Power)→300-500 (+ 100% Total Magic Power)
+
+#### ![](/images/mlbb/skills/nana-2.webp)Skill 2_▼_
+
+-   Damage250-375 (+ 50% Total Magic Power)→150-275 (+ 30% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Nana counters
 
 ### Who counters Nana
@@ -319,3 +355,7 @@ Tier C, #98 of 133 heroes and #25 among mages. The tier counts how often the her
 What is the best build for Nana?
 
 The most popular ranked build: Glowing Wand, Divine Glaive and Wishing Lantern as core items, the Mage emblem with Rupture, Weapons Master and Lethal Ignition, and Flameshot. It wins 51.00% of matches.
+
+When was Nana last changed?
+
+In patch 2.1.61 (March 11, 2026) Nana was buffed.

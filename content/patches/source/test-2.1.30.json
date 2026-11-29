@@ -1,0 +1,208 @@
+{
+ "server": "test",
+ "version": "2.1.30",
+ "slug": "2-1-30-advanced",
+ "title": "Patch Notes 2.1.30",
+ "summary": "Advanced Server update further optimizing Sora and Harley while reworking Guardian Helmet, Demon Hunter Sword and Rose Gold Meteor.",
+ "released": "2025-10-23",
+ "sourceUpdated": "2026-06-25T03:58:42.535Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "buff",
+     "summary": "We've further optimized Sora's dual-form mechanics. The Assassin style now has greater mobility, while the Tank style offers superior control abilities. [Skill 1] (↓): Cooldown: 5-4s >> 5s",
+     "body": "We've further optimized Sora's dual-form mechanics. The Assassin style now has greater mobility, while the Tank style offers superior control abilities.\n[Skill 1] (↓):\nCooldown: 5-4s >> 5s\n[Skill 2] (↓):\nCooldown: 8-7s >> 8s\n[Ultimate] (↑):\nSkill Adjustment: Swipe left to ascend into Thunder, then summon 3 lightning to strike nearby enemies, each dealing 140-200 ( +50% Total Physical Attack) Physical Damage.\n[Ultimate - Second Phase] (↑):\nSkill Optimization: Expanded the hit range of Heaven's Wrath and Stormbind to include Sora\nhimself.\nStormbind: Now performs 5 strikes slowly, but each one briefly stuns enemies.",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "harley",
+     "title": "Harley",
+     "type": "buff",
+     "summary": "Increased Harley's burst damage efficiency in the mid-to-late game. [Skill 1] (↑): Slightly increased the speed of throwing cards.",
+     "body": "Increased Harley's burst damage efficiency in the mid-to-late game.\n[Skill 1] (↑):\nSlightly increased the speed of throwing cards.",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": "Reverted previous adjustments on Gloo. [Skill 1] (↓): HP Regen from Hits: 2.5%-6% >> 2.5.5%-5%",
+     "body": "Reverted previous adjustments on Gloo.\n[Skill 1] (↓):\nHP Regen from Hits: 2.5%-6% >> 2.5.5%-5%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-overview-0-0",
+     "title": "Battlefield Adjustments Overview",
+     "type": "info",
+     "summary": "Equipment Adjustments: Guardian Helmet (~), Demon Hunter Sword (↑), and Rose Gold Meteor (~)",
+     "body": "Equipment Adjustments: Guardian Helmet (~), Demon Hunter Sword (↑), and Rose Gold Meteor (~)",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-adjustments-overview",
+      "name": "Battlefield Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-defender-reworked",
+     "title": "Unique Passive - Defender] (Reworked):",
+     "type": "info",
+     "summary": "Upon taking more than 500 damage in a single instance, the excess damage beyond that amount is reduced by (20 + 0.2% Max HP)%. >> Upon taking more than 500 damage in a single instance, recover (20+0.3% Total HP)% HP from the excess damage beyond that amount.",
+     "body": "Upon taking more than 500 damage in a single instance, the excess damage beyond that amount is reduced by (20 + 0.2% Max HP)%. >> Upon taking more than 500 damage in a single instance, recover (20+0.3% Total HP)% HP from the excess damage beyond that amount.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-defender-reworked",
+      "name": "Unique Passive - Defender] (Reworked):"
+     },
+     "image": null
+    },
+    {
+     "id": "attribute",
+     "title": "Attribute] :",
+     "type": "nerf",
+     "summary": "Removed 8% Lifesteal.",
+     "body": "Removed 8% Lifesteal.",
+     "link": {
+      "type": "system",
+      "slug": "attribute",
+      "name": "Attribute] :"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-devour-rework",
+     "title": "Unique Passive - Devour] (Rework):",
+     "type": "info",
+     "summary": "Basic Attacks grant 2% Lifesteal >> Each Basic Attack recovers (10+4*Hero Level) HP, and counts as an Attack Effect",
+     "body": "Basic Attacks grant 2% Lifesteal >> Each Basic Attack recovers (10+4*Hero Level) HP, and counts as an Attack Effect",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-devour-rework",
+      "name": "Unique Passive - Devour] (Rework):"
+     },
+     "image": null
+    },
+    {
+     "id": "attribute",
+     "title": "Attribute] :",
+     "type": "nerf",
+     "summary": "Physical Attack: 40 >> 30",
+     "body": "Physical Attack: 40 >> 30",
+     "link": {
+      "type": "system",
+      "slug": "attribute",
+      "name": "Attribute] :"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-dragon-scale",
+     "title": "Unique Passive - Dragon Scale] :",
+     "type": "buff",
+     "summary": "Every 1% Lifesteal increases Hybrid Defense by 1 >> Every 4 extra Physical Attack increases Hybrid Defense by 1.",
+     "body": "Every 1% Lifesteal increases Hybrid Defense by 1 >> Every 4 extra Physical Attack increases Hybrid Defense by 1.",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-dragon-scale",
+      "name": "Unique Passive - Dragon Scale] :"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "guardian-helmet",
+     "title": "Guardian Helmet",
+     "type": "adjust",
+     "summary": "We've reworked this equipment's effect on burst damage to better align with its HP Regen feature. Considering the impact of Healing Reduction effects, we've increased the late-game values of this effect.",
+     "body": "We've reworked this equipment's effect on burst damage to better align with its HP Regen feature. Considering the impact of Healing Reduction effects, we've increased the late-game values of this effect.",
+     "link": {
+      "type": "item",
+      "slug": "guardian-helmet",
+      "name": "Guardian Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a20aeb60-9532-487a-ac4b-cd081c980028-guardian-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "demon-hunter-sword",
+     "title": "Demon Hunter Sword",
+     "type": "buff",
+     "summary": "Enhanced hero's sustainability provided by the three-piece Attack Speed equipment set.",
+     "body": "Enhanced hero's sustainability provided by the three-piece Attack Speed equipment set.",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    },
+    {
+     "id": "rose-gold-meteor",
+     "title": "Rose Gold Meteor",
+     "type": "adjust",
+     "summary": "Adjusted the equipment scaling to make it easier to reach the max Hybrid Defense from equipment. Removed the dependency on Lifesteal from Basic Attacks to improve flexibility, and slightly reduced Physical Attack for balance.",
+     "body": "Adjusted the equipment scaling to make it easier to reach the max Hybrid Defense from equipment. Removed the dependency on Lifesteal from Basic Attacks to improve flexibility, and slightly reduced Physical Attack for balance.",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  }
+ }
+}

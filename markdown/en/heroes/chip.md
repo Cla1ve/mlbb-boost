@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -337,6 +337,19 @@ Ultimate
 
 Chip has 4 fixed Beacons on the map when the battle starts. Use this skill to teleport to any other Beacon. (This skill cannot be used in combat.)
 
+## Chip patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#chip)June 17, 2026_▲_Buff
+
+Increased the hero's survivability to adapt to the Roaming hero attribute adjustments.
+
+#### Attributes_▲_
+
+-   Base HP2481→2600
+-   HP Growth207→225
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Chip counters
 
 ### Who counters Chip
@@ -388,3 +401,7 @@ Tier D, #129 of 133 heroes and #23 among tanks. The tier counts how often the he
 What is the best build for Chip?
 
 The most popular ranked build: Fleeting Time, Chastise Pauldron and Antique Cuirass as core items, the Support emblem with Inspire, Tenacity and Concussive Blast, and Flicker. It wins 52.99% of matches.
+
+When was Chip last changed?
+
+In patch 2.1.88 (June 17, 2026) Chip was buffed.

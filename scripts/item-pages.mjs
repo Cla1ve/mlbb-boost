@@ -68,7 +68,7 @@ const BLESSINGS = {
   }
 };
 
-export function itemGuides(itemsData, heroesData, academy) {
+export function itemGuides(itemsData, heroesData, academy, { patches = null } = {}) {
   const items = itemsData.items;
   const byId = Object.fromEntries(items.map(item => [item.id, item]));
   const heroes = rateHeroes(heroesData.heroes);
@@ -208,6 +208,9 @@ export function itemGuides(itemsData, heroesData, academy) {
         blocks.push(`<section class="atlas-section" id="recipe"><h2>${t('Сборка', 'Recipe')}</h2>${recipe(item, lang)}${upgrade}${intoHTML}</section>`);
       }
       if (heroes.length) blocks.push(`<section class="atlas-section" id="heroes"><h2>${t('Кто собирает', 'Who builds it')}</h2><p class="atlas-caption">${t('Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней', 'Heroes whose popular ranked build has the item, with the build’s win rate')}</p><ul class="chip-grid">${heroes.map(row => heroRow(row, lang)).join('')}</ul></section>`);
+      // Balance changes of the item in the patch notes section (scripts/patch-pages.mjs).
+      const history = patches?.itemHistory(item, lang);
+      if (history) blocks.push(`<section class="atlas-section" id="patches"><h2>${t('Изменения в патчах', 'Patch changes')}</h2>${history}</section>`);
       if (item.story) blocks.push(`<section class="atlas-section" id="story"><h2>${t('История', 'Story')}</h2><div class="arena-lore"><blockquote>${esc(item.story[lang])}</blockquote><a class="arena-lore-official" href="https://liquipedia.net/mobilelegends/${encodeURIComponent(item.liquipedia).replace(/%27/g, "'")}#Version_History" target="_blank" rel="noopener">${t('Изменения по патчам', 'Patch history')} <span aria-hidden="true">↗</span></a></div></section>`);
       if (similar.length) blocks.push(`<section class="atlas-section" id="more"><h2>${t(`Другие предметы ${tabGen(primary, lang)}`, `More ${tabGen(primary, lang)} items`)}</h2><div class="shop-grid">${similar.map(other => ware(other, lang)).join('')}</div><p class="list-more"><a href="/items/#${primary}">${t('Все предметы', 'All items')}</a></p></section>`);
       return `<div class="item-chapters">${blocks.join('')}</div>

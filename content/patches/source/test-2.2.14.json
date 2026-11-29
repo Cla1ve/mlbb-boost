@@ -1,0 +1,749 @@
+{
+ "server": "test",
+ "version": "2.2.14",
+ "slug": "2-2-14-advanced",
+ "title": "Patch Notes 2.2.14 — Advance Server",
+ "summary": "",
+ "released": "2026-08-27",
+ "sourceUpdated": "2026-09-29T04:45:30.147Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on August 27, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. New Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "New Hero: Dori - Shepherd of Smiles",
+     "type": "new",
+     "summary": null,
+     "body": "Meet the cheerful troupe floor captain of the Whimsical Wonders, a Nature Spirit born with the ability to sense emotions and a Mage who wields a banner as her weapon.\n[Hero Feature]: Dori waves her banner to conjure magic rings of different sizes, protecting her troupe and, above all, everyone's smile.",
+     "link": {
+      "type": "hero",
+      "slug": "dori",
+      "name": "Dori"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a0dfeda4-8247-477f-99c0-2693c29ee0a4-dori-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Passive: Merry Mark",
+     "type": "info",
+     "summary": null,
+     "body": "Dori's skills apply a mark to the target. Hitting a marked enemy with a skill again deals extra damage.\nDori gains Movement Speed each time she casts a skill.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Skill 1: Timid Courage",
+     "type": "info",
+     "summary": null,
+     "body": "Dori deals damage to nearby enemies, knocks them back, and gains a shield.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Skill 2: Banner Twirl",
+     "type": "info",
+     "summary": null,
+     "body": "Dori deals damage to enemies within a ring area and slows them.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Skill 3: Starlit Parade",
+     "type": "info",
+     "summary": null,
+     "body": "Dori deals damage and stuns enemies within a ring area.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-003",
+   "title": "II. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-003-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "The following skins have been temporarily disabled: Hayabusa \"Shura\" and X.Borg \"Tesla Maniac\".\n> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: Argus (↓), Aulus (↓), and Lukas (~).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-003-2",
+     "title": "Alpha (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Beta's laser damage of Alpha's Passive.\n[Passive] (↑)\nLaser Damage: 50 (+50% Total Physical Attack) (+ 8* Hero Level) >> 60 (+50% Total Physical Attack) (+8* Hero Level)",
+     "link": {
+      "type": "hero",
+      "slug": "alpha",
+      "name": "Alpha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16a0a0e4-2626-4961-8c6a-feca8d33f71c-alpha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-3",
+     "title": "Argus (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Argus was stronger than intended overall. After considering player feedback, we've decided to retain the changes to his mechanics from this update and only fine-tune the scaling of certain values.\nTo match this update, we've also adjusted Argus's recommended builds.\nSince Demonic Slash already strikes twice, it does not benefit from the additional 2x Crit Damage bonus. It can still trigger other critical-hit effects, including those from Berserker's Fury and Windtalker.\n[Passive]\nOptimized the skill description.\n[Skill 2] (~)\nEffect Adjustment: Slightly reduced the stun duration.\nRemoved Effect: Meteoric Sword cannot Crit.\nNew Effect: Damage now scales with Crit Chance and Crit Damage at 40% effectiveness.\n[Ultimate] (↓)\nDamage Bonus: 150% Total Physical Attack >> 180% Extra Physical Attack\nCooldown: 42-35s >> 45s",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-4",
+     "title": "Atlas (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted some of the nerfs to Atlas's Movement Speed.\n[Skill 2] (↑)\nMovement Speed Boost: 25% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-5",
+     "title": "Aulus (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Last week's buffs to Aulus's scaling, crowd control, and HP Regen made him too strong. We're reverting some of these changes this week.\n[Passive] (↓)\nEnhanced Basic Attack's HP Regen (Per Hit): 50 (+ 25% Total Physical Attack) >> 30 (+ 15% Total Physical Attack)\nEnhanced Basic Attack's Damage: 175 (+20* Hero Level) >> 115 (+ 15* Hero Level)\n[Skill 2] (↓)\nThe first hit stuns the target for 0.5s >> slows the target by 99% for 0.5s\n[Ultimate] (↓)\nRemoved the slow effect added last week.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-6",
+     "title": "Edith (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nNew Effect: Edith can now pass through walls when ejecting herself from Phylax.",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-7",
+     "title": "Hanzo (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Tanky Hanzo builds' sustainability and HP Regen still deviated from our intended design. We've slightly reduced his HP Regen from skills.\n[Skill 1] (↓)\nHP Regen When Targeting the Turtle, Lord, or Enemy Heroes: 200-500 (+ 80% Total Physical Attack) >> 150-450 (+ 80% Total Physical Attack)\n[Ultimate] (↓)\nHP Regen Upon Returning to Hanzo's Body: 400-600 (+ 100% Extra Physical Attack) >> 360-520 (+ 100% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-8",
+     "title": "Hirara (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're reverting Hirara's adjustments for now, as we need more time to evaluate the hero's performance.",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-9",
+     "title": "Kaja (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Kaja's HP Regen.\n[Skill 1] (↑)\nCooldown: 7s >> 5.5s\nKaja now gains additional HP Regen equal to 45% of his Total Magic Power.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-10",
+     "title": "Kalea (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "After weeks of adjustments, Kalea has become a solid Fighter-Support, but her power was slightly higher than expected, so we've slightly reduced her HP Regen.\n[Passive] (↓)\nHP Regen: 40 (+12% Max HP) (+ 80% Total Magic Power) >> 12% Max HP (+80% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-11",
+     "title": "Karina (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted some of the changes to Karina's Enhanced Basic Attack damage made in the previous patch.\n[Skill 1] (↓)\nEnhanced Basic Attack Damage: 180-330 (+ 65% Total Magic Power) >> 180-330 (+ 60% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "karina",
+      "name": "Karina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/af790cc8-e7bc-4056-9869-df7edd17dc9f-karina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-12",
+     "title": "Lukas (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "After several weeks of adjustments, Lukas's performance has met our expectations. To further improve his experience across different lanes, we've made a slight adjustment to his Skill 1.\n[Skill 1] (~)\nPulverize Base Damage: 280-550 >> 280-580\nSpin Damage: 100-200 >> 80-180\nHP Regen: 5% of Max HP >> 9% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-13",
+     "title": "Marcel (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Marcel's Ultimate has grown slightly too strong due to its interactions with more skills. We've decided to keep its effects but slightly reduce his skill casting frequency.\n[Skill 1] (↓)\nCooldown: 12.5-10s >> 15-12s\n[Skill 2] (↓)\nCooldown: 12.5-10s >> 15-12s\n[Ultimate] (↓)\nCooldown: 74-62s >> 90-66s",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-14",
+     "title": "Melissa (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Muddles, summoned by Melissa's Skill 2, was dealing too much Basic Attack damage, so we've reduced its damage transfer ratio and the rate at which it inherits Attack Effects.\n[Skill 2] (↓)\nMuddles's Damage Transfer: 60% >> 55%\nAttack Effect Inheritance Ratio: 80% >> 55% (now matches the Basic Attack damage transfer ratio)",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-15",
+     "title": "Paquito (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "To prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage.\n[Enhanced Skill 2] (↓)\nBase Damage: 350-750 >> 300-800\nDamage Bonus: 230% Total Physical Attack >> 210% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-003-16",
+     "title": "Yi Sun-shin (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted the previous change to Yi Sun-shin's Skill 1 cooldown.\n[Skill 1] (↑)\nCooldown: 13-10s >> 12-9s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Thunder Belt (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've noticed that some Assassins were benefiting too much from Thunder Belt, so we've added the Assassin role to the item's role restrictions.\nEffect Adjustment: 50% Effect for Marksman/Mage >> 50% Effect for Marksman/Mage/Assassin",
+     "link": {
+      "type": "item",
+      "slug": "thunder-belt",
+      "name": "Thunder Belt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/175b5d05-d705-4d95-956e-78013df1b6f4-thunder-belt-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-hero-adjustments",
+   "title": "Battlefield Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Team Bounty (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Gold Deficit Required to Gain Bonus Gold from Enemy Hero Kills: 2,000 >> 1,500",
+     "link": {
+      "type": "hero",
+      "slug": null,
+      "name": "Team Bounty"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-2",
+     "title": "Minion (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced minions' Gold reward growth over time.",
+     "link": {
+      "type": "hero",
+      "slug": null,
+      "name": "Minion"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-1",
+     "title": "Edith (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted skill values to match those outside the Mythical Honor Battlefield.",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-007-2",
+     "title": "Tigreal (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nCooldown: 16-13s >> 13-10s",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "IV. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Ranked Mode\nS41 will end at 21:59:59 on 08/27 (Server Time).\nS42 will start from 00:00:00 on 08/28 (Server Time). Complete Ranked matches to claim rewards, including S42 Seasonal Skin: Popol and Kupa \"Flamehide Thane\" and S42 Avatar Border \"Starward Decade\".\nWe wish you an enjoyable gaming experience and smooth rank progression!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-010",
+   "title": "A. Revamped Survival Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-010-1",
+     "title": "Mode name changed to Survival for Fortune.",
+     "type": "info",
+     "summary": null,
+     "body": "Mode name changed to Survival for Fortune.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-2",
+     "title": "Adjusted the power bonus gained from Battle Point purchases.",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the power bonus gained from Battle Point purchases.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-3",
+     "title": "Increased the percentage of Battle Points gained from killing enemies.",
+     "type": "info",
+     "summary": null,
+     "body": "Increased the percentage of Battle Points gained from killing enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-4",
+     "title": "Increased the mode's max player number from 36 to 54.",
+     "type": "info",
+     "summary": null,
+     "body": "Increased the mode's max player number from 36 to 54.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-5",
+     "title": "Added an extra equipment drop upon final elimination.",
+     "type": "info",
+     "summary": null,
+     "body": "Added an extra equipment drop upon final elimination.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-6",
+     "title": "Attacks now interrupt the Revive action, triggering a 1s cooldown afterward.",
+     "type": "info",
+     "summary": null,
+     "body": "Attacks now interrupt the Revive action, triggering a 1s cooldown afterward.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-7",
+     "title": "Added distinct visual effects for allies and enemies during the downed state.",
+     "type": "info",
+     "summary": null,
+     "body": "Added distinct visual effects for allies and enemies during the downed state.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-8",
+     "title": "Removed the usage limit on the Final Evacuation Point granted for eliminating all players, and extended the time before the battlefield closes.",
+     "type": "info",
+     "summary": null,
+     "body": "Removed the usage limit on the Final Evacuation Point granted for eliminating all players, and extended the time before the battlefield closes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-9",
+     "title": "Increased the skill casting frequency of certain monsters.",
+     "type": "info",
+     "summary": null,
+     "body": "Increased the skill casting frequency of certain monsters.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-10",
+     "title": "Reduced the drop rate of equipment and items.",
+     "type": "info",
+     "summary": null,
+     "body": "Reduced the drop rate of equipment and items.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-010-11",
+     "title": "Reverted the respawn timing of early-match Evacuation Points.",
+     "type": "info",
+     "summary": null,
+     "body": "Reverted the respawn timing of early-match Evacuation Points.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-011",
+   "title": "B. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-011-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test, we've added some cards to Card Brawl, revamped the entire Crit playstyle, and adjusted the effects of several existing cards. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-2",
+     "title": "New Cards",
+     "type": "new",
+     "summary": null,
+     "body": "The following cards have been added this week. Try them out in the mode!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-3",
+     "title": "Triple Crit Shot",
+     "type": "info",
+     "summary": null,
+     "body": "On Crit, fires 2 extra missiles that deal extra damage. This damage can also Crit.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-4",
+     "title": "Critical Might",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Crit Chance and converts excess Crit Chance into Attack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-5",
+     "title": "Slow but Deadly",
+     "type": "info",
+     "summary": null,
+     "body": "Converts extra Attack Speed into Crit Damage, and gains Crit Chance.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-6",
+     "title": "Critical Lifeline",
+     "type": "info",
+     "summary": null,
+     "body": "Critical hits grant a shield. This shield can be refreshed and goes on cooldown once it's broken or expires.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-7",
+     "title": "Turret Affinity",
+     "type": "info",
+     "summary": null,
+     "body": "Gains Adaptive Attack and Mana Regen near Turrets or their ruins.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-8",
+     "title": "Card Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Card Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-9",
+     "title": "Replica Swords",
+     "type": "info",
+     "summary": null,
+     "body": "Renamed from [Orbiting Swords]. Changed \"Resets Orbiting Swords upon a kill or assist\" to \"Grants 5 Orbiting Swords upon a kill or assist.\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-10",
+     "title": "Electro Airbag",
+     "type": "info",
+     "summary": null,
+     "body": "New Effect: Increases Movement Speed while shielded. Upgraded to Epic (Purple) quality.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-11",
+     "title": "Keep Your Distance",
+     "type": "info",
+     "summary": null,
+     "body": "Renamed from [Celestial Armament].\nNew Effect: Deals extra damage to enemies at long range. Upgraded to Epic (Purple) quality.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-12",
+     "title": "Instant Execute",
+     "type": "info",
+     "summary": null,
+     "body": "New Effect: Trigger a delayed AOE Damage after Executing an enemy.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-13",
+     "title": "Not Done Yet",
+     "type": "info",
+     "summary": null,
+     "body": "Effect changed to: Continuously recover HP when health is low. Cooldown: 30s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-14",
+     "title": "Bounce, Bounce, Bang!",
+     "type": "info",
+     "summary": null,
+     "body": "Effect changed to: After dealing skill damage to an enemy, fire a bullet that deals extra damage to them, then bounce to deal higher damage to enemies behind.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-15",
+     "title": "Swift Marksman",
+     "type": "info",
+     "summary": null,
+     "body": "Effect changed to: Basic Attacks reduce the current cooldown of normal skills by 10%. Also grants an Attack Speed Bonus.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-011-16",
+     "title": "Molina Smooch",
+     "type": "info",
+     "summary": null,
+     "body": "Effect changed to: Upon a skill hit, throw an effigy of Molina at the enemy, turning them into a small animal.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "dori": {
+   "passive": "Merry Mark",
+   "skill_1": "Timid Courage",
+   "skill_2": "Banner Twirl",
+   "skill_3": "Starlit Parade"
+  },
+  "alpha": {
+   "passive": "Beta, Advance!",
+   "skill_1": "Rotary Impact",
+   "skill_2": "Force Swing",
+   "ultimate": "Spear of Alpha"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "karina": {
+   "passive": "Shadow Combo",
+   "skill_1": "Dance of Blades",
+   "skill_2": "Dance of Death",
+   "ultimate": "Shadow Assault"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  }
+ }
+}

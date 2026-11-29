@@ -27,7 +27,7 @@ Ban rate
 
 1.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,23 @@ Granger fires his Cannon in the target direction, dealing 150 (+110% Total Physi
 
 Death Sonata can be cast while firing Rhapsody. Death Sonata has a brief cooldown and consumes 250 of Granger's Cannon Energy per shot.
 
+## Granger patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#granger)June 17, 2026_▲_Buff
+
+-   Damage Taken\-4%→\-8%
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#granger)December 25, 2025_▼_Nerf
+
+Granger has been crowding out other Marksmen in the Gold Lane. To address this, we've reduced his early to mid game scaling and damage output.
+
+#### ![](/images/mlbb/skills/granger-1.webp)Skill 1_▼_
+
+-   Base Damage60-120→60-100
+-   No longer deals additional damage to minions and creeps.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Granger counters
 
 ### Who counters Granger
@@ -380,3 +397,7 @@ Tier C, #91 of 133 heroes and #18 among marksmen. The tier counts how often the 
 What is the best build for Granger?
 
 The most popular ranked build: Hunter Strike, Sky Piercer and Malefic Roar as core items, the Assassin emblem with Thrill, Festival of Blood and Impure Rage, and Flicker. It wins 46.25% of matches.
+
+When was Granger last changed?
+
+In patch 2.1.88 (June 17, 2026) Granger was buffed.

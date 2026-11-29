@@ -1,0 +1,467 @@
+{
+ "server": "test",
+ "version": "1.9.50",
+ "slug": "1-9-50-advanced",
+ "title": "Patch Notes 1.9.50",
+ "summary": "Advanced Server update buffing low-pick damage tanks, tuning Cursed Helmet and emblems, and disabling KOF skins for optimization.",
+ "released": "2025-01-03",
+ "sourceUpdated": "2026-06-25T04:40:19.267Z",
+ "sections": [
+  {
+   "key": "designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "designers-intent",
+     "title": "Patch Intent",
+     "type": "info",
+     "summary": "Damage-oriented Tanks with low pick rates are being strengthened.",
+     "body": "We aim to improve the combat effectiveness of certain damage-oriented Tanks that have relatively low pick rates in the current patch.",
+     "link": {
+      "type": "other",
+      "slug": "patch-intent",
+      "name": "Patch Intent"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-esmeralda",
+     "title": "Esmeralda",
+     "type": "buff",
+     "summary": "Attributes buffed: Physical Defense Growth, Magic Defense Growth, and Attack Speed Growth increased.",
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 5.8 >> 6.3\nMagic Defense Growth: 2.5 >> 4\nAttack Speed Growth: 1% >> 2%",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-uranus",
+     "title": "Uranus",
+     "type": "buff",
+     "summary": "Attributes buffed: Base Physical Defense and Magic Defense Growth increased.",
+     "body": "[Attributes] (↑)\nBase Physical Defense: 14 >> 19\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-baxia",
+     "title": "Baxia",
+     "type": "buff",
+     "summary": "Attributes buffed: Physical Defense Growth and Magic Defense Growth increased.",
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 5.8 >> 6.3\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-barats",
+     "title": "Barats",
+     "type": "buff",
+     "summary": "Attributes buffed: Base Physical Defense and Magic Defense Growth increased.",
+     "body": "[Attributes] (↑)\nBase Physical Defense: 18 >> 23\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-karrie",
+     "title": "Karrie",
+     "type": "buff",
+     "summary": "Skill 1 backswing greatly reduced for smoother sustained basic attacks.",
+     "body": "Karrie's Skill 1 has a longer backswing compared to that of other Marksmen. We're optimizing it so that using Skill 1 during sustained basic attacks won't take up too much time, and the player will be able to move sooner.\n[Skill 1]\nGreatly reduced Skill 1 backswing (now consistent with Hanabi's Skill 2).",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-novaria",
+     "title": "Novaria",
+     "type": "buff",
+     "summary": "Skill 2 cooldown and Mana Cost reduced.",
+     "body": "Slightly increased her skill casting frequency while reducing Mana Cost.\n[Skill 2] (↑)\nCooldown: 8s >> 7s\nMana Cost: 120-270 >> 100-200",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-leomord",
+     "title": "Leomord",
+     "type": "adjust",
+     "summary": "Temporarily reverted all previous changes.",
+     "body": "Temporarily reverted all previous changes.",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-selena",
+     "title": "Selena",
+     "type": "buff",
+     "summary": "Elven Form Skill 2 successful hits now show picture-in-picture feedback.",
+     "body": "Added Picture-in-Picture feature for successful hits with Elven Form Skill 2. This provides quick visual feedback and allows players to better observe the area around affected targets.",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-chip",
+     "title": "Chip",
+     "type": "buff",
+     "summary": "Skill 4 can now teleport to any location after leaving combat.",
+     "body": "Increased the flexibility of the unique skill.\n[Skill 4] (↑)\nNew Effect: Can now teleport to any location (only available after leaving combat).",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "buff",
+     "summary": "Ultimate gained an extra cannon wave, immediate Weapon Mastery, and cannon-shot slow.",
+     "body": "Further enhanced the sense of enjoyment when using the Ultimate.\n[Ultimate] (↑)\nWaves of Cannon Shots: 3 >> 4\nPhysical Attack Bonus Per Cannon Shots Wave: 80% >> 60%\nNew Effect: Gains Weapon Mastery immediately after launching cannon shots.\nNew Effect: Cannon shots apply a 30% Slow Effect to targets in the area.",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "equipment-cursed-helmet",
+     "title": "Cursed Helmet",
+     "type": "buff",
+     "summary": "Unique Passive now reduces nearby targets' Hybrid Defense; price changed from 1760 to 1910.",
+     "body": "We've noticed that this equipment has a low pick rate, with some heroes only purchasing its component, Molten Essence. We aim to enhance the damage output of this equipment.\n[Unique Passive - Curse] (New)\nReduces the Hybrid Defense of nearby targets by 10.\n[Price] (↓)\n1760 >> 1910",
+     "link": {
+      "type": "item",
+      "slug": "cursed-helmet",
+      "name": "Cursed Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4a0c4dab-752f-4146-b5de-6226ff138f8b-cursed-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "equipment-wishing-lantern",
+     "title": "Wishing Lantern",
+     "type": "adjust",
+     "summary": "Butterfly Goddess percent damage reduced, but gained minimum Magic Damage.",
+     "body": "Slightly reduced damage against high-HP heroes but added a minimum damage threshold, so this equipment can still deal damage when the enemy hero's HP is low.\n[Unique Passive - Butterfly Goddess] (~)\nPercentage damage based on target's current HP: 10% >> 8%\nNew Effect: Each Butterfly Goddess deals at least 50 Magic Damage.",
+     "link": {
+      "type": "item",
+      "slug": "wishing-lantern",
+      "name": "Wishing Lantern"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/59215528-4ed3-41de-94cd-a08923c4648b-wishing-lantern-icon-1242-1.png"
+    },
+    {
+     "id": "equipment-radiant-armor",
+     "title": "Radiant Armor",
+     "type": "buff",
+     "summary": "Sacred Protection stack cooldown improved from 0.6s to 0.4s.",
+     "body": "We believe Radiant Armor's passive effect provides sufficient protection against sustained damage from Mages when fully stacked. However, the current stacking efficiency is too slow, so we aim to improve it.\n[Unique Passive - Sacred Protection] (↑)\nStack Cooldown: 0.6s >> 0.4s",
+     "link": {
+      "type": "item",
+      "slug": "radiant-armor",
+      "name": "Radiant Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f22fe3c2-4dc6-42b9-9a4c-d9e1f81a84b9-radiant-armor-icon-1242-1.png"
+    },
+    {
+     "id": "equipment-brute-force-breastplate",
+     "title": "Brute Force Breastplate",
+     "type": "buff",
+     "summary": "Physical Defense reduced, Adaptive Attack per stack increased.",
+     "body": "Based on player feedback, we've canceled the changes to the Passive \"Brute Force\". However, we aim to slightly enhance this equipment's damage potential to make it more appealing to agile Fighters. (The following changes are based on the Official Server.)\n[Attributes] (↓)\nPhysical Defense: 23 >> 20\n[Unique Passive - Brute Force] (↑)\nAdaptive Attack Per Stack: 6 >> 8",
+     "link": {
+      "type": "item",
+      "slug": "brute-force-breastplate",
+      "name": "Brute Force Breastplate"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7655d446-68e2-4a02-9758-05489ab858ce-brute-force-breastplate-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "emblem-overview",
+     "title": "Emblem Overview",
+     "type": "info",
+     "summary": "Several Emblems were adjusted to encourage more diverse choices.",
+     "body": "It has been a while since we last adjusted Emblems. Based on recent usage data and performance, we have made balance adjustments to several Emblems, optimizing their effects and trigger conditions. We hope these changes will encourage more diverse Emblem choices.",
+     "link": {
+      "type": "system",
+      "slug": "emblem-overview",
+      "name": "Emblem Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "emblem-killing-spree",
+     "title": "Assassin - Killing Spree",
+     "type": "buff",
+     "summary": "Killing Spree can trigger if an enemy hero dies within 1s after taking damage from you.",
+     "body": "New Effect: Killing Spree will also trigger if enemy hero dies within 1s after taking damage from you.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "killing-spree",
+      "name": "Killing Spree"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/808c721a-1676-4067-a86b-9975e4499391-killing-spree-icon-1242-1.png"
+    },
+    {
+     "id": "emblem-temporal-reign",
+     "title": "Common - Temporal Reign",
+     "type": "buff",
+     "summary": "Duration increased, cooldown decay adjusted, and duration extends on kill or assist.",
+     "body": "Duration: 4s >> 5s\nNon-Ultimate Active Skill Cooldown Decay: 1.5 >> 1.3\nNew Effect: Temporal Reign's duration is extended by 2s when getting a kill or assist.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "temporal-reign",
+      "name": "Temporal Reign"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/72db7b33-1504-45c6-a9ca-ec652055c805-temporal-reign-icon-1242-1.png"
+    },
+    {
+     "id": "emblem-firmness",
+     "title": "Fighter - Firmness",
+     "type": "buff",
+     "summary": "Physical and Magic Defense increased from 6 to 8.",
+     "body": "Physical and Magic Defense: 6 >> 8",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "firmness",
+      "name": "Firmness"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/9229bd93-12b6-4997-952e-7b60a40c1efb-firmness-icon-1242-1.png"
+    },
+    {
+     "id": "emblem-inspire",
+     "title": "Mage - Inspire",
+     "type": "buff",
+     "summary": "Gained Mana Regen +2.",
+     "body": "New Effect: Mana Regen + 2",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "inspire",
+      "name": "Inspire"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/f7679220-9b31-4045-99f8-090d3e07650a-inspire-icon-1242-1.png"
+    },
+    {
+     "id": "emblem-pull-yourself-together",
+     "title": "Support - Pull Yourself Together",
+     "type": "buff",
+     "summary": "Cooldown Reduction now starts at 12% and scales by kills or assists.",
+     "body": "Cooldown Reduction: 15% >> Initially 12%, gain 1% extra for each kill or assist (up to 8 stacks)",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "pull-yourself-together",
+      "name": "Pull Yourself Together"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/de070336-f482-4c93-bcab-bfb75debbe0d-pull-yourself-together-icon-1242-1.png"
+    },
+    {
+     "id": "emblem-focusing-mark",
+     "title": "Support - Focusing Mark",
+     "type": "buff",
+     "summary": "Now reduces enemy hero Movement Speed after dealing damage.",
+     "body": "New Effect: After dealing damage to enemy heroes, reduce their Movement Speed by 15% for 3s.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "focusing-mark",
+      "name": "Focusing Mark"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/55ccab32-c83a-4e0a-bf8f-377b6c2c4ee1-focusing-mark-icon-1242-1.png"
+    },
+    {
+     "id": "emblem-tenacity",
+     "title": "Tank - Tenacity",
+     "type": "nerf",
+     "summary": "HP trigger threshold reduced from 50% to 35%.",
+     "body": "Trigger Condition - HP below: 50% >> 35%",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "tenacity",
+      "name": "Tenacity"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/96d22c05-8f0c-47f0-9168-cb62888a782a-tenacity-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "medal-award-logic-optimization",
+     "title": "Medal Award Logic Optimization",
+     "type": "adjust",
+     "summary": "Medal distribution threshold adjusted further.",
+     "body": "We've further adjusted the medal distribution threshold and will continue to optimize it.",
+     "link": {
+      "type": "system",
+      "slug": "medal-award-logic-optimization",
+      "name": "Medal Award Logic Optimization"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed Beatrix Bennett Basic Attack speed issue.",
+     "body": "Fixed an issue where Beatrix's Basic Attack using Bennett would become slower when attacking nearby targets and faster when attacking distant targets.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Free hero rotation from Jan 3, 2025 to Jan 10, 2025.",
+     "body": "Server Time 01/03/2025 05:01:00 to 01/10/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Valir, Edith, Thamuz, Irithel, Yin, Chang'e, Gatotkaca, Aurora\n6 Extra StarLight Member Heroes: Harith, Kadita, Khufra, Estes, Dyrroth, Cecilion",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    },
+    {
+     "id": "kof-skins-disabled",
+     "title": "Skins Disabled",
+     "type": "info",
+     "summary": "Several KOF skins were temporarily disabled for optimization.",
+     "body": "The following KOF skins will be optimized soon: Chou \"lori Yagami\", Aurora \"Kula Diamond\", Dyrroth \"Orochi Chris\", Gusion \"K\", Karina \"Leona\", and Guinevere \"Athena Asamiya\". Please note that these skins will be temporarily disabled on the Advanced Server during the optimization.",
+     "link": {
+      "type": "event",
+      "slug": "kof-skins-disabled",
+      "name": "Skins Disabled"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  }
+ }
+}

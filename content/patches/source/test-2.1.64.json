@@ -1,0 +1,201 @@
+{
+ "server": "test",
+ "version": "2.1.64",
+ "slug": "2-1-64-advanced",
+ "title": "Patch Notes 2.1.64",
+ "summary": "Advanced server update focused on Revamped Aulus and Harith, with Melissa/Terizla nerfs, Starlium Scythe tuning, Treasure Hunt Coin test changes, and visual/text updates.",
+ "released": "2026-03-12",
+ "sourceUpdated": "2026-06-25T03:58:29.976Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "Optimized the skill casting experience and the visual effects of the Ultimate. [Skill 1] (↑) Using Basic Attacks while channeling Skill 1 will no longer interrupt it, and the Control Immunity state can still be triggered.",
+     "body": "Optimized the skill casting experience and the visual effects of the Ultimate.\n[Skill 1] (↑)\nUsing Basic Attacks while channeling Skill 1 will no longer interrupt it, and the Control Immunity state can still be triggered.\n[Skill 2] (↑)\nCast Range: 4 >> 4.5\n[Ultimate] (↑)\nOptimized the visual effects of the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "adjust",
+     "summary": "We have revamped the art concept for the skill Ale so its new visual effects better fit Bane's background story. The skill has also been renamed to Sea Ink.",
+     "body": "We have revamped the art concept for the skill Ale so its new visual effects better fit Bane's background story. The skill has also been renamed to Sea Ink.",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "buff",
+     "summary": "We're repositioning Harith's scaling to make him a late-game ranged hero capable of dealing massive Magic Damage, while reducing his early laning damage to the level of other ranged heroes. [Attribute] (↓) HP Growth: 176 >> 155",
+     "body": "We're repositioning Harith's scaling to make him a late-game ranged hero capable of dealing massive Magic Damage, while reducing his early laning damage to the level of other ranged heroes.\n[Attribute] (↓)\nHP Growth: 176 >> 155\n[Skill 1] (↓)\nBase Damage: 165-290 (+60% Total Magic Power) >> 135-235 (+60%-100% Total Magic Power)\nExplosion Damage: 495-870 (+180% Total Magic Power) >> 270-470 (+120%-200% Total Magic Power)\n[Skill 2] (↑)\nShield's Magic Bonus: 120% >> 80%\nEnhanced Basic Attack Damage: 200-315 (+ 100% of Total Physical Attack) (+ 60% of Total Magic Power) >> 175-350 (+ 100% of Total Physical Attack) (+ 100% of Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "melissa",
+     "title": "Melissa",
+     "type": "nerf",
+     "summary": "Last week's buffs significantly enhanced Melissa's mobility and combat capability. This week, we've reverted some of her buffs. [Skill 1] (↓) Dash Distance: 3.5 >> 3.1",
+     "body": "Last week's buffs significantly enhanced Melissa's mobility and combat capability. This week, we've reverted some of her buffs.\n[Skill 1] (↓)\nDash Distance: 3.5 >> 3.1\n[Skill 2] (↓)\nDamage: 250-400 (+80% Total Physical Attack) >> 175-300 (+50% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "terizla",
+     "title": "Terizla",
+     "type": "nerf",
+     "summary": "To balance the strength gained from having no Mana cost, we've slightly increased Terizla's skill cooldowns, ensuring he remains strong yet balanced. [Skill 1] (↓) Cooldown: 8.5s >> 9.5-8.5s",
+     "body": "To balance the strength gained from having no Mana cost, we've slightly increased Terizla's skill cooldowns, ensuring he remains strong yet balanced.\n[Skill 1] (↓)\nCooldown: 8.5s >> 9.5-8.5s\n[Skill 2] (↓)\nCooldown: 9-4s >> 9-5s",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "adjust",
+     "summary": "Reverted the cooldown of the triggered skill and reduced its extra damage and slow effect. [Unique Passive - Crisis] (~) Cooldown: 5s >> 1.5s",
+     "body": "Reverted the cooldown of the triggered skill and reduced its extra damage and slow effect.\n[Unique Passive - Crisis] (~)\nCooldown: 5s >> 1.5s\nDamage: 100 (+ 100% of Total Magic Power) >> 75 (+60% of Total Magic Power)\nSlow Effect: 40% >> 15%",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "b-gameplay-test",
+     "title": "B. Gameplay Test",
+     "type": "info",
+     "summary": "We are relaunching the Treasure Hunt Coin gameplay test this week. To align with related events on the Advanced Server, matches in Classic and Ranked modes will drop extra Chests and Treasure Hunt Coins, which can be exchanged for event rewards. Based on the previous test, we've adjusted the amount of Treasure Hunt Coins obtained from certain actions and reduced the frequency of text prompts to avoid cluttering the screen with too much information during gameplay. How to O...",
+     "body": "We are relaunching the Treasure Hunt Coin gameplay test this week. To align with related events on the Advanced Server, matches in Classic and Ranked modes will drop extra Chests and Treasure Hunt Coins, which can be exchanged for event rewards.\nBased on the previous test, we've adjusted the amount of Treasure Hunt Coins obtained from certain actions and reduced the frequency of text prompts to avoid cluttering the screen with too much information during gameplay.\nHow to Obtain Treasure Hunt Coins\na- Team Rewards:\n1- Treasure Hunt Coin amount varies by action.\n2- Each time your team kills the Turtle.\n3- Each time your team kills the Lord (starting from the 2nd kill).\n4- Each time your team destroys a Turret.\n5- When your team picks up Treasure Hunt Coins dropped on the map.\n6- For every 10,000 Gold increase in your team's total Gold.\nb- Individual Rewards: Treasure Hunt Coin amount varies by action.\n1- Each time you kill an enemy hero.\n2- Each time you get an assist.\n3- Each time you trigger an in-match Highlight Notification.\nc- Winning the match grants 100% of the Treasure Hunt Coins, while losing grants only 50%.\nHow to Obtain Chests\nWhen your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.\nMatch Drop Limits\nUp to 5 Chests per day, and up to 35 Chests during the event.\nUp to 300 Treasure Hunt Coins per match, 1,000 per day (excluding Treasure Hunt Coins from Chests), and 7,000 during the event (excluding Treasure Hunt Coins from Chests).",
+     "link": {
+      "type": "system",
+      "slug": "b-gameplay-test",
+      "name": "B. Gameplay Test"
+     },
+     "image": null
+    },
+    {
+     "id": "c-bug-fix",
+     "title": "C. Bug Fix",
+     "type": "fix",
+     "summary": "Optimized the logic of Valentina's Ultimate. When casting Alpha's and Gatotkaca's Ultimates, the transformation will now trigger upon skill cast rather than upon pressing the skill button.",
+     "body": "Optimized the logic of Valentina's Ultimate. When casting Alpha's and Gatotkaca's Ultimates, the transformation will now trigger upon skill cast rather than upon pressing the skill button.",
+     "link": {
+      "type": "system",
+      "slug": "c-bug-fix",
+      "name": "C. Bug Fix"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "info",
+     "summary": "> [Update Content] 1- Removed the Ale buff icon and optimized the description.",
+     "body": ">\n[Update Content]\n1- Removed the Ale buff icon and optimized the description.\n2- The kill count warning ticker is now always visible when the match is ending.\n3- Optimized the visual effects for Thunderbolt.\n4- Added a new Ultimate, Trick Hook: Swings the hook to sweep targets in a fan-shaped area to one side, then pulls the hit target back.\n5- Killing an enemy hero no longer resets the cooldown of Franco's Skill 2.",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    },
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "> [Update Content] 1- Added new bosses, Gatotkaca and Aurora, in the Endless Mode.",
+     "body": ">\n[Update Content]\n1- Added new bosses, Gatotkaca and Aurora, in the Endless Mode.\n2- Added some new Buffs.\n3- Added new creep types and adjusted the creep spawn logic accordingly.\n4- Added a new Attribute Buff - Precision: Increases Crit Chance.\n5- Adjusted the monster difficulty in some stages.\n6- Slightly increased Karrie's passive damage.\n7- Slightly reduced the Magic Power provided by Cecilion's Passive.\n8- Slightly increased the Physical Attack Bonus of Benedetta's skills.",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  }
+ }
+}

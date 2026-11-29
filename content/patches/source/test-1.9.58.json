@@ -1,0 +1,472 @@
+{
+ "server": "test",
+ "version": "1.9.58",
+ "slug": "1-9-58-advanced",
+ "title": "Patch Notes 1.9.58",
+ "summary": "Advanced Server update buffing Revamped Kimmy, Gord, Argus, Brody, Minotaur and Eudora while nerfing Hayabusa, Badang and Zhuxin.",
+ "released": "2025-02-13",
+ "sourceUpdated": "2026-06-25T03:59:07.584Z",
+ "sections": [
+  {
+   "key": "overview",
+   "title": "Overview",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "overview-overview-0-0",
+     "title": "Overview Overview",
+     "type": "info",
+     "summary": "Advanved server update released on February 13, 2025 (Server Time)",
+     "body": "Advanved server update released on February 13, 2025 (Server Time)",
+     "link": {
+      "type": "other",
+      "slug": "overview-overview",
+      "name": "Overview Overview"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "buff",
+     "summary": "Optimized Basic Attack control experience, improved Skill 1's damage output, enhanced Skill 2's usability, and increased Ultimate's accuracy and damage. [Basic Attack] (↑) Enhanced Basic Attack range increased.",
+     "body": "Optimized Basic Attack control experience, improved Skill 1's damage output, enhanced Skill 2's usability, and increased Ultimate's accuracy and damage.\n[Basic Attack] (↑)\nEnhanced Basic Attack range increased.\nSlightly increased projectile speed for both Basic Attacks and Enhanced Basic Attacks.\n[Skill 1] (↑)\nChemical Bolts: 4 >> 6, Chemical Bolt Speed increased\n[Skill 2] (↑)\nProjectile Speed: 6 >> 8.5\nAdded knockback effect.\nSlightly reduced the flight distance.\nAdded the effect that hitting targets restores Starlium.\nRemoved the vision-revealing effect.\n[Skill 3] (↑)\nDelay Time: 1.2s >> 1s\nAdjusted the damage of the gathering effect to Magic Damage equal to 20%-30% of the the target's current HP.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "gord",
+     "title": "Gord",
+     "type": "buff",
+     "summary": "Gord previously relied on Basic Attacks to quickly stack his Passive. In this update, we aim to shift the focus towards using skills to stack his Passive. As a result, we've removed the ability to stack the Passive through Basic Attacks and lowered the Passive triggering threshold. To balance these changes, we've slightly reduced the Passive's attributes. [Passive] (↑)",
+     "body": "Gord previously relied on Basic Attacks to quickly stack his Passive. In this update, we aim to shift the focus towards using skills to stack his Passive. As a result, we've removed the ability to stack the Passive through Basic Attacks and lowered the Passive triggering threshold.\nTo balance these changes, we've slightly reduced the Passive's attributes.\n[Passive] (↑)\nDeal 4 times of Basic Attack or skill damage to the same enemy within a short time >> Deal 3 times of skill damage to the same enemy within a short time\nTrue Damage: 140*(+60% of Total Magic Power) >> 120*(+60% of Total Magic Power)\n[Skill 1] (↑)\nAdded an exclusive targeting indicator.",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "argus",
+     "title": "Argus",
+     "type": "buff",
+     "summary": "We aim to give Argus more flexibility in utilizing his Ultimate. [Ultimate] (↑) Healing Effect: Damage dealt to heroes is converted to HP after the effect ends >> All damage dealt is converted to HP after the effect ends",
+     "body": "We aim to give Argus more flexibility in utilizing his Ultimate.\n[Ultimate] (↑)\nHealing Effect: Damage dealt to heroes is converted to HP after the effect ends >> All damage dealt is converted to HP after the effect ends",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "adjust",
+     "summary": "Balanced Lukas's Ultimate damage to make individual hits more impactful. [Ultimate] (~) Removed Effect: Removed the aftershock damage.",
+     "body": "Balanced Lukas's Ultimate damage to make individual hits more impactful.\n[Ultimate] (~)\nRemoved Effect: Removed the aftershock damage.\nExplosion Damage: 250-750 + 100% of Total Physical Attack >> 450-1100+ 155% of Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hayabusa",
+     "title": "Hayabusa",
+     "type": "nerf",
+     "summary": "Hayabusa could eliminate enemy backliners in the late game with a full-hit Ultimate, even without any Passive stacks. This straightforward burst damage reduces the skill expression expected of the ninja. To address this, we've adjusted the damage structure of his Ultimate. [Ultimate] (↓) Slash Damage Bonus: 60% Extra Physical Attack >> 50% Extra Physical Attack",
+     "body": "Hayabusa could eliminate enemy backliners in the late game with a full-hit Ultimate, even without any Passive stacks. This straightforward burst damage reduces the skill expression expected of the ninja. To address this, we've adjusted the damage structure of his Ultimate.\n[Ultimate] (↓)\nSlash Damage Bonus: 60% Extra Physical Attack >> 50% Extra Physical Attack\nExtra Damage: 45-85 + 20% of Total Physical Attack >> 70-140 + 40% of Extra Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "brody",
+     "title": "Brody",
+     "type": "buff",
+     "summary": "Brody didn't benefit from the recent control experience optimizations for Marksmen, so we've made individual improvements to his control experience. [Skill 1] (↑) Reduced the skill backswing by 40%.",
+     "body": "Brody didn't benefit from the recent control experience optimizations for Marksmen, so we've made individual improvements to his control experience.\n[Skill 1] (↑)\nReduced the skill backswing by 40%.\n[Skill 2] (↑)\nReduced the skill backswing by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "badang",
+     "title": "Badang",
+     "type": "nerf",
+     "summary": "Slightly reduced Badang's attack range but improved his dash controls. [Skill 1] (↓) Range: 6.5 >> 5.5",
+     "body": "Slightly reduced Badang's attack range but improved his dash controls.\n[Skill 1] (↓)\nRange: 6.5 >> 5.5\n[Skill 2] (~)\nDash Distance: 4.5 >> 4\nDashing Speed: 9 >> 10",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    },
+    {
+     "id": "minotaur",
+     "title": "Minotaur",
+     "type": "buff",
+     "summary": "Slightly improved flexibility. [Skill 1] (↑) Dash Distance: 3 >> 4",
+     "body": "Slightly improved flexibility.\n[Skill 1] (↑)\nDash Distance: 3 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": "[Skill 2] (↓) Mana Cost: 110-145 >> 110-160",
+     "body": "[Skill 2] (↓)\nMana Cost: 110-145 >> 110-160",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "julian",
+     "title": "Julian",
+     "type": "adjust",
+     "summary": "We noticed that the Rose Gold Meteor changes were overly beneficial for Jullan, but we don't want to reduce his original strength. Meanwhile, we found that Julian's overall combat style is more like an Assassin, so we adjusted his role. [Role] (~)",
+     "body": "We noticed that the Rose Gold Meteor changes were overly beneficial for Jullan, but we don't want to reduce his original strength.\nMeanwhile, we found that Julian's overall combat style is more like an Assassin, so we adjusted his role.\n[Role] (~)\nRole: Fighter/Mage >> Assassin/Fighter",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "buff",
+     "summary": "As a burst-damage Mage, Eudora was experiencing significant Mana shortages. We have optimized her skills' Mana Costs to address this issue. [Skill 1] (↑) Mana Cost: 65-90 >> 50-70",
+     "body": "As a burst-damage Mage, Eudora was experiencing significant Mana shortages. We have optimized her skills' Mana Costs to address this issue.\n[Skill 1] (↑)\nMana Cost: 65-90 >> 50-70\n[Skill 2] (↑)\nMana Cost: 90-140 >> 70-95",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "We have been testing the new battlefield effects for some time and will soon collect feedback through surveys. After this patch update, we will temporarily remove all battlefield effects and relaunch the modified [Overcharge Zone] battlefield effect for testing on 02/17 (Server Time).",
+     "body": "We have been testing the new battlefield effects for some time and will soon collect feedback through surveys. After this patch update, we will temporarily remove all battlefield effects and relaunch the modified [Overcharge Zone] battlefield effect for testing on 02/17 (Server Time).",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "overcharge-zone-adjustments",
+     "title": "Overcharge Zone] Adjustments",
+     "type": "info",
+     "summary": "1- Significantly increased the zone area. 2- Now takes effect as long as the Turtle/Lord is present, without needing the Turtle/Lord to enter combat status. 3- Slightly reduced the buff effectiveness for Turtle/Lord when the Overcharge Zone is activated.",
+     "body": "1- Significantly increased the zone area.\n2- Now takes effect as long as the Turtle/Lord is present, without needing the Turtle/Lord to enter combat status.\n3- Slightly reduced the buff effectiveness for Turtle/Lord when the Overcharge Zone is activated.",
+     "link": {
+      "type": "system",
+      "slug": "overcharge-zone-adjustments",
+      "name": "Overcharge Zone] Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "lord",
+     "title": "Lord",
+     "type": "info",
+     "summary": "The Lord adjustments have been re-launched on the Advanced Server with slight tweaks to some attributes. (Implemented in the previous patch.)",
+     "body": "The Lord adjustments have been re-launched on the Advanced Server with slight tweaks to some attributes. (Implemented in the previous patch.)",
+     "link": {
+      "type": "system",
+      "slug": "lord",
+      "name": "Lord"
+     },
+     "image": null
+    },
+    {
+     "id": "lord-neutral",
+     "title": "Lord (Neutral)",
+     "type": "info",
+     "summary": "Respawn Interval after 18 Minutes: 3 min >> 2.5 min",
+     "body": "Respawn Interval after 18 Minutes: 3 min >> 2.5 min",
+     "link": {
+      "type": "system",
+      "slug": "lord-neutral",
+      "name": "Lord (Neutral)"
+     },
+     "image": null
+    },
+    {
+     "id": "lord-summoned",
+     "title": "Lord (Summoned)",
+     "type": "fix",
+     "summary": "1-Now only awakens once at 18 minutes, removed the evolution at 12 minutes. 2- The Lord spawning at 8 minutes now has the ability to charge at Turrets, but only deals True Damage equal to 30% of the Turret's Max HP. 3- Slightly increased the Summoned Lord's HP Growth and Physical Defense Growth.",
+     "body": "1-Now only awakens once at 18 minutes, removed the evolution at 12 minutes.\n2- The Lord spawning at 8 minutes now has the ability to charge at Turrets, but only deals True Damage equal to 30% of the Turret's Max HP.\n3- Slightly increased the Summoned Lord's HP Growth and Physical Defense Growth.\n4- The Base Turret's [Holy Defense] now deals damage equal to 50% of the Lord's Max HP (deals no damage on the Official Server).\n5- Damage reduction for the awakened Lord when allied heroes are nearby (0-5 heroes): 0-25% >> 10%-30%. Fixed an issue where the damage reduction would not update in certain situations.",
+     "link": {
+      "type": "system",
+      "slug": "lord-summoned",
+      "name": "Lord (Summoned)"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-5-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "Based on recent player feedback and in-game performance, we have made further adjustments to the effects of certain Emblems. We will continue to monitor Emblem performance and make adjustments as needed.",
+     "body": "Based on recent player feedback and in-game performance, we have made further adjustments to the effects of certain Emblems. We will continue to monitor Emblem performance and make adjustments as needed.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-12-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "Optimized the Aim Panning feature: Reduced the range of certain skills, such as Franco's Skill 1 and Layla's Ultimate, to better align with players' habits.",
+     "body": "Optimized the Aim Panning feature: Reduced the range of certain skills, such as Franco's Skill 1 and Layla's Ultimate, to better align with players' habits.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "1- Fixed an issue where the Lord would not spawn immediately after the mini-map countdown ended. 2- Fixed an issue where Pharsa could potentially lose skill operation during her Ultimate due to rapid tapping. To prevent invalid skill casts, the internal cooldown between casts is now displayed.",
+     "body": "1- Fixed an issue where the Lord would not spawn immediately after the mini-map countdown ended.\n2- Fixed an issue where Pharsa could potentially lose skill operation during her Ultimate due to rapid tapping. To prevent invalid skill casts, the internal cooldown between casts is now displayed.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "killing-spree",
+     "title": "Killing Spree",
+     "type": "buff",
+     "summary": "After killing an enemy hero >> After dealing damage to a hero with less than 30% HP Additional Effect:[Killing Spree] can also be triggered if an enemy hero dies within 1s after taking damage from you >> After killing an enemy hero, reset [Killing Spree] cooldown Added cooldown: 30s",
+     "body": "After killing an enemy hero >> After dealing damage to a hero with less than 30% HP\nAdditional Effect:[Killing Spree] can also be triggered if an enemy hero dies within 1s after taking damage from you >> After killing an enemy hero, reset [Killing Spree] cooldown\nAdded cooldown: 30s",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "killing-spree",
+      "name": "Killing Spree"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/808c721a-1676-4067-a86b-9975e4499391-killing-spree-icon-1242-1.png"
+    },
+    {
+     "id": "common-temporal-reign",
+     "title": "Common - Temporal Reign",
+     "type": "buff",
+     "summary": "Duration: 5s >> 4s Non-Ultimate Active Skill Cooldown Decay: 1.3 >> 1.5",
+     "body": "Duration: 5s >> 4s\nNon-Ultimate Active Skill Cooldown Decay: 1.3 >> 1.5",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "temporal-reign",
+      "name": "Temporal Reign"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/72db7b33-1504-45c6-a9ca-ec652055c805-temporal-reign-icon-1242-1.png"
+    },
+    {
+     "id": "support-focusing-mark",
+     "title": "Support - Focusing Mark",
+     "type": "adjust",
+     "summary": "After dealing damage to an enemy hero, reduce their Movement Speed by 15% and increase damage taken from allies by 6% >> After dealing damage to an enemy hero, increase their damage taken from allies by 6% and gain 10% Movement Speed boost.",
+     "body": "After dealing damage to an enemy hero, reduce their Movement Speed by 15% and increase damage taken from allies by 6% >> After dealing damage to an enemy hero, increase their damage taken from allies by 6% and gain 10% Movement Speed boost.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "focusing-mark",
+      "name": "Focusing Mark"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/55ccab32-c83a-4e0a-bf8f-377b6c2c4ee1-focusing-mark-icon-1242-1.png"
+    },
+    {
+     "id": "tank-tenacity",
+     "title": "Tank - Tenacity",
+     "type": "buff",
+     "summary": "When HP is below 35%, Physical & Magic Defense are increased by 15 >> When HP is below 50%, gain 5% Damage Reduction",
+     "body": "When HP is below 35%, Physical & Magic Defense are increased by 15 >> When HP is below 50%, gain 5% Damage Reduction",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "tenacity",
+      "name": "Tenacity"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/96d22c05-8f0c-47f0-9168-cb62888a782a-tenacity-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "roaming-blessing-dire-hit",
+     "title": "Roaming Blessing - Dire Hit",
+     "type": "adjust",
+     "summary": "We don't want Roaming Blessings to increase a hero's own damage output, so we've adjusted the trigger condition to make Roaming Equipment better support allies. Revamped Effect: After inflicting a control effect on an enemy hero, mark them for 3s. When allies attack a marked target, the mark is removed, and the target takes Extra Damage. Cooldown: 30s.",
+     "body": "We don't want Roaming Blessings to increase a hero's own damage output, so we've adjusted the trigger condition to make Roaming Equipment better support allies.\nRevamped Effect: After inflicting a control effect on an enemy hero, mark them for 3s. When allies attack a marked target, the mark is removed, and the target takes Extra Damage. Cooldown: 30s.",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    },
+    {
+     "id": "roaming-blessing-encourage",
+     "title": "Roaming Blessing - Encourage",
+     "type": "adjust",
+     "summary": "[Dire Hit] has been modified to enhance allies' damage output. We also want Roaming Blessings to offer a choice that boosts allies' survivability. Effect Change: Increase nearby allies' Physical Attack & Magic Power by 12-30 and Attack Speed by 15% >> Increase nearby allies' Hybrid Defense by 12-30 We have optimized the effect descriptions of the 4 Movement Blessings of Roaming Equipment: After purchase, the hero cannot gain EXP or Gold from Minions and Creeps when there a...",
+     "body": "[Dire Hit] has been modified to enhance allies' damage output. We also want Roaming Blessings to offer a choice that boosts allies' survivability.\nEffect Change: Increase nearby allies' Physical Attack & Magic Power by 12-30 and Attack Speed by 15% >> Increase nearby allies' Hybrid Defense by 12-30\nWe have optimized the effect descriptions of the 4 Movement Blessings of Roaming Equipment: After purchase, the hero cannot gain EXP or Gold from Minions and Creeps when there are allied heroes nearby >>> After purchase, the hero cannot gain EXP or Gold from Minions and Creeps when there are allied heroes nearby within the first 8 minutes",
+     "link": {
+      "type": "item",
+      "slug": "encourage",
+      "name": "Encourage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a828ba8c-2cc0-4704-8e99-0316a2ccf7fd-encourage-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/14/2025 05:01:00 to 02/21/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Grock, Yi Sun-shin, Fredrinn, Wanwan, Diggie, Belerick, Melissa, Xavier 6 Extra StarLight Member Heroes: Gatotkaca, Mathilda, Zhuxin, Lunox, Odette, Cecilion",
+     "body": "Server Time 02/14/2025 05:01:00 to 02/21/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Grock, Yi Sun-shin, Fredrinn, Wanwan, Diggie, Belerick, Melissa, Xavier\n6 Extra StarLight Member Heroes: Gatotkaca, Mathilda, Zhuxin, Lunox, Odette, Cecilion",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  }
+ }
+}

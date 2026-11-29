@@ -1,0 +1,147 @@
+{
+ "server": "live",
+ "version": "2.1.67a",
+ "slug": "2-1-67a-original",
+ "title": "Patch Notes 2.1.67a — Original Server",
+ "summary": "",
+ "released": "2026-05-14",
+ "sourceUpdated": "2026-10-30T10:02:06.011Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on May 14, 2026",
+     "type": "new",
+     "summary": "Original server update released on May 14, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We have adjusted some heroes based on the data from the New Patch. We also aim to increase the survivability of a few ro",
+     "type": "buff",
+     "summary": "We have adjusted some heroes based on the data from the New Patch. We also aim to increase the survivability of a few roaming Tanks and will make further adjustments to more Roamers in future patches.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Belerick",
+     "type": "buff",
+     "summary": null,
+     "body": "Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly reduced its delay to improve the hit rate.\n[Attributes] (↑)\nBase HP: 2460 >> 2600\nBase Physical Defense: 15 >> 20\n[Skill 1] (↑)\nTaunt Delay: 1s >> 0.8s",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the time Aulus needs to reach max Fighting Spirit stacks, while reducing his combat capability at max stacks for balance.\n[Passive] (↑)\nMax Stacks: 6 >> 4\n[Ultimate] (↓)\nNote: Removed the Control Immunity effect during the wider slash.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Paquito",
+     "type": "buff",
+     "summary": null,
+     "body": "As an agile boxer, Paquito is meant to excel at kiting in lane and engaging teamfights in the late game. Therefore, we've increased his skill ceiling and lane-pushing capabilities.\n[Passive] (↑)\nRemoved Effect: Each Basic Attack only deals 85% Total Physical Attack.\nNew Effect: Paquito's enhanced skills deal 10%-30% extra damage (scales with level) to minions.\nEnhanced Skill Movement Speed Boost: 60% extra Movement Speed that decays over 1.8s >> 60% extra Movement Speed that decays over 1.2s\nNew Effect: Using an enhanced skill grants 10%-30% Damage Reduction (scales with level) for 1.2s.\n[Skill 1] (↑)\nAdjustment: Hitting a hero or creep grants a shield >> Hitting an enemy grants a shield",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Chou",
+     "type": "buff",
+     "summary": null,
+     "body": "We've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can immediately follow up with an enhanced Basic Attack.\n[Attribute] (↑)\nBasic Attack Range: 1.4 >> 1.6\n[Skill 1] (↑)\nNote: Removed the backswing. A Basic Attack can now be used immediately after the skill.\n[Ultimate] (↑)\nCooldown: 34s at all levels >> 36-30s\nBase Damage: 400-500 >> 400-600\nChase Damage: 480-580 >> 480-680\nSecond-Phase Knockback Distance: 1.5 >> 1.15",
+     "link": {
+      "type": "hero",
+      "slug": "chou",
+      "name": "Chou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e186b0c5-3fce-4667-a804-a079468a2126-chou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Harley",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced the hero's mid-game burst damage to lower his snowball potential.\n[Skill 1] (↓)\nBase Damage per Card: 130-210 >> 120-180",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "chou": {
+   "passive": "Only Fast",
+   "skill_1": "Jeet Kune Do",
+   "skill_2": "Shunpo",
+   "ultimate": "The Way of Dragon"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  }
+ }
+}

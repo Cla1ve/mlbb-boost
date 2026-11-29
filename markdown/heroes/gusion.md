@@ -27,7 +27,7 @@ B
 
 1,9%
 
-[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
+[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
 
@@ -271,6 +271,12 @@ B
 Госсен бросается в указанную область, сбрасывая перезарядку "Броска кинжала" и "Пытки кинжалами". Если "Пытка кинжалами" была использована до сброса перезарядки, Госсен сможет бросить еще пять кинжалов со следующей "Пыткой кинжалами" и вернуть в сумме десять кинжалов.
 
 **Повторное использование:** Госсен совершает короткий рывок в указанном направлении.
+
+## Изменения Госсена в патчах
+
+С 4 ноября 2025 года Госсен не менялся в патчах основного сервера.
+
+[Все патчи MLBB](https://boostmlbb.ru/patches/)
 
 ## Контрпики Госсена
 

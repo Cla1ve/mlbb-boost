@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -264,6 +264,50 @@ Aurora creates a frost path in the target direction, dealing 100 (+40% Total Mag
 
 The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+150% Total Magic Power) Magic Damage to all enemies in the area and freezing them for 1s (increases by 0.2s for every 100 ).
 
+## Aurora patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#aurora)June 17, 2026_▲_Buff
+
+Slightly reduced the skill cooldowns in the early-to-mid game.
+
+#### ![](/images/mlbb/skills/aurora-1.webp)Skill 1_▲_
+
+-   Cooldown6-4s→5-4s
+
+#### ![](/images/mlbb/skills/aurora-2.webp)Skill 2_▲_
+
+-   Cooldown12-8s→10-8s
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#aurora)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of Skill 2.
+
+#### Attribute_▼_
+
+-   Physical Defense Growth4.1→4
+
+#### ![](/images/mlbb/skills/aurora-1.webp)Skill 1_▼_
+
+-   Mana Cost45-70→60-85
+
+#### ![](/images/mlbb/skills/aurora-2.webp)Skill 2_▲_
+
+-   Cooldown14-11s→12-8s
+
+#### ![](/images/mlbb/skills/aurora-3.webp)Ultimate_▼_
+
+-   Mana Cost120-160→140-180
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#aurora)December 25, 2025_▲_Buff
+
+Aurora was slightly underperforming among Mages. Therefore, we've enhanced her overall ability scaling.
+
+#### ![](/images/mlbb/skills/aurora-2.webp)Skill 2_▲_
+
+-   New Effect: Gain 0.06s additional freezing time for every 100 Magic Power.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Aurora counters
 
 ### Who counters Aurora
@@ -311,3 +355,7 @@ Tier C, #102 of 133 heroes and #26 among mages. The tier counts how often the he
 What is the best build for Aurora?
 
 The most popular ranked build: Glowing Wand, Lightning Truncheon and Wishing Lantern as core items, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage, and Flicker. It wins 53.99% of matches.
+
+When was Aurora last changed?
+
+In patch 2.1.88 (June 17, 2026) Aurora was buffed.

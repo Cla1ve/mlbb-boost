@@ -1,0 +1,206 @@
+{
+ "server": "test",
+ "version": "2.1.04",
+ "slug": "2-1-04-advanced",
+ "title": "Patch Notes 2.1.04",
+ "summary": "Advanced Server update nerfing Yve lane power, buffing Vexana, Floryn, Bane and Thamuz, and adjusting Grock, Alice, control settings and free heroes.",
+ "released": "2025-07-16",
+ "sourceUpdated": "2026-06-25T03:58:52.241Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "nerf",
+     "summary": "We're glad to see that everyone likes last week's changes to Yve. However, she was too strong during the laning phase and team fights. We want to keep the frequent casting of her Skill 1 while reducing the damage dealt by her Skill to balance Yve's overall strength. Slightly reduced Skill 1 range, while enhancing Ultimate's Slow Effect.",
+     "body": "We're glad to see that everyone likes last week's changes to Yve. However, she was too strong during the laning phase and team fights.\nWe want to keep the frequent casting of her Skill 1 while reducing the damage dealt by her Skill to balance Yve's overall strength.\nSlightly reduced Skill 1 range, while enhancing Ultimate's Slow Effect.\n[Skill 1] (↓)\nCast Range: 5.7 >> 5.5\n[Skill 2] (↓)\nDamage: 105-180 +20% Magic Power >> 50-125 +10% Magic Power\n[Ultimate] (↑)\nSlow Effect When Swipe: 50% >> 60%",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "vexana",
+     "title": "Vexana",
+     "type": "buff",
+     "summary": "Fixed an issue where her Ultimate, Eternal Guard, could not trigger some equipment's effects. Meanwhile, significantly enhanced the skill's damage capability and supplemented its attribute descriptions. Removed the sight-gaining ability by Skill 2, as we found it was not that reasonable. [Skill 2] (↓)",
+     "body": "Fixed an issue where her Ultimate, Eternal Guard, could not trigger some equipment's effects. Meanwhile, significantly enhanced the skill's damage capability and supplemented its attribute descriptions.\nRemoved the sight-gaining ability by Skill 2, as we found it was not that reasonable.\n[Skill 2] (↓)\nRemoved the sight-gaining ability of the surrounding area.\n[Ultimate] (↑)\nFixed an issue where Eternal Guard could not trigger Glowing Wand and Genius Wand.\nEternal Guard's slash attacks now count as Basic Attacks and can trigger Attack Effects.\nEternal Guard's Extra Magic Power: 0 >> 80-120\nEternal Guard's Extra Physical Defense: 60-80 >> 40-60\nEternal Guard's Extra Magic Defense: 40-50 >> 40-60\nEternal Guard Movement Speed: 180 >> 240",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "buff",
+     "summary": "We've simplified the experience to share Floryn's Flower of Hope with allied heroes. Now you can directly drag to select a target ally for sharing. We've also added a feature where her Ultimate now displays real-time HP info of low-health allies, allowing you to support allied heroes in need more promptly. [Passive] (~)",
+     "body": "We've simplified the experience to share Floryn's Flower of Hope with allied heroes. Now you can directly drag to select a target ally for sharing.\nWe've also added a feature where her Ultimate now displays real-time HP info of low-health allies, allowing you to support allied heroes in need more promptly.\n[Passive] (~)\nShare method of Dew - Flower of Hope: Tap Flower of Hope, then select the target ally's avatar, and tap Flower of Hope again to confirm sharing >> Drag Flower of Hope to the target ally's avatar to share\n[Ultimate] (↑)\nAdded a feature where HP info for allies below 60% health is displayed in real-time near the\nUltimate button, making it easier for players to support allied heroes in need more promptly.",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "bane",
+     "title": "Bane",
+     "type": "buff",
+     "summary": "The charge time of Bane's Skill 2 was a bit too long, so we've shortened his charge time and extended the charge protection time to ensure the overall experience doesn't change too dramatically. Additionally, summoned sharks by Bane's Ultimate are easily avoided by enemies through agile positioning or mobility skills in current meta, so we've slightly increased the shark's movement speed to pose a greater threat to enemies.",
+     "body": "The charge time of Bane's Skill 2 was a bit too long, so we've shortened his charge time and extended the charge protection time to ensure the overall experience doesn't change too\ndramatically.\nAdditionally, summoned sharks by Bane's Ultimate are easily avoided by enemies through agile positioning or mobility skills in current meta, so we've slightly increased the shark's movement speed to pose a greater threat to enemies.\n[Skill 2] (↑)\nCharge Time: 2.5s >> 2s\nCharge Protection Time: 2.5s >> 3s\n[Ultimate] (↑)\nReverted the previous change made to the skill foreswing.\nSharks' Movement Speed: 4 >> 4.3",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "thamuz",
+     "title": "Thamuz",
+     "type": "buff",
+     "summary": "We want Thamuz's Ultimate to bring a more explosive experience! [Passive] (↑) Lava Energy Burst Chance: 10%-50% >> 10%-60%",
+     "body": "We want Thamuz's Ultimate to bring a more explosive experience!\n[Passive] (↑)\nLava Energy Burst Chance: 10%-50% >> 10%-60%\n[Ultimate] (↑)\nBase Max HP Increase: 300 >> 600",
+     "link": {
+      "type": "hero",
+      "slug": "thamuz",
+      "name": "Thamuz"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/11a7eb7d-2765-485d-a53e-9eea73fd9f72-thamuz-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "nerf",
+     "summary": "Grock's strength has increased significantly after control experience optimizations! This time, we will slightly reduce his Bonus Damage while enhancing the experience of his passive skill. [Base Attributes] (↓) Physical Defense Growth: 7.2 >> 5",
+     "body": "Grock's strength has increased significantly after control experience optimizations! This time, we will slightly reduce his Bonus Damage while enhancing the experience of his passive skill.\n[Base Attributes] (↓)\nPhysical Defense Growth: 7.2 >> 5\n[Passive] (~)\nNew Effect: If the Passive is not on cooldown, the shield will refresh after leaving combat.\nBase Bonus Damage: 8% >> 4%\n[Skill 1] (↓)\nBase Bonus Damage: 8% >> 4%",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "alice",
+     "title": "Alice",
+     "type": "nerf",
+     "summary": "Slightly reduced Alice's gains on Extra HP. [Passive] (↓) HP Regen Bonus: 4% Extra HP >> 3% Extra HP",
+     "body": "Slightly reduced Alice's gains on Extra HP.\n[Passive] (↓)\nHP Regen Bonus: 4% Extra HP >> 3% Extra HP\n[Ultimate] (↓)\nDamage Bonus: 25% Extra HP >> 20% Extra HP",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-battlefield-adjustments",
+   "title": "Other Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where Obsidia's Basic Attacks could trigger Corrosion Scythe's slow effect multiple times.",
+     "body": "Fixed an issue where Obsidia's Basic Attacks could trigger Corrosion Scythe's slow effect multiple times.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    },
+    {
+     "id": "control-settings-optimizations",
+     "title": "Control Settings Optimizations",
+     "type": "info",
+     "summary": "1- Layout optimization: reorganized and categorized by Basic Attacks, Skills, Target Selection, etc. 2- Added a Reset button: Players can now restore default settings with one tap. 3- Removed the settings for HP Lock, HP Shift, and Skill Wheels Sensity. These features will now be enabled by default.",
+     "body": "1- Layout optimization: reorganized and categorized by Basic Attacks, Skills, Target Selection, etc.\n2- Added a Reset button: Players can now restore default settings with one tap.\n3- Removed the settings for HP Lock, HP Shift, and Skill Wheels Sensity. These features will now be enabled by default.",
+     "link": {
+      "type": "system",
+      "slug": "control-settings-optimizations",
+      "name": "Control Settings Optimizations"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 07/11/2025 05:01:00 to 07/18/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Sun, Pharsa, Zhuxin, Floryn, Novaria, Atlas, Luo Yi, Baxia",
+     "body": "Server Time 07/11/2025 05:01:00 to 07/18/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Sun, Pharsa, Zhuxin, Floryn, Novaria, Atlas, Luo Yi, Baxia",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  },
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "thamuz": {
+   "passive": "Grand Lord Lava",
+   "skill_1": "Molten Scythes",
+   "skill_2": "Chasm Trample",
+   "ultimate": "Cauterant Inferno"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  }
+ }
+}

@@ -1,0 +1,798 @@
+{
+ "server": "test",
+ "version": "1.8.68",
+ "slug": "1-8-68-advanced",
+ "title": "Patch Notes 1.8.68 — Advance Server",
+ "summary": "",
+ "released": "2024-03-14",
+ "sourceUpdated": "2026-10-30T10:01:59.472Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on March 14, 2024",
+     "type": "new",
+     "summary": "Advanced server update released on March 14, 2024",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "After much discussion with you in Layla's Workshop, the first version of our equipment adjustments will be available on",
+     "type": "info",
+     "summary": "After much discussion with you in Layla's Workshop, the first version of our equipment adjustments will be available on the Advanced Server with this update.",
+     "body": "We have primarily optimized existing equipment and introduced several new pieces of equipment, including adaptive ones, to provide a more diverse set of choices for heroes of each class.\nFor a better experience with the new equipment, your previous equipment setups with optimized equipment will be reset to default. We have also changed most of the default setups to match the equipment adjustments.\nPlease feel free to send us feedback through Layla's Workshop and other channels. We will also continue to make adjustments to equipment effects, stats, icons, and in-game visual effects.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-sky-piercer-new",
+   "title": "Sky Piercer (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-sky-piercer-new-1",
+     "title": "We want to give Assassins a riskier but more rewarding choice to make the early game fight more intense.",
+     "type": "info",
+     "summary": "We want to give Assassins a riskier but more rewarding choice to make the early game fight more intense.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-attribute",
+   "title": "Equipment Attribute",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+60 Adaptive Attack",
+     "type": "info",
+     "summary": "+60 Adaptive Attack",
+     "body": "+20 Movement Speed",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-2",
+     "title": "Unique Passive",
+     "type": "info",
+     "summary": "Lethality]",
+     "body": "Lethality]\nAfter dealing damage to an enemy hero, executes the hero if their HP is lower than 5%.\nGains 10 stacks of Lethality for each kill and loses 8 stacks for each death. Each stack of Lethality increases the HP threshold of the execute effect by 0.1%, stacking up 70 times.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+30 Physical Attack",
+     "type": "info",
+     "summary": "+30 Physical Attack",
+     "body": "+20% Attack Speed\n+15% Crit Chance",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+70 Magic Power",
+     "type": "info",
+     "summary": "+70 Magic Power",
+     "body": "+10% Cooldown Reduction",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+40 Adaptive Attack",
+     "type": "info",
+     "summary": "+40 Adaptive Attack",
+     "body": "+600 Max HP\n+10% Cooldown Reduction\n+15% Spell Vamp",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Demonize] (Reworked)",
+     "body": "Demonize] (Reworked)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-3",
+     "title": "When HP drops below 40%, gains 600",
+     "type": "info",
+     "summary": "2000 Shield (scales with level) and reduces the skill cooldown by 2s. The effect has a 60s cooldown.",
+     "body": "2000 Shield (scales with level) and reduces the skill cooldown by 2s. The effect has a 60s cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+800 Max HP",
+     "type": "info",
+     "summary": "+800 Max HP",
+     "body": "+20 Physical Defense\n+20 Magic Defense\n+20 Movement Speed",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Thunderbolt] (Reworked)",
+     "body": "Thunderbolt] (Reworked)\nEvery 4 seconds, the next Basic Attack will deal an extra 50 + 100% Physical Defense + 100% Magic Defense true damage to the target and surrounding enemies, along with a brief but powerful slow by 99%.\nEach hit on an enemy hero will permanently increase Hybrid Defense by 1.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+45 Magic Power",
+     "type": "info",
+     "summary": "+45 Magic Power",
+     "body": "+400 Max HP\n+800 Max Mana",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+30 Adaptive Attack",
+     "type": "info",
+     "summary": "+30 Adaptive Attack",
+     "body": "+600 Max HP\n+15% Cooldown Reduction",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+60 Adaptive Attack",
+     "type": "info",
+     "summary": "+60 Adaptive Attack",
+     "body": "+400 Max HP\n+5% Cooldown Reduction",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+30 Adaptive Attack",
+     "type": "info",
+     "summary": "+30 Adaptive Attack",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+90 Magic Power",
+     "type": "info",
+     "summary": "+90 Magic Power",
+     "body": "[Price] (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-2",
+     "title": "Price",
+     "type": "info",
+     "summary": "3000 >> 2100",
+     "body": "3000 >> 2100",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-3",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Guard] (Reworked)",
+     "body": "Guard] (Reworked)\nGains a 800 +10%Magic Power) Shield that will regenerate 30s after being damaged. The Shield also grants 30 Movement Speed while it lasts and 150 Movement Speed for 1s after it breaks.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-malefic-gun-new",
+   "title": "Malefic Gun (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-malefic-gun-new-1",
+     "title": "We want to optimize Marksmen's Basic Attack experience and allow some to make use of their Attack Range and movement to",
+     "type": "info",
+     "summary": "We want to optimize Marksmen's Basic Attack experience and allow some to make use of their Attack Range and movement to dish out damage in teamfights safely.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-active-skill-malefic-energy",
+   "title": "Active Skill - Malefic Energy",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-active-skill-malefic-energy-1",
+     "title": "Increases Attack Range by 15% units for 2s. The duration resets each time a Basic Attack hits a hero. The effect has a 7",
+     "type": "info",
+     "summary": "Increases Attack Range by 15% units for 2s. The duration resets each time a Basic Attack hits a hero. The effect has a 70s cooldown.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-zeal",
+   "title": "Unique Passive - Zeal",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-zeal-1",
+     "title": "Basic Attacks grant 10% Movement Speed for 1s.",
+     "type": "info",
+     "summary": "Basic Attacks grant 10% Movement Speed for 1s.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-pandoras-box-new",
+   "title": "Pandora's Box (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-pandoras-box-new-1",
+     "title": "Mages don't have equipment that deals impressive damage to high HP heroes, so we added this equipment that hopefully won",
+     "type": "new",
+     "summary": "Mages don't have equipment that deals impressive damage to high HP heroes, so we added this equipment that hopefully won't do too much damage to squishy heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-seeker",
+   "title": "Unique Passive - Seeker",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-seeker-1",
+     "title": "For every 300 Magic Damage dealt to an enemy hero, a projectile is launched at the enemy hero, dealing True Damage equal",
+     "type": "info",
+     "summary": "For every 300 Magic Damage dealt to an enemy hero, a projectile is launched at the enemy hero, dealing True Damage equal to 1% of their Max HP.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-glowing-wand-necklace-of-durance-merge",
+   "title": "Glowing Wand & Necklace of Durance (Merge)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-glowing-wand-necklace-of-durance-merge-1",
+     "title": "Glowing Wand's effects are too simple without the damage increase, while Necklace of Durance pales in comparison to the",
+     "type": "buff",
+     "summary": "Glowing Wand's effects are too simple without the damage increase, while Necklace of Durance pales in comparison to the other two pieces of Regen Reduction equipment. Therefore, we removed Necklace of Durance and added its effects to Glowing Wand.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-glowing-wand-necklace-of-durance-merge-2",
+     "title": "[Unique Passive",
+     "type": "new",
+     "summary": "Lifebane] (New)",
+     "body": "Lifebane] (New)\nDealing damage to a target will reduce the Shield and HP Regen effects on them to 50% of normal for 3s.\n[Price] (↓)\n1950 >> 2150",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-queens-wings-bloodlust-axe-merge",
+   "title": "Queen's Wings & Bloodlust Axe (Merge)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-queens-wings-bloodlust-axe-merge-1",
+     "title": "We removed Bloodlust Axe and added its effects to Queen's Wings, which will hopefully fit more Fighters and help them pe",
+     "type": "new",
+     "summary": "We removed Bloodlust Axe and added its effects to Queen's Wings, which will hopefully fit more Fighters and help them perform low-HP outplays.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-thunder-belt-reworked",
+   "title": "Thunder Belt (Reworked)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-thunder-belt-reworked-1",
+     "title": "We want the new Thunder Belt to match more Tank Fighters instead of other heroes and provide enough damage.",
+     "type": "new",
+     "summary": "We want the new Thunder Belt to match more Tank Fighters instead of other heroes and provide enough damage.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-twilight-armor-reworked",
+   "title": "Twilight Armor (Reworked)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-twilight-armor-reworked-1",
+     "title": "We want to improve the versatility of Twilight Armor against burst damage.",
+     "type": "info",
+     "summary": "We want to improve the versatility of Twilight Armor against burst damage.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-twilight-armor-reworked-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Twilight (Reworked)",
+     "body": "Twilight (Reworked)\nUpon taking more than 800 damage in a single instance, the excess damage beyond that amount is reduced by (0.4% of Max HP)% without cooldown (applies to enemy damage only).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-clock-of-destiny-reworked",
+   "title": "Clock of Destiny (Reworked)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-clock-of-destiny-reworked-1",
+     "title": "Hopefully the new Clock of Destiny will help Magic heroes who need both damage and durability, and we also find equipmen",
+     "type": "new",
+     "summary": "Hopefully the new Clock of Destiny will help Magic heroes who need both damage and durability, and we also find equipment that grows slowly over time is not suitable for fast-paced gameplay.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-unique-passive-destiny",
+   "title": "Unique Passive - Destiny",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-unique-passive-destiny-1",
+     "title": "Gains 5",
+     "type": "info",
+     "summary": "12 Hybrid Defense (scales with level) each time dealing Magic Damage, stacking up to 6 times for 3s (can gain 1 stack every 0.4s).",
+     "body": "12 Hybrid Defense (scales with level) each time dealing Magic Damage, stacking up to 6 times for 3s (can gain 1 stack every 0.4s).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-dominance-ice",
+   "title": "Dominance Ice (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-dominance-ice-1",
+     "title": "We want it to have similar counter effects for Fighters and Marksmen that rely on Attack Speed.",
+     "type": "info",
+     "summary": "We want it to have similar counter effects for Fighters and Marksmen that rely on Attack Speed.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-dominance-ice-2",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Arctic Cold] (~)",
+     "body": "Arctic Cold] (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-dominance-ice-3",
+     "title": "Triggering Condition",
+     "type": "info",
+     "summary": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "body": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-dominance-ice-4",
+     "title": "Attack Speed Reduction",
+     "type": "info",
+     "summary": "70% >> 80%",
+     "body": "70% >> 80%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-dominance-ice-5",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Lifebane] (~)",
+     "body": "Lifebane] (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-dominance-ice-6",
+     "title": "Triggering Condition",
+     "type": "info",
+     "summary": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "body": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-black-ice-shield",
+   "title": "Black Ice Shield (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-black-ice-shield-1",
+     "title": "[Unique Passive",
+     "type": "info",
+     "summary": "Arctic Cold] (~)",
+     "body": "Arctic Cold] (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-black-ice-shield-2",
+     "title": "Triggering Condition",
+     "type": "info",
+     "summary": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "body": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-black-ice-shield-3",
+     "title": "Attack Speed Reduction",
+     "type": "info",
+     "summary": "85% >> 90%",
+     "body": "85% >> 90%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-fleeting-time",
+   "title": "Fleeting Time (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-fleeting-time-1",
+     "title": "We want it to be an option for Physical and even Tank heroes, as it can also provide enough Cooldown Reduction for Tanks",
+     "type": "info",
+     "summary": "We want it to be an option for Physical and even Tank heroes, as it can also provide enough Cooldown Reduction for Tanks as well.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-rename-winter-truncheon-to-winter-crown",
+   "title": "Rename Winter Truncheon to Winter Crown",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-rename-winter-truncheon-to-winter-crown-1",
+     "title": "We want it to be an option for Physical heroes.",
+     "type": "info",
+     "summary": "We want it to be an option for Physical heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-expert-gloves-new",
+   "title": "Expert Gloves (New)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-expert-gloves-new-1",
+     "title": "We added a new component to some adaptive equipment.",
+     "type": "new",
+     "summary": "We added a new component to some adaptive equipment.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-builds",
+   "title": "Builds",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-builds-1",
+     "title": "Sky Piercer, Winter Crown, Fleeting Time, Queen's Wings",
+     "type": "info",
+     "summary": "Sky Piercer, Winter Crown, Fleeting Time, Queen's Wings",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-blood-wings-reworked",
+   "title": "Blood Wings (Reworked)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-blood-wings-reworked-1",
+     "title": "We want it to better improve Mages' durability at a lower price, making it available in early and mid game.",
+     "type": "nerf",
+     "summary": "We want it to better improve Mages' durability at a lower price, making it available in early and mid game.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-holy-crystal",
+   "title": "Holy Crystal (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-holy-crystal-1",
+     "title": "We need new Mage equipment to provide lots of Magic Power after lowering the price of Blood Wings.",
+     "type": "new",
+     "summary": "We need new Mage equipment to provide lots of Magic Power after lowering the price of Blood Wings.",
+     "body": "[Attributes] (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-holy-crystal-2",
+     "title": "Magic Power",
+     "type": "info",
+     "summary": "100 >> 185",
+     "body": "100 >> 185\n[Price] (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-holy-crystal-3",
+     "title": "Price",
+     "type": "info",
+     "summary": "2100 >> 3000",
+     "body": "2100 >> 3000\n[Build Path] (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-holy-crystal-4",
+     "title": "Magic Wand Needed",
+     "type": "info",
+     "summary": "2 >> 3",
+     "body": "2 >> 3",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-ogre-tomahawk",
+   "title": "Ogre Tomahawk (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-ogre-tomahawk-1",
+     "title": "We removed the Passive and lowered the price to add it to more Build Paths.",
+     "type": "removed",
+     "summary": "We removed the Passive and lowered the price to add it to more Build Paths.",
+     "body": "[Attributes] (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-ogre-tomahawk-2",
+     "title": "Physical Attack",
+     "type": "info",
+     "summary": "30 >> 25",
+     "body": "30 >> 25\n[Price] (↑)\n790 >> 650",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-ogre-tomahawk-3",
+     "title": "[Unique Passive",
+     "type": "removed",
+     "summary": "Angry] (Removed)",
+     "body": "Angry] (Removed)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-endless-battle",
+   "title": "Endless Battle (~)",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-endless-battle-1",
+     "title": "To match the adjustments made to Ogre Tomahawk, we want heroes that use this as core equipment to build faster.",
+     "type": "buff",
+     "summary": "To match the adjustments made to Ogre Tomahawk, we want heroes that use this as core equipment to build faster.",
+     "body": "[Attributes] (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-endless-battle-2",
+     "title": "Physical Attack",
+     "type": "info",
+     "summary": "65 >> 60",
+     "body": "65 >> 60\n[Price] (↑)\n2470 >> 2330",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-war-axe",
+   "title": "War Axe (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-war-axe-1",
+     "title": "Added Ogre Tomahawk to the Build Path.",
+     "type": "new",
+     "summary": "Added Ogre Tomahawk to the Build Path.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-blade-of-the-heptaseas",
+   "title": "Blade of the Heptaseas (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-blade-of-the-heptaseas-1",
+     "title": "Added Ogre Tomahawk to the Build Path.",
+     "type": "new",
+     "summary": "Added Ogre Tomahawk to the Build Path.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "1",
+     "type": "removed",
+     "summary": "Removed the Basic Attack button's feature to switch targets by tapping in different directions.",
+     "body": "Removed the Basic Attack button's feature to switch targets by tapping in different directions.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "2",
+     "type": "fix",
+     "summary": "Fixed an issue where the Closest Target in Controls wouldn't take effect on skills.",
+     "body": "Fixed an issue where the Closest Target in Controls wouldn't take effect on skills.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "3",
+     "type": "fix",
+     "summary": "Fixed the incorrect skill filter ranges during smart casting:",
+     "body": "Fixed the incorrect skill filter ranges during smart casting:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "a) Fixed an issue where some target",
+     "type": "fix",
+     "summary": "locking skills couldn't pursue enemies, e.g. Eudora's Ultimate.",
+     "body": "locking skills couldn't pursue enemies, e.g. Eudora's Ultimate.\nb) Fixed an issue where some AOE skills couldn't correctly filter the furthest enemy, e.g. Pharsa's Ultimate.\nc) Fixed an issue where some AOE skills' filter ranges were too long, e.g. Ixia's Skill 1.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "d) Fixed an issue where some target",
+     "type": "fix",
+     "summary": "locking skills' pursue ranges were too long, e.g. Lunox's Skill 1.",
+     "body": "locking skills' pursue ranges were too long, e.g. Lunox's Skill 1.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/15/2024 05:00:00 to 03/22/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 03/15/2024 05:00:00 to 03/22/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-aulus-zhask-esmeralda-minsitthar-benedetta-melissa-alice-harley",
+   "title": "Aulus, Zhask, Esmeralda, Minsitthar, Benedetta, Melissa, Alice, Harley",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-aulus-zhask-esmeralda-minsitthar-benedetta-melissa-alice-harley-1",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Brody, Claude, Vexana, Xavier, Lunox, Arlott",
+     "body": "Brody, Claude, Vexana, Xavier, Lunox, Arlott",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

@@ -1,0 +1,282 @@
+{
+ "server": "live",
+ "version": "1.7.82b",
+ "slug": "1-7-82b-original",
+ "title": "Patch Notes 1.7.82b — Original Server",
+ "summary": "",
+ "released": "2023-06-04",
+ "sourceUpdated": "2026-11-02T13:30:58.713Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "After evaluating the performance of heroes in MPL and Ranked matches since the last update, we decided to adjust certain",
+     "type": "adjust",
+     "summary": "After evaluating the performance of heroes in MPL and Ranked matches since the last update, we decided to adjust certain heroes, hoping to bring a more balanced, competitive experience to our players.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Balmond",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're adjusting Balmond's Ultimate to be more suited as a finisher that all heroes should be wary of.\n[Skill 1]\nSlow Effect: 30% >> 60%\n[Ultimate]\nDamage: 400 + 60% of Total Physical Attack + 20%-30% of enemy's Lost HP >> 150 + 70% of Total Physical Attack + 30%-45% of enemy's Lost HP.\nRemoved the slow effect.",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Joy",
+     "type": "adjust",
+     "summary": null,
+     "body": "Joy is still putting too much pressure on her opponents in the early to mid game with little effort.\n[Passive]\nDamage: 200 + 80% Magic Power >> 100 + 100% Magic Power\n[Ultimate]\nBase Damage: 180-270 >> 150-270",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Arlott",
+     "type": "adjust",
+     "summary": null,
+     "body": "Further reduced the damage potential of a Defense build Arlott.\n[Skill 2]\nBase Damage: 135-335 >> 110-310",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Wanwan",
+     "type": "adjust",
+     "summary": null,
+     "body": "The recent Basic Attack updates have greatly enhanced Wanwan's ability to dash continuously, giving her too much mobility and survivability in the late game so we're nerfing this aspect for balance.\n[Passive]\nSlightly lower the Movement Speed bonus gained from her Attack Speed.",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Novaria",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have noticed that it was extremely difficult to deal max damage with Novaria's Skill 2, so we decide to optimize this while not changing her overall damage. We also increased her Ultimate's cooldown to lower her pickrate and banrate in high rank games.\n[Skill 2]\nSlightly reduced the distance required for the sphere to gain a stack of damage buff. (You will gain 1 more stack on average compared with before.)\nBase Damage and Magic Damage Bonus: 260-385 + 50% Magic Power >> 230-340 + 45% Magic Power\n[Ultimate]\nCD: 45-35s >> 56-48s\nMana Cost: 150-0 >> 100-0",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": null,
+     "body": "Angela has been a bit weak lately, so we hope to strengthen her single-target protection ability.\n[Ultimate]\nBase Shield: 1200-1800 >> 1200-2400",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Bane",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reduced how fast Bane could kill the Turtle in the early to mid game.\n[Passive]\nPercent damage dealt based on enemy's Max HP: 5 (+0.2 x Hero Level) % >> 3.5 + (0.3 x Hero Level) %\nDamage Cap against Creeps: 500 >> 200 + 20 x Hero Level.",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Gloo",
+     "type": "adjust",
+     "summary": null,
+     "body": "The damage growth for Gloo's Skill 1 was too high, so we decide to reduce the damage of the first hit while maintaining the current damage of Goo explosion. We hope to reduce Gloo's damage in the mid game with these changes.\n[Skill 1]\nBase Damage: 100-200 >> 80 at All levels",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Antique Cuirass",
+     "type": "adjust",
+     "summary": null,
+     "body": "Most heroes who rely on Physical Damage skills have a high damage base, so we hope the following changes will make these equipment a stronger counter against them.\nUnique Passive - Deter\nWhen hit by a skill, reduces the attacker's Physical Attack by 8% >> reduces the attacker's Physical Damage by 6%.",
+     "link": {
+      "type": "item",
+      "slug": "antique-cuirass",
+      "name": "Antique Cuirass"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1fd3c5df-c6a8-4382-ac1a-4484aa92013a-antique-cuirass-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Dreadnaught Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "Unique Passive - Deter\nWhen hit by a skill, reduces the attacker's Physical Attack by 5% >> reduces the attacker's Physical Damage by 4%.",
+     "link": {
+      "type": "item",
+      "slug": "dreadnaught-armor",
+      "name": "Dreadnaught Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/57785dfd-c978-40ca-bd91-050243dea8dd-dreadnaught-armor-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where Amon's Ultimate was dealing incorrect damage in rare cases.",
+     "type": "fix",
+     "summary": "Fixed an issue where Amon's Ultimate was dealing incorrect damage in rare cases.",
+     "body": "Fixed an issue where Amon's Ultimate was dealing incorrect damage in rare cases.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Fixed an issue where Alpha's Ultimate had an increased stun duration in rare cases.",
+     "type": "buff",
+     "summary": "Fixed an issue where Alpha's Ultimate had an increased stun duration in rare cases.",
+     "body": "Fixed an issue where Alpha's Ultimate had an increased stun duration in rare cases.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-3",
+     "title": "Fixed an issue where Joy's Ultimate showed an inconsistent cooldown time between Active mode and Inactive mode.",
+     "type": "fix",
+     "summary": "Fixed an issue where Joy's Ultimate showed an inconsistent cooldown time between Active mode and Inactive mode.",
+     "body": "Fixed an issue where Joy's Ultimate showed an inconsistent cooldown time between Active mode and Inactive mode.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-4",
+     "title": "Fixed an issue where Freya's Skill 2 could not be cast in rare cases.",
+     "type": "fix",
+     "summary": "Fixed an issue where Freya's Skill 2 could not be cast in rare cases.",
+     "body": "Fixed an issue where Freya's Skill 2 could not be cast in rare cases.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-5",
+     "title": "Fixed an issue with Silvanna's Skill 2's description being incorrectly displayed.",
+     "type": "fix",
+     "summary": "Fixed an issue with Silvanna's Skill 2's description being incorrectly displayed.",
+     "body": "Fixed an issue with Silvanna's Skill 2's description being incorrectly displayed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-6",
+     "title": "Fixed an issue where the tasks in Hero Mastery Code could not be completed for certain heroes.",
+     "type": "fix",
+     "summary": "Fixed an issue where the tasks in Hero Mastery Code could not be completed for certain heroes.",
+     "body": "Fixed an issue where the tasks in Hero Mastery Code could not be completed for certain heroes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  }
+ }
+}

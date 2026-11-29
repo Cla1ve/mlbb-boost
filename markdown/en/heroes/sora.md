@@ -27,7 +27,7 @@ Ban rate
 
 3.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -334,6 +334,76 @@ Swipe left to ascend into Thunder for 10s. Sora gains a brief bonus Movement Spe
 
 Swipe right to ascend into Torrent for 10s. Sora gains Control Immunity. After a short delay, he pulls nearby enemies in and deals 250 (+8% Max HP) Physical Damage.
 
+## Sora patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#sora)November 19, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/sora-1.webp)Skill 1_◆_
+
+-   Strike's Base Damage140/156/172/188/204/220→130/150/175/205/240/280
+-   Lunge's Base Damage240/280/320/360/400/440→220/260/308/364/428/500
+
+#### ![](/images/mlbb/skills/sora-3.webp)Ultimate_◆_
+
+-   Base Damage per Hit When Ascending Into Thunder140/170/200→120/165/240
+-   Strike Damage Per Hit (Thunder Form)60/80/100 (+ 40% Total Physical Attack)→88/121/176 (+ 30% Total Physical Attack)
+-   Base Damage per Hit When Ascending Into Torrent250/350/450→250/350/500
+-   Strike Damage Per Hit (Torrent Form)100/125/150 (+ 6% Total HP)→120/165/240 (+ 5% Total HP)
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#sora)April 22, 2026_▼_Nerf
+
+Although slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.
+
+#### Windstride - Thunder Rush_▼_
+
+-   Base Damage on Hit140-200 (+ 55% Total Physical Attack)→120-180 (+ 45% Total Physical Attack)
+-   Extra Damage140-200 (+ 8% Total HP)→120-180 (+ 6% Total HP)
+
+#### ![](/images/mlbb/skills/sora-3.webp)Ultimate_▼_
+
+-   Cooldown - Thunder24s-16s→32s-24s
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#sora)January 28, 2026_▼_Nerf
+
+Sora's Crowd Control should be decisive and used at key moments, while his entry capabilities should be frequent and fatal. Therefore, we've adjusted the cooldown of his Ultimate in different forms.
+
+#### ![](/images/mlbb/skills/sora-3.webp)Ultimate_▼_
+
+-   Torrent Form's Cooldown24-16s→32-24s
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#sora)December 25, 2025_✦_New
+
+Hero Feature: Adaptable cloud warrior with multiple combat styles.
+
+#### ![](/images/mlbb/skills/sora-0.webp)Passive - Mystic Surge
+
+-   Sora can use his Ultimate to switch between Tank and Assassin styles. After ascending, dealing damage to heroes grants Cloudstep stacks that unlock different Ultimate effects.
+-   Tank Style: Physical Attack converts to Max HP proportionally.
+-   Assassin Style: Converts a portion of Max HP into Physical Attack.
+
+#### ![](/images/mlbb/skills/sora-1.webp)Skill 1 - Sundering Strike
+
+-   Sora strikes twice, dealing Physical Damage, then lunges forward and follows up with a straight punch.
+-   Tank Style: Cannot move freely during the skill. Stuns the target when lunging forward.
+-   Assassin Style: Can move freely during the skill. Deals 2 additional strikes and extends the range of the lunge.
+
+#### ![](/images/mlbb/skills/sora-2.webp)Skill 2 - Skyfall
+
+-   Sora leaps forward, stops when hitting an enemy hero or reaching max range to deal Physical Damage and slow the enemy.
+-   Tank Style: The leap knocks enemies Airborne and knocks them back to the landing point. Landing at max range also knocks nearby enemies Airborne.
+-   Assassin Style: The leap passes through the enemy hero and deals large AOE Damage and slows the enemies when reaching max range, and can be cast again within a short duration on hit.
+
+#### ![](/images/mlbb/skills/sora-3.webp)Skill 3 - Shifting Skies
+
+-   When fully stacked, swipe right to ascend into Tank Style. And after a brief delay, deals Physical Damage to all nearby enemies and pulls them in with a spinning vortex.
+-   When fully stacked, swipe left to ascend into Assassin style. Gains a brief bonus Movement Speed and becomes untargetable, then continuously deals Physical Damage to all nearby enemies.
+-   Stormbind (Tank Style Ultimate): Sora leaps and strikes the target area 5 times, stunning enemies. He can move freely during this skill.
+-   Heaven's Wrath (Assassin Style Ultimate): Sora leaps and strikes the target area 15 times. He can move freely during this skill.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Sora counters
 
 ### Who counters Sora
@@ -385,3 +455,7 @@ Tier B, #33 of 133 heroes and #11 among fighters. The tier counts how often the 
 What is the best build for Sora?
 
 The most popular ranked build: Queen's Wings, Oracle and Dominance Ice as core items, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast, and Flicker. It wins 54.19% of matches.
+
+When was Sora last changed?
+
+In patch 2.1.67 (April 22, 2026) Sora was nerfed. The test server (2.2.34) already has another adjusted coming.

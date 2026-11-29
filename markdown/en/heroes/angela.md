@@ -27,7 +27,7 @@ Ban rate
 
 11.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -328,6 +328,52 @@ Angela begins channeling, applying a 600 (+150% Total Magic Power) shield to the
 
 Angela can cast this skill again to cancel the channeling or detach herself from the allied hero. The attaching state will end early if the allied hero is killed.
 
+## Angela patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#angela)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/angela-3.webp)Skill 3
+
+-   When Angela attaches to an ally, her minimap portrait immediately disappears. A marker on the ally’s portrait shows who is carrying her.
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#angela)June 17, 2026_▲_Buff
+
+Optimized the Mana Cost of her skills.
+
+#### ![](/images/mlbb/skills/angela-1.webp)Skill 1_▲_
+
+-   Mana Cost60-110→60-85
+
+#### ![](/images/mlbb/skills/angela-2.webp)Skill 2_▲_
+
+-   Mana Cost90-140→90-115
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#angela)December 25, 2025_◆_Adjusted
+
+Increased the duration of Angela's Ultimate when attached to allies and the cast frequency of Skill 1. Additionally, the cooldown now runs while attached.
+
+To balance, we've reduced the Movement Speed boost of the Passive and increased the cooldown of the Ultimate.
+
+#### ![](/images/mlbb/skills/angela-0.webp)Passive_▼_
+
+-   Movement Speed Boost per Stack7.5%→5%
+
+#### ![](/images/mlbb/skills/angela-1.webp)Skill 1_▲_
+
+-   Cooldown7s→8s
+-   New Effect: When attached, this skill's cooldown is reduced by 50%.
+
+#### ![](/images/mlbb/skills/angela-3.webp)Ultimate_◆_
+
+-   Cooldown20s→60s
+-   Attaching State Duration12s→20s
+-   Shield Duration6s→the shield remains until detached
+-   Adjusted the cooldown mechanics to start immediately after casting the Ultimate.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Angela counters
 
 ### Who counters Angela
@@ -379,3 +425,7 @@ Tier B, #36 of 133 heroes and #9 among supports. The tier counts how often the h
 What is the best build for Angela?
 
 The most popular ranked build: Flask of the Oasis, Glowing Wand and Enchanted Talisman as core items, the Support emblem with Inspire, Bargain Hunter and Focusing Mark, and Flicker. It wins 56.70% of matches.
+
+When was Angela last changed?
+
+In patch 2.1.88 (June 17, 2026) Angela was buffed. The test server (2.2.36) already has another adjusted coming.

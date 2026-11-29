@@ -27,7 +27,7 @@ Ban rate
 
 34.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -332,6 +332,49 @@ Unlocked when an enemy hero reaches max Sticky stacks. Gloo attaches itself to t
 
 While attached, Gloo's Basic Attacks deal 30 (+50% Total Magic Power) (+6% Extra Max HP) Magic Damage, and it transfers 60% of the damage it takes (excluding Turret damage) to the host. If the host dies while Gloo is attached, this skill's cooldown is reduced to 5s.
 
+## Gloo patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#gloo)November 11, 2026_▼_Nerf
+
+We've noticed that Gloo was somewhat too strong, making it difficult for opponents to counter him. We've decided to reduce his strength.
+
+#### ![](/images/mlbb/skills/gloo-1.webp)Skill 1_▼_
+
+-   Immobilizing Time0.8s→0.6s
+-   Explosion Damage250-400 (+12% Extra HP)→230-380 (+11% Extra HP)
+
+#### ![](/images/mlbb/skills/gloo-3.webp)Skill 3_▼_
+
+-   Damage Transfer Ratio80%→60%
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#gloo)June 17, 2026_▼_Nerf
+
+Gloo has been sitting high on the win rate and ban rate leaderboards for too long. We've decided to make some adjustments to free him from the ban list.
+
+#### ![](/images/mlbb/skills/gloo-1.webp)Skill 1_▼_
+
+-   Explosion Base Damage300-450→250-400
+
+#### ![](/images/mlbb/skills/gloo-3.webp)Ultimate_▼_
+
+-   Attached Regen25%-30% Total HP→20%-30% Total HP
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#gloo)April 22, 2026_◆_Adjusted
+
+#### Lane_◆_
+
+-   LaneExp Lane / Roaming→Roaming / Exp Lane
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#gloo)March 11, 2026_▼_Nerf
+
+Gloo was exceptionally durable given his high damage, making him frustrating to play against.
+
+#### ![](/images/mlbb/skills/gloo-0.webp)Passive_▼_
+
+-   Damage Reduction per Stack4%→3%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Gloo counters
 
 ### Who counters Gloo
@@ -383,3 +426,7 @@ Tier A, #18 of 133 heroes and #7 among tanks. The tier counts how often the hero
 What is the best build for Gloo?
 
 The most popular ranked build: Cursed Helmet, Glowing Wand and Oracle as core items, the Common emblem with Agility, Wilderness Blessing and Brave Smite, and Flameshot. It wins 57.17% of matches.
+
+When was Gloo last changed?
+
+In patch 2.2.23 (November 11, 2026) Gloo was nerfed.

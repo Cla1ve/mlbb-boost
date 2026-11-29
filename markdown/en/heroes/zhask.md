@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -346,6 +346,30 @@ Zhask selects a target area to summon an enhanced Nightmaric Spawn and fuses wit
 
 **Use Again:** Zhask immediately gets off the Nightmaric Spawn and loses enhancement.
 
+## Zhask patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#zhask)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of the Ultimate.
+
+#### Attributes_▲_
+
+-   Base HP2280→2380
+-   Base Physical Defense15→17
+-   Physical Defense Growth3.5→4
+-   Movement Speed240→250
+
+#### ![](/images/mlbb/skills/zhask-3.webp)Skill 3_▲_
+
+-   Mana Cost60-120→60-105
+
+#### ![](/images/mlbb/skills/zhask-4.webp)Ultimate_▲_
+
+-   Cooldown60-50s→48-40s
+-   Mana Cost100-200→120-180
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Zhask counters
 
 ### Who counters Zhask
@@ -397,3 +421,7 @@ Tier C, #107 of 133 heroes and #27 among mages. The tier counts how often the he
 What is the best build for Zhask?
 
 The most popular ranked build: Glowing Wand, Genius Wand and Holy Crystal as core items, the Mage emblem with Rupture, Bargain Hunter and Impure Rage, and Flicker. It wins 58.57% of matches.
+
+When was Zhask last changed?
+
+In patch 2.1.61 (March 11, 2026) Zhask was buffed.

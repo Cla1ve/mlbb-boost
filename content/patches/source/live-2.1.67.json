@@ -1,0 +1,1207 @@
+{
+ "server": "live",
+ "version": "2.1.67",
+ "slug": "2-1-67-original",
+ "title": "Patch Notes 2.1.67 — Original Server",
+ "summary": "",
+ "released": "2026-04-22",
+ "sourceUpdated": "2026-10-30T10:02:05.408Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on April 22, 2026",
+     "type": "new",
+     "summary": "Original server update released on April 22, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we've adjusted the durability attributes of Gold Lane Marksmen based on their early-game laning strength",
+     "type": "nerf",
+     "summary": "In this patch, we've adjusted the durability attributes of Gold Lane Marksmen based on their early-game laning strength and late-game power. Those with strong early-game laning capabilities have lower base durability, while those with high late-game mobility or long range have lower durability growth. We've also adjusted their base Movement Speed attribute based on their mobility.",
+     "body": "We've also adjusted Mana Costs for most Gold Lane Marksmen so they are closer to the average Mana Costs of Marksmen.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Aulus",
+     "type": "adjust",
+     "summary": null,
+     "body": "A sustained Fighter who weaves Basic Attacks between skills. In this revamp design for Aulus, we aim to resolve the following issues and make optimizations: 1. Aulus was too reliant on Basic Attacks and lacked pursuit ability. Therefore, we have added a high-damage movement skill to improve his early-game strength and late-game pursuit ability. 2. Aulus's Ultimate feels disconnected from his other skills. In this revamp, we've given him a brand-new Ultimate to improve his ability to charge into battle and slay enemies. 3. We've added new mechanics to Skill 1 to give it higher potential.\n[Passive] (~)\nFighting Spirit: Aulus adds a stack of [Fighting Spirit] to his axe every second after dealing damage to any unit, increasing his attack speed. His Basic Attacks are enhanced when reaching full stacks.\n[Skill 1] (~)\nAulus, Charge!: Aulus increases his Movement Speed. If Aulus does not receive high-level control effects within 2s, he gains Control Immunity for the remaining duration.\n[Skill 2] (~)\nThe Power of Axe: Aulus slashes enemies in a fan-shaped area, dealing damage and slowing them. Upon hitting an enemy, he can cast this skill again to dash forward and deal damage to the target area.\n[Ultimate] (~)\nCleaving Axe: Aulus repeatedly swings his axe at nearby enemies. After 4 strikes, Aulus briefly charges before unleashing a wider, higher-damage slash.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Marcel",
+     "type": "adjust",
+     "summary": null,
+     "body": "We've optimized Marcel's Ultimate to reduce negative effects on his allies.\n[Passive] (↓)\nFrozen Moment's Duration: 0.5s >> 0.4s\n[Ultimate] (↑)\nNew Effect: Allies with the Platinum Snap's shield will not be affected by Golden Hour.",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Dyrroth",
+     "type": "buff",
+     "summary": null,
+     "body": "Experience optimization: To save Dyrroth the trouble of intentionally accumulating Rage in mid-and-late-game. To improve Dyrroth's power curve during the laning phase, we've adjusted his main skill to Skill 1.\n[Passive] (↑)\nNew Effect: Recovers 2%-5% Rage per second (scales with level).\nCircle Strike Damage: 160% Total Physical Attack >> 150%-180% Total Physical Attack (scales with level)\nRegen Effect: 20 + 8% of Max HP >> 7%-10% of Max HP (scales with level)\n[Skill 1] (↑)\nCooldown: 5s >> 6-4s\nBase Damage: 200-450 >> 240-520\n[Skill 2] (~)\nCooldown: 8-4s >> 6s",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Harith",
+     "type": "buff",
+     "summary": null,
+     "body": "We have slightly adjusted Harith's power curve while maintaining his strong early-to-mid game performance, enabling him to take on the Jungler role.\n[Attributes] (↑)\nBase HP: 2280 >> 2260\nHP Growth: 155 >> 160\nBase Physical Defense: 19 >> 17\nPhysical Defense Growth: 4 >> 4.5\n[Skill 1] (~)\nBase Damage: 165-290 >> 150-300\nExplosion Damage: 495-870 >> 450-900\nNew Effect: This skill deals 60% extra damage to creeps (up to 1500 damage).\n[Skill 2] (↑)\nEnhanced Basic Attack Damage: 200-315 (+ 100% of Total Physical Attack) (+ 60% of Total Magic Power) >> 200-350 (+ 100% of Total Physical Attack) (+ 70% of Total Magic Power)\n[Ultimate] (↑)\nSlow Effect: 50% initial slow and 15% continuous slow >> 40% continuous slow\n[Lane] (~)\nLane: Gold Lane / Mid Lane >> Gold Lane / Jungling",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "We've optimized her control experience to make chaining Skill 1 and 2 smoother. We also removed the cooldown reduction effect from Skill 1 and adjusted her Ultimate to help her better deal with counter heroes.\n[Attributes] (~)\nBase HP: 2288 >> 2320\nHP Growth: 160 >> 155\nBase Physical Defense: 18 >> 17\n[Skill 1] (↑)\nCooldown: 7.5-5s >> 5-3.5s\nDash Distance: 3.5 >> 3.1\nNote: Removed the cooldown reduction effect from attacking Muddles.\n[Skill 2] (↓)\nNote: Skill 2 can now be cast during Skill 1.\nDamage: 250-400 (+ 80% Total Physical Attack) >> 175-300 (+ 50% Total Physical Attack)\nMana Cost: 60-10 >> 90 at all levels\n[Ultimate] (↑)\nNote: Removed the Passive effect. Casting the Ultimate now grants a shield.\nShield: 300-700 (+ 200% Extra Physical Attack)\nMana Cost: 130-150 >> 120 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Brody",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted Brody's power curve by buffing his early and late game while slightly tuning down his mid-game strength. Also optimized Skill 1's mechanics to make its logic more intuitive.\n[Attributes] (↓)\nMovement Speed: 253 >> 250\nBase HP: 2290 >> 2260\nHP Growth: 165 >> 160\nBase Physical Defense: 20 >> 16\nPhysical Attack Growth: 12 >> 14\n[Skill 1] (~)\nBase Damage: 150-550 >> 200-500\nRemoved Effect: Hitting a target increases subsequent damage.\nNew Effect: This damage also benefits from the passive stack's damage increase.\nMana Cost: 40-90 >> 50-75\n[Skill 2] (↑)\nMana Cost: 75-100 >> 90 at all levels\n[Ultimate] (↑)\nBase Damage: 300-540 >> 216-540\nDamage per Stack: 136-232 (+72% Extra Physical Attack) (+ 4%-6% of target's lost HP) >> 94-232 (+72% Extra Physical Attack) (+ 4%-10% of target's lost HP)",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-7",
+     "title": "Beatrix",
+     "type": "adjust",
+     "summary": null,
+     "body": "To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Movement Speed, which was significantly higher than that of other Marksmen. For balance, we've also optimized her Ultimate so it can inherit Lifesteal.\n[Attributes] (↓)\nMovement Speed: 257 >> 245\nBase HP: 2280 >> 2380\nHP Growth: 170 >> 160\nBase Physical Defense: 20 >> 18\nBase Physical Attack: 110 >> 115\nPhysical Attack Growth: 9.5 >> 11\n[Passive] (↑)\nNew Effect: Beatrix gains extra Spell Vamp equal to 100% of her Lifesteal.\n[Ultimate] (↑)\nWesker's Ultimate Spell Vamp Ratio: 50% >> 100%",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-8",
+     "title": "Wanwan",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased the hero's early-game laning capability.\n[Attributes] (~)\nMovement Speed: 245 >> 240\nBase HP: 2300 >> 2320\nBase Physical Defense: 15 >> 17\n[Skill 1] (↑)\nSwallow Dagger Damage: 60-120 (+ 65% Total Physical Attack) >> 120-220 (+ 40% Total Physical Attack)\n[Skill 2] (↓)\nMana Cost: 100-75 >> 125 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-9",
+     "title": "Irithel",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have reduced Irithel's mid-to-late-game durability due to her high mobility as a late-game Marksman. To balance this change, we have increased her mid-to-late-game damage.\n[Attributes] (↓)\nBase HP: 2300 >> 2260\nHP Growth: 160 >> 140\nBase Physical Defense: 17 >> 16\nPhysical Attack Growth: 8.5 >> 10\n[Skill 1] (↑)\nCooldown: 10s at all levels >> 10-7s",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-10",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": null,
+     "body": "To balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her excessively high HP growth while compensating her with improved Mana efficiency and skill base damage.\n[Attributes] (↓)\nMovement Speed: 240 >> 250\nBase HP: 2320 >> 2260\nHP Growth: 170 >> 155\nBase Physical Defense: 17 >> 16\n[Skill 1] (↑)\nBase Damage: 50-250 >> 100-250\nMana Cost: 40-65 >> 35-60\n[Skill 2] (↑)\nMana Cost: 75-100 >> 65-90\n[Ultimate] (↓)\nMana Cost: 75-105 >> 120 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-11",
+     "title": "Miya",
+     "type": "adjust",
+     "summary": null,
+     "body": "To balance Miya's relatively weak early-game laning as a Marksman, we've enhanced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her late-game attack speed growth for balance.\n[Attributes] (↑)\nMovement Speed: 240 >> 250\nBase HP: 2225 >> 2320\nHP Growth: 153 >> 150\nAttack Speed Growth: 2.5% >> 1.5%\n[Skill 1] (↓)\nMana Cost: 50-75 >> 60-85\n[Skill 2] (↑)\nMana Cost: 80-130 >> 80 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-12",
+     "title": "Layla",
+     "type": "adjust",
+     "summary": null,
+     "body": "To balance Layla's relatively weak early-game laning as a Marksman, we've enhanced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her late-game physical attack growth and increased her low Mana Cost for balance.\n[Attributes] (↑)\nMovement Speed: 240 >> 250\nBase HP: 2250 >> 2320\nHP Growth: 152 >> 150\nBase Physical Defense: 15 >> 17\nPhysical Attack Growth: 10 >> 9\n[Skill 1] (↓)\nMana Cost: 25-50 >> 35-60\n[Skill 2] (↓)\nMana Cost: 35-60 >> 70 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-13",
+     "title": "Hanabi",
+     "type": "nerf",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.\n[Attribute] (↑)\nHP Growth: 128 >> 130\n[Skill 1] (↓)\nMana Cost: 35-60 >> 75-100\n[Skill 2] (↓)\nMana Cost: 35-60 >> 50-75",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-14",
+     "title": "Bruno",
+     "type": "buff",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.\n[Attributes] (↑)\nMovement Speed: 240 >> 245\nBase HP: 2270 >> 2320\nHP Growth: 160 >> 150\n[Skill 1] (↑)\nMana Cost: 50-100 >> 60-85\n[Skill 2] (↓)\nMana Cost: 60-35 >> 60 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-15",
+     "title": "Clint",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.\n[Attributes] (↑)\nMovement Speed: 240 >> 245\nBase HP: 2285 >> 2260\nHP Growth: 145 >> 160\nBase Physical Defense: 20 >> 16\n[Skill 1] (↓)\nMana Cost: 50 at all levels >> 50-75\n[Skill 2] (~)\nMana Cost: 65-115 >> 80 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-16",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman Mana Cost adjustments.\n[Skill 2] (↑)\nMana Cost: 35-60 >> 40 at all levels\n[Ultimate] (↓)\nMana Cost: 100-0 >> 100 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-17",
+     "title": "Moskov",
+     "type": "adjust",
+     "summary": null,
+     "body": "To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game durability to balance his relatively weak early-game laning capability.\n[Attributes] (↑)\nBase HP: 2255 >> 2380\nHP Growth: 143 >> 140\nBase Physical Defense: 16 >> 18\n[Skill 1] (↓)\nMana Cost: 25-50 >> 50-75\n[Skill 2] (↑)\nMana Cost: 80-130 >> 90 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "moskov",
+      "name": "Moskov"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/03f760cb-5382-4b69-b203-6f3c3b029df4-moskov-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-18",
+     "title": "Karrie",
+     "type": "nerf",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.\n[Attributes] (~)\nBase HP: 2278 >> 2320\nHP Growth: 165 >> 160\n[Skill 1] (↓)\nMana Cost: 40-65 >> 65 at all levels\n[Ultimate] (↓)\nMana Cost: 70-90 >> 100-150",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-19",
+     "title": "Claude",
+     "type": "nerf",
+     "summary": null,
+     "body": "To balance his relatively weak early-game laning capability as a Marksman, we've enhanced his early-game durability. We have also slightly reduced his early to mid game Ultimate burst potential and added a Mana Cost to it for balance.\n[Attributes] (↑)\nBase HP: 2250 >> 2380\nHP Growth: 133 >> 130\nBase Physical Defense: 14 >> 18\n[Skill 1] (↓)\nMana Cost: 0 >> 35-50\n[Skill 2] (↓)\nMana Cost: 0 >> 90 at all levels (2nd switch does not consume Mana)\n[Ultimate] (↓)\nBase Damage: 140-190 >> 120-180\nMana Cost: 0 >> 100-140",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-20",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.\n[Attributes] (↓)\nBase HP: 2285 >> 2260\nHP Growth: 160 >> 150\nBase Physical Defense: 17 >> 16\n[Ultimate] (↓)\nMana Cost: 100-0 >> 100 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-21",
+     "title": "Lesley",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attribute adjustments.\n[Attributes] (~)\nBase HP: 2280 >> 2260\nBase Physical Defense: 14 >> 15",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-22",
+     "title": "Popol and Kupa",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.\n[Attributes] (↓)\nBase HP: 2300 >> 2260\nBase Physical Defense: 17 >> 16\n[Skill 2] (↑)\nMana Cost: 80-110 >> 50-80\n[Ultimate] (~)\nMana Cost: 60-30 >> 50 at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-23",
+     "title": "Terizla",
+     "type": "buff",
+     "summary": null,
+     "body": "We've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.\n[Attribute] (↑)\nNote: Removed Mana.",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-24",
+     "title": "Sora",
+     "type": "nerf",
+     "summary": null,
+     "body": "Although slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.\n[Windstride - Thunder Rush] (↓)\nBase Damage on Hit: 140-200 (+ 55% Total Physical Attack) >> 120-180 (+ 45% Total Physical Attack)\nExtra Damage: 140-200 (+ 8% Total HP) >> 120-180 (+ 6% Total HP)\n[Ultimate] (↓)\nCooldown - Thunder: 24s-16s >> 32s-24s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-25",
+     "title": "Cici",
+     "type": "adjust",
+     "summary": null,
+     "body": "Fixed several issues and made compensatory adjustments to Skill 1's damage.\n[Skill 1] (~)\nBase Damage: 60-85 >> 65-90\nNote: Fixed an issue where the damage of Skill 1 during the Ultimate, as well as its damage against minions, was higher than described.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-26",
+     "title": "Bane",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have revamped the art concept for the skill Ale so its new visual effects better fit Bane's background story. The skill has also been renamed to Sea Ink.",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-27",
+     "title": "Gloo",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Lane] (~)\nLane: Exp Lane / Roaming >> Roaming / Exp Lane",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-28",
+     "title": "Badang",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Lane] (~)\nLane: Exp Lane / Roaming >> Roaming / Exp Lane",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-1",
+     "title": "Starlium Scythe",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted the passive's cooldown, while reducing its damage and slow effect per instance. We also optimized the build path, allowing heroes like Harith to gain Cooldown Reduction from this equipment more quickly.\n[Unique Passive - Crisis] (~)\nCooldown: 5s >> 1.5s\nDamage: 100 (+ 100% Total Magic Power) >> 90 (+ 60% Total Magic Power)\nSlow Effect: 40% >> 15%\n[Build Path] (~)\nEffect: Azure Blade + Mystic Container + Magic Wand >> Azure Blade + Book of Sages + Magic Wand",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-2",
+     "title": "Dominance Ice",
+     "type": "buff",
+     "summary": null,
+     "body": "[Unique Passive - Fortress Shield] (↑)\nEffect Range: 3.5 >> 5\n[Unique Passive - Lifebane] (↑)\nEffect Range: 3.5 >> 5",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-ii-equipment-adjustments-3",
+     "title": "War Axe",
+     "type": "adjust",
+     "summary": null,
+     "body": "Updated the icon for War Axe. Carrying on Aulus' spirit, the War Axe has been reforged in rage with a brand new look.",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-tidal-gold-rush-gameplay",
+   "title": "Tidal Gold Rush Gameplay",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-tidal-gold-rush-gameplay-1",
+     "title": "Complete matches in Classic, Ranked, or MLBB Rising Open to get extra Tidal Bounty Chests and Treasure Hunt Coins, which",
+     "type": "info",
+     "summary": "Complete matches in Classic, Ranked, or MLBB Rising Open to get extra Tidal Bounty Chests and Treasure Hunt Coins, which can be exchanged for event rewards. For more details, please refer to the in-game event screen.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-available-time",
+   "title": "Available Time",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-available-time-1",
+     "title": "04/30",
+     "type": "info",
+     "summary": "06/28 (Server Time)",
+     "body": "06/28 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-available-time-1",
+     "title": "Available from 04/23 to 05/06 (Server Time).",
+     "type": "info",
+     "summary": "Available from 04/23 to 05/06 (Server Time).",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-available-time-1",
+     "title": "Standard Mode is expected to open on 05/07, and Endless Mode on 05/08. Additionally, Alpha will be available on 05/12 an",
+     "type": "info",
+     "summary": "Standard Mode is expected to open on 05/07, and Endless Mode on 05/08. Additionally, Alpha will be available on 05/12 and Cecilion on 05/15.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-1-team-rewards-treasure-hunt-coin-amount-varies-by-action",
+   "title": "1. Team Rewards: Treasure Hunt Coin amount varies by action",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-1-team-rewards-treasure-hunt-coin-amount-varies-by-action-1",
+     "title": "Each time your team kills the Turtle.",
+     "type": "info",
+     "summary": "Each time your team kills the Turtle.",
+     "body": "Each time your team kills the Lord (starting from the 2nd kill).\nEach time your team destroys a Turret.\nWhen your team picks up Treasure Hunt Coins dropped on the map.\nFor every 5,000 Gold increase in your team's total Gold.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-2-individual-rewards-treasure-hunt-coin-amount-varies-by-action",
+   "title": "2. Individual Rewards: Treasure Hunt Coin amount varies by action",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-2-individual-rewards-treasure-hunt-coin-amount-varies-by-action-1",
+     "title": "Each time you kill an enemy hero.",
+     "type": "info",
+     "summary": "Each time you kill an enemy hero.",
+     "body": "Each time you get an assist.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-2-individual-rewards-treasure-hunt-coin-amount-varies-by-action-2",
+     "title": "Each time you trigger an in",
+     "type": "info",
+     "summary": "match Highlight Notification.",
+     "body": "match Highlight Notification.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-how-to-obtain-chests",
+   "title": "How to Obtain Chests",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-how-to-obtain-chests-1",
+     "title": "When your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.",
+     "type": "info",
+     "summary": "When your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-match-drop-limits",
+   "title": "Match Drop Limits",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-match-drop-limits-1",
+     "title": "Up to 3 Chests per day.",
+     "type": "info",
+     "summary": "Up to 3 Chests per day.",
+     "body": "Up to 300 Treasure Hunt Coins per match, and up to 600 Treasure Hunt Coins per day (excluding those obtained from Chests).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-art-asset-adjustments",
+   "title": "Art Asset Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-art-asset-adjustments-1",
+     "title": "Adjusted the visual display for Bane \"Castle Master\", Bane \"Warlord\", Bane \"Underworld Outlaw\", Bane \"Soul Defiler\", Ban",
+     "type": "adjust",
+     "summary": "Adjusted the visual display for Bane \"Castle Master\", Bane \"Warlord\", Bane \"Underworld Outlaw\", Bane \"Soul Defiler\", Bane \"Lord of Scalding Seas\", Bane \"Lord of Night's Gloom\", Bane \"Lord of Nether Fire\", Roger \"Dr Beast\", Balmond \"Bioroid\", Chou \"Dragon Boy\", Yi Sun-shin \"Apocalypse Agent\", Akai \"Monk\", Akai \"Kung Fu Monk\", Akai \"Stream Recluse\", Karina \"Black Pearl\", Grock \"V.E.N.O.M. Monitor Lizard\", and Baxia \"Ba-rista\".",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-text-adjustments",
+   "title": "Text Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-text-adjustments-1",
+     "title": "Adjusted the descriptions of some texts.",
+     "type": "adjust",
+     "summary": "Adjusted the descriptions of some texts.",
+     "body": "Temporarily removed some voice lines. They will be adjusted and brought back in future patches.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-new-rewards-item-adjustments",
+   "title": "New Rewards & Item Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-new-rewards-item-adjustments-1",
+     "title": "Surprise Flip will grant special rewards for a limited time during the ALLSTAR event. Check out the reward preview once",
+     "type": "info",
+     "summary": "Surprise Flip will grant special rewards for a limited time during the ALLSTAR event. Check out the reward preview once the event begins for more details.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-guide",
+   "title": "Guide",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-guide-1",
+     "title": "Welcome to [Frozen Sea Showdown]! This is a fast",
+     "type": "buff",
+     "summary": "paced 4VS4 Franco match. The first team to reach 30 kills wins. Every player has a longer Iron Hook, which can pull allies to safety and drag enemies back on the return! Destroy Chests to grant passives to your whole ...",
+     "body": "paced 4VS4 Franco match. The first team to reach 30 kills wins. Every player has a longer Iron Hook, which can pull allies to safety and drag enemies back on the return! Destroy Chests to grant passives to your whole team, or kill Crabs to gain a special skill from the Frozen Sea! Each kill on an enemy hero increases your level, making your chains longer, your hooks larger, and your Movement Speed faster. Watch your positioning, land your hooks, and become the new Frozen King!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-guide-1",
+     "title": "In Tide Siege, 3 players team up to choose a lineup from a specific pool of heroes and defend the Base against waves of",
+     "type": "info",
+     "summary": "In Tide Siege, 3 players team up to choose a lineup from a specific pool of heroes and defend the Base against waves of monsters. The strength of attacking monsters increases with each wave, and a boss joins the battle every 6 waves. However, heroes will also gradually gain powerful buffs and massive attribute boosts.",
+     "body": "Tide Siege includes Standard Mode and Endless Mode. Standard Mode features 18 waves of monsters, while Endless Mode adds 42 extra waves of random monster attacks.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-brawl",
+   "title": "Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-brawl-1",
+     "title": "Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "type": "info",
+     "summary": "Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-natan",
+   "title": "Natan (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-natan-1",
+     "title": "Damage Dealt",
+     "type": "new",
+     "summary": "-8% >> -10%; New: Damage Taken +8%",
+     "body": "-8% >> -10%; New: Damage Taken +8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-estes",
+   "title": "Estes (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-estes-1",
+     "title": "Healing Effect",
+     "type": "info",
+     "summary": "-30% >> -40%",
+     "body": "-30% >> -40%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-freya",
+   "title": "Freya (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-freya-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "-14% >> -8%",
+     "body": "-14% >> -8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-gloo",
+   "title": "Gloo (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-gloo-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "-16% >> -10%",
+     "body": "-16% >> -10%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-hanabi",
+   "title": "Hanabi (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-hanabi-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "+10% >> +16%",
+     "body": "+10% >> +16%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-leomord",
+   "title": "Leomord (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-leomord-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "-10% >> -4%",
+     "body": "-10% >> -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-sun",
+   "title": "Sun (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-sun-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "-10% >> -6%",
+     "body": "-10% >> -6%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-kadita",
+   "title": "Kadita (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-kadita-1",
+     "title": "Damage Dealt",
+     "type": "info",
+     "summary": "+12% >> +8%",
+     "body": "+12% >> +8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-uranus",
+   "title": "Uranus (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-uranus-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Healing Effect -8%",
+     "body": "Healing Effect -8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-argus",
+   "title": "Argus (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-argus-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Damage Dealt -4%",
+     "body": "Damage Dealt -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zhuxin",
+   "title": "Zhuxin (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zhuxin-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "-12% >> -16%",
+     "body": "-12% >> -16%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-gatotkaca",
+   "title": "Gatotkaca (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-gatotkaca-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "+14% >> +10%",
+     "body": "+14% >> +10%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-chip",
+   "title": "Chip (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-chip-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Damage Dealt +4%",
+     "body": "Damage Dealt +4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-wanwan",
+   "title": "Wanwan (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-wanwan-1",
+     "title": "Damage Dealt",
+     "type": "info",
+     "summary": "+4% >> +8%",
+     "body": "+4% >> +8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-granger",
+   "title": "Granger (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-granger-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Damage Taken -4%",
+     "body": "Damage Taken -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lancelot",
+   "title": "Lancelot (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lancelot-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Damage Taken -4%",
+     "body": "Damage Taken -4%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-fanny",
+   "title": "Fanny (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-fanny-1",
+     "title": "Damage Taken",
+     "type": "info",
+     "summary": "-16% >> -24%",
+     "body": "-16% >> -24%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-hanzo",
+   "title": "Hanzo (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-hanzo-1",
+     "title": "Damage Dealt",
+     "type": "info",
+     "summary": "+16% >> +20%, Damage Taken: -12% >> -14%",
+     "body": "+16% >> +20%, Damage Taken: -12% >> -14%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-kalea",
+   "title": "Kalea (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-kalea-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Damage Dealt +6%, Damage Taken -6% >> -8%",
+     "body": "Damage Dealt +6%, Damage Taken -6% >> -8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-franco",
+   "title": "Franco (↑)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-franco-1",
+     "title": "New",
+     "type": "new",
+     "summary": "Damage Dealt +8%",
+     "body": "Damage Dealt +8%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-allstar-events",
+   "title": "ALLSTAR Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-allstar-events-1",
+     "title": "The [Tidal Treasure Hunt] event will be available from 04/30 to 06/28 (Server Time). The event features limited drops of",
+     "type": "new",
+     "summary": "The [Tidal Treasure Hunt] event will be available from 04/30 to 06/28 (Server Time). The event features limited drops of rare rewards, such as real gold jewelry and in-game Diamonds. You can also get the new exclusive...",
+     "body": "The [Tidal Treasure Hunt] event will be available from 04/30 to 06/28 (Server Time). The event features limited drops of rare rewards, such as real gold jewelry and in-game Diamonds. You can also get the new exclusive skin Yu Zhong \"Tidescale Sealord\" and the painted skin Yu Zhong \"Fathomless Sealord\". Spawn effects, battle emotes, a limited-time new vehicle, and limited-time banners are also up for grabs.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-allstar-events-2",
+     "title": "The [Tide Clash 5vs5] event will be available from 05/08 to 06/16 (Server Time). It supports both Team Mode and Solo Mod",
+     "type": "info",
+     "summary": "The [Tide Clash 5vs5] event will be available from 05/08 to 06/16 (Server Time). It supports both Team Mode and Solo Mode. Participate once to get a guaranteed Bait.",
+     "body": "The [Tide Clash 5vs5] event will be available from 05/08 to 06/16 (Server Time). It supports both Team Mode and Solo Mode. Participate once to get a guaranteed Bait.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-allstar-events-3",
+     "title": "The [Tidal Boost] event will be available from 05/08 to 06/16 (Server Time). Multiple spending tiers have been added, al",
+     "type": "new",
+     "summary": "The [Tidal Boost] event will be available from 05/08 to 06/16 (Server Time). Multiple spending tiers have been added, allowing you to get more Treasure Hunt Coins for the Tidal Treasure Hunt event.",
+     "body": "The [Tidal Boost] event will be available from 05/08 to 06/16 (Server Time). Multiple spending tiers have been added, allowing you to get more Treasure Hunt Coins for the Tidal Treasure Hunt event.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-allstar-events-4",
+     "title": "The [Tidal Fishing] mini",
+     "type": "info",
+     "summary": "game will be available from 05/15 to 06/28 (Server Time). Complete the Fish Collection to unlock achievements. Collect 5 Legendary Fish to get an extra exclusive battle emote.",
+     "body": "game will be available from 05/15 to 06/28 (Server Time). Complete the Fish Collection to unlock achievements. Collect 5 Legendary Fish to get an extra exclusive battle emote.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "moskov": {
+   "passive": "Spear of Quiescence",
+   "skill_1": "Abyss Walker",
+   "skill_2": "Spear of Misery",
+   "ultimate": "Spear of Destruction"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  }
+ }
+}

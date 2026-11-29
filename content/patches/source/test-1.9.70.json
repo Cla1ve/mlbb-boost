@@ -1,0 +1,245 @@
+{
+ "server": "test",
+ "version": "1.9.70",
+ "slug": "1-9-70-advanced",
+ "title": "Patch Notes 1.9.70",
+ "summary": "Advanced Server update reducing several dominant picks, refining Revamped Kimmy and tuning Inspire.",
+ "released": "2025-03-27",
+ "sourceUpdated": "2026-06-25T03:59:03.614Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "adjust",
+     "summary": "Slightly reduced early-game damage and improved the control experience of Skill 1. [Attributes] (↑) Base Physical Attack: 90 >> 100",
+     "body": "Slightly reduced early-game damage and improved the control experience of Skill 1.\n[Attributes] (↑)\nBase Physical Attack: 90 >> 100\n[Passive] (↓)\nBasic Attack Base Damage: 5 >> 0\nEnhanced Basic Attack Base Damage: 10 >> 0\n[Skill 1] (↑)\nWhen Basic Attack is enhanced, Starlium will not decrease while the projectiles of this skill are in flight.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "helcurt",
+     "title": "Helcurt",
+     "type": "adjust",
+     "summary": "Fixed an issue where Helcurt would lose track of terrified targets who entered a Bush. We have also reverted some buffs from the previous patch. [Skill 1] (↑) New Effect: Reveals the position of terrified enemies.",
+     "body": "Fixed an issue where Helcurt would lose track of terrified targets who entered a Bush. We have also reverted some buffs from the previous patch.\n[Skill 1] (↑)\nNew Effect: Reveals the position of terrified enemies.\n[Skill 2] (~)\nExtra Physical Attack Bonus: 40%-65% >> 40%-60%",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "suyou",
+     "title": "Suyou",
+     "type": "nerf",
+     "summary": "Suyou has become somewhat too versatile in the current patch. We aim to reduce Suyou's applicability in certain scenarios without diminishing the core experience of playing him. [Passive] (↓)",
+     "body": "Suyou has become somewhat too versatile in the current patch. We aim to reduce Suyou's\napplicability in certain scenarios without diminishing the core experience of playing him.\n[Passive] (↓)\nChanged Damage Reduction to Physical Damage Reduction (no longer reduces Magic Damage).",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "granger",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": "Granger's consecutive long-range poke damage and high mobility make him difficult to counter. We're nerfing these aspects while compensating by increasing the burst damage of his single attacks. [Skill 2] (↓) Dash Distance: 3 >> 2.5",
+     "body": "Granger's consecutive long-range poke damage and high mobility make him difficult to counter. We're nerfing these aspects while compensating by increasing the burst damage of his single attacks.\n[Skill 2] (↓)\nDash Distance: 3 >> 2.5\n[Ultimate] (↓)\nDamage: 250-400 + 100% of Total Physical Attack >> 250-400 + 110% of Total Physical Attack\nDash Distance: 2 >> 1.7\nCast Range: 11.5 >> 10\nRemoved the vision-revealing effect.",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "kaja",
+     "title": "Kaja",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Passive] (↓) Damage Reduction Per Stack: 3% >> 2.5%",
+     "body": "Reverted some buffs from the previous patch.\n[Passive] (↓)\nDamage Reduction Per Stack: 3% >> 2.5%\n[Skill 1] (↓)\nCooldown: 4.5s >> 5.5s",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "fanny",
+     "title": "Fanny",
+     "type": "nerf",
+     "summary": "Fanny is proving difficult to counter across all ranks. We've decided to make some adjustments to weaken her, improving counterplay options against her. [Skill 1] (↓) Base Damage: 300-540 >> 275-525",
+     "body": "Fanny is proving difficult to counter across all ranks. We've decided to make some adjustments to weaken her, improving counterplay options against her.\n[Skill 1] (↓)\nBase Damage: 300-540 >> 275-525\nTotal Physical Attack Bonus: 83% >> 85%\n[Ultimate] (↓)\nBase Damage: 500-750 >> 400-650",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "adjust",
+     "summary": "We've taken note of the community's feedback on Lolita's adjustments. As a result, we've decided to revert the changes to her Passive while keeping the adjustments to Skills 1 and 2. [Passive] (~) Reverted the previous Passive adjustments (which took effect in last week's patch).",
+     "body": "We've taken note of the community's feedback on Lolita's adjustments. As a result, we've decided to revert the changes to her Passive while keeping the adjustments to Skills 1 and 2.\n[Passive] (~)\nReverted the previous Passive adjustments (which took effect in last week's patch).",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": "Increased the speed of Synchro Fission's first phase (while keeping the explosion unchanged and still occurring after the first phase) to better align with the animation. Additionally, we've fixed an issue where the skill would sometimes deal no damage. However, this makes it easier to hit targets with Skill 1. Since we've observed that Harith is already quite strong in the current patch, we're reducing this skill's damage. [Skill 1] (↓)",
+     "body": "Increased the speed of Synchro Fission's first phase (while keeping the explosion unchanged and still occurring after the first phase) to better align with the animation. Additionally, we've fixed an issue where the skill would sometimes deal no damage.\nHowever, this makes it easier to hit targets with Skill 1. Since we've observed that Harith is already quite strong in the current patch, we're reducing this skill's damage.\n[Skill 1] (↓)\nIncreased the speed of Synchro Fission's projectiles.\nBase Damage: 200-340 + 80% of Magic Power >> 165-290 + 50% of Magic Power\nExplosion Damage: 500-860 + 200% of Magic Power >> 495-870+150% of Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battle-spell-changes",
+     "title": "Battle Spell Changes",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Spell Changes",
+     "link": {
+      "type": "system",
+      "slug": "battle-spell-changes",
+      "name": "Battle Spell Changes"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "1- Fixed an issue where Rafaela's passive skill Divine Resurrection wouldn't enter its cooldown correctly when interrupted.",
+     "body": "1- Fixed an issue where Rafaela's passive skill Divine Resurrection wouldn't enter its cooldown correctly when interrupted.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "inspire",
+     "title": "Inspire",
+     "type": "buff",
+     "summary": "We want Inspire to serve as a Battle Spell that enhances Basic Attacks for all heroes relying on Attack Speed and Basic Attacks. However, currently, heroes featuring Magic Bonus restore more HP when using it. We aim to balance this aspect. HP Regen per Basic Attack: 60 + 15% of Total Physical Attack + 15% of Total Magic Power >> 60 + 15% of Total Physical Attack + 10% of Total Magic Power",
+     "body": "We want Inspire to serve as a Battle Spell that enhances Basic Attacks for all heroes relying on Attack Speed and Basic Attacks. However, currently, heroes featuring Magic Bonus restore more HP when using it. We aim to balance this aspect.\nHP Regen per Basic Attack: 60 + 15% of Total Physical Attack + 15% of Total Magic Power >> 60 + 15% of Total Physical Attack + 10% of Total Magic Power",
+     "link": {
+      "type": "spell",
+      "slug": "inspire",
+      "name": "Inspire"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/33eefc8b-e521-4cca-93c7-ea36fd9579ca-inspire-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/28/2025 05:01:00 to 04/04/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Baxia, Carmilla, Karrie, Natalia, Roger, Helcurt, Martis, Eudora. 6 Extra StarLight Member Heroes: Kaja, Ling, Angela, Atlas, Jawhead, Kadita",
+     "body": "Server Time 03/28/2025 05:01:00 to 04/04/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Baxia, Carmilla, Karrie, Natalia, Roger, Helcurt, Martis, Eudora.\n6 Extra StarLight Member Heroes: Kaja, Ling, Angela, Atlas, Jawhead, Kadita",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "server": "live",
+ "version": "2.1.95a",
+ "slug": "2-1-95a-original",
+ "title": "Patch Notes 2.1.95a — Original Server",
+ "summary": "",
+ "released": "2026-08-25",
+ "sourceUpdated": "2026-10-30T10:02:07.138Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Original server update released on August 25, 2026",
+     "type": "new",
+     "summary": "Original server update released on August 25, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Hero adjustments have been made based on recent Ranked and professional matches. More adjustments will arrive in the nex",
+     "type": "info",
+     "summary": "Hero adjustments have been made based on recent Ranked and professional matches. More adjustments will arrive in the next patch. Good luck ranking up on the battlefield!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Atlas",
+     "type": "nerf",
+     "summary": null,
+     "body": "Atlas's Skill 2 Movement Speed Bonus was too high, giving him excessive ganking capabilities. We've slightly toned down Skill 2 to reduce his pursuit and engage frequency.\n[Skill 2] (↓)\nMovement Speed Boost: 40% >> 30%\nCooldown: 12-10s >> 13-11s",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Hanzo",
+     "type": "adjust",
+     "summary": null,
+     "body": "Tanky Hanzo builds had excessive durability and HP Regen, deviating from our intended design. As a result, this adjustment makes his skill's HP Regen scale with Physical Attack, reducing the benefits of half-tank builds and encouraging players to build attack-focused equipment for stronger sustain.\n[Skill 1] (~)\nHP Regen When Targeting the Turtle, Lord, or Enemy Heroes: 10%-20% HP >> 150-450 (+80% Total Physical Attack)\nHanekage's Extra Damage at Max Passive Stacks: 15 (+2% Extra Physical Attack) >> 12 (+3% Extra Physical Attack)\n[Ultimate] (~)\nHP Regen Upon Returning to Hanzo's Body: 16% HP at all levels >> 360-520 (+100% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "We noticed that as an Assassin, Hayabusa's Skill 1 damage was a bit low and Skill 2 was hard to land. Most of his strength came from Ultimate, a skill that requires little execution, which didn't match his ninja identity. So we've made some adjustments to Hayabusa.\n[Skill 1] (↑)\nDamage: 220-280 (+75% Extra Physical Attack) >> 220-300 (+75%-85% Extra Physical Attack)\n[Skill 2] (↑)\nPhantom's Hitbox Width: 0.8 >> 1.0\nNote: Experience Optimization: Increased the aim panning for Skill 2.\n[Skill 3] (↓)\nAttack Damage: 140 (+ 32% Extra Physical Attack) >> 130 (+30% Extra Physical Attack)\nExtra Damage With Shadow Mark: 90-150 (+40%-60% Extra Physical Attack) >> 90-120 (+ 40%-50% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Obsidia",
+     "type": "buff",
+     "summary": null,
+     "body": "To improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking. We've also changed the Ultimate's on-hit bonus from Attack Speed to a shield to enhance her survivability.\n[Attribute] (↑)\nAttack Speed Growth: 1% >> 1.5%\n[Passive] (↑)\nNew Effect: Obsidia also gains 2 Bone Energy when her Basic Attacks hit a Turret.\n[Ultimate] (~)\nRemoved Effect: Gains 30% Attack Speed after hitting an enemy.\nNew Effect: Gains a shield after hitting an enemy. Shield: 200 (+25 per Bone Shard)",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-thunder-belt",
+   "title": "Thunder Belt (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-thunder-belt-1",
+     "title": "We've noticed that some Assassins were benefiting too much from Thunder Belt, so we've added the Assassin role to the it",
+     "type": "new",
+     "summary": "We've noticed that some Assassins were benefiting too much from Thunder Belt, so we've added the Assassin role to the item's role restrictions.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-thunder-belt-2",
+     "title": "Effect Adjustment",
+     "type": "info",
+     "summary": "50% Effect for Marksman/Mage >> 50% Effect for Marksman/Mage/Assassin",
+     "body": "50% Effect for Marksman/Mage >> 50% Effect for Marksman/Mage/Assassin",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  }
+ }
+}

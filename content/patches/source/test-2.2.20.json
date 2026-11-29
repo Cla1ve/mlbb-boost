@@ -1,0 +1,500 @@
+{
+ "server": "test",
+ "version": "2.2.20",
+ "slug": "2-2-20-advanced",
+ "title": "Patch Notes 2.2.20 — Advance Server",
+ "summary": "",
+ "released": "2026-09-18",
+ "sourceUpdated": "2026-09-29T04:45:29.888Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on September 18, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "In this Advanced Server patch, all skins for the following heroes are temporarily unavailable: Cyclops, as well as Popol and Kupa.\n> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: [Hirara] (↓), [Lunox] (↑), and [Xavier] (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Gloo (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "As a Tank, Gloo's damage was too high, so we've reduced it.\n[Skill 1] (↓)\nExplosion Damage: 250-400 (+12% Extra HP) >> 230-380 (+11% Extra HP)\n[Skill 3] (↑)\nHP Regen: 20% >> 20%-30%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Hirara (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted some damage buffs made in the previous patch.\n[Skill 2] (↓)\nDamage Bonus: 75% Extra Physical Attack >> 65% Extra Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Kaja (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted how enemy heroes can respond to Kaja's Ultimate. They now have more time to leave the area before the Ultimate takes effect, but can no longer use Control Immunity skills to avoid the area restriction.\n[Ultimate] (~)\nSlightly increased the Ultimate's delay.\nNew Effect: Targets with Control Immunity can no longer escape the Ultimate's area when it takes effect.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Lunox (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "[Ultimate (Power of Chaos)] (↑)\nRestored the damage dealt to nearby enemies after the dash.",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-6",
+     "title": "Rafaela (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Rafaela's Skill 2 provided strong team utility and could be cast too frequently. Therefore, we've increased its cooldown for balance.\n[Skill 2] (↓)\nCooldown: 10.5-8.5s >> 11.5-10.5s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-7",
+     "title": "Uranus (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Changed Basic Attack's Splash Damage to Magic Damage.",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-8",
+     "title": "Xavier (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimized the control experience of the skills.\n[Skill 1] (↑)\nReduced the backswing time by 50%.\n[Skill 2] (↑)\nReduced the backswing time by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Sprint (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Cooldown: 100s >> 75s",
+     "link": {
+      "type": "spell",
+      "slug": "sprint",
+      "name": "Sprint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/c2a35d1b-4138-4f77-b5b3-adb91db932df-sprint-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "A. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Preparation Revamp",
+     "type": "rework",
+     "summary": null,
+     "body": "We've streamlined the Preparation feature with more intuitive interactions for easier use.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-2",
+     "title": "Revamped all screens with the new UI visual style.",
+     "type": "rework",
+     "summary": null,
+     "body": "Revamped all screens with the new UI visual style.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-3",
+     "title": "Added a blur effect behind all pop-up and side-panel notifications to make in-game interactions more immersive.",
+     "type": "info",
+     "summary": null,
+     "body": "Added a blur effect behind all pop-up and side-panel notifications to make in-game interactions more immersive.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-4",
+     "title": "Added lane tags to Battle Setup. You can now assign a lane to your setup. When viewing or applying a Pro Setup, you can also see which lane the player used the",
+     "type": "info",
+     "summary": null,
+     "body": "Added lane tags to Battle Setup. You can now assign a lane to your setup. When viewing or applying a Pro Setup, you can also see which lane the player used the hero in.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-5",
+     "title": "Renamed the [Battle Effects] tab to [In-Match Customization] and added a new home screen. It previews all customization items equipped by selected heroes on one",
+     "type": "new",
+     "summary": null,
+     "body": "Renamed the [Battle Effects] tab to [In-Match Customization] and added a new home screen. It previews all customization items equipped by selected heroes on one screen, making item types easier to find.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-6",
+     "title": "Consolidated the subtabs under [In-Match Customization] into broader categories such as [Character Effects] and [Expressions], making items easier to find witho",
+     "type": "info",
+     "summary": null,
+     "body": "Consolidated the subtabs under [In-Match Customization] into broader categories such as [Character Effects] and [Expressions], making items easier to find without navigating an overly long tab list.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-7",
+     "title": "Optimized the rules and interactions for using in-match customization items across multiple heroes.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the rules and interactions for using in-match customization items across multiple heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-8",
+     "title": "Renamed the [Customization] tab to [Non-Match Customization] and added a new home screen. It previews all non-match customization items currently equipped on yo",
+     "type": "new",
+     "summary": null,
+     "body": "Renamed the [Customization] tab to [Non-Match Customization] and added a new home screen. It previews all non-match customization items currently equipped on your account on one screen, making item types easier to find.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-9",
+     "title": "Consolidated access to editing all non-match customization items, making it easier to adjust Avatar Borders, Namecard Backgrounds, and more.",
+     "type": "info",
+     "summary": null,
+     "body": "Consolidated access to editing all non-match customization items, making it easier to adjust Avatar Borders, Namecard Backgrounds, and more.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-006-10",
+     "title": "Added a new Battlefield Guide home screen that combines Battle Equipment, Battlefield Map, Battle Spells, and Skill Layout. It helps new players learn MLBB's ba",
+     "type": "new",
+     "summary": null,
+     "body": "Added a new Battlefield Guide home screen that combines Battle Equipment, Battlefield Map, Battle Spells, and Skill Layout. It helps new players learn MLBB's battlefield mechanics more quickly.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thanks for all your support!\nIn this test, we've adjusted a large number of Brawl Cards in Card Brawl. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-2",
+     "title": "New Cards & Effect Adjustments",
+     "type": "new",
+     "summary": null,
+     "body": "New Cards & Effect Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-3",
+     "title": "Last Will",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGrants a 10% Damage Increase, 20% Movement Speed, and 10% Hybrid Lifesteal. Upon the hero's death, transfers these buffs to all allied heroes within 6 units for 8s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-4",
+     "title": "Necromancer",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen another hero within 8 units dies, gains 1 stack of Soul Collection for 20s. Each stack grants 15 Adaptive Attack, 8 Physical Defense, and 8 Magic Defense, up to 8 stacks. At max stacks, enters the Netherworld for 5s. Netherworld: The hero becomes untargetable, increases in size by 20%, and retains the full-stack attribute bonuses.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-5",
+     "title": "Evolving Malefic Gun",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases Basic Attack range by 1 unit. Killing an enemy hero increases it by 0.2 units. If an enemy hero dies within 3s after taking damage from the hero, increases it by 0.1 units. Basic Attack range gained from kills and assists is uncapped. Each Basic Attack hit grants 1 progress point, and a Crit grants 1 extra point. Every 20 points increases Basic Attack range by 0.1 units, up to 1 unit from progress points.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-6",
+     "title": "Unstable Potion",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nUpon obtaining this card and every 30s thereafter, randomly enters one of the following forms for 30s. Giant Form: Increases size, Physical Defense, Magic Defense, Max HP, and Resilience, but reduces Movement Speed. Shrunken Form: Increases Movement Speed, Attack Speed, and Cooldown Reduction, but reduces Physical Defense and Magic Defense. There is also a chance to enter the corresponding super form, doubling all buffs and debuffs.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-7",
+     "title": "Vampire",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhile in combat, drains HP from all enemy heroes within 3.5 units every 5s, dealing 8% of each target's Max HP as Magic Damage. Recovers HP equal to the actual damage dealt.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-8",
+     "title": "Combat Medic",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen healing or shielding an allied hero, fires a missile at the enemy hero with the lowest HP percentage near that ally, dealing 600 Magic Damage. Each 1% Healing Effect increases the missile's damage by 2%. There is also a 10% chance to fire missiles at all enemy heroes near that ally.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-9",
+     "title": "Recovery Gale",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nFor every 10% Max HP lost, fires a healing bullet at the other allied hero with the lowest HP percentage within 6 units. The target and the user each recover 800 HP. Healing bullets are fired at intervals of at least 0.5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-10",
+     "title": "Aftermath Blast",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nApplying a control effect to an enemy hero creates Ground Fire beneath them. It erupts after 1s, dealing 600 Magic Damage to enemies in the area. After the first trigger, this effect can trigger up to 3 additional times on other enemy heroes affected by control effects within 1s, then goes on cooldown. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-11",
+     "title": "Blood Growth",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 1 stack of Growth per second while fighting enemy heroes. Each stack increases Max HP by 200, Physical & Magic Defense by 5, and size by 2%. This effect has no stack limit. All stacks are removed after being out of combat for 5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-12",
+     "title": "Shadow Barrier",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nMagic Shield is restored 10s after being consumed. While active, gains Control Immunity and 20% extra Physical & Magic Penetration. Taking damage from an enemy hero or Turret consumes the shield, reduces that instance of damage by 80%, and removes control effects. After the shield is consumed, the penetration bonus lasts an extra 2s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-13",
+     "title": "Magic Turbine",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nHitting enemies with skills increases Movement Speed by 20 for 8s (up to 20 stacks).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-14",
+     "title": "Black Hole",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nCasting the Ultimate summons a Black Hole centered on the user, lasting 3s. Every 0.5s, it pulls enemy heroes in the area toward the center by about 0.3 units and deals 100 Magic Damage to them. Cooldown: 30s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-15",
+     "title": "Rapid Healing",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nCasting a hero skill that heals or shields an allied hero reduces that skill's current cooldown by 2s. Triggers up to once per cast.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-16",
+     "title": "Tiny Build",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nKilling an enemy hero grants 2 buff stacks. If an enemy hero dies within 3s after taking damage from the hero, grants 1 buff stack. Each stack reduces size by 5% and grants 5 Adaptive Attack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-17",
+     "title": "Ambulance",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 20% Healing Effect. Gains 15%-40% Movement Speed while moving toward an allied hero below 70% HP. The lower the allied hero's HP, the greater the bonus, reaching its maximum when the target is below 20% HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-18",
+     "title": "Titan",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nIncreased Max HP by 20% and size by 30%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-19",
+     "title": "Big Guy",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nPermanently gains 2 stacks after killing an enemy hero and 1 stack after an assist. Each stack increases Max HP by 100 and size by 5%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-20",
+     "title": "Building Momentum",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nIncreases 30% Attack Speed. Dashing grants an extra 50% Attack Speed for 6s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-21",
+     "title": "Vial Runner",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nIncreases healing received by 10% and secondary healing from Healing Vials by 100%. Each secondary healing from a Healing Vial permanently increases healing received by 1% for the rest of the match.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-22",
+     "title": "At Ease",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains an 800 shield when casting a hero skill. Lasts 3s. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  }
+ }
+}

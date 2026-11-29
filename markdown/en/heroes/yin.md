@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -336,6 +336,24 @@ The domain will end early if either of the two is killed. If Lieh successfully k
 
 If Yin fails to pull his target into the domain, the skill will enter a 3s cooldown.
 
+## Yin patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#yin)June 17, 2026_▲_Buff
+
+We're optimizing Yin's Ultimate experience by enhancing interaction within his domain and shifting Lieh's combat style to feel more like a fighter.
+
+#### Skill 1 (Lieh Form)_▲_
+
+-   Removed Effect: The first half of the attacks will automatically lock onto nearby enemies.
+-   Cooldown20-14s→1.5s. The cooldown now starts after the skill ends
+-   Damage130-180 (+ 110% Extra Physical Attack)→120-170 (+ 100% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/yin-3.webp)Ultimate_▲_
+
+-   Control effects (except Suppress) no longer interrupt the casting of his Ultimate, but Lieh will remain controlled after entering the domain.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Yin counters
 
 ### Who counters Yin
@@ -387,3 +405,7 @@ Tier C, #104 of 133 heroes and #32 among fighters. The tier counts how often the
 What is the best build for Yin?
 
 The most popular ranked build: Hunter Strike, Sea Halberd and War Axe as core items, the Assassin emblem with Thrill, Weapons Master and Impure Rage, and Petrify. It wins 53.33% of matches.
+
+When was Yin last changed?
+
+In patch 2.1.88 (June 17, 2026) Yin was buffed.

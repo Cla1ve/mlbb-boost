@@ -1,0 +1,254 @@
+{
+ "server": "test",
+ "version": "2.1.74",
+ "slug": "2-1-74-advanced",
+ "title": "Patch Notes 2.1.74",
+ "summary": "Advanced server update buffing Hanzo, tuning Hirara and Marcel, retesting Nowhere to Hide and Fire Turtle, adjusting Rapid Boots, Dire Hit, jungle routes, highlights, medals, and Brawl barrels.",
+ "released": "2026-04-17",
+ "sourceUpdated": "2026-06-25T03:58:25.719Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage and improved his ability to contest the Turtle and Lord, while slightly weakening other aspects to keep him balanced. [Attributes] (↓) Base HP: 2594 >> 2440",
+     "body": "As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage and improved his ability to contest the Turtle and Lord, while slightly weakening other aspects to keep him balanced.\n[Attributes] (↓)\nBase HP: 2594 >> 2440\nAttack Speed Growth: 2% >> 1%\n[Skill 1 (Hanekage)] (~)\nNew Effect: This skill can be used on the Turtle or Lord.\nRemoved damage to units around the locked target.\n[Skill 2 (Hanekage)] (↑)\nInitial Base Damage When Knocking Enemies Airborne: 135-210 >> 405-630\n[Ultimate] (↑)\nCooldown: 24-16s >> 18-12s\nNew Effect: If Hanekage is killed, the Ultimate's cooldown is doubled.",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "nerf",
+     "summary": "Reduced the hero's damage in the early to mid game. [Passive] (↓) New Effect: Deals 50% less damage to minions.",
+     "body": "Reduced the hero's damage in the early to mid game.\n[Passive] (↓)\nNew Effect: Deals 50% less damage to minions.\n[Skill 1] (↓)\nBase Damage: 225-360 >> 190-330\n[Skill 2] (↓)\nBase Damage: 225-360 >> 190-330\n[Falling Maple: Enhanced Skill 1 with the Power of Skill 2] (↓)\nBase Damage: 340-540 >> 285-495\n[Infernal Torrent: Enhanced Skill 2 with the Power of Skill 1] (↓)\nBase Damage: 340-540 >> 285-495\nDash Damage: 225-360 >> 190-330",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "adjust",
+     "summary": "We have adjusted Marcel to make his skills better combo with other heroes. [Ultimate] (~) Effect Adjustment: Units frozen by Golden Hour can now be targeted.",
+     "body": "We have adjusted Marcel to make his skills better combo with other heroes.\n[Ultimate] (~)\nEffect Adjustment: Units frozen by Golden Hour can now be targeted.",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "a-battlefield-effect-test",
+     "title": "A. Battlefield Effect Test",
+     "type": "info",
+     "summary": "[Update Content] New battlefield effects are back! We have made some optimizations to certain effects based on the feedback and data from the last test. The visuals for these battlefield effects are test versions and do not represent the final quality. We will make the relevant battlefield effects available at a later time after this week's patch update.",
+     "body": "[Update Content]\nNew battlefield effects are back! We have made some optimizations to certain effects based on the feedback and data from the last test.\nThe visuals for these battlefield effects are test versions and do not represent the final quality. We will make the relevant battlefield effects available at a later time after this week's patch update.\nThe battlefield effects tested in this patch are as follows:\na. [Nowhere to Hide]:\nPickable Crystals are available across the map. Upon picking one up, its energy circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the energy will move to their location and grant vision of the area for several seconds.\nFor this test, we have significantly increased Crystal spawn points to gather more data. Note that in the official version, we may reduce these spots and re-adjust cooldowns based on performance.\nSignificantly increased the number of Crystal spots.\nAccordingly, the cooldown for each spot has been increased to 90s.\nReduced the pick-up time for a smoother collection process.\nb. [Fire Turtle]:\nDefeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly.\nReduced allied Turtle's HP in the early game and increased it in the late game (It becomes stronger than the previous patch after about 4 minutes).\nThe allied Turtle will spawn on the lane with the strongest enemy Turret (with a higher chance to spawn in different lanes to help push down enemy outer Turrets).",
+     "link": {
+      "type": "system",
+      "slug": "a-battlefield-effect-test",
+      "name": "A. Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessing-dire-hit-revamped",
+     "title": "Roaming Blessing - Dire Hit] (Revamped)",
+     "type": "info",
+     "summary": "Gains Forces while moving, gradually increasing Movement Speed (up to 20 stacks). Upon reaching 10 stacks, the next Basic Attack consumes all stacks, dealing extra damage based on the number of stacks.",
+     "body": "Gains Forces while moving, gradually increasing Movement Speed (up to 20 stacks). Upon reaching 10 stacks, the next Basic Attack consumes all stacks, dealing extra damage based on the number of stacks.",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessing-dire-hit-revamped",
+      "name": "Roaming Blessing - Dire Hit] (Revamped)"
+     },
+     "image": null
+    },
+    {
+     "id": "c-jungle-related-adjustments",
+     "title": "C. Jungle Related Adjustments",
+     "type": "info",
+     "summary": "To alleviate Jungler heroes' weakness when invaded by multiple enemies in the early game, we've made some optimizations and provided more possible jungle routes.",
+     "body": "To alleviate Jungler heroes' weakness when invaded by multiple enemies in the early game, we've made some optimizations and provided more possible jungle routes.",
+     "link": {
+      "type": "system",
+      "slug": "c-jungle-related-adjustments",
+      "name": "C. Jungle Related Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "creeps",
+     "title": "Creeps",
+     "type": "adjust",
+     "summary": "Reduced the base EXP of Thunder Fenrir and Molten Fiend, and increased the base EXP of other creeps, while keeping the total EXP needed to reach Lv. 4 by killing 5 creeps unchanged. Killing the Horned Lizard, Fire Beetle, and Lava Golem will immediately level you up to Lv. 2, and their first respawn time has been moved up to 25s. Increased the base HP of the Horned Lizard, Fire Beetle, Lava Golem, and Thunder Fenrir, and reduced the base HP of the Molten Fiend.",
+     "body": "Reduced the base EXP of Thunder Fenrir and Molten Fiend, and increased the base EXP of other creeps, while keeping the total EXP needed to reach Lv. 4 by killing 5 creeps unchanged.\nKilling the Horned Lizard, Fire Beetle, and Lava Golem will immediately level you up to Lv. 2, and their first respawn time has been moved up to 25s.\nIncreased the base HP of the Horned Lizard, Fire Beetle, Lava Golem, and Thunder Fenrir, and reduced the base HP of the Molten Fiend.\nSlightly increased the late-game Gold rewards provided by the Horned Lizard, Fire Beetle, Lava Golem, Thunder Fenrir, and Molten Fiend.",
+     "link": {
+      "type": "system",
+      "slug": "creeps",
+      "name": "Creeps"
+     },
+     "image": null
+    },
+    {
+     "id": "d-control-optimizations",
+     "title": "D. Control Optimizations",
+     "type": "info",
+     "summary": "Added the Avatar Quick Cast feature in the skill settings. Under [Lock-on Targeting], you can now drag directional skills directly to a hero's avatar for a quick cast. Optimized targeting logic in [Lock-on Targeting] mode: Within 3s of losing a hero lock, if no new targets are acquired, the previous lock will be restored. Optimized the locking status display in [Lock-on Targeting] mode: Casting a skill on a locked enemy hero will no longer change the current hero lock status.",
+     "body": "Added the Avatar Quick Cast feature in the skill settings. Under [Lock-on Targeting], you can now drag directional skills directly to a hero's avatar for a quick cast.\nOptimized targeting logic in [Lock-on Targeting] mode: Within 3s of losing a hero lock, if no new targets are acquired, the previous lock will be restored.\nOptimized the locking status display in [Lock-on Targeting] mode: Casting a skill on a locked enemy hero will no longer change the current hero lock status.",
+     "link": {
+      "type": "system",
+      "slug": "d-control-optimizations",
+      "name": "D. Control Optimizations"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "rapid-boots",
+     "title": "Rapid Boots",
+     "type": "adjust",
+     "summary": "In the current fast-paced meta, combats occur more frequently, leaving less time to be out of combat. Therefore, we've removed the out-of-combat Movement Speed boost and increased the base Movement Speed. [Attribute] (↓) Movement Speed: 65 >> 55",
+     "body": "In the current fast-paced meta, combats occur more frequently, leaving less time to be out of combat. Therefore, we've removed the out-of-combat Movement Speed boost and increased the base Movement Speed.\n[Attribute] (↓)\nMovement Speed: 65 >> 55\n[Unique Passive - Side Effect] (Removed)",
+     "link": {
+      "type": "item",
+      "slug": "rapid-boots",
+      "name": "Rapid Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/49ae4431-7d93-46b9-a05a-d2edb56711f6-rapid-boots-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "retribution",
+     "title": "Retribution",
+     "type": "buff",
+     "summary": "Basic Retribution Damage: 520 (+ 80* Hero Level) >> 750 (+ 150* Hero Level) Advanced Retribution Damage: 780 (+ 120* Hero Level) >> 750 (+150* Hero Level)",
+     "body": "Basic Retribution Damage: 520 (+ 80* Hero Level) >> 750 (+ 150* Hero Level)\nAdvanced Retribution Damage: 780 (+ 120* Hero Level) >> 750 (+150* Hero Level)",
+     "link": {
+      "type": "spell",
+      "slug": "retribution",
+      "name": "Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/49c6222e-b634-41ed-8723-909e1da42baf-retribution-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "a-highlights-feature",
+     "title": "A. Highlights Feature",
+     "type": "info",
+     "summary": "[Update Content] We've optimized some Highlights Notifications and added new ones. We've also included some Highlights Notifications in the Match Score calculation. Highlights triggered in a match will be displayed on the Match Result screen with new highlight icons. Tap the highlight icons on the Match Result screen to view the list of Highlights included in the Match Score and their trigger requirements.",
+     "body": "[Update Content]\nWe've optimized some Highlights Notifications and added new ones.\nWe've also included some Highlights Notifications in the Match Score calculation. Highlights triggered in a match will be displayed on the Match Result screen with new highlight icons. Tap the highlight icons on the Match Result screen to view the list of Highlights included in the Match Score and their trigger requirements.",
+     "link": {
+      "type": "system",
+      "slug": "a-highlights-feature",
+      "name": "A. Highlights Feature"
+     },
+     "image": null
+    },
+    {
+     "id": "b-medal-system",
+     "title": "B. Medal System",
+     "type": "info",
+     "summary": "[Update Content] We've adjusted the score requirements for different medals, making it slightly easier to get Gold and Silver Medals. Meanwhile, we've introduced the Supreme Medal for players with exceptional match scores. The Star-raising Points and Protection Points granted by the new Medal have also been adjusted.",
+     "body": "[Update Content]\nWe've adjusted the score requirements for different medals, making it slightly easier to get Gold and Silver Medals. Meanwhile, we've introduced the Supreme Medal for players with exceptional match scores.\nThe Star-raising Points and Protection Points granted by the new Medal have also been adjusted.\nWe've also upgraded the visual quality of the existing medals.",
+     "link": {
+      "type": "system",
+      "slug": "b-medal-system",
+      "name": "B. Medal System"
+     },
+     "image": null
+    },
+    {
+     "id": "c-season-achievements",
+     "title": "C. Season Achievements",
+     "type": "info",
+     "summary": "[Update Content] Based on the existing Style Plate, we've added more scenes to display your Season Achievements. When your Season Achievement reaches a certain level, you can send and show it to your teammates in the lobby, hero pick phase, and other screens.",
+     "body": "[Update Content]\nBased on the existing Style Plate, we've added more scenes to display your Season Achievements.\nWhen your Season Achievement reaches a certain level, you can send and show it to your teammates in the lobby, hero pick phase, and other screens.\nAdded more reward previews and displays to the [Season Achievements] - [Unlock Rewards] screen.",
+     "link": {
+      "type": "system",
+      "slug": "c-season-achievements",
+      "name": "C. Season Achievements"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustment",
+   "title": "Mode Adjustment",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "a-brawl",
+     "title": "A. Brawl",
+     "type": "info",
+     "summary": "[Update Content] The barrel can only be picked up by one player and lasts for 9s once picked up.",
+     "body": "[Update Content]\nThe barrel can only be picked up by one player and lasts for 9s once picked up.",
+     "link": {
+      "type": "other",
+      "slug": "a-brawl",
+      "name": "A. Brawl"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  }
+ }
+}

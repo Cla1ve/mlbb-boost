@@ -1,0 +1,377 @@
+{
+ "server": "test",
+ "version": "2.1.90",
+ "slug": "2-1-90-advanced",
+ "title": "Patch Notes 2.1.90",
+ "summary": "Advanced server update featuring Revamped Bruno, targeted Kaja/Masha/Odette/Aulus adjustments, and Chaos Brawl plus Chaos Clash tuning.",
+ "released": "2026-06-12",
+ "sourceUpdated": "2026-06-25T03:58:19.051Z",
+ "sections": [
+  {
+   "key": "revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "bruno",
+     "title": "Bruno",
+     "type": "info",
+     "summary": "As the 10th Anniversary approaches, we are giving Bruno a comprehensive visual revamp. The new model, hero portrait, and other visual assets will be available on the Advanced Server once they are fully completed. Stay tuned! In this Advanced Server update, we've adjusted his core skills. While preserving his original characteristics, we've improved his controls and carried out a comprehensive round of balance tuning.",
+     "body": "As the 10th Anniversary approaches, we are giving Bruno a comprehensive visual revamp.\nThe new model, hero portrait, and other visual assets will be available on the Advanced Server once they are fully completed. Stay tuned!\nIn this Advanced Server update, we've adjusted his core skills. While preserving his original characteristics, we've improved his controls and carried out a comprehensive round of balance tuning.\nThe new Bruno will be a more agile and intimidating striker.\n[Volley Shot]\nWe believe the original [Volley Shot] placed too much burden on players. In the current environment, players might fail to pick up the [Powerball] even after planning their movement and positioning correctly. Therefore, we've optimized it to better reward players who make the right decisions on the battlefield.\nWe've also improved the control experience of this skill:\n1. The landing distance of [Powerball] now scales with Bruno's Movement Speed.\n2. The Movement Speed boost is now granted when kicking the [Powerball] instead of upon dealing damage, making the skill easier to control and master.\n3. The Movement Speed boost now decays over time. This prevents situations where it is harder to pick up the ball due to high Movement Speed at the destination.\n4. The landing position of [Powerball] will no longer cross walls.\n5. [Powerball] can now be cast even when affected by certain control effects.\n[Flying Tackle]\nWe believe the original [Flying Tackle] might lead players into relatively dangerous positions. Therefore, we've redesigned the skill to focus more on assisting players with pursuit or escape.\n1. Adjusted Flying Tackle's default cast direction to the joystick's direction.\n2. Removed the effects that draw the [Powerball], deal damage, and stun enemies. Now, he automatically gains a [Powerball] after the dash ends.\n[Worldie]\nWe believe the original [Worldie] had too many effects, making it difficult to understand and use correctly. Therefore, we've redesigned the skill to focus on initiating team fights from a distance and rapidly gaining [Mecha Legs] stacks.\n1. It now applies a brief stun and a massive decaying slow effect on the first target hit, and no longer reduces Physical Defense.\n2. Optimized the knockback effect on the first target hit. The target will now be knocked back to Bruno's maximum attack range.\n3. [Powerball] now prioritizes enemy heroes when bouncing between enemy units.\n4. Increased the cast range.",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": "[Passive] (↓) Enhanced Basic Attack Base Damage: 160 >> 135",
+     "body": "[Passive] (↓)\nEnhanced Basic Attack Base Damage: 160 >> 135",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "kaja",
+     "title": "Kaja",
+     "type": "buff",
+     "summary": "[Attributes] (↑) Base HP: 2500 >> 2600 [Skill 2] (↑)",
+     "body": "[Attributes] (↑)\nBase HP: 2500 >> 2600\n[Skill 2] (↑)\nRemoved Effect: Exits the [Soaring] state when failing to hit an allied hero, enemy hero, or creep.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": "Masha was overperforming on the Advanced Server, so we've adjusted her early-to-mid game combat capabilities. [Passive] (↓) Extra Attributes from Feral: Adjusted to (15% + 1% * hero level) for Movement Speed, Attack Speed, and Resilience.",
+     "body": "Masha was overperforming on the Advanced Server, so we've adjusted her early-to-mid game combat capabilities.\n[Passive] (↓)\nExtra Attributes from Feral: Adjusted to (15% + 1% * hero level) for Movement Speed, Attack Speed, and Resilience.\n[Skill 2] (~)\nDamage Bonus: 60% Total Physical Attack >> 100% Extra Physical Attack\n[Ultimate] (~)\nDamage Bonus: 150% Total Physical Attack >> 180% Extra Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "nerf",
+     "summary": "We've slightly reduced Odette's Ultimate benefits. [Ultimate] (↓) Self Movement Slowed: 20% >> 40%",
+     "body": "We've slightly reduced Odette's Ultimate benefits.\n[Ultimate] (↓)\nSelf Movement Slowed: 20% >> 40%\nRemoved Effect: Increased the bounce speed and frequency of Passive's sound wave during the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "chaos-brawl-mode",
+     "title": "Chaos Brawl Mode",
+     "type": "info",
+     "summary": "We've adjusted the EXP and Gold gained from kills and increased the Bounty for ending kill streaks to minimize one-sided matches.",
+     "body": "We've adjusted the EXP and Gold gained from kills and increased the Bounty for ending kill streaks to minimize one-sided matches.",
+     "link": {
+      "type": "other",
+      "slug": "chaos-brawl-mode",
+      "name": "Chaos Brawl Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "chaos-clash-mode",
+     "title": "Chaos Clash Mode",
+     "type": "info",
+     "summary": "Thank you for your support! In this test patch, we've adjusted several buffs in Chaos Clash. The details are as follows: [Rarity Reduced: Legend (Orange) >> Epic (Purple)] The overall strength of the following buffs has been toned down, and their rarity is reduced from Legend (Orange) to Epic (Purple):",
+     "body": "Thank you for your support! In this test patch, we've adjusted several buffs in Chaos Clash. The details are as follows:\n[Rarity Reduced: Legend (Orange) >> Epic (Purple)]\nThe overall strength of the following buffs has been toned down, and their rarity is reduced from Legend (Orange) to Epic (Purple):",
+     "link": {
+      "type": "other",
+      "slug": "chaos-clash-mode",
+      "name": "Chaos Clash Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "heavy-bomb",
+     "title": "Heavy Bomb",
+     "type": "info",
+     "summary": "When dealing damage, immobilizes enemies within a certain range after a short delay for 1s. Cooldown: 8s.",
+     "body": "When dealing damage, immobilizes enemies within a certain range after a short delay for 1s. Cooldown: 8s.",
+     "link": {
+      "type": "other",
+      "slug": "heavy-bomb",
+      "name": "Heavy Bomb"
+     },
+     "image": null
+    },
+    {
+     "id": "transcendence-i",
+     "title": "Transcendence I",
+     "type": "info",
+     "summary": "Refunds half the cooldown after casting Skill 1.",
+     "body": "Refunds half the cooldown after casting Skill 1.",
+     "link": {
+      "type": "other",
+      "slug": "transcendence-i",
+      "name": "Transcendence I"
+     },
+     "image": null
+    },
+    {
+     "id": "transcendence-ii",
+     "title": "Transcendence II",
+     "type": "info",
+     "summary": "Refunds half the cooldown after casting Skill 2.",
+     "body": "Refunds half the cooldown after casting Skill 2.",
+     "link": {
+      "type": "other",
+      "slug": "transcendence-ii",
+      "name": "Transcendence II"
+     },
+     "image": null
+    },
+    {
+     "id": "molina-smooch",
+     "title": "Molina Smooch",
+     "type": "info",
+     "summary": "After moving 35 units, turns nearby enemies into animals for 2s (Units required to trigger: 40 >> 35)",
+     "body": "After moving 35 units, turns nearby enemies into animals for 2s (Units required to trigger: 40 >> 35)",
+     "link": {
+      "type": "other",
+      "slug": "molina-smooch",
+      "name": "Molina Smooch"
+     },
+     "image": null
+    },
+    {
+     "id": "life-exchange",
+     "title": "Life Exchange",
+     "type": "info",
+     "summary": "After taking damage equal to 10% Max HP, drops an Energon Cube. Pick it up to recover 5% Max HP.",
+     "body": "After taking damage equal to 10% Max HP, drops an Energon Cube. Pick it up to recover 5% Max HP.",
+     "link": {
+      "type": "other",
+      "slug": "life-exchange",
+      "name": "Life Exchange"
+     },
+     "image": null
+    },
+    {
+     "id": "endless-rage",
+     "title": "Endless Rage",
+     "type": "info",
+     "summary": "Increases Energy/Rage regen by 100%.",
+     "body": "Increases Energy/Rage regen by 100%.",
+     "link": {
+      "type": "other",
+      "slug": "endless-rage",
+      "name": "Endless Rage"
+     },
+     "image": null
+    },
+    {
+     "id": "midas-touch",
+     "title": "Midas Touch",
+     "type": "info",
+     "summary": "Dealing damage deals an extra 50 True Damage and grants an extra 100 Gold. It triggers once every 10s per enemy hero. [Rarity Upgraded] The following buffs have shown increased potential, and their rarity has been upgraded accordingly:",
+     "body": "Dealing damage deals an extra 50 True Damage and grants an extra 100 Gold. It triggers once every 10s per enemy hero.\n[Rarity Upgraded]\nThe following buffs have shown increased potential, and their rarity has been upgraded accordingly:",
+     "link": {
+      "type": "other",
+      "slug": "midas-touch",
+      "name": "Midas Touch"
+     },
+     "image": null
+    },
+    {
+     "id": "acceleration",
+     "title": "Acceleration",
+     "type": "info",
+     "summary": "Epic (Purple) >> Legend (Orange): Hitting enemies with Basic Attacks or skills increases Movement Speed by 4%. This effect can stack infinitely each round and triggers once every 0.3s.",
+     "body": "Epic (Purple) >> Legend (Orange): Hitting enemies with Basic Attacks or skills increases Movement Speed by 4%. This effect can stack infinitely each round and triggers once every 0.3s.",
+     "link": {
+      "type": "other",
+      "slug": "acceleration",
+      "name": "Acceleration"
+     },
+     "image": null
+    },
+    {
+     "id": "new-money",
+     "title": "New Money",
+     "type": "info",
+     "summary": "Premium (Blue) >> Epic (Purple): Gains 2,000 Gold",
+     "body": "Premium (Blue) >> Epic (Purple): Gains 2,000 Gold",
+     "link": {
+      "type": "other",
+      "slug": "new-money",
+      "name": "New Money"
+     },
+     "image": null
+    },
+    {
+     "id": "attribute-master",
+     "title": "Attribute Master",
+     "type": "info",
+     "summary": "Epic (Purple) >> Legend (Orange): Attribute Potion's price reduction increased from 20% to 40% (effect enhanced). [Stat Adjustments]",
+     "body": "Epic (Purple) >> Legend (Orange): Attribute Potion's price reduction increased from 20% to 40% (effect enhanced).\n[Stat Adjustments]",
+     "link": {
+      "type": "other",
+      "slug": "attribute-master",
+      "name": "Attribute Master"
+     },
+     "image": null
+    },
+    {
+     "id": "lethal-wound",
+     "title": "Lethal Wound",
+     "type": "info",
+     "summary": "(Was \"Toxic Blessing\") Adjustment: Removed Healing Effect reduction and shifted to Healing Reduction. Healing Reduction Effect: 25% >> 30%",
+     "body": "(Was \"Toxic Blessing\") Adjustment: Removed Healing Effect reduction and shifted to Healing Reduction. Healing Reduction Effect: 25% >> 30%",
+     "link": {
+      "type": "other",
+      "slug": "lethal-wound",
+      "name": "Lethal Wound"
+     },
+     "image": null
+    },
+    {
+     "id": "dawning-light",
+     "title": "Dawning Light",
+     "type": "info",
+     "summary": "Distance required to trigger: 30 >> 20 units (triggers more frequently)",
+     "body": "Distance required to trigger: 30 >> 20 units (triggers more frequently)",
+     "link": {
+      "type": "other",
+      "slug": "dawning-light",
+      "name": "Dawning Light"
+     },
+     "image": null
+    },
+    {
+     "id": "supreme-thunder-power",
+     "title": "Supreme Thunder Power",
+     "type": "info",
+     "summary": "Thunder stacks gained per trigger: 2 >> 3 (buff description updated accordingly)",
+     "body": "Thunder stacks gained per trigger: 2 >> 3 (buff description updated accordingly)",
+     "link": {
+      "type": "other",
+      "slug": "supreme-thunder-power",
+      "name": "Supreme Thunder Power"
+     },
+     "image": null
+    },
+    {
+     "id": "countergrowth-towering-spines",
+     "title": "Countergrowth: Towering Spines",
+     "type": "info",
+     "summary": "Trigger Cooldown adjusted to 0.5s",
+     "body": "Trigger Cooldown adjusted to 0.5s",
+     "link": {
+      "type": "other",
+      "slug": "countergrowth-towering-spines",
+      "name": "Countergrowth: Towering Spines"
+     },
+     "image": null
+    },
+    {
+     "id": "countergrowth-spiked-retaliation",
+     "title": "Countergrowth: Spiked Retaliation",
+     "type": "info",
+     "summary": "Trigger Cooldown adjusted to 0.5s",
+     "body": "Trigger Cooldown adjusted to 0.5s",
+     "link": {
+      "type": "other",
+      "slug": "countergrowth-spiked-retaliation",
+      "name": "Countergrowth: Spiked Retaliation"
+     },
+     "image": null
+    },
+    {
+     "id": "countergrowth-bulwark-thorns",
+     "title": "Countergrowth: Bulwark Thorns",
+     "type": "info",
+     "summary": "Trigger Cooldown adjusted to 0.5s [Description Fixes]",
+     "body": "Trigger Cooldown adjusted to 0.5s\n[Description Fixes]",
+     "link": {
+      "type": "other",
+      "slug": "countergrowth-bulwark-thorns",
+      "name": "Countergrowth: Bulwark Thorns"
+     },
+     "image": null
+    },
+    {
+     "id": "mana-surge",
+     "title": "Mana Surge",
+     "type": "info",
+     "summary": "Fixed buff description (actual effects remain unchanged): Reduce Mana and Energy costs by 90%. Normal skills' cooldowns refresh 2 times faster. All the above adjustments are now live on the Advanced Server. Give them a try and share your feedback!",
+     "body": "Fixed buff description (actual effects remain unchanged): Reduce Mana and Energy costs by 90%.\nNormal skills' cooldowns refresh 2 times faster.\nAll the above adjustments are now live on the Advanced Server. Give them a try and share your feedback!",
+     "link": {
+      "type": "other",
+      "slug": "mana-surge",
+      "name": "Mana Surge"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  }
+ }
+}

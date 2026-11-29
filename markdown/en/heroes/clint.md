@@ -27,7 +27,7 @@ Ban rate
 
 0.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,29 @@ Clint launches a grenade in the target direction that explodes on the first enem
 
 Clint gains a grenade charge every 10s (up to 3).
 
+## Clint patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#clint)April 22, 2026_◆_Adjusted
+
+Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
+
+#### Attributes_▲_
+
+-   Movement Speed240→245
+-   Base HP2285→2260
+-   HP Growth145→160
+-   Base Physical Defense20→16
+
+#### ![](/images/mlbb/skills/clint-1.webp)Skill 1_▼_
+
+-   Mana Cost50 at all levels→50-75
+
+#### ![](/images/mlbb/skills/clint-2.webp)Skill 2_◆_
+
+-   Mana Cost65-115→80 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Clint counters
 
 ### Who counters Clint
@@ -380,3 +403,7 @@ Tier B, #41 of 133 heroes and #5 among marksmen. The tier counts how often the h
 What is the best build for Clint?
 
 The most popular ranked build: Hunter Strike, Endless Battle and Malefic Gun as core items, the Assassin emblem with Rupture, Weapons Master and Quantum Charge, and Flicker. It wins 51.77% of matches.
+
+When was Clint last changed?
+
+In patch 2.1.67 (April 22, 2026) Clint was adjusted.

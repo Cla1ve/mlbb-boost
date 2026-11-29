@@ -1,0 +1,1083 @@
+{
+ "server": "live",
+ "version": "1.7.82",
+ "slug": "1-7-82-original",
+ "title": "Patch Notes 1.7.82 — Original Server",
+ "summary": "",
+ "released": "2023-05-16",
+ "sourceUpdated": "2026-11-02T13:30:57.213Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this version, we're adjusting the Gold income of the Gold Lane and Jungle to buff the role of Junglers in the early a",
+     "type": "buff",
+     "summary": "In this version, we're adjusting the Gold income of the Gold Lane and Jungle to buff the role of Junglers in the early and mid game, and slow the farming speed of Marksmen in the Gold Lane. These changes should also reduce the dominance of Attack Speed Marksmen and improve Tank Junglers in the early game, and allow damage-build Fighters and Assassins in the Jungle to be more competitive in high ranked matches.",
+     "body": "In terms of hero adjustments, we focused on optimizing the skills of some less picked Tanks and Fighters to give them a chance to shine. We've also made regular adjustments to some overly popular and overtuned heroes in order to level the playing field.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "Magic Chess",
+     "type": "new",
+     "summary": "New season \"Arrival of the Mystics\" is coming on May 19, 2023 (Server Time) with all-new Synergy, Commander and Star-Cores!",
+     "body": "New season \"Arrival of the Mystics\" is coming on May 19, 2023 (Server Time) with all-new Synergy, Commander and Star-Cores!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-hero-novaria-star-rebel",
+   "title": "New Hero: Novaria, Star Rebel",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-hero-novaria-star-rebel-1",
+     "title": "Available on May 16 (Server Time)",
+     "type": "info",
+     "summary": "Available on May 16 (Server Time)",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-new-hero-novaria-star-rebel-2",
+     "title": "Hero Features",
+     "type": "info",
+     "summary": "A long-range Mage capable of dealing high burst damage to enemies from afar and passing through terrain.",
+     "body": "A long-range Mage capable of dealing high burst damage to enemies from afar and passing through terrain.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Heroes that have received major adjustments in this version",
+     "type": "info",
+     "summary": "Minotaur , Hylos , Alpha , Bane , Silvanna , Gatotkaca and Valentina .",
+     "body": "Minotaur , Hylos , Alpha , Bane , Silvanna , Gatotkaca and Valentina .",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Minotaur",
+     "type": "buff",
+     "summary": null,
+     "body": "Minotaur has learned to control his rage and unleash it at will during his Ultimate.\n[Passive] (~)\nEffect Revamp: Applying a control effect to an enemy with skills will reduce their Hybrid Defense and healing an ally with a skill will increase their Hybrid Defense for 2s. These effects are doubled in Enraged State.\n[Skill 1] (↓)\nCooldown: 8-5.5s >> 12-9.5s\nRemoved the Attack Speed Reduction on enemies effect.\nDuration of Enhanced Basic Attacks and Movement Speed Reduction on Enemies: 3s >> 2s\n[Skill 2] (↑)\nCooldown: 12-9.5s >> 10-7.5s\nRemoved the Attack Speed bonus effect.\n[Ultimate] (↑)\nRage has been removed. Minotaur now enters the Enraged state immediately and starts smashing the ground upon using the Ultimate.\nCooldown: 50-40s >> 60-50s\nCooldown starts after the Enraged state ends.",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Hylos",
+     "type": "buff",
+     "summary": null,
+     "body": "While Hylos may have more legs than most heroes, he still lacks mobility. We've improved his ability to give chase by making some adjustments to his Law and Order and Glorious Pathway, while slightly tuning down his damage and survivability. This should make him a better team player.\n[Attributes] (↓)\nBase HP: 2,909 >> 2,709\n[Skill 1] (↑)\nSkill Revamp: Hylos now gains 50% Movement Speed on skill use which decays over 3s. During this time, his Basic Attacks are enhanced and will stun the first enemy hit for 1s and knock them back slightly.\n[Skill 2] (↓)\nBase Damage: 100-300 >> 100-250\n[Ultimate] (↑)\nSlow Revamp: Using his Ultimate now immediately slows all enemies by 75% for 1 second. Afterwards, the field will continue to slow enemies within by 25%.",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Alpha",
+     "type": "buff",
+     "summary": null,
+     "body": "Alpha is returning with a newly upgraded Beta!\n[Passive]\nRevamped Effect: Beta will lock on to an enemy after hitting them twice.Whenever Alpha attacks a target that Beta as locked on to, Beta will follow up with anlaser attack that deals damage and briefly slows the target.\n80 (+8 × Hero Level) (+100% Extra Physical Attack) True Damage\n[Skill 1] (↑)\nGreatly reduced the time it takes for Beta to attack.\nBase Damage: 200-300 (+90% Extra Physical Attack) >> 100-200 (+90% Extra Physical Attack)\nStrafe Damage: 100-150 (+30% Extra Physical Attack) Physical Damage >> 60-120 (+30% Extra Physical Attack) True Damage\n[Skill 2] (↑)\nStrafe Damage: 125-175 (+30% Extra Physical Attack) Physical Damage >> 60-120 (+30% Extra Physical Attack) True Damage\n[Ultimate] (↑)\nIncreased the speed of Alpha's leap.\nLeap Damage: 50-100 (+20% Extra Physical Attack) >> 0\nLanding Damage: 200-400 (+80% Extra Physical Attack) >> 250-500 (+100% Extra Physical Attack)\nBeta's Damage: 25-35 (+60% Extra Physical Attack) Physical Damage >> 15-30 (+30% Extra Physical Attack) True Damage",
+     "link": {
+      "type": "hero",
+      "slug": "alpha",
+      "name": "Alpha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16a0a0e4-2626-4961-8c6a-feca8d33f71c-alpha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Bane",
+     "type": "buff",
+     "summary": null,
+     "body": "Bane's skill kit is more tailored toward a defensive counterattack style and he has a hard time breaching the enemy's formation, but his damage poses a greater threat to heroes with less HP. We hope the following adjustments will remedy this contradiction and boost his damage against front line heroes, and allow Bane to benefit more from a half offense, half defense build. We also made some adjustments to minimize the impact on pure damage builds.\n[Passive] (↑)\nDamage: (+135%-170% Total Physical Attack) >> (+100% Total Physical Attack) (+target's 5%-8% Max HP) (scales with level, and can deal up to 500 damage to Creeps)\n[Skill 1] (~)\nBounce Damage: 150% at all levels >> 150%-200%\nThe projectile's damage no longer increases after eliminating a target.\n[Skill 2] (~)\nBase HP Recovered: 200-300 >> 200 at all levels\nPercentage of Lost HP Recovered: (+2.5% Total Magic Power)(+6% Lost HP) >> (+1.5% Total Magic Power)(+5%-10% Lost HP)",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Silvanna",
+     "type": "buff",
+     "summary": null,
+     "body": "Silvanna can now use Flicker with her Imperial Justice for surprise attacks. We've also improved Spiral Strangling's pull effect to make it harder for enemies affected by Imperial Justice to escape.\n[Skill 2] (~)\nPull Direction: To the center >> To her lance\nSlightly increased the pull effect.\n[Ultimate] (↑)\nNew Effect: Silvanna can now use Flicker while leaping.",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Gatotkaca",
+     "type": "buff",
+     "summary": null,
+     "body": "We've improved Gatotkaca's Enhanced Basic Attack by making it easier to hit enemies.\n[Passive] (↑)\nSlightly increased the cast range of his Enhanced Basic Attacks and they now allow him perform a short dash to the target.",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Phoveus",
+     "type": "buff",
+     "summary": null,
+     "body": "We want Phoveus to have a better chance at hitting heroes after they use their mobility skills.\n[Ultimate] (↑)\nSlightly reduced his Ultimate's initial delay.",
+     "link": {
+      "type": "hero",
+      "slug": "phoveus",
+      "name": "Phoveus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5e5a49b1-6121-4479-bc31-cb013c53ad87-phoveus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Carmilla",
+     "type": "buff",
+     "summary": null,
+     "body": "We want Carmilla and her allies to have more time to pull off cool combos once she has immobilized a target with her Curse of Blood, but also want enemies to have time to react and possibly counter.\n[Ultimate] (↑)\nCooldown: 48-40s >> 60-44s\nImmobilizing Time: 0.4s >> 0.8s\nSlow Effect while casting: 30% >> 50%",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Guinevere",
+     "type": "buff",
+     "summary": null,
+     "body": "We're hoping to better establish Guinevere's role as a Fighter. To this end, we're improving her damage so she can have more leeway to buy defensive equipment.\n[Skill 1] (↑)\n300-525 (+130% Total Magic Power) >> 400-625 (+100% Total Magic Power)\n[Ultimate] (↑)\n650-910 (+500% Total Magic Power) >> 880-1320 (+385% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Uranus",
+     "type": "buff",
+     "summary": null,
+     "body": "Uranus has lagged behind over the past few patches, so we're boosting his damage a bit.\n[Skill 1] (↑)\nBase Damage: 125-200 (+30% Total Magic Power) >> 155-255 (+30% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Valentina",
+     "type": "adjust",
+     "summary": null,
+     "body": "Valentina's Ultimate can be extremely strong against certain heroes but weak against others, so we're balancing it a bit.\n[Ultimate] (↑)\nValentina's Ultimate cooldown will be 1.2x/1.1x/1x the starting cooldown of the Ultimate she steals (when her Ultimate is Lv.1/2/3). The cooldown cannot go below 10s.",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Terizla",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want Terizla to have more time to use other skills after his Revenge Strike hits an enemy, and increase his overall damage.\n[Skill 1] (~)\nSlow Effect: 30% >> 15%\nDuration: 3s >> 3.5s\n[Ultimate] (~)\nImproved the performance of the Ultimate when cast near an obstacle.",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Arlott",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced Arlott's power in the early to mid game.\n[Skill 2] (↓)\nBase Damage: 160-360 >> 135-335\nHP Restored:7%-12% >> 5%-10%",
+     "link": {
+      "type": "hero",
+      "slug": "arlott",
+      "name": "Arlott"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f39d7291-4a63-4a0c-a505-13f50508eb57-arlott-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Joy",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced Joy's early and mid game performance.\n[Passive] (↓)\nMax Movement Speed Boost: 100% >> 60%\n[Skill 2] (↓)\nBase Shield: 130 (at all levels) >> 80-130\n[Ultimate] (↓)\nCooldown: 28-22s >> 40-24s",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Faramis",
+     "type": "nerf",
+     "summary": null,
+     "body": "Faramis has been performing too well in teamfights, so we've reduced his survivability.\n[Skill 1] (↓)\nHybrid Defense Increase: 50-100 >> 25-50\n[Ultimate] (↓)\nBase HP in Specter State: 600-800 >> 400-800\nCooldown: 80-70s >> 80s (At all levels)",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": null,
+     "body": "Kimmy has been overperforming with the right equipment, so we're slightly reducing her damage.\n[Skill 1] (↓)\nDamage: 30 (+23%-28% Total Physical Attack) (+25%-30% Total Magic Power) >> 20 (+22%-27% Total Physical Attack) (+24%-29% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Lapu-Lapu",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly tuned down Lapu-Lapu's survivability in teamfights with lots of enemies.\n[Enhanced Skill 2] (↓)\nDamage Reduction Per Hit: 15% >> 10%",
+     "link": {
+      "type": "hero",
+      "slug": "lapu-lapu",
+      "name": "Lapu-Lapu"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/907a831d-1648-47be-bddd-5b3080e1f54e-lapu-lapu-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Kaja",
+     "type": "nerf",
+     "summary": null,
+     "body": "Kaja's powerful teamfight capabilities and fearsome team buffs render him a force to be reckoned with in both higher play and tournaments. We've decided to nerf his paralysis effects slightly. Kaja will need to survive for longer in teamfights to get the full effects of Wrath Sanction.\n[Passive] (↓)\nDamage Reduction: 5% >> 3%\nMax Stacks: 4 >> 8\nDuration: 4s >> 5s",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Pharsa",
+     "type": "nerf",
+     "summary": null,
+     "body": "Being a high-damage mage, Pharsa's mobility was a bit on the strong side.\n[Special Skill] (↓)\nCooldown: 23s >> 30s",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": null,
+     "body": "Gloo is performing too well on all fronts, so we've decided to tune his tankiness down slightly.\n[Passive] (↓)\nDamage Reduction Per Stack: 8% >> 6%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins",
+   "title": "New Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-1",
+     "title": "Novaria and her \"Dark Star\" skin will be available on May 16 (Server Time).",
+     "type": "info",
+     "summary": "Novaria and her \"Dark Star\" skin will be available on May 16 (Server Time).",
+     "body": "Launch week 30% Off (Diamonds) for the new hero, and only 51 Diamonds for the skin in the first 2 weeks.\nOdette \"Sage of the Currents\" (Project Create skin) will be available on May 18, 2023 (Server Time) for 899 Diamonds. First 2 weeks 50% off.\nLuo Yi \"Oracle of Sol\" will be available on May 25 (Server Time) for 899 Diamonds. Launch week 30% off.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-2",
+     "title": "June StarLight Skin",
+     "type": "info",
+     "summary": "Thamuz \"Sanctified Flame\" will be available on June 1, 2023.",
+     "body": "Thamuz \"Sanctified Flame\" will be available on June 1, 2023.\nPaquito \"Blazing Tiger\" will be available in Grand Collection on June 3 (Server Time).\nAtlas \"Rune Sentinel\" will be available in the MSC Pass on June 5 (Server Time).\nLeomord \"Inferno Soul\" will be available with a fully revamped design on May 16 in the Lucky Spin event.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-3",
+     "title": "Karina \"Gemini",
+     "type": "info",
+     "summary": "Halo\" will be available soon with a fully revamped design.",
+     "body": "Halo\" will be available soon with a fully revamped design.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-4",
+     "title": "Selena \"Gemini",
+     "type": "info",
+     "summary": "Shadow\" will be available soon with a fully revamped design.",
+     "body": "Shadow\" will be available soon with a fully revamped design.\nEudora \"Vivo Selfie Goddess\" will be available soon with a fully revamped design.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-magic-chess",
+   "title": "Magic Chess",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-magic-chess-1",
+     "title": "Legendary Dawn Commander Skin",
+     "type": "info",
+     "summary": "Ling \"Serene Plume\" will be available during the Magic Chess Themed Draw event for a limited-time starting May 20 (Server Time).",
+     "body": "Ling \"Serene Plume\" will be available during the Magic Chess Themed Draw event for a limited-time starting May 20 (Server Time).\nDawn Commander Chou will be available on May 19 (Server Time) for 499 Diamonds or 24,000 Battle Points. Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-magic-chess-2",
+     "title": "Dawn Commander Chou \"Hip",
+     "type": "info",
+     "summary": "hop Boy\" will be available for 269 Diamonds on May 19 (Server Time). Launch week 30% OFF.",
+     "body": "hop Boy\" will be available for 269 Diamonds on May 19 (Server Time). Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-magic-chess-3",
+     "title": "Dawn Commander Chou and his \"Hip",
+     "type": "info",
+     "summary": "hop Boy\" skin will be in a bundle and available on May 19 (Server Time). Launch week 30% OFF.",
+     "body": "hop Boy\" skin will be in a bundle and available on May 19 (Server Time). Launch week 30% OFF.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-msc-pass",
+   "title": "MSC Pass",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-msc-pass-1",
+     "title": "MSC Pass will be available starting June 5 at 00",
+     "type": "info",
+     "summary": "00:00 (Server Time).",
+     "body": "00:00 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-msc-pass-2",
+     "title": "MSC Exclusive Epic Skin",
+     "type": "info",
+     "summary": "Atlas \"Rune Sentinel\" is coming soon. Complete Active Tasks for MSC Coins to exchange for rare items and rewards in the MSC Shop.",
+     "body": "Atlas \"Rune Sentinel\" is coming soon. Complete Active Tasks for MSC Coins to exchange for rare items and rewards in the MSC Shop.\nYou can also purchase the MSC Pass to directly claim the exclusive skin and lots of MSC Coins and get double the task rewards. Launch week 20% OFF!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-power-crystal-shop",
+   "title": "Power Crystal Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-power-crystal-shop-1",
+     "title": "The Magic Dust Event Shop in Shop",
+     "type": "info",
+     "summary": "Preparation will be upgraded to the Power Crystal Event Shop on May 16 at 00:00:00 (Server Time). It no longer requires owning a full set of max-level Emblems and the shop items have been updated.",
+     "body": "Preparation will be upgraded to the Power Crystal Event Shop on May 16 at 00:00:00 (Server Time). It no longer requires owning a full set of max-level Emblems and the shop items have been updated.\nYou can exchange Magic Dust, Hero Fragments and Premium Skin Fragments for Power Crystals. See more details in the Event Shop interface.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop-adjustments",
+   "title": "Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on May 17 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on May 17 (Server Time)",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-2",
+     "title": "a",
+     "type": "info",
+     "summary": "Rare Skin Fragment Shop",
+     "body": "Rare Skin Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-3",
+     "title": "Added",
+     "type": "new",
+     "summary": "Saber \"Force Warrior\", Fanny \"Royal Cavalry\", Layla \"Bunny Babe\", Aurora \"Heartbreak Empress\"",
+     "body": "Saber \"Force Warrior\", Fanny \"Royal Cavalry\", Layla \"Bunny Babe\", Aurora \"Heartbreak Empress\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-4",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Miya \"Captain Thorns\", Lancelot \"Dark Earl\", Argus \"Dark Draconic\", Natalia \"Phantom Dancer\"",
+     "body": "Miya \"Captain Thorns\", Lancelot \"Dark Earl\", Argus \"Dark Draconic\", Natalia \"Phantom Dancer\"",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-5",
+     "title": "b",
+     "type": "info",
+     "summary": "Hero Fragment Shop",
+     "body": "Hero Fragment Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-6",
+     "title": "Added",
+     "type": "new",
+     "summary": "Chou, Paquito, Lunox, Bruno",
+     "body": "Chou, Paquito, Lunox, Bruno",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-7",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Alpha, Natan, Hanabi, Leomord",
+     "body": "Alpha, Natan, Hanabi, Leomord",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-weekly-free-rotation",
+   "title": "Weekly Free Rotation",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-weekly-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/12/2023 05:01:00 to 05/19/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 05/12/2023 05:01:00 to 05/19/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-2",
+     "title": "Leomord, Valentina, Terizla, Yi Sun",
+     "type": "info",
+     "summary": "shin, Phoveus, Karina, Kimmy and Rafaela.",
+     "body": "shin, Phoveus, Karina, Kimmy and Rafaela.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-3",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Natan, Helcurt, Guinevere, Vexana, Barats and Uranus.",
+     "body": "Natan, Helcurt, Guinevere, Vexana, Barats and Uranus.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-4",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/19/2023 05:01:00 to 05/26/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 05/19/2023 05:01:00 to 05/26/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nEstes, Johnson, Selena, Julian, Argus , Yve, Melissa, Xavier",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-5",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Gatotkaca, Mathilda, Brody, Ruby, Belerick, Hanzo",
+     "body": "Gatotkaca, Mathilda, Brody, Ruby, Belerick, Hanzo",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-6",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/26/2023 05:01:00 to 06/02/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 05/26/2023 05:01:00 to 06/02/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nHylos, Luo Yi, Alpha, Hanzo, Cyclops, Minotaur, Vexana, Harley",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-7",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Yi Sun-shin, Kimmy, Franco, Thamuz, Wanwan, Lesley",
+     "body": "Yi Sun-shin, Kimmy, Franco, Thamuz, Wanwan, Lesley",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/02/2023 05:01:00 to 06/09/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 06/02/2023 05:01:00 to 06/09/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nKagura, Fredrinn, Hayabusa, Atlas, Granger, Bane, Yu Zhong, Paquito",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-9",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Angela, Badang, Lancelot, Lylia, Popol and Kupa, Leomord",
+     "body": "Angela, Badang, Lancelot, Lylia, Popol and Kupa, Leomord",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-10",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/09/2023 05:01:00 to 06/16/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 06/09/2023 05:01:00 to 06/16/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nBeatrix, Zhask, Khufra, Lunox, Popol and Kupa, Floryn, Alice, Grock",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-11",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Benedetta, Gusion, Hilda, Rafaela, Chang'e, Pharsa",
+     "body": "Benedetta, Gusion, Hilda, Rafaela, Chang'e, Pharsa",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-12",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/16/2023 05:01:00 to 06/23/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 06/16/2023 05:01:00 to 06/23/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nHayabusa, X.Borg, Kagura, Fanny, Angela, Lylia, Claude, Aamon",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-13",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Hanabi, Yve, Valir, Cecilion, Carmilla, Yu Zhong",
+     "body": "Hanabi, Yve, Valir, Cecilion, Carmilla, Yu Zhong",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-14",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/23/2023 05:01:00 to 06/30/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)",
+     "body": "Server Time 06/23/2023 05:01:00 to 06/30/2023 05:00:00 (Tap the Settings button on the top-right corner of the main page to check.)\nValentina, Granger, Lunox, Aurora, Khaleed, Hilda, Silvanna, Natan",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-weekly-free-rotation-15",
+     "title": "6 Extra Starlight Member Heroes",
+     "type": "info",
+     "summary": "Claude, Belerick, Harith, Alpha, Minsitthar, Argus",
+     "body": "Claude, Belerick, Harith, Alpha, Minsitthar, Argus",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-gold",
+   "title": "Battlefield: Gold",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-gold-1",
+     "title": "In recent versions, Marksmen in the Gold Lane have enjoyed an extremely high farming speed, creating a noticeable dispar",
+     "type": "adjust",
+     "summary": "In recent versions, Marksmen in the Gold Lane have enjoyed an extremely high farming speed, creating a noticeable disparity between them and Junglers. As such, we've decided to adjust the Gold income of both roles. Junglers will be better equipped in the early-mid game, while Marksmen will have to wait a little longer before they can take over the playing field.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-gold-2",
+     "title": "[Jungler Creep Gold Increase",
+     "type": "buff",
+     "summary": "60% >> 65%] (↑)",
+     "body": "60% >> 65%] (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-gold-3",
+     "title": "[Gold Lane Siege Minion Gold Increase",
+     "type": "buff",
+     "summary": "53% >> 45%] (↓)",
+     "body": "53% >> 45%] (↓)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Last season's equipment changes gave some Attack Speed Marksmen a serious advantage (especially those relying on Basic A",
+     "type": "info",
+     "summary": "Last season's equipment changes gave some Attack Speed Marksmen a serious advantage (especially those relying on Basic Attack with extra effects)",
+     "body": "We're dialling back Golden Staff's bonus a bit to counter this.\nWe also haven't looked at sustained damage Fighters in a while too, so we're slightly boosting War Axe's power for them.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Golden Staff",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nPhysical Attack: 65 >> 55",
+     "link": {
+      "type": "item",
+      "slug": "golden-staff",
+      "name": "Golden Staff"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/02f2c976-6526-477e-ab06-4875f360cbfe-golden-staff-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "War Axe",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Attack: 35 >> 40\n[Unique Passive - Fighting Spirit] (↑)\nMarksman/Mage/Support Effects: These have been adjusted to the normal 50%, for ease of understanding.",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Demon Hunter Sword",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced its power against units with high HP.\n[Unique Passive - Devour] (↓)\nCurrent HP-Based Damage: 9% >> 8%",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Cursed Helmet",
+     "type": "nerf",
+     "summary": null,
+     "body": "Some heroes are clearing the Jungle too fast in the early and mid game using certain equipment, so we're tuning them.\n[Unique Passive - Burning Soul] (↓)\nDamage Increase to Minions and Creeps: 210%-350% >> 140%-350%",
+     "link": {
+      "type": "item",
+      "slug": "cursed-helmet",
+      "name": "Cursed Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4a0c4dab-752f-4146-b5de-6226ff138f8b-cursed-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-6",
+     "title": "Molten Essence",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Unique Passive - Burning Soul] (↓)\nDamage Increase to Minions and Creeps: 210%-350% >> 140%-350%\nDamage Bonus: 0.8% of Max HP >> 0.6% of Max HP",
+     "link": {
+      "type": "item",
+      "slug": "molten-essence",
+      "name": "Molten Essence"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4cccc71e-1669-49e9-a8f1-7fbe59c4e087-molten-essence-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "Gameplay",
+     "type": "adjust",
+     "summary": "Optimized the joystick controls for all skills.",
+     "body": "Optimized the joystick controls for all skills.\nRoaming Blessing can now be cancelled for free in the first 30 seconds of the match. (Useful for when another player has also bought Roaming boots.\nOptimized the display of the speed up effect duration when leaving your spawn. This is now shown with a buff icon.\nOptimized Paquito's controls when using his skills repeatedly. He can now hit enemies more accurately with advanced control targeting.\nOptimized Diggie's Time Journey to also grant shields to allies that move into range during the Ultimate. (Now consistent with the removal of CC.)\nPreviously, accidentally tapping Balmond's Cyclone Sweep again would cancel its effect. This has now been removed. However, using other skills will still cancel the effect.\nOptimized the skill icon and indicator for the 3rd attack of Freya's Spirit Combo to be more distinct from the first two.\nOptimized the animation of the invincibility period during Sun's Clone Techniques.\nOptimized game performance and Custom Actions. If you're playing on the Smooth graphics setting, you'll no longer see Custom Actions used by either team and they will not affect your game performance.\nOptimized the appearance of Faramis, Valentina, Melissa, Joy and Arlott to maximize graphics quality and performance.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-clear-redundancy-function",
+   "title": "Clear Redundancy Function",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-clear-redundancy-function-1",
+     "title": "The Clear Redundancy function wasn't performing as well as we'd liked, so we've optimized its processing time and cleari",
+     "type": "buff",
+     "summary": "The Clear Redundancy function wasn't performing as well as we'd liked, so we've optimized its processing time and clearing time in this version. You can try the improved function via Settings - Network Test - Clear Redundancy. Read more details below:",
+     "body": "Reduced the time for processing and clearing redundant resources. It's now estimated to be within 10 minutes.\nYou now only need to tap Scan & Clean once to directly start clearing redundant resources.\nThe process will work in the background so you can leave the interface once it has started.\nThe process will automatically pause when you enter a match and resume when you're done.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-clear-redundancy-function-2",
+     "title": "Experimental Adjustments",
+     "type": "new",
+     "summary": "We will be testing an Auto Clear function on some servers. Once it's officially released, you won't have to manually clear redundant resources, as expired and redundant resources will be automatically cleared when pla...",
+     "body": "We will be testing an Auto Clear function on some servers. Once it's officially released, you won't have to manually clear redundant resources, as expired and redundant resources will be automatically cleared when players are not in a match.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-draw-event",
+   "title": "Draw Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-draw-event-1",
+     "title": "The Shining Star draw event will be available for a limited",
+     "type": "info",
+     "summary": "time starting May 16 at 00:00:00 (Server Time)! Participate for a chance to obtain Karina \"Doom Duelist\", Barats \"Toy Rex\", Chang'e \"Moonstruck\" and other amazing skins.",
+     "body": "time starting May 16 at 00:00:00 (Server Time)! Participate for a chance to obtain Karina \"Doom Duelist\", Barats \"Toy Rex\", Chang'e \"Moonstruck\" and other amazing skins.\nPerform enough draws to claim rewards including ITZY Collab Quick Chat Choice Bundle. Don't miss it!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-msc-support-chest",
+   "title": "MSC Support Chest",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-msc-support-chest-1",
+     "title": "Available starting June 5 (Server Time)! Only 20 Diamonds for a chance to get returning MSC Skins, and you can get lots",
+     "type": "info",
+     "summary": "Available starting June 5 (Server Time)! Only 20 Diamonds for a chance to get returning MSC Skins, and you can get lots of MSC Coins during the event.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-msc-guess",
+   "title": "MSC Guess",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-msc-guess-1",
+     "title": "Champion Guess Time",
+     "type": "info",
+     "summary": "June 5 to June 10 (Server Time)",
+     "body": "June 5 to June 10 (Server Time)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-msc-guess-2",
+     "title": "MSC Guess Time",
+     "type": "info",
+     "summary": "June 5 to June 17 (Server Time).",
+     "body": "June 5 to June 17 (Server Time).\nEarn lots of MSC Coins by participating in Guess.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-magic-chess",
+   "title": "System: Magic Chess",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-magic-chess-1",
+     "title": "To improve game performance during Magic Chess, we've optimised how in",
+     "type": "info",
+     "summary": "match memory allocation is handled. Magic Chess should run more smoothly on all devices, especially those with smaller storage space.",
+     "body": "match memory allocation is handled. Magic Chess should run more smoothly on all devices, especially those with smaller storage space.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-system-weekly-diamond-pass",
+   "title": "System: Weekly Diamond Pass",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-system-weekly-diamond-pass-1",
+     "title": "The Weekly Diamond Pass rewards will be adjusted on May 16, 2023 at 00",
+     "type": "new",
+     "summary": "00:00 (Server Time). The new version will now grant a large portion of Diamonds immediately and less daily Diamonds. Players that still have an active Weekly Diamond Pass at the time of the change will receive their n...",
+     "body": "00:00 (Server Time). The new version will now grant a large portion of Diamonds immediately and less daily Diamonds. Players that still have an active Weekly Diamond Pass at the time of the change will receive their normal rewards for the remainder of the pass. See more details in the Weekly Diamond Pass interface.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-other",
+   "title": "System: Other",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-other-1",
+     "title": "Optimized the Facebook Friends function to support pre",
+     "type": "adjust",
+     "summary": "invites.",
+     "body": "invites.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-other-2",
+     "title": "Optimized the end of match notification of a pre",
+     "type": "adjust",
+     "summary": "invited player and the voice chat prompt after entering a lobby.",
+     "body": "invited player and the voice chat prompt after entering a lobby.\nOptimized the MLBB X Jujutsu Kaisen Quick Chat text.\nOptimized the method of canceling the Blessing on Roaming Boots.\nOptimized the \"By Hero\" recommended list on the Live page.\nAdded a Quick Voice function to the Voice Chat Settings to start Voice Chat and invite teammates to it at the same time.\nPurchasing a skin in the Shop no longer requires ownership of the hero.\nThe lane used by the preselected hero is now shown automatically.\nOfficially Certified Squads are bound to their leaders. If the leader wants to transfer their position, they must contact Customer Service first for verification. Once approved, a leader can transfer their position to other Squad members, but the Squad will no longer be Officially Certified.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes-optimization",
+   "title": "Bug Fixes & Optimization",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-optimization-1",
+     "title": "Fixed an issue where Passive",
+     "type": "fix",
+     "summary": "Dire Hit would not take effect if it hits a shield but does not break it.",
+     "body": "Dire Hit would not take effect if it hits a shield but does not break it.\nFixed an issue where Hunter Strike stacks would still be counted when it's Unique Passive was on cooldown.\nFixed an issue where Endless Battle's Divine Justice effect did not refresh when using a skill when the effect is active but the cooldown is already up.\nFixed an issue where Layla could sometimes perform multiple Basic Attack in a short period after using her Malefic Bomb.\nFixed an issue where Freya's Leap of Faith's pull effect did not apply a brief stun.\nFixed an issue where Estes retained the HP Regen effect after he is killed while casting his Moonlight Immersion or Blessing of Moon Goddess.\nFixed an issue where the slow effect of Harith's Zaman Force did not match the skill description.\nFixed an issue where Valir's Vengeance Flame effects did not match the skill description.\nFixed an error message with the Spectating feature.\nFixed an issue with incorrect KDA statistics in shared highlight videos.\nFixed an issue where Freya's Mastery Code tasks could not be completed.\nFixed an issue where the download button for hero's HD Portrait was missing from the Results page.\nFixed an issue where Julian's skill cooldown bar was inaccurate after he levels up to Lv.3.\nFixed an issue where scrolling the chat in Public Chat would continue and not stop.\nFixed some display issues on the match history page.\nFixed an issue where unlocked Quick Chats could not be used.\nFixed an issue with the red dot showing on Mail when it shouldn't.\nOptimized the skill description text for a large number of heroes including Sun, Roger, Yi Sun-shin, Zilong, and Argus.\nOptimized the text of various loading screen tips.\nOptimized the text of various game interfaces.\nOptimized the text of various item descriptions.\nOptimized the text of combat attributes and statuses and their descriptions.\nOptimized the text of some game and match achievements.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "alpha": {
+   "passive": "Beta, Advance!",
+   "skill_1": "Rotary Impact",
+   "skill_2": "Force Swing",
+   "ultimate": "Spear of Alpha"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "phoveus": {
+   "passive": "Demonic Force",
+   "skill_1": "Demonic Impact",
+   "skill_2": "Dark Wave",
+   "ultimate": "Infernal Pursuit"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "arlott": {
+   "passive": "Demon Gaze",
+   "skill_1": "Dauntless Strike",
+   "skill_2": "Vengeance",
+   "ultimate": "Final Slash"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "lapu-lapu": {
+   "passive": "Homeland Defender",
+   "skill_1": "Justice Blades",
+   "skill_2": "Jungle Warrior",
+   "ultimate": "Bravest Fighter"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  }
+ }
+}

@@ -64,6 +64,26 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/mathilda.webp)Mathilda52.4%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.0%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▲_Buff
+
+For Mages with Cooldown Reduction builds, equipping 10% Cooldown Reduction from Talents and purchasing Enchanted Talisman often leads to a 5% excess in Cooldown Reduction. Therefore, we have reduced the Cooldown Reduction while significantly increasing Magic Power, to ensure that Mages using this equipment do not lose too much damage.
+
+#### Attributes_◆_
+
+-   Magic Power50→75
+-   Max HP250→300
+-   Cooldown Reduction20%→15%
+
+#### Price_▼_
+
+-   Effect1870→2070
+
+#### Build Path_◆_
+
+-   EffectTome of Evil + Magic Necklace + Book of Sages→Tome of Evil + Magic Necklace + Magic Wand
+
 ## Story
 
 > Inspired by a basic Magic Academy course on cycling Mana, it gained an endless source of power after a certain black magician reworked it. As for the price…

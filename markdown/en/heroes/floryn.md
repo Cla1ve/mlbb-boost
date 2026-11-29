@@ -27,7 +27,7 @@ Ban rate
 
 14.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -322,6 +322,31 @@ Cooldown **70 Mana Cost: 150 s**
 
 Floryn resonates with Dew's power, recovering 250 (+100% Total Magic Power) HP for all allied heroes 2 time(s) no matter where they are. This effect also increases their Shield and HP Regen effects by 12% for 2s.
 
+## Floryn patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#floryn)June 17, 2026_▲_Buff
+
+Optimized the Mana Cost of her skills.
+
+#### ![](/images/mlbb/skills/floryn-1.webp)Skill 1_▲_
+
+-   Mana Cost90-140→75-100
+
+#### ![](/images/mlbb/skills/floryn-2.webp)Skill 2_▲_
+
+-   Mana Cost100-150→90-115
+
+#### [Patch 2.1.47](https://boostmlbb.ru/en/patches/2-1-47.html#floryn)January 28, 2026_▲_Buff
+
+Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
+
+#### ![](/images/mlbb/skills/floryn-0.webp)Passive_▲_
+
+-   Flower of Hope+5% Adaptive Attack→+8% Adaptive Attack
+-   Flower of Hope Damage60 (+ 30% Total Physical Attack) (+ 30% Total Magic Power)→100 (+ 40% Total Physical Attack) (+ 30% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Floryn counters
 
 ### Who counters Floryn
@@ -373,3 +398,7 @@ Tier B, #31 of 133 heroes and #7 among supports. The tier counts how often the h
 What is the best build for Floryn?
 
 The most popular ranked build: Lantern of Hope, Flask of the Oasis and Fleeting Time as core items, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark, and Flicker. It wins 53.86% of matches.
+
+When was Floryn last changed?
+
+In patch 2.1.88 (June 17, 2026) Floryn was buffed.

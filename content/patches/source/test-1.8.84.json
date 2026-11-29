@@ -1,0 +1,303 @@
+{
+ "server": "test",
+ "version": "1.8.84",
+ "slug": "1-8-84-advanced",
+ "title": "Patch Notes 1.8.84 — Advance Server",
+ "summary": "",
+ "released": "2024-05-16",
+ "sourceUpdated": "2026-11-02T13:46:23.138Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Yi Sun-shin",
+     "type": "buff",
+     "summary": null,
+     "body": "Although Yi Sun-shin has good growth, in the mid to late game, his damage relies on enhanced Basic Attacks from Passive, leading to a lack of a safe damage-dealing environment. In order to win, players must get Gold quickly to gain an economic advantage when playing as Yi Sun-shin. In this case, most Yi Sun-shin players spend a lot of time on repetitive \"Gold farming\" throughout the match.\nExperimental Adjustments: We hope to solve this problem by reducing the damage of Yi Sun-shin's enhanced Basic Attacks from Passive in the mid to late game, while also giving him higher damage capabilities in the early game.\n[Passive] (~)\nFirst Enhanced Basic Attack Damage: 70%-100% Crit Damage (scales with Ult level) >> 80% Crit Damage at all levels\nSecond Enhanced Basic Attack Damage: 55%-70% Crit Damage (scales with Ult level) >> 60% Crit Damage at all levels\n[Skill 1] (↑)\nCD: 12-7s >> 12-9.5s\n[Skill 2] (↑)\nSlash & Arrow Damage: 240-340 (+80% Total Physical Attack) >> 300-425 (+100% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": null,
+     "body": "After last week's adjustments, Aulus' strength has exceeded our expectations. Therefore, we are making further adjustments to him. We will continue to monitor Aulus' performance and ensure his strength remains at a reasonable level.\n[Passive] (↓)\nAttack Speed of Each Stack: 12%-18% >> 9%-15%\n[Skill 1] (↓)\nDamage Reduction: 50% at all levels >> 30%-50%\n[Ultimate] (↓)\nBasic Attacks' Physical Damage Increased from Blade Craft at Full Stack: 80 >> 50",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "X.Borg",
+     "type": "buff",
+     "summary": null,
+     "body": "We noticed that the nerf to Spell Vamp Ratio had a significant impact on X.Borg, so we decided to revert to the previous nerf and continue to monitor his performance.\n[Skill 1] (↑)\nSpell Vamp Ratio: 50% >> 100%\n[Ultimate] (↑)\nSpell Vamp Ratio: 50% >> 100%",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": null,
+     "body": "Currently, Atas' early game power is relatively weak, and he relies heavily on the mobility provided by Skill 2. We hope to see him get picked more often in high-rank matches, so we have strengthened his early game power.\n[Passive] (↑)\nIncreased Physical & Magic Defense During Frigid Breath: 11-25 >> 16-30\n[Skill 2] (↑)\nCooldown: 15-10s >> 12-10s",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Wanwan",
+     "type": "buff",
+     "summary": null,
+     "body": "Due to Wanwan's unique \"move after each attack\" mechanic, her sustained damage is weaker than most Marksmen. We have increased her Attack Speed to compensate for this.\n[Attributes] (↑)\nBasic Attack Speed: 0.98 >> 1.13\nAttack Speed Growth: 1% >> 2%",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Xavier",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reverted some previous adjustments.\n[Passive] (↓)\nSkill Cooldown reduced for Ultimate by Stage III: 32s >> 36s\n[Ultimate] (↓)\nCooldown: 52-48s >> 60-52s\nDamage: 600-1200 (+200% Total Magic Power) >> 600-1100 (+180% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Beatrix",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased her damage in the late game.\n[Attributes] (↑)\nPhysical Attack Growth: 9.5 >> 11",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Malefic Gun",
+     "type": "adjust",
+     "summary": null,
+     "body": "Experimental Adjustments: In Layla's Workshop, we noticed that the active skill of Malefic Gun can be difficult for some players to master the timing to cast. Players will often struggle with whether to choose Malefic Gun or Wind of Nature.\nWe have changed it to Passive in this patch. In order to compensate for the decrease in the upper limit by increasing the range, we added a simple trigger for this \"new\" Passive to ensure it is powerful enough and enjoyable to play.\n[Price] (↓)\n1850 >> 1940\n[Attributes] (~)\n+50 Physical Attack >> 45 Physical Attack\n+20% Attack Speed >> +25% Attack Speed\n+15% Crit Chance >> +15% Lifesteal\n[Unique Passive - Malefic Energy] (~)\nLanding a skill increases Basic Attack range by 15% for 3 seconds (6 seconds cooldown).\nUnique Passive - Zeal\nBasic Attacks grant 15% Movement Speed for 1s.",
+     "link": {
+      "type": "item",
+      "slug": "malefic-gun",
+      "name": "Malefic Gun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c38e38d0-2347-45e9-a6f5-68aa25a4bc8c-malefic-gun-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Wishing Lantern",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Unique Passive - Seeker] (~)\nPassive Trigger: 500 Magic Damage dealt >> 800 Magic Damage dealt\nMagic Damage: 6% of target's current HP >> 10% of target's current HP",
+     "link": {
+      "type": "item",
+      "slug": "wishing-lantern",
+      "name": "Wishing Lantern"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/59215528-4ed3-41de-94cd-a08923c4648b-wishing-lantern-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-lord",
+   "title": "Battlefield: Lord",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-1",
+     "title": "Some Junglers still prefer to spend their time fighting the Lord. Now the longer you fight the Lord. the higher the \"pri",
+     "type": "buff",
+     "summary": "Some Junglers still prefer to spend their time fighting the Lord. Now the longer you fight the Lord. the higher the \"price\" you have to pay.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-lord-2",
+     "title": "New Effect",
+     "type": "buff",
+     "summary": "When the Lord is aggro, increase Physical Penetration by 10% per second up to 10 times. (Reverted the Regen Reduction effect from the last patch.)",
+     "body": "When the Lord is aggro, increase Physical Penetration by 10% per second up to 10 times. (Reverted the Regen Reduction effect from the last patch.)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-current-of-the-turtle",
+   "title": "Battlefield: Current of the Turtle",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-current-of-the-turtle-1",
+     "title": "The issue with Current is that just when players want to step on it to help their teammates, the Movement Speed bonus en",
+     "type": "fix",
+     "summary": "The issue with Current is that just when players want to step on it to help their teammates, the Movement Speed bonus ends. Therefore, we decided to extend the duration of Current.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-current-of-the-turtle-2",
+     "title": "Duration of Current",
+     "type": "info",
+     "summary": "10s >> 15s",
+     "body": "10s >> 15s",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-spawn-point",
+   "title": "Battlefield: Spawn Point",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-spawn-point-1",
+     "title": "Optimized the speed of Spawn Point's HP Regen. The Regen speed is doubled, but the amount of HP recovered each time has",
+     "type": "adjust",
+     "summary": "Optimized the speed of Spawn Point's HP Regen. The Regen speed is doubled, but the amount of HP recovered each time has been halved (total Regen time remains unchanged).",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Optimized the icons and skill visuals of some new equipment.",
+     "type": "new",
+     "summary": "Optimized the icons and skill visuals of some new equipment.",
+     "body": "Optimized the display of the Fighters Stage Avatar Border from the KOF collab event.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "Server Time 05/17/2024 05",
+     "type": "info",
+     "summary": "00:00 to 05/24/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "00:00 to 05/24/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Granger, Hayabusa, Selena, Cecilion, Hanabi, Thamuz, Argus, Lolita",
+     "body": "Granger, Hayabusa, Selena, Cecilion, Hanabi, Thamuz, Argus, Lolita",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Fredrinn, Grock, Moskov, Karrie, Martis, Aldous",
+     "body": "Fredrinn, Grock, Moskov, Karrie, Martis, Aldous",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  }
+ }
+}

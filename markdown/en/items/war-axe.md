@@ -75,6 +75,12 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/balmond.webp)Balmond53.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot49.9%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html)April 22, 2026_◆_Adjusted
+
+Updated the icon for War Axe. Carrying on Aulus' spirit, the War Axe has been reforged in rage with a brand new look.
+
 ## Story
 
 > This battleaxe is said to have been wielded by the Leonins’ ancestors as they resisted the Abyss alongside the Elves. When they could fight no longer, the weapon fell into slumber, until the rage of a certain Leonin warrior awoke it.

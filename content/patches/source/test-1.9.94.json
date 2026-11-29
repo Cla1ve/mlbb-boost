@@ -1,0 +1,168 @@
+{
+ "server": "test",
+ "version": "1.9.94",
+ "slug": "1-9-94-advanced",
+ "title": "Patch Notes 1.9.94",
+ "summary": "Advanced Server update adjusting Obsidia, nerfing Baxia and Kalea, buffing Carmilla and Revamped Grock, and testing Quick Mode.",
+ "released": "2025-06-19",
+ "sourceUpdated": "2026-06-25T03:58:55.018Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": "In the current patch, Obsidia's performance difference between early and late game is excessive. Her Ultimate provides little impact when she is at a disadvantage, even if it successfully hits targets. The following adjustments aim to address this issue. [Passive] (↓) Max Bone Shards: 30 >> 25",
+     "body": "In the current patch, Obsidia's performance difference between early and late game is excessive. Her Ultimate provides little impact when she is at a disadvantage, even if it successfully hits targets. The following adjustments aim to address this issue.\n[Passive] (↓)\nMax Bone Shards: 30 >> 25\n[Ultimate] (↑)\nNew Effect: Gains 5 Bone Shards during her Ultimate's duration.",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "baxia",
+     "title": "Baxia",
+     "type": "nerf",
+     "summary": "Reduced survivability in early to mid-game; slightly increased survivability in late game. [Passive] (↓) Final Damage Reduction: 25 at all levels >> 15 + (Hero Level x 1)",
+     "body": "Reduced survivability in early to mid-game; slightly increased survivability in late game.\n[Passive] (↓)\nFinal Damage Reduction: 25 at all levels >> 15 + (Hero Level x 1)",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "kalea",
+     "title": "Kalea",
+     "type": "nerf",
+     "summary": "Slightly reduced healing ability in early to mid game. [Passive] (↓) HP Regen: 120 + 10% Total HP + 60% Total Magic Power >> 40 + 10% Total HP + 60% Total Magic Power",
+     "body": "Slightly reduced healing ability in early to mid game.\n[Passive] (↓)\nHP Regen: 120 + 10% Total HP + 60% Total Magic Power >> 40 + 10% Total HP + 60% Total Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "carmilla",
+     "title": "Carmilla",
+     "type": "buff",
+     "summary": "Slightly reverted damage nerfs on Carmilla. [Skill 1] (↑) Base Damage: 60-120 >> 65-130",
+     "body": "Slightly reverted damage nerfs on Carmilla.\n[Skill 1] (↑)\nBase Damage: 60-120 >> 65-130",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "grock",
+     "title": "Grock",
+     "type": "buff",
+     "summary": "Skill Optimization [Skill 1] (↑) New Effect: Wall collision detection tolerance has been increased. If no wall interaction occurs after a Knockback effect, the target will be knocked back a shorter distance.",
+     "body": "Skill Optimization\n[Skill 1] (↑)\nNew Effect: Wall collision detection tolerance has been increased. If no wall interaction occurs after a Knockback effect, the target will be knocked back a shorter distance.",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "new-mode-quick-mode",
+     "title": "New Mode - Quick Mode",
+     "type": "info",
+     "summary": "You can now choose your hero before matchmaking! In Quick Mode, choose your hero and Battle Setup for your next match, then quickly jump into the action. This mode will be available from 06/06 00:00 to 06/27 00:00 (Server Time). Get ready for battle!",
+     "body": "You can now choose your hero before matchmaking!\nIn Quick Mode, choose your hero and Battle Setup for your next match, then quickly jump into the action.\nThis mode will be available from 06/06 00:00 to 06/27 00:00 (Server Time). Get ready for battle!",
+     "link": {
+      "type": "system",
+      "slug": "new-mode-quick-mode",
+      "name": "New Mode - Quick Mode"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where Nana's Molina Smooch failed to properly interrupt enemy heroes' Camouffage state.",
+     "body": "Fixed an issue where Nana's Molina Smooch failed to properly interrupt enemy heroes' Camouffage state.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/20/2025 05:01:00 to 06/27/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Aldous, Faramis, Vexana, Martis, Bane, Chang'e, Bruno, Guinevere 6 Extra StarLight Member Heroes: Dyrroth, Ruby, Argus, Silvanna, Lukas, Popol and Kupa",
+     "body": "Server Time 06/20/2025 05:01:00 to 06/27/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Aldous, Faramis, Vexana, Martis, Bane, Chang'e, Bruno, Guinevere\n6 Extra StarLight Member Heroes: Dyrroth, Ruby, Argus, Silvanna, Lukas, Popol and Kupa",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  }
+ }
+}

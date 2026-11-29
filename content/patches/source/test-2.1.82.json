@@ -1,0 +1,510 @@
+{
+ "server": "test",
+ "version": "2.1.82",
+ "slug": "2-1-82-advanced",
+ "title": "Patch Notes 2.1.82",
+ "summary": "Advanced server update introducing Revamped Kaja, Hanzo and Hirara buffs, Gloo/Freya/Paquito nerfs, Great Dragon Spear changes, Namecards, and Chaos Clash buffs.",
+ "released": "2026-05-14",
+ "sourceUpdated": "2026-06-25T03:58:22.403Z",
+ "sections": [
+  {
+   "key": "revamped-hero",
+   "title": "Revamped Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "kaja",
+     "title": "Kaja",
+     "type": "info",
+     "summary": "Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield. In this revamp design for Kaja, we've optimized the following points based on player feedback: Revamped the much-discussed Skill 2 into [Soaring Wings], granting Kaja the ability to fly and ignore obstacles.",
+     "body": "Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nIn this revamp design for Kaja, we've optimized the following points based on player feedback:\nRevamped the much-discussed Skill 2 into [Soaring Wings], granting Kaja the ability to fly and ignore obstacles.\nUpgraded his Ultimate from a single-target suppress to an AOE restraint. His new Ultimate, [Divine Binding], can now restrain and continuously drag multiple enemies at once.\nThe revamped Kaja now has a clear role as a highly mobile crowd controller, capable of both initiating team fights and continuously pursuing and harassing enemies.\n[Passive - Wings of Lightning]\nKaja's skill damage paralyzes enemies, briefly slowing them and reducing their damage. He can enter the Soaring state to gain Movement Speed, ignore obstacles, and deal AOE Basic Attacks.\n[Skill 1 - Ring of Order]\nKaja summons a ring of Primal Lightning, dealing damage to enemies while recovering HP.\n[Skill 2 - Soaring Wings]\nKaja dashes to the target, dealing damage and knocking them Airborne, and enters the [Soaring] state. Hitting a hero while in the Soaring state extends its duration and reduces skill cooldowns. The state ends if he misses.\n[Ultimate - Divine Binding]\nKaja hurls a lasso at the target area, restraining enemy heroes within. Can drag to shrink its radius while the skill is active.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "argus",
+     "title": "Argus",
+     "type": "adjust",
+     "summary": "To ensure a smoother performance throughout the match, we've partially reverted Argus's stats. [Passive] (~) Demonic Slash Base Damage: 65 >> 80",
+     "body": "To ensure a smoother performance throughout the match, we've partially reverted Argus's stats.\n[Passive] (~)\nDemonic Slash Base Damage: 65 >> 80\nDemonic Slash Basic Regen: 80 >> 100\nDemonic Slash ignores: 40% of the target's Physical Defense >> 30% of the target's Physical Defense\nNew Effect: Demonic Slash can also ignore buildings' Physical Defense.",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "balmond",
+     "title": "Balmond",
+     "type": "nerf",
+     "summary": "Reverted some buffs made from the previous patch. [Skill 2] (↓) Total HP Damage Bonus: 1.5% >> 1.4%",
+     "body": "Reverted some buffs made from the previous patch.\n[Skill 2] (↓)\nTotal HP Damage Bonus: 1.5% >> 1.4%",
+     "link": {
+      "type": "hero",
+      "slug": "balmond",
+      "name": "Balmond"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/64669c79-8624-401c-98c6-e659fc02a861-balmond-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "nerf",
+     "summary": "Slightly reduced the duration and effect of Freya's role as a \"Marksman\", and reverted the previous nerf to her HP Regen. [Skill 2] (↓) Range: 3.5 >> 3.3",
+     "body": "Slightly reduced the duration and effect of Freya's role as a \"Marksman\", and reverted the previous nerf to her HP Regen.\n[Skill 2] (↓)\nRange: 3.5 >> 3.3\n[Ultimate] (↓)\nEnhanced Basic Attack Range: 3.5 >> 3.3\nUltimate Duration: 12s >> 10s\nBase HP Regen per Basic Attack: 10-80 >> 40-80",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": "Gloo has been sitting high on the win rate and ban rate leaderboards for too long. We've decided to make some adjustments to free him from the ban list. [Skill 1] (↓) Explosion Base Damage: 300-450 >> 250-400",
+     "body": "Gloo has been sitting high on the win rate and ban rate leaderboards for too long. We've decided to make some adjustments to free him from the ban list.\n[Skill 1] (↓)\nExplosion Base Damage: 300-450 >> 250-400\n[Ultimate] (↓)\nAttached Regen: 25%-30% Total HP >> 20%-30% Total HP",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "buff",
+     "summary": "Optimized the control experience of Skill 2's dash in Hanekage form. [Skill 2 (Hanekage)] (↑) Can now choose the landing area within a certain range.",
+     "body": "Optimized the control experience of Skill 2's dash in Hanekage form.\n[Skill 2 (Hanekage)] (↑)\nCan now choose the landing area within a certain range.",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "buff",
+     "summary": "Reverted some nerfs made from the previous patch. [Skill 2] (↑) Crimson Maple Damage: 150-241 (+50%-78% Extra Physical Attack) >> 160-265 (+53%-88% Extra Physical Attack)",
+     "body": "Reverted some nerfs made from the previous patch.\n[Skill 2] (↑)\nCrimson Maple Damage: 150-241 (+50%-78% Extra Physical Attack) >> 160-265 (+53%-88% Extra Physical Attack)\nCooldown: 6s >> 5s\n[Skill 1] (↑)\nCooldown: 9-5.5s >> 8.5-5s",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "paquito",
+     "title": "Paquito",
+     "type": "nerf",
+     "summary": "Balanced his late-game strength. [Passive] (↓) Extra Damage against Minions: 10%-40% >> 10%-30%",
+     "body": "Balanced his late-game strength.\n[Passive] (↓)\nExtra Damage against Minions: 10%-40% >> 10%-30%\nDamage Reduction: 10%-40% >> 10%-30%",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "adjust",
+     "summary": "Reverted some of the previous adjustments and adjusted her early-to-late game power curve. [Passive] (~) Spell Vamp Ratio: 50% >> 60%. For every 1% HP lost, her Spell Vamp Ratio increases by 1%, up to 125% >> 150%.",
+     "body": "Reverted some of the previous adjustments and adjusted her early-to-late game power curve.\n[Passive] (~)\nSpell Vamp Ratio: 50% >> 60%. For every 1% HP lost, her Spell Vamp Ratio increases by 1%, up to 125% >> 150%.\nNew Effect: Basic Attacks can no longer trigger Lifesteal.\nScythe Damage: 240-490 (+140% Total Physical Attack) >> 280-480 (+120% Total Physical Attack)\nShockwave Damage: 120-245 (+ 70% Total Physical Attack) >> 140-240 (+ 60% Total Physical Attack)\nOptimized the skill indicator to show the two damage areas more clearly.",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "yin",
+     "title": "Yin",
+     "type": "adjust",
+     "summary": "Last week's adjustments significantly increased Yin's strength. However, we've noticed some players felt that removing the auto-aim and reducing the slow effect of his enhanced Skill 1 made his skills harder to hit. Therefore, we've further optimized him based on last week's adjustments. [Skill 1 (Lieh Form)] (~) Slow Effect: Reverted the previous nerf so it is now the same as on the Official Server.",
+     "body": "Last week's adjustments significantly increased Yin's strength. However, we've noticed some players felt that removing the auto-aim and reducing the slow effect of his enhanced Skill 1 made his skills harder to hit. Therefore, we've further optimized him based on last week's adjustments.\n[Skill 1 (Lieh Form)] (~)\nSlow Effect: Reverted the previous nerf so it is now the same as on the Official Server.\nDamage: 130-180 (+110% Extra Physical Attack) >> 120-170 (+ 100% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "yin",
+      "name": "Yin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73ddab69-8dbb-46e1-88ba-08ed93cdc8a5-yin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "great-dragon-spear",
+     "title": "Great Dragon Spear",
+     "type": "buff",
+     "summary": "Few heroes worked well with Great Dragon Spear's attributes and passive effect, so we've adjusted its passive to give Crit heroes more tools to deal extra damage to Tanks. [Price] (↓) 2140 >> 2390",
+     "body": "Few heroes worked well with Great Dragon Spear's attributes and passive effect, so we've adjusted its passive to give Crit heroes more tools to deal extra damage to Tanks.\n[Price] (↓)\n2140 >> 2390\n[Attribute] (↑)\nCrit Chance: 20% >> 25%\n[Unique Passive - Supreme Warrior] (Removed)\n[Unique Passive - Sunder] (New)\nBasic Attack critical hits deal extra True Damage to the target.",
+     "link": {
+      "type": "item",
+      "slug": "great-dragon-spear",
+      "name": "Great Dragon Spear"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bd713dcf-64a6-46aa-9cee-9be085e364d4-great-dragon-spear-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "roaming-blessings",
+     "title": "Roaming Blessings",
+     "type": "nerf",
+     "summary": "Solo Income from Minions and Creeps in the First 8 Minutes: 50% >> 30%",
+     "body": "Solo Income from Minions and Creeps in the First 8 Minutes: 50% >> 30%",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessings",
+      "name": "Roaming Blessings"
+     },
+     "image": null
+    },
+    {
+     "id": "c-other-adjustments",
+     "title": "C. Other Adjustments",
+     "type": "info",
+     "summary": "[Control Optimizations] We've optimized the skill buffering mechanic: when your hero is controlled, quickly releasing the skill will stop it from being buffered, preventing accidental casts when the control effect ends. The detailed rules are as follows:",
+     "body": "[Control Optimizations]\nWe've optimized the skill buffering mechanic: when your hero is controlled, quickly releasing the skill will stop it from being buffered, preventing accidental casts when the control effect ends.\nThe detailed rules are as follows:\nIf you release a skill within 0.3s after a control effect is applied to your hero, the skill will not be buffered.\nIf you release it after 0.3s, the skill will be buffered and cast automatically when the control effect ends.",
+     "link": {
+      "type": "system",
+      "slug": "c-other-adjustments",
+      "name": "C. Other Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "a-namecard-feature",
+     "title": "A. Namecard Feature",
+     "type": "info",
+     "summary": "[New Feature] The brand-new Namecard feature is now live, featuring a larger display area and more content to show off! We look forward to seeing your personalized Namecard! A larger display area allows you to show off your favorite heroes.",
+     "body": "[New Feature]\nThe brand-new Namecard feature is now live, featuring a larger display area and more content to show off! We look forward to seeing your personalized Namecard!\nA larger display area allows you to show off your favorite heroes.\nMore display content provides various ways to show off your progression.\nAdded in-match and non-match achievements. Whenever you accomplish something impressive inside or outside of a match, it will be automatically displayed on your Namecard. You can go to the edit screen to equip them and check the details.\nThis update marks the debut of the brand-new Namecard feature. We look forward to your feedback and suggestions. Our goal is to provide a faster way for everyone to show off themselves and connect with others in the game!",
+     "link": {
+      "type": "system",
+      "slug": "a-namecard-feature",
+      "name": "A. Namecard Feature"
+     },
+     "image": null
+    },
+    {
+     "id": "b-season-achievements",
+     "title": "B. Season Achievements",
+     "type": "info",
+     "summary": "[Update Content] Temporarily removed the feature where the lane icon changes color after sending the Season Achievement level. Also removed the feature where the lane icon changes color on the Lane Selection and Recent Matches screens in the lobby.",
+     "body": "[Update Content]\nTemporarily removed the feature where the lane icon changes color after sending the Season Achievement level.\nAlso removed the feature where the lane icon changes color on the Lane Selection and Recent Matches screens in the lobby.",
+     "link": {
+      "type": "system",
+      "slug": "b-season-achievements",
+      "name": "B. Season Achievements"
+     },
+     "image": null
+    },
+    {
+     "id": "c-honor-badge",
+     "title": "C. Honor Badge",
+     "type": "info",
+     "summary": "[Update Content] We've adjusted the minimum Season Achievement level required to equip it on the Honor Badge screen to Lv.4. Go try it out!",
+     "body": "[Update Content]\nWe've adjusted the minimum Season Achievement level required to equip it on the Honor Badge screen to Lv.4. Go try it out!",
+     "link": {
+      "type": "system",
+      "slug": "c-honor-badge",
+      "name": "C. Honor Badge"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "a-brawl",
+     "title": "A. Brawl",
+     "type": "info",
+     "summary": "[Update Content]",
+     "body": "[Update Content]",
+     "link": {
+      "type": "other",
+      "slug": "a-brawl",
+      "name": "A. Brawl"
+     },
+     "image": null
+    },
+    {
+     "id": "b-chaos-clash",
+     "title": "B. Chaos Clash",
+     "type": "info",
+     "summary": "[New Buffs]",
+     "body": "[New Buffs]",
+     "link": {
+      "type": "other",
+      "slug": "b-chaos-clash",
+      "name": "B. Chaos Clash"
+     },
+     "image": null
+    },
+    {
+     "id": "super-winter-crown",
+     "title": "Super Winter Crown",
+     "type": "info",
+     "summary": "Upgrade your Winter Crown. You can move while using it. Gains 2,000 Gold.",
+     "body": "Upgrade your Winter Crown. You can move while using it. Gains 2,000 Gold.",
+     "link": {
+      "type": "other",
+      "slug": "super-winter-crown",
+      "name": "Super Winter Crown"
+     },
+     "image": null
+    },
+    {
+     "id": "vampire",
+     "title": "Vampire",
+     "type": "info",
+     "summary": "Upon entering battle, drains a certain amount of HP from all nearby enemy heroes every 6s.",
+     "body": "Upon entering battle, drains a certain amount of HP from all nearby enemy heroes every 6s.",
+     "link": {
+      "type": "other",
+      "slug": "vampire",
+      "name": "Vampire"
+     },
+     "image": null
+    },
+    {
+     "id": "fast-mage",
+     "title": "Fast Mage",
+     "type": "info",
+     "summary": "Moving a certain distance reduces all skill cooldowns by 1s.",
+     "body": "Moving a certain distance reduces all skill cooldowns by 1s.",
+     "link": {
+      "type": "other",
+      "slug": "fast-mage",
+      "name": "Fast Mage"
+     },
+     "image": null
+    },
+    {
+     "id": "crit-charge",
+     "title": "Crit Charge",
+     "type": "info",
+     "summary": "Casting skills and hitting enemies with attacks grants Charges. Each Charge increases Crit Chance.",
+     "body": "Casting skills and hitting enemies with attacks grants Charges. Each Charge increases Crit Chance.",
+     "link": {
+      "type": "other",
+      "slug": "crit-charge",
+      "name": "Crit Charge"
+     },
+     "image": null
+    },
+    {
+     "id": "tough-recovery",
+     "title": "Tough Recovery",
+     "type": "info",
+     "summary": "Gains extra Healing Effect based on your Hybrid Defense.",
+     "body": "Gains extra Healing Effect based on your Hybrid Defense.",
+     "link": {
+      "type": "other",
+      "slug": "tough-recovery",
+      "name": "Tough Recovery"
+     },
+     "image": null
+    },
+    {
+     "id": "alchemy",
+     "title": "Alchemy",
+     "type": "info",
+     "summary": "After casting the Ultimate, gains extra Gold for dealing damage, taking damage, healing, or moving a certain distance within a period of time.",
+     "body": "After casting the Ultimate, gains extra Gold for dealing damage, taking damage, healing, or moving a certain distance within a period of time.",
+     "link": {
+      "type": "other",
+      "slug": "alchemy",
+      "name": "Alchemy"
+     },
+     "image": null
+    },
+    {
+     "id": "medical-airplane",
+     "title": "Medical Airplane",
+     "type": "info",
+     "summary": "After moving a certain distance, applies a small shield to an ally.",
+     "body": "After moving a certain distance, applies a small shield to an ally.",
+     "link": {
+      "type": "other",
+      "slug": "medical-airplane",
+      "name": "Medical Airplane"
+     },
+     "image": null
+    },
+    {
+     "id": "magic-web",
+     "title": "Magic Web",
+     "type": "info",
+     "summary": "Links you and allied heroes, dealing damage to enemies along the links' paths.",
+     "body": "Links you and allied heroes, dealing damage to enemies along the links' paths.",
+     "link": {
+      "type": "other",
+      "slug": "magic-web",
+      "name": "Magic Web"
+     },
+     "image": null
+    },
+    {
+     "id": "overload-recovery",
+     "title": "Overload Recovery",
+     "type": "info",
+     "summary": "Your excess healing is converted into a shield. Mana Cost: 100-0 >> 100 at all levels",
+     "body": "Your excess healing is converted into a shield.\nMana Cost: 100-0 >> 100 at all levels",
+     "link": {
+      "type": "other",
+      "slug": "overload-recovery",
+      "name": "Overload Recovery"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "fix",
+     "summary": "Fixed an issue regarding Yi Sun-shin and re-enabled the hero.",
+     "body": "Fixed an issue regarding Yi Sun-shin and re-enabled the hero.",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    },
+    {
+     "id": "faramis",
+     "title": "Faramis",
+     "type": "nerf",
+     "summary": "[Passive] (↓) Respawn Time Reduction Per Soul Fragment: 3% >> 2% [Skill 2] (↑)",
+     "body": "[Passive] (↓)\nRespawn Time Reduction Per Soul Fragment: 3% >> 2%\n[Skill 2] (↑)\nDamage Decay Optimization: After hitting the same target more than 3 times with a single skill cast, subsequent damage decays to 50% >> 60%.",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "balmond": {
+   "passive": "Bloodthirst",
+   "skill_1": "Soul Lock",
+   "skill_2": "Cyclone Sweep",
+   "ultimate": "Lethal Counter"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "yin": {
+   "passive": "Leave It to Me",
+   "skill_1": "Charged Punch",
+   "skill_2": "Instant Blast",
+   "ultimate": "My Turn"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  }
+ }
+}

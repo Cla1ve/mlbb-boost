@@ -27,7 +27,7 @@ C
 
 2,4%
 
-[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
+[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
 
@@ -333,6 +333,12 @@ C
 Хелкарт призывает "Темную ночь", которая уменьшает дальность обзора всех врагов и блокирует им обмен обзором с союзниками на 3 сек. Во время "Темной ночи" Хелкарт получает 40% дополнительной скорости передвижения.
 
 "Темная ночь" позволяет Хелкарту легко покинуть зону видимости врагов.
+
+## Изменения Хелкарта в патчах
+
+С 4 ноября 2025 года Хелкарт не менялся в патчах основного сервера.
+
+[Все патчи MLBB](https://boostmlbb.ru/patches/)
 
 ## Контрпики Хелкарта
 

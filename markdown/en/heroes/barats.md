@@ -27,7 +27,7 @@ Ban rate
 
 2.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,36 @@ During the skill, Barats becomes immune to control effects. If the cast is cance
 
 If Detona successfully devours an enemy, he immediately gains max stacks of Big Guy.
 
+## Barats patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#barats)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/barats-1.webp)Skill 1_◆_
+
+-   Oil Base Damage60/80/100/120/140/160→60/75/95/120/150/185
+-   Detonation Damage120/160/200/240/280/320 (+ 180% Total Physical Attack)→120/150/190/240/300/370 (+ 150% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/barats-3.webp)Ultimate_▲_
+
+-   Impact Base Damage120/160/200→120/160/240
+-   Explosion Base Damage180/240/300→180/240/360
+
+#### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#barats)December 25, 2025_▲_Buff
+
+The payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.
+
+#### ![](/images/mlbb/skills/barats-3.webp)Ultimate_▲_
+
+-   New Effect: If the Ultimate misses, its cooldown will be reduced by 50%.
+-   New Effect: If the Ultimate hits, Detona immediately gains max stacks of Big Guy.
+-   Effect Change60% cooldown refund when the cast is canceled→50% cooldown refund when the cast is canceled
+-   Removed Effect: Detona gains Big Guy stacks upon respawn.
+-   HP Bonus of the Additional Damage1.8% Total HP→5% Total HP
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Barats counters
 
 ### Who counters Barats
@@ -378,3 +408,7 @@ Tier A, #24 of 133 heroes and #8 among tanks. The tier counts how often the hero
 What is the best build for Barats?
 
 The most popular ranked build: War Axe, Queen's Wings and Brute Force Breastplate as core items, the Fighter emblem with Thrill, Festival of Blood and Concussive Blast, and Flicker. It wins 59.35% of matches.
+
+When was Barats last changed?
+
+In patch 2.1.40 (December 25, 2025) Barats was buffed. The test server (2.2.34) already has another buff coming.

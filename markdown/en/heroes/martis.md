@@ -27,7 +27,7 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -331,6 +331,23 @@ Martis lunges at a designated enemy hero, dealing 700 (+120% Total Physical Atta
 
 If the enemy is killed by this skill, Martis can cast the skill again within 10s and gains 100% extra Movement Speed that gradually decays over 5s. Each successive cast also increases the skill's damage by 15% (up to 30%).
 
+## Martis patch history
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#martis)November 4, 2025_▲_Buff
+
+Increased Martis's damage in the mid-to-late game.
+
+#### ![](/images/mlbb/skills/martis-0.webp)Passive_▲_
+
+-   Extra Attack at Full Stacks6\* Hero Level→8\* Hero Level
+
+#### ![](/images/mlbb/skills/martis-3.webp)Ultimate_▲_
+
+-   Damage800-1000 (+100% Total Physical Attack)→700-1100 (+120% Total Physical Attack) Improved the visibility of the target indicator for his Ultimate
+-   New Effect: Sky Piercer's damage will contribute to the activation of indicator effects on the target.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Martis counters
 
 ### Who counters Martis
@@ -382,3 +399,7 @@ Tier C, #112 of 133 heroes and #37 among fighters. The tier counts how often the
 What is the best build for Martis?
 
 The most popular ranked build: Sky Piercer, War Axe and Queen's Wings as core items, the Fighter emblem with Thrill, Festival of Blood and Killing Spree, and Flicker. It wins 56.98% of matches.
+
+When was Martis last changed?
+
+In patch 2.1.30 (November 4, 2025) Martis was buffed.

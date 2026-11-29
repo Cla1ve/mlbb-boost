@@ -27,7 +27,7 @@ Ban rate
 
 1.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -325,6 +325,51 @@ Cooldown **36 Mana Cost: 60 s**
 
 Kagura invokes the power of the Seimei Umbrella, dealing 250 (+95% Total Magic Power) Magic Damage to nearby enemies, knocking them back, and slowing them by 60% for 0.5s.
 
+## Kagura patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#kagura)November 11, 2026_◆_Adjusted
+
+Optimized the visual indicator for the maximum separation distance between the Seimei Umbrella and Kagura.
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#kagura)September 16, 2026_▲_Buff
+
+Improved the feel of controlling the Seimei Umbrella when Kagura repositions in battle.
+
+#### ![](/images/mlbb/skills/kagura-1.webp)Skilll 1_▲_
+
+-   New Effect: The Seimei Umbrella's Movement Speed now increases based on the distance traveled per movement.
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#kagura)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution: enhanced early-game laning and wave clearing; reduced Ultimate cooldown and damage.
+
+#### Attributes_◆_
+
+-   Base HP2375→2380
+-   HP Growth146.8→145
+-   Base Physical Defense19→17
+-   Physical Defense Growth3.9→4
+
+#### ![](/images/mlbb/skills/kagura-1.webp)Skill 1_▲_
+
+-   Base Damage315-590→365-590
+-   Mana Cost50-80→45-70
+
+#### Ultimate (When Holding the Umbrella)_◆_
+
+-   Base Damage330-470 (+105% Total Magic Power)→250-420 (+95% Total Magic Power)
+-   Cooldown43-33s→36-30s
+-   Mana Cost85-115→60-90
+
+#### Ultimate (Without Umbrella)_◆_
+
+-   Base Damage290-390 (+70% Total Magic Power)→235-355 (+60% Total Magic Power)
+-   Extra Damage550-800 (+170% Total Magic Power)→480-720 (+155% Total Magic Power)
+-   Cooldown43-33s→36-30s
+-   Mana Cost85-115→60-90
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Kagura counters
 
 ### Who counters Kagura
@@ -376,3 +421,7 @@ Tier B, #58 of 133 heroes and #14 among mages. The tier counts how often the her
 What is the best build for Kagura?
 
 The most popular ranked build: Genius Wand, Divine Glaive and Lightning Truncheon as core items, the Assassin emblem with Rupture, Bargain Hunter and Lethal Ignition, and Flameshot. It wins 54.71% of matches.
+
+When was Kagura last changed?
+
+In patch 2.2.23 (November 11, 2026) Kagura was adjusted.

@@ -1,0 +1,365 @@
+{
+ "server": "test",
+ "version": "2.1.24",
+ "slug": "2-1-24-advanced",
+ "title": "Patch Notes 2.1.24",
+ "summary": "Advanced Server update strengthening Sora, Gloo, Atlas and Harley while nerfing Natan and several follow-up targets, plus Chaos Clash changes.",
+ "released": "2025-09-25",
+ "sourceUpdated": "2026-06-25T03:58:45.039Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": ". Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "atlas",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment. [Sora] (↑) Sora struggled to ascend in team fights or had very low HP after ascension. Therefore, we have enhanced his strength in team fights.",
+     "body": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.\n[Sora] (↑)\nSora struggled to ascend in team fights or had very low HP after ascension. Therefore, we have enhanced his strength in team fights.",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Thunder Effect Adjustment: Convert extra HP into 10% Physical Attack >> Convert 30% Max HP into Physical Attack at 10% ratio Torrent Effect Adjustment: Convert each point of bonus Attack into 10 Max HP >> Convert each point of 30% Physical Attack into 10 Max HP",
+     "body": "Thunder Effect Adjustment: Convert extra HP into 10% Physical Attack >> Convert 30% Max HP into Physical Attack at 10% ratio\nTorrent Effect Adjustment: Convert each point of bonus Attack into 10 Max HP >> Convert each point of 30% Physical Attack into 10 Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Optimization: Significantly accelerated the skill's casting animation.",
+     "body": "Optimization: Significantly accelerated the skill's casting animation.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "buff",
+     "summary": "Adjustment: Hitting a hero reduces cooldown by 2s >> Hits can reduce cooldown by 2s",
+     "body": "Adjustment: Hitting a hero reduces cooldown by 2s >> Hits can reduce cooldown by 2s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Added cooldown: 24-16s Damage Adjustment (Assassin Style): 50-90 (+30% Total Physical Attack) >> 60-100 (+40% Physical Attack)",
+     "body": "Added cooldown: 24-16s\nDamage Adjustment (Assassin Style): 50-90 (+30% Total Physical Attack) >> 60-100 (+40%\nPhysical Attack)\nDamage Adjustment (Tank Style): 50-90 (+ 2% Total HP) >> 60-100 (+ 2.5% Total HP)\n[Natan] (↓)\nDecreased Natan's mid-to-late game damage potential.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Magic Power Bonus: 65% >> 60% Attack Effect Inherited: 65% >> 60% Attack Speed Boost per Stack of Entanglement: 7.5% >> 10%",
+     "body": "Magic Power Bonus: 65% >> 60%\nAttack Effect Inherited: 65% >> 60%\nAttack Speed Boost per Stack of Entanglement: 7.5% >> 10%\nMovement Speed Boost per Stack of Entanglement: 7.5% >> 5%",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "nerf",
+     "summary": "Magic Power Bonus: 130% >> 120%",
+     "body": "Magic Power Bonus: 130% >> 120%",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "Magic Power Bonus of Launching Gravitational Attractor: 65% >> 60% Magic Power Bonus of Attractor Detonation: 13% >> 12%",
+     "body": "Magic Power Bonus of Launching Gravitational Attractor: 65% >> 60%\nMagic Power Bonus of Attractor Detonation: 13% >> 12%",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "Cooldown: 24-16s >> 36-24s [Gloo] (↑) When Gloo's Ultimate target dies while attached, the cooldown is reduced by 5 seconds. However, in the late-game, where fast-paced and high-burst combat occurs, Gloo could be focused down and eliminated during the cooldown period. Therefore, we've adjusted the cooldown to scale with Ultimate level, improving Gloo's survivability in late-game combats.",
+     "body": "Cooldown: 24-16s >> 36-24s\n[Gloo] (↑)\nWhen Gloo's Ultimate target dies while attached, the cooldown is reduced by 5 seconds. However, in the late-game, where fast-paced and high-burst combat occurs, Gloo could be focused down and eliminated during the cooldown period. Therefore, we've adjusted the cooldown to scale with Ultimate level, improving Gloo's survivability in late-game combats.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "New Effect: The Ultimate's cooldown is reduced by Cooldown Reduction when the target dies while attached. [Hilda] (↓) Reverted some adjustments from the last patch.",
+     "body": "New Effect: The Ultimate's cooldown is reduced by Cooldown Reduction when the target dies while attached.\n[Hilda] (↓)\nReverted some adjustments from the last patch.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Enhanced Basic Attack Damage: 170 (+ 100% Total Physical Attack) (+ 8 * Hero Level) >> 140 (+ 70% Total Physical Attack) (+ 9 * Hero Level) Damage to Enemies Behind Target: 100 (+ 60% Total Physical Attack) (+ 6 * Hero Level) >> 70 (+ 50% Total Physical Attack) (+ 7 * Hero Level) [Atlas] (↑)",
+     "body": "Enhanced Basic Attack Damage: 170 (+ 100% Total Physical Attack) (+ 8 * Hero Level) >> 140 (+ 70% Total Physical Attack) (+ 9 * Hero Level)\nDamage to Enemies Behind Target: 100 (+ 60% Total Physical Attack) (+ 6 * Hero Level) >> 70 (+ 50% Total Physical Attack) (+ 7 * Hero Level)\n[Atlas] (↑)\nIncreased Atlas's Passive Physical & Magical Defense boost from Extra Max HP.\nReduced freeze activation time, making it easier for Atlas to freeze enemies.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "Physical & Magical Defense Boost: 15 >> 20 Time Before Freeze Takes Effect: 3s >> 2s [Minotaur] (↓)",
+     "body": "Physical & Magical Defense Boost: 15 >> 20\nTime Before Freeze Takes Effect: 3s >> 2s\n[Minotaur] (↓)\nReduced Minotaur's healing effect on allies.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "HP Regen: 10% >> 5%",
+     "body": "HP Regen: 10% >> 5%",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "HP Regen: 300-400 (+80% Total Magic Power) >> 220-320 (+60% Total Magic Power) [Irithel] (↓) Decreased Irithel's mid-to-late game damage potential.",
+     "body": "HP Regen: 300-400 (+80% Total Magic Power) >> 220-320 (+60% Total Magic Power)\n[Irithel] (↓)\nDecreased Irithel's mid-to-late game damage potential.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "nerf",
+     "summary": "Base Damage of Empowered Crossbow Shot: 120-200 >> 120-160 [Wanwan] (↓) Previous optimizations to the Tiger Pace have caused Wanwan's strength to increase again.",
+     "body": "Base Damage of Empowered Crossbow Shot: 120-200 >> 120-160\n[Wanwan] (↓)\nPrevious optimizations to the Tiger Pace have caused Wanwan's strength to increase again.\nTherefore, we have made further adjustments to balance her strength.\nWhen Tiger Pace is triggered, Wanwan's Basic Attacks that miss targets should not consume\nstacks. However, if her dash speed is increased, the Basic Attack will count and consume stacks.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "others",
+     "title": "Others",
+     "type": "nerf",
+     "summary": "When Tiger Pace is triggered, Wanwan will consume stacks even if her Basic Attacks miss targets. [Zhuxin] (↓) Reverted some buffs from the previous patch.",
+     "body": "When Tiger Pace is triggered, Wanwan will consume stacks even if her Basic Attacks miss targets.\n[Zhuxin] (↓)\nReverted some buffs from the previous patch.",
+     "link": {
+      "type": "hero",
+      "slug": "others",
+      "name": "Others"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-2",
+     "title": "Skill 2",
+     "type": "nerf",
+     "summary": "Magic Power Bonus to Base Damage When Hold: 40% >> 30% Throw Damage When Release: 200-400 (+ 10%-20% Target Max HP) (+ 100% Total Magic Power) >> 200 (+ 10%-20% Target Max HP) (+ 150% Total Magic Power) [Harley] (↑)",
+     "body": "Magic Power Bonus to Base Damage When Hold: 40% >> 30%\nThrow Damage When Release: 200-400 (+ 10%-20% Target Max HP) (+ 100% Total Magic Power) >> 200 (+ 10%-20% Target Max HP) (+ 150% Total Magic Power)\n[Harley] (↑)\nFurther optimized the control experience of the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "skill-2",
+      "name": "Skill 2"
+     },
+     "image": null
+    },
+    {
+     "id": "ultimate",
+     "title": "Ultimate",
+     "type": "buff",
+     "summary": "Foreswing: 0.4s >> 0.33s Slow Effect: Slow enemy heroes by 40% for 1.5s >> Slow enemy heroes by 40% for 1.5s, decaying to 15% after 1.5s [Cici] (↓)",
+     "body": "Foreswing: 0.4s >> 0.33s\nSlow Effect: Slow enemy heroes by 40% for 1.5s >> Slow enemy heroes by 40% for 1.5s, decaying to 15% after 1.5s\n[Cici] (↓)\nCici's Delight stacks decay gradually when not dealing damage, granting her Movement Speed and Spell Vamp boost most of the time, making it difficult for enemies to counter. Therefore, we have increased the decay speed.",
+     "link": {
+      "type": "hero",
+      "slug": "ultimate",
+      "name": "Ultimate"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "nerf",
+     "summary": "Stack Removal: 1 stack reduced every 1s >> 1 stack reduced every 0.5s [Alice] (↑) Alice's mobility in the early-to-mid game was too weak, so we've strengthened her mobility when her passive is activated.",
+     "body": "Stack Removal: 1 stack reduced every 1s >> 1 stack reduced every 0.5s\n[Alice] (↑)\nAlice's mobility in the early-to-mid game was too weak, so we've strengthened her mobility when her passive is activated.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "passive",
+     "title": "Passive",
+     "type": "buff",
+     "summary": "New Effect: Gains 12% Movement Speed while Blood Banquet is active.",
+     "body": "New Effect: Gains 12% Movement Speed while Blood Banquet is active.",
+     "link": {
+      "type": "hero",
+      "slug": "passive",
+      "name": "Passive"
+     },
+     "image": null
+    },
+    {
+     "id": "skill-1",
+     "title": "Skill 1",
+     "type": "buff",
+     "summary": "Cooldown: 18-8s >> 12-8s",
+     "body": "Cooldown: 18-8s >> 12-8s",
+     "link": {
+      "type": "hero",
+      "slug": "skill-1",
+      "name": "Skill 1"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": ". Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "roaming",
+     "title": "Roaming",
+     "type": "nerf",
+     "summary": "In the current patch, roamers can reach Lv.2 too quickly, so we've reduced early-game EXP gained from vision reveals. Restrictions have been placed on other lanes purchasing Roaming Boots in the early game.",
+     "body": "In the current patch, roamers can reach Lv.2 too quickly, so we've reduced early-game EXP gained from vision reveals.\nRestrictions have been placed on other lanes purchasing Roaming Boots in the early game.",
+     "link": {
+      "type": "system",
+      "slug": "roaming",
+      "name": "Roaming"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-devotion",
+     "title": "Unique Passive - Devotion",
+     "type": "nerf",
+     "summary": "Exp Gained from Vision Reveals Within the First 2 Minutes of Match: 60 >> 30 Free Blessing Removal Time: 30s after the match start >> 15s after the match start",
+     "body": "Exp Gained from Vision Reveals Within the First 2 Minutes of Match: 60 >> 30\nFree Blessing Removal Time: 30s after the match start >> 15s after the match start",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-devotion",
+      "name": "Unique Passive - Devotion"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": ". Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "chaos-clash",
+     "title": "Chaos Clash",
+     "type": "info",
+     "summary": null,
+     "body": "Chaos Clash",
+     "link": {
+      "type": "other",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    },
+    {
+     "id": "heroes-balance-adjustments",
+     "title": "Heroes Balance Adjustments",
+     "type": "info",
+     "summary": "1- We've added initial stacks and passive stack growth per round for heroes with stacking mechanics in Chaos Clash: Faramis, Granger, Obsidia, and Cecilion. 2- Reduced Claude's damage by 8%. 3- Increased Eudora's damage by 8%.",
+     "body": "1- We've added initial stacks and passive stack growth per round for heroes with stacking mechanics in Chaos Clash: Faramis, Granger, Obsidia, and Cecilion.\n2- Reduced Claude's damage by 8%.\n3- Increased Eudora's damage by 8%.\n4- Increased damage by 8%, and reduced damage taken by 12% for Chou, Hilda, Franco, and Atlas.\n5- Reduced damage taken by 8% for Suyou and Fanny.\n6- Increased Floryn's Healing Effect by 10%.\n7- Increased Healing Effect by 15% for Estes and Angela.\n8- Increased damage by 12% for Gord and Barats.",
+     "link": {
+      "type": "other",
+      "slug": "heroes-balance-adjustments",
+      "name": "Heroes Balance Adjustments"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  }
+ }
+}

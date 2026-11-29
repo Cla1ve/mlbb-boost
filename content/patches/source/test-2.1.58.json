@@ -1,0 +1,630 @@
+{
+ "server": "test",
+ "version": "2.1.58",
+ "slug": "2-1-58-advanced",
+ "title": "Patch Notes 2.1.58",
+ "summary": "Advanced server update buffing Cyclops, Valentina, Yve-related mage tuning and Claude, while adjusting Revamped Aulus/Obsidia and nerfing several Mage and Gold Lane outliers.",
+ "released": "2026-02-05",
+ "sourceUpdated": "2026-06-25T03:58:32.196Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "Reduced his mobility, but increased his damage and control ability. [Passive] (↑) Enhanced Basic Attack Damage: 85% Total Physical Attack + (3 + 0.4* Hero Level)% >> 85%",
+     "body": "Reduced his mobility, but increased his damage and control ability.\n[Passive] (↑)\nEnhanced Basic Attack Damage: 85% Total Physical Attack + (3 + 0.4* Hero Level)% >> 85%\nTotal Physical Attack + (4 +0.4* Hero Level)%\n[Skill 2] (~)\nRemoved the dash on the second cast. It now applies a 30% slow effect to targets hit for 2s instead.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "buff",
+     "summary": "Increased the coefficient for the number of Ultimate hits based on Attack Speed.",
+     "body": "Increased the coefficient for the number of Ultimate hits based on Attack Speed.",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "cyclops",
+     "title": "Cyclops",
+     "type": "buff",
+     "summary": "Reverted some nerfs from the previous patch. [Skill 2] (↑) Magic Bonus: 50% >> 55%",
+     "body": "Reverted some nerfs from the previous patch.\n[Skill 2] (↑)\nMagic Bonus: 50% >> 55%",
+     "link": {
+      "type": "hero",
+      "slug": "cyclops",
+      "name": "Cyclops"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6764f6bf-d898-48ae-99a8-b57e5a69e8c9-cyclops-head-icon-1242-1.png"
+    },
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "buff",
+     "summary": "[Skill 1] (↑) Mana Cost: 70-95 >> 65-90",
+     "body": "[Skill 1] (↑)\nMana Cost: 70-95 >> 65-90",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "faramis",
+     "title": "Faramis",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 70-120 >> 85-135",
+     "body": "[Skill 1] (↓)\nMana Cost: 70-120 >> 85-135",
+     "link": {
+      "type": "hero",
+      "slug": "faramis",
+      "name": "Faramis"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dba3faa2-146d-4ce7-abdd-3663d527ae4b-faramis-head-icon-1242-1.png"
+    },
+    {
+     "id": "gloo",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": "Gloo was exceptionally durable given his high damage, making him frustrating to play against. [Passive] (↓) Damage Reduction per Stack: 4% >> 3%",
+     "body": "Gloo was exceptionally durable given his high damage, making him frustrating to play against.\n[Passive] (↓)\nDamage Reduction per Stack: 4% >> 3%",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "gord",
+     "title": "Gord",
+     "type": "nerf",
+     "summary": "We have slightly reduced its damage following the Skill 1 cooldown reduction in the previous patch. [Skill 1] (↓) Damage: 270-495 (+ Total 80% Magic Power) >> 225-425 (+ 65% Total Magic Power)",
+     "body": "We have slightly reduced its damage following the Skill 1 cooldown reduction in the previous patch.\n[Skill 1] (↓)\nDamage: 270-495 (+ Total 80% Magic Power) >> 225-425 (+ 65% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "ixia",
+     "title": "Ixia",
+     "type": "nerf",
+     "summary": "Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 1 in the early to mid game and reduced the HP Regen from her Passive when hitting non-hero units. [Passive] (↓) HP Regen Against Non-Hero Units: 20 (+150* Lifesteal)% >> 10 (+150* Lifesteal)%",
+     "body": "Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 1 in the early to mid game and reduced the HP Regen from her Passive when hitting non-hero units.\n[Passive] (↓)\nHP Regen Against Non-Hero Units: 20 (+150* Lifesteal)% >> 10 (+150* Lifesteal)%\n[Skill 1] (↓)\nBase Damage: 75-300 >> 50-300",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "novaria",
+     "title": "Novaria",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Skill 2] (↓) Damage: 230-405 (+ 100% Total Magic Power) (+4% Target's Max HP) >> 230-380 (+ 90% Total Magic Power) (+4% Target's Max HP)",
+     "body": "Reverted some buffs from the previous patch.\n[Skill 2] (↓)\nDamage: 230-405 (+ 100% Total Magic Power) (+4% Target's Max HP) >> 230-380 (+ 90% Total Magic Power) (+4% Target's Max HP)\nMana Cost: 50-90 >> 60-110",
+     "link": {
+      "type": "hero",
+      "slug": "novaria",
+      "name": "Novaria"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a0dd3e-8342-4b82-b7de-aed92594a1bb-novaria-head-icon-1242-1.png"
+    },
+    {
+     "id": "obsidia",
+     "title": "Obsidia",
+     "type": "adjust",
+     "summary": "Obsidia's Attack Speed build was performing below expectations. We have increased the damage of her Basic Attack Effects, while reducing her Base Damage for balance. [Passive] (~) Ratio of Attack Effects Inherited: 70% >> 100%",
+     "body": "Obsidia's Attack Speed build was performing below expectations. We have increased the damage of her Basic Attack Effects, while reducing her Base Damage for balance.\n[Passive] (~)\nRatio of Attack Effects Inherited: 70% >> 100%\nBasic Attack Base Damage: 80 >> 70",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Attribute] (↓) HP Growth: 175 >> 165",
+     "body": "Reverted some buffs from the previous patch.\n[Attribute] (↓)\nHP Growth: 175 >> 165\n[Ultimate] (↓)\nBase Shield: 1400-1800 >> 1200-1800",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "pharsa",
+     "title": "Pharsa",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 60-90 >> 65-90 [Skill 2] (↓)",
+     "body": "[Skill 1] (↓)\nMana Cost: 60-90 >> 65-90\n[Skill 2] (↓)\nMana Cost: 50-80 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "buff",
+     "summary": "As a Fighter, Ruby was too Gold-dependent. We've increased her early-to-mid game damage while reducing her Physical Bonus to help her return to the Exp Lane. [Skill 1] (↑) Damage: 90 (+70%-130% Total Physical Attack) >> 120-245 (+90% Total Physical Attack)",
+     "body": "As a Fighter, Ruby was too Gold-dependent. We've increased her early-to-mid game damage while reducing her Physical Bonus to help her return to the Exp Lane.\n[Skill 1] (↑)\nDamage: 90 (+70%-130% Total Physical Attack) >> 120-245 (+90% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "selena",
+     "title": "Selena",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 60-85 >> 70-95",
+     "body": "[Skill 1] (↓)\nMana Cost: 60-85 >> 70-95",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "vale",
+     "title": "Vale",
+     "type": "nerf",
+     "summary": "Following the Ultimate cooldown reduction in the previous patch, we slightly reduced his damage and adjusted the Mana Cost. [Skill 1] (↓) Mana Cost: 60-85 >> 60-80",
+     "body": "Following the Ultimate cooldown reduction in the previous patch, we slightly reduced his damage and adjusted the Mana Cost.\n[Skill 1] (↓)\nMana Cost: 60-85 >> 60-80\n[Ultimate] (↓)\nBase Damage: 1000-1500 >> 900-1400\nMana Cost: 140-180 >> 135-165",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "valentina",
+     "title": "Valentina",
+     "type": "buff",
+     "summary": "[Skill 2] (↑) Mana Cost: 45-70 >> 40-60",
+     "body": "[Skill 2] (↑)\nMana Cost: 45-70 >> 40-60",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    },
+    {
+     "id": "valir",
+     "title": "Valir",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch. [Attributes] (↓) Base HP: 2440 >> 2380",
+     "body": "Reverted some buffs from the previous patch.\n[Attributes] (↓)\nBase HP: 2440 >> 2380\nHP Growth: 165 >> 155",
+     "link": {
+      "type": "hero",
+      "slug": "valir",
+      "name": "Valir"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fc2516a8-675d-4f8b-bc49-dadafba20a29-valir-head-icon-1242-1.png"
+    },
+    {
+     "id": "vexana",
+     "title": "Vexana",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 80-130 >> 85-135 [Skill 2] (↓)",
+     "body": "[Skill 1] (↓)\nMana Cost: 80-130 >> 85-135\n[Skill 2] (↓)\nMana Cost: 60-90 >> 60-100",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "nerf",
+     "summary": "[Skill 1] (↓) Mana Cost: 30-55 >> 45-70",
+     "body": "[Skill 1] (↓)\nMana Cost: 30-55 >> 45-70",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "buff",
+     "summary": "Reverted some nerfs from the previous patch. [Skill 1] (↑) Cooldown: 3.5-2.5s >> 3-1.5s",
+     "body": "Reverted some nerfs from the previous patch.\n[Skill 1] (↑)\nCooldown: 3.5-2.5s >> 3-1.5s\n[Ultimate] (~)\nOptimized the camera zoom-out effect during the Ultimate.\nEnlarged the Kill Notifications on the left during the Ultimate without blocking the Surrender button.",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhask",
+     "title": "Zhask",
+     "type": "nerf",
+     "summary": "Reverted some buffs from the previous patch and adjusted his Mana Cost. [Skill 1] (↓) Mana Cost: 60-90 >> 80-110",
+     "body": "Reverted some buffs from the previous patch and adjusted his Mana Cost.\n[Skill 1] (↓)\nMana Cost: 60-90 >> 80-110\n[Skill 3] (↑)\nMana Cost: 60-120 >> 60-105\n[Ultimate] (↓)\nCooldown: 45-35s >> 48-40s\nMana Cost: 100-200 >> 120-180",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "buff",
+     "summary": "Reverted some nerfs from the previous patch. [Skill 2] (↑) Base Damage When Hold: 35-70 >> 35-80",
+     "body": "Reverted some nerfs from the previous patch.\n[Skill 2] (↑)\nBase Damage When Hold: 35-70 >> 35-80",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "special-gameplay-test-adjustment-notice",
+     "title": "Special Gameplay Test Adjustment Notice",
+     "type": "info",
+     "summary": "After this week's update, matches in Classic and Ranked modes will continue to drop Chests and Treasure Hunt Coins. However, related events will close early. Unused Treasure Hunt Coins can be used in the next test. We will close the drop event around next Tuesday.",
+     "body": "After this week's update, matches in Classic and Ranked modes will continue to drop Chests and Treasure Hunt Coins. However, related events will close early. Unused Treasure Hunt Coins can be used in the next test. We will close the drop event around next Tuesday.",
+     "link": {
+      "type": "system",
+      "slug": "special-gameplay-test-adjustment-notice",
+      "name": "Special Gameplay Test Adjustment Notice"
+     },
+     "image": null
+    },
+    {
+     "id": "fighter-emblem",
+     "title": "Fighter Emblem",
+     "type": "nerf",
+     "summary": "The Fighter Emblem was too versatile, so we've slightly reduced its Attack. [Attribute] (↓) Hybrid Attack: 22 >> 16",
+     "body": "The Fighter Emblem was too versatile, so we've slightly reduced its Attack.\n[Attribute] (↓)\nHybrid Attack: 22 >> 16",
+     "link": {
+      "type": "system",
+      "slug": "fighter-emblem",
+      "name": "Fighter Emblem"
+     },
+     "image": null
+    },
+    {
+     "id": "marksman-emblem",
+     "title": "Marksman Emblem",
+     "type": "adjust",
+     "summary": "To improve the uniqueness of the Marksman Emblem, we've changed the Lifesteal attribute to Adaptive Penetration. [Attribute] (~) 5% Lifesteal >> 5% Adaptive Penetration",
+     "body": "To improve the uniqueness of the Marksman Emblem, we've changed the Lifesteal attribute to Adaptive Penetration.\n[Attribute] (~)\n5% Lifesteal >> 5% Adaptive Penetration",
+     "link": {
+      "type": "system",
+      "slug": "marksman-emblem",
+      "name": "Marksman Emblem"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "concentrated-energy",
+     "title": "Concentrated Energy",
+     "type": "buff",
+     "summary": "Slightly increased its Magic Power. [Attribute] (↑) Magic Power: 70 >> 75",
+     "body": "Slightly increased its Magic Power.\n[Attribute] (↑)\nMagic Power: 70 >> 75",
+     "link": {
+      "type": "item",
+      "slug": "concentrated-energy",
+      "name": "Concentrated Energy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/d8288f54-218b-4e20-ab99-cfd8ae80f180-concentrated-energy-icon-1242-1.png"
+    },
+    {
+     "id": "enchanted-talisman",
+     "title": "Enchanted Talisman",
+     "type": "adjust",
+     "summary": "Increased its Magic Power and Price. [Price] (↓) 1870 >> 2070",
+     "body": "Increased its Magic Power and Price.\n[Price] (↓)\n1870 >> 2070\n[Attribute] (↑)\nMagic Power: 60 >> 75",
+     "link": {
+      "type": "item",
+      "slug": "enchanted-talisman",
+      "name": "Enchanted Talisman"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/83ccea13-073d-47de-a92a-0c02849e77df-enchanted-talisman-icon-1242-1.png"
+    },
+    {
+     "id": "feather-of-heaven",
+     "title": "Feather of Heaven",
+     "type": "buff",
+     "summary": "Slightly increased its Magic Power. [Attribute] (↑) Magic Power: 55 >> 60",
+     "body": "Slightly increased its Magic Power.\n[Attribute] (↑)\nMagic Power: 55 >> 60",
+     "link": {
+      "type": "item",
+      "slug": "feather-of-heaven",
+      "name": "Feather of Heaven"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/93e7008c-1105-4818-a4c6-b3a3683ad8b7-feather-of-heaven-icon-1242-1.png"
+    },
+    {
+     "id": "glowing-wand",
+     "title": "Glowing Wand",
+     "type": "buff",
+     "summary": "Adjusted price to align with the Sea Halberd. [Price] (↑) 2150 >> 2050",
+     "body": "Adjusted price to align with the Sea Halberd.\n[Price] (↑)\n2150 >> 2050",
+     "link": {
+      "type": "item",
+      "slug": "glowing-wand",
+      "name": "Glowing Wand"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/88e182bf-de1e-4079-99fe-8ca6f70cd1c4-glowing-wand-icon-1242-1.png"
+    },
+    {
+     "id": "guardian-helmet",
+     "title": "Guardian Helmet",
+     "type": "buff",
+     "summary": "Improved survivability against burst damage. [Unique Passive - Defender] (↑) HP Regen from Excess Damage: 20% >> 30%",
+     "body": "Improved survivability against burst damage.\n[Unique Passive - Defender] (↑)\nHP Regen from Excess Damage: 20% >> 30%",
+     "link": {
+      "type": "item",
+      "slug": "guardian-helmet",
+      "name": "Guardian Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a20aeb60-9532-487a-ac4b-cd081c980028-guardian-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "holy-crystal",
+     "title": "Holy Crystal",
+     "type": "nerf",
+     "summary": "The Magic Power provided by this equipment was too high. [Attribute] (↓) Magic Power: 185 >> 165",
+     "body": "The Magic Power provided by this equipment was too high.\n[Attribute] (↓)\nMagic Power: 185 >> 165",
+     "link": {
+      "type": "item",
+      "slug": "holy-crystal",
+      "name": "Holy Crystal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a9c7bd0e-da9d-409f-97d1-632462652e44-holy-crystal-icon-1242-1.png"
+    },
+    {
+     "id": "oracle",
+     "title": "Oracle",
+     "type": "nerf",
+     "summary": "Slightly reduced the equipment's shield and HP Regen effect. [Unique Passive - Bless] (↓) Increased Shield and HP Regen Effect: 30% >> 25%",
+     "body": "Slightly reduced the equipment's shield and HP Regen effect.\n[Unique Passive - Bless] (↓)\nIncreased Shield and HP Regen Effect: 30% >> 25%",
+     "link": {
+      "type": "item",
+      "slug": "oracle",
+      "name": "Oracle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48c1019e-e2e9-488b-a697-d3ecf886ea92-oracle-icon-1242-1.png"
+    },
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "buff",
+     "summary": "Slightly increased its Magic Power. [Attribute] (↑) Magic Power: 70 >> 75",
+     "body": "Slightly increased its Magic Power.\n[Attribute] (↑)\nMagic Power: 70 >> 75",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "tome-of-evil",
+     "title": "Tome of Evil",
+     "type": "adjust",
+     "summary": "Adjusted its attributes and build path for smoother Mana Regen growth. [Attributes] (~) Magic Power: 35 >> 30",
+     "body": "Adjusted its attributes and build path for smoother Mana Regen growth.\n[Attributes] (~)\nMagic Power: 35 >> 30\nCooldown Reduction: 8% >> 10%\nMana Regen: 4 >> 2\n[Build Path] (~)\nMystery Codex + Book of Sages >> Magic Necklace + Book of Sages",
+     "link": {
+      "type": "item",
+      "slug": "tome-of-evil",
+      "name": "Tome of Evil"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ff65db70-e83e-4f5d-81b8-5fe538bf90cb-tome-of-evil-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "To help you better complete tasks, we are opening Endless Mode early this week. We will add more Bosses, monster mechanics, affixes, and available heroes in the future. [Update Content] [Karrie]",
+     "body": "To help you better complete tasks, we are opening Endless Mode early this week. We will add more Bosses, monster mechanics, affixes, and available heroes in the future.\n[Update Content]\n[Karrie]\nThe Ultimate has been changed from Quadruple Wield to Double Wield, with increased damage for each lightwheel.\nReduced the Passive's damage scaling based on Attack and Level, but increased the damage cap.\n[Molten Dragon] Elite monster will have an extra skill:\nSummons a fire trap at the target location that explodes after a short delay, dealing damage to and stunning enemies in the area.\nAs the final Boss of Standard Mode, [Pharsa] will have an extra skill.\nAfter every 2 Basic Attacks, Pharsa releases 8 Feathered Air Strikes around herself, dealing damage to enemies within range.\n[Other Adjustments]\n1- Added a 1.2s protection duration when selecting buffs to prevent accidental selection.\n2- Changed the Shop potion effects. You can now choose an attribute enhancement upon purchase. Price adjusted to 2500.\n3- Adjusted the values of some buffs.\n4- Reduced Attack Speed provided by some Physical Equipment and increased other attributes.\n5- Thunder Belt Hybrid Defense Increase per Stack: 0.05 >> 0.1\n6- Adjusted basic attack and skill damage of some minions and bosses.\n7- Increased the HP of the third and subsequent creeps.\n8- Optimized minions' aggro logic. Minions will now prioritize attacking the nearest enemy (including heroes and buildings).\n9- Added Regen effect around the Base, which restores HP and Mana over time.",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "cyclops": {
+   "passive": "Starlit Hourglass",
+   "skill_1": "Stardust Shock",
+   "skill_2": "Planets Attack",
+   "ultimate": "Star Power Lockdown"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "faramis": {
+   "passive": "Vicious Retrieval",
+   "skill_1": "Shadow Stampede",
+   "skill_2": "Ghost Bursters",
+   "ultimate": "Nether Realm"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "novaria": {
+   "passive": "Star Trail",
+   "skill_1": "Astral Meteor",
+   "skill_2": "Astral Recall",
+   "ultimate": "Astral Echo"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  },
+  "valir": {
+   "passive": "Ashing",
+   "skill_1": "Burst Fireball",
+   "skill_2": "Searing Torrent",
+   "ultimate": "Vengeance Flame"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  }
+ }
+}

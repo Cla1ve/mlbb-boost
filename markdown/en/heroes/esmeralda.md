@@ -27,7 +27,7 @@ Ban rate
 
 1.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -328,6 +328,48 @@ Esmeralda coheres the power of Astrospace into her two weapons - Stardust and Fr
 
 **Use Again:** Esmeralda casts Stardust at the target location, dealing 350 (+90% Total Physical Attack) Physical Damage, and then blinks to the target location and casts Frostmoon, dealing 350 (+140% Total Magic Power) Magic Damage and immobilizing enemies in the area for 1s.
 
+## Esmeralda patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#esmeralda)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/esmeralda-2.webp)Skill 2_▼_
+
+-   Base Physical Damage220/265/320/385/460/545→220/255/300/355/420/495
+-   Base Magic Damage280/335/400/475/560/655→280/325/380/445/520/605
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#esmeralda)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/esmeralda-2.webp)Skill 2_▲_
+
+-   Base Physical Damage240/280/320/360/400/440→220/265/320/385/460/545
+-   Base Magic Damage300/350/400/450/500/550→280/335/400/475/560/655
+
+#### ![](/images/mlbb/skills/esmeralda-3.webp)Ultimate_▲_
+
+-   Base Physical and Magic Damage350/500/650→350/500/750
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#esmeralda)July 2, 2026_▲_Buff
+
+Slightly increased Esmeralda's early-to-mid game performance.
+
+#### Attributes_▲_
+
+-   Base HP2464→2660
+-   Base Physical Defense21→25
+
+#### ![](/images/mlbb/skills/esmeralda-1.webp)Skill 1_▲_
+
+-   Cooldown8.5s→8s
+-   Base Shield400-900→500-1000
+
+#### ![](/images/mlbb/skills/esmeralda-2.webp)Skill 2_▲_
+
+-   Slow Effect10%→20%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Esmeralda counters
 
 ### Who counters Esmeralda
@@ -379,3 +421,7 @@ Tier A, #13 of 133 heroes and #5 among tanks. The tier counts how often the hero
 What is the best build for Esmeralda?
 
 The most popular ranked build: Enchanted Talisman, Oracle and Dominance Ice as core items, the Support emblem with Inspire, Festival of Blood and Impure Rage, and Vengeance. It wins 55.42% of matches.
+
+When was Esmeralda last changed?
+
+In patch 2.1.90 (July 2, 2026) Esmeralda was buffed. The test server (2.2.36) already has another nerf coming.

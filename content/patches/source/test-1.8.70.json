@@ -1,0 +1,684 @@
+{
+ "server": "test",
+ "version": "1.8.70",
+ "slug": "1-8-70-advanced",
+ "title": "Patch Notes 1.8.70 — Advance Server",
+ "summary": "",
+ "released": "2024-03-22",
+ "sourceUpdated": "2026-11-02T13:46:11.890Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Some heroes rely too much on Thunder Fenrir, so we reduced the Buff rewards for using Mana or Energy, as well as the Man",
+     "type": "buff",
+     "summary": "Some heroes rely too much on Thunder Fenrir, so we reduced the Buff rewards for using Mana or Energy, as well as the Mana or Energy Cost for some heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "Meanwhile, we adjusted some heroes who were too popular in high",
+     "type": "adjust",
+     "summary": "rank or top-level matches and buffed some underrated heroes.",
+     "body": "rank or top-level matches and buffed some underrated heroes.\nWe've been gathering feedback on the changes we've made to the NEXT equipment and will continue to make adjustments in future updates.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-hero-zhuxin-beacon-of-spirits",
+   "title": "New Hero: Zhuxin, Beacon of Spirits",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-hero-zhuxin-beacon-of-spirits-1",
+     "title": "Hero Features",
+     "type": "info",
+     "summary": "A Mage who guides the ember butterflies using her Lantern of Spirits, deals AOE Damage to enemies and pulls them airborne.",
+     "body": "A Mage who guides the ember butterflies using her Lantern of Spirits, deals AOE Damage to enemies and pulls them airborne.\nThis hero is free to use for a limited time and currently not for sale on the Advanced Server.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Ling",
+     "type": "buff",
+     "summary": null,
+     "body": "Ling is weak in the early and mid game and can't get instant kills in the late game, so we adjusted the damage ratio of his skills and his Basic Attack, which hopefully will help him deal more damage in the early game but reduce his sustained damage in the late game.\nAlso reduced the Energy Cost of some skills to match the purple Buff adjustment.\n[Attributes] (↑)\nAttack Speed: 80% >> 40%\n[Passive] (↑)\nCrit Chance Gained: 1.5 Times >> 1.6 Times\n[Skill 1] (↑)\nCrit Chance Provided: 2.5%-10% >> 2.5%-12.5%\n[Skill 2] (↑)\nPhysical Bonus: (+33% Total Physical Attack) >> (+60% Total Physical Attack)\nEnergy Cost: 40 >> 35\nUsing this skill on the wall doesn't cost Energy.\nRemoved Effect: Recovers HP upon hitting enemies.\nRemoved Effect: Crit Damage slows enemies more when he casts the skill on the wall.",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Ruby",
+     "type": "nerf",
+     "summary": null,
+     "body": "Ruby can easily get Spell Vamp from Talents and Equipment in the early game, so we removed her Base Spell Vamp. Since the short cooldown of her Skill 1 can keep her enemies slowed throughout the fight, we also adjusted the slow duration.\n[Passive] (↓)\nRemoved the 10% Spell Vamp.\n[Skill 1] (↓)\nSlow Duration: 2s >> 1s",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Yve",
+     "type": "buff",
+     "summary": null,
+     "body": "We want to speed up Yve's lane clearing in the early and mid game and make Void Blast easier to use to give her an edge in the current patch.\n[Skill 1] (↑)\nRemoved the extra effects for heroes hit in the central area.\nDamage: 200-400 (+80% Total Magic Power) >> 350-600 (+140% Total Magic Power)\nCooldown: 6s-2.5s >> 5s-2.5s",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Jawhead",
+     "type": "adjust",
+     "summary": null,
+     "body": "Jawhead is currently active in Exp Lane, Jungle, and Roaming, and his passive only benefits himself. Considering that Jawhead's Basic Attack is a large part of his overall damage, we want to improve Jawhead's ability to help the team without affecting his overall damage.\n[Passive] (~)\nEffect of Each Stack of Mecha Suppression: Increases the amount of Basic Attack damage Jawhead deals to the target by 8% >> Increases the amount of all damage dealt to the target by 1% (applies to allies)",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Tigreal",
+     "type": "nerf",
+     "summary": null,
+     "body": "We're glad to see Tigreal back on the battlefield. Now that he can stun enemies with the first half of his Implosion, it's much easier to use the skill. We want to keep that, but shorten the overall control effect.\n[Ultimate] (↓)\nTotal Stun Duration of the Two Stages: 2.5s >> 1.8s",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Mathilda",
+     "type": "nerf",
+     "summary": null,
+     "body": "We want to keep Mathilda's core gameplay, but make her less difficult to play in high-rank and top-level matches.\n[Skill 2] (↓)\nBase Shield: 500-1000 >> 350-800\n[Ultimate] (↓)\nCooldown: 40s >> 65s\nNew Effect: Hitting an enemy hero during her Ultimate's 2nd-stage sprint reduces the skill's cooldown by 40%.",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Miya",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased her Skill 2's arrow damage, but the total damage remains the same.\n[Skill 2] (↑)\nArrow Damage: 30-80 (+15% Total Physical Attack) >> 40-105 (+20% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Joy",
+     "type": "adjust",
+     "summary": null,
+     "body": "Experimental Changes: Joy's gameplay is too easy to play in high-rank and top-level matches, so we removed her Control Immunity but greatly increased her damage.\n[Ultimate] (~)\nGains Control Immunity >> Slow Immunity\nNew Effect: The damage doesn't decrease now.",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": null,
+     "body": "Lolita's passive shield took too long to stack and was not very useful in fast-paced battles. We improved the passive effects to match her other skills and reduced the cooldown on her Skill 1 to give her more flexibility in the mid and late game.\n[Passive] (↑)\nNew Effect: Now Lolita grants herself and nearby allies 1 extra stack of shield after casting skills.\n[Skill 1] (↑)\nCooldown: 10s at all levels >> 10-7.5s",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Masha",
+     "type": "buff",
+     "summary": null,
+     "body": "The removal of Control Immunity makes it easy to kite Masha in some situations, so we increased her Basic Attack Range and reduced the cooldown on her ranged damage to give her more room to manoeuvre.\n[Attributes] (↑)\nAttack Range: 1.6 >> 1.8\nBase Attack: 90 >> 111\n[Skill 2] (↑)\nCooldown: 15-10s >> 8-6s",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Pharsa",
+     "type": "buff",
+     "summary": null,
+     "body": "Pharsa does not perform well in high-rank and top-level matches, so we decided to improve her lane clearing abilities to give her an advantage in the Mid Lane.\n[Skill 2] (↑)\nBase Damage: 425-650 >> 525-700",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Alice",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the Mana Regen to match the purple Buff adjustment.\n[Passive] (↑)\nMana Regen Per Second: 1.5% >> 3%\nRemoved Effect: Doubles Mana Regen in battles against heroes.",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Akai",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 70-120 >> 50-100\n[Skill 2] (↑)\nMana Cost: 70-95 >> 50-75",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Karina",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 70-120 >> 50-75\n[Skill 2] (↑)\nMana Cost: 60-100 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "karina",
+      "name": "Karina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/af790cc8-e7bc-4056-9869-df7edd17dc9f-karina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Lunox",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1 - Power of Order] (↑)\nMana Cost: 60-85 >> 30-55\n[Skill 1 - Power of Chaos] (↑)\nMana Cost: 50-90 >> 30-55",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Lesley",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Energy Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nEnergy Cost: 30 at all levels >> 30-25\n[Skill 2] (↑)\nEnergy Cost: 40 at all levels >> 40-35",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Lancelot",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↓)\nMana Cost: 50-40 >> 40-60\n[Skill 2] (↑)\nMana Cost: 120-80 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Roger",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1 - Human Form] (↑)\nMana Cost: 70-120 >> 50-100\n[Skill 1 - Wolf Form] (↑)\nMana Cost: 110-160 >> 50-100",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Fanny",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Energy Cost of some skills to match the purple Buff adjustment.\n[Skill 2] (↑)\nEnergy Cost: 17-12 >> 16-11\n[Ultimate] (↑)\nEnergy Cost: 20 >> 15",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Bane",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 40 >> 30\n[Skill 2] (↑)\nMana Cost: 60-110 >> 50-75",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Aamon",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 60-90 >> 40-60\n[Skill 2] (↑)\nMana Cost: 110-80 >> 50-80",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Esmeralda",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Skill 1] (↑)\nMana Cost: 60-110 >> 40-80\n[Skill 2] (↑)\nMana Cost: 75-100 >> 35-70",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Sky Piercer",
+     "type": "nerf",
+     "summary": null,
+     "body": "Increased the punishment for the carrier's late game deaths.\n[Unique Passive - Lethality] (↓)\nLoses 8 >> 30% current stack(s) of Lethality for each death.",
+     "link": {
+      "type": "item",
+      "slug": "sky-piercer",
+      "name": "Sky Piercer"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7934a3c8-1ee2-43cb-b3f4-5b45a92d3786-sky-piercer-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Rose Gold Meteor",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the price.\n[Price] (↑)\n2120 >> 1820",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Magic Blade",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the price.\n[Price] (↑)\n1150 >> 1050",
+     "link": {
+      "type": "item",
+      "slug": "magic-blade",
+      "name": "Magic Blade"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/36929068-4443-4769-b808-912858a576f8-magic-blade-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "Temporal Reign",
+     "type": "adjust",
+     "summary": null,
+     "body": "The next Ultimate cast reduces other active skills' remaining cooldowns by 50%, Unlocks at Basic Common Emblem Lv.45.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "temporal-reign",
+      "name": "Temporal Reign"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/72db7b33-1504-45c6-a9ca-ec652055c805-temporal-reign-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-2",
+     "title": "War Cry",
+     "type": "adjust",
+     "summary": null,
+     "body": "After every 3 consecutive Basic Attack hits on enemy heroes, all damage dealt increases by 8% for 6s. Unlocks at Basic Common Emblem Lv.50.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "war-cry",
+      "name": "War Cry"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/b3f62a75-9c43-48aa-9fab-95ec54d80e99-war-cry-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-3",
+     "title": "Brave Smite",
+     "type": "nerf",
+     "summary": null,
+     "body": "Now takes effect when the hero deals skill damage to the enemy hero.\nDealing skill damage recovers 4% >> 5% of Max HP.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "brave-smite",
+      "name": "Brave Smite"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/5d4ad05f-844c-4a5a-97f9-29b73517a39c-brave-smite-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-4",
+     "title": "Killing Spree",
+     "type": "adjust",
+     "summary": null,
+     "body": "Now killing an enemy hero will instantly recover (+10% Max HP) >> (+15% Lost HP).",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "killing-spree",
+      "name": "Killing Spree"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/808c721a-1676-4067-a86b-9975e4499391-killing-spree-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-5",
+     "title": "Weakness Finder",
+     "type": "nerf",
+     "summary": null,
+     "body": "Basic Attacks slow enemies' Movement Speed by 90% >> 50% and Attack Speed by 50% >> 30% for 0.5s >> 1s.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "weakness-finder",
+      "name": "Weakness Finder"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/ba394879-3d67-4e22-b07b-3a7d6ba1bcbb-weakness-finder-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-creeps",
+   "title": "Battlefield: Creeps",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-creeps-1",
+     "title": "[Thunder Fenrir] (↓)",
+     "type": "info",
+     "summary": "[Thunder Fenrir] (↓)",
+     "body": "Some heroes need to rely less on purple Buffs, so we reduced the Buff effects and the Mana or Energy Cost for some heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-creeps-2",
+     "title": "Creep Reward:",
+     "type": "info",
+     "summary": "Creep Reward:",
+     "body": "Creep Reward:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-creeps-3",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60% >> 40%",
+     "body": "60% >> 40%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-creeps-4",
+     "title": "Energy Cost",
+     "type": "info",
+     "summary": "25% >> 20%",
+     "body": "25% >> 20%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "Optimized the performance when heroes use invincibility skills.",
+     "type": "adjust",
+     "summary": "Optimized the performance when heroes use invincibility skills.",
+     "body": "Added exclusive equipment Resonating Heart for Carmilla, which cancels Broken Heart's ban on Moonlit Waltz once purchased.\nAdjusted the categorization of special equipment for throw interactions (Allow Throw, Throw Forbidden, Broken Heart, and Resonating Heart). Now you can find them in Equipment - Movement.\nOptimized the blocking mechanism. It's now much less likely to get stuck.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/22/2024 05:00:00 to 03/29/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 03/22/2024 05:00:00 to 03/29/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nSun, Lylia, Karrie, Kagura, Helcurt, Wanwan, Uranus, Fredrinn",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Selena, Gloo, Hanabi, Popol and Kupa, Yu Zhong, Khaleed",
+     "body": "Selena, Gloo, Hanabi, Popol and Kupa, Yu Zhong, Khaleed",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "karina": {
+   "passive": "Shadow Combo",
+   "skill_1": "Dance of Blades",
+   "skill_2": "Dance of Death",
+   "ultimate": "Shadow Assault"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  }
+ }
+}

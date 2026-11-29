@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -332,6 +332,29 @@ Lapu-Lapu then enters the Great Sword stance for 10s, gaining 30 , enhancing all
 
 This skill cannot be interrupted.
 
+## Lapu-Lapu patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#lapu-lapu)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/lapu-lapu-1.webp)Skill 1_▲_
+
+-   Base Damage140/165/190/215/240/265→130/155/185/220/260/305
+-   Enhanced Skill 1's Base Damage250/280/310/340/370/400→230/280/330/380/430/480
+
+#### ![](/images/mlbb/skills/lapu-lapu-3.webp)Ultimate_▲_
+
+-   Leaping Slash Base Damage300/400/500→300/420/600
+-   Heavy Sword Slash Damage (First 2 Hits)345/445/545→340/470/680
+-   Heavy Sword Slash Damage (Third Hit)440/580/720→440/605/880
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#lapu-lapu)June 17, 2026_▼_Nerf
+
+New: Damage Dealt -6%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Lapu-Lapu counters
 
 ### Who counters Lapu-Lapu
@@ -383,3 +406,7 @@ Tier C, #113 of 133 heroes and #38 among fighters. The tier counts how often the
 What is the best build for Lapu-Lapu?
 
 The most popular ranked build: War Axe, Hunter Strike and Queen's Wings as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Flicker. It wins 54.65% of matches.
+
+When was Lapu-Lapu last changed?
+
+In patch 2.1.88 (June 17, 2026) Lapu-Lapu was nerfed. The test server (2.2.34) already has another buff coming.

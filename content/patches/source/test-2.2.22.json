@@ -1,0 +1,512 @@
+{
+ "server": "test",
+ "version": "2.2.22",
+ "slug": "2-2-22-advanced",
+ "title": "Patch Notes 2.2.22 — Advance Server",
+ "summary": "",
+ "released": "2026-09-23",
+ "sourceUpdated": "2026-09-29T04:45:29.659Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on September 23, 2026",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: Belerick (↓), Freya (~), and Popol and Kupa (~).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Belerick (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Belerick was significantly more durable than other Tank heroes in this patch, so we've slightly reduced the HP bonus from his Passive.\n[Passive] (↓)\nExtra HP Gained from Equipment or Emblems: 30% >> 20%",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Freya (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the hero's Regen efficiency in the early and late game.\n[Passive] (~)\nBase HP Regen: 40 >> 20 + 3* Hero Level",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Lunox (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Preserved her late-game double-Ultimate burst potential while reducing the contribution of her Ultimate (Power of Chaos) to her early-game damage. (The early-to-mid-game damage of Power of Chaos as Skill 2 was previously increased on the Advanced Server.)\n[Ultimate (Power of Chaos)] (↓)\nDamage: 250-450 (+ 100% Total Magic Power) >> 150-300 (+135% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Popol and Kupa (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're improving Popol and Kupa's early-game jungle experience.\nWe're also looking to improve the synergy between Popol and his companion in the Gold Lane.\nInstead of leaving Kupa to fight alone after casting Skill 1, good friends should attack together!\n[Passive] (~)\nRemoved Effect: Kupa deals 150% damage to creeps.\nNew Effect: Kupa deals 80-120 extra True Damage to creeps (scales with level).\nRemoved Effect: Popol and Kupa both gain 10% Attack Speed and a 5% Movement Speed Bonus when attacking the same target.\n[Skill 1] (~)\nKupa's Bite Damage: 80-125 (+70% Total Physical Attack) >> 40-100 (+40% Total Physical Attack)\nNew Effect: Skill 1 marks the target. When Popol attacks the target, Kupa gains 5%-8% Attack Speed and 2%-5% Movement Speed. When Kupa attacks the target, Popol gains 5%-8% Attack Speed and 2%-5% Movement Speed. These bonuses stack up to 5 times and last 4s.\n[Skill 2] (~)\nMovement Speed Bonus: 125% Movement Speed >> 250-400 Movement Speed\n[Ultimate] (~)\nRemoved Effect: While Enraged, Popol and Kupa gained double the Attack Speed and Movement Speed bonuses from their Passive.\nNew Effect: While Enraged, Popol and Kupa gain 10%-30% extra Attack Speed.",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "A. Moonton Youth Care Center",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "To provide a safer, age-appropriate gaming experience and comply with Indonesia's PP TUNAS (Government Regulation No. 17/2025) requirements for protecting minors, we will launch the Moonton Youth Care Center for users in Indonesia on the Advanced Server. It offers age-appropriate protections and parental controls to support the healthy development of young players.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-2",
+     "title": "Age Verification and Age-Appropriate Experience",
+     "type": "info",
+     "summary": null,
+     "body": "Go to Profile >> Youth Care and follow the instructions to complete Age Verification. Based on the verification result, the system will provide age-appropriate content, features, and protection settings.\nYour age data will be used solely for compliance and security purposes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-3",
+     "title": "Privacy Protection for Minors",
+     "type": "info",
+     "summary": null,
+     "body": "To protect minors' privacy and online safety, we will introduce safeguards for certain profile information and social features in accordance with applicable Indonesian laws and regulations concerning the protection of minors. These safeguards will limit the visibility of certain information and access to some features. Specific restrictions will be indicated in-game.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-004-4",
+     "title": "Parent Connection and Management",
+     "type": "info",
+     "summary": null,
+     "body": "Users verified as minors can follow the instructions to connect a parent. Once connected, parents can use the Moonton Youth Care Center to manage their child's social features, playtime, and other settings.\nIf you experience verification failures, connection errors, or any other feature issues during testing, please don't hesitate to contact us via Customer Service. Thank you for your understanding and support.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "B. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Floating Text and Damage Animation Optimizations",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized regular floating text and unified the animations and icons for normal damage, high damage, and critical hits.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-007",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-007-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test, we've adjusted a large number of Brawl Cards in Card Brawl. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-2",
+     "title": "Card Effect Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Card Effect Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-3",
+     "title": "Slow but Deadly",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nEffect Adjustment: Extra Attack Speed is now converted into extra Attack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-4",
+     "title": "Execute Mark",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nNew Effect: If the mark detonates early or its damage kills the target, [Execute Mark] triggers immediately on all enemies hit by the detonation.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-5",
+     "title": "Shadow Barrier",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nRenamed to [Shadow Field]. Now triggers only when affected by control effects. Removed the damage reduction effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-6",
+     "title": "Frost Curse",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nDefense Steal Duration: 3s >> 1.5s; Added a 20% slow effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-7",
+     "title": "Vengeful Chains",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nAdded an extra shield and Physical & Magic Defense based on the number of chained enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-8",
+     "title": "I'll Protect You",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nThe user now also gains the bonus effects.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-9",
+     "title": "Thunder Hammer",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nThe stun effect has been replaced with an airborne effect. The duration remains unchanged.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-10",
+     "title": "Tiny Build",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nStacks per Kill: 2 >> 3; Stacks per Assist: 1; Adaptive Attack per Stack: 5 >> 4.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-11",
+     "title": "Evolving Malefic Gun",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nReduced the base attack range. Each stack now further reduces the range.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-12",
+     "title": "Blood Growth",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nAdjusted to grant stacks while near enemy heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-13",
+     "title": "Feign Death",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-14",
+     "title": "Practice Makes Perfect",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nIncreases its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-15",
+     "title": "Precision",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-16",
+     "title": "Ultimate Frenzy",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-17",
+     "title": "Crit Mastery",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-18",
+     "title": "Critical Might",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-19",
+     "title": "Crit Combo",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-20",
+     "title": "Critical Salvo",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-21",
+     "title": "Critical Momentum",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-22",
+     "title": "Skill Crit",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-23",
+     "title": "Concussive Crit",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-24",
+     "title": "Shark!",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nReduces its stats.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-25",
+     "title": "New Cards",
+     "type": "new",
+     "summary": null,
+     "body": "New Cards",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-26",
+     "title": "Concussive Strike",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen a skill hits, summons a magic orb that strikes enemies. Enemies that are too close are also knocked back.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-27",
+     "title": "Magic Arrow",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nDealing skill damage fires a magic arrow. Subsequent hits on the same hero increase the damage dealt.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-28",
+     "title": "Robust Physique",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nTaking damage from enemy heroes has a chance to permanently increase Max HP and size.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-29",
+     "title": "Spread the Love",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 20% Healing Effect. Healing is also shared with another nearby ally. Cooldown: 8s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-30",
+     "title": "Timely Rescue",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nWhen healing an allied hero with low HP, grants them an extra shield.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-31",
+     "title": "Seed of Life",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nEvery 12s, creates 1 Seed of Life, up to 3. Automatically recovers HP for nearby low-HP heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-32",
+     "title": "Hero Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Hero Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-34",
+     "title": "General Mode Attributes Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Adjusted the global healing reduction to 50% after 6 minutes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-007-33",
+     "title": "Cici (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced the damage of Skill 1.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  }
+ }
+}

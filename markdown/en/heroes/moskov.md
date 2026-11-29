@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -328,6 +328,28 @@ When Spear of Destruction hits an enemy hero, it creates a shadow behind them an
 
 **Use Again:** Moskov casts Abyss Walker from the shadow's location (shares a cooldown with Skill 1).
 
+## Moskov patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#moskov)April 22, 2026_◆_Adjusted
+
+To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game durability to balance his relatively weak early-game laning capability.
+
+#### Attributes_▲_
+
+-   Base HP2255→2380
+-   HP Growth143→140
+-   Base Physical Defense16→18
+
+#### ![](/images/mlbb/skills/moskov-1.webp)Skill 1_▼_
+
+-   Mana Cost25-50→50-75
+
+#### ![](/images/mlbb/skills/moskov-2.webp)Skill 2_▲_
+
+-   Mana Cost80-130→90 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Moskov counters
 
 ### Who counters Moskov
@@ -379,3 +401,7 @@ Tier B, #49 of 133 heroes and #8 among marksmen. The tier counts how often the h
 What is the best build for Moskov?
 
 The most popular ranked build: Corrosion Scythe, Golden Staff and Demon Hunter Sword as core items, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge, and Flicker. It wins 55.42% of matches.
+
+When was Moskov last changed?
+
+In patch 2.1.67 (April 22, 2026) Moskov was adjusted.

@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,49 @@ Ultimate
 
 Infernal Pursuit can only be used when there are enemies with Sinner's Mark nearby. HP recovered is reduced by 80% when multiple enemies are hit.
 
+## Phoveus patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#phoveus)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/phoveus-0.webp)Passive_▲_
+
+-   Enhanced Basic Attack Bonus DamageApprox. 4%-6%→4%-8% of the target's Max HP (scales with hero level)
+-   ShieldApprox. 8%-12%→8%-16% of the hero's Max HP (scales with hero level)
+
+#### ![](/images/mlbb/skills/phoveus-1.webp)Skill 1_▲_
+
+-   Base Damage200/260/320/380/440/500→200/250/310/380/460/550
+-   Phantom Seer Base Damage100/130/160/190/220/250→100/125/155/190/230/275
+
+#### ![](/images/mlbb/skills/phoveus-3.webp)Ultimate_◆_
+
+-   Base Damage250/375/500→250/325/525
+-   Bonus Damage Based on Target's Max HP5%/7.5%/10%→5%/7%/10%
+-   Base Regen50/50/50→50/70/100
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#phoveus)June 17, 2026_▼_Nerf
+
+Slightly reduced the hero's laning ability in the early game.
+
+#### Attributes_◆_
+
+-   Base HP2650→2550
+-   Base Physical Attack132→120
+-   Base Physical Defense25→22
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#phoveus)March 11, 2026_▲_Buff
+
+Phoveus is strong in the early and mid game but struggles in the late game. We have increased his late-game potential.
+
+#### ![](/images/mlbb/skills/phoveus-0.webp)Passive_▲_
+
+-   Magic Damage Based on Target's Max HP4%→4-6%
+-   Shield Based on Phoveus' Max HP8%→8-12%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Phoveus counters
 
 ### Who counters Phoveus
@@ -378,3 +421,7 @@ Tier B, #65 of 133 heroes and #19 among fighters. The tier counts how often the 
 What is the best build for Phoveus?
 
 The most popular ranked build: War Axe, Oracle and Queen's Wings as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Vengeance. It wins 57.12% of matches.
+
+When was Phoveus last changed?
+
+In patch 2.1.88 (June 17, 2026) Phoveus was nerfed. The test server (2.2.34) already has another buff coming.

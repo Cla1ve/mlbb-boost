@@ -1,0 +1,383 @@
+{
+ "server": "test",
+ "version": "1.8.92",
+ "slug": "1-8-92-advanced",
+ "title": "Patch Notes 1.8.92 — Advance Server",
+ "summary": "",
+ "released": "2024-06-13",
+ "sourceUpdated": "2026-11-02T13:46:28.128Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Zhask",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nEnhanced Skill Damage Increase: 150% >> 180%",
+     "link": {
+      "type": "hero",
+      "slug": "zhask",
+      "name": "Zhask"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0fba06dd-ce91-4226-8872-0c96af9c3cb9-zhask-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nGolden Staff can now trigger the HP Regen by enhanced Basic Attack.",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": null,
+     "body": "[Enhanced Skill 2] (↑)\nSkill Damage: 300-500 (+60% Total Physical Attack) >> 300-500 (+80% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Baxia",
+     "type": "buff",
+     "summary": null,
+     "body": "[Ultimate] (↑)\nDamage Reduction Increased: 160%-260% >> 180%-280%",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Clint",
+     "type": "buff",
+     "summary": null,
+     "body": "With more heroes getting strong early game laning capabilities in the Gold Lane (such as Harith and Roger, Clint has gradually lost his unique advantage. As a result, we have slightly increased his damage in the early game.\n[Skill 1] (↑)\nSecond Shot Damage Reduction: 30-55% >> 55% at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Suyou",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (↓)\nRemoved: Not affected by Cooldown Reduction; CD Reduction will be converted into Physical Attack.\nCD of all skills: 6s >> 8s\n[Skill 2] (↓)\nEnhanced Damage: 2x >> 1.8x",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Jawhead",
+     "type": "nerf",
+     "summary": null,
+     "body": "The reduced cooldown on Smart Missiles made him too powerful in the early game. We decided to revert the adjustment for now.\n[Skill 1] (↓)\nCooldown: 3s at all levels >> 5s at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Windtalker",
+     "type": "buff",
+     "summary": null,
+     "body": "This equipment is the first choice for some heroes in the early game. Without Attack attributes, these heroes' damage is relatively low in the early game. Therefore, we added Attack attributes and removed the Unique Passive - Activate to keep it balanced.\n[Attributes] (↑)\nAdded: +20 Physical Attack\n[Unique Passive - Activate] (~)",
+     "link": {
+      "type": "item",
+      "slug": "windtalker",
+      "name": "Windtalker"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/e556bd4c-f51f-4b33-bdb9-d8e54fa1e16e-windtalker-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments-emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "Custom Marksman Emblem",
+     "type": "buff",
+     "summary": null,
+     "body": "Many Marksmen have gradually started using Custom Assassin Emblem with patch updates. We believe that Emblems should play a role in the early game compared to Equipment, which can be changed during the match. Therefore, we adjusted the Custom Marksman Emblem to provide stronger attributes in the early and mid game.\n[Emblem Attributes] (↑)\n5% Adaptive Attack >> 16 Adaptive Attack",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other-adjustments",
+   "title": "Battlefield: Other Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-adjustments-1",
+     "title": "Optimized the Retribution for some heroes. Now Saber, Franco, and Hilda can use Retribution while casting Ultimate.",
+     "type": "adjust",
+     "summary": "Optimized the Retribution for some heroes. Now Saber, Franco, and Hilda can use Retribution while casting Ultimate.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-adjustments-2",
+     "title": "Optimized targeting logic for single",
+     "type": "adjust",
+     "summary": "target skills to make them more reasonable to pursue.",
+     "body": "target skills to make them more reasonable to pursue.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lucky-box",
+   "title": "Lucky Box",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lucky-box-1",
+     "title": "Revamped Zilong \"Changbanpo Commander\" will be available from 6/21 to 7/4 server time. Participate in Lucky Box for a ch",
+     "type": "info",
+     "summary": "Revamped Zilong \"Changbanpo Commander\" will be available from 6/21 to 7/4 server time. Participate in Lucky Box for a chance to get the skin!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-zodiac-summon",
+   "title": "Zodiac Summon",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-zodiac-summon-1",
+     "title": "Zhask \"Cancer\" will return for a limited time on 6/22 (Server Time). It will be available for 30% off for the first week",
+     "type": "info",
+     "summary": "Zhask \"Cancer\" will return for a limited time on 6/22 (Server Time). It will be available for 30% off for the first week.",
+     "body": "Badang \"Leo\" will return for a limited time on 7123 (Server Time). It will be available for 30% off for the first week.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-diamond-vault",
+   "title": "Diamond Vault",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-diamond-vault-1",
+     "title": "The Diamonds Vault will be available for a limited time from 7/23 to 8/1 server time. Participate in the draw for a chan",
+     "type": "info",
+     "summary": "The Diamonds Vault will be available for a limited time from 7/23 to 8/1 server time. Participate in the draw for a chance to win the limited skin, Chou \"Dragon Boy\", Avatar Borders, and other rewards!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-skins-emotes",
+   "title": "New Skins & Emotes",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-skins-emotes-1",
+     "title": "New skin, Zhuxin \"Ethereal Serenity\", will be available on 6/29 (Server Time) for only 51 Diamonds in the first two week",
+     "type": "new",
+     "summary": "New skin, Zhuxin \"Ethereal Serenity\", will be available on 6/29 (Server Time) for only 51 Diamonds in the first two weeks.",
+     "body": "New skin, Kadita \"Heart of the Sea\", will be available on 7/3 (Server Time) for 50% OFF in the first two weeks.\nNew skins, Aamon \"Vessel of Deceit\" and Hanabi \"Vessel of Rage\", will be available on 7/6 (Server Time) from the Soul Vessels Draw event.\nNew skin, Layla Paranormal Operative\", will be available on 7/10 (Server Time) from Grand Collection.\nNew skin, Floryn \"Yatai Waitress\", will be available on 7/20 (Server Time) for 30% OFF in the first weeks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-emotes-2",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Gusion \"Desert Spider\", will be available from 7/1 to 7/31 server time.",
+     "body": "new StarLight skin, Gusion \"Desert Spider\", will be available from 7/1 to 7/31 server time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-skins-emotes-3",
+     "title": "Four new Tournament Emotes will be available on 6/26 (Server Time)",
+     "type": "new",
+     "summary": "\"This is bad\", \"It'll work\", \"Pleasant Surprise\", or \"Give it a shout!\"",
+     "body": "\"This is bad\", \"It'll work\", \"Pleasant Surprise\", or \"Give it a shout!\"",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragment-shop-adjustments",
+   "title": "Fragment Shop Adjustments",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragment-shop-adjustments-1",
+     "title": "Fragment Shop Adjustments on 6/20 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 6/20 (Server Time)",
+     "body": "Rare Skins",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Lancelot \"Dark Earl\", Harley \"Royal Magister\", Zilong \"Eastern Warrior\", Alucard \"Viscount\", Eudora \"Flame Red Lips\".",
+     "body": "Lancelot \"Dark Earl\", Harley \"Royal Magister\", Zilong \"Eastern Warrior\", Alucard \"Viscount\", Eudora \"Flame Red Lips\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-3",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Cyclops \"Deep Sea Rescuer\", Aurora \"Heartbreak Empress\", Martis \"Searing Maw\", Argus \"'Dark Draconic\", Harley \"Naughty Joker\".",
+     "body": "Cyclops \"Deep Sea Rescuer\", Aurora \"Heartbreak Empress\", Martis \"Searing Maw\", Argus \"'Dark Draconic\", Harley \"Naughty Joker\".\nHero Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-4",
+     "title": "Added",
+     "type": "new",
+     "summary": "Valentina, Gusion, Kadita, Aamon, Hanabi, Irithel, Leomord, Gatotkaca, Beatrix, Angela, Karrie, Lancelot.",
+     "body": "Valentina, Gusion, Kadita, Aamon, Hanabi, Irithel, Leomord, Gatotkaca, Beatrix, Angela, Karrie, Lancelot.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragment-shop-adjustments-5",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Fredrinn, Estes, Melissa, Hayabusa, Valir, Johnson, Paquito, Moskov, Granger, Alpha, Vexana, Terizla.",
+     "body": "Fredrinn, Estes, Melissa, Hayabusa, Valir, Johnson, Paquito, Moskov, Granger, Alpha, Vexana, Terizla.\nAdditionally, StarLight Skins obtained from the Fragments Shop will be marked with the StarLight tag.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "Server Time 06/14/2024 05",
+     "type": "info",
+     "summary": "00:00 to 06/21/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "00:00 to 06/21/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Johnson, Wanwan, Kagura, Natan, Kaja, Mathilda, Hayabusa, Nolan",
+     "body": "Johnson, Wanwan, Kagura, Natan, Kaja, Mathilda, Hayabusa, Nolan",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Uranus, Esmeralda, Pharsa, Silvanna, Cecilion, Thamuz",
+     "body": "Uranus, Esmeralda, Pharsa, Silvanna, Cecilion, Thamuz",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhask": {
+   "passive": "Decimation",
+   "skill_1": "Nightmaric Spawn",
+   "skill_2": "Mind Eater",
+   "ultimate": "Hive Clones",
+   "skill_4": "Dominator's Descent"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  }
+ }
+}

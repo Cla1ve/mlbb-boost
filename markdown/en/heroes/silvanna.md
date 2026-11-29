@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -332,6 +332,24 @@ Silvanna leaps to the target location and creates a Circle of Light upon landing
 
 Silvanna gains 100% Attack Speed and 40% Lifesteal when in the Circle.
 
+## Silvanna patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#silvanna)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/silvanna-2.webp)Skill 2_▲_
+
+-   Base Damage165/183/201/219/237/255→150/170/195/225/260/300
+
+#### ![](/images/mlbb/skills/silvanna-3.webp)Ultimate_▲_
+
+-   Base Damage350/500/650→350/500/700
+
+Silvanna has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Silvanna counters
 
 ### Who counters Silvanna
@@ -383,3 +401,7 @@ Tier C, #81 of 133 heroes and #23 among fighters. The tier counts how often the 
 What is the best build for Silvanna?
 
 The most popular ranked build: Genius Wand, Feather of Heaven and Concentrated Energy as core items, the Mage emblem with Rupture, Master Assassin and Lethal Ignition, and Petrify. It wins 56.85% of matches.
+
+When was Silvanna last changed?
+
+The test server (2.2.34) already has another buff coming.

@@ -59,6 +59,16 @@ Concentrated Energy
 -   [![](/images/heroes/julian.webp)Джулиан52,8%](https://boostmlbb.ru/heroes/julian.html#build)
 -   [![](/images/heroes/joy.webp)Джой54,6%](https://boostmlbb.ru/heroes/joy.html#build)
 
+## Изменения в патчах
+
+#### [Патч 2.1.61](https://boostmlbb.ru/patches/2-1-61.html)11 марта 2026_▲_Бафф
+
+Немного увеличен бонус магической силы.
+
+#### Характеристики_▲_
+
+-   Магическая сила70→75
+
 ## История
 
 > Создана учёными по мотивам взрыва Бесконечных Врат — по законам сгущения и усиления энергии.

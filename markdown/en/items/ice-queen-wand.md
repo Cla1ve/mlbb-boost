@@ -52,6 +52,20 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/yve.webp)Yve57.7%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/gord.webp)Gord57.8%](https://boostmlbb.ru/en/heroes/gord.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_◆_Adjusted
+
+Increased the control effects and reduced its Magic Power bonus.
+
+#### Attribute_▼_
+
+-   Magic Power75→60
+
+#### Unique Passive - Ice Bound_▲_
+
+-   Internal Cooldown per Stack1s→0.4s
+
 ## Story
 
 > What is eternity? The deities replied, “Look at the falling snow and the whispering glacier.” All of it is the grace of the Maiden of the Glacier.

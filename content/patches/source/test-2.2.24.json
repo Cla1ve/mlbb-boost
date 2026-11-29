@@ -1,0 +1,480 @@
+{
+ "server": "test",
+ "version": "2.2.24",
+ "slug": "2-2-24-advanced",
+ "title": "Patch Notes 2.2.24 — Advance Server",
+ "summary": "",
+ "released": "2026-10-09",
+ "sourceUpdated": "2026-10-30T10:02:08.875Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on October 9, 2026",
+     "type": "new",
+     "summary": "Advanced server update released on October 9, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-skill-description-improvements-full-mode",
+   "title": "Hero Skill Description Improvements (Full Mode)",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-skill-description-improvements-full-mode-1",
+     "title": "Over the next few patches, we'll continue refining hero skill descriptions to make terminology more consistent and easie",
+     "type": "info",
+     "summary": "Over the next few patches, we'll continue refining hero skill descriptions to make terminology more consistent and easier to understand. We'll also add descriptions for some previously omitted effects.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-skill-description-improvements-full-mode-2",
+     "title": "Improved descriptions for 30 heroes, including Bane, Bruno, Alpha, Yi Sun",
+     "type": "buff",
+     "summary": "shin, Roger, and Karrie.",
+     "body": "shin, Roger, and Karrie.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-auction-house-optimizations",
+   "title": "Auction House Optimizations",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-auction-house-optimizations-1",
+     "title": "Streamlined the Auction House item purchase process.",
+     "type": "info",
+     "summary": "Streamlined the Auction House item purchase process.",
+     "body": "Streamlined the Auction House item purchase process.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-auction-house-optimizations-2",
+     "title": "Added skin previews to the item purchase list screen.",
+     "type": "new",
+     "summary": "Added skin previews to the item purchase list screen.",
+     "body": "Added skin previews to the item purchase list screen.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-card-brawl",
+   "title": "Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-card-brawl-1",
+     "title": "Thank you for your support! In this update, we've significantly shortened card descriptions and adjusted some Brawl Card",
+     "type": "adjust",
+     "summary": "Thank you for your support! In this update, we've significantly shortened card descriptions and adjusted some Brawl Cards in Card Brawl. The details are as follows:",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-cici",
+   "title": "Cici (↓)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-cici-1",
+     "title": "Reduced the damage of Skill 1.",
+     "type": "info",
+     "summary": "Reduced the damage of Skill 1.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-turret-mechanics-adjustments",
+   "title": "Turret Mechanics Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-turret-mechanics-adjustments-1",
+     "title": "First Turret Protection Duration",
+     "type": "info",
+     "summary": "2 min >> 1 min.",
+     "body": "2 min >> 1 min.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-turret-mechanics-adjustments-2",
+     "title": "Damage Reduction While Protected",
+     "type": "info",
+     "summary": "80% >> 50%",
+     "body": "80% >> 50%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-card-effect-adjustments",
+   "title": "Card Effect Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-card-effect-adjustments-1",
+     "title": "[Second Wind]",
+     "type": "info",
+     "summary": "[Second Wind]",
+     "body": "[Second Wind]\nDowngraded from Legend (Gold) to Epic (Purple) quality and removed the effect of reducing the respawn time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-2",
+     "title": "[Practice Makes Perfect]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nGains Adaptive Penetration instead. Gains extra Movement Speed when reaching max stacks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-3",
+     "title": "[Evolving Malefic Gun]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality\nRemoved the Basic Attack Range increase from attacking enemy heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-4",
+     "title": "[Tiny Build]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-5",
+     "title": "Changed Effect",
+     "type": "adjust",
+     "summary": "Gains Adaptive Attack based on the amount of size reduction.",
+     "body": "Gains Adaptive Attack based on the amount of size reduction.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-6",
+     "title": "[Skybreak]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-7",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Effect range increases with Magic Power.",
+     "body": "Effect range increases with Magic Power.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-8",
+     "title": "[Energy Overflow]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-9",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Effect range increases with Magic Power.",
+     "body": "Effect range increases with Magic Power.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-10",
+     "title": "[Lord's Aura]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-11",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Effect range increases with Magic Power.",
+     "body": "Effect range increases with Magic Power.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-12",
+     "title": "[Bounce, Bounce, Bang!]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-13",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Bounce range increases with Magic Power.",
+     "body": "Bounce range increases with Magic Power.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-14",
+     "title": "[Molina Smooch]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-15",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Effect range increases with Magic Power.",
+     "body": "Effect range increases with Magic Power.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-16",
+     "title": "[Blood Siphon]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality\nContinuously drains an enemy hero, dealing damage and recovering HP. Damage increases the longer the drain lasts.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-17",
+     "title": "[Feign Death]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-effect-adjustments-18",
+     "title": "Effect Adjustment",
+     "type": "info",
+     "summary": "Becomes frozen for the duration but gains a massive shield.",
+     "body": "Becomes frozen for the duration but gains a massive shield.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-new-cards",
+   "title": "New Cards",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-new-cards-1",
+     "title": "[Death's Discount]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nDying shortly after a kill greatly reduces the respawn time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-2",
+     "title": "[Cozy Bush]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nGains continuous HP Regen and a damage increase while in a bush. Both effects last for a short time after leaving the bush.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-3",
+     "title": "[Malefic Energy Boost]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nAttacking an enemy hero grants a permanent attack range increase. This effect cannot stack indefinitely.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-4",
+     "title": "[Tiny Assassin]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nDealing burst damage permanently reduces the user's size. Movement Speed increases as size decreases.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-5",
+     "title": "[Tiny Medic]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nPermanently reduces the user's size. Healing Effect increases as size decreases.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-6",
+     "title": "[Trampling Aura]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality\nDeals sustained damage to nearby enemies. Damage increases the longer they remain within range.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-7",
+     "title": "[Titan Hunter]",
+     "type": "info",
+     "summary": "Epic (Purple) Quality",
+     "body": "Epic (Purple) Quality\nDamage dealt to an enemy increases with their size.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-8",
+     "title": "[Basic Attack Emblem Set]",
+     "type": "info",
+     "summary": "Premium (Blue) Quality",
+     "body": "Premium (Blue) Quality\nGains the Quantum Charge and Weakness Finder Emblems.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-9",
+     "title": "[Combat Emblem Set]",
+     "type": "info",
+     "summary": "Premium (Blue) Quality",
+     "body": "Premium (Blue) Quality\nGains the War Cry and Temporal Reign Emblems.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-10",
+     "title": "[Burst Emblem Set]",
+     "type": "info",
+     "summary": "Premium (Blue) Quality",
+     "body": "Premium (Blue) Quality\nGains the Killing Spree and Lethal Ignition Emblems.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-11",
+     "title": "[Sustain Emblem Set]",
+     "type": "info",
+     "summary": "Premium (Blue) Quality",
+     "body": "Premium (Blue) Quality\nGains the Impure Rage and Brave Smite Emblems.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-12",
+     "title": "[Frontline Emblem Set]",
+     "type": "info",
+     "summary": "Premium (Blue) Quality",
+     "body": "Premium (Blue) Quality\nGains the Concussive Blast and Focusing Mark Emblems.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-13",
+     "title": "[Hyper",
+     "type": "info",
+     "summary": "Charge] - Legend (Gold) Quality",
+     "body": "Charge] - Legend (Gold) Quality\nIncreases the charge speed of charge skills. Each cast consumes double the charges and casts twice.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-14",
+     "title": "[Charged Flicker]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality\nFlicker has 3 charges. Gains 1 charge whenever a nearby hero dies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-15",
+     "title": "[Vengeance Bomb]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality\nTaking damage creates a bomb that stores all damage taken over 5s. After 5s, the bomb explodes and deals all stored damage back.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-new-cards-16",
+     "title": "[Flying Cloud]",
+     "type": "info",
+     "summary": "Legend (Gold) Quality",
+     "body": "Legend (Gold) Quality\nContinuously gains Energy while on the ground. At max Energy, enters the Flying Cloud state, in which the hero can pass through terrain and fight normally.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-card-stat-adjustments",
+   "title": "Card Stat Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-card-stat-adjustments-1",
+     "title": "Increased the stats of the following cards. Legend (Gold) Quality",
+     "type": "buff",
+     "summary": "Wraith Chains, Shark Bite, and Power of Einherjar; Epic (Purple) Quality: Balanced Growth, Chain Lightning, Charging, Faster Cycle, Extended Reach, and Ultimate Duelist; Premium (Blue) Quality: Endless Mana.",
+     "body": "Wraith Chains, Shark Bite, and Power of Einherjar; Epic (Purple) Quality: Balanced Growth, Chain Lightning, Charging, Faster Cycle, Extended Reach, and Ultimate Duelist; Premium (Blue) Quality: Endless Mana.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-stat-adjustments-2",
+     "title": "Reduced the stats of the following card",
+     "type": "info",
+     "summary": "Recovery Gale - Legend (Gold) Quality.",
+     "body": "Recovery Gale - Legend (Gold) Quality.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {}
+}

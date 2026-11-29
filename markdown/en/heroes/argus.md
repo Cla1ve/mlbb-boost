@@ -27,7 +27,7 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -351,6 +351,129 @@ Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+
 
 **Passive:** If Argus takes fatal damage while Eternal Evil is not on cooldown, he removes all control effects and automatically enters Death Immunity without triggering AOE Damage.
 
+## Argus patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#argus)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   Crit Chance20%–50% with hero level→30% at all levels
+-   Demonic Slash damage6% of the target’s Max HP→5% of the target’s Max HP
+-   Demonic Slash now slows enemies by 30% for 0.5s.
+
+#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▼_
+
+-   The slow moves from this skill to Demonic Slash.
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#argus)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   Demonic Slash Damage90 (+ 25% Total Physical Attack)→6% of the target's Max HP
+-   Removed the effect that ignored 30% of the target's Physical Defense.
+-   Crit Chance30% at all levels→20% + 2% \* Hero Level
+
+#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▲_
+
+-   Slow Effect40% for 2s→30% for 3s
+
+#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_◆_
+
+-   Damage120/132/144/156/168/180 (+ 100% Total Physical Attack)→130/155/185/220/260/305 (+ 80% Total Physical Attack)
+-   Attack Speed Bonus30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ultimate_▲_
+
+-   Base Damage300/450/600→300/450/700
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#argus)September 16, 2026_▲_Buff
+
+Based on your feedback, we've decided to make another round of balance adjustments and gameplay improvements to Argus.
+
+Argus can now trigger Demonic Slash more often and stun enemies with Skill 2. The increased Ultimate damage helps him counterattack or secure kills.
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   New Effect: Argus gains 30% initial Crit Chance.
+-   Effect Adjustment: Argus's Crit now triggers an additional Demonic Slash instead of dealing extra damage, but can still trigger other critical-hit effects, including those from Berserker's Fury and Windtalker.
+
+#### ![](/images/mlbb/skills/argus-2.webp)Skilll 2_▲_
+
+-   After a charge, he thrusts his Meteoric Sword, dealing damage and stunning targets hit. Hitting an enemy hero grants an extra Attack Speed bonus.
+-   Effect Removed: Meteoric Sword no longer Crits. Its damage now scales with Crit Chance and Crit Damage.
+-   New Effect: Damage now benefits from 40% of Crit Chance and Crit Damage.
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ultimate_◆_
+
+-   If the Ultimate is not on cooldown and Argus takes fatal damage, the Ultimate automatically triggers death immunity for 4s, but does not deal damage. The Ultimate's damage increases as Argus's HP decreases, by up to 50%, reaching the maximum when his HP falls below 30%.
+-   Base Damage150 - 300→300-600
+-   Damage Bonus50% Total Physical Attack→180% Extra Physical Attack
+-   Cooldown42 - 35s→45s
+
+#### Attributes_▲_
+
+-   Base Movement Speed240→260
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#argus)July 2, 2026_▲_Buff
+
+We've decided to improve Argus's early-to-mid game combat and laning capabilities. The mighty "Fallen Angel" shouldn't be limited to the late game.
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   Demonic Slash Damage80 (+ 50% Total Physical Attack)→120 (+ 25% Total Physical Attack)
+-   Demonic Slash Regen100 (+ 10% Total Physical Attack)→140
+
+#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_▲_
+
+-   Base Damage60-180→120-180
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#argus)June 17, 2026_▲_Buff
+
+We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighter, and enhanced his combat capability in the early-to-mid game for smoother power scaling. We've also given his Ultimate a guaranteed effect.
+
+#### Attributes_▲_
+
+-   Base Attack111→120
+-   Base HP2450→2600
+-   Attack Growth6→8
+-   Attack Speed Growth1%→1.5%
+-   Extra Attack Speed Bonus100%→80%
+-   Base Movement Speed260→240
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   New Effect: Demonic Slash has a longer attack range than normal Basic Attacks and allows Argus to dash a short distance.
+-   Attribute Adjustment: Malice Energy's cap is adjusted to 200.
+-   Demonic Slash Damage180 (+ 80% Total Physical Attack)→80 (+ 50% Total Physical Attack)
+-   Demonic Slash Regen150 (+ 10% Total Physical Attack)→100 (+ 10% Total Physical Attack)
+-   Demonic Slash ignores40% of the target's Physical Defense→30% of the target's Physical Defense
+-   Energy Regen per Basic Attack10→25
+-   Extra Energy Regen on Crit10→25
+
+#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▲_
+
+-   Cooldown12s→12-10s
+-   New Effect: Slows enemies hit by 40% for 2s.
+
+#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_▼_
+
+-   Cooldown10-8s→8-6s
+-   Removed Effect: No longer leaves a Cursed Trail.
+-   Base Damage120-240→60-180
+-   New Effect: If hitting an enemy hero, he gains 30-55% Attack Speed (scales with skill level) for the next 3s, during which he immediately restores 50 Malice Energy after casting Demonic Slash.
+-   New Effect: The damage of this attack can Crit.
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ultimate_◆_
+
+-   Cooldown60s-50s→42s-35s
+-   Removed Effect: Hitting an enemy hero enhances Warmonger.
+-   New Effect: The skill will be cast automatically if Argus takes fatal damage when the skill is not on cooldown, granting 3s of Death Immunity.
+-   Cooldown60s-50s→42s-35s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Argus counters
 
 ### Who counters Argus
@@ -402,3 +525,7 @@ Tier B, #55 of 133 heroes and #17 among fighters. The tier counts how often the 
 What is the best build for Argus?
 
 The most popular ranked build: Windtalker, Corrosion Scythe and Haas's Claws as core items, the Marksman emblem with Fatal, Bargain Hunter and War Cry, and Petrify. It wins 61.50% of matches.
+
+When was Argus last changed?
+
+In patch 2.2.16 (September 16, 2026) Argus was buffed. The test server (2.2.36) already has another nerf coming.

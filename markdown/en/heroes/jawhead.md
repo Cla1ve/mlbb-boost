@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -324,6 +324,30 @@ Cooldown **35 Mana Cost: 120 s**
 
 Jawhead charges into the target enemy hero, dealing 350 (+150% Total Physical Attack) Physical Damage and briefly stunning them. Enemies around the target are knocked back and dealt the same amount of damage. Jawhead is immune to control effects during the charge.
 
+## Jawhead patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#jawhead)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/jawhead-1.webp)Skill 1_▼_
+
+-   Base damage per hit115/140/170/205/245/290→115/135/160/190/225/265
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#jawhead)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/jawhead-1.webp)Skill 1_▲_
+
+-   Damage Per Hit135/160/185/210/235/260 (+ 30% Total Physical Attack)→115/140/170/205/245/290 (+ 50% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/jawhead-3.webp)Ultimate_▲_
+
+-   Base Damage350/475/600→350/480/700
+
+Jawhead has not changed on the live server since November 4, 2025.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Jawhead counters
 
 ### Who counters Jawhead
@@ -375,3 +399,7 @@ Tier C, #121 of 133 heroes and #41 among fighters. The tier counts how often the
 What is the best build for Jawhead?
 
 The most popular ranked build: Blade of the Heptaseas, Hunter Strike and Malefic Roar as core items, the Assassin emblem with Agility, Master Assassin and Lethal Ignition, and Flicker. It wins 57.15% of matches.
+
+When was Jawhead last changed?
+
+The test server (2.2.36) already has another nerf coming.

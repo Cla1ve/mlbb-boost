@@ -1,0 +1,434 @@
+{
+ "server": "test",
+ "version": "2.1.08",
+ "slug": "2-1-08-advanced",
+ "title": "Patch Notes 2.1.08",
+ "summary": "Advanced Server update reducing passive Gold income, reworking Roaming Blessing, and tuning Floryn, Benedetta, Guinevere, Kimmy, Lancelot, Yve and Vexana.",
+ "released": "2025-08-02",
+ "sourceUpdated": "2026-06-25T03:58:50.881Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "floryn",
+     "title": "Floryn",
+     "type": "nerf",
+     "summary": "After last week's optimization, Floryn's in-match experience has improved. However, while Floryn has support capabilities across the map, her control abilities are also very powerful. For balance, we decided to reduce her control abilities. [Skill 2] (↓)",
+     "body": "After last week's optimization, Floryn's in-match experience has improved.\nHowever, while Floryn has support capabilities across the map, her control abilities are also very powerful. For balance, we decided to reduce her control abilities.\n[Skill 2] (↓)\nStun Duration: 0.7s >> 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "floryn",
+      "name": "Floryn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8cb2864e-c1cb-4f21-9041-6e0e9ec7a928-floryn-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "adjust",
+     "summary": "When Benedetta was interrupted by control effects while charging Swordout Slash, she would continue charging, potentially causing her to accidentally cast Swordout Slash after the control effect ends. We have fixed this issue. The specific effects are as follows: [Passive] (~) When Benedetta is interrupted by control effects while charging Swordout Slash, the charge state will be interrupted, and her current Sword Intent will be retained. After the control effect ends, she...",
+     "body": "When Benedetta was interrupted by control effects while charging Swordout Slash, she would continue charging, potentially causing her to accidentally cast Swordout Slash after the control effect ends. We have fixed this issue. The specific effects are as follows:\n[Passive] (~)\nWhen Benedetta is interrupted by control effects while charging Swordout Slash, the charge state will be interrupted, and her current Sword Intent will be retained. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state.\nWhen Benedetta is in Swordout state and gets controlled while Sword Intent decays, her Swordout state will be interrupted and restored to full Sword Intent. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state.",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "guinevere",
+     "title": "Guinevere",
+     "type": "buff",
+     "summary": "We hope to enhance her sustainability while reducing her slow effect to maintain balance. [Passive] (↑) Super Magic built on Basic Attack and Skill 1 & 2 hit: 1/4 >> 1/3",
+     "body": "We hope to enhance her sustainability while reducing her slow effect to maintain balance.\n[Passive] (↑)\nSuper Magic built on Basic Attack and Skill 1 & 2 hit: 1/4 >> 1/3\n[Skill 1] (↓)\nSlow Effect: 50% >> 20%",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": "We found that Kimmy can achieve higher hit rates by continuously tapping the Basic Attack button while losing less damage output. We aim to adjust this. [Basic Attack] (↓) Increased the interval between Basic Attacks when continuously tapping the button.",
+     "body": "We found that Kimmy can achieve higher hit rates by continuously tapping the Basic Attack button while losing less damage output. We aim to adjust this.\n[Basic Attack] (↓)\nIncreased the interval between Basic Attacks when continuously tapping the button.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "lancelot",
+     "title": "Lancelot",
+     "type": "nerf",
+     "summary": "[Skill 2] (↓) Extra Physical Attack Bonus: 130% >> 120%",
+     "body": "[Skill 2] (↓)\nExtra Physical Attack Bonus: 130% >> 120%",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "yve",
+     "title": "Yve",
+     "type": "buff",
+     "summary": "[Skill 1] (↑) Cast Range: 5.5 >> 5.7",
+     "body": "[Skill 1] (↑)\nCast Range: 5.5 >> 5.7",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "vexana",
+     "title": "Vexana",
+     "type": "buff",
+     "summary": "[Skill 2] (↓) Removed the sight-gaining ability of the surrounding area. [Ultimate] (↑)",
+     "body": "[Skill 2] (↓)\nRemoved the sight-gaining ability of the surrounding area.\n[Ultimate] (↑)\nEternal Guard's Extra Magic Power: 0 >> 80-120\nEternal Guard's Extra Physical Defense: 60-80 >> 40-60\nEternal Guard's Extra Magic Defense: 40-50 >> 40-60",
+     "link": {
+      "type": "hero",
+      "slug": "vexana",
+      "name": "Vexana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/925a3a79-f6aa-4d59-a63a-73cfcbe2e52f-vexana-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-system-adjustments-overview-0-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "Major Adjustments >",
+     "body": "#Major Adjustments\n>",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "gold",
+     "title": "Gold",
+     "type": "nerf",
+     "summary": "We've noticed that compared to years ago, due to heroes' gradually enhanced performance in the early-to-mid game, everyone's development speed has become somewhat too fast, so we will slightly reduce passive Gold income. Gold gained every 2 seconds: 6 >> 5",
+     "body": "We've noticed that compared to years ago, due to heroes' gradually enhanced performance in the early-to-mid game, everyone's development speed has become somewhat too fast, so we will slightly reduce passive Gold income.\nGold gained every 2 seconds: 6 >> 5",
+     "link": {
+      "type": "system",
+      "slug": "gold",
+      "name": "Gold"
+     },
+     "image": null
+    },
+    {
+     "id": "equipment-rework",
+     "title": "Equipment Rework",
+     "type": "info",
+     "summary": null,
+     "body": "Equipment Rework",
+     "link": {
+      "type": "system",
+      "slug": "equipment-rework",
+      "name": "Equipment Rework"
+     },
+     "image": null
+    },
+    {
+     "id": "roaming-blessing-reworked",
+     "title": "Roaming Blessing] (Reworked)",
+     "type": "info",
+     "summary": "We've noticed that the roaming role has had relatively little impact on match results in the current Ranked system, and we believe that choosing to roam shouldn't stand for sacrificing your economy. Therefore, we've reworked the conditions for Roaming Blessing to earn Gold, hoping that roaming players can also gain more Gold through their performance!",
+     "body": "We've noticed that the roaming role has had relatively little impact on match results in the current Ranked system, and we believe that choosing to roam shouldn't stand for sacrificing your economy. Therefore, we've reworked the conditions for Roaming Blessing to earn Gold, hoping that roaming players can also gain more Gold through their performance!",
+     "link": {
+      "type": "system",
+      "slug": "roaming-blessing-reworked",
+      "name": "Roaming Blessing] (Reworked)"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-devotion-reworked",
+     "title": "Unique Passive - Devotion] (Reworked)",
+     "type": "info",
+     "summary": "When near allied heroes, does not share Gold and EXP from minions and creeps, but gains 30% Gold and Experience independently. Revealing enemies also grants Gold and Experience. (A maximum of 2000 Gold can be gained through this skill) (Only triggers when you have the lowest Gold among all heroes with active Roaming Blessing on your team)",
+     "body": "When near allied heroes, does not share Gold and EXP from minions and creeps, but gains 30% Gold and Experience independently. Revealing enemies also grants Gold and Experience. (A maximum of 2000 Gold can be gained through this skill) (Only triggers when you have the lowest Gold among all heroes with active Roaming Blessing on your team)",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-devotion-reworked",
+      "name": "Unique Passive - Devotion] (Reworked)"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-thriving-reworked",
+     "title": "Unique Passive - Thriving] (Reworked)",
+     "type": "info",
+     "summary": "Gain 4 Gold and & Experience for yourself every 2 seconds (only triggers when you have the lowest Gold among all heroes with active Roaming Blessing on your team).",
+     "body": "Gain 4 Gold and & Experience for yourself every 2 seconds (only triggers when you have the lowest Gold among all heroes with active Roaming Blessing on your team).",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-thriving-reworked",
+      "name": "Unique Passive - Thriving] (Reworked)"
+     },
+     "image": null
+    },
+    {
+     "id": "unique-passive-blessing-reworked",
+     "title": "Unique Passive - Blessing] (Reworked)",
+     "type": "info",
+     "summary": "Gain 1000 Gold through Devotion and Thriving to unlock a Roaming skill (values no longer scale)",
+     "body": "Gain 1000 Gold through Devotion and Thriving to unlock a Roaming skill (values no longer scale)",
+     "link": {
+      "type": "system",
+      "slug": "unique-passive-blessing-reworked",
+      "name": "Unique Passive - Blessing] (Reworked)"
+     },
+     "image": null
+    },
+    {
+     "id": "bug-fixes",
+     "title": "Bug Fixes",
+     "type": "fix",
+     "summary": "Fixed an issue where Gatotkaca's enhanced Basic Attack would play an abnormal animation in place when there was no target.",
+     "body": "Fixed an issue where Gatotkaca's enhanced Basic Attack would play an abnormal animation in place when there was no target.",
+     "link": {
+      "type": "system",
+      "slug": "bug-fixes",
+      "name": "Bug Fixes"
+     },
+     "image": null
+    },
+    {
+     "id": "control-adjustments",
+     "title": "Control Adjustments",
+     "type": "info",
+     "summary": "Connecting Line for Pursuit: When a hero is in Pursuit state but the target is beyond attack range, there will be a connecting line between the hero and the target to provide a clearer indication of the pursuit direction and target position. System Adjustments >",
+     "body": "Connecting Line for Pursuit: When a hero is in Pursuit state but the target is beyond attack range, there will be a connecting line between the hero and the target to provide a clearer indication of the pursuit direction and target position.\nSystem Adjustments\n>",
+     "link": {
+      "type": "system",
+      "slug": "control-adjustments",
+      "name": "Control Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "resplendent-dragonshard-now-available",
+     "title": "Resplendent Dragonshard Now Available",
+     "type": "info",
+     "summary": "The Resplendent Dragonshard system is now available! Players can use the exclusive item Resplendent Dragonshard to change the colors of corresponding skin appearances and in-match visual effects. The first batch of skins that support the Resplendent Dragonshard system includes: Silvanna \"Future Cop\", Diggie \"Underwood Steward\", Valir \"Draconic Flame\", and Fredrinn \"Jewel Connoisseur\". Come and dye your favorite skins in the colors you want!",
+     "body": "The Resplendent Dragonshard system is now available! Players can use the exclusive item\nResplendent Dragonshard to change the colors of corresponding skin appearances and in-match visual effects. The first batch of skins that support the Resplendent Dragonshard system includes:\nSilvanna \"Future Cop\", Diggie \"Underwood Steward\", Valir \"Draconic Flame\", and Fredrinn \"Jewel Connoisseur\". Come and dye your favorite skins in the colors you want!\nInstructions: Resplendent Dragonshards can be used in [Preparation] - [Customization] -\n[Resplendent Dragonshard] to unlock Resplendent Skins.\nNote:\n1- Resplendent Skins require owning the base skin to unlock.\n2- The first batch currently includes 4 Advanced Server test skins, with future expansions announced via Advanced Server patch notes.\n3- This feature is currently in testing. Official functionality is subject to the future live server Patch release.\n4- Related features require downloading the resource to experience.",
+     "link": {
+      "type": "system",
+      "slug": "resplendent-dragonshard-now-available",
+      "name": "Resplendent Dragonshard Now Available"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "conceal",
+     "title": "Conceal",
+     "type": "adjust",
+     "summary": "Speed Boost: 24%-60% >> 40%",
+     "body": "Speed Boost: 24%-60% >> 40%",
+     "link": {
+      "type": "item",
+      "slug": "conceal",
+      "name": "Conceal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ffb6e192-32c2-4bb7-910c-5d4ce4be1b25-conceal-icon-1242-1.png"
+    },
+    {
+     "id": "favor",
+     "title": "Favor",
+     "type": "adjust",
+     "summary": "HP Regen: 240-600 >> 400",
+     "body": "HP Regen: 240-600 >> 400",
+     "link": {
+      "type": "item",
+      "slug": "favor",
+      "name": "Favor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c127e786-af7a-4e60-972b-28c5730e1ae4-favor-icon-1242-1.png"
+    },
+    {
+     "id": "encourage",
+     "title": "Encourage",
+     "type": "adjust",
+     "summary": "Hybrid Attack Boost: 12-30 >> 20 Attack Speed Boost: 15% >> 10%",
+     "body": "Hybrid Attack Boost: 12-30 >> 20\nAttack Speed Boost: 15% >> 10%",
+     "link": {
+      "type": "item",
+      "slug": "encourage",
+      "name": "Encourage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a828ba8c-2cc0-4704-8e99-0316a2ccf7fd-encourage-icon-1242-1.png"
+    },
+    {
+     "id": "dire-hit",
+     "title": "Dire Hit",
+     "type": "adjust",
+     "summary": "Damage dealt based on target's Max HP: 7%-18% >> 12% Equipment Adjustments >",
+     "body": "Damage dealt based on target's Max HP: 7%-18% >> 12%\nEquipment Adjustments\n>\nIn the current patch, Marksman heroes have become overly dominant in the late game. We aim to slightly reduce their scaling speed.",
+     "link": {
+      "type": "item",
+      "slug": "dire-hit",
+      "name": "Dire Hit"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1b1dfbe0-d5e6-44b7-8d1a-6d392c59ccc4-dire-hit-icon-1242-1.png"
+    },
+    {
+     "id": "corrosion-scythe",
+     "title": "Corrosion Scythe",
+     "type": "nerf",
+     "summary": "Price: 2050 >> 2150",
+     "body": "Price: 2050 >> 2150",
+     "link": {
+      "type": "item",
+      "slug": "corrosion-scythe",
+      "name": "Corrosion Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/32abef4f-4b26-43f1-91c8-7b33929bf60a-corrosion-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "windtalker",
+     "title": "Windtalker",
+     "type": "nerf",
+     "summary": "Price: 1880 >> 1980",
+     "body": "Price: 1880 >> 1980",
+     "link": {
+      "type": "item",
+      "slug": "windtalker",
+      "name": "Windtalker"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/e556bd4c-f51f-4b33-bdb9-d8e54fa1e16e-windtalker-icon-1242-1.png"
+    },
+    {
+     "id": "malefic-gun",
+     "title": "Malefic Gun",
+     "type": "nerf",
+     "summary": "Price: 2120 >> 2220",
+     "body": "Price: 2120 >> 2220",
+     "link": {
+      "type": "item",
+      "slug": "malefic-gun",
+      "name": "Malefic Gun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c38e38d0-2347-45e9-a6f5-68aa25a4bc8c-malefic-gun-icon-1242-1.png"
+    },
+    {
+     "id": "wind-of-nature",
+     "title": "Wind of Nature",
+     "type": "nerf",
+     "summary": "Price: 1910 >> 2010",
+     "body": "Price: 1910 >> 2010",
+     "link": {
+      "type": "item",
+      "slug": "wind-of-nature",
+      "name": "Wind of Nature"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48224a25-f71b-4a52-8c0b-0a2356fe4256-wind-of-nature-icon-1242-1.png"
+    },
+    {
+     "id": "sky-piercer",
+     "title": "Sky Piercer",
+     "type": "nerf",
+     "summary": "Price: 1500 >> 1600 Battlefield Adjustments >",
+     "body": "Price: 1500 >> 1600\nBattlefield Adjustments\n>",
+     "link": {
+      "type": "item",
+      "slug": "sky-piercer",
+      "name": "Sky Piercer"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7934a3c8-1ee2-43cb-b3f4-5b45a92d3786-sky-piercer-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 08/01/2025 05:01:00 to 08/08/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Kadita, Fanny, Beatrix, Argus, Lukas, Vale, Floryn, and Terizla.",
+     "body": "Server Time 08/01/2025 05:01:00 to 08/08/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Kadita, Fanny, Beatrix, Argus, Lukas, Vale, Floryn, and Terizla.",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "floryn": {
+   "passive": "Dew",
+   "skill_1": "Sow",
+   "skill_2": "Sprout",
+   "ultimate": "Bloom"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "vexana": {
+   "passive": "Nether Touch",
+   "skill_1": "Deathly Grasp",
+   "skill_2": "Cursed Blast",
+   "ultimate": "Eternal Guard"
+  }
+ }
+}

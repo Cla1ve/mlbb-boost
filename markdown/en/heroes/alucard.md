@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -271,6 +271,22 @@ Cooldown **40 s**
 
 **Use Again:** Alucard releases a powerful shockwave forward, dealing 400 (+200% Extra Physical Attack) Physical Damage.
 
+## Alucard patch history
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#alucard)November 4, 2025_▼_Nerf
+
+Alucard's scaling ability is too strong in the current patch, so we've reduced his mid to late-game damage to restore balance.
+
+#### ![](/images/mlbb/skills/alucard-0.webp)Passive_▼_
+
+-   Enhanced Basic Attack's Total Physical Attack Bonus140%→125%
+
+#### ![](/images/mlbb/skills/alucard-1.webp)Skill 1_▼_
+
+-   Total Physical Attack Bonus110%→85%
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Alucard counters
 
 ### Who counters Alucard
@@ -322,3 +338,7 @@ Tier C, #110 of 133 heroes and #36 among fighters. The tier counts how often the
 What is the best build for Alucard?
 
 The most popular ranked build: War Axe, Endless Battle and Blade of Despair as core items, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign, and Retribution. It wins 59.65% of matches.
+
+When was Alucard last changed?
+
+In patch 2.1.30 (November 4, 2025) Alucard was nerfed.

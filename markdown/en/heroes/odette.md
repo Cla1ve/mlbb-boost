@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,43 @@ Odette channels a dance, gaining a 1200 (+150% Total Magic Power) shield and dea
 
 Use again to cancel. Only high-level control effects can interrupt this skill.
 
+## Odette patch history
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#odette)September 16, 2026_◆_Adjusted
+
+To make Odette feel more like a graceful dancer, she can now move freely at a slightly reduced speed while casting her Ultimate.
+
+#### ![](/images/mlbb/skills/odette-3.webp)Ultimate_◆_
+
+-   Adjustment: The second cast has been removed. Odette can now move freely at a slightly slower speed during her Ultimate.
+-   Removed Effect: Increased the bounce speed and frequency of Passive's sound wave during the Ultimate.
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#odette)March 11, 2026_◆_Adjusted
+
+As a Mage with short range and no mobility skill, we have increased her HP and Movement Speed, and significantly reduced her Mana Cost, but also slightly reduced her excessive Ultimate damage for balance.
+
+#### Attributes_▲_
+
+-   Base HP2370→2440
+-   HP Growth154.7→175
+-   Physical Defense Growth4.1→4
+-   Movement Speed240→250
+
+#### ![](/images/mlbb/skills/odette-1.webp)Skill 1_▲_
+
+-   Mana Cost80-105→65-90
+
+#### ![](/images/mlbb/skills/odette-2.webp)Skill 2_▲_
+
+-   Mana Cost90-115→75-100
+
+#### ![](/images/mlbb/skills/odette-3.webp)Ultimate_▼_
+
+-   Base Shield1400-1800→1200-1800
+-   Damage2400-3200 (+900% Total Magic Power)→2000-3000 (+750% Total Magic Power)
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Odette counters
 
 ### Who counters Odette
@@ -378,3 +415,7 @@ Tier C, #96 of 133 heroes and #23 among mages. The tier counts how often the her
 What is the best build for Odette?
 
 The most popular ranked build: Genius Wand, Divine Glaive and Winter Crown as core items, the Assassin emblem with Rupture, Weapons Master and Impure Rage, and Flicker. It wins 52.33% of matches.
+
+When was Odette last changed?
+
+In patch 2.2.16 (September 16, 2026) Odette was adjusted.

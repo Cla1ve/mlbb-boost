@@ -1,0 +1,4150 @@
+{
+ "server": "live",
+ "version": "1.8.78",
+ "slug": "1-8-78-original",
+ "title": "Patch Notes 1.8.78 — Original Server",
+ "summary": "",
+ "released": "2024-04-23",
+ "sourceUpdated": "2026-10-30T10:02:00.047Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We believe that damage",
+     "type": "buff",
+     "summary": "oriented heroes should play the main role of dealing damage on the battlefield, while Tank heroes need more defense. Therefore, we have reduced the value of defensive equipment to balance the value difference with off...",
+     "body": "oriented heroes should play the main role of dealing damage on the battlefield, while Tank heroes need more defense. Therefore, we have reduced the value of defensive equipment to balance the value difference with offensive equipment, and increased the growth of defense attributes for Tank heroes, hoping that their adjustments will have a relatively minimal impact.\nWe also noticed that some heroes were overly reliant on purple Buffs. In this patch, we have reduced the Buff rewards for Mana or Energy usage, as well as the Mana or Energy cost for some heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "Finally, we have adjusted some heroes who were too popular in high",
+     "type": "adjust",
+     "summary": "Rank or top-level matches and buffed some unpopular heroes.",
+     "body": "Rank or top-level matches and buffed some unpopular heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "Welcome to the new Season, Blessings Return!",
+     "type": "new",
+     "summary": "Welcome to the new Season, Blessings Return!",
+     "body": "In the previous patch, we received a lot of feedback from players about the Magic Crystals' randomization mechanism. We realized that this rule was too complicated, so we optimized it for this patch: Now, at least one of the random Magic Crystals will be related to your highest Synergy.\nBlessings Return is a season with a lot of adjustments. We are bringing back the Blessing system, as well as introducing a new Dawn Commander, a new Synergy, and a new hero!\nWe have brought back the popular Blessing system to enhance your gameplay experience.\nWhen you star up a hero, you have a chance to increase each of their Synergies by 1, giving them a Physical Attack and Magic Power boost.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-from-the-designers-2",
+     "title": "Now, it's easier to get double 6",
+     "type": "info",
+     "summary": "Synergy. Have fun with that!",
+     "body": "Synergy. Have fun with that!\nNew Dawn Commander, Zilong arrives! This new Commander has only one skill. Instead of making three skills, we want to make only one skill for him to show its depth and surprise in performance. Let's get into the Chessboard with the Great Dragon Spear!\nNew Synergy, Inferno Fiend is available with 4 new heroes and lots of adjustments. Check them out in the match!\nFor more details, please check the full Magic Chess patch notes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-revamped-heroes",
+   "title": "New & Revamped Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-1",
+     "title": "Revamped Heroes",
+     "type": "info",
+     "summary": "Shadowbringer - Helcurt",
+     "body": "Shadowbringer - Helcurt",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-2",
+     "title": "Hero Feature",
+     "type": "info",
+     "summary": "A hunter that strikes from the shadows.",
+     "body": "A hunter that strikes from the shadows.\nWe have kept Helcurt's stinger stacks and sight range reduction as they are his core skills and made optimizations for the revamp.\nWe also plan to completely redesign his passive to allow him to prepare quickly before being spotted, so he can deal deadly damage the moment he enters the enemy's line of sight.\nHelcurt's model and VFXs will also be updated, and we'll be making adjustments to his model and special effects.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-3",
+     "title": "Passive",
+     "type": "info",
+     "summary": "Shadow of Styx",
+     "body": "Shadow of Styx\nHelcurt remains in Prowler state, gains Movement Speed, and continuously regenerates HP until spotted by the enemy team. He gains extra Movement and Attack Speed briefly upon being spotted. Any enemy hero killed by Helcurt will unleash a dark fog that Conceals Helcurt.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-4",
+     "title": "Skill 1",
+     "type": "info",
+     "summary": "Hidden Terror",
+     "body": "Hidden Terror\nWhen Helcurt is in Prowler state, the skill terrifies enemy heroes hit and quickly reduces its own cooldown.\nRemoved the enhanced effects during his Ultimate.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-5",
+     "title": "Skill 2",
+     "type": "info",
+     "summary": "Deadly Stinger",
+     "body": "Deadly Stinger\nGains Deadly Stinger over time while in Prowler state.\nNo longer slows enemies hit.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-6",
+     "title": "Ultimate",
+     "type": "info",
+     "summary": "Dark Night Falls",
+     "body": "Dark Night Falls\nSlightly reduced the sight range reduction on the enemy and the effect duration.\nRemoved the Attack Speed Boost effect.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Heroes that are having major changes include",
+     "type": "info",
+     "summary": "Chip (↑), Masha (~), Harith (↑), Julian (↑), Ling (↑), Hayabusa (↑), Lolita (↑), Jawhead (~), Lunox (↑), Joy (↓).",
+     "body": "Chip (↑), Masha (~), Harith (↑), Julian (↑), Ling (↑), Hayabusa (↑), Lolita (↑), Jawhead (~), Lunox (↑), Joy (↓).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Chip (↑)",
+     "type": "info",
+     "summary": "Chip (↑)",
+     "body": "Chip (↑)\nChip's mechanics are unique, and the difficulty of mastering him exceeded our expectations. Some of his skills also lacked a satisfying experience. As a result, we have optimized the following aspects to help Chip players have a better experience when playing solo.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.2 >> 7.2",
+     "body": "4.2 >> 7.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nPassive (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "HP Regen",
+     "type": "info",
+     "summary": "300 +15% of Lost HP >> 300+45% of Lost HP",
+     "body": "300 +15% of Lost HP >> 300+45% of Lost HP\nSkill 1 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Hovercraft Ramming Damage",
+     "type": "info",
+     "summary": "150-300 +5% of target's Max HP >> 180-330 +6% of target's Max HP",
+     "body": "150-300 +5% of target's Max HP >> 180-330 +6% of target's Max HP\nReduced the foreswing of enhanced basic attacks by 50%.\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "15-10s >> 13-10s",
+     "body": "15-10s >> 13-10s\nUltimate (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "60-50s >> 70-50s",
+     "body": "60-50s >> 70-50s\nSpecial Skill (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "40s >> 20s (unaffected by CD Reduction)",
+     "body": "40s >> 20s (unaffected by CD Reduction)\nOthers Removed Chip's Camera Overlay Feature\nWhen teammates approach the Connecting Portal placed by Chip, a camera overlay will appear on the screen. This feature has some issues and may cause lag for the player in certain situations. Therefore, we have decided to temporarily remove this feature from his skill set (including Ultimate and Special Skill). We will optimize this feature and bring it back in a future update.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Masha (~)",
+     "type": "info",
+     "summary": "Masha (~)",
+     "body": "Masha (~)\nWe're happy to see Masha getting more usage after the previous adjustments. We've also found that she's too weak in the early and mid game. Masha is forced to play defensively against most other heroes on the EXP lane until level 4, and then relies on hero kills to grow enough to take down the enemy's squishy heroes in the late game. To remedy this, we want to try to increase her laning potential for a more streamlined early and mid game, while slightly nerfing her late game burst potential.\nSkill 1 (~)",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Passive Base Damage",
+     "type": "info",
+     "summary": "Physical Damage equal to 1-2% >> 2% of Max HP",
+     "body": "Physical Damage equal to 1-2% >> 2% of Max HP",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Active Base Damage",
+     "type": "info",
+     "summary": "Physical Damage equal to 3-6% >> 2-4% of Max HP",
+     "body": "Physical Damage equal to 3-6% >> 2-4% of Max HP",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Active Damage Bonus",
+     "type": "info",
+     "summary": "3% Extra Physical Attack >> 2% Extra Physical Attack",
+     "body": "3% Extra Physical Attack >> 2% Extra Physical Attack\nUltimate (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Base Damage",
+     "type": "info",
+     "summary": "200-500 >> 400-600",
+     "body": "200-500 >> 400-600",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Damage Bonus",
+     "type": "info",
+     "summary": "200% of Total Physical Attack >> 220% Extra Physical Attack",
+     "body": "200% of Total Physical Attack >> 220% Extra Physical Attack",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Harith (↑)",
+     "type": "info",
+     "summary": "Harith (↑)",
+     "body": "Harith (↑)\nSignificantly improved the smoothness of his skill combos, while slightly reducing his damage for balance.\nSkill 1 (↑)\nReduced the foreswing time of Skill 1 by 40%.",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Base Damage",
+     "type": "info",
+     "summary": "236-376 +84% of Total Magic Power >> 224-344 +80% of Total Magic Power",
+     "body": "236-376 +84% of Total Magic Power >> 224-344 +80% of Total Magic Power",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Explosion Damage",
+     "type": "info",
+     "summary": "590-940 +210% of Total Magic Power >> 560-860 +200% of Total Magic Power",
+     "body": "590-940 +210% of Total Magic Power >> 560-860 +200% of Total Magic Power\nSkill 2 (~)\nHarith's shield is now generated before the dash, but no longer receives an increased shield value based on the number of nearby enemy heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Ling (↑)",
+     "type": "info",
+     "summary": "Ling (↑)",
+     "body": "Ling (↑)\nLing is weak in the early and mid game and can't get instant kills in the late game, so we adjusted the damage ratio of his skills and his Basic Attack, which hopefully will help him deal more damage in the early game but reduce his sustained damage in the late game. Now, Ling needs offensive and Crit equipment more, and given his Attack Speed is less rewarding, so we have reset his recommended builds.\nAlso reduced the Energy Cost of some skills to match the purple Buff adjustment.\nAttributes (↓)",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Attack Speed",
+     "type": "info",
+     "summary": "80% >> 40%",
+     "body": "80% >> 40%\nPassive (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Crit Chance Gained",
+     "type": "info",
+     "summary": "1.5 Times >> 1.6 Times",
+     "body": "1.5 Times >> 1.6 Times\nSkill 1 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Crit Chance Provided",
+     "type": "info",
+     "summary": "2.5%-10% >> 2.5%-12.5%",
+     "body": "2.5%-10% >> 2.5%-12.5%\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-23",
+     "title": "Damage",
+     "type": "info",
+     "summary": "250-350 +33% Total Physical Attack >> 300-400 +50% Total Physical Attack",
+     "body": "250-350 +33% Total Physical Attack >> 300-400 +50% Total Physical Attack",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-24",
+     "title": "Energy Cost",
+     "type": "info",
+     "summary": "40 >> 35",
+     "body": "40 >> 35\nUsing this skill on the wall doesn't cost Energy.\nSkill 2's normal version and the version used from walls now share a cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-25",
+     "title": "Removed Effect",
+     "type": "removed",
+     "summary": "Recovers HP upon hitting enemies.",
+     "body": "Recovers HP upon hitting enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-26",
+     "title": "Removed Effect",
+     "type": "removed",
+     "summary": "Crit Damage slows enemies more when he cast the skill on the wall.",
+     "body": "Crit Damage slows enemies more when he cast the skill on the wall.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-27",
+     "title": "Julian (↑)",
+     "type": "info",
+     "summary": "Julian (↑)",
+     "body": "Julian (↑)\nWe want to speed up Julian's jungling and combat before Lv.3, while allowing him to be more flexible with his Basic Attacks between skills and reducing the damage of his enhanced Basic Attacks in the late game.\nPassive (↑)\nCasting the enhanced skill makes his Basic Attacks deal more damage for 5s >> Casting any skills enhances his Basic Attacks for 2s, the effect duration can stack.",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-28",
+     "title": "Enhanced Basic Attack's Magic Power Bonus",
+     "type": "info",
+     "summary": "120% >> 100%",
+     "body": "120% >> 100%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-29",
+     "title": "Hayabusa (↑)",
+     "type": "info",
+     "summary": "Hayabusa (↑)",
+     "body": "Hayabusa (↑)\nWe removed the Ultimate's Energy cost to match the purple Buff adjustments. We also improved Hayabusa's skill combo experience and his Jungling speed in the early game; now his Energy no longer limits the casting of his Ultimate, and he can also cast Retribution during his Ultimate to deal enough damage or attack the Lord or Turtle.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-30",
+     "title": "Base Damage",
+     "type": "info",
+     "summary": "190-260 >> 200-260",
+     "body": "190-260 >> 200-260\nUltimate (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-31",
+     "title": "Energy Cost",
+     "type": "info",
+     "summary": "15 >> 0",
+     "body": "15 >> 0\nRetribution can now be used while casting Ultimate.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-32",
+     "title": "Saber (~)",
+     "type": "info",
+     "summary": "Saber (~)",
+     "body": "Saber (~)\nCurrently, the distance that Skill 2 moves is a bit too far, which makes it difficult and awkward to follow up with an enhanced Basic Attack. So we want to improve that and make it more fluent.\nWe're going to reduce the distance traveled with Skill 2 while balancing this nerf with other changes.\nSkill 2 (~)",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-33",
+     "title": "Dash Distance",
+     "type": "info",
+     "summary": "4 Units >> 3 Units",
+     "body": "4 Units >> 3 Units",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-34",
+     "title": "Enhanced Basic Attack Distance",
+     "type": "info",
+     "summary": "1.8 >> 2.5",
+     "body": "1.8 >> 2.5",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-35",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "12s >> 7s",
+     "body": "12s >> 7s\nImproved the visuals of enhanced Basic Attacks.\nUltimate (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-36",
+     "title": "Range",
+     "type": "info",
+     "summary": "4.9 >> 5.5",
+     "body": "4.9 >> 5.5",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-37",
+     "title": "Lolita (↑)",
+     "type": "info",
+     "summary": "Lolita (↑)",
+     "body": "Lolita (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-38",
+     "title": "Lolita's passive shield took too long to stack and was not very useful in fast",
+     "type": "buff",
+     "summary": "paced battles. We improved the passive effects to match her other skills.",
+     "body": "paced battles. We improved the passive effects to match her other skills.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-39",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.7 >> 6.7",
+     "body": "3.7 >> 6.7",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-40",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nPassive (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-41",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Now Lolita grants herself and nearby allies 1 extra stack of shield after casting skills.",
+     "body": "Now Lolita grants herself and nearby allies 1 extra stack of shield after casting skills.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-42",
+     "title": "Shield of Each Stack",
+     "type": "info",
+     "summary": "50 +10* Hero Level >> 80 +16* Hero Level +60% of Total Magic Power",
+     "body": "50 +10* Hero Level >> 80 +16* Hero Level +60% of Total Magic Power",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-43",
+     "title": "Max Shield Stacks",
+     "type": "info",
+     "summary": "6 >> 3",
+     "body": "6 >> 3",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-44",
+     "title": "Passive Trigger Interval",
+     "type": "info",
+     "summary": "2.5s >> 5s",
+     "body": "2.5s >> 5s\nSkill 1 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-45",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "70-120 >> 70-95",
+     "body": "70-120 >> 70-95\nSkill 2 (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-46",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "17.5-15s >> 15-12.5s",
+     "body": "17.5-15s >> 15-12.5s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-47",
+     "title": "Shield Base Value",
+     "type": "info",
+     "summary": "1500-3000 >> 1000-2000",
+     "body": "1500-3000 >> 1000-2000",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-48",
+     "title": "Jawhead (~)",
+     "type": "info",
+     "summary": "Jawhead (~)",
+     "body": "Jawhead (~)\nJawhead is currently active in Exp Lane, Jungle, and Roaming, and his passive only benefits himself. Considering that Jawhead's Basic Attack is a large part of his overall damage, we want to improve Jawhead's ability to help the team without affecting his overall damage.\nPassive (~)",
+     "link": {
+      "type": "hero",
+      "slug": "jawhead",
+      "name": "Jawhead"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a961523b-7759-4a95-b2ac-d3eecd151142-jawhead-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-49",
+     "title": "Effect of Each Stack of Mecha Suppression",
+     "type": "info",
+     "summary": "Increases the amount of Basic Attack damage Jawhead deals to the target by 8% >> Increases the amount of all damage dealt to the target by 1% (applies to allies)",
+     "body": "Increases the amount of Basic Attack damage Jawhead deals to the target by 8% >> Increases the amount of all damage dealt to the target by 1% (applies to allies)\nSkill 2 (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-50",
+     "title": "Shield",
+     "type": "info",
+     "summary": "250-600 +180% of Total Physical Attack >> 375-1000 +100% of Total Physical Attack",
+     "body": "250-600 +180% of Total Physical Attack >> 375-1000 +100% of Total Physical Attack",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-51",
+     "title": "Gloo (↑)",
+     "type": "info",
+     "summary": "Gloo (↑)",
+     "body": "Gloo (↑)\nGloo has been on the bench for quite some time. While he shines in the early and mid game, Gloo struggles to deal with back line enemies in the late game (generally, Gloo has to pull their carry back to his allies to have a chance). So we want to increase Gloo's ability to kill enemies solo and survive in the team fights.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-52",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.2 >> 7.2",
+     "body": "4.2 >> 7.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-53",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nSkill 1 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-54",
+     "title": "Effect Change",
+     "type": "info",
+     "summary": "Touching the Goo restores 3% of Max HP to Gloo >> Touching the Goo restores 6% of Max HP to Gloo if it explodes and hits an enemy hero",
+     "body": "Touching the Goo restores 3% of Max HP to Gloo >> Touching the Goo restores 6% of Max HP to Gloo if it explodes and hits an enemy hero",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-55",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "40-60 >> 25-50",
+     "body": "40-60 >> 25-50\nUltimate (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-56",
+     "title": "Damage when Attached",
+     "type": "info",
+     "summary": "120 +50% of Total Magic Power >> 30-90 +50% of Total Magic Power +3% of Total HP",
+     "body": "120 +50% of Total Magic Power >> 30-90 +50% of Total Magic Power +3% of Total HP",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-57",
+     "title": "Miya (↑)",
+     "type": "info",
+     "summary": "Miya (↑)",
+     "body": "Miya (↑)\nWithout Blink skills, Miya needs a greater range.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-58",
+     "title": "Basic Attack Range",
+     "type": "info",
+     "summary": "4.6 >> 4.8",
+     "body": "4.6 >> 4.8",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-59",
+     "title": "Layla (↑)",
+     "type": "info",
+     "summary": "Layla (↑)",
+     "body": "Layla (↑)\nWithout Blink skills, Layla needs smoother skills to improve her kiting.\nSkill 1 (↑)\nReduced the backswing time by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-60",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "40-65 >> 25-50",
+     "body": "40-65 >> 25-50\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-61",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "65-90 >> 35-60",
+     "body": "65-90 >> 35-60",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-62",
+     "title": "Natan (~)",
+     "type": "info",
+     "summary": "Natan (~)",
+     "body": "Natan (~)\nReduced the Mana Cost of some skills and simplified the cooldown mechanism of Natan's Ultimate.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-63",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "65-95 >> 50-75",
+     "body": "65-95 >> 50-75\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-64",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "80-120 >> 60-85",
+     "body": "80-120 >> 60-85\nUltimate (↓)\nEnding the Ultimate early no longer refunds part of the cooldown, instead ending the Ultimate puts it on cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-65",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "34-26s >> 24-16s",
+     "body": "34-26s >> 24-16s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-66",
+     "title": "Karrie (↓)",
+     "type": "info",
+     "summary": "Karrie (↓)",
+     "body": "Karrie (↓)\nKarrie has been on a hot streak. We want to nerf her mobility to make her less competitive.\nSkill 2 (↓)",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-67",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "4.5-2.5s >> 4.5-3.5s",
+     "body": "4.5-2.5s >> 4.5-3.5s\nUltimate (~)\nFixed an issue where the second lightwheel of each Basic Attack was not affected by Attack Speed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-68",
+     "title": "Ratio of Basic Attack Damage and Basic Attack Special Effect from each Lightwheel",
+     "type": "info",
+     "summary": "50%-70% >> 50%-66%",
+     "body": "50%-70% >> 50%-66%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-69",
+     "title": "Minotaur (↓)",
+     "type": "info",
+     "summary": "Minotaur (↓)",
+     "body": "Minotaur (↓)\nMinotaur needs to cool down a bit after his recent overpowering performance.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-70",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4 >> 5.5",
+     "body": "4 >> 5.5\nSkill 2 (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-71",
+     "title": "Basic Regen",
+     "type": "info",
+     "summary": "260-360 +100% of Total Magic Power >> 220 -320+60% of Total Magic Power",
+     "body": "260-360 +100% of Total Magic Power >> 220 -320+60% of Total Magic Power",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-72",
+     "title": "HP Regen of Enraged state",
+     "type": "info",
+     "summary": "Recovers HP equal to 200% of Basic Attack Damage taken >> Recovers HP equal to 100% of Basic Attack(by enemy heroes) Damage taken",
+     "body": "Recovers HP equal to 200% of Basic Attack Damage taken >> Recovers HP equal to 100% of Basic Attack(by enemy heroes) Damage taken\nUltimate (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-73",
+     "title": "First 2 Smashes' Slow Effect",
+     "type": "info",
+     "summary": "70% >> 40%",
+     "body": "70% >> 40%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-74",
+     "title": "Mathilda (↓)",
+     "type": "info",
+     "summary": "Mathilda (↓)",
+     "body": "Mathilda (↓)\nWhen Mathilda casts her Ultimate and flies around enemy heroes, she can retreat or attack at any time, making it difficult for enemies to counter. We want to keep her offensive ability while making her harder to use.\nSkill 2 (↓)",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-75",
+     "title": "Base Shield",
+     "type": "info",
+     "summary": "500-1000 >> 350-800",
+     "body": "500-1000 >> 350-800\nUltimate (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-76",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "40s >> 65s",
+     "body": "40s >> 65s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-77",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Hitting an enemy hero during her Ultimate's 2nd-stage sprint reduces the skill's cooldown by 40%.",
+     "body": "Hitting an enemy hero during her Ultimate's 2nd-stage sprint reduces the skill's cooldown by 40%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-78",
+     "title": "Joy (↓)",
+     "type": "info",
+     "summary": "Joy (↓)",
+     "body": "Joy (↓)\nJoy can cast her Ultimate after getting enough Beat Energy, and the control immunity makes it difficult for enemy heroes to counter it. We want to remove the control immunity, making Joy players to be more cautious when entering a fight. Her Ultimate damage will also be increased for balance.\nUltimate (↓)\nGains Control Immunity >> Slow Immunity",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-79",
+     "title": "New Effect",
+     "type": "nerf",
+     "summary": "The damage doesn't decrease now.",
+     "body": "The damage doesn't decrease now.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-80",
+     "title": "Damage Per Hit",
+     "type": "info",
+     "summary": "135-235 +50% of Total Magic Power >> 120-200 +40% of Total Magic Damage",
+     "body": "135-235 +50% of Total Magic Power >> 120-200 +40% of Total Magic Damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-81",
+     "title": "Lunox (↑)",
+     "type": "info",
+     "summary": "Lunox (↑)",
+     "body": "Lunox (↑)\nLunox's passive now gives her great Magic Penetration, but also leaves her without Spell Vamp. We want to make the attribute conversation less extreme, and also increase her early game damage and the mobility of her Ultimate in Order form.\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nPassive (~)",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-82",
+     "title": "Conversion Ratio Between Magic Penetration and Spell Vamp",
+     "type": "info",
+     "summary": "100% >> 50%",
+     "body": "100% >> 50%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-83",
+     "title": "Skill 1",
+     "type": "info",
+     "summary": "Power of Order (↑)",
+     "body": "Power of Order (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-84",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60-85 >> 30-55",
+     "body": "60-85 >> 30-55",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-85",
+     "title": "Skill 1",
+     "type": "info",
+     "summary": "Power of Chaos (↑)",
+     "body": "Power of Chaos (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-86",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "50-90 >> 30-55",
+     "body": "50-90 >> 30-55",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-87",
+     "title": "Base Damage",
+     "type": "info",
+     "summary": "200-350 >> 250-350",
+     "body": "200-350 >> 250-350\nUltimate (Order) (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-88",
+     "title": "New Effect",
+     "type": "new",
+     "summary": "Gains 30% Movement Speed while the skill is active.",
+     "body": "Gains 30% Movement Speed while the skill is active.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-89",
+     "title": "Yve (↑)",
+     "type": "info",
+     "summary": "Yve (↑)",
+     "body": "Yve (↑)\nWe want to speed up Yve's lane clearing in the early and mid game and make Skill 1 easier to use to give her an edge in the current patch.\nSkill 1 (↑)\nRemoved the extra effects for heroes hit in the central area.",
+     "link": {
+      "type": "hero",
+      "slug": "yve",
+      "name": "Yve"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/eba75128-4eef-4f8e-bb16-b6fdcb418114-yve-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-90",
+     "title": "Damage",
+     "type": "info",
+     "summary": "200-400 +80% Magic Power >> 350-600 +140% Magic Power",
+     "body": "200-400 +80% Magic Power >> 350-600 +140% Magic Power",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-91",
+     "title": "Cooldown",
+     "type": "info",
+     "summary": "6s-2.5s >> 5s-2.5s",
+     "body": "6s-2.5s >> 5s-2.5s",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-92",
+     "title": "Pharsa (↑)",
+     "type": "info",
+     "summary": "Pharsa (↑)",
+     "body": "Pharsa (↑)\nWe want to improve her lane clearing abilities to give her an advantage in the Mid Lane.\nSkill 2 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-93",
+     "title": "Base Damage",
+     "type": "info",
+     "summary": "425-650 >> 525-700",
+     "body": "425-650 >> 525-700",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-94",
+     "title": "Khaleed (↑)",
+     "type": "info",
+     "summary": "Khaleed (↑)",
+     "body": "Khaleed (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-95",
+     "title": "Improved the smoothness of casting follow",
+     "type": "buff",
+     "summary": "on skills.",
+     "body": "on skills.\nPassive (↑)\nReduced the backswing of enhanced Basic Attacks by 50%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-96",
+     "title": "Alucard (↑)",
+     "type": "info",
+     "summary": "Alucard (↑)",
+     "body": "Alucard (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-97",
+     "title": "Improved the smoothness of casting follow",
+     "type": "buff",
+     "summary": "on skills.",
+     "body": "on skills.\nUltimate (↑)\nReduced the foreswing time of the Ultimate's first stage by 50%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-98",
+     "title": "Alice (↑)",
+     "type": "info",
+     "summary": "Alice (↑)",
+     "body": "Alice (↑)\nIncreased the Mana Regen to match the purple Buff adjustment.\nPassive (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-99",
+     "title": "Mana Regen Per Second",
+     "type": "info",
+     "summary": "1.5% >> 3%",
+     "body": "1.5% >> 3%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-100",
+     "title": "Removed Effect",
+     "type": "removed",
+     "summary": "Doubles Mana Regen in battles against heroes.",
+     "body": "Doubles Mana Regen in battles against heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-101",
+     "title": "Karina (↑)",
+     "type": "info",
+     "summary": "Karina (↑)",
+     "body": "Karina (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "karina",
+      "name": "Karina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/af790cc8-e7bc-4056-9869-df7edd17dc9f-karina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-102",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "70-120 >> 50-75",
+     "body": "70-120 >> 50-75\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-103",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60-100 >> 60-85",
+     "body": "60-100 >> 60-85",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-104",
+     "title": "Lancelot (↑)",
+     "type": "info",
+     "summary": "Lancelot (↑)",
+     "body": "Lancelot (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-105",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "50-40 >> 40-60",
+     "body": "50-40 >> 40-60\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-106",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "120-80 >> 60-85",
+     "body": "120-80 >> 60-85",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-107",
+     "title": "Roger (↑)",
+     "type": "info",
+     "summary": "Roger (↑)",
+     "body": "Roger (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.",
+     "link": {
+      "type": "hero",
+      "slug": "roger",
+      "name": "Roger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a9e5e082-1b10-46a1-8eb8-cd8a25ee52b3-roger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-108",
+     "title": "Skill 1",
+     "type": "info",
+     "summary": "Human Form (↑)",
+     "body": "Human Form (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-109",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "70-120 >> 50-100",
+     "body": "70-120 >> 50-100",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-110",
+     "title": "Skill 1",
+     "type": "info",
+     "summary": "Wolf Form (↑)",
+     "body": "Wolf Form (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-111",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "110-160 >> 50-100",
+     "body": "110-160 >> 50-100",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-112",
+     "title": "Fanny (↑)",
+     "type": "info",
+     "summary": "Fanny (↑)",
+     "body": "Fanny (↑)\nReduced the Energy Cost of some skills to match the purple Buff adjustment.\nSkill 2 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-113",
+     "title": "Energy Cost",
+     "type": "info",
+     "summary": "17-12 >> 16-11",
+     "body": "17-12 >> 16-11\nUltimate (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-114",
+     "title": "Energy Cost",
+     "type": "info",
+     "summary": "20 >> 15",
+     "body": "20 >> 15",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-115",
+     "title": "Bane (↑)",
+     "type": "info",
+     "summary": "Bane (↑)",
+     "body": "Bane (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "bane",
+      "name": "Bane"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97400762-d955-41cb-8edb-70174b0a93a3-bane-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-116",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "40 >> 30",
+     "body": "40 >> 30\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-117",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60-110 >> 50-75",
+     "body": "60-110 >> 50-75",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-118",
+     "title": "Aamon (↑)",
+     "type": "info",
+     "summary": "Aamon (↑)",
+     "body": "Aamon (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "aamon",
+      "name": "Aamon"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/51cac183-6a86-44b2-a8ff-6b742ce9a9ba-aamon-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-119",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60-90 >> 40-60",
+     "body": "60-90 >> 40-60\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-120",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "110-80 >> 50-80",
+     "body": "110-80 >> 50-80",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-121",
+     "title": "Gusion (↑)",
+     "type": "info",
+     "summary": "Gusion (↑)",
+     "body": "Gusion (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "gusion",
+      "name": "Gusion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bf810f29-1f63-4939-b276-7709d6ffdd0e-gusion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-122",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "70-95 >> 50-75",
+     "body": "70-95 >> 50-75\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-123",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "65-115 >> 60-85",
+     "body": "65-115 >> 60-85",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-124",
+     "title": "Harley (↑)",
+     "type": "info",
+     "summary": "Harley (↑)",
+     "body": "Harley (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "harley",
+      "name": "Harley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6cd04ab1-6a86-4c12-bbb0-88e0136b461a-harley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-125",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "90-115 >> 55-80",
+     "body": "90-115 >> 55-80",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-126",
+     "title": "Yi Sun",
+     "type": "info",
+     "summary": "shin (↑)",
+     "body": "shin (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-127",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "85-110 >> 60-85",
+     "body": "85-110 >> 60-85",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-128",
+     "title": "Selena (↑)",
+     "type": "info",
+     "summary": "Selena (↑)",
+     "body": "Selena (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "selena",
+      "name": "Selena"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/2097f858-82ca-418a-bccf-ebcee160daf3-selena-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-129",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60-110 >> 50-75",
+     "body": "60-110 >> 50-75\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-130",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "100-150 >> 80-120",
+     "body": "100-150 >> 80-120",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-131",
+     "title": "Silvanna (↑)",
+     "type": "info",
+     "summary": "Silvanna (↑)",
+     "body": "Silvanna (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nSkill 1 (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-132",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "95-145 >> 70-110",
+     "body": "95-145 >> 70-110\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-133",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "50-70 >> 35-60",
+     "body": "50-70 >> 35-60",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-134",
+     "title": "Akai (↑)",
+     "type": "info",
+     "summary": "Akai (↑)",
+     "body": "Akai (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-135",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.7 >> 6.7",
+     "body": "3.7 >> 6.7",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-136",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nSkill 1 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-137",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "70-120 >> 50-100",
+     "body": "70-120 >> 50-100\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-138",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "70-95 >> 50-75",
+     "body": "70-95 >> 50-75",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-139",
+     "title": "Esmeralda (↑)",
+     "type": "info",
+     "summary": "Esmeralda (↑)",
+     "body": "Esmeralda (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-140",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.3 >> 7.3",
+     "body": "4.3 >> 7.3",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-141",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nSkill 1 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-142",
+     "title": "Skill Cost",
+     "type": "info",
+     "summary": "60-110 >> 40-80",
+     "body": "60-110 >> 40-80\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-143",
+     "title": "Skill Cost",
+     "type": "info",
+     "summary": "75-100 >> 35-70",
+     "body": "75-100 >> 35-70\nReduced the foreswing time of the Ultimate's first stage by 50%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-144",
+     "title": "Hylos (↑)",
+     "type": "info",
+     "summary": "Hylos (↑)",
+     "body": "Hylos (↑)\nReduced the Mana Cost of some skills to match the purple Buff adjustment.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-145",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.8 >> 6.8",
+     "body": "3.8 >> 6.8",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-146",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nSkill 2 (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-147",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "30-150 >> 30-80",
+     "body": "30-150 >> 30-80",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-148",
+     "title": "Uranus (↑)",
+     "type": "info",
+     "summary": "Uranus (↑)",
+     "body": "Uranus (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-149",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.2 >> 6.2",
+     "body": "3.2 >> 6.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-150",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "1.5 >> 2.5",
+     "body": "1.5 >> 2.5",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-151",
+     "title": "Tigreal (↑)",
+     "type": "info",
+     "summary": "Tigreal (↑)",
+     "body": "Tigreal (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-152",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "5.3 >> 8.3",
+     "body": "5.3 >> 8.3",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-153",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-154",
+     "title": "Johnson (↑)",
+     "type": "info",
+     "summary": "Johnson (↑)",
+     "body": "Johnson (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "johnson",
+      "name": "Johnson"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0f91d1b7-20d1-40a3-8dfe-b5ba74b5f487-johnson-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-155",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "5 >> 8",
+     "body": "5 >> 8",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-156",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-157",
+     "title": "Franco (↑)",
+     "type": "info",
+     "summary": "Franco (↑)",
+     "body": "Franco (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-158",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.8 >> 7.8",
+     "body": "4.8 >> 7.8",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-159",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-160",
+     "title": "Terizla (↑)",
+     "type": "info",
+     "summary": "Terizla (↑)",
+     "body": "Terizla (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nRole (~)\nFighter >> Fighter/Tank\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-161",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.4 >> 7.4",
+     "body": "4.4 >> 7.4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-162",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-163",
+     "title": "Carmilla (↑)",
+     "type": "info",
+     "summary": "Carmilla (↑)",
+     "body": "Carmilla (↑)\nCarmilla's enemy can escape easily despite being linked by her Ultimate, so we increased its slow effect.\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-164",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.4 >> 7.4",
+     "body": "4.4 >> 7.4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-165",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nUltimate (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-166",
+     "title": "Slow Effect on Linked Enemies",
+     "type": "info",
+     "summary": "15% >> 30%",
+     "body": "15% >> 30%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-others",
+   "title": "Others",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-others-1",
+     "title": "Adjusted the sizes of Carmilla's Crimson Flower skill and her Basic Attacks so that Crimson Flower will always hit when",
+     "type": "adjust",
+     "summary": "Adjusted the sizes of Carmilla's Crimson Flower skill and her Basic Attacks so that Crimson Flower will always hit when basic attacks can.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-3",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.2 >> 7.2",
+     "body": "4.2 >> 7.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-4",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-6",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.2 >> 7.2",
+     "body": "4.2 >> 7.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-7",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-9",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.2 >> 7.2",
+     "body": "4.2 >> 7.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-10",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-12",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.2 >> 7.2",
+     "body": "4.2 >> 7.2",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-13",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-15",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.8 >> 6.8",
+     "body": "3.8 >> 6.8",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-16",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4\nUltimate (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-17",
+     "title": "Percentage of Hybrid Defense Converted to Magic Power",
+     "type": "info",
+     "summary": "3.2 >> 3.5",
+     "body": "3.2 >> 3.5",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-19",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.6 >> 6.6",
+     "body": "3.6 >> 6.6",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-20",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-22",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "3.4 >> 6.4",
+     "body": "3.4 >> 6.4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-23",
+     "title": "Magic Defense Growth",
+     "type": "info",
+     "summary": "2.5 >> 4",
+     "body": "2.5 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-25",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.5 >> 6",
+     "body": "4.5 >> 6",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-27",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.5 >> 6",
+     "body": "4.5 >> 6",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-others-29",
+     "title": "Physical Defense Growth",
+     "type": "info",
+     "summary": "4.3 >> 5.8",
+     "body": "4.3 >> 5.8",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-other-others-2",
+     "title": "Hilda (↑)",
+     "type": "info",
+     "summary": "Hilda (↑)",
+     "body": "Hilda (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-5",
+     "title": "Grock (↑)",
+     "type": "info",
+     "summary": "Grock (↑)",
+     "body": "Grock (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-8",
+     "title": "Khufra (↑)",
+     "type": "info",
+     "summary": "Khufra (↑)",
+     "body": "Khufra (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-11",
+     "title": "Atlas (↑)",
+     "type": "info",
+     "summary": "Atlas (↑)",
+     "body": "Atlas (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-14",
+     "title": "Edith (↑)",
+     "type": "info",
+     "summary": "Edith (↑)",
+     "body": "Edith (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nThe defensive equipment nerf slightly affects Edith's Ultimate damage, so the percentage of Hybrid Defense converted to Magic Power has been increased.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-18",
+     "title": "Belerick (↑)",
+     "type": "info",
+     "summary": "Belerick (↑)",
+     "body": "Belerick (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-21",
+     "title": "Gatotkaca (↑)",
+     "type": "info",
+     "summary": "Gatotkaca (↑)",
+     "body": "Gatotkaca (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-24",
+     "title": "Barats (↑)",
+     "type": "info",
+     "summary": "Barats (↑)",
+     "body": "Barats (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-26",
+     "title": "Fredrinn (↑)",
+     "type": "info",
+     "summary": "Fredrinn (↑)",
+     "body": "Fredrinn (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-others-28",
+     "title": "Baxia (↑)",
+     "type": "info",
+     "summary": "Baxia (↑)",
+     "body": "Baxia (↑)\nIncreased base Defense to match the adjustments to defensive equipment.\nAttributes (↑)",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Dominance Ice (~)",
+     "type": "info",
+     "summary": "Dominance Ice (~)",
+     "body": "Dominance Ice (~)\nWe want it to have similar counter effects for Fighters and Marksmen that rely on Attack Speed.",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-7",
+     "title": "Black Ice Shield (~)",
+     "type": "info",
+     "summary": "Black Ice Shield (~)",
+     "body": "Black Ice Shield (~)",
+     "link": {
+      "type": "item",
+      "slug": "black-ice-shield",
+      "name": "Black Ice Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df475a06-dee3-41fa-bc82-14a65b2ee0c4-black-ice-shield-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-4",
+     "title": "Holy Crystal (↑)",
+     "type": "info",
+     "summary": "Holy Crystal (↑)",
+     "body": "Holy Crystal (↑)\nWe need new Mage equipment to provide lots of Magic Power after lowering the price of Blood Wings.\nAttributes (↑)",
+     "link": {
+      "type": "item",
+      "slug": "holy-crystal",
+      "name": "Holy Crystal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a9c7bd0e-da9d-409f-97d1-632462652e44-holy-crystal-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-8",
+     "title": "Ogre Tomahawk (~)",
+     "type": "info",
+     "summary": "Ogre Tomahawk (~)",
+     "body": "Ogre Tomahawk (~)\nWe removed the Passive and lowered the price to add it to more Build Paths.\nAttributes (↓)",
+     "link": {
+      "type": "item",
+      "slug": "ogre-tomahawk",
+      "name": "Ogre Tomahawk"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ed8fa9b7-d801-4f62-bf44-88526f582ae4-ogre-tomahawk-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-11",
+     "title": "Endless Battle (~)",
+     "type": "info",
+     "summary": "Endless Battle (~)",
+     "body": "Endless Battle (~)\nTo match the adjustments made to Ogre Tomahawk, we want heroes that use this as core equipment to build faster.\nAttributes (↓)",
+     "link": {
+      "type": "item",
+      "slug": "endless-battle",
+      "name": "Endless Battle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bc7815f5-3948-4c65-ae43-081fb0c1d363-endless-battle-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-13",
+     "title": "War Axe (~)",
+     "type": "info",
+     "summary": "War Axe (~)",
+     "body": "War Axe (~)\nAdded Ogre Tomahawk to the Build Path.",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-14",
+     "title": "Blade of the Heptaseas (~)",
+     "type": "info",
+     "summary": "Blade of the Heptaseas (~)",
+     "body": "Blade of the Heptaseas (~)\nAdded Ogre Tomahawk to the Build Path.",
+     "link": {
+      "type": "item",
+      "slug": "blade-of-the-heptaseas",
+      "name": "Blade of the Heptaseas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/578397b5-a08e-478c-a5fa-4ef8aa380dcf-blade-of-the-heptaseas-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-15",
+     "title": "Rose Gold Meteor (↑)",
+     "type": "info",
+     "summary": "Rose Gold Meteor (↑)",
+     "body": "Rose Gold Meteor (↑)\nReduced the price.\nPrice (↑)\n2120 >> 1820",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-16",
+     "title": "Magic Blade (↑)",
+     "type": "info",
+     "summary": "Magic Blade (↑)",
+     "body": "Magic Blade (↑)\nReduced the price.\nPrice (↑)\n1150 >> 1050",
+     "link": {
+      "type": "item",
+      "slug": "magic-blade",
+      "name": "Magic Blade"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/36929068-4443-4769-b808-912858a576f8-magic-blade-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-17",
+     "title": "Great Dragon Spear (↑)",
+     "type": "info",
+     "summary": "Great Dragon Spear (↑)",
+     "body": "Great Dragon Spear (↑)\nIncreased the speed boost it grants.",
+     "link": {
+      "type": "item",
+      "slug": "great-dragon-spear",
+      "name": "Great Dragon Spear"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bd713dcf-64a6-46aa-9cee-9be085e364d4-great-dragon-spear-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-21",
+     "title": "Blade Armor(↓)",
+     "type": "info",
+     "summary": "Blade Armor(↓)",
+     "body": "Blade Armor(↓)",
+     "link": {
+      "type": "item",
+      "slug": "blade-armor",
+      "name": "Blade Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4e199f79-9e9a-4389-8afc-8cb2174ee7b4-blade-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-23",
+     "title": "Thunder Belt (↓)",
+     "type": "info",
+     "summary": "Thunder Belt (↓)",
+     "body": "Thunder Belt (↓)",
+     "link": {
+      "type": "item",
+      "slug": "thunder-belt",
+      "name": "Thunder Belt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/175b5d05-d705-4d95-956e-78013df1b6f4-thunder-belt-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-25",
+     "title": "Cursed Helmet (↓)",
+     "type": "info",
+     "summary": "Cursed Helmet (↓)",
+     "body": "Cursed Helmet (↓)",
+     "link": {
+      "type": "item",
+      "slug": "cursed-helmet",
+      "name": "Cursed Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4a0c4dab-752f-4146-b5de-6226ff138f8b-cursed-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-27",
+     "title": "Antique Cuirass (↓)",
+     "type": "info",
+     "summary": "Antique Cuirass (↓)",
+     "body": "Antique Cuirass (↓)",
+     "link": {
+      "type": "item",
+      "slug": "antique-cuirass",
+      "name": "Antique Cuirass"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1fd3c5df-c6a8-4382-ac1a-4484aa92013a-antique-cuirass-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-29",
+     "title": "Oracle (↓)",
+     "type": "info",
+     "summary": "Oracle (↓)",
+     "body": "Oracle (↓)",
+     "link": {
+      "type": "item",
+      "slug": "oracle",
+      "name": "Oracle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48c1019e-e2e9-488b-a697-d3ecf886ea92-oracle-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-32",
+     "title": "Athena's Shield (↓)",
+     "type": "info",
+     "summary": "Athena's Shield (↓)",
+     "body": "Athena's Shield (↓)",
+     "link": {
+      "type": "item",
+      "slug": "athenas-shield",
+      "name": "Athena's Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/62552a1d-00ea-4082-bb56-56c96bf5b66a-athenas-shield-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-34",
+     "title": "Dominance Ice (↓)",
+     "type": "info",
+     "summary": "Dominance Ice (↓)",
+     "body": "Dominance Ice (↓)",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-36",
+     "title": "Black Ice Shield (↓)",
+     "type": "info",
+     "summary": "Black Ice Shield (↓)",
+     "body": "Black Ice Shield (↓)",
+     "link": {
+      "type": "item",
+      "slug": "black-ice-shield",
+      "name": "Black Ice Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df475a06-dee3-41fa-bc82-14a65b2ee0c4-black-ice-shield-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-38",
+     "title": "Immortality (↓)",
+     "type": "info",
+     "summary": "Immortality (↓)",
+     "body": "Immortality (↓)",
+     "link": {
+      "type": "item",
+      "slug": "immortality",
+      "name": "Immortality"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c63605df-9be1-4442-a2d1-8044438bd9a8-immortality-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-40",
+     "title": "Brute Force Breastplate (↓)",
+     "type": "info",
+     "summary": "Brute Force Breastplate (↓)",
+     "body": "Brute Force Breastplate (↓)",
+     "link": {
+      "type": "item",
+      "slug": "brute-force-breastplate",
+      "name": "Brute Force Breastplate"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7655d446-68e2-4a02-9758-05489ab858ce-brute-force-breastplate-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-44",
+     "title": "Radiant Armor (↓)",
+     "type": "info",
+     "summary": "Radiant Armor (↓)",
+     "body": "Radiant Armor (↓)",
+     "link": {
+      "type": "item",
+      "slug": "radiant-armor",
+      "name": "Radiant Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f22fe3c2-4dc6-42b9-9a4c-d9e1f81a84b9-radiant-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-46",
+     "title": "Rose Gold Meteor (↓)",
+     "type": "info",
+     "summary": "Rose Gold Meteor (↓)",
+     "body": "Rose Gold Meteor (↓)",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-48",
+     "title": "Magic Blade (↓)",
+     "type": "info",
+     "summary": "Magic Blade (↓)",
+     "body": "Magic Blade (↓)",
+     "link": {
+      "type": "item",
+      "slug": "magic-blade",
+      "name": "Magic Blade"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/36929068-4443-4769-b808-912858a576f8-magic-blade-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-52",
+     "title": "Silence Robe (↓)",
+     "type": "info",
+     "summary": "Silence Robe (↓)",
+     "body": "Silence Robe (↓)",
+     "link": {
+      "type": "item",
+      "slug": "silence-robe",
+      "name": "Silence Robe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4580ec65-5d74-4094-8552-b58bf22fe984-silence-robe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-54",
+     "title": "Dreadnaught Armor (↓)",
+     "type": "info",
+     "summary": "Dreadnaught Armor (↓)",
+     "body": "Dreadnaught Armor (↓)",
+     "link": {
+      "type": "item",
+      "slug": "dreadnaught-armor",
+      "name": "Dreadnaught Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/57785dfd-c978-40ca-bd91-050243dea8dd-dreadnaught-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-56",
+     "title": "Steel Legplates (↓)",
+     "type": "info",
+     "summary": "Steel Legplates (↓)",
+     "body": "Steel Legplates (↓)",
+     "link": {
+      "type": "item",
+      "slug": "steel-legplates",
+      "name": "Steel Legplates"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ec7d774d-73e1-4e90-a82b-01854b4e70db-steel-legplates-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-58",
+     "title": "Warrior Boots (↓)",
+     "type": "info",
+     "summary": "Warrior Boots (↓)",
+     "body": "Warrior Boots (↓)",
+     "link": {
+      "type": "item",
+      "slug": "warrior-boots",
+      "name": "Warrior Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/bc776f69-b6f5-46b7-ac44-268c782f92fb-warrior-boots-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-60",
+     "title": "Tough Boots (↓)",
+     "type": "info",
+     "summary": "Tough Boots (↓)",
+     "body": "Tough Boots (↓)",
+     "link": {
+      "type": "item",
+      "slug": "tough-boots",
+      "name": "Tough Boots"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/43a21b3e-693c-4ab8-8172-870a0d0c7902-tough-boots-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-62",
+     "title": "Leather Jerkin (↓)",
+     "type": "info",
+     "summary": "Leather Jerkin (↓)",
+     "body": "Leather Jerkin (↓)",
+     "link": {
+      "type": "item",
+      "slug": "leather-jerkin",
+      "name": "Leather Jerkin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4b98f8fc-40fc-4506-9c1e-a4b5a9d8ddd2-leather-jerkin-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-64",
+     "title": "Magic Resist Cloak (↓)",
+     "type": "info",
+     "summary": "Magic Resist Cloak (↓)",
+     "body": "Magic Resist Cloak (↓)",
+     "link": {
+      "type": "item",
+      "slug": "magic-resist-cloak",
+      "name": "Magic Resist Cloak"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/379e669f-3868-4abc-bdd5-fb45fa5c2f53-magic-resist-cloak-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Unique Passive",
+     "type": "info",
+     "summary": "Arctic Cold (~)",
+     "body": "Arctic Cold (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Triggering Condition",
+     "type": "info",
+     "summary": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "body": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Attack Speed Reduction",
+     "type": "info",
+     "summary": "70% >> 80%",
+     "body": "70% >> 80%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Unique Passive",
+     "type": "info",
+     "summary": "Lifebane (~)",
+     "body": "Lifebane (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-6",
+     "title": "Triggering Condition",
+     "type": "info",
+     "summary": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "body": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-8",
+     "title": "Unique Passive",
+     "type": "info",
+     "summary": "Arctic Cold (~)",
+     "body": "Arctic Cold (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-9",
+     "title": "Triggering Condition",
+     "type": "info",
+     "summary": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "body": "Trigger against nearby enemy heroes >> Trigger against attackers upon taking damage",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-10",
+     "title": "Attack Speed Reduction",
+     "type": "info",
+     "summary": "85% >> 90%",
+     "body": "85% >> 90%\nBlood Wings (Reworked)\nWe want it to better improve Mages' durability at a lower price, making it available in early and mid game.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-attribute",
+   "title": "Equipment Attribute",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-1",
+     "title": "+90 Magic Power",
+     "type": "info",
+     "summary": "+90 Magic Power",
+     "body": "Price (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-2",
+     "title": "Price",
+     "type": "info",
+     "summary": "3000 >> 2100",
+     "body": "3000 >> 2100",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-3",
+     "title": "Unique Passive",
+     "type": "info",
+     "summary": "Guard (Reworked)",
+     "body": "Guard (Reworked)\nGains a (800 +100% Magic Power) Shield that will regenerate 20s after being damaged. The Shield also grants 30 Movement Speed while it lasts and 150 Movement Speed for 1s after it breaks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-5",
+     "title": "Magic Power",
+     "type": "info",
+     "summary": "100 >> 185",
+     "body": "100 >> 185\nPrice (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-6",
+     "title": "Price",
+     "type": "info",
+     "summary": "2100 >> 3000",
+     "body": "2100 >> 3000\nBuild Path (~)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-7",
+     "title": "Magic Wand Needed",
+     "type": "info",
+     "summary": "2 >> 3",
+     "body": "2 >> 3",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-9",
+     "title": "Physical Attack",
+     "type": "info",
+     "summary": "30 >> 25",
+     "body": "30 >> 25\nPrice (↑)\n790 >> 650",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-10",
+     "title": "Unique Passive",
+     "type": "removed",
+     "summary": "Angry (Removed)",
+     "body": "Angry (Removed)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-12",
+     "title": "Physical Attack",
+     "type": "info",
+     "summary": "65 >> 60",
+     "body": "65 >> 60\nPrice (↑)\n2470 >> 2330",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-18",
+     "title": "Unique Passive",
+     "type": "info",
+     "summary": "Supreme Warrior (↑)",
+     "body": "Supreme Warrior (↑)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-19",
+     "title": "Speed Boost",
+     "type": "info",
+     "summary": "15% >> 30%",
+     "body": "15% >> 30%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-20",
+     "title": "We believe that damage",
+     "type": "buff",
+     "summary": "oriented heroes should play the main role of dealing damage on the battlefield, while Tank heroes need more defense. Therefore, we have reduced the value of defensive equipment and increased the growth of defense attr...",
+     "body": "oriented heroes should play the main role of dealing damage on the battlefield, while Tank heroes need more defense. Therefore, we have reduced the value of defensive equipment and increased the growth of defense attributes for Tank heroes, hoping that their adjustments will have a relatively minimal impact (details on Hero Adjustments).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-22",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "90 >> 70",
+     "body": "90 >> 70",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-24",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "40 >> 30",
+     "body": "40 >> 30",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-26",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "25 >> 20",
+     "body": "25 >> 20",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-28",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "54 >> 40",
+     "body": "54 >> 40",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-30",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "25 >> 20",
+     "body": "25 >> 20",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-31",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "25 >> 20",
+     "body": "25 >> 20",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-33",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "62 >> 48",
+     "body": "62 >> 48",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-35",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "70 >> 55",
+     "body": "70 >> 55",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-37",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "22 >> 18",
+     "body": "22 >> 18",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-39",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "20 >> 15",
+     "body": "20 >> 15",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-41",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "30 >> 23",
+     "body": "30 >> 23",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-42",
+     "title": "Twilight Armor (↓)",
+     "type": "info",
+     "summary": "Twilight Armor (↓)",
+     "body": "Twilight Armor (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-43",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "20 >> 15",
+     "body": "20 >> 15",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-45",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "52 >> 40",
+     "body": "52 >> 40",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-47",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "30 >> 23",
+     "body": "30 >> 23",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-49",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "24 >> 18",
+     "body": "24 >> 18",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-50",
+     "title": "Winter Truncheon (↓)",
+     "type": "info",
+     "summary": "Winter Truncheon (↓)",
+     "body": "Winter Truncheon (↓)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-51",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "25 >> 20",
+     "body": "25 >> 20",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-53",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "30 >> 23",
+     "body": "30 >> 23",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-55",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "40 >> 30",
+     "body": "40 >> 30",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-57",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "45 >> 35",
+     "body": "45 >> 35",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-59",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "22 >> 18",
+     "body": "22 >> 18",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-61",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "22 >> 18",
+     "body": "22 >> 18",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-63",
+     "title": "Physical Defense",
+     "type": "info",
+     "summary": "18 >> 14",
+     "body": "18 >> 14",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-attribute-65",
+     "title": "Magic Defense",
+     "type": "info",
+     "summary": "18 >> 14",
+     "body": "18 >> 14",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Removed the Basic Attack button's feature to switch targets by tapping in different directions.",
+     "type": "removed",
+     "summary": "Removed the Basic Attack button's feature to switch targets by tapping in different directions.",
+     "body": "Fixed an issue where the Closest Target in Controls wouldn't take effect on skills.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-fixed-the-incorrect-skill-filter-ranges-during-smart-casting",
+   "title": "Fixed the incorrect skill filter ranges during smart casting",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-fixed-the-incorrect-skill-filter-ranges-during-smart-casting-1",
+     "title": "a. Fixed an issue where some target",
+     "type": "fix",
+     "summary": "locking skills couldn't pursue enemies, e.g. Eudora's Ultimate.",
+     "body": "locking skills couldn't pursue enemies, e.g. Eudora's Ultimate.\nb. Fixed an issue where some AOE skills couldn't correctly filter the furthest enemy, e.g. Pharsa's Ultimate.\nc. Fixed an issue where some AOE skills' filter ranges were too long, e.g. Ixia's Skill 1.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-fixed-the-incorrect-skill-filter-ranges-during-smart-casting-2",
+     "title": "d. Fixed an issue where some target",
+     "type": "fix",
+     "summary": "locking skills' pursue ranges were too long, e.g. Lunox's Skill 1.",
+     "body": "locking skills' pursue ranges were too long, e.g. Lunox's Skill 1.\nFixed an issue where the Sky Piercer could be triggered by damage that wasn't dealt to heroes.\nFixed an issue where the actual duration of Lunox's Ultimate (Order) was different than what was stated.\nFixed an issue where the area affected by Belerick's Ultimate didn't match its effect.\nFixed an issue where the Spell Vamp ratios of Lunox's Cosmic Fission and her Ultimate (Chaos) differed from the descriptions.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-talent-adjustments-1",
+     "title": "Fighter",
+     "type": "info",
+     "summary": "Brave Smite (↓): Now takes effect when the hero deals skill damage to the enemy hero. Dealing skill damage recovers 4% >> 5% of Max HP.",
+     "body": "Brave Smite (↓): Now takes effect when the hero deals skill damage to the enemy hero. Dealing skill damage recovers 4% >> 5% of Max HP.",
+     "link": {
+      "type": "emblem",
+      "slug": "fighter",
+      "name": "Fighter"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-icons/bec385e5-e8ba-4fdc-9c7d-41a39aef0adf-fighter-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-talent-adjustments-2",
+     "title": "Assassin",
+     "type": "info",
+     "summary": "Killing Spree (~): Now killing an enemy hero will instantly recover 10% of Max HP >>15% Lost HP.",
+     "body": "Killing Spree (~): Now killing an enemy hero will instantly recover 10% of Max HP >>15% Lost HP.",
+     "link": {
+      "type": "emblem",
+      "slug": "assassin",
+      "name": "Assassin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-icons/f1461b8a-afab-4018-a071-1bd06b3b21f8-assassin-icon-1242-1.png"
+    },
+    {
+     "id": "entry-emblem-adjustments-talent-adjustments-3",
+     "title": "Marksman",
+     "type": "info",
+     "summary": "Weakness Finder (↑) Basic Attacks slow enemies' Movement Speed by 90% >> 50% and Attack Speed by 50% >> 30% for 0.5s >> 1s.",
+     "body": "Weakness Finder (↑) Basic Attacks slow enemies' Movement Speed by 90% >> 50% and Attack Speed by 50% >> 30% for 0.5s >> 1s.",
+     "link": {
+      "type": "emblem",
+      "slug": "marksman",
+      "name": "Marksman"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-icons/8c2dc6c5-cbf0-4892-b161-44a9f58bb6c1-marksman-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-creeps",
+   "title": "Creeps",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-creeps-1",
+     "title": "Thunder Fenrir (↓)",
+     "type": "info",
+     "summary": "Thunder Fenrir (↓)",
+     "body": "Thunder Fenrir (↓)\nSome heroes need to rely less on purple Buffs, so we reduced the Buff effects and the Mana or Energy Cost for some heroes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-creep-reward",
+   "title": "Creep Reward",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-creep-reward-1",
+     "title": "Mana Cost",
+     "type": "info",
+     "summary": "60% >> 40%",
+     "body": "60% >> 40%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-creep-reward-2",
+     "title": "Energy Cost",
+     "type": "info",
+     "summary": "25% >> 20%",
+     "body": "25% >> 20%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-scavenger-crabs",
+   "title": "Scavenger Crabs",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-scavenger-crabs-1",
+     "title": "Our goal",
+     "type": "info",
+     "summary": "\"Much easier, much more fun\"!",
+     "body": "\"Much easier, much more fun\"!\nIn the previous patch, to increase the strategic significance of Scavenger Crabs, we lowered the difficulty of killing them, increased their drop rewards, and changed the way to get the drop reward. After that, we received a lot of feedback suggesting that having to pick up the drops after killing them greatly affects the laning pace, so we made adjustments accordingly. Now, you will get the full reward immediately after killing a Scavenger Crab, but remember: getting that last hit is more important!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lane-assignments",
+   "title": "Lane Assignments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lane-assignments-1",
+     "title": "We adjusted some default lanes for heroes to match actual lane selection in Ranked matches, but we also noticed some spe",
+     "type": "adjust",
+     "summary": "We adjusted some default lanes for heroes to match actual lane selection in Ranked matches, but we also noticed some specific lane selections made by top-level players. We'll keep an eye on the data and consider making more adjustments in the future.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-lane-assignments-2",
+     "title": "Controls",
+     "type": "info",
+     "summary": "Close Pursuit",
+     "body": "Close Pursuit",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-lane-assignments-3",
+     "title": "Increased the pursuit distance of this feature. Melee heroes",
+     "type": "buff",
+     "summary": "0.7 >> 1.1; Ranged heroes: 0.5 >> 0.8.",
+     "body": "0.7 >> 1.1; Ranged heroes: 0.5 >> 0.8.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other",
+   "title": "Other",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-1",
+     "title": "Optimized the performance when heroes use invincibility skills.",
+     "type": "adjust",
+     "summary": "Optimized the performance when heroes use invincibility skills.",
+     "body": "Added exclusive equipment Resonating Heart for Carmilla, which cancels Broken Heart's ban on Moonlit Waltz once purchased.\nAdjusted the categorization of special equipment for throw interactions (Allow Throw, Throw Forbidden, Broken Heart, and Resonating Heart). Now you can find them in Equipment - Movement.\nOptimized the blocking mechanism. It's now much less likely to get stuck.\nImproved some heroes' default Battle Setup.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-2",
+     "title": "Optimized the Basic Attack Precision Lock",
+     "type": "adjust",
+     "summary": "on setting by adding a \"Lock Target\" option. When this option is enabled and you drag to aim your Basic Attack, subsequent skills and Basic Attacks will be prioritized on the locked target.",
+     "body": "on setting by adding a \"Lock Target\" option. When this option is enabled and you drag to aim your Basic Attack, subsequent skills and Basic Attacks will be prioritized on the locked target.\nAdded a warning visual effect for the third impact of Minotaur's Ultimate.\nOptimized the untargetable timer for Wanwan's ultimate to match its actual effect.\nOptimized the graphic resources of Gusion, Valir, and Miya for different graphics quality settings.\nOptimized the trail visual effect of arrow spreading for Miya's Skill 2.\nAdded a cast effect for Eudora's Skill 1 and a trail visual effect for her Skill 2 projectiles.\nOptimized the trail visual effect of Lesley's enhanced Basic Attack projectiles.\nOptimized the edge visual effects of Belerick's Skill 1 and Ultimate to make them more noticeable.\nImproved path finding and obstacle logic to provide a more intelligent experience.\nAdded continuous tap protection to Chou's Ultimate to minimize accidental taps to trigger the second stage of the Ultimate.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-other-1",
+     "title": "Improved the visuals of the Ethereal Butterfly Recall Effect.",
+     "type": "buff",
+     "summary": "Improved the visuals of the Ethereal Butterfly Recall Effect.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-manage-resources",
+   "title": "Manage Resources",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-manage-resources-1",
+     "title": "To help users better understand and manage the game's resources based on their device, this patch introduces a new resou",
+     "type": "new",
+     "summary": "To help users better understand and manage the game's resources based on their device, this patch introduces a new resource management feature.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-manage-resources-2",
+     "title": "Resource Transparency",
+     "type": "info",
+     "summary": "All resource modules will be clearly displayed with detailed descriptions to help players gain a better understanding of the resource composition.",
+     "body": "All resource modules will be clearly displayed with detailed descriptions to help players gain a better understanding of the resource composition.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-manage-resources-3",
+     "title": "Optimized Resource Allocation",
+     "type": "adjust",
+     "summary": "Based on the storage capacity of the player's device, resources are divided into Necessary, Advanced, and Extreme, with corresponding download choices.",
+     "body": "Based on the storage capacity of the player's device, resources are divided into Necessary, Advanced, and Extreme, with corresponding download choices.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-manage-resources-4",
+     "title": "Improved Interface Tool",
+     "type": "buff",
+     "summary": "Resource Management interface integrates commonly used management tools for players, simplifying the resource management process.",
+     "body": "Resource Management interface integrates commonly used management tools for players, simplifying the resource management process.\nLayla's Workshop\nAdded Achievements;\nAdded level and achievement icons to the comments section.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-kof-97-bingo-draw-event-available-for-a-limited-time",
+   "title": "KOF '97 Bingo Draw Event Available for a Limited Time",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-kof-97-bingo-draw-event-available-for-a-limited-time-1",
+     "title": "From 4/24 to 5/31 server time, the KOF '97 collab skins, Valir \"Kyo Kusanagi\", Paquito \"Terry Bogard\", and Masha \"Mai Sh",
+     "type": "info",
+     "summary": "From 4/24 to 5/31 server time, the KOF '97 collab skins, Valir \"Kyo Kusanagi\", Paquito \"Terry Bogard\", and Masha \"Mai Shiranui\" will be available! Exclusive ID Tags are waiting to be claimed!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-mlbb-kof-97-draw-event-available-for-a-limited-time",
+   "title": "MLBB × KOF '97 Draw Event Available for a Limited Time",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-mlbb-kof-97-draw-event-available-for-a-limited-time-1",
+     "title": "From 4/24 to 5/31 server time, MLBB × KOF collab permanent items are available for a limited time.",
+     "type": "info",
+     "summary": "From 4/24 to 5/31 server time, MLBB × KOF collab permanent items are available for a limited time.",
+     "body": "During the event, MLBB × KOF '97 permanent items are guaranteed in the first 10 draws.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-the-exorcists-draw-event-available-for-a-limited-time",
+   "title": "The Exorcists Draw Event Available for a Limited Time",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-the-exorcists-draw-event-available-for-a-limited-time-1",
+     "title": "From 5/18 to 6/16 server time, The Exorcists new limited series skins for Hayabusa and Granger, along with the Kagura an",
+     "type": "new",
+     "summary": "From 5/18 to 6/16 server time, The Exorcists new limited series skins for Hayabusa and Granger, along with the Kagura and Yu Zhong series skins, will be available at the Exorcists event! The first draw each day will be 50% off, and the first 10 draws will guarantee a random permanent skin from the prize pool!",
+     "body": "From 5/25 to 5/28 and 6/1 to 6/4 server time, The Exorcists Premium Supply event will be available!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-limited-time-return-of-mlbb-jujutsu-kaisen-draw-event",
+   "title": "Limited-Time Return of MLBB × Jujutsu Kaisen Draw Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-limited-time-return-of-mlbb-jujutsu-kaisen-draw-event-1",
+     "title": "From 6/8 to 7/13 server time, MLBB × Jujutsu Kaisen draw event will be available with collab skins! The first 10 draws a",
+     "type": "info",
+     "summary": "From 6/8 to 7/13 server time, MLBB × Jujutsu Kaisen draw event will be available with collab skins! The first 10 draws are guaranteed a random permanent collab reward. 50% OFF for each daily Draw 1X and 10% OFF for each Draw 10X.",
+     "body": "From 6/15 to 6/18 and 6/29 to 7/2 server time, the MLBB × Jujutsu Kaisen Premium Supply event will be available!\n100 Diamonds Bonus\nOn 5/1 (Server Time), the recharge event will be updated, and your progress will be reset. Recharge to 100 diamonds to get an Epic skin, Battle Emote, and other great rewards!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-starlight",
+   "title": "StarLight",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-starlight-1",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Nolan \"Fashion Mogul\", will be available from 5/1 to 5/31 server time.",
+     "body": "new StarLight skin, Nolan \"Fashion Mogul\", will be available from 5/1 to 5/31 server time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-starlight-2",
+     "title": "The all",
+     "type": "new",
+     "summary": "new StarLight skin, Helcurt \"Dream Prowler\", will be available from 6/1 to 6/30 server time.",
+     "body": "new StarLight skin, Helcurt \"Dream Prowler\", will be available from 6/1 to 6/30 server time.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lucky-box",
+   "title": "Lucky Box",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lucky-box-1",
+     "title": "Revamped Johnson \"Wreck King\" will be available from 4/24 to 5/7 server time. Participate in Lucky Box for a chance to g",
+     "type": "info",
+     "summary": "Revamped Johnson \"Wreck King\" will be available from 4/24 to 5/7 server time. Participate in Lucky Box for a chance to get the skin!",
+     "body": "Midnight Justice's Summon\nFrom 5/15 to 5/28, Silvanna's skin \"Midnight Justice\" will make its debut. Participate in the Midnight Justice's Summon and your first summon will be free!\nMLBB's First Rank Party\nMLBB's First Rank Party series of events will begin on 05/11 (Server Time)!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-lucky-box-2",
+     "title": "During the Rank Party events, each weekend will bring you different surprises",
+     "type": "info",
+     "summary": "privileges to help you Rank up and protect stars, 100 Skins Free Trial, rich rewards, and more. Don't miss out!",
+     "body": "privileges to help you Rank up and protect stars, 100 Skins Free Trial, rich rewards, and more. Don't miss out!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-lucky-box-3",
+     "title": "From 5/4 to 5/10 (server time), participate in Rank Party warm",
+     "type": "new",
+     "summary": "up events such as \"Star Quest\" for a chance to earn rewards such as the new Avatar Border and new Battle Emotes.",
+     "body": "up events such as \"Star Quest\" for a chance to earn rewards such as the new Avatar Border and new Battle Emotes.\nFrom 5/11 to 5/31 (server time), participate in the Rank Party Reward Hub and Rank Party Weekend Gifts events to receive a variety of free rewards, including a Skin Select Pack, a new Spawn Effect, and Hero Selection Chests!\nFrom 5/18 to 5/24 (server time), enjoy the privilege of Star Boost on Victory ×1 and Star Protection on Defeat ×3 when playing matches (including solo Ranked matches)!\nFrom 5/25 to 5/27 (server time), play matches to enjoy the 100 Skins Free Trial, which includes several high-quality skins for a limited time!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-new-revamped-skins",
+   "title": "New & Revamped Skins",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-new-revamped-skins-1",
+     "title": "The revamped skins, Helcurt \"Exoracial Executer\" and Helcurt \"Evolved Predator\" will return on 4/24 (Server Time), with",
+     "type": "info",
+     "summary": "The revamped skins, Helcurt \"Exoracial Executer\" and Helcurt \"Evolved Predator\" will return on 4/24 (Server Time), with 30% off for the first week.",
+     "body": "Valir \"Kyo Kusanagi\", Paquito \"Terry Bogard\", and Masha \"Mai Shiranui\" will be available from the KOF '97 Bingo draw event on 4/24 (Server Time).\nNew skin, Khaleed \"Wave Strider\" will be available on 5/7 (Server Time), with 30% off for the first week.\nNew skin, Ruby \"Soul Reaper\" will be available on 6/8 (Server Time), with 30% off for the first week.\nZilong \"Summer Waves\" and Guinevere \"Summer Breeze\" will return on 6/8 (Server Time).\nFrom 6/8 to 6/ 14, Nana \"Sundress\", Fanny \"Lifeguard\", Hayabusa \"Sushi Master\", Freya \"Beach Sweetheart\", Kagura \"Summer Festival\", Angela \"Summer Vibes\", Claude \"Lifeguard\", Faramis \"Summer Sparks\", Akai \"Summer Party\", and Clint \"Sun 'n Sand\" will be available for 40% off.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-skin-release-new-revamped-skins-2",
+     "title": "The Valentine's Day skins for the following heroes have been added to the new interface",
+     "type": "new",
+     "summary": "Miya, Alucard, Clint, Layla, Lesley, and Gusion.",
+     "body": "Miya, Alucard, Clint, Layla, Lesley, and Gusion.\nStay tuned for Aurora \"Heartbreak Empress\", Aquarius, and Battle Effects improvement.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-fragments-shop",
+   "title": "Fragments Shop",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-fragments-shop-1",
+     "title": "Fragment Shop Adjustments on 4/25 (Server Time)",
+     "type": "info",
+     "summary": "Fragment Shop Adjustments on 4/25 (Server Time)",
+     "body": "a. Rare Skins",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-2",
+     "title": "Added",
+     "type": "new",
+     "summary": "Roger \"Anubis\", Argus \"Dark Draconic\", Cyclops \"Deep Sea Rescuer\", Fanny \"Royal Cavalry\", and Irithel \"Silver Cyclone\".",
+     "body": "Roger \"Anubis\", Argus \"Dark Draconic\", Cyclops \"Deep Sea Rescuer\", Fanny \"Royal Cavalry\", and Irithel \"Silver Cyclone\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-3",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Franco \"Apocalypse\", Clint \"Rock and Roll\", Natalia \"Phantom Dancer\", Claude \"Plunderous Pirate\", and Yi Sun-shin \"Major General\".",
+     "body": "Franco \"Apocalypse\", Clint \"Rock and Roll\", Natalia \"Phantom Dancer\", Claude \"Plunderous Pirate\", and Yi Sun-shin \"Major General\".\nb. Hero Shop",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-4",
+     "title": "Added",
+     "type": "new",
+     "summary": "Valir, Paquito, Masha, Nolan, Alpha, Khaleed, Hayabusa, Granger, Helcurt, Ruby, Harith, and Johnson.",
+     "body": "Valir, Paquito, Masha, Nolan, Alpha, Khaleed, Hayabusa, Granger, Helcurt, Ruby, Harith, and Johnson.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-fragments-shop-5",
+     "title": "Removed",
+     "type": "removed",
+     "summary": "Chang'e, Edith, Lesley, Kadita, Martis, Minsitthar, Lylia, Claude, Lapu-Lapu, Arlott, Novaria, and Ixia.",
+     "body": "Chang'e, Edith, Lesley, Kadita, Martis, Minsitthar, Lylia, Claude, Lapu-Lapu, Arlott, Novaria, and Ixia.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-free-heroes",
+   "title": "Free Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-free-heroes-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 04/26/2024 05:00:00 to 05/03/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 04/26/2024 05:00:00 to 05/03/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nTerizla, Karrie, Lesley, Nolan, Bane, Diggie, Lylia, Lancelot\n6 Extra StarLight Member Heroes:\nLeomord, Ruby, Hilda, Belerick, Carmilla, Aamon",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/03/2024 05:00:00 to 05/10/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/03/2024 05:00:00 to 05/10/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nFloryn, Sun, Khaleed, Alpha, Faramis, Clint, Aulus, Leomord\n6 Extra StarLight Member Heroes:\nAurora, Yu Zhong, Cici, Claude, Irithel, Masha",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-3",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/10/2024 05:00:00 to 05/17/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/10/2024 05:00:00 to 05/17/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-4",
+     "title": "Gatotkaca, Silvanna, Lapu",
+     "type": "info",
+     "summary": "Lapu, Uranus, Melissa, Guinevere, Natalia, Arlott",
+     "body": "Lapu, Uranus, Melissa, Guinevere, Natalia, Arlott\n6 Extra StarLight Member Heroes:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-5",
+     "title": "Brody, Popol and Kupa, Yi Sun",
+     "type": "info",
+     "summary": "shin, Lunox, Chou, Benedetta",
+     "body": "shin, Lunox, Chou, Benedetta",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-6",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/17/2024 05:00:00 to 05/24/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/17/2024 05:00:00 to 05/24/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nGranger, Hayabusa, Selena, Cecilion, Hanabi, Thamuz, Argus, Lolita\n6 Extra StarLight Member Heroes:\nFredrinn, Grock, Moskov, Karrie, Martis, Aldous",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-7",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/24/2024 05:00:00 to 05/31/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/24/2024 05:00:00 to 05/31/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nKimmy, Kagura, Luo Yi, Diggie, Valentina, Bruno, Dyrroth, Franco\n6 Extra StarLight Member Heroes:\nEdith, Angela, Ling, Harley, Paquito, Vale",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-8",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/31/2024 05:00:00 to 06/07/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/31/2024 05:00:00 to 06/07/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nHarith, Natalia, Gusion, Arlott, Benedetta, Beatrix, Yin, Novaria\n6 Extra StarLight Member Heroes:\nArgus, Phoveus, Gloo, Cyclops, Minsitthar, Kadita",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-9",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/07/2024 05:00:00 to 06/14/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 06/07/2024 05:00:00 to 06/14/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nMartis, Popol and Kupa, Ruby, Lesley, Roger, Akai, Vexana, Pharsa\n6 Extra StarLight Member Heroes:\nEstes, Granger, Rafaela, Faramis, Atlas, Jawhead",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-free-heroes-10",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 06/14/2024 05:00:00 to 06/21/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 06/14/2024 05:00:00 to 06/21/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nJohnson, Wanwan, Kagura, Natan, Kaja, Mathilda, Hayabusa, Nolan\n6 Extra StarLight Member Heroes:\nUranus, Esmeralda, Pharsa, Silvanna, Cecilion, Thamuz",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-game-modes",
+   "title": "Game Modes",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-game-modes-1",
+     "title": "Magic Chess v446.1",
+     "type": "info",
+     "summary": "Magic Chess v446.1",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-season-settlement",
+   "title": "Season Settlement",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-season-settlement-1",
+     "title": "Dear Player, Magic Chess S16 \"Magic Crystal",
+     "type": "info",
+     "summary": "Runes\" will end on 04/26/2024 at 00:00:00 server time. You'll receive rewards based on your rank.",
+     "body": "Runes\" will end on 04/26/2024 at 00:00:00 server time. You'll receive rewards based on your rank.\nThe matching system will be closed for two hours for the reward settlement, and after that, on 04/26/2024 at 02:00:00 (server time), a new season - S17 \"Blessings Return\" will officially begin.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-pass-theme-draw-update",
+   "title": "Pass & Theme Draw Update",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-pass-theme-draw-update-1",
+     "title": "The new Magic Chess Pass is just around the corner, featuring Angela's new theme skin, a beach-themed chessboard, and mo",
+     "type": "new",
+     "summary": "The new Magic Chess Pass is just around the corner, featuring Angela's new theme skin, a beach-themed chessboard, and more!",
+     "body": "The Magic Chess Theme Draw Astro Playroom is about to start! It's time to fight in space itself!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-pass-theme-draw-update-2",
+     "title": "Magic Chess Theme Draw, Wings of the Lightborn, will return from 05/22/2024 at 00",
+     "type": "info",
+     "summary": "00:00 (Server Time) for a limited time. Take this chance to get Dawn Commander skin, Fanny \"Lightborn - Ranger\", and Exclusive Chessboard: Cloud Sanctuary.",
+     "body": "00:00 (Server Time) for a limited time. Take this chance to get Dawn Commander skin, Fanny \"Lightborn - Ranger\", and Exclusive Chessboard: Cloud Sanctuary.\nWith the new Pass, we've temporarily removed the Pass Point boost that comes with spending Diamonds.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-recommended-lineup-update",
+   "title": "Recommended Lineup Update",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-recommended-lineup-update-1",
+     "title": "We have also updated the strategy content included in each recommended lineup, such as hero positioning, Magic Crystal s",
+     "type": "info",
+     "summary": "We have also updated the strategy content included in each recommended lineup, such as hero positioning, Magic Crystal selection, and Rune recommendations, to match the current patch's gameplay.",
+     "body": "To improve the experience of using recommended lineups in the match, we have added additional prompts, such as whether the heroes on the Chessboard are part of the current recommended lineup, positioning suggestions for heroes in the lineup when they are deployed, and Rune selection advice. We hope you find these helpful!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-recommended-lineup-update-2",
+     "title": "You can access the recommended lineup page by tapping the bottom",
+     "type": "info",
+     "summary": "right button on the Main Interface or the lineup button on the top-right during matches. Go ahead and give it a try!",
+     "body": "right button on the Main Interface or the lineup button on the top-right during matches. Go ahead and give it a try!\nBrawl v264.1\nIn this patch, we added a new skill for Turrets to prevent the advantaged side from making an early push, and greatly increased the attack growth of minions so that fewer matches end up being too long. We've also made some balance changes based on current hero performance.\nSince the Roam Blessing significantly reduces the amount of Gold and Exp earned in the first 8 minutes, which is not compatible with the fast pace of Brawl, we have temporarily disabled the Roam Blessing in Brawl matches.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-balance-adjustments",
+   "title": "Hero Balance Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-1",
+     "title": "Vexana (↓) DMG Taken +20% >> Cooldown +10%",
+     "type": "info",
+     "summary": "Vexana (↓) DMG Taken +20% >> Cooldown +10%",
+     "body": "Vexana (↓) DMG Taken +20% >> Cooldown +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-2",
+     "title": "Alucard (↓) Removed",
+     "type": "removed",
+     "summary": "Reduced DMG Taken -6%",
+     "body": "Reduced DMG Taken -6%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-3",
+     "title": "Ruby (↓)",
+     "type": "info",
+     "summary": "DMG Taken +10%",
+     "body": "DMG Taken +10%",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-4",
+     "title": "Vale (↓)",
+     "type": "info",
+     "summary": "DMG -10%",
+     "body": "DMG -10%",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-5",
+     "title": "Tigreal (↓) DMG Taken +10%",
+     "type": "info",
+     "summary": "Tigreal (↓) DMG Taken +10%",
+     "body": "Tigreal (↓) DMG Taken +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-6",
+     "title": "Franco (↑) DMG Taken",
+     "type": "info",
+     "summary": "12%",
+     "body": "12%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-7",
+     "title": "Cici (↑) DMG +6%, DMG Taken",
+     "type": "info",
+     "summary": "10%",
+     "body": "10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-8",
+     "title": "Zilong (↑)",
+     "type": "info",
+     "summary": "DMG Taken -6% >> -10%",
+     "body": "DMG Taken -6% >> -10%",
+     "link": {
+      "type": "hero",
+      "slug": "zilong",
+      "name": "Zilong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/56c55d08-ca2c-4cd6-a1c5-b2e7dd8da2eb-zilong-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-9",
+     "title": "Saber (↑) DMG Taken",
+     "type": "info",
+     "summary": "10%",
+     "body": "10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-10",
+     "title": "Helcurt (↓) DMG +20% >> +10%",
+     "type": "info",
+     "summary": "Helcurt (↓) DMG +20% >> +10%",
+     "body": "Helcurt (↓) DMG +20% >> +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-11",
+     "title": "Kadita (↑)",
+     "type": "info",
+     "summary": "DMG +12%, DMG Taken -12%",
+     "body": "DMG +12%, DMG Taken -12%",
+     "link": {
+      "type": "hero",
+      "slug": "kadita",
+      "name": "Kadita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7acef9fa-86b2-4157-8bc8-92b03b6670db-kadita-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-outer-turrets",
+   "title": "Outer Turrets",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-outer-turrets-1",
+     "title": "New Skill",
+     "type": "new",
+     "summary": "Holy Defense: Deals damage equal to 80% of its Max HP to all enemy minions within range if destroyed within the first 6 min of the match.",
+     "body": "Holy Defense: Deals damage equal to 80% of its Max HP to all enemy minions within range if destroyed within the first 6 min of the match.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-inner-turrets",
+   "title": "Inner Turrets",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-inner-turrets-1",
+     "title": "New Skill",
+     "type": "new",
+     "summary": "Holy Defense: Deals damage equal to 80% of its Max HP to all enemy minions within range if destroyed within the first 8 min of the match.",
+     "body": "Holy Defense: Deals damage equal to 80% of its Max HP to all enemy minions within range if destroyed within the first 8 min of the match.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-inner-turrets-2",
+     "title": "New Skill",
+     "type": "new",
+     "summary": "Hardened Plate: If the Outer Turret is destroyed within the first 6 min of the match, the corresponding Inner Turret will gain 50% Damage Reduction for 1 min.",
+     "body": "Hardened Plate: If the Outer Turret is destroyed within the first 6 min of the match, the corresponding Inner Turret will gain 50% Damage Reduction for 1 min.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-base",
+   "title": "Base",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-base-1",
+     "title": "HP",
+     "type": "info",
+     "summary": "6900 >> 5000",
+     "body": "6900 >> 5000",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-minion-adjustments",
+   "title": "Minion Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-minion-adjustments-1",
+     "title": "Melee Minion's Attack Growth per Minute",
+     "type": "info",
+     "summary": "0.8 >> 4",
+     "body": "0.8 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-2",
+     "title": "Ranged Minion's Attack Growth per Minute",
+     "type": "info",
+     "summary": "1.4 >> 7",
+     "body": "1.4 >> 7",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-3",
+     "title": "Siege Minion's Attack Growth per Minute",
+     "type": "info",
+     "summary": "2 >> 16",
+     "body": "2 >> 16",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-4",
+     "title": "Super Melee Minion's Attack Growth per Minute",
+     "type": "info",
+     "summary": "3.38 >> 4",
+     "body": "3.38 >> 4",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-5",
+     "title": "Super Ranged Minion's Attack Growth per Minute",
+     "type": "info",
+     "summary": "1.4 >> 7",
+     "body": "1.4 >> 7",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-6",
+     "title": "Super Siege Minion's Attack Growth per Minute",
+     "type": "info",
+     "summary": "2 >> 16",
+     "body": "2 >> 16\nMirror v362.1",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-7",
+     "title": "Mirror returns and will be available regularly each week. Have fun with fast",
+     "type": "info",
+     "summary": "paced combat!",
+     "body": "paced combat!\nOverdrive v232.1",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-minion-adjustments-8",
+     "title": "Overdrive returns and will be available regularly each week. Have fun with fast",
+     "type": "info",
+     "summary": "paced combat!",
+     "body": "paced combat!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "jawhead": {
+   "passive": "Mecha Suppression",
+   "skill_1": "Smart Missiles",
+   "skill_2": "Ejector",
+   "ultimate": "Unstoppable Force"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "yve": {
+   "passive": "Galactic Power",
+   "skill_1": "Void Blast",
+   "skill_2": "Void Crystal",
+   "ultimate": "Real World Manipulation"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "karina": {
+   "passive": "Shadow Combo",
+   "skill_1": "Dance of Blades",
+   "skill_2": "Dance of Death",
+   "ultimate": "Shadow Assault"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "roger": {
+   "passive": "Full Moon Curse",
+   "skill_1": "Open Fire",
+   "skill_2": "Hunter's Steps",
+   "ultimate": "Wolf Transformation"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  },
+  "bane": {
+   "passive": "Shark Bite",
+   "skill_1": "Crab Claw Cannon",
+   "skill_2": "Sea Ink",
+   "ultimate": "Deadly Catch"
+  },
+  "aamon": {
+   "passive": "Invisible Armor",
+   "skill_1": "Soul Shards",
+   "skill_2": "Slayer Shards",
+   "ultimate": "Endless Shards"
+  },
+  "gusion": {
+   "passive": "Dagger Specialist",
+   "skill_1": "Sword Spike",
+   "skill_2": "Shadowblade Slaughter",
+   "ultimate": "Incandescence"
+  },
+  "harley": {
+   "passive": "Magic Master",
+   "skill_1": "Poker Trick",
+   "skill_2": "Space Escape",
+   "ultimate": "Deadly Magic"
+  },
+  "selena": {
+   "passive": "Symbiosis",
+   "skill_1": "Abyssal Trap",
+   "skill_2": "Abyssal Arrow",
+   "ultimate": "Primal Darkness"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "johnson": {
+   "passive": "Electro Airbag",
+   "skill_1": "Impact Wrench",
+   "skill_2": "Electromagnetic Waves",
+   "ultimate": "Full Throttle"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "khufra": {
+   "passive": "Spell Curse",
+   "skill_1": "Tyrant's Revenge",
+   "skill_2": "Bouncing Ball",
+   "ultimate": "Tyrant's Rage"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "zilong": {
+   "passive": "Dragon Flurry",
+   "skill_1": "Spear Flip",
+   "skill_2": "Spear Strike",
+   "ultimate": "Supreme Warrior"
+  },
+  "kadita": {
+   "passive": "Thalassophobia",
+   "skill_1": "Ocean Ode",
+   "skill_2": "Breath of the Ocean",
+   "ultimate": "Rough Waves"
+  }
+ }
+}

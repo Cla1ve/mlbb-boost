@@ -5589,6 +5589,78 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/nickname-generator/"/>
   </url>
   <url>
+    <loc>https://boostmlbb.ru/patches/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/test/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-2-23.html</loc>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-2-16a.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-2-16.html</loc>
+    <lastmod>2026-10-05</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-95a.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-95.html</loc>
+    <lastmod>2026-10-05</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-90.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-88.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-67a.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-67.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-61.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-47.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-40.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/2-1-30.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/test/2-2-36.html</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/test/2-2-34.html</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/test/2-2-32.html</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
     <loc>https://boostmlbb.ru/news/</loc>
     <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/"/>
@@ -5783,20 +5855,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-redeem-codes-guide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-redeem-codes-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-redeem-codes-guide/"/>
-  </url>
-  <url>
-    <loc>https://boostmlbb.ru/news/mlbb-current-patch/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-current-patch/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-current-patch/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-current-patch/"/>
-  </url>
-  <url>
-    <loc>https://boostmlbb.ru/en/news/mlbb-current-patch/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-current-patch/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-current-patch/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-current-patch/"/>
   </url>
   <url>
     <loc>https://boostmlbb.ru/news/mlbb-meta-tier-list/</loc>

@@ -1,0 +1,592 @@
+{
+ "server": "test",
+ "version": "2.1.94",
+ "slug": "2-1-94-advanced",
+ "title": "Patch Notes 2.1.94",
+ "summary": "Advanced server update with Kaja, Bruno, Odette, and Masha adjustments, targeting-priority control optimization, system notices, and Chaos Clash fragment updates.",
+ "released": "2026-06-25",
+ "sourceUpdated": "2026-06-26T06:06:53.957Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-revamped-kaja",
+     "title": "Revamped Kaja",
+     "type": "nerf",
+     "summary": "Kaja's Ultimate is easier to escape because the lasso closes in more slowly.",
+     "body": "Ultimate: the lasso now shrinks more slowly.\nPlayer impact: enemies have a little more time to react before the pull fully tightens.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-bruno",
+     "title": "Bruno",
+     "type": "nerf",
+     "summary": "Bruno's Skill 1 hits for less damage, but casting it no longer breaks Basic Attack flow.",
+     "body": "Skill 1 base damage reduced: 100-175 -> 75-150.\nCasting Skill 1 no longer interrupts Basic Attacks.\nPlayer impact: smoother control, but weaker Skill 1 poke and burst.",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-odette",
+     "title": "Odette",
+     "type": "nerf",
+     "summary": "Odette keeps the same final Passive damage reduction, but Skill 2 and Ultimate are easier to punish.",
+     "body": "Passive: damage-reduction formula calculation was optimized; the final damage reduction remains unchanged.\nSkill 2: back-swing now increases with cast distance.\nUltimate magic damage reduced: 240-320 + 70% Magic Power -> 200-280 + 70% Magic Power.\nPlayer impact: Odette retains her Passive durability result, but long-range Skill 2 and Ultimate damage are weaker.",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-masha",
+     "title": "Masha",
+     "type": "adjust",
+     "summary": "Masha gets better Energy recovery at 2 HP bars, while Skill 2 damage and Skill 1 slow are reduced.",
+     "body": "Passive: when Masha has only 2 HP bars, Energy restored from taking damage and dealing damage is increased.\nSkill 2 damage adjusted: 200-400 + 90% Extra Physical Attack -> 200-300 + 80% Extra Physical Attack.\nSkill 2 cooldown reduced: 12-9s -> 9-7s.\nSkill 1 slow reduced: 40% -> 30%.\nPlayer impact: Masha can cycle Skill 2 more often and recover Energy better at 2 bars, but each engage has lower damage and less slow.",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-control-optimizations",
+     "title": "Control Optimizations",
+     "type": "adjust",
+     "summary": "Targeting now uses Lowest Effective HP, making lock-on prioritize easier-to-kill targets instead of raw HP only.",
+     "body": "Targeting Priority changed: Absolute HP -> Effective HP.\nThe old \"Lowest HP\" option is now \"Lowest Effective HP\".\nThe targeting logic now factors the target's Defense together with HP, then prioritizes the target that should be easiest to kill.\nTemporary exception: Karina, Karrie, Lesley, and Thamuz keep their original targeting priority for now.\nUnchanged options: \"Closest Target\" and \"Lowest HP Percent\" still work as before.\nPlayer impact: heroes using the updated priority should pick better kill targets in fights, especially when low-HP enemies have very different defenses.",
+     "link": {
+      "type": "battlefield",
+      "slug": "battlefield",
+      "name": "Battlefield"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-emergency-issue-notice",
+     "title": "Emergency Issue Notice",
+     "type": "info",
+     "summary": "Players should contact Customer Service if emergency issues appear after the update.",
+     "body": "If emergency issues appear after the update, contact Customer Service.\nPlayer impact: this is an official support notice, not a gameplay balance change.",
+     "link": {
+      "type": "system",
+      "slug": "customer-service",
+      "name": "Customer Service"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-replay-compatibility",
+     "title": "Replay Compatibility",
+     "type": "info",
+     "summary": "Some older replay files may stop working after this update.",
+     "body": "Some replay files from previous versions may become invalid after the update.\nInvalid replay files cannot be played.\nPlayer impact: save or review important older replays before relying on them after the patch.",
+     "link": {
+      "type": "system",
+      "slug": "replays",
+      "name": "Replays"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-brawl-ai-fix",
+     "title": "Brawl AI Fix",
+     "type": "fix",
+     "summary": "Brawl AI opponents should behave correctly after respawning.",
+     "body": "Fixed an issue where AI opponents behaved abnormally in Brawl after respawning.\nPlayer impact: Brawl matches involving AI should feel more consistent after deaths and respawns.",
+     "link": {
+      "type": "system",
+      "slug": "brawl",
+      "name": "Brawl"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-mode-adjustments-chaos-clash-overview",
+     "title": "Chaos Clash Overview",
+     "type": "info",
+     "summary": "Chaos Clash received another test update focused on fragments, stats, rarity, and guest heroes.",
+     "body": "Chaos Clash test adjustments were added in this patch.\nThe update covers equipment attributes, fragment effects, rarity changes, stat tuning, buff-pool rules, and guest hero behavior.\nPlayer impact: Chaos Clash builds should feel stronger from equipment stats, but several high-value fragments were rebalanced.",
+     "link": {
+      "type": "event",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-equipment-attribute-adjustment",
+     "title": "Equipment Attribute Adjustment",
+     "type": "buff",
+     "summary": "Chaos Clash equipment stats were heavily increased across core offensive, defensive, and mobility attributes.",
+     "body": "Equipment Attribute Adjustment: Max HP, Movement Speed, Physical Attack, Magic Power, and Hybrid Defense values have been greatly increased.\nPlayer impact: equipment choices should matter more in Chaos Clash because their raw stat value is higher.",
+     "link": {
+      "type": "event",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-crash-course",
+     "title": "Crash Course",
+     "type": "fix",
+     "summary": "Crash Course now works correctly with repeated equipment-skill use and multi-charge hero skills.",
+     "body": "Crash Course now correctly works with multiple uses of Equipment skills.\nCrash Course now correctly works with hero skills that have multiple charges.\nPlayer impact: builds using repeated casts or charge-based skills should trigger this fragment more reliably.",
+     "link": {
+      "type": "event",
+      "slug": "crash-course",
+      "name": "Crash Course"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-echo-strike",
+     "title": "Echo Strike",
+     "type": "fix",
+     "summary": "Echo Strike now properly triggers connected effects from skills, Basic Attacks, equipment, and fragments.",
+     "body": "Echo Strike can now correctly trigger skill effects.\nEcho Strike can now correctly trigger Basic Attack effects.\nEcho Strike can now correctly trigger Equipment effects.\nEcho Strike can now correctly trigger Fragment effects.\nPlayer impact: Echo Strike should now behave as expected in combo builds that stack multiple effect sources.",
+     "link": {
+      "type": "event",
+      "slug": "echo-strike",
+      "name": "Echo Strike"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-giant-slayer",
+     "title": "Giant Slayer",
+     "type": "fix",
+     "summary": "Giant Slayer damage is now correctly classified as Fragment Damage.",
+     "body": "Giant Slayer now correctly counts as Fragment Damage.\nPlayer impact: effects or rules that interact with Fragment Damage should now apply correctly to Giant Slayer.",
+     "link": {
+      "type": "event",
+      "slug": "giant-slayer",
+      "name": "Giant Slayer"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-fast-mage",
+     "title": "Fast Mage",
+     "type": "fix",
+     "summary": "Fast Mage no longer activates from Battle Spells or equipment skills.",
+     "body": "Fast Mage no longer triggers with Battle Spells.\nFast Mage no longer triggers with Equipment Skills.\nPlayer impact: Fast Mage is now more limited to its intended trigger sources.",
+     "link": {
+      "type": "event",
+      "slug": "fast-mage",
+      "name": "Fast Mage"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-countergrowth-towering-spines",
+     "title": "Countergrowth - Towering Spines",
+     "type": "fix",
+     "summary": "Towering Spines is now correctly treated as Fragment Damage.",
+     "body": "Countergrowth - Towering Spines now correctly counts as Fragment Damage.\nPlayer impact: Fragment Damage interactions should now apply consistently to this Countergrowth effect.",
+     "link": {
+      "type": "event",
+      "slug": "countergrowth-towering-spines",
+      "name": "Countergrowth - Towering Spines"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-countergrowth-spiked-retaliation",
+     "title": "Countergrowth - Spiked Retaliation",
+     "type": "fix",
+     "summary": "Spiked Retaliation is now correctly treated as Fragment Damage.",
+     "body": "Countergrowth - Spiked Retaliation now correctly counts as Fragment Damage.\nPlayer impact: Fragment Damage interactions should now apply consistently to this Countergrowth effect.",
+     "link": {
+      "type": "event",
+      "slug": "countergrowth-spiked-retaliation",
+      "name": "Countergrowth - Spiked Retaliation"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-countergrowth-bulwark-thorns",
+     "title": "Countergrowth - Bulwark Thorns",
+     "type": "fix",
+     "summary": "Bulwark Thorns is now correctly treated as Fragment Damage.",
+     "body": "Countergrowth - Bulwark Thorns now correctly counts as Fragment Damage.\nPlayer impact: Fragment Damage interactions should now apply consistently to this Countergrowth effect.",
+     "link": {
+      "type": "event",
+      "slug": "countergrowth-bulwark-thorns",
+      "name": "Countergrowth - Bulwark Thorns"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-arcane-mastery",
+     "title": "Arcane Mastery",
+     "type": "new",
+     "summary": "Arcane Mastery gains a new Ultimate-focused penetration effect.",
+     "body": "New Effect: Ultimate damage ignores 20% of the target's Defense.\nPlayer impact: Ultimate-heavy heroes should gain stronger damage payoff against defensive targets.",
+     "link": {
+      "type": "event",
+      "slug": "arcane-mastery",
+      "name": "Arcane Mastery"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-by-your-side",
+     "title": "By Your Side",
+     "type": "buff",
+     "summary": "By Your Side is upgraded to Supreme rarity and its Magic Missile gains Defense ignore during blessing.",
+     "body": "Rarity upgraded: Epic (Purple) -> Supreme (Orange).\nNew Effect: during the blessing period, Magic Missile damage ignores 20% of the target's Defense.\nPlayer impact: this fragment becomes a higher-tier option with better damage reliability during its blessing window.",
+     "link": {
+      "type": "event",
+      "slug": "by-your-side",
+      "name": "By Your Side"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-defiance",
+     "title": "Defiance",
+     "type": "buff",
+     "summary": "Defiance moves up from Elite to Premium rarity.",
+     "body": "Rarity upgraded: Elite (Green) -> Premium (Blue).\nPlayer impact: Defiance should appear and be valued as a stronger fragment tier than before.",
+     "link": {
+      "type": "event",
+      "slug": "defiance",
+      "name": "Defiance"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-crit-mastery",
+     "title": "Crit Mastery",
+     "type": "buff",
+     "summary": "Crit Mastery moves up from Premium to Epic rarity.",
+     "body": "Rarity upgraded: Premium (Blue) -> Epic (Purple).\nPlayer impact: critical-strike builds should treat Crit Mastery as a higher-tier fragment.",
+     "link": {
+      "type": "event",
+      "slug": "crit-mastery",
+      "name": "Crit Mastery"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-arcane-mastery-rarity",
+     "title": "Arcane Mastery Rarity",
+     "type": "buff",
+     "summary": "Arcane Mastery moves up from Epic to Supreme rarity.",
+     "body": "Rarity upgraded: Epic (Purple) -> Supreme (Orange).\nPlayer impact: Arcane Mastery is now positioned as a top-tier Chaos Clash fragment.",
+     "link": {
+      "type": "event",
+      "slug": "arcane-mastery",
+      "name": "Arcane Mastery"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-crit-charge",
+     "title": "Crit Charge",
+     "type": "nerf",
+     "summary": "Crit Charge drops from Supreme to Epic rarity.",
+     "body": "Rarity reduced: Supreme (Orange) -> Epic (Purple).\nPlayer impact: Crit Charge should be easier to access than before and is no longer treated as a Supreme-tier fragment.",
+     "link": {
+      "type": "event",
+      "slug": "crit-charge",
+      "name": "Crit Charge"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-attribute-master",
+     "title": "Attribute Master",
+     "type": "buff",
+     "summary": "Attribute Master gives a larger stat boost.",
+     "body": "Attribute Boost increased: 30% -> 40%.\nPlayer impact: Attribute Master now gives stronger scaling from boosted stats.",
+     "link": {
+      "type": "event",
+      "slug": "attribute-master",
+      "name": "Attribute Master"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-wind-dash",
+     "title": "Wind Dash",
+     "type": "nerf",
+     "summary": "Wind Dash gives less Movement Speed after the adjustment.",
+     "body": "Movement Speed Boost reduced: 100% -> 80%.\nPlayer impact: Wind Dash is still a strong mobility fragment, but its speed spike is lower.",
+     "link": {
+      "type": "event",
+      "slug": "wind-dash",
+      "name": "Wind Dash"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-instant-execute",
+     "title": "Instant Execute",
+     "type": "buff",
+     "summary": "Instant Execute now triggers at a higher damage threshold.",
+     "body": "Damage threshold increased: 15% -> 20%.\nPlayer impact: Instant Execute should finish targets earlier than before once they fall into execute range.",
+     "link": {
+      "type": "event",
+      "slug": "instant-execute",
+      "name": "Instant Execute"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-shadow-pursuit",
+     "title": "Shadow Pursuit",
+     "type": "buff",
+     "summary": "Shadow Pursuit gives a stronger Movement Speed boost.",
+     "body": "Movement Speed Boost increased: 35% -> 40%.\nPlayer impact: chase and reposition windows are slightly stronger with Shadow Pursuit.",
+     "link": {
+      "type": "event",
+      "slug": "shadow-pursuit",
+      "name": "Shadow Pursuit"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-fatal-strike",
+     "title": "Fatal Strike",
+     "type": "buff",
+     "summary": "Fatal Strike gives more Crit Damage.",
+     "body": "Crit Damage Boost increased: 35% -> 40%.\nPlayer impact: crit-focused builds gain a stronger burst payoff.",
+     "link": {
+      "type": "event",
+      "slug": "fatal-strike",
+      "name": "Fatal Strike"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-windstride",
+     "title": "Windstride",
+     "type": "buff",
+     "summary": "Windstride gets a large Movement Speed boost increase.",
+     "body": "Movement Speed Boost increased: 30% -> 50%.\nPlayer impact: Windstride should feel much better for rotations, chasing, and disengaging.",
+     "link": {
+      "type": "event",
+      "slug": "windstride",
+      "name": "Windstride"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-life-drain",
+     "title": "Life Drain",
+     "type": "nerf",
+     "summary": "Life Drain now stacks less before reaching its cap.",
+     "body": "Max stacks reduced: 30 -> 20.\nPlayer impact: Life Drain reaches a lower ceiling and should be easier to balance around sustained fights.",
+     "link": {
+      "type": "event",
+      "slug": "life-drain",
+      "name": "Life Drain"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-assassin-s-instinct",
+     "title": "Assassin's Instinct",
+     "type": "nerf",
+     "summary": "Assassin's Instinct gives less Adaptive Penetration per takedown contribution.",
+     "body": "Adaptive Penetration gained per kill or assist reduced: 6 -> 5.\nPlayer impact: snowball scaling is slightly weaker for Assassin's Instinct users.",
+     "link": {
+      "type": "event",
+      "slug": "assassin-s-instinct",
+      "name": "Assassin's Instinct"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-supreme-divine-power",
+     "title": "Supreme Divine Power",
+     "type": "nerf",
+     "summary": "Supreme Divine Power has a shorter active duration.",
+     "body": "Duration reduced: 4s -> 3s.\nPlayer impact: the Supreme Divine Power window is shorter, so timing matters more.",
+     "link": {
+      "type": "event",
+      "slug": "supreme-divine-power",
+      "name": "Supreme Divine Power"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-frenzy",
+     "title": "Frenzy",
+     "type": "buff",
+     "summary": "Frenzy can trigger more often after its cooldown reduction.",
+     "body": "Cooldown reduced: 5s -> 4s.\nPlayer impact: Frenzy should provide more frequent value in extended fights.",
+     "link": {
+      "type": "event",
+      "slug": "frenzy",
+      "name": "Frenzy"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-mode-adjustments-buff-pool-adjustments",
+     "title": "Buff Pool Adjustments",
+     "type": "nerf",
+     "summary": "Other Blessings and Hero's Choice Blessings can no longer roll Supreme Blessing effects.",
+     "body": "Other Blessings no longer include Supreme Blessing effects.\nBlessings of the Hero's Choice no longer include Supreme Blessing effects.\nPlayer impact: Supreme effects should be less freely available from generic blessing pools.",
+     "link": {
+      "type": "event",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-hero-adjustments",
+   "title": "Mode Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-mode-adjustments-guest-hero-helcurt",
+     "title": "Guest Hero Helcurt",
+     "type": "adjust",
+     "summary": "Guest Hero Helcurt's Ultimate now gives clearer warning before impact.",
+     "body": "Ultimate: added a new warning sign.\nPlayer impact: opponents should have clearer visual warning when Guest Hero Helcurt's Ultimate is coming.",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-mode-adjustments-guest-hero-estes",
+     "title": "Guest Hero Estes",
+     "type": "buff",
+     "summary": "Guest Hero Estes heals more frequently during Ultimate.",
+     "body": "Ultimate healing frequency increased: 0.5s -> 0.25s.\nPlayer impact: healing ticks happen twice as often, making the Ultimate feel more responsive.",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-mode-adjustments-guest-hero-hylos",
+     "title": "Guest Hero Hylos",
+     "type": "buff",
+     "summary": "Guest Hero Hylos gives a stronger Movement Speed increase with Ultimate.",
+     "body": "Ultimate Movement Speed Increase Effect increased: 60% -> 80%.\nPlayer impact: Hylos provides a stronger engage or chase boost in Chaos Clash.",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-mode-adjustments-guest-hero-chip",
+     "title": "Guest Hero Chip",
+     "type": "adjust",
+     "summary": "Guest Hero Chip's Ultimate has adjusted conditions for automatically summoning allies.",
+     "body": "Ultimate: adjusted the conditions for automatically summoning allied heroes.\nPlayer impact: ally summons through Chip should follow the updated Chaos Clash conditions more reliably.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  }
+ }
+}

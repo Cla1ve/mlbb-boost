@@ -1,0 +1,186 @@
+{
+ "server": "test",
+ "version": "2.1.62",
+ "slug": "2-1-62-advanced",
+ "title": "Patch Notes 2.1.62",
+ "summary": "Advanced server update buffing Melissa/Terizla/Xavier, tuning Yi Sun-shin, reducing Freya sustain, and updating Tide Siege and Frozen Sea Showdown.",
+ "released": "2026-03-06",
+ "sourceUpdated": "2026-06-25T03:58:30.746Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "nerf",
+     "summary": "Freya's HP Regen in the early to mid game was a bit too high, so we have reduced the HP Regen during her Ultimate. [Ultimate] (↓) Base HP Regen per Basic Attack: 60-120 >> 40-80",
+     "body": "Freya's HP Regen in the early to mid game was a bit too high, so we have reduced the HP Regen during her Ultimate.\n[Ultimate] (↓)\nBase HP Regen per Basic Attack: 60-120 >> 40-80",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "melissa",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": "We've optimized her control experience to make chaining Skill 1 and 2 smoother. We also removed the cooldown reduction effect from Skill 1 and adjusted her Ultimate to help her better deal with counter heroes. [Skill 1] (~) Removed the cooldown reduction effect from attacking Muddles.",
+     "body": "We've optimized her control experience to make chaining Skill 1 and 2 smoother. We also removed the cooldown reduction effect from Skill 1 and adjusted her Ultimate to help her better deal with counter heroes.\n[Skill 1] (~)\nRemoved the cooldown reduction effect from attacking Muddles.\nCooldown: 7.5-5s >> 5-3.5s\n[Skill 2] (↑)\nSkill 2 can now be cast during Skill 1.\n[Ultimate] (~)\nRemoved the Passive effect. Casting the Ultimate now grants a shield.\nShield: 300-700 (+200% Extra Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "info",
+     "summary": "Reverted adjustments from the last patch.",
+     "body": "Reverted adjustments from the last patch.",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "saber",
+     "title": "Saber",
+     "type": "info",
+     "summary": "Reverted adjustments from the last patch.",
+     "body": "Reverted adjustments from the last patch.",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    },
+    {
+     "id": "terizla",
+     "title": "Terizla",
+     "type": "buff",
+     "summary": "Terizla relies heavily on Spell Vamp, often finding himself with full HP but empty Mana. Since Mana management isn't core to his gameplay, we've removed his Mana system and made his skills Mana-free. [Attributes] (↑) Removed Mana.",
+     "body": "Terizla relies heavily on Spell Vamp, often finding himself with full HP but empty Mana. Since Mana management isn't core to his gameplay, we've removed his Mana system and made his skills Mana-free.\n[Attributes] (↑)\nRemoved Mana.",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "xavier",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": "Slightly increased the hero's damage output. [Skill 1] (↑) Damage: 480-650 (+100% Total Magic Power) >> 480-705 (+110% Total Magic Power)",
+     "body": "Slightly increased the hero's damage output.\n[Skill 1] (↑)\nDamage: 480-650 (+100% Total Magic Power) >> 480-705 (+110% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "adjust",
+     "summary": "Slightly reduced the strategic importance of Yi Sun-shin's Ultimate. Yi Sun-shin now needs to cast his Ultimate closer to the target to land hits more easily. Fixed an issue where the number of Enhanced Basic Attacks was abnormal at high Attack Speed. We will continue to monitor the effects of this change and may make balance adjustments in future updates.",
+     "body": "Slightly reduced the strategic importance of Yi Sun-shin's Ultimate. Yi Sun-shin now needs to cast his Ultimate closer to the target to land hits more easily.\nFixed an issue where the number of Enhanced Basic Attacks was abnormal at high Attack Speed.\nWe will continue to monitor the effects of this change and may make balance adjustments in future updates.\n[Passive] (↑)\nEnhanced Basic Attacks now benefit from Attack Speed.\n[Ultimate] (↓)\nTurtle Ship Max Duration: 15s >> 10s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "> [Update Content] New Available Heroes: Gord, Benedetta, Harith, Clint, and Eudora.",
+     "body": ">\n[Update Content]\nNew Available Heroes: Gord, Benedetta, Harith, Clint, and Eudora.\n1- Slightly increased the strength of monsters in some waves.\n2- Slightly reduced Cecilion's strength.\n3- Monsters no longer drop Hybrid Lifesteal Buffs. They now drop Adaptive Penetration Buffs.",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    },
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "fix",
+     "summary": "> [Update Content] 1- Flicker can now cross the river at the narrowest point.",
+     "body": ">\n[Update Content]\n1- Flicker can now cross the river at the narrowest point.\n2- Added Cyclone Eyes near the enemy Chests on both sides. Players can use Cyclone Eyes to attack or escape.\n3- Added a new skill from the ordinary crab. [The Hunt]: Immediately enters Conceal state and becomes semi-transparent until taking damage or using hero skills. Flicker will not break the Conceal state.\n4- Increased the immobilization duration when casting hook skills from 0.3s to 0.4s.\n5- Removed the display of the Glacial Hook buff in the buff bar. Player level now determines the base range and size of the hook, as well as the hero's size.\n6- Increased the frequency of the kill count warning ticker when the match is ending.\n7- Fixed an issue where displacement would stop when a player was hooked by different targets in succession.",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  }
+ }
+}

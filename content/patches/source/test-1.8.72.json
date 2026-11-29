@@ -1,0 +1,1012 @@
+{
+ "server": "test",
+ "version": "1.8.72",
+ "slug": "1-8-72-advanced",
+ "title": "Patch Notes 1.8.72 — Advance Server",
+ "summary": "",
+ "released": "2024-03-28",
+ "sourceUpdated": "2026-11-17T12:08:37.508Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "We've noticed that more and more damage dealers are focusing on defensive equipment because of its high value.",
+     "type": "info",
+     "summary": "We've noticed that more and more damage dealers are focusing on defensive equipment because of its high value.",
+     "body": "To address this, we're planning to lower the defensive stats that heroes get from equipment.\nMeanwhile, we're going to compensate by increasing the natural attribute growth of tank heroes, so hopefully they won't be affected too much.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Increased Mana Cost and reduced the damage in the early and mid game.\n[Passive] (↑)\nMana Regen from Each Crimson Butterfly: 2% >> 3%\n[Skill 2] (↓)\nBase Damage: 80-180 >> 70-170\nMana Cost: 50-75 >> 60-90",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Gloo",
+     "type": "buff",
+     "summary": null,
+     "body": "Gloo has been on the bench for quite some time. While he shines in the early and mid game, Gloo struggles to deal with back line enemies in the late game (generally, Gloo has to pull their carry back to his allies to have a chance). So we want to increase Gloo's ability to kill enemies solo.\n[Attributes] (↑)\nPhysical Defense Growth: 4.2 >> 7.2\nMagic Defense Growth: 2.5 >> 4\n[Ultimate] (↑)\nDamage when Attached: 120 (+30% Total Magic Power) >> 30-90 (+30% Total Magic Power) (+3% Total HP)",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Masha",
+     "type": "buff",
+     "summary": null,
+     "body": "With Control Immunity when she has her last HP bar removed, Masha can be easily controlled constantly, which doesn't feel great. In addition, her high HP cost makes it difficult for her to prepare for late game team fights. To remedy this, we're reverting some of the changes to her base stats.\n[Attributes] (↓)\nBase Attack: 111 >> 90 (Reverted)\n[Passive] (↑)\nNew: When depleted, each HP bar blocks one instance of damage and removes CC effects for Masha.\n[Skill 1] (↑)\nHP Cost: 24% >> 24%-16%\n[Skill 2] (↑)\nHP Cost: 24% >> 24%-16%\n[Ultimate] (↑)\nHP Cost 34% >> 34%-24%",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Joy",
+     "type": "nerf",
+     "summary": null,
+     "body": "We'll continue to monitor how the damage boost and CC removal affect performance on the Advanced Server and make adjustments as needed.\n[Ultimate] (↓)\nMovement Speed Boost: 30% >> 15%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Ling",
+     "type": "nerf",
+     "summary": null,
+     "body": "While being able to use Defiant Sword without cost from walls has improved Ling's control experience, casting Defiant Sword twice in a row gives the opponent no room to react.\n[Skill 2] (↓)\nSkill 2's normal version and the version used from walls now share a cooldown.",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Julian",
+     "type": "buff",
+     "summary": null,
+     "body": "We want to speed up Julian's jungling and combat before Lv. 3 while allowing him to be more flexible with his basic attack between skills.\n[Passive] (↑)\nCasting the enhanced skill makes his Basic Attacks deal more damage for 5s >> Casting any skills enhances his Basic Attacks for 2s, the effect duration can stack.",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Saber",
+     "type": "buff",
+     "summary": null,
+     "body": "Currently, the distance that Charge moves is a bit too far, which makes it difficult and awkward to follow up with an enhanced basic attack. So we want to improve that and make it more fluent.\nWe're going to reduce the distance travelled with Charge while balancing this nerf with other changes.\n[Skill 2] (~)\nDash Distance: 4 Units >> 3 Units\nEnhanced Basic Attack Distance: 1.8 >> 2.5\nCooldown: 12s >> 9s\nImproved the visuals of enhanced basic attacks.\n[Ultimate] (↑)\nRange: 4.9 >> 5.5",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Harith",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved the smoothness of casting follow-on skills.\n[Skill 1] (↑)\nReduced the backswing time of Skill 1 by 40%.\n[Skill 2] (~)\nHarith's shield is now generated before the dash, but no longer receives an increased shield value based on the number of nearby enemy heroes.\nShield: 185-310 (+140% Total Magic Power) >> 300-500 (+200% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Khaleed",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved the smoothness of casting follow-on skills.\n[Passive] (↑)\nReduced the backswing of enhanced basic attacks by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "khaleed",
+      "name": "Khaleed"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/97b24121-7b51-4dcf-a4e6-15ccfc60b6cc-khaleed-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Alucard",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved the smoothness of casting follow-on skills.\n[Ultimate] (↑)\nReduced the backswing time of the Ultimate's first stage by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "alucard",
+      "name": "Alucard"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1c01e17f-03b1-40b6-ab67-9a17b73a8fc5-alucard-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Ruby",
+     "type": "buff",
+     "summary": null,
+     "body": "Our previous adjustments severely affected Ruby players with low Emblem levels in the early game. So we've decided to retain some of Ruby's Spell Vamp.\n[Passive] (↑)\nBase Spell Vamp: 0% >>5%",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Melissa",
+     "type": "nerf",
+     "summary": null,
+     "body": "With our previous adjustments, Melissa was able to deal damage to enemy heroes from afar with bonus attacks against Muddles, simply by attacking without a target. And there's nothing the enemy can do about it.\n[Skill 2] (↓)\nOnly basic attacks that have a target will trigger bonus attacks against Muddles, meaning basic attacks that don't have a target will no longer trigger this effect.",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Natan",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills and simplified the cooldown mechanism of Entropy? to match the purple buff adjustments.\n[Skill 1] (↑)\nMana Cost: 65-95 >> 50-75\n[Skill 2] (↑)\nMana Cost: 80-120 >> 60-85\n[Ultimate] (↓)\nEnding the Ultimate early no longer refunds part of the cooldown, instead ending the Ultimate puts it on cooldown.\nCooldown: 34-26s >> 24-16s",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Hylos",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Attributes] (↑)\nPhysical Defense Growth: 3.8 >> 6.8\nMagic Defense Growth: 2.5 >> 4\n[Skill 2] (↑)\nMana Cost: 30-150 >> 30-80",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Uranus",
+     "type": "buff",
+     "summary": null,
+     "body": "Reduced the Mana Cost of some skills to match the purple Buff adjustment.\n[Attributes] (↑)\nPhysical Defense Growth: 3.2 >> 6.2\nMagic Defense Growth: 1.5 >> 2.5\n[Skill 1] (↑)\nMana Cost: 60-85 >> 40-65\n[Skill 2] (↑)\nMana Cost: 80-130 >> 60-85",
+     "link": {
+      "type": "hero",
+      "slug": "uranus",
+      "name": "Uranus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/4d5b370a-5818-401f-a2ca-ec2de23d3b42-uranus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Tigreal",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 5.3 >> 8.3\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Johnson",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 5 >> 8\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "johnson",
+      "name": "Johnson"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0f91d1b7-20d1-40a3-8dfe-b5ba74b5f487-johnson-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Franco",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.8 >> 7.8\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Terizla",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.4 >> 7.4\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "terizla",
+      "name": "Terizla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/548c4652-46db-4ade-984a-a611e4943a67-terizla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Carmilla",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.4 >> 7.4\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "carmilla",
+      "name": "Carmilla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3615742d-3519-4fd1-9047-0ef2926d789d-carmilla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Baxia",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.3 >> 7.3\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Hilda",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.2 >> 7.2\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "hilda",
+      "name": "Hilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/545fdcf2-3c90-4b21-8cd0-f6ebd97a62c6-hilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-23",
+     "title": "Grock",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.2 >> 7.2\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-24",
+     "title": "Khufra",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.2 >> 7.2\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-25",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.2 >> 7.2\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-26",
+     "title": "Chip",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.2 >> 7.2\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-27",
+     "title": "Edith",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 3.8 >> 6.8\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-28",
+     "title": "Akai",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 3.7 >> 6.7\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-29",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 3.7 >> 6.7\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-30",
+     "title": "Belerick",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 3.6 >> 6.6\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-31",
+     "title": "Gatotkaca",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 3.4 >> 6.4\nMagic Defense Growth: 2.5 >> 4",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-32",
+     "title": "Barats",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.5 >> 6",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-33",
+     "title": "Fredrinn",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4.5 >> 6",
+     "link": {
+      "type": "hero",
+      "slug": "fredrinn",
+      "name": "Fredrinn"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70a6d4a1-730d-43d2-a426-540ee3556a81-fredrinn-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-34",
+     "title": "Minotaur",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nPhysical Defense Growth: 4 >> 5.5",
+     "link": {
+      "type": "hero",
+      "slug": "minotaur",
+      "name": "Minotaur"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6108f191-9e14-4a5c-941e-884ec930a539-minotaur-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "War Cry",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want more sustained damage heroes that don't rely on basic attack to be able to use the new War Cry talent, but we also don't want some heroes to trigger its effects too quickly (like Hanabi and Kimmy. So we're changing its activation requirements.\nYou will now need to land 3 consecutive separate Basic Attack hits (multi-damage attacks now only count as 1 attack) or skill damage dealt on enemy heroes to activate War Cry.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "war-cry",
+      "name": "War Cry"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/b3f62a75-9c43-48aa-9fab-95ec54d80e99-war-cry-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Pandora's Box",
+     "type": "nerf",
+     "summary": null,
+     "body": "Renamed to Wishing Lantern.\nWe don't want the Wishing Lantern to deal too much damage against heroes with low defense.\n[Unique Passive - Seeker] (↓)\nPassive Trigger: 300 Magic Damage dealt >> 500 Magic Damage dealt (calculated before damage reduction)\nPassive Trigger: dealing True Damage equal to 1% of their Max HP >> dealing Magic Damage equal to 1% of their Max HP",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-12",
+     "title": "Twilight Armor",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 20 >> 15",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Blade Armor",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 90 >> 70",
+     "link": {
+      "type": "item",
+      "slug": "blade-armor",
+      "name": "Blade Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4e199f79-9e9a-4389-8afc-8cb2174ee7b4-blade-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Thunder Belt",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 20 >> 15\nMagic Defense: 20 >> 15",
+     "link": {
+      "type": "item",
+      "slug": "thunder-belt",
+      "name": "Thunder Belt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/175b5d05-d705-4d95-956e-78013df1b6f4-thunder-belt-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-4",
+     "title": "Cursed Helmet",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 25 >> 20",
+     "link": {
+      "type": "item",
+      "slug": "cursed-helmet",
+      "name": "Cursed Helmet"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4a0c4dab-752f-4146-b5de-6226ff138f8b-cursed-helmet-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-5",
+     "title": "Antique Cuirass",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 54 >> 40",
+     "link": {
+      "type": "item",
+      "slug": "antique-cuirass",
+      "name": "Antique Cuirass"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1fd3c5df-c6a8-4382-ac1a-4484aa92013a-antique-cuirass-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-6",
+     "title": "Oracle",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 25 >> 20\nMagic Defense: 25 >> 20",
+     "link": {
+      "type": "item",
+      "slug": "oracle",
+      "name": "Oracle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48c1019e-e2e9-488b-a697-d3ecf886ea92-oracle-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-7",
+     "title": "Athena's Shield",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 62 >> 48",
+     "link": {
+      "type": "item",
+      "slug": "athenas-shield",
+      "name": "Athena's Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/62552a1d-00ea-4082-bb56-56c96bf5b66a-athenas-shield-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-8",
+     "title": "Dominance Ice",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 70 >> 55\nAttack Speed Slow Duration: 3s >> 1s\nReduced Healing & Shield Duration: 3s >> 1s",
+     "link": {
+      "type": "item",
+      "slug": "dominance-ice",
+      "name": "Dominance Ice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/08c55092-7086-4e70-872c-1f1e9435977c-dominance-ice-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-9",
+     "title": "Black Ice Shield",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 22 >> 18\nAttack Speed Slow Duration: 3s >> 1s",
+     "link": {
+      "type": "item",
+      "slug": "black-ice-shield",
+      "name": "Black Ice Shield"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/df475a06-dee3-41fa-bc82-14a65b2ee0c4-black-ice-shield-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-10",
+     "title": "Immortality",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 20 >> 15",
+     "link": {
+      "type": "item",
+      "slug": "immortality",
+      "name": "Immortality"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/c63605df-9be1-4442-a2d1-8044438bd9a8-immortality-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-11",
+     "title": "Brute Force Breastplate",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 30 >> 23",
+     "link": {
+      "type": "item",
+      "slug": "brute-force-breastplate",
+      "name": "Brute Force Breastplate"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7655d446-68e2-4a02-9758-05489ab858ce-brute-force-breastplate-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-13",
+     "title": "Radiant Armor",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 52 >> 40",
+     "link": {
+      "type": "item",
+      "slug": "radiant-armor",
+      "name": "Radiant Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f22fe3c2-4dc6-42b9-9a4c-d9e1f81a84b9-radiant-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-14",
+     "title": "Magic Blade",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 24 >> 18",
+     "link": {
+      "type": "item",
+      "slug": "magic-blade",
+      "name": "Magic Blade"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/36929068-4443-4769-b808-912858a576f8-magic-blade-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-15",
+     "title": "Rose Gold Meteor",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 30 >> 23",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-16",
+     "title": "Silence Robe",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 30 >> 23",
+     "link": {
+      "type": "item",
+      "slug": "silence-robe",
+      "name": "Silence Robe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4580ec65-5d74-4094-8552-b58bf22fe984-silence-robe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-17",
+     "title": "Dreadnaught Armor",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 40 >> 30",
+     "link": {
+      "type": "item",
+      "slug": "dreadnaught-armor",
+      "name": "Dreadnaught Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/57785dfd-c978-40ca-bd91-050243dea8dd-dreadnaught-armor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-18",
+     "title": "Steel Legplates",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 45 >> 35",
+     "link": {
+      "type": "item",
+      "slug": "steel-legplates",
+      "name": "Steel Legplates"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/ec7d774d-73e1-4e90-a82b-01854b4e70db-steel-legplates-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-19",
+     "title": "Leather Jerkin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Physical Defense: 18 >> 14",
+     "link": {
+      "type": "item",
+      "slug": "leather-jerkin",
+      "name": "Leather Jerkin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/4b98f8fc-40fc-4506-9c1e-a4b5a9d8ddd2-leather-jerkin-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-20",
+     "title": "Magic Resist Cloak",
+     "type": "nerf",
+     "summary": null,
+     "body": "Magic Defense: 18 >> 14",
+     "link": {
+      "type": "item",
+      "slug": "magic-resist-cloak",
+      "name": "Magic Resist Cloak"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/379e669f-3868-4abc-bdd5-fb45fa5c2f53-magic-resist-cloak-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the Sky Piercer could be triggered by damage that wasn't dealt to heroes.",
+     "type": "fix",
+     "summary": "Fixed an issue where the Sky Piercer could be triggered by damage that wasn't dealt to heroes.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 03/29/2024 05:00:00 to 04/05/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 03/29/2024 05:00:00 to 04/05/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nYin, Terizla, Belerick, Kaja, Edith, Hylos, Atlas, Joy",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Lunox, Harith, Faramis, Moskov, Badang, Phoveus",
+     "body": "Lunox, Harith, Faramis, Moskov, Badang, Phoveus",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "khaleed": {
+   "passive": "Sand Walk",
+   "skill_1": "Desert Tornado",
+   "skill_2": "Quicksand Guard",
+   "ultimate": "Raging Sandstorm"
+  },
+  "alucard": {
+   "passive": "Pursuit",
+   "skill_1": "Groundsplitter",
+   "skill_2": "Whirling Smash",
+   "ultimate": "Fission Wave"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "uranus": {
+   "passive": "Radiance",
+   "skill_1": "Ionic Edge",
+   "skill_2": "Transcendent Ward",
+   "ultimate": "Consecration"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "johnson": {
+   "passive": "Electro Airbag",
+   "skill_1": "Impact Wrench",
+   "skill_2": "Electromagnetic Waves",
+   "ultimate": "Full Throttle"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "terizla": {
+   "passive": "Body of Smith",
+   "skill_1": "Revenge Strike",
+   "skill_2": "Execution Strike",
+   "ultimate": "Penalty Zone"
+  },
+  "carmilla": {
+   "passive": "Vampire Pact",
+   "skill_1": "Crimson Flower",
+   "skill_2": "Bloodbath",
+   "ultimate": "Curse of Blood"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  },
+  "hilda": {
+   "passive": "Blessing of Wilderness",
+   "skill_1": "Combat Ritual",
+   "skill_2": "Art of Hunting",
+   "ultimate": "Power of Wildness"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "khufra": {
+   "passive": "Spell Curse",
+   "skill_1": "Tyrant's Revenge",
+   "skill_2": "Bouncing Ball",
+   "ultimate": "Tyrant's Rage"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "fredrinn": {
+   "passive": "Crystalline Armor",
+   "skill_1": "Piercing Strike",
+   "skill_2": "Brave Assault",
+   "ultimate": "Energy Eruption",
+   "skill_4": "Appraiser's Wrath"
+  },
+  "minotaur": {
+   "passive": "Rage Incarnate",
+   "skill_1": "Despair Stomp",
+   "skill_2": "Motivation Roar",
+   "ultimate": "Minoan Fury"
+  }
+ }
+}

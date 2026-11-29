@@ -83,6 +83,34 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/lolita.webp)Lolita60.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 -   [![](/images/heroes/franco.webp)Franco46.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html)April 22, 2026_▲_Buff
+
+#### Unique Passive - Fortress Shield_▲_
+
+-   Effect Range3.5→5
+
+#### Unique Passive - Lifebane_▲_
+
+-   Effect Range3.5→5
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_◆_Adjusted
+
+Increased the range of the equipment's Healing Reduction effect, and reduced the Hybrid Defense range to match it.
+
+#### Unique Passive - Fortress Shield_▼_
+
+-   Trigger Range5 units→3.5 units
+
+#### Unique Passive - Lifebane_▲_
+
+-   EffectReduces attacker's HP Regen when taking damage→Reduces HP Regen of enemies within 3.5 units
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html)November 4, 2025_◆_Adjusted
+
+We aim to enhance this equipment's versatility, allowing tank players to choose this equipment against all heroes to reduce enemy healing effectiveness, rather than targeting only Attack Speed based heroes.
+
 ## Story
 
 > A shield kept in Swan Castle, a reminder of the gallant past of Prince Alvin, who gave up his throne for love.

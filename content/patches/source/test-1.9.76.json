@@ -1,0 +1,92 @@
+{
+ "server": "test",
+ "version": "1.9.76",
+ "slug": "1-9-76-advanced",
+ "title": "Patch Notes 1.9.76",
+ "summary": "Advanced Server update refining Yi Sun-shin and reverting several prior hero, Starlium Scythe and Inspire tests.",
+ "released": "2025-04-10",
+ "sourceUpdated": "2026-06-25T04:40:18.517Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "yi-sun-shin",
+     "title": "Yi Sun-shin",
+     "type": "adjust",
+     "summary": "As Yi Sun-shin is an Assassin, we want to further optimize his skill control experience while removing some of the newly added mechanics for balance. [Passive] (↓) Removed the HP restoration effect from the first Enhanced Basic Attack.",
+     "body": "As Yi Sun-shin is an Assassin, we want to further optimize his skill control experience while removing some of the newly added mechanics for balance.\n[Passive] (↓)\nRemoved the HP restoration effect from the first Enhanced Basic Attack.\n[Skill 2] (~)\nSignificantly reduced arrow shooting skill backswing. This skill no longer slows enemies hit.\n[Ultimate] (↑)\nWeapon Mastery now triggers earlier: Triggers upon cannon shots hitting the target >> Triggers upon the Turtle Ship is commanded to charge\n[Valir] (↑)\n[Skill 1] (↑)\nRecharge Time: 10s >> 9s\n[Gord] (↑)\nGord's Skill 2 deals insufficient damage in the late game, so we've decided to increase its damage in the mid-to-late game. [Skill 2] (↑) Base Damage: 30-80 (+ 12% of Total Magic Power) >> 30-80 (+ 14% of Total Magic Power)\n[Natan] (↑)\nPartially reverted the previous nerf to Base Attack.\n[Attributes] (↑)\nBase Attack: 103 >> 107\n[Cecilion] (↓)\n[Skill 1] (↓)\nBase Damage: 85-185 >> 85-170 Destination Damage: 170-370 >> 170-340\n[Fredrinn] (↓)\n[UItimate] (↓)\nCooldown: 8-4s >> 8-5s\n[Balmond] (↓)\nSlightly reverted some previous attribute adjustments, reducing the enhancement to Skill 2 (Balmond still receives an overall buff.) [Skill 2] Damage: 25-75 + 25% of Total Physical Attack + 3% of Extra HP >> 25-50 + 25% of Total Physical Attack + 2% of Extra HP\n[Lolita] (~)\nThe adjustments made to Lolita did not meet our expectations, so we have reverted her changes.\n[Gatotkaca] (~)\nThe adjustments made to Gatotkaca did not meet our expectations, so we have reverted his changes. We believe adjustments made to the following heroes need more time for verification, so we are temporarily reverting these changes. Don't worry - these adjustments will return in the next patch. Affected heroes: Helcurt, Aamon, Arlott, Minsitthar, Rafaela, Lesley, and Ixia.",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "starlium-scythe",
+     "title": "Starlium Scythe",
+     "type": "adjust",
+     "summary": "This week, we are temporarily reverting the changes made to Starlium Scythe.",
+     "body": "This week, we are temporarily reverting the changes made to Starlium Scythe.",
+     "link": {
+      "type": "item",
+      "slug": "starlium-scythe",
+      "name": "Starlium Scythe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/726b8c77-a98e-40e4-ac18-fd5efc027071-starlium-scythe-icon-1242-1.png"
+    },
+    {
+     "id": "battle-spell-adjustment",
+     "title": "Battle Spell Adjustment",
+     "type": "info",
+     "summary": null,
+     "body": "Battle Spell Adjustment",
+     "link": {
+      "type": "item",
+      "slug": "battle-spell-adjustment",
+      "name": "Battle Spell Adjustment"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "inspire",
+     "title": "Inspire",
+     "type": "adjust",
+     "summary": "This week, we are temporarily reverting the changes made to Inspire.",
+     "body": "This week, we are temporarily reverting the changes made to Inspire.",
+     "link": {
+      "type": "spell",
+      "slug": "inspire",
+      "name": "Inspire"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/33eefc8b-e521-4cca-93c7-ea36fd9579ca-inspire-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  }
+ }
+}

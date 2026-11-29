@@ -27,7 +27,7 @@ Ban rate
 
 30.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,62 @@ Kaja hurls a Primal Lightning Lasso at the target area. After a 0.5s delay, all 
 
 While active, Kaja can drag the lasso, shrinking its radius and pulling enemies at the boundary along with him (does not interrupt their skills).
 
+## Kaja patch history
+
+#### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#kaja)November 11, 2026_▲_Buff
+
+Adjusted how enemy heroes can respond to Kaja's Ultimate. They now have more time to leave the area before the Ultimate takes effect, but can no longer use Control Immunity skills to avoid the area restriction.
+
+We've added more ways for Kaja to stay in his Soaring state longer and increased his mobility while Soaring.
+
+#### ![](/images/mlbb/skills/kaja-2.webp)Skill 2_▲_
+
+-   Increased Kaja's turning speed while Soaring for more responsive controls.
+-   New Effect: While Soaring, enhanced Basic Attacks extend the state's duration slightly when they hit enemies.
+-   New Effect: While Soaring, hitting enemy minions with Skill 2 now also extends the state's duration.
+
+#### ![](/images/mlbb/skills/kaja-3.webp)Ultimate_◆_
+
+-   Slightly increased the Ultimate's delay.
+-   New Effect: Targets with Control Immunity can no longer escape the Ultimate's area when it takes effect.
+
+#### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#kaja)September 16, 2026_▲_Buff
+
+Slightly increased Kaja's HP Regen.
+
+#### ![](/images/mlbb/skills/kaja-1.webp)Skilll 1_▲_
+
+-   Cooldown7s→5.5s
+-   Kaja now gains additional HP Regen equal to 45% of his Total Magic Power.
+
+#### [Patch 2.1.95](https://boostmlbb.ru/en/patches/2-1-95.html#kaja)August 4, 2026_✦_Revamp
+
+Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.
+
+In this revamp design for Kaja, we've optimized the following points based on player feedback:
+
+1\. Revamped the much-discussed Skill 2 into \[Soaring Wings\], granting Kaja the ability to fly and ignore obstacles.
+
+2\. Upgraded his Ultimate from a single-target suppress to an AOE restraint. His new Ultimate, \[Divine Binding\], can now restrain and continuously drag multiple enemies at once.
+
+#### ![](/images/mlbb/skills/kaja-0.webp)Passive - Wings of Lightning
+
+-   Kaja's skill damage inflicts \[Paralysis\] on enemies, briefly slowing them and reducing their damage.
+
+#### ![](/images/mlbb/skills/kaja-1.webp)Skill 1 - Ring of Order
+
+-   Kaja summons a ring of Primal Lightning, dealing damage to enemies while recovering HP.
+
+#### ![](/images/mlbb/skills/kaja-2.webp)Skill 2 - Soaring Wings
+
+-   Kaja dashes to the target, dealing damage and knocking them back before entering the \[Soaring\] state, which reduces this skill's cooldown. Hitting a hero or creep extends the state's duration.
+
+#### ![](/images/mlbb/skills/kaja-3.webp)Ultimate - Divine Binding
+
+-   Kaja hurls a lasso at the target area, restraining enemy heroes within. Can drag to shrink its radius while the skill is active.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Kaja counters
 
 ### Who counters Kaja
@@ -378,3 +434,7 @@ Tier B, #30 of 133 heroes and #6 among supports. The tier counts how often the h
 What is the best build for Kaja?
 
 The most popular ranked build: Thunder Belt, Fleeting Time and Dominance Ice as core items, the Support emblem with Agility, Wilderness Blessing and Quantum Charge, and Flicker. It wins 55.79% of matches.
+
+When was Kaja last changed?
+
+In patch 2.2.23 (November 11, 2026) Kaja was buffed.

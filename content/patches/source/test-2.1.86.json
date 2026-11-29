@@ -1,0 +1,418 @@
+{
+ "server": "test",
+ "version": "2.1.86",
+ "slug": "2-1-86-advanced",
+ "title": "Patch Notes 2.1.86",
+ "summary": "Advanced server update focused on Revamped Kaja, Ruby, Zhuxin, Aulus, Aurora, Ling, Masha, Chaos Clash, and system highlight changes.",
+ "released": "2026-05-29",
+ "sourceUpdated": "2026-06-25T03:58:20.721Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "buff",
+     "summary": "Adjusted Aulus's damage composition, making him more threatening to low-HP targets while improving his pursuit capabilities. [Passive] (↑) Enhanced Basic Attack Damage: 75% Total Physical Attack + (4 + (0.4* hero Level))% target's Max HP >> (120 + 20 * hero Level) (+75% Total Physical Attack)",
+     "body": "Adjusted Aulus's damage composition, making him more threatening to low-HP targets while improving his pursuit capabilities.\n[Passive] (↑)\nEnhanced Basic Attack Damage: 75% Total Physical Attack + (4 + (0.4* hero Level))% target's Max HP >> (120 + 20 * hero Level) (+75% Total Physical Attack)\n[Skill 2] (↑)\nDash Distance: 2.8 >> 3.2",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": "Slightly reduced the skill cooldown in the early-to-mid game. [Skill 1] (↑) Cooldown: 6-4s >> 5-4s",
+     "body": "Slightly reduced the skill cooldown in the early-to-mid game.\n[Skill 1] (↑)\nCooldown: 6-4s >> 5-4s\n[Skill 2] (↑)\nCooldown: 12-8s >> 10-8s",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "cici",
+     "title": "Cici",
+     "type": "buff",
+     "summary": "[Passive] (↑) Stack Removal: 1 stack reduced every 0.3s >> 1 stack reduced every 0.5s",
+     "body": "[Passive] (↑)\nStack Removal: 1 stack reduced every 0.3s >> 1 stack reduced every 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "nerf",
+     "summary": "Slightly reduced the hero's mobility. [Skill 2] (↓) Cooldown: 13-10.5s >> 14-11.5s",
+     "body": "Slightly reduced the hero's mobility.\n[Skill 2] (↓)\nCooldown: 13-10.5s >> 14-11.5s",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "adjust",
+     "summary": "Optimized the hero's skill casting experience and reverted some buffs from last week. Adjusted the damage composition of the combo skills. [Passive] (↑) Removed the delay on the hero's Passive energy recovery.",
+     "body": "Optimized the hero's skill casting experience and reverted some buffs from last week. Adjusted the damage composition of the combo skills.\n[Passive] (↑)\nRemoved the delay on the hero's Passive energy recovery.\n[Skill 1] (↓)\nCooldown: 7.8-5s >> 8.5-5s\n[Skill 2] (~)\nReduced the skill's foreswing time.\nDamage: 165-270 (+55%-90% Extra Physical Attack) >> 150-255 (+50%-85% Extra Physical Attack)\n[1st + 2nd Combo Skill] (↑)\nDamage: 1 times Crimson Maple Damage >> 2.5 times Crimson Maple Damage\n[2nd + 1st Combo Skill] (↓)\nDamage: 4 times Crimson Maple Damage >> 3.5 times Crimson Maple Damage",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "kaja",
+     "title": "Kaja",
+     "type": "buff",
+     "summary": "Optimized the control experience of Revamped Kaja's Skill 2 (Soaring State). [Skill 2] (↑) Cooldown: 17-14s >> 15-12s",
+     "body": "Optimized the control experience of Revamped Kaja's Skill 2 (Soaring State).\n[Skill 2] (↑)\nCooldown: 17-14s >> 15-12s\nReduced the turn speed limit after soaring.\nOptimized the control experience of Skill 2 and reduced the foreswing and backswing.\nCooldown after Soaring: 4s at all levels >> 4-3s\nFlight Duration Increase on Hit: 2.6-3.6s >> 2.6s at all levels\nNew Effect: Hitting an ally also increases flight duration (no other effects).\n[Ultimate] (↑)\nIncreased the speed at which the lasso follows Kajas movement.",
+     "link": {
+      "type": "hero",
+      "slug": "kaja",
+      "name": "Kaja"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16836116-6595-43ee-a747-c2604a0df0ab-kaja-head-icon-1242-1.png"
+    },
+    {
+     "id": "kalea",
+     "title": "Kalea",
+     "type": "adjust",
+     "summary": "Adjusted the hero's damage curve by reducing early-game damage and increasing late-game damage. [Passive] (~) Base Damage of the Second Basic Attack: 200 >> 140 (+ 8*Hero Level)",
+     "body": "Adjusted the hero's damage curve by reducing early-game damage and increasing late-game damage.\n[Passive] (~)\nBase Damage of the Second Basic Attack: 200 >> 140 (+ 8*Hero Level)\nBase Damage of the Third Enhanced Basic Attack: 100 >> 70 (+ 4*Hero Level)",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "nerf",
+     "summary": "Slightly reduced the hero's early-game farming speed and mid-to-late-game durability during the Ultimate. [Skill 1] (↓) Damage Increase Against Creeps: 60% >> 40%",
+     "body": "Slightly reduced the hero's early-game farming speed and mid-to-late-game durability during the Ultimate.\n[Skill 1] (↓)\nDamage Increase Against Creeps: 60% >> 40%\n[Ultimate] (↓)\nHybrid Defense Boost: 30-110 >> 30-90",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "ling",
+     "title": "Ling",
+     "type": "buff",
+     "summary": "Slightly improved the hero's early-game jungling clear speed and damage. [Attribute] (↑) Basic Attack Speed: 1.02 >> 1.15",
+     "body": "Slightly improved the hero's early-game jungling clear speed and damage.\n[Attribute] (↑)\nBasic Attack Speed: 1.02 >> 1.15\n[Skill 2] (↑)\nCooldown: 2.5s >> 2s\nEnergy Cost: 35 >> 30",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    },
+    {
+     "id": "masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": "Fixed an issue where Masha would recover more HP than expected in certain situations. We also fixed an issue where her Skill 2 could Crit and adjusted her damage composition. [Passive] (~) Feral Regen: 15% of Max HP >> 10% of Max HP",
+     "body": "Fixed an issue where Masha would recover more HP than expected in certain situations. We also fixed an issue where her Skill 2 could Crit and adjusted her damage composition.\n[Passive] (~)\nFeral Regen: 15% of Max HP >> 10% of Max HP\nExtra Damage: 2-8 (+ 1% Extra Physical Attack)% of target's Max HP as Physical Damage >> 1-4 (+3% Extra Physical Attack)% of target's Max HP as Physical Damage\n[Skill 2] (↓)\nCooldown: 8-5s >> 9-7s",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "odette",
+     "title": "Odette",
+     "type": "nerf",
+     "summary": "With the double bonus of Skill 1's slow effect and Skill 2s immobilize effect, Odette's movement speed during her Ultimate was a bit too fast, so we have reduced it. We have also optimized the interval between the two casts of her Ultimate to prevent accidental interruption. [Ultimate] (↓) Slow Effect during Ultimate: 20% >> 40%",
+     "body": "With the double bonus of Skill 1's slow effect and Skill 2s immobilize effect, Odette's movement speed during her Ultimate was a bit too fast, so we have reduced it. We have also optimized the interval between the two casts of her Ultimate to prevent accidental interruption.\n[Ultimate] (↓)\nSlow Effect during Ultimate: 20% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "odette",
+      "name": "Odette"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f3cafe9a-4dea-4f8d-abf9-0609caf9d20b-odette-head-icon-1242-1.png"
+    },
+    {
+     "id": "ruby",
+     "title": "Ruby",
+     "type": "buff",
+     "summary": "[Skill 1] 1(↑) Scythe Damage: 280-480 (+100% Total Physical Attack) >> 280-480 (+110% Total Physical Attack) Shockwave Damage: 140-240 (+50% Total Physical Attack) >> 140-240 (+ 55% Total Physical Attack)",
+     "body": "[Skill 1] 1(↑)\nScythe Damage: 280-480 (+100% Total Physical Attack) >> 280-480 (+110% Total Physical Attack)\nShockwave Damage: 140-240 (+50% Total Physical Attack) >> 140-240 (+ 55% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "ruby",
+      "name": "Ruby"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/49517c2e-1435-4751-8123-2f9ee98437d1-ruby-head-icon-1242-1.png"
+    },
+    {
+     "id": "suyou",
+     "title": "Suyou",
+     "type": "nerf",
+     "summary": "Reduced the hero's early-to-mid-game damage output. [Skill 2] (↓) Base Damage (Tap): 300-492 >> 280-440",
+     "body": "Reduced the hero's early-to-mid-game damage output.\n[Skill 2] (↓)\nBase Damage (Tap): 300-492 >> 280-440\nBase Damage of the First 2 Strikes (Hold): 250-410 >> 225-365\nBase Damage of the Final Strike (Hold): 400-656 >> 360-584",
+     "link": {
+      "type": "hero",
+      "slug": "suyou",
+      "name": "Suyou"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/742210bd-dd1b-4574-84e6-f1ab3b11b218-suyou-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "buff",
+     "summary": "[Passive] (↑) Mana Regen from Each Crimson Butterfly: 4% >> 5%",
+     "body": "[Passive] (↑)\nMana Regen from Each Crimson Butterfly: 4% >> 5%",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "a-other-battlefield-adjustments",
+     "title": "A. Other Battlefield Adjustments",
+     "type": "info",
+     "summary": "[Mythical Honor Battlefield]",
+     "body": "[Mythical Honor Battlefield]",
+     "link": {
+      "type": "system",
+      "slug": "a-other-battlefield-adjustments",
+      "name": "A. Other Battlefield Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-hero-adjustments",
+   "title": "Battlefield Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "cecilion",
+     "title": "Cecilion",
+     "type": "buff",
+     "summary": "[Passive] (↑) Max Mana Increase and Mana Regen Upon Skill Hit: 10 >> 12",
+     "body": "[Passive] (↑)\nMax Mana Increase and Mana Regen Upon Skill Hit: 10 >> 12",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "vale",
+     "title": "Vale",
+     "type": "nerf",
+     "summary": "Removed the adjustments to Vale.",
+     "body": "Removed the adjustments to Vale.",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "a-highlights-notification",
+     "title": "A. Highlights Notification",
+     "type": "new",
+     "summary": "[Update Content] We've optimized the visual effects for the secondary notification area and for teammates giving each other Likes. Additionally, the main and secondary notification areas will no longer display the same highlights.",
+     "body": "[Update Content]\nWe've optimized the visual effects for the secondary notification area and for teammates giving each other Likes.\nAdditionally, the main and secondary notification areas will no longer display the same highlights.\nAdded new hero-exclusive highlights and brand-new highlights notification voice-overs.",
+     "link": {
+      "type": "system",
+      "slug": "a-highlights-notification",
+      "name": "A. Highlights Notification"
+     },
+     "image": null
+    },
+    {
+     "id": "b-season-achievements",
+     "title": "B. Season Achievements",
+     "type": "info",
+     "summary": "[Update Content] In the new season, you can carry over the highest-level Style Plate for each lane from the previous season. Weve added more Season Achievement tasks and optimized the completion requirements for some existing tasks.",
+     "body": "[Update Content]\nIn the new season, you can carry over the highest-level Style Plate for each lane from the previous season.\nWeve added more Season Achievement tasks and optimized the completion requirements for some existing tasks.\nYou can view the highlight icons and trigger requirements for completing tasks on the Achievement Details screen.",
+     "link": {
+      "type": "system",
+      "slug": "b-season-achievements",
+      "name": "B. Season Achievements"
+     },
+     "image": null
+    },
+    {
+     "id": "c-other-adjustments",
+     "title": "C. [Other Adjustments",
+     "type": "info",
+     "summary": "[Hero Difficulty Rating Update] To provide more accurate hero roles and in-match difficulty references, we've re-evaluated and updated the difficulty ratings for most heroes on the Official Server. The new ratings will better reflect the current match environment. The specific changes have been synced to each heros details screen. Please feel free to check them out.",
+     "body": "[Hero Difficulty Rating Update]\nTo provide more accurate hero roles and in-match difficulty references, we've re-evaluated and updated the difficulty ratings for most heroes on the Official Server. The new ratings will better reflect the current match environment.\nThe specific changes have been synced to each heros details screen. Please feel free to check them out.\n[Supreme Medal]\nWe've optimized the art presentation of the Supreme Medal and Supreme MVP, and reverted the previous art quality optimization for existing Medals.\n[Beta Feature Testing]\nWe will be conducting a beta feature test for some players on certain servers this week. Some Highlight-related system features will be temporarily unavailable for affected players. Thank you for your understanding.",
+     "link": {
+      "type": "system",
+      "slug": "c-other-adjustments",
+      "name": "C. [Other Adjustments"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "chaos-clash",
+     "title": "Chaos Clash",
+     "type": "info",
+     "summary": "[Update Content] [Random Event] [Chip]: Creates 4 portals on the battlefield at the start of the match. They continuously shrink toward the inner [Playzone] as the match progresses, forcing players to decide whether to use this mobility advantage.",
+     "body": "[Update Content]\n[Random Event]\n[Chip]: Creates 4 portals on the battlefield at the start of the match. They continuously shrink toward the inner [Playzone] as the match progresses, forcing players to decide whether to use this mobility advantage.\nAdjusted the frequency of Estes' healing effect by reducing its trigger probability in combat rounds.\n[Buff Adjustments]\n[Super Sky Piercer] & [Super Thunder Belt]: Grants an extra 2,000 Gold when acquiring the buff.",
+     "link": {
+      "type": "other",
+      "slug": "chaos-clash",
+      "name": "Chaos Clash"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "kaja": {
+   "passive": "Wrath Sanction",
+   "skill_1": "Ring of Order",
+   "skill_2": "Lightning Bomb",
+   "ultimate": "Divine Judgment"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "odette": {
+   "passive": "Lakeshore Ambience",
+   "skill_1": "Avian Authority",
+   "skill_2": "Blue Nova",
+   "ultimate": "Swan Song"
+  },
+  "ruby": {
+   "passive": "Let's Dance!",
+   "skill_1": "Be Good!",
+   "skill_2": "Don't Run, Wolf King!",
+   "ultimate": "I'm Offended!"
+  },
+  "suyou": {
+   "passive": "Transient Immortal",
+   "skill_1": "Blade Surge",
+   "skill_2": "Soul Sever",
+   "ultimate": "Evil Queller"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  }
+ }
+}

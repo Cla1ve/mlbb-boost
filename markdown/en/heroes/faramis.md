@@ -27,7 +27,7 @@ Ban rate
 
 0.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,45 @@ Cooldown **90 Mana Cost: 150 s**
 
 Faramis turns his surroundings into the Nether Realm for 6s. Allied heroes within (including himself) enter the Specter state, gaining 400 (+ 10 (+5% Total Magic Power)%) extra HP and 50% extra Movement Speed for 1s. When the Specter state breaks, heroes within clear all debuffs and enter a brief Resurrection state for 1.3s. The Specter state immediately ends if the allied hero leaves the Nether Realm.
 
+## Faramis patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#faramis)March 11, 2026_◆_Adjusted
+
+To align with the adjustments to Mage attributes and Mana Costs, we've adjusted the Ultimate's early and late game cooldown.
+
+#### Attributes_▲_
+
+-   Base HP2422→2500
+-   HP Growth181→185
+-   Physical Defense Growth4.2→4.5
+-   Movement Speed245→240
+
+#### ![](/images/mlbb/skills/faramis-1.webp)Skill 1_▼_
+
+-   Mana Cost70-120→85-135
+
+#### ![](/images/mlbb/skills/faramis-2.webp)Skill 2_▼_
+
+-   Mana Cost45-70→60-90
+
+#### ![](/images/mlbb/skills/faramis-3.webp)Ultimate_◆_
+
+-   Cooldown80s at all levels→90-70s
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#faramis)November 4, 2025_▲_Buff
+
+Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP support for allies more timely.
+
+#### ![](/images/mlbb/skills/faramis-2.webp)Skill 2_▲_
+
+-   Mana Cost75-125→45-70
+
+#### ![](/images/mlbb/skills/faramis-3.webp)Ultimate_▲_
+
+-   Note: Removed the foreswing.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Faramis counters
 
 ### Who counters Faramis
@@ -381,3 +420,7 @@ Tier D, #118 of 133 heroes and #29 among mages. The tier counts how often the he
 What is the best build for Faramis?
 
 The most popular ranked build: Glowing Wand, Lightning Truncheon and Divine Glaive as core items, the Mage emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 57.79% of matches.
+
+When was Faramis last changed?
+
+In patch 2.1.61 (March 11, 2026) Faramis was adjusted.

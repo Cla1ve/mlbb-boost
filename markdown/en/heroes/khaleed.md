@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -330,6 +330,23 @@ Khaleed rides the sandstorm and charges toward a designated location, dealing 10
 
 Upon reaching the destination, Khaleed will smash the ground, dealing 450 (+160% Total Physical Attack) Physical Damage to enemies in the area and stunning them for 1s, and fully charge his Desert Power.
 
+## Khaleed patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#khaleed)June 17, 2026_◆_Adjusted
+
+Reduced the hero's early to mid game burst capability, and increased his durability to improve overall balance.
+
+#### ![](/images/mlbb/skills/khaleed-1.webp)Skill 1_▼_
+
+-   Damage200-400 (+ 140% of Total Physical Attack)→175-400 (+ 130% of Total Physical Attack)
+-   Damage on Minions50%-75%→60%-85%
+
+#### ![](/images/mlbb/skills/khaleed-2.webp)Skill 2_▲_
+
+-   Cooldown22-17s→18-13s
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Khaleed counters
 
 ### Who counters Khaleed
@@ -381,3 +398,7 @@ Tier D, #116 of 133 heroes and #39 among fighters. The tier counts how often the
 What is the best build for Khaleed?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Chastise Pauldron as core items, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast, and Flicker. It wins 55.73% of matches.
+
+When was Khaleed last changed?
+
+In patch 2.1.88 (June 17, 2026) Khaleed was adjusted.

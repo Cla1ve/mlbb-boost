@@ -1,0 +1,1209 @@
+{
+ "server": "test",
+ "version": "2.2.18",
+ "slug": "2-2-18-advanced",
+ "title": "Patch Notes 2.2.18 — Advance Server",
+ "summary": "",
+ "released": "2026-09-11",
+ "sourceUpdated": "2026-09-29T04:45:29.962Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on September 11, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "As these hero adjustments involve updates to skill effects, corresponding skins are still being optimized. The following hero's skins are temporarily unavailable: Lunox.\n> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: Classic Akai (↑), Lunox (↑), and Xavier (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Classic Akai (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "We've slightly increased Classic Akai's damage and adjusted his Ultimate's knockback frequency to match that of the current Akai.\n[Passive] (↑)\nExtra Basic Attack Damage Based on Max HP: 2% >> 3%\n[Skill 2] (↑)\nShield's Damage: 2% Max HP >> 3% Max HP\n[Ultimate] (↑)\nIncreased the Ultimate's knockback frequency.",
+     "link": {
+      "type": "hero",
+      "slug": null,
+      "name": "Classic Akai"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Classic Zilong (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "We've noticed that Classic Zilong was a bit too strong, even proving hard to handle in Classic mode. As a result, we've reduced his damage and how often he gains Control Immunity.\nThat said. Even after these adjustments, Classic Zilong can still pick off enemy heroes amid the chaos of battle.\n[Passive] (↓)\nDamage of Enhanced Basic Attack: 450 (+150% Total Physical Attack) >> 300 (+ 120% Total Physical Attack)\n[Ultimate] (↓)\nCooldown: 35-27s >> 48-40s",
+     "link": {
+      "type": "hero",
+      "slug": null,
+      "name": "Classic Zilong"
+     },
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Belerick (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Belerick's Skill 1 cast frequency was too high. Therefore, we've increased its cooldown.\n[Skill 1] (↓)\nCooldown: 8-6s >> 10-8s",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Eudora (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Eudora was too oppressive in the early to mid game, so we've reduced her Ultimate's damage at all levels.\n[Ultimate] (↓)\nCenter Area Damage: 600-1000 (+160% Total Magic Power) >> 540-900 (+145% Total Magic Power)\nDamage Outside the Center Area: 300-500 (+ 100% Total Magic Power) >> 270-450 (+ 90% Total Magic Power)\nDelayed Damage: 330-550 (+110% Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-6",
+     "title": "Lunox (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Lunox's Passive kicked in too late and didn't have many good items to pair with it, so we've simplified her Passive.\nWe've also increased the early-game damage of Lunox's Skill 2 and improved the control feel of her Ultimate to ensure she has enough damage output in the early-to-mid game.\nWe've also removed the area damage dealt to nearby enemies after using her Ultimate (Power of Chaos) to dash, in order to keep her balanced. Since we didn't want Lunox to lose out on damage when dashing backward or sideways, we've shifted that damage into Skill 2 and her Passive instead.\n[Passive] (↑)\nWhen the balance is shifted to the Power of Order, immediately gain 10% Magic Penetration.\nWhen the balance is shifted to the Power of Chaos, immediately gain 10% Spell Vamp.\n[Skill 2 (Power of Chaos)] (↑)\nExtra Percentage Damage: 2.5%-5% >> 3.5%-5%\nPercentage of Extra Damage to Creeps: 1.5%-3% >> 2.1%-3%\n[Ultimate (Power of Chaos)] (↓)\nRemoved the damage dealt to nearby enemies after the dash.\nReduced the dash's foreswing time by 50%.",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-7",
+     "title": "Masha (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "We want Masha's Passive to scale more with her level.\n[Passive] (~)\nExtra Physical Attack Bonus: (2% Extra Physical Attack)% Physical Damage Based on Max HP >> (1% Extra Physical Attack)% Physical Damage Based on Max HP\nLevel Growth Bonus: 0.15% Physical Damage Based on Max HP per level >> 0.3% Physical Damage Based on Max HP per level",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-8",
+     "title": "Rafaela (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Rafaela's Skill 1 cast frequency and Movement Speed income were too high. We've increased Skill 1's cooldown and reduced the conversion efficiency of Skill 2's Movement Speed bonus.\n[Skill 1] (↓)\nCooldown: 5-3s >> 5s at all levels\n[Skill 2] (↓)\nThe Movement Speed bonus increases by 1% for every 10 Magic Power >> The Movement Speed bonus increases by 1% for every 15 Magic Power",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-9",
+     "title": "Xavier (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "To help Xavier deal more substantial AOE damage in team fights, we've shifted the damage of Skill 2 (Mystic Barrier) to the activation of Mystic Field. We've also smoothed out the movement speed boost from his Passive to improve his mobility.\n[Passive] (↑)\nMovement Speed Bonus: 50% >> 60%. The bonus now decays more slowly.\n[Skill 2] (↑)\nRemoved Mystic Barrier's direct damage.\nMystic Field Damage: 220-345 (+65% Total Magic Power) >> 440-690 (+130% Total Magic Power)\nFixed an issue where Mystic Field Damage could not trigger the passive's Movement Speed bonus.",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-004",
+   "title": "A. New Custom Setups",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-004-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "To better accommodate player preferences, we've added custom Setups for the left-hand medium and large buttons in the Custom UI.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "B. System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Controls Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Removed the [Additional] option from Attack Method due to its low usage rate.\nPlayers who previously selected the [Additional] mode will automatically switch to the [Advanced] mode.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-007",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-007-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test, we've made adjustments to a large number of Card Brawl cards, including value adjustments to several existing cards. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-2",
+     "title": "New Cards & Effect Adjustments",
+     "type": "new",
+     "summary": null,
+     "body": "New Cards & Effect Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-3",
+     "title": "God of War",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen the Ultimate is cast and enters cooldown, grants Control Immunity for 4s, plus 50 Physical Defense and 50 Magic Defense for 8s. A kill or assist against an enemy hero reduces the remaining cooldown of the Ultimate and this effect by 15%. Cooldown: 40s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-4",
+     "title": "Dark Orb",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nDamaging an enemy hero with a skill launches 1 homing Planetary Sphere toward them. Each Sphere deals 600 Magic Damage to the first enemy hit. Its damage increases by 7.5% for every unit traveled, up to 150%. After traveling more than 10 units, it also stuns any enemy hero hit for 1.5s. Cooldown: 15s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-5",
+     "title": "Moon Arrow",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nEach Basic Attack summons 3 Split Arrows to strike other nearby enemies. If there are no other nearby targets, no Split Arrows are summoned. Each Split Arrow deals 35% of the Basic Attack's damage and applies Attack Effects at 35% effectiveness.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-6",
+     "title": "Moon Blessing",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nBasic Attacks deal extra Magic Damage equal to 2% of the target's Max HP. With a 25% chance, fire 1 extra missile, dealing 100 Magic Damage to the target and triggering full Attack Effects.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-7",
+     "title": "Vengeful Chains",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nInflicting a control effect on enemy heroes within 4.5 units creates a binding field for 3s. Neither the caster nor the enemies inside can leave. While the field lasts, gain 20 Physical Defense, 20 Magic Defense, and a 500 shield for each enemy hero bound (up to 3). Cooldown: 20s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-8",
+     "title": "Planets Attack",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nCasting a hero skill has a 50% chance to summon 5 Starlit Spheres that last 10s. Each Starlit Sphere automatically attacks the nearest enemy hero, dealing 400 Adaptive Damage each.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-9",
+     "title": "Tai Chi",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nCasting a hero skill grants a 1000 shield for 6s. Gaining a new shield refreshes the duration of the old one. All damage dealt increases by 10% while the shield is active.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-10",
+     "title": "Second Wind",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nTaking fatal damage triggers the Second Wind state, resetting the cooldowns of all normal skills, recovering HP to 100% Max HP, and increasing Movement Speed by 40%. During this state, loses 10%/15%/20%/25% Max HP in sequence every 0.5s, dying when HP reaches 0. A kill or assist during this state reduces the respawn time after this death by 70%. While this effect is on cooldown, each enemy hero kill reduces its current cooldown by 10s, down to a minimum of 20s. Cooldown: 60s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-11",
+     "title": "Supreme Sorcery",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen the Ultimate is cast and enters cooldown, its remaining cooldown is randomly reduced by one of the following amounts: 30% (40% chance), 50% (30% chance), 70% (20% chance), or 95% (10% chance).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-12",
+     "title": "Firestarter",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nOn hit, applies 1 stack of Burn to the target, up to 10 stacks. Each target can gain up to 1 stack per second. Applying another stack refreshes the effect's duration to 5s. Each stack deals 25 (+0.25% target's Max HP) Magic Damage per second. At 10 stacks, this damage converts to True Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-13",
+     "title": "Starlit Hourglass",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nCasting a hero skill randomly triggers one of the following: the remaining cooldowns of all normal skills are reduced by 1s (45% chance), 2s (30% chance), or 3s (20% chance); or the hero gains Transcendence for 5s (5% chance). While in Transcendence, the cooldown recovery speed of all hero skills increases to 300%. This effect can trigger up to 1 time per second.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-14",
+     "title": "Overflow Damage",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nDamaging an enemy hero whose HP is below 50% marks them for 3s. When the mark expires, it detonates, dealing True Damage to the target and nearby enemies equal to 100% of the total damage the target took from heroes while marked. If the target dies while marked, the mark detonates immediately and reduces this effect's current cooldown by 7.5s. Cooldown: 15s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-15",
+     "title": "Make It Rain",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nEvery 10s, the next Basic Attack becomes a cone-shaped Enhanced Basic Attack, dealing extra Adaptive Damage equal to 35% of the total Gold earned in the match to enemies within the cone. The cone has an initial radius of 2 units, increasing by 0.5 units for every 2,500 Gold earned (up to 2.5 units). (Melee heroes only)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-16",
+     "title": "Dragon's Rage",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nCasting a hero skill grants 2 stacks of Dragon's Rage, while landing a Basic Attack grants 1 stack. At 4 stacks, consumes all stacks to unleash a slash, dealing 600 Adaptive Damage to nearby enemies. Unleashing another slash within 5s increases the damage of subsequent slashes by 25% and their range by 0.5 units. This enhancement stacks up to 2 times.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-17",
+     "title": "Phantom Armor",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGrants Camouflage. While active, grants 15% Movement Speed. Dealing or taking damage removes Camouflage, granting 30% extra Physical Penetration and 30% extra Magic Penetration for 3s. After 5s without dealing or taking damage, re-enters the Camouflage state.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-18",
+     "title": "Keep It Going!",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nEach kill or assist against an enemy hero reduces the current cooldown of all normal skills by 60%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-19",
+     "title": "Sharing Is Caring",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGrants 20% Healing Effect. When healing an allied hero, fires a healing Starlit Sphere at another allied hero within 6 units with the lowest HP, recovering 500 HP for them. This effect has a 20% chance to fire healing Starlit Spheres at all allied heroes in range instead. Cooldown: 8s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-20",
+     "title": "Battleborn",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nAfter casting the Ultimate, gains 25% Attack Speed, 40% Movement Speed, and 20% Hybrid Lifesteal for 8s. A kill or assist refreshes the duration. Cooldown: 30s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-21",
+     "title": "Countergrowth",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nTaking damage from an enemy hero has a 10% chance to trigger Vengeance, dealing 300 Physical Damage to enemies within 3.5 units. Each enemy hero hit grants 15 Physical Defense and 15 Magic Defense for 5s. This effect stacks indefinitely, with each stack's duration tracked independently. Cooldown: 1s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-22",
+     "title": "Skybreak",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nDealing damage to an enemy hero with a skill summons an energy charge at the target's location. It explodes after 1s, dealing 1200 Magic Damage. It has a 10% chance to summon a massive energy charge instead, which has a larger blast radius, explodes after 3s, and deals extra Magic Damage equal to 20% of the target's Max HP. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-23",
+     "title": "Reverse Time",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nEvery 10s, the next skill that damages an enemy hero marks the target and their current location for 4s. If the target moves beyond 4 units from the marked location, they are pulled back, dealing 750 Magic Damage and removing the mark.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-24",
+     "title": "Faster Cycle",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nCasting a skill grants 40% Attack Speed for 3s. After a Basic Attack hits, the next normal skill cast refunds 30% of its final cooldown. This effect can stack up to 1 time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-25",
+     "title": "Charging",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nEvery 3 Basic Attacks grants Charge for 6s. Charge increases the direct damage of the next damage skill against the first enemy hero hit by 50%. This effect can stack up to 1 time.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-26",
+     "title": "Dominance Barricade",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nInflicting a control effect on an enemy hero grants a 1000 shield, plus 40 Physical Defense and 40 Magic Defense, for 4s. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-27",
+     "title": "Come With Me",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nWhen inflicting a control effect on an enemy hero, increases 40% Movement Speed of self and nearby allied heroes within 5 units for 3s. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-28",
+     "title": "Overflowing",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nFor the current match, casting a hero skill permanently increases Max Mana by 10 (up to 1 time per second).\nEvery 100 Max Mana grants 1 Magic Power, up to 80.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-29",
+     "title": "Blood Tracking",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGrants 40% Movement Speed and 80 Adaptive Attack when there are enemy heroes within 5 units whose HP is below 50%. This effect does not stack with multiple qualifying heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-30",
+     "title": "Energy Overflow",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nEvery 10s, the next skill that hits an enemy hero causes an explosion at their location, dealing 750 (+ 15% target's current HP) Magic Damage to enemies in the area.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-31",
+     "title": "Deepening Wounds",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nBasic Attacks deal an extra 10 True Damage to the target. Consecutive hits on the same target increase this damage by 10 each time. The bonus resets to 10 after attacking a different target or not attacking the current target for 3s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-32",
+     "title": "Lakeshore Ambience",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nBasic Attacks have a 30% chance to trigger 3 bounces, each dealing 80 Adaptive Damage to the target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-33",
+     "title": "Chain Lightning",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nCasting a skill grants Charge for 5s. The next Basic Attack releases Lightning Chain, dealing 350 Magic Damage to the target, then bounces to up to 2 other nearby enemies. Cooldown: 5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-34",
+     "title": "Arcane Echo",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nCasting a hero skill grants Rewind for 5s. The next Basic Attack that hits reduces the current cooldown of all hero skills by 30%. Cooldown: 5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-35",
+     "title": "Balanced Growth",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nLanding a Basic Attack increases hero skill damage by 8%, up to 5 stacks. Casting a hero skill increases Basic Attack damage by 8%, up to 5 stacks. Each stack lasts 5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-36",
+     "title": "Charged Shield",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nCasting the Ultimate grants a 1000 shield for 4s. For every 10s since this effect was last triggered, the shield amount increases by 20%, up to a maximum increase of 100%. The first trigger always grants the maximum shield amount. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-37",
+     "title": "Flame Trample",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nAfter dashing with an active skill, creates a fire zone with a 2.5-unit radius at the destination for 4s. Enemies within take 200 Magic Damage per second and have their Physical and Magic Defense reduced by 25%. Cooldown: 8s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-38",
+     "title": "Heroic Charge",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nAfter dashing with an active skill, gains a 1000 shield for 4s. Gains 40 Physical Defense and 40 Magic Defense while the shield is active. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-39",
+     "title": "Barrel Bash",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nUpon landing, the barrel stuns enemies within 3.5 units for 1.5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-40",
+     "title": "Clean Getaway",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nEnters Conceal for 3s when an enemy hero dies within 3s after taking damage. While Concealed, gains 20% Movement Speed and gradually recovers 15% Max HP. The first control effect received while Concealed is removed. Conceal ends immediately upon dealing damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-41",
+     "title": "Hidden Moonlight",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nWhen affected by a removable hard control effect, or when HP drops below 50%, removes all control effects and enters Conceal for 1s. Conceal ends immediately upon dealing damage. Cooldown: 30s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-42",
+     "title": "Thunder Hammer",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nEvery 10s, the next Basic Attack deals 200 True Damage to the target and nearby enemies, stunning them for 0.5s. When triggered, there is a 2% chance to unleash Super Slam on the primary target, knocking them airborne off-screen for 1.5s instead of the regular stun.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-44",
+     "title": "Greater Transcendence",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nIncreases Adaptive Attack by 60. Casting the Ultimate speeds up the cooldown recovery of all normal skills by 100% for 10s. Cooldown: 20s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-45",
+     "title": "Giant's Fist",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGrants Adaptive Attack equal to 1%-2.5% of Extra HP based on lost HP. The more HP lost, the higher the bonus ratio. This bonus reaches its maximum when Lost HP reaches 60% of Max HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-46",
+     "title": "Catch Me If You Can",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGrants 10% Movement Speed. Deals extra damage to enemy heroes with lower Movement Speed.\nFor every 10 Movement Speed difference, damage increases by 1%, up to 100%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-47",
+     "title": "I'll Protect You",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nHealing or shielding an allied hero grants them 40 Physical Defense and Magic Defense for 5s. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-48",
+     "title": "Scour",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nBasic Attacks deal 40 extra Adaptive Damage to the target.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-49",
+     "title": "Endless Mana",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nIncreases Magic Power by 30 and base Mana Regen by 100%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-50",
+     "title": "Timely Rescue",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nWhen healing an allied hero with HP below 30%, grants them an extra 500 shield for 3s. Triggering this effect again refreshes the shield.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-51",
+     "title": "Life Surge",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nAfter taking damage from an enemy hero, recovers a total of 500 HP over the next 5s. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-52",
+     "title": "Card Stat and Quality Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Card Stat and Quality Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-53",
+     "title": "Skill Crit",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGrants 20% Crit Chance. Hero skill damage can now Crit.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-54",
+     "title": "Crit Missile Barrage",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 30% Crit Chance. On Crit, fires 2 extra missiles at the target, each dealing 100 Adaptive Damage (can Crit).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-55",
+     "title": "Concussive Crit",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 25% Crit Chance. On Crit, reduces the target's Movement Speed by 20% for 1s, plus 1% for every 25 damage dealt by the crit (up to 60%). Has a 25% chance to stun the target for 1s and knock them back slightly. Cooldown: 3s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-56",
+     "title": "Slow but Deadly",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGrants 50% Crit Chance. Each 1% of extra Attack Speed is converted to 2% Crit Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-57",
+     "title": "Crits Go Boom",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nCritical hits trigger an explosion at the target's location, dealing 200 Adaptive Damage to nearby enemies (can Crit).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-58",
+     "title": "Hyperfire",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases Attack Speed by 50% and raises the Attack Speed cap to 1.5 times its original value.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-59",
+     "title": "Time Archer",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases Attack Speed by 40%. Each Basic Attack reduces the current cooldown of all normal skills by 10%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-60",
+     "title": "Fast Mage",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases Movement Speed by 75. For every 10 units moved, reduces the current cooldown of all hero skills by 1s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-61",
+     "title": "Windrider",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 1 Movement Speed for every 1% of extra Attack Speed (up to 300).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-62",
+     "title": "Jet Thruster",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGrants 75 Movement Speed. For every 7.5 Movement Speed, grants 1% Attack Speed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-63",
+     "title": "Acceleration",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nHitting enemies with Basic Attacks increases Movement Speed by 8 for 5s (up to 50 stacks).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-64",
+     "title": "Kiting Master",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases all damage dealt by 20%. For each unit of distance beyond 3 units from the target, damage increases by an extra 8% (up to 40%).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-65",
+     "title": "Bounce, Bounce, Bang!",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nUpon skill hit, fires a bullet that deals 500 Magic Damage to the target. The bullet then bounces backward, hitting all enemy heroes in a cone behind the target for 750 Magic Damage. Cooldown: 10s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-66",
+     "title": "Molina Smooch",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nEvery 10s, the next skill that hits an enemy hero throws Molina Smooch at their feet, transforming them for 1.5s. While transformed, the target's Movement Speed is reduced by 50%, and their Physical & Magic Defense is reduced by 30%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-67",
+     "title": "Automated Swords",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 5 Orbiting Swords every 10s that orbit for 5s. Dealing damage triggers 1 Orbiting Sword to strike the damaged target, dealing an extra 300 Adaptive Damage. A kill or assist immediately grants 5 Orbiting Swords.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-68",
+     "title": "Execute Mark",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen dealing damage to an enemy hero with HP below 40%, instantly cast Execute on them, dealing True Damage with no extra bonus and marking the target. After 1s, deals 300 (+ 17% of the target's lost HP) True Damage to the target and nearby enemies. If the target dies before then, this damage instantly triggers on nearby enemies. Cooldown: 20s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-69",
+     "title": "Power of Einherjar",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nGains 90 Adaptive Attack. Using a skill increases Attack Speed by 400% for the next 2 Basic Attacks.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-70",
+     "title": "Shark Bite",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nAfter casting a skill, the next Basic Attack also hits all nearby enemies, dealing Physical Damage equal to 5% (+ 0.2% per hero level) of each enemy's [C6Max HP] and triggering Attack Effect. (Melee heroes only)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-71",
+     "title": "Endless Rage",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nIncreases Energy and Rage / Wrath / Feral regen by 200%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-72",
+     "title": "Agony Awakening",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nFor every 1000 damage taken (calculated before reduction), the current cooldowns of all hero skills are reduced by 10%. Excess damage beyond 1000 counts toward the next trigger.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-73",
+     "title": "Time Journey",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nWhen casting the Ultimate and entering cooldown, self and nearby allied heroes within 4 units gain Control Immunity and a 500 (+80 per hero level) shield for 2s. Cooldown: 30s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-74",
+     "title": "Eternal Evil",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nUpon taking fatal damage, gains Death Immunity for 3s, during which HP cannot drop below 1. After Death Immunity ends, recovers HP equal to 50% of the total damage dealt to enemy heroes during that time. Cooldown: 60s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-75",
+     "title": "Unstoppable",
+     "type": "info",
+     "summary": null,
+     "body": "- Legend (Gold) Quality\nA kill or assist on an enemy hero grants 1 stack of enhancement. Each stack increases Attack Speed by 25% and Movement Speed by 40% for 6s (up to 3 stacks). Gaining a new stack refreshes the duration of all stacks. Once at max stacks, repeated triggers only refresh the duration.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-76",
+     "title": "Ultimate Frenzy",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 25% Crit Chance. After a critical hit, gains 25% Attack Speed for 3s (up to 3 stacks).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-77",
+     "title": "Crit Mastery",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGrants 50% Crit Chance. Each 1% of excess Crit Chance is converted to 1% Crit Damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-78",
+     "title": "Critical Might",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 50% Crit Chance. Each 1% of excess Crit Chance is converted into 1 Adaptive Attack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-79",
+     "title": "Crit Missile",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 25% Crit Chance. On Crit, fires 1 extra missile at the target, dealing 100 Adaptive Damage (can Crit).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-80",
+     "title": "Crit Shield",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nOn Crit, has a 25% chance to gain a 1000 shield for 3s. Repeated triggers refresh the shield. The shield cannot be regained for 5s after it breaks or expires.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-81",
+     "title": "Critical Momentum",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 25% Crit Chance. After a critical hit, gains 10% Movement Speed, plus 1% for every 40 damage dealt by the crit (up to 30%), for 2s. Cannot stack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-82",
+     "title": "Giant Slayer",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nBasic Attacks deal extra Physical Damage equal to 2% of the target's Max HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-83",
+     "title": "Lord's Aura",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nWhen a skill deals damage to an enemy hero, summons Lord's Aura to strike the target, dealing 500 Magic Damage. After a brief delay, a current forms beneath the target, knocking them airborne for 1s. Cooldown: 15s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-84",
+     "title": "Arcane Mastery",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nPermanently gains 1 Magic Power when a skill hits an enemy hero.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-85",
+     "title": "Unrivaled",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nIncreases Adaptive Attack by 60. When a skill deals damage to an enemy, gains 30% extra Physical & Magic Penetration for 4s. The hit that triggers this effect also benefits from the extra Penetration. Cooldown: 6s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-86",
+     "title": "Revenge Strike",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nDealing damage to an enemy inflicts Fissure, dealing 200 (+8% of their lost HP) True Damage after 3.5s. This effect is calculated independently for each target. Cooldown: 5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-87",
+     "title": "Static Charge",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 1 Static Charge stack for 6s (up to 3 stacks) after a dash. Dealing damage to an enemy hero consumes all stacks, dealing 350 Adaptive Damage per stack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-88",
+     "title": "Ultimate Duelist",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nAfter using a skill, the next Basic Attack deals an extra 150 True Damage and recovers an equal amount of HP. Cooldown: 3s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-89",
+     "title": "Extended Reach",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 30 Adaptive Attack. After casting a skill, the next Basic Attack gains 2.5 units of Attack Range and reduces the target's Movement Speed by 40% for 1s. (Melee heroes only)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-90",
+     "title": "Transcendence II",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 50 Adaptive Attack. Casting Skill 2 refunds 50% of its final cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-91",
+     "title": "Transcendence I",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 50 Adaptive Attack. Casting Skill 1 refunds 50% of its final cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-92",
+     "title": "Practice Makes Perfect",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 15 Adaptive Attack each time a skill is cast, up to 10 stacks. Lasts 6s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-93",
+     "title": "Cross Impact",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nGains 50 Adaptive Attack. Casting Skill 1 reduces Skill 2's current cooldown by 50%. Casting Skill 2 reduces Skill 1's current cooldown by 50%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-94",
+     "title": "Berserker",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nFor 5s after dealing damage, gains 1 stack of a buff every second, up to 20 stacks. Each stack increases all damage dealt and Spell Vamp by 2%.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-95",
+     "title": "Ironclad Defense",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nTaking damage from an enemy hero grants 1 stack of a defense buff. Each stack grants 15 Physical Defense and 15 Magic Defense (up to 10 stacks). Up to 1 stack can be gained per second. Gaining a new stack refreshes the duration of all stacks to 5s.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-96",
+     "title": "One Against Five",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nFor each enemy hero within 5 units, gains 30 Physical Defense and 30 Magic Defense.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-97",
+     "title": "Last Stand",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nFor every 1% Max HP lost, increases damage dealt and Spell Vamp by 0.5%, up to 30% each.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-98",
+     "title": "Precision",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 20% Crit Chance.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-99",
+     "title": "Quick Fingers",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nEach Basic Attack increases Attack Speed by 10% for 4s (up to 5 stacks).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-100",
+     "title": "Frenzy",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 30% Attack Speed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-101",
+     "title": "Turret Affinity",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 10% Cooldown Reduction and restores 10 Mana per second near Turrets or their ruins.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-102",
+     "title": "Shred",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 30 Adaptive Penetration.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-103",
+     "title": "Life Drain",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 20 Adaptive Attack and 20% Hybrid Lifesteal.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-104",
+     "title": "The Power of Turtle",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains a permanent 600 (+40 per hero level) shield that grants 20 Adaptive Attack while active. It is restored after being broken, or 10s after leaving combat.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-105",
+     "title": "Damage Boost",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 60 Adaptive Attack.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-106",
+     "title": "Fortitude",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 1000 Max HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-107",
+     "title": "Swiftness",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGains 10% Cooldown Reduction and 40 Movement Speed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-007-108",
+     "title": "Abundant Gold",
+     "type": "info",
+     "summary": null,
+     "body": "- Premium (Blue) Quality\nGet 1,200 Gold.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-007-43",
+     "title": "Encourage",
+     "type": "info",
+     "summary": null,
+     "body": "- Epic (Purple) Quality\nHeal or shield an allied hero while granting both the caster and the target 20% Movement Speed and 30 Adaptive Attack for 5s. Repeated triggers refresh the duration.",
+     "link": {
+      "type": "item",
+      "slug": "encourage",
+      "name": "Encourage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a828ba8c-2cc0-4704-8e99-0316a2ccf7fd-encourage-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  }
+ }
+}

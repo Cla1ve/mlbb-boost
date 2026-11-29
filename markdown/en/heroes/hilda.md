@@ -27,7 +27,7 @@ Ban rate
 
 4.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -327,6 +327,56 @@ Hilda launches a powerful slash at the target enemy, dealing 600 (+250% Extra Ph
 
 Each stack of Wilderness Mark increases Power of Wildness's damage by 2.5% of the target's . At max stacks, the extra damage increases to 20% of the target's .
 
+## Hilda patch history
+
+#### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#hilda)June 17, 2026_▼_Nerf
+
+Reduced the hero's early-to-mid game burst capability, and increased her mid-to-late game durability to improve overall balance.
+
+#### Attribute_▼_
+
+-   Base HP2680→2600
+
+#### ![](/images/mlbb/skills/hilda-1.webp)Skill 1_▲_
+
+-   Shield10%-20% of Max HP→10%-30% of Max HP
+
+#### ![](/images/mlbb/skills/hilda-2.webp)Skill 2_▼_
+
+-   Damage220-420 (+ 100% of Total Physical Attack)→200-400 (+ 90% of Physical Attack)
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#hilda)March 11, 2026_▲_Buff
+
+We've optimized the visual effects of Hilda's Passive Enhanced Basic Attack for better visibility.
+
+#### ![](/images/mlbb/skills/hilda-0.webp)Passive_▲_
+
+-   Note: Added visual effects to indicate when the Enhanced Basic Attack is active.
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#hilda)November 4, 2025_▲_Buff
+
+Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane. So this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boost, reducing her dependence on bushes. We've also optimized the control experience of Basic Attacks after Skill 2, improving passive stacking efficiency and combo smoothness. To balance this, we've reduced how much the Passive Wilderness Mark reduces Physical & Magic Defense.
+
+#### ![](/images/mlbb/skills/hilda-0.webp)Passive_◆_
+
+-   Note: When entering a Bush, Hilda enhances her next Basic Attack to deal 140 (+ 70% Total Physical Attack) (+ 9\*hero level) Physical Damage and slow the target by 40% for 3s. Enemies behind the target take 70 (+50% Total Physical Attack) (+ 7\*hero level) Physical Damage. After using this enhanced Basic Attack, it enters a 6s cooldown.
+-   Pursuit Speed of Enhanced Basic Attack10→13
+-   Each stack reduces the target's Physical Defense and Magic Defense by4%→3%
+
+#### ![](/images/mlbb/skills/hilda-1.webp)Skill 1_◆_
+
+-   Note: Hilda activates the runic power of her giant axe, increasing her Movement Speed by 60% and gaining a shield equal to 10-20% of her Max HP for 3s.
+
+#### ![](/images/mlbb/skills/hilda-2.webp)Skill 2_▲_
+
+-   Note: Reduced the foreswing of Skill 2's third attack by 33%.
+
+#### ![](/images/mlbb/skills/hilda-3.webp)Ultimate_▲_
+
+-   Note: Optimized the Ultimate's pursuit range and increased its hit rate after locking on.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Hilda counters
 
 ### Who counters Hilda
@@ -378,3 +428,7 @@ Tier C, #74 of 133 heroes and #14 among tanks. The tier counts how often the her
 What is the best build for Hilda?
 
 The most popular ranked build: Thunder Belt, Dominance Ice and Oracle as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Revitalize. It wins 58.39% of matches.
+
+When was Hilda last changed?
+
+In patch 2.1.88 (June 17, 2026) Hilda was nerfed.

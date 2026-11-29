@@ -27,7 +27,7 @@ Ban rate
 
 42.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -326,6 +326,30 @@ Cooldown **21 s**
 
 Nolan slashes at the target location 3 times, dealing 120 (+50% Extra Physical Attack) Physical Damage with each slash while leaving 3 rifts and slowing the target hit by 30% for 0.5s. The rifts will be activated automatically while Nolan dashes backward.
 
+## Nolan patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#nolan)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/nolan-0.webp)Passive_▼_
+
+-   Rift Explosion base damage240→210
+
+#### ![](/images/mlbb/skills/nolan-1.webp)Skill 1_▼_
+
+-   Base damage230–480→230–430
+
+#### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#nolan)July 2, 2026_▲_Buff
+
+Slightly increased Nolan's sustainability.
+
+#### ![](/images/mlbb/skills/nolan-0.webp)Passive_▲_
+
+-   Energy Regen Upon Hitting an Enemy with a Rift20→25
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Nolan counters
 
 ### Who counters Nolan
@@ -377,3 +401,7 @@ Tier S, #3 of 133 heroes and #1 among assassins. The tier counts how often the h
 What is the best build for Nolan?
 
 The most popular ranked build: Hunter Strike, Blade of the Heptaseas and Malefic Roar as core items, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition, and Retribution. It wins 51.89% of matches.
+
+When was Nolan last changed?
+
+In patch 2.1.90 (July 2, 2026) Nolan was buffed. The test server (2.2.36) already has another nerf coming.

@@ -1,0 +1,474 @@
+{
+ "server": "test",
+ "version": "1.8.82",
+ "slug": "1-8-82-advanced",
+ "title": "Patch Notes 1.8.82 — Advance Server",
+ "summary": "",
+ "released": "2024-05-10",
+ "sourceUpdated": "2026-11-02T13:46:21.491Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": null,
+     "body": "Reduced survivability in the mid and late game.\n[Ultimate] (↓)\nShield: 500-1000 (+200% Total Magic Power) >> 400-700 (+100% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Aulus",
+     "type": "adjust",
+     "summary": null,
+     "body": "Experimental Adjustments: We increased Aulus' sustained damage and survivability, while reducing his burst from Crit equipment.\nWe hope that Aulus will be able to maintain his excellent sustained damage while taking more damage in team fights to better fit his feature.\n[Passive] (~)\nStack Effect: 3-12 Physical Attack >> 12%-18% Attack Speed\nFull Stack Effect: 27-125 Basic Attack Damage >> 42-210 Physical Damage with Basic Attack\n[Skill 1] (~)\nCooldown: 16-14s >> 14-12s\nDamage Reduction: 20% +1% for every 10 extra Physical Attack >> 50% at all levels\n[Skill 2] (~)\nSkill Damage: 150-550 (+120% Extra Physical Attack) >> 240-440 (+70% Extra Physical Attack)\nHP Restored by Enhanced Basic Attack: 50-100 >> 50-100 (+1% Max HP)\nNo limit on the number of times the Basic Attack can be enhanced. Now his Basic Attacks can be enhanced for 3 seconds after hitting enemy heroes or Creeps.\nRemoved Attack Speed Bonus for enhanced Basic Attack.\n[Ultimate] (~)\nAdjusted crafting order to: Blade Craft, Handle Craft, then Hammer Craft.\nBasic Attacks' Physical Damage Increased from Blade Craft: 35 >> 80 at full stack\nHammer Craft: Increases 10% Crit Chance >> Increases 20% Physical Penetration",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Xavier",
+     "type": "buff",
+     "summary": null,
+     "body": "Xavier's power is relatively weak in the early and mid-game, and his burst damage is not high enough in the iate game. herefore, we increased xavier's damage while allowing him to benefit more from CD Reduction. We hope that he can become a deadly damage dealer.\n[Passive] (↑)\nSkill Cooldown reduced for Ultimate by Stage IIl: 12s >> 32s\n[Skill 1] (~)\nCooldown: 6.5s >> 6.5-6s\nMana Cost: 75-150 >> 70-120\nDamage: 425-625 (+150% Total Magic Power) >> 480-650 (+130% Total Magic Power)\n[Skill 2] (↑)\nCooldown: 14-12s >> 12-10s\nBarrier Damage: 125-250 (+60% Total Magic Power) >> 200-300 (+60% Total Magic Power)\nMystic Field Damage: 300-600 (+120% Total Magic Power) >> 200-300 (+60% Total Magic Power)\n[Ultimate] (↑)\nCooldown: 44-36s >> 52-48s\nDamage: 650-1050 (+150% Total Magic Power) >> 600-1200 (+200% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "xavier",
+      "name": "Xavier"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fb85cdc8-6e4d-479a-be52-ed9a6e9a7d95-xavier-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": null,
+     "body": "We increased his Crit bonus to give him more Build options, and improved his late game mobility when his ultimate is unavailable.\nWe hope that he will have more opportunities to join the battlefield.\n[Passive] (↑)\nPhysical Attack Gained by Every 1% Crit Chance: 1 >> 2\n[Skill 2] (↑)\nCooldown: 12s at all levels >> 12-10s",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Badang",
+     "type": "buff",
+     "summary": null,
+     "body": "Badang faces great pressure in the late game when his skills are on CD, as his equipment build lacks CD Reduction. Therefore, we reduced his survival pressure and skill casting cost in the late game accordingly.\n[Skill 2] (↑)\nCooldown: 9s >> 9-7s\nBase Shield: 350-600 >> 350-700\n[Ultimate] (↑)\nCooldown: 30s >> 30-26s",
+     "link": {
+      "type": "hero",
+      "slug": "badang",
+      "name": "Badang"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/001d33e8-6905-4a26-925a-17bf625c2462-badang-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Vale",
+     "type": "adjust",
+     "summary": null,
+     "body": "Now Vale can deal higher burst damage.\n[Skill 2] (↓)\nSustained Damage: 200-400 (+80% Total Magic Power) >> 150 (+30% Total Magic Power)\nBase Damage Bonus: 300-400 (+40% Total Magic Power) >> 400-600 (+60% Total Magic Power)\n[Ultimate] (↑)\nCooldown: 40-32s >> 44-36s\nSustained Damage: 150-300 (+40% Total Magic Power) >> 150 (+30% Total Magic Power)\nBase Damage Bonus: 1000-1400 (+200% Total Magic Power) >> 1000-1500 (+240% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "vale",
+      "name": "Vale"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6d69c8f9-4e50-4c01-ad86-e16ddeaeb9bd-vale-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Lunox",
+     "type": "nerf",
+     "summary": null,
+     "body": "To prevent the new effect of the Temporal Reign talent from having too much of an impact on Lunox, we adjusted the cooldown of Chaos Assault under Chaos form when enhanced by the Power of Chaos Darkening.\n[Skill 1 - Power of Chaos] (↓)\nAfter releasing the Power of Chaos Darkening, the cooldown of this skill is no longer affected by CD Reduction.",
+     "link": {
+      "type": "hero",
+      "slug": "lunox",
+      "name": "Lunox"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/27d1c807-57ad-42d9-a27b-48ee0748cb5a-lunox-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Cecilion",
+     "type": "buff",
+     "summary": null,
+     "body": "As one of Cecilion's core equipment, the revamp of Clock of Destiny slightly reduced his damage but greatly increased his survivability. We have not made any adjustments to it for now. But we removed the foreswing of Sanguine Claws to make it easier to hit.\n[Skill 2] (↑)\nRemoved the foreswing of Skill 2 (delay time unchanged).",
+     "link": {
+      "type": "hero",
+      "slug": "cecilion",
+      "name": "Cecilion"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7e5b68ce-c1eb-4ae1-bf2d-a1f299479f5b-cecilion-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": null,
+     "body": "Harith's suppression in the Gold Lane was a bit too high, so we reduced his survivability.\n[Attributes] (↓)\nBase HP : 2701 >> 2401\n[Skill 2] (↓)\nShield: 185-310 (+140% Total Magic Power) >> 120-270 (+100% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Julian",
+     "type": "buff",
+     "summary": null,
+     "body": "Further increased Jungling Speed in the early game.\n[Attributes] (↑)\nBasic Attack Speed: 0.99 >> 1.1\n[Skill 1] (↑)\nBase Damage: 380-700 >> 420-700",
+     "link": {
+      "type": "hero",
+      "slug": "julian",
+      "name": "Julian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b4003541-8853-4166-86c0-4c3094899734-julian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Joy",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased her Jungling Speed in the early game.\n[Passive] (↑)\nTotal Physical Attack Bonus for Basic Attacks: 25% >> 65%",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Barats",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nTotal Physical Attack Bonus for Detonation Damage: 200% >> 160%",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Alice",
+     "type": "adjust",
+     "summary": null,
+     "body": "Role: Mage/Tank >> Tank/Mage",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Esmeralda",
+     "type": "adjust",
+     "summary": null,
+     "body": "Role: Mage/Tank >> Tank/Mage",
+     "link": {
+      "type": "hero",
+      "slug": "esmeralda",
+      "name": "Esmeralda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69961f17-6e11-4663-8cf6-3fe29d5345ba-esmeralda-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Chip",
+     "type": "buff",
+     "summary": null,
+     "body": "In some cases, it is very easy for teammates to teleport to the Main Portal and fall deeper into the enemy siege, resulting in Chip leading his teammates to their doom. Hopefully, this will happen less often.\n[Ultimate] (↑)\nTeammates gain a 500-1000 Shield when teleporting to the Main Portal through the Connecting Portal.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Ling",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have updated the hero models, actions, and effects of Ling's default skin, and will continue to update hero portraits and other resources in the future. Since Ling's other skins are being optimized at the same time, Ling's skins will temporarily be unavailable on the Advanced Server.",
+     "link": {
+      "type": "hero",
+      "slug": "ling",
+      "name": "Ling"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8e12b2a8-de8c-431b-ae6d-37581071202e-ling-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Winter Crown",
+     "type": "buff",
+     "summary": null,
+     "body": "We've improved Winter Crown's active skill, Frozen, so that when you tap the skill button, it takes effect immediately and doesn't interrupt the skill you're casting.\nFor example, Silvanna can use Frozen during Spiral Strangling to prevent her skills from being interrupted, and even Johnson can freeze himself into an icy car while using his Full Throttle. There are other interesting ways to use Frozen!",
+     "link": {
+      "type": "item",
+      "slug": "winter-crown",
+      "name": "Winter Crown"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/842d6d3f-9600-454d-a29c-33efd1a46a90-winter-crown-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-map-adjustments",
+   "title": "Battlefield: Map Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-map-adjustments-1",
+     "title": "The new Sanctum Island is now available on the Advanced Server! With improved visuals for walls, bushes, and the Cyclone",
+     "type": "buff",
+     "summary": "The new Sanctum Island is now available on the Advanced Server! With improved visuals for walls, bushes, and the Cyclone Eye, as well as many classic MLBB elements waiting to be discovered!",
+     "body": "Western Desert will be removed.\nAll maps will apply the Creep resources from Sanctum Island for better visuals and clarity.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-neutral-creature-adjustments",
+   "title": "Battlefield: Neutral Creature Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-neutral-creature-adjustments-1",
+     "title": "Scavenger Crab",
+     "type": "info",
+     "summary": "Scavenger Crab",
+     "body": "To reduce the number of times the advantaged team would leave before killing the Scavenger Crab and the opposing team would easily finish the job, we reduced the Scavenger Crab's HP Regen interval and increased its HP Regen efficiency upon leaving the fight.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "emblem-adjustments",
+   "title": "Emblem Adjustments",
+   "kind": "emblem-adjustments",
+   "entries": [
+    {
+     "id": "entry-emblem-adjustments-emblem-adjustments-1",
+     "title": "Temporal Reign",
+     "type": "adjust",
+     "summary": null,
+     "body": "To make the Temporal Reign talent suitable for more heroes, we have reworked its effects. Now, after casting Ultimate, you will enter a true state of Temporal Reign.\nReworked Effect: The next Ultimate cast decreases other active skills' remaining cooldowns 2 times faster within 4s.",
+     "link": {
+      "type": "emblem_talent",
+      "slug": "temporal-reign",
+      "name": "Temporal Reign"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/shared/custom/emblem-talent-icons/72db7b33-1504-45c6-a9ca-ec652055c805-temporal-reign-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Optimized the display of Defense attributes in the in",
+     "type": "adjust",
+     "summary": "match Attributes panel. Now you can see the damage reduction percentage corresponding to the current Physical or Magic Defense.",
+     "body": "match Attributes panel. Now you can see the damage reduction percentage corresponding to the current Physical or Magic Defense.\nTo match the activation range of the Last Hit Attack for Turret with the attack range of the Turret itself, we changed the activation range of the Last Hit Attack for Turret from 8 units to 7 units away from the Turret.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-bug-fixes-bug-fixes-2",
+     "title": "Optimized the camera movement when dragging the map and mini",
+     "type": "adjust",
+     "summary": "map to make it smoother andnfaster.",
+     "body": "map to make it smoother andnfaster.\nFixed an issue where the enhanced Basic Attack effect of Gusion's Dagger Specialist would not interrupt properly under certain circumstances.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "skin-release-system-skin-display",
+   "title": "System: Skin Display",
+   "kind": "skin-release",
+   "entries": [
+    {
+     "id": "entry-skin-release-system-skin-display-1",
+     "title": "The revamped Cadia Riverlands",
+     "type": "info",
+     "summary": "themed display is now available on the Advanced Server. The default skins of Luo Yi and other heroes originally from Cadia Riverlands will use this display.",
+     "body": "themed display is now available on the Advanced Server. The default skins of Luo Yi and other heroes originally from Cadia Riverlands will use this display.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 05/10/2024 05:00:00 to 05/17/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 05/10/2024 05:00:00 to 05/17/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "Gatotkaca, Silvanna, Lapu",
+     "type": "info",
+     "summary": "Lapu, Uranus, Melissa, Guinevere, Natalia, Arlott",
+     "body": "Lapu, Uranus, Melissa, Guinevere, Natalia, Arlott",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Brody, Popol and Kupa, Yi Sun-shin, Lunox, Chou, Benedetta",
+     "body": "Brody, Popol and Kupa, Yi Sun-shin, Lunox, Chou, Benedetta",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "xavier": {
+   "passive": "Transcendence",
+   "skill_1": "Infinite Extension",
+   "skill_2": "Mystic Field",
+   "ultimate": "Dawning Light"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "badang": {
+   "passive": "Chivalry Fist",
+   "skill_1": "Fist Wind",
+   "skill_2": "Fist Break",
+   "ultimate": "Fist Crack"
+  },
+  "vale": {
+   "passive": "Windtalk",
+   "skill_1": "Wind Blade",
+   "skill_2": "Windblow",
+   "ultimate": "Windstorm"
+  },
+  "lunox": {
+   "passive": "Dreamland Twist",
+   "skill_1": "Starlight Pulse",
+   "skill_2": "Chaos Assault ",
+   "ultimate": "Cosmic Fission",
+   "skill_4": "Order & Chaos"
+  },
+  "cecilion": {
+   "passive": "Overflowing",
+   "skill_1": "Bat Impact",
+   "skill_2": "Sanguine Claws",
+   "ultimate": "Bats Feast",
+   "skill_4": "Moonlit Waltz"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "julian": {
+   "passive": "Smith's Legacy",
+   "skill_1": "Scythe",
+   "skill_2": "Sword",
+   "ultimate": "Chain"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "esmeralda": {
+   "passive": "Starmoon Casket",
+   "skill_1": "Frostmoon Shield",
+   "skill_2": "Stardust Dance",
+   "ultimate": "Falling Starmoon"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "ling": {
+   "passive": "Cloud Walker",
+   "skill_1": "Finch Poise",
+   "skill_2": "Defiant Sword",
+   "ultimate": "Tempest of Blades"
+  }
+ }
+}

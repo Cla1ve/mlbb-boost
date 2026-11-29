@@ -27,7 +27,7 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -329,6 +329,28 @@ Bruno kicks an Energy Ball at a target hero, dealing 200 (+80% Total Physical At
 
 The Energy Ball then bounces among enemy units (up to 10 times), prioritizing enemy heroes. Each bounce deals 100 (+40% Total Physical Attack) Physical Damage.
 
+## Bruno patch history
+
+#### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#bruno)April 22, 2026_▲_Buff
+
+Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
+
+#### Attributes_▲_
+
+-   Movement Speed240→245
+-   Base HP2270→2320
+-   HP Growth160→150
+
+#### ![](/images/mlbb/skills/bruno-1.webp)Skill 1_▲_
+
+-   Mana Cost50-100→60-85
+
+#### ![](/images/mlbb/skills/bruno-2.webp)Skill 2_▼_
+
+-   Mana Cost60-35→60 at all levels
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Bruno counters
 
 ### Who counters Bruno
@@ -380,3 +402,7 @@ Tier A, #23 of 133 heroes and #3 among marksmen. The tier counts how often the h
 What is the best build for Bruno?
 
 The most popular ranked build: Haas's Claws, Berserker's Fury and Malefic Gun as core items, the Fighter emblem with Fatal, Bargain Hunter and Quantum Charge, and Flicker. It wins 61.61% of matches.
+
+When was Bruno last changed?
+
+In patch 2.1.67 (April 22, 2026) Bruno was buffed.

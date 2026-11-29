@@ -1,0 +1,588 @@
+{
+ "server": "test",
+ "version": "2.2.10",
+ "slug": "2-2-10-advanced",
+ "title": "Patch Notes 2.2.10 — Advance Server",
+ "summary": "",
+ "released": "2026-08-14",
+ "sourceUpdated": "2026-09-29T04:45:30.276Z",
+ "sections": [
+  {
+   "key": "source-section-001",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-001-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Advanced server update released on August 14, 2026 (Server Time)",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-002",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-002-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "> The following uses (↑) (↓) (~) >> to indicate Buff, Nerf, Adjustment, and Changes.\nHeroes with major changes in this patch: Aldous (↓), Alpha (↑), Cici (↑), and Sun (↑).\nAs these hero adjustments involve updates to skill effects, corresponding skins are still being optimized. The following skin is temporarily unavailable: Angela \"Floral Elf\".",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-002-2",
+     "title": "Aldous (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Aldous was gaining stacks too quickly after Skill 1 was adjusted to also grant stacks upon hitting enemy heroes. To balance this, we've adjusted the number of stacks gained per hit and the damage per stack.\nAfter shifting Skill 2's Movement Speed boost to Skill 1, Aldous lacked the ability to disengage from team fights. To address this, we've added a Movement Speed boost to his Passive, while slightly reducing its early-game shield for balance.\n[Passive] (~)\nBase Shield: 500 >> 350\nNew Effect: Upon gaining a shield, Aldous gains 60% extra Movement Speed for 1s.\n[Skill 1] (↓)\nSoul Steal Stacks Gained on Siege Minion/Other Non-hero Unit Kill: 10/4 >> 15/6\nSoul Steal Stacks Gained on Enemy Hero Hit/Kill: 4/10 >> 6/15\nSoul Steal Stacks Gained on Siege Minion/Other Non-hero Unit Kills by Nearby Allies: 5/2 >> 7/3\nSoul Steal Stack Cap: 650 >> 1000\nBonus Damage per Soul Steal Stack: 5 >> 3",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-3",
+     "title": "Alpha (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "Alpha's early-game laning was relatively weak, so we've adjusted his Passive to scale with Total Physical Attack, improving his early- to mid-game performance. We've also optimized Skill 2's Regen mechanics by increasing its base HP recovered per hit and reducing the additional HP recovered per hit, improving its sustain when hitting a single target.\n[Passive] (↑)\nLaser Damage: 80 (+ 80% Extra Physical Attack) (+ 8* Hero Level) >> 50 (+50% Total Physical Attack) (+8* Hero Level)\n[Skill 2] (↑)\nEffect Adjustment: Recover HP for each enemy hit >> Recover HP when hitting an enemy (healing decays for subsequent enemies hit).\nHP Regen per Hit: 40-200 (+ 30% Extra Physical Attack) >> 80-330 (+40% Extra Physical Attack)\nDecay Ratio: 40%",
+     "link": {
+      "type": "hero",
+      "slug": "alpha",
+      "name": "Alpha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/16a0a0e4-2626-4961-8c6a-feca8d33f71c-alpha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-4",
+     "title": "Atlas (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Atlas's Skill 2 Movement Speed Bonus was too high, giving him excessive ganking capabilities.\nWe've slightly reduced it to balance his pursuit and engage potential.\n[Skill 2] (↓)\nMovement Speed Boost: 40% >> 25%",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-5",
+     "title": "Bruno (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nBase Damage: 100-225 >> 100-200",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-6",
+     "title": "Cici (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nSpell Vamp Per Stack of Delight: 0.75% >> 1.25%",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-7",
+     "title": "Kagura (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "Slightly reduced Seimei Umbrella's max distance to make it easier for Kagura to retrieve it by moving.\n[Passive] (~)\nSeimei Umbrella's Max Range: 8.7 >> 8",
+     "link": {
+      "type": "hero",
+      "slug": "kagura",
+      "name": "Kagura"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/73f8051f-f0dd-4110-8bb1-79ca2db84678-kagura-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-8",
+     "title": "Kalea (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "We've noticed that when Kalea's enhanced Basic Attack was interrupted, her combo would be completely broken, severely affecting her combat flow. To address this, we've increased her Passive's resistance to interruptions.\n[Passive] (↑)\nThe Passive's third Basic Attack will still trigger while Kalea is affected by control effects.",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-9",
+     "title": "Lukas (~)",
+     "type": "adjust",
+     "summary": null,
+     "body": "After reviewing Lukas's recent adjustments, we've reverted some changes that were no longer needed.\n[Attribute] (↓)\nBase HP: 2620 >> 2550\n[Skill 1] (↑)\nSpin Damage's Physical Attack Bonus: 40% >> 45%\n[Skill 3] (↑)\nSkill Attribute Increase: 15% >> 15%-20%",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-10",
+     "title": "Melissa (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "The Attack Speed bonus and duration of Melissa's Skill 1 were too high, so we've slightly reduced them to balance her damage.\n[Skill 1] (↓)\nAttack Speed Bonus: 50%-75% >> 30%-55%\nDuration: 3s >> 2.5s",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-11",
+     "title": "Miya (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Miya's team fight damage and farming speed in the current patch exceeded expectations. We noticed that Moonlight Shadow's Split Arrow dealt the same damage as its Basic Attack and inherited 100% of Attack Effects, which deviated from our original design. We've made adjustments to align the hero's performance with our design expectations.\n[Skill 1] (↓)\nMoonlight Shadow's Split Arrow Damage: 30 (+ 25% Total Physical Attack) >> 9 (+7.5% Total Physical Attack)\nMoonlight Shadow's Split Arrow Attack Effects: 100% >> 7.5%\n* [Revamped Popol and Kupa) (↓)\nRevamped Popol was clearing the jungle too fast and dealing too much skill damage in the mid-to-late game, so we've slightly toned down him and his companion.\n[Passive] (↓)\nKupa's Damage Against Creeps: 200% >> 150%\n[Skill 1] (↓)\nSpear Damage: 80-170 (+75% Total Physical Attack) >> 80-125 (+70% Total Physical Attack)\nBite Damage: 80-170 (+75% Total Physical Attack) >> 80-125 (+70% Total Physical Attack)\nEnhanced Damage (Alpha Wolf Form): 120-255 (+150% Total Physical Attack) >> 120-240 (+140% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-12",
+     "title": "Sun (↑)",
+     "type": "buff",
+     "summary": null,
+     "body": "After last week's adjustments, Sun's performance in non-roaming lanes has improved, but he remains slightly weak, so we've decided to boost him.\n[Skill 3] (↑)\nBase Damage: 270-320 >> 355-430\nSlow Effect: 20% >> 25%\n[Skill 4] (↑)\nDamage Dealt by Doppelganger: 70%-80% >> 70%-90%\n[Skill 1 & 2] (↑)\nDamage Taken by Doppelganger: 170% >> 150%\nDamage Taken by Doppelganger: 125% >> 120%\nImprovements:\nEnemy Gold Reward for Killing a Doppelganger: 26 (+ 1.5* Game Time in minutes) >> 10 (+1.0* Game Time in minutes)",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-source-section-002-13",
+     "title": "Yi Sun-shin (↓)",
+     "type": "nerf",
+     "summary": null,
+     "body": "Yi Sun-shin's overall mobility was too high, so we've increased Skill 1's cooldown to limit his dash frequency.\n[Skill 1] (↓)\nCooldown: 12-7s >> 12-9s",
+     "link": {
+      "type": "hero",
+      "slug": "yi-sun-shin",
+      "name": "Yi Sun-shin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b8dcfb7f-7d9b-4b58-94b9-b7658d9a61c1-yi-sun-shin-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "source-section-003",
+   "title": "II. Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-003-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Hero Skill Description Simplification\nTo reduce the length of hero skill descriptions and improve readability, we've replaced some commonly used attributes (Attack, Defense, and Max HP) with simple and intuitive icons.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-005",
+   "title": "A. Hero Training",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-005-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "The brand-new Hero Training system is now live! Select a Training Hero to participate in the training, enjoy training privileges, and claim training rewards!\nGo to [Season] >> [Hero Training] to check it out!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-2",
+     "title": "The system will recommend Training Heroes based on your preferences.",
+     "type": "info",
+     "summary": null,
+     "body": "The system will recommend Training Heroes based on your preferences.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-3",
+     "title": "Select your Training Hero to participate in the training and enjoy training privileges, including free skin trials and star protection.",
+     "type": "info",
+     "summary": null,
+     "body": "Select your Training Hero to participate in the training and enjoy training privileges, including free skin trials and star protection.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-005-4",
+     "title": "Complete Training Tasks with a Training Hero to claim even more rewards.",
+     "type": "info",
+     "summary": null,
+     "body": "Complete Training Tasks with a Training Hero to claim even more rewards.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-006",
+   "title": "B. Season Achievements",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-source-section-006-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Expanded the carryover rewards for Season Achievements. Namecards, Style Plates, and Loading Screen Displays earned in the previous season can now be carried over.\nAdded display icons for carryover rewards.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-008",
+   "title": "A. Card Brawl",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-008-1",
+     "title": "Overview",
+     "type": "info",
+     "summary": null,
+     "body": "Thank you for your support! In this test, we've added some cards to Card Brawl and adjusted the overall match pacing. The details are as follows:",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-2",
+     "title": "New Cards",
+     "type": "new",
+     "summary": null,
+     "body": "The following cards have been added this week. Try them out in the mode!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-3",
+     "title": "Not Done Yet",
+     "type": "info",
+     "summary": null,
+     "body": "Automatically triggers continuous HP Regen when HP is low. Dealing damage during this time extends the regen duration.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-4",
+     "title": "Growing Resolve",
+     "type": "info",
+     "summary": null,
+     "body": "After casting a skill, the next Basic Attack grants extra HP Regen and Hybrid Defense (up to 3 stacks).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-5",
+     "title": "Magic Hat",
+     "type": "info",
+     "summary": null,
+     "body": "Replaces your Flicker with Magic Hat: Dashes forward a short distance and gains Movement Speed upon use. Use again to return to the original position.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-6",
+     "title": "Charged Flicker",
+     "type": "info",
+     "summary": null,
+     "body": "Reduces Flicker's cooldown and grants 3 charges.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-7",
+     "title": "Heroic Charge",
+     "type": "info",
+     "summary": null,
+     "body": "After using a mobility skill, gains a shield (up to 3 stacks).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-8",
+     "title": "Agony Awakening",
+     "type": "info",
+     "summary": null,
+     "body": "Reduces all skill cooldowns after taking a certain amount of damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-9",
+     "title": "Vengeance Strike",
+     "type": "info",
+     "summary": null,
+     "body": "Gains 1 stack of Vengeance after taking a certain amount of damage (up to 5 stacks). The next Basic Attack consumes all Vengeance stacks to deal extra damage and recover HP.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-10",
+     "title": "Impassable",
+     "type": "info",
+     "summary": null,
+     "body": "Gains a permanent frost aura, applying a stackable slow effect to enemies within. Applying control effects to enemies in the aura will add multiple stacks of the slow effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-11",
+     "title": "Calculated Risk",
+     "type": "info",
+     "summary": null,
+     "body": "After dealing damage to a single target multiple times within a short time, gains a massive Movement Speed boost.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-12",
+     "title": "Timely Rescue",
+     "type": "info",
+     "summary": null,
+     "body": "When healing an allied hero with low HP, grants them an extra shield effect.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-13",
+     "title": "Come With Me",
+     "type": "info",
+     "summary": null,
+     "body": "When controlling enemies, grants a shield and Movement Speed boost to yourself and the nearest allied hero.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-14",
+     "title": "Chain Lightning",
+     "type": "info",
+     "summary": null,
+     "body": "Basic Attacks have a chance to trigger Chain Lightning, dealing extra damage to multiple enemies.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-15",
+     "title": "Ironclad Defense",
+     "type": "info",
+     "summary": null,
+     "body": "Increases Hybrid Defense when taking damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-16",
+     "title": "Catch Me If You Can",
+     "type": "info",
+     "summary": null,
+     "body": "Deals extra damage to units with lower Movement Speed, scaling with the Movement Speed difference.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-17",
+     "title": "Practice Makes Perfect",
+     "type": "info",
+     "summary": null,
+     "body": "Gains extra Adaptive Attack upon casting skills.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-18",
+     "title": "Match-related Adjustments",
+     "type": "info",
+     "summary": null,
+     "body": "Match-related Adjustments",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-19",
+     "title": "Growth",
+     "type": "info",
+     "summary": null,
+     "body": "Reduces Gold and EXP from minions and kills, increases passive growth, and mitigates the level and Gold gap caused by deaths.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-008-20",
+     "title": "New Mechanics",
+     "type": "new",
+     "summary": null,
+     "body": "[Continuous Control Protection]: To mitigate the excessive frequency of control skills in matches, a hero will automatically remove all control effects and gain brief Control Immunity after accumulating an extended duration of control within a short period.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "source-section-009",
+   "title": "B. Revamped Survival Mode",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-source-section-009-1",
+     "title": "Optimized background art resources and the visuals of some monsters.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized background art resources and the visuals of some monsters.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-2",
+     "title": "Optimized the visual effects of dropped Exploration Coins at different quantity tiers.",
+     "type": "info",
+     "summary": null,
+     "body": "Optimized the visual effects of dropped Exploration Coins at different quantity tiers.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-3",
+     "title": "Players will continuously recover HP after not taking damage for a set period.",
+     "type": "info",
+     "summary": null,
+     "body": "Players will continuously recover HP after not taking damage for a set period.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-4",
+     "title": "Each kill or assist against an enemy hero reduces the current cooldown of all skills.",
+     "type": "info",
+     "summary": null,
+     "body": "Each kill or assist against an enemy hero reduces the current cooldown of all skills.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-source-section-009-5",
+     "title": "Players and Bosses will drop 3 HP Orbs upon death. Pick them up to recover a certain amount of HP.",
+     "type": "info",
+     "summary": null,
+     "body": "Players and Bosses will drop 3 HP Orbs upon death. Pick them up to recover a certain amount of HP.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "alpha": {
+   "passive": "Beta, Advance!",
+   "skill_1": "Rotary Impact",
+   "skill_2": "Force Swing",
+   "ultimate": "Spear of Alpha"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "kagura": {
+   "passive": "Yin Yang Gathering ",
+   "skill_1": "Seimei Umbrella Open ",
+   "skill_2": "Rasho Umbrella Flee",
+   "ultimate": "Yin Yang Overturn"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "yi-sun-shin": {
+   "passive": "Heavenly Vow",
+   "skill_1": "Traceless",
+   "skill_2": "Blood Floods",
+   "ultimate": "Mountain Shocker"
+  }
+ }
+}

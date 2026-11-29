@@ -63,6 +63,16 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/mathilda.webp)Mathilda53.2%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 -   [![](/images/heroes/chip.webp)Chip53.4%](https://boostmlbb.ru/en/heroes/chip.html#build)
 
+## Patch changes
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html)March 11, 2026_▼_Nerf
+
+Slightly reduced the equipment's shield and HP Regen effect.
+
+#### Unique Passive - Bless_▼_
+
+-   Increased Shield and HP Regen Effect30%→25%
+
 ## Story
 
 > As the Elves basked in moonlight shining through the Tree of Life, its lush leaves became the best interpretation of the divine oracle.

@@ -27,7 +27,7 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -321,6 +321,31 @@ Vale summons a windstorm at the target location, dealing a total of 150 (+30% To
 
 The remaining whirlwinds will also be pulled into the center.
 
+## Vale patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#vale)March 11, 2026_▲_Buff
+
+To align with the adjustments to Mage attributes and Mana Costs, we've increased the early-game cooldown of Skill 2 and reduced the Ultimate's cooldown.
+
+#### Attributes_▲_
+
+-   Base HP2280→2380
+-   HP Growth145.5→145
+-   Base Physical Defense15→17
+
+#### ![](/images/mlbb/skills/vale-2.webp)Skill 2_◆_
+
+-   Cooldown10-8s→12-8s
+-   Mana Cost90-115→70-90
+
+#### ![](/images/mlbb/skills/vale-3.webp)Ultimate_▲_
+
+-   Cooldown44-36s→36-30s
+-   Mana Cost150-250→120-160
+-   Base Damage1000-1500→900-1400
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Vale counters
 
 ### Who counters Vale
@@ -372,3 +397,7 @@ Tier C, #114 of 133 heroes and #28 among mages. The tier counts how often the he
 What is the best build for Vale?
 
 The most popular ranked build: Genius Wand, Glowing Wand and Divine Glaive as core items, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 54.96% of matches.
+
+When was Vale last changed?
+
+In patch 2.1.61 (March 11, 2026) Vale was buffed.

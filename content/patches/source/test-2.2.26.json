@@ -1,0 +1,419 @@
+{
+ "server": "test",
+ "version": "2.2.26",
+ "slug": "2-2-26-advanced",
+ "title": "Patch Notes 2.2.26 — Advance Server",
+ "summary": "",
+ "released": "2026-10-15",
+ "sourceUpdated": "2026-10-30T10:02:09.444Z",
+ "sections": [
+  {
+   "key": "other-imported-notes",
+   "title": "Release context",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-imported-notes-1",
+     "title": "Advanced server update released on October 15, 2026",
+     "type": "new",
+     "summary": "Advanced server update released on October 15, 2026",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-i-hero-adjustments",
+   "title": "I. Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-1",
+     "title": "Natalia",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hero Features: An Assassin who stays hidden and waits to strike, then eliminates targets with swift skill combos. From the Designers: Staying hidden and launching close-range ambushes are the core features of Natalia. Therefore, we will retain these features in the revamped Natalia while optimizing synergy between her skills. We've redesigned her Passive, Skill 2, and Ultimate. Our goal is to preserve the element of surprise in her Assassin gameplay while adding more variety to attack timing and skill combos.\n[Passive] (~)\nAssassin Instinct: After hiding in a bush, Natalia enters Conceal. During Conceal, she applies full stacks of [Alert Mark] to nearby enemy heroes and creeps. Basic Attacks against targets with max stacks of [Alert Mark] are enhanced. Staying near an enemy hero with max stacks for too long ends Conceal.\n[Skill 1] (~)\nClaw Dash: Retained the directional dash and the ability to recast the skill after hitting an enemy.\n[Skill 2] (~)\nVeiled Pursuit: Natalia releases smoke. While inside the smoke, she enters Conceal faster, and taking damage does not end Conceal. Using Claw Dash or an enhanced Basic Attack outward from within the smoke extends the smoke in that direction.\n[Ultimate] (~)\nShadow Flurry: Natalia dashes to the target location and strikes enemies within her Attack Range multiple times, dealing Physical Damage. Natalia is invincible while attacking.",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-2",
+     "title": "Aldous",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased his early-to-mid-game damage.\n[Skill 1] (↑)\nBase Damage: 200-450 >> 300-500",
+     "link": {
+      "type": "hero",
+      "slug": "aldous",
+      "name": "Aldous"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/610d5f5a-5ba3-4907-a11e-6a3c5fb4ae03-aldous-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-3",
+     "title": "Atlas",
+     "type": "nerf",
+     "summary": null,
+     "body": "Atlas's Passive was freezing enemies too frequently, so we've reduced Frigid Breath's duration.\n[Passive] (↓)\nFrigid Breath Duration: 5s >> 3s",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-4",
+     "title": "Barats",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reverted last week's experimental changes to Barats.",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-5",
+     "title": "Belerick",
+     "type": "buff",
+     "summary": null,
+     "body": "Reverted all recent changes to Belerick.\n[Attributes] (↑)\nHP Growth: 225 >> 240\n[Skill 1] (↑)\nCooldown: 10-8s >> 8-6s",
+     "link": {
+      "type": "hero",
+      "slug": "belerick",
+      "name": "Belerick"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/65736e82-0e28-4030-b058-81efdced4efd-belerick-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-6",
+     "title": "Dori",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced her skill cast frequency.\n[Skill 2] (↓)\nCooldown: 3.5s >> 4.5s",
+     "link": {
+      "type": "hero",
+      "slug": "dori",
+      "name": "Dori"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/a0dfeda4-8247-477f-99c0-2693c29ee0a4-dori-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-7",
+     "title": "Gloo",
+     "type": "nerf",
+     "summary": null,
+     "body": "Gloo's damage was still too high for a Tank, so we've reduced it.\n[Skill 1] (↓)\nExplosion Damage: 230-380 >> 200-350",
+     "link": {
+      "type": "hero",
+      "slug": "gloo",
+      "name": "Gloo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd10b2a5-40a1-4ffa-8d6e-e16e2b9578ed-gloo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-8",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": null,
+     "body": "The previous adjustment weakened Lukas too much, so we've increased his strength.\n[Attributes] (↑)\nBase HP: 2550 >> 2620\nBase Physical Defense: 21 >> 23",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-9",
+     "title": "Masha",
+     "type": "adjust",
+     "summary": null,
+     "body": "To improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2. This lets her keep chasing after dashing to an enemy and follow up with Basic Attacks to break Wounds. We've also narrowed Skill 2's path to reduce cases where nearby enemies block her dash when retreating. To balance this, we've reduced Skill 1's damage bonus and the Ultimate's base damage.\n[Passive] (↑)\nNew Effect: Skill hits randomly replace one of the target's existing Wounds with a new one in the direction of the hit.\n[Skill 1] (~)\nDamage Bonus: 70% >> 55%\nDamage to Minions: 100%-150% >> 200%\nRemoved Effect: Hitting an enemy hero slowed them by 50% for 1s.\n[Skill 2] (↑)\nNew Effect: Hitting an enemy hero with the slash slows them by 50% for 1s. Reduced Skill 2's path width by 20%.\n[Ultimate] (↓)\nBase Damage: 300-600 >> 240-480",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-i-hero-adjustments-10",
+     "title": "Popol and Kupa",
+     "type": "adjust",
+     "summary": null,
+     "body": "We're reducing Popol and Kupa's ramp-up time before entering combat, while improving their ganking effectiveness.\n[Skill 1] (~)\nSlow Duration: 0.5s >> 0.75s\nAttack Speed Boost per Stack: 5%-8% >> 7%-10%\nMax Stacks: 5 >> 3",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-effect-test",
+   "title": "Battlefield Effect Test",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-effect-test-1",
+     "title": "New Battlefield Effects are here! Visuals related to this gameplay are in testing and do not represent final quality. We",
+     "type": "new",
+     "summary": "New Battlefield Effects are here! Visuals related to this gameplay are in testing and do not represent final quality. We will continue to optimize gameplay, values, and visuals. We hope you'll try them out and share your feedback with us.",
+     "body": "We will make the relevant gameplay available at a later time after this week's patch update.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-the-battlefield-effects-tested-in-this-patch-a-s3",
+   "title": "The battlefield effects tested in this patch are as follows",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-the-battlefield-effects-tested-in-this-3-0",
+     "title": "Glowing Lantern",
+     "type": "info",
+     "summary": "Periodically, a random lane is selected, and one hero from each team in that lane becomes the Lantern Bearer. The first team to defeat the enemy Lantern Bearer within the time limit earns a team-wide reward and lights...",
+     "body": "Periodically, a random lane is selected, and one hero from each team in that lane becomes the Lantern Bearer. The first team to defeat the enemy Lantern Bearer within the time limit earns a team-wide reward and lights the Golden Lantern at their Base.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-golden-turret",
+   "title": "Golden Turret (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-golden-turret-1",
+     "title": "We've noticed that teams falling behind early had difficulty making a comeback in this mode. To keep Turret gold rewards",
+     "type": "adjust",
+     "summary": "We've noticed that teams falling behind early had difficulty making a comeback in this mode. To keep Turret gold rewards high without making matches too long, we've adjusted Turret defense mechanics.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-golden-turret-2",
+     "title": "Removed Effect",
+     "type": "removed",
+     "summary": "Extra HP for Inner Turrets and Base Turrets.",
+     "body": "Extra HP for Inner Turrets and Base Turrets.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-golden-turret-3",
+     "title": "Added Effect",
+     "type": "buff",
+     "summary": "All Turrets gain significantly increased Hybrid Defense during the first 12 minutes.",
+     "body": "All Turrets gain significantly increased Hybrid Defense during the first 12 minutes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-healing-turtle",
+   "title": "Healing Turtle (~)",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-healing-turtle-1",
+     "title": "We've noticed that the income from killing the Turtle in a lane was significantly lower than that from a minion wave, le",
+     "type": "nerf",
+     "summary": "We've noticed that the income from killing the Turtle in a lane was significantly lower than that from a minion wave, leaving the defending team at an additional economic disadvantage.",
+     "body": "Therefore, we've significantly increased the Gold and EXP from killing an enemy Turtle. This income is shared among allied heroes within range and now roughly matches that of a minion wave.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mlbb-community-academy-beta-now-live",
+   "title": "MLBB Community Academy Beta Now Live",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mlbb-community-academy-beta-now-live-1",
+     "title": "To help players learn hero strategies in",
+     "type": "new",
+     "summary": "game, we've merged the Layla's Workshop entry on the main interface with the new community guides section.",
+     "body": "game, we've merged the Layla's Workshop entry on the main interface with the new community guides section.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-community-academy-beta-now-live-2",
+     "title": "Find guide videos for all heroes in the MLBB Community Academy.",
+     "type": "info",
+     "summary": "Find guide videos for all heroes in the MLBB Community Academy.",
+     "body": "Find guide videos for all heroes in the MLBB Community Academy.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-community-academy-beta-now-live-3",
+     "title": "Layla's Workshop is still accessible as a tab within the new entry.",
+     "type": "new",
+     "summary": "Layla's Workshop is still accessible as a tab within the new entry.",
+     "body": "Layla's Workshop is still accessible as a tab within the new entry.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-stat-adjustments",
+   "title": "Hero Stat Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-stat-adjustments-1",
+     "title": "Overall stat boosts for Assassins.",
+     "type": "info",
+     "summary": "Overall stat boosts for Assassins.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-stat-adjustments-2",
+     "title": "Reduced the stats of the following heroes",
+     "type": "buff",
+     "summary": "Irithel, Barats, Hanabi, Lunox, Kalea, Moskov, and Valir. Increased the stats of the following heroes: Mathilda, Faramis, Tigreal, Badang, Kagura, Jawhead, Chip, Baxia, Hilda, Silvanna, Zilong, Arlott, Minsitthar, Ura...",
+     "body": "Irithel, Barats, Hanabi, Lunox, Kalea, Moskov, and Valir. Increased the stats of the following heroes: Mathilda, Faramis, Tigreal, Badang, Kagura, Jawhead, Chip, Baxia, Hilda, Silvanna, Zilong, Arlott, Minsitthar, Uranus, Kaja, Brody, Harith, Aldous, Franco, Grock, Johnson, Fredrinn, Chou, and Khaleed.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-card-stat-adjustments",
+   "title": "Card Stat Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-card-stat-adjustments-1",
+     "title": "Reduced the stats of the following cards",
+     "type": "info",
+     "summary": "Epic (Purple) Quality: Berserker, Balanced Growth, and Tiny Build. Legend (Gold) Quality: Evolving Malefic Gun, Power of Einherjar, Automated Swords, Windrider, and Hyperfire.",
+     "body": "Epic (Purple) Quality: Berserker, Balanced Growth, and Tiny Build. Legend (Gold) Quality: Evolving Malefic Gun, Power of Einherjar, Automated Swords, Windrider, and Hyperfire.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-stat-adjustments-2",
+     "title": "Increased the stats of the following cards",
+     "type": "buff",
+     "summary": "Epic (Purple) Quality: Big Guy and Magic Hat. Legend (Gold) Quality: Wraith Chains and Phantom Armor.",
+     "body": "Epic (Purple) Quality: Big Guy and Magic Hat. Legend (Gold) Quality: Wraith Chains and Phantom Armor.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-card-stat-adjustments-3",
+     "title": "Adjusted the quality of the following card",
+     "type": "adjust",
+     "summary": "Slow but Deadly - Legend (Gold) Quality >> Epic (Purple) Quality.",
+     "body": "Slow but Deadly - Legend (Gold) Quality >> Epic (Purple) Quality.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-general-mode-attributes-adjustments",
+   "title": "General Mode Attributes Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-general-mode-attributes-adjustments-1",
+     "title": "Adjusted to",
+     "type": "adjust",
+     "summary": "Global healing effect is reduced by 25% before 6 minutes and by 50% after 6 minutes.",
+     "body": "Global healing effect is reduced by 25% before 6 minutes and by 50% after 6 minutes.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  },
+  "aldous": {
+   "passive": "Contract: Transform",
+   "skill_1": "Contract: Soul Steal",
+   "skill_2": "Contract: Explosion",
+   "ultimate": "Contract: Chase Fate"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "belerick": {
+   "passive": "Deadly Thorns",
+   "skill_1": "Ancient Seed",
+   "skill_2": "Nature's Strike",
+   "ultimate": "Wrath of Dryad"
+  },
+  "dori": {
+   "passive": "Merry Mark",
+   "skill_1": "Timid Courage",
+   "skill_2": "Banner Twirl",
+   "skill_3": "Starlit Parade"
+  },
+  "gloo": {
+   "passive": "Stick, Stick",
+   "skill_1": "Slam, Slam",
+   "skill_2": "Spread, Spread",
+   "ultimate": "Grab, Grab"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  }
+ }
+}

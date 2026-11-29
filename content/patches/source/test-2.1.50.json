@@ -1,0 +1,148 @@
+{
+ "server": "test",
+ "version": "2.1.50",
+ "slug": "2-1-50-advanced",
+ "title": "Patch Notes 2.1.50",
+ "summary": "First 2026 Advanced Server patch, adjusting Revamped Eudora, Hanzo, Leomord, Marcel and Saber while temporarily disabling Alucard Obsidian Blade for visual work.",
+ "released": "2026-01-08",
+ "sourceUpdated": "2026-06-25T03:58:35.491Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "eudora",
+     "title": "Eudora",
+     "type": "adjust",
+     "summary": "Increased the range of Skill 1 but reduced its damage in the mid to late game. We've also adjusted the damage scaling to ensure Eudora's burst potential in the early to mid game. [Skill 1] (~) Fan Angle: 40° >> 75°",
+     "body": "Increased the range of Skill 1 but reduced its damage in the mid to late game. We've also adjusted the damage scaling to ensure Eudora's burst potential in the early to mid game.\n[Skill 1] (~)\nFan Angle: 40° >> 75°\nDelayed Damage: 280-530 (+130% Total Magic Power) >> 275-500 (+ 100% Total Magic Power)\n[Ultimate] (~)\nDiffusion Damage: 200-400+ (130% Total Magic Power) >> 330-550 (+110% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "eudora",
+      "name": "Eudora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87335ce5-9c5c-4039-b446-608188d2f171-eudora-head-icon-1242-1.png"
+    },
+    {
+     "id": "hanzo",
+     "title": "Hanzo",
+     "type": "nerf",
+     "summary": "Adjusted the Energy Regen provided by Basic Attacks in the Hanekage form. [Ultimate] (↓) Basic Attacks against heroes, the Turtle, and the Lord grant 45 Energy >> Basic Attacks against heroes grant 15 Energy. Basic Attacks against the Turtle and the Lord grant 45 Energy.",
+     "body": "Adjusted the Energy Regen provided by Basic Attacks in the Hanekage form.\n[Ultimate] (↓)\nBasic Attacks against heroes, the Turtle, and the Lord grant 45 Energy >> Basic Attacks against heroes grant 15 Energy. Basic Attacks against the Turtle and the Lord grant 45 Energy.",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "Reverted some adjustments from the last patch. [Skill 1] (↑) Extra Damage Against Creeps: 150% >> 180%",
+     "body": "Reverted some adjustments from the last patch.\n[Skill 1] (↑)\nExtra Damage Against Creeps: 150% >> 180%",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "marcel",
+     "title": "Marcel",
+     "type": "buff",
+     "summary": "Partially reverted the nerfs from the last patch. [Passive] (↑) Reverted Effect: Grants a nearby allied hero a shield equal to Clemar's True Damage.",
+     "body": "Partially reverted the nerfs from the last patch.\n[Passive] (↑)\nReverted Effect: Grants a nearby allied hero a shield equal to Clemar's True Damage.",
+     "link": {
+      "type": "hero",
+      "slug": "marcel",
+      "name": "Marcel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5d8228cf-4044-4b99-b5d2-fad72260e2e0-marcel-head-icon-1242-1.png"
+    },
+    {
+     "id": "saber",
+     "title": "Saber",
+     "type": "buff",
+     "summary": "Reverted Saber's damage capabilities in the early to mid game. [Skill 1] (↑) Orbiting Sword Damage: 55-105 (+ 30% Extra Physical Attack) >> 75-125 (+25% Extra Physical Attack)",
+     "body": "Reverted Saber's damage capabilities in the early to mid game.\n[Skill 1] (↑)\nOrbiting Sword Damage: 55-105 (+ 30% Extra Physical Attack) >> 75-125 (+25% Extra Physical Attack)\nExtra Damage: 160-260 (+60% Extra Physical Attack) >> 200-300 (+50% Extra Physical Attack)\nRemoved Effect: Extra damage deals 50 extra damage to creeps.\n[Ultimate] (↑)\nBase Damage of the First Two Strikes: 120-180 >> 120-220\nBase Damage of the Third Strike: 240-360 >> 240-440",
+     "link": {
+      "type": "hero",
+      "slug": "saber",
+      "name": "Saber"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d2722dda-f3a7-4eba-b0b1-7131a84bea77-saber-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "mode-updates",
+     "title": "Mode Updates",
+     "type": "info",
+     "summary": null,
+     "body": "Mode Updates",
+     "link": {
+      "type": "other",
+      "slug": "mode-updates",
+      "name": "Mode Updates"
+     },
+     "image": null
+    },
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "fix",
+     "summary": "1- Increases damage taken when hooked >> Increases damage taken when on the enemy side 2- Fixed an issue where the True Vision granted to the player with the highest Glacial Hook stacks could persist permanently. 3- Dodging hooks could be difficult. Therefore, we've adjusted Franco's Movement Speed boost from 20% to 30% when out of combat.",
+     "body": "1- Increases damage taken when hooked >> Increases damage taken when on the enemy side\n2- Fixed an issue where the True Vision granted to the player with the highest Glacial Hook stacks could persist permanently.\n3- Dodging hooks could be difficult. Therefore, we've adjusted Franco's Movement Speed boost from 20% to 30% when out of combat.\n4- Franco's Ultimate will be replaced with Z-Hook. The hook moves in a Z-shape and cannot be deflected by the Deflection Shield.",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "eudora": {
+   "passive": "Superconductor",
+   "skill_1": "Forked Lightning",
+   "skill_2": "Ball Lightning",
+   "ultimate": "Thunder’s Wrath"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "marcel": {
+   "passive": "Platinum Snap",
+   "skill_1": "Framed Moment",
+   "skill_2": "Tracking Shot",
+   "ultimate": "Golden Hour"
+  },
+  "saber": {
+   "passive": "Enemy's Bane",
+   "skill_1": "Orbiting Swords",
+   "skill_2": "Charge",
+   "ultimate": "Triple Sweep"
+  }
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "server": "test",
+ "version": "2.1.70",
+ "slug": "2-1-70-advanced",
+ "title": "Patch Notes 2.1.70",
+ "summary": "Advanced server update buffing Beatrix, Dyrroth, Harith, Hirara usability, and Irithel scaling while tuning Aulus, Claude, Sora, system likes/highlights, Brawl, Frozen Sea Showdown, and Tide Siege.",
+ "released": "2026-04-02",
+ "sourceUpdated": "2026-06-25T03:58:27.245Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "aulus",
+     "title": "Aulus",
+     "type": "nerf",
+     "summary": "Slightly reduced the Ultimate's strength. [Ultimate] (↓) Base Damage of First 4 Strikes: 200-360 (+ 80% Total Physical Attack) >> 150-270 (+ 60% Total Physical Attack)",
+     "body": "Slightly reduced the Ultimate's strength.\n[Ultimate] (↓)\nBase Damage of First 4 Strikes: 200-360 (+ 80% Total Physical Attack) >> 150-270 (+ 60% Total Physical Attack)\nBase Damage of the Last Slash: 400-720 (+160% Total Physical Attack) >> 450-810 (+180% Total Physical Attack)\nDamage Reduction: 40% at all levels >> 20%-40%",
+     "link": {
+      "type": "hero",
+      "slug": "aulus",
+      "name": "Aulus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/70b8550b-8e65-4ac0-b2a9-3dad970aa4aa-aulus-head-icon-1242-1.png"
+    },
+    {
+     "id": "beatrix",
+     "title": "Beatrix",
+     "type": "buff",
+     "summary": "Slightly increased the hero's early-game power. [Attributes] (↑) Base HP: 2320 >> 2380",
+     "body": "Slightly increased the hero's early-game power.\n[Attributes] (↑)\nBase HP: 2320 >> 2380\nBase Physical Defense: 17 >> 18\nBase Physical Attack: 110 >> 115",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "claude",
+     "title": "Claude",
+     "type": "nerf",
+     "summary": "Claude's burst damage at Lv. 4 was too high compared to other Marksman heroes. As a result, we've adjusted his damage potential. [Ultimate] (↓) Base Damage: 140-190 >> 130-190",
+     "body": "Claude's burst damage at Lv. 4 was too high compared to other Marksman heroes. As a result, we've adjusted his damage potential.\n[Ultimate] (↓)\nBase Damage: 140-190 >> 130-190",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "dyrroth",
+     "title": "Dyrroth",
+     "type": "buff",
+     "summary": "To ensure Dyrroth remains impactful in mid-to-late game teamfights, we've balanced his scaling curve. [Passive] (↑) Circle Strike Damage: 160% Total Physical Attack >> 150%-180% Total Physical Attack (scales with level)",
+     "body": "To ensure Dyrroth remains impactful in mid-to-late game teamfights, we've balanced his scaling curve.\n[Passive] (↑)\nCircle Strike Damage: 160% Total Physical Attack >> 150%-180% Total Physical Attack (scales with level)\nRegen Effect: 20 + 8% of Max HP >> 7%-10% of Max HP (scales with level)",
+     "link": {
+      "type": "hero",
+      "slug": "dyrroth",
+      "name": "Dyrroth"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/761f8e1b-3af4-4d68-969d-05d303ca6f39-dyrroth-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "buff",
+     "summary": "Reverted the previous adjustments to Harith on the Advanced Server. We will slightly adjust his power curve while maintaining his strong early-to-mid game performance, and also give him the possibility to be played as a Jungler. The following are the adjustments made based on the Official Server. [Attributes] (↑)",
+     "body": "Reverted the previous adjustments to Harith on the Advanced Server. We will slightly adjust his power curve while maintaining his strong early-to-mid game performance, and also give him the possibility to be played as a Jungler.\nThe following are the adjustments made based on the Official Server.\n[Attributes] (↑)\nBase HP: 2280 >> 2260\nHP Growth: 155 >> 160\nBase Physical Defense: 19 >> 17\nPhysical Defense Growth: 4 >> 4.5\n[Skill 1] (~)\nBase Damage: 165-290 >> 150-300\nExplosion Damage: 495-870 >> 450-900\nNew Effect: This skill deals 60% extra damage to creeps.\n[Skill 2] (↑)\nEnhanced Basic Attack's Magic Power Bonus: 60% >> 70%\n[Ultimate] (↑)\nSlow Effect: 50% initial slow and 15% continuous slow >> 40% continuous slow",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "hirara",
+     "title": "Hirara",
+     "type": "adjust",
+     "summary": "Optimized the control experience of each skill and reduced the hero's damage potential. [Skill 1] (↓) Cast Range: 3.5 >> 4",
+     "body": "Optimized the control experience of each skill and reduced the hero's damage potential.\n[Skill 1] (↓)\nCast Range: 3.5 >> 4\nFan Angle: 100° >> 75°\nBase Damage: 250-400 >> 225-360\n[Skill 2] (~)\nCasting Optimization: Tapping the skill button casts it in the joystick's direction. You no longer need to drag the skill button to aim.\nSingle Dash Distance: 3 >> 3.5\nDashing Speed: 10 >> 11\nBase Damage: 250-400 >> 225-360\n[Falling Maple: Skill 1 Merged into Skill 2] (~)\nDash Distance: 2.5 >> 3\nSlightly reduced the foreswing and backswing time.\nBase Damage: 375-600 >> 340-540\n[Infernal Torrent: Skill 2 Merged into Skill 1] (↓)\nBase Damage: 375-600 >> 340-540\nDash Damage: 250-400 >> 225-360\n[Ultimate] (↑)\nMovement Speed Boost: 80% Movement Speed Boost that decays over 1s >> 120% Movement Speed Boost that decays over 1.5s",
+     "link": {
+      "type": "hero",
+      "slug": "hirara",
+      "name": "Hirara"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/914fb4a3-e46e-4518-8098-66cf34a3a8bc-hirara-head-icon-1242-1.png"
+    },
+    {
+     "id": "irithel",
+     "title": "Irithel",
+     "type": "buff",
+     "summary": "We have optimized the art quality of Irithel. Since her animations and visual effects of skins are also being optimized at the same time, her related skins will temporarily be unavailable. Last week, we reduced Irithel's late-game durability due to her high mobility as a late-game Marksman. This week, we're compensating her with increased late-game damage. [Attribute] (↑)",
+     "body": "We have optimized the art quality of Irithel. Since her animations and visual effects of skins are also being optimized at the same time, her related skins will temporarily be unavailable.\nLast week, we reduced Irithel's late-game durability due to her high mobility as a late-game Marksman. This week, we're compensating her with increased late-game damage.\n[Attribute] (↑)\nPhysical Attack Growth: 8.5 >> 10",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "lesley",
+     "title": "Lesley",
+     "type": "info",
+     "summary": "As hero adjustments involve updates to visual effects, corresponding skins are still being optimized. The following hero's skin is temporarily unavailable: Lesley \"Angelic Agent\".",
+     "body": "As hero adjustments involve updates to visual effects, corresponding skins are still being optimized. The following hero's skin is temporarily unavailable: Lesley \"Angelic Agent\".",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "sora",
+     "title": "Sora",
+     "type": "nerf",
+     "summary": "Although slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv. 4, even without using True Art. [Windstride - Thunder Rush] (↓) Base Damage on Hit: 140-200 (+55% Total Physical Attack) >> 120-180 (+45% Total Physical Attack)",
+     "body": "Although slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv. 4, even without using True Art.\n[Windstride - Thunder Rush] (↓)\nBase Damage on Hit: 140-200 (+55% Total Physical Attack) >> 120-180 (+45% Total Physical Attack)\nExtra Damage: 140-200 (+8% Total HP) >> 120-180 (+6% Total HP)\n[Ultimate] (↓)\nCooldown: Thunder: 24s-16s >> 32s-24s",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "control-optimizations",
+     "title": "Control Optimizations",
+     "type": "info",
+     "summary": "> 1- Added the Avatar Quick Cast feature in the skill settings. Under [Lock-on Targeting], you can now drag directional skills directly to a hero's avatar for a quick cast. 2- Optimized targeting logic in [Lock-on Targeting] mode: Within 3s of losing a hero lock, if no new targets are acquired, the previous lock will be restored.",
+     "body": ">\n1- Added the Avatar Quick Cast feature in the skill settings. Under [Lock-on Targeting], you can now drag directional skills directly to a hero's avatar for a quick cast.\n2- Optimized targeting logic in [Lock-on Targeting] mode: Within 3s of losing a hero lock, if no new targets are acquired, the previous lock will be restored.\n3- Optimized the locking status display in [Lock-on Targeting] mode: Casting a skill on a locked enemy hero will no longer change the current hero lock status.",
+     "link": {
+      "type": "system",
+      "slug": "control-optimizations",
+      "name": "Control Optimizations"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "auction-house",
+     "title": "Auction House",
+     "type": "info",
+     "summary": "> Added a Diamond expenditure limit for purchases (Bid and Buyout Prices).",
+     "body": ">\nAdded a Diamond expenditure limit for purchases (Bid and Buyout Prices).",
+     "link": {
+      "type": "system",
+      "slug": "auction-house",
+      "name": "Auction House"
+     },
+     "image": null
+    },
+    {
+     "id": "lane-matchmaking-adjustments",
+     "title": "Lane Matchmaking Adjustments",
+     "type": "info",
+     "summary": "> Adjusted the Protection Point feature for high-demand lanes in lane matchmaking. Previously, you could earn Protection Points for selecting high-demand lanes once per day. Now: Use Flex Pro for matchmaking to receive Protection Points if the match is lost. You can get Flex Pro protection up to 5 times per day.",
+     "body": ">\nAdjusted the Protection Point feature for high-demand lanes in lane matchmaking. Previously, you could earn Protection Points for selecting high-demand lanes once per day. Now: Use Flex Pro for matchmaking to receive Protection Points if the match is lost. You can get Flex Pro protection up to 5 times per day.",
+     "link": {
+      "type": "system",
+      "slug": "lane-matchmaking-adjustments",
+      "name": "Lane Matchmaking Adjustments"
+     },
+     "image": null
+    },
+    {
+     "id": "highlights-notification-optimizations",
+     "title": "Highlights Notification Optimizations",
+     "type": "info",
+     "summary": "> Added a secondary notification area: Displays all your own highlights notifications, visible only to you. New highlight types: Added more highlight types based on the current ones to cover more excellent in-match behaviors. Specific trigger rules will be announced in future patches. Stay tuned!",
+     "body": ">\nAdded a secondary notification area: Displays all your own highlights notifications, visible only to you.\nNew highlight types: Added more highlight types based on the current ones to cover more excellent in-match behaviors. Specific trigger rules will be announced in future patches. Stay tuned!",
+     "link": {
+      "type": "system",
+      "slug": "highlights-notification-optimizations",
+      "name": "Highlights Notification Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "in-match-like-and-feedback-optimizations",
+     "title": "In-Match Like and Feedback Optimizations",
+     "type": "info",
+     "summary": "> 1- Added Like targets to the in-match Like button. 2- Revamped the like received notification to display the avatars of the liker and the liked.",
+     "body": ">\n1- Added Like targets to the in-match Like button.\n2- Revamped the like received notification to display the avatars of the liker and the liked.\n3- Highlight Co-op Likes: You can now Like teammates who assisted in your Highlights in matches.\n4- The teammates you liked can also like you back.",
+     "link": {
+      "type": "system",
+      "slug": "in-match-like-and-feedback-optimizations",
+      "name": "In-Match Like and Feedback Optimizations"
+     },
+     "image": null
+    },
+    {
+     "id": "battle-achievement-interface-revamp",
+     "title": "Battle Achievement Interface Revamp",
+     "type": "info",
+     "summary": "> The new Battle Achievement interface will display your teammates' match data and honors, and allow you to give them a Like. If you want to view your personal achievement details, you can tap your personal honor badge to go to the corresponding interface.",
+     "body": ">\nThe new Battle Achievement interface will display your teammates' match data and honors, and allow you to give them a Like.\nIf you want to view your personal achievement details, you can tap your personal honor badge to go to the corresponding interface.",
+     "link": {
+      "type": "system",
+      "slug": "battle-achievement-interface-revamp",
+      "name": "Battle Achievement Interface Revamp"
+     },
+     "image": null
+    },
+    {
+     "id": "post-game-like-feature-optimization",
+     "title": "Post-Game Like Feature Optimization",
+     "type": "info",
+     "summary": "> Post-match Likes are now more prominent. Even if you've already left the Results screen, you'll still receive real-time notifications for Likes from your teammates.",
+     "body": ">\nPost-match Likes are now more prominent. Even if you've already left the Results screen, you'll still receive real-time notifications for Likes from your teammates.",
+     "link": {
+      "type": "system",
+      "slug": "post-game-like-feature-optimization",
+      "name": "Post-Game Like Feature Optimization"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl",
+     "title": "Brawl",
+     "type": "info",
+     "summary": "> [Update Content] 1- Equipment can still be purchased for a short time after leaving the spawn area, but this will end early upon entering combat.",
+     "body": ">\n[Update Content]\n1- Equipment can still be purchased for a short time after leaving the spawn area, but this will end early upon entering combat.\n2- Added a new interaction skill. Use it to play Recall animations and visual effects to interact with the opponent. This skill provides no actual effects.\n3- The barrel can still be picked up by others after being picked up and has an infinite duration. It will enter cooldown after use and can be picked up again once the cooldown is over.",
+     "link": {
+      "type": "other",
+      "slug": "brawl",
+      "name": "Brawl"
+     },
+     "image": null
+    },
+    {
+     "id": "frozen-sea-showdown",
+     "title": "Frozen Sea Showdown",
+     "type": "fix",
+     "summary": "> [Update Content] 1- Scene performance optimized. Fixed an issue where the Crab always moved along one side. Now, the Crab will move toward the other side after crossing half of the river.",
+     "body": ">\n[Update Content]\n1- Scene performance optimized. Fixed an issue where the Crab always moved along one side. Now, the Crab will move toward the other side after crossing half of the river.\n2- New Crab Skill - Star Shatter: Fires an [Astral Sphere] in the target direction, exploding upon hitting an enemy hero to deal 15% of their Max HP as damage and stunning them for 0.6s. The damage increases with the [Astral Sphere]'s travel distance, up to 6 times the original damage.\n3- The Hunt: Movement Speed Boost During Conceal: 15% Conceal. 70%. Becomes untargetable during\n4- Crab skills and Chest skills are no longer lost upon death.\n5- The damage penalty during hook displacement now ends immediately after the hook effect ends.\n6- Franco's Passive Movement Speed Boost: 30% >> 15%. Franco's Base Movement Speed is increased by 10%.\n7- Removed the obstacle on the round platform around the Chest.",
+     "link": {
+      "type": "other",
+      "slug": "frozen-sea-showdown",
+      "name": "Frozen Sea Showdown"
+     },
+     "image": null
+    },
+    {
+     "id": "tide-siege",
+     "title": "Tide Siege",
+     "type": "info",
+     "summary": "> [Update Content] 1- Balanced the strength between different Bosses and added a damage cap for Bosses against creeps.",
+     "body": ">\n[Update Content]\n1- Balanced the strength between different Bosses and added a damage cap for Bosses against creeps.\n2- The Turtle now has a chance to appear among the Elite creeps after Wave 18.\n3- Balanced the late-game strength of different heroes.\n4- [Mythical Honor] Damage boost is adjusted to Adaptive Attack. Revamped [Retribution Instinct] and slightly reduced [Walking Spring].\n5- Removed the hero Eudora.\n6- Added an extra skill to Boss Alice to better synergize with her Ultimate.",
+     "link": {
+      "type": "other",
+      "slug": "tide-siege",
+      "name": "Tide Siege"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "aulus": {
+   "passive": "Fighting Spirit",
+   "skill_1": "Aulus, Charge!",
+   "skill_2": "The Power of Axe",
+   "ultimate": "Cleaving Axe"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "dyrroth": {
+   "passive": "Wrath of the Abyss",
+   "skill_1": "Burst Strike",
+   "skill_2": "Spectre Step",
+   "ultimate": "Abysm Strike"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "hirara": {
+   "passive": "Twin Fans: Ukifune",
+   "skill_1": "Meisen-e",
+   "skill_2": "Kaerazu"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  }
+ }
+}

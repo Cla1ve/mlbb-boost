@@ -1,0 +1,279 @@
+{
+ "server": "test",
+ "version": "1.9.62",
+ "slug": "1-9-62-advanced",
+ "title": "Patch Notes 1.9.62",
+ "summary": "Advanced Server update reverting Leomord and Gord tests, nerfing Revamped Kimmy, and testing Free Roaming battlefield effects.",
+ "released": "2025-02-28",
+ "sourceUpdated": "2026-06-25T03:59:06.155Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "adjust",
+     "summary": "Based on recent player feedback, we will be re-adjusting and optimizing Leomord. For now, all previous changes will be reverted. Please stay tuned and thank you for your patience!",
+     "body": "Based on recent player feedback, we will be re-adjusting and optimizing Leomord. For now, all previous changes will be reverted. Please stay tuned and thank you for your patience!",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "gord",
+     "title": "Gord",
+     "type": "adjust",
+     "summary": "Based on recent player feedback, we will be re-adjusting and optimizing Gord. For now, previous changes will be reverted. Please stay tuned and thank you for your patience!",
+     "body": "Based on recent player feedback, we will be re-adjusting and optimizing Gord. For now, previous changes will be reverted. Please stay tuned and thank you for your patience!",
+     "link": {
+      "type": "hero",
+      "slug": "gord",
+      "name": "Gord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/de3b3016-724c-4f24-84be-32d98a5c0fd8-gord-head-icon-1242-1.png"
+    },
+    {
+     "id": "kimmy",
+     "title": "Kimmy",
+     "type": "nerf",
+     "summary": "Further reduced the suppressive power of revamped Kimmy, along with a nerf to the Ultimate's range. The goal is to allow revamped Kimmy to follow up with other skills more quickly after hitting a target with the Ultimate. [Passive] (↓)",
+     "body": "Further reduced the suppressive power of revamped Kimmy, along with a nerf to the Ultimate's range.\nThe goal is to allow revamped Kimmy to follow up with other skills more quickly after hitting a target with the Ultimate.\n[Passive] (↓)\nBasic Attack and Enhanced Basic Attack are no longer considered skills. They can now trigger Basic Attack effects but will no longer trigger skill effects.\nEnhanced Basic Attack Range: 6.5 >> 6.2\nBasic Attack's Magic Power Bonus: 30% >> 25%\nEnhanced Basic Attack's Magic Power Bonus: 35% >> 30%\nAttack Speed converts to Movement Speed >> Attack Speed converts to Magic Power\n[Ultimate] (↓)\nMaximum Cast Range: 15 >> 12",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "miya",
+     "title": "Miya",
+     "type": "nerf",
+     "summary": "Decreased Miya's mid-to-late game damage potential. [Passive] (↓) Moonlight Shadow Basic Attack's Total Physical Bonus: 30% >> 25%",
+     "body": "Decreased Miya's mid-to-late game damage potential.\n[Passive] (↓)\nMoonlight Shadow Basic Attack's Total Physical Bonus: 30% >> 25%",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "natalia",
+     "title": "Natalia",
+     "type": "buff",
+     "summary": "After the Dire Hit adjustments, Natalia's effectiveness as a roamer has been affected, while her impact as a jungler in the mid-to-late game remains limited. We aim to improve this by reducing the downtime between Natalia's skills in the mid-to-late game. [Skill 1] (↑)",
+     "body": "After the Dire Hit adjustments, Natalia's effectiveness as a roamer has been affected, while her impact as a jungler in the mid-to-late game remains limited.\nWe aim to improve this by reducing the downtime between Natalia's skills in the mid-to-late game.\n[Skill 1] (↑)\nCooldown: 10-8s >> 10-6s\n[Ultimate] (↑)\nSkill Recharge Time: 30-24s >> 30-18s",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    },
+    {
+     "id": "lukas",
+     "title": "Lukas",
+     "type": "nerf",
+     "summary": "Reduced Lukas's burst damage output. [Ultimate] (↓) Explosion Damage: 450-1100 + 155% of Total Physical Attack >> 400+1000 + 140% of Total",
+     "body": "Reduced Lukas's burst damage output.\n[Ultimate] (↓)\nExplosion Damage: 450-1100 + 155% of Total Physical Attack >> 400+1000 + 140% of Total\nPhysical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "pharsa",
+     "title": "Pharsa",
+     "type": "buff",
+     "summary": "We've optimized Pharsa's fight speed in her transformed state, allowing her to provide support more efficiently. [Wings by Wings] (↑) Movement Speed: 135% >> 150%",
+     "body": "We've optimized Pharsa's fight speed in her transformed state, allowing her to provide support more efficiently.\n[Wings by Wings] (↑)\nMovement Speed: 135% >> 150%",
+     "link": {
+      "type": "hero",
+      "slug": "pharsa",
+      "name": "Pharsa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fbe7849b-c820-46f1-b8ee-3d39e0f73031-pharsa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-system-adjustments",
+   "title": "Battlefield & System Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-effect-test",
+     "title": "Battlefield Effect Test",
+     "type": "info",
+     "summary": "This week, we will be testing the [Free Roaming] battlefield effect separately. The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We hope you'll try it out and share your feedback with us. We'll keep communicating with you through [Layla's Workshop]. The battlefield effect rules are as follows:",
+     "body": "This week, we will be testing the [Free Roaming] battlefield effect separately. The current visual elements are in testing and do not represent the final quality. We will continue to optimize gameplay, attributes, and visual elements. We hope you'll try it out and share your feedback with us. We'll keep\ncommunicating with you through [Layla's Workshop].\nThe battlefield effect rules are as follows:\n1- The battlefield effect is only available in Ranked Pick & Ban matches.\n2- The battlefield effect will activate at the 5-mark and remain active until the end of the match.\nDetailed rules of the battlefield effect are as follows:\nFree Roaming: Multiple spots have been added to the map, allowing for rapid directional movement. Use this mechanic to quickly assist allies or flank enemies.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-effect-test",
+      "name": "Battlefield Effect Test"
+     },
+     "image": null
+    },
+    {
+     "id": "battlefield-system-adjustments-overview-4-0",
+     "title": "Battlefield & System Adjustments Overview",
+     "type": "info",
+     "summary": "Following the Lord adjustments from recent weeks, we've changed the Lord icon on the map to gold between 8-18 minutes to help players recognize that Lords now spawn with the ability to charge at the Turret. We'll also optimize the Evolved Lord icon that appears after 18 minutes to make the two states more visually distinct.",
+     "body": "Following the Lord adjustments from recent weeks, we've changed the Lord icon on the map to gold between 8-18 minutes to help players recognize that Lords now spawn with the ability to charge at the Turret. We'll also optimize the Evolved Lord icon that appears after 18 minutes to make the two states\nmore visually distinct.",
+     "link": {
+      "type": "system",
+      "slug": "battlefield-system-adjustments-overview",
+      "name": "Battlefield & System Adjustments Overview"
+     },
+     "image": null
+    },
+    {
+     "id": "first-10-waves-of-siege-minions-in-gold-lane",
+     "title": "First 10 waves of Siege Minions in Gold Lane",
+     "type": "info",
+     "summary": "Extra Gold: 35% >> 25%",
+     "body": "Extra Gold: 35% >> 25%",
+     "link": {
+      "type": "system",
+      "slug": "first-10-waves-of-siege-minions-in-gold-lane",
+      "name": "First 10 waves of Siege Minions in Gold Lane"
+     },
+     "image": null
+    },
+    {
+     "id": "collection-system-upgrade",
+     "title": "Collection System Upgrade",
+     "type": "info",
+     "summary": "1- Various in-match and non-match customization items have been integrated into the Collection System. You can now view your customization items under [Collection] - [In-match Collection]/[Non-match Collection] tabs. 2- Only permanent, non-event-exclusive customization items are included in the Collection system. 3- Positions of the [Banner] and [Loading Effect] interfaces have been moved. They were previously in the [Non-match Collection] tab of the original [Collection]...",
+     "body": "1- Various in-match and non-match customization items have been integrated into the Collection System. You can now view your customization items under [Collection] - [In-match Collection]/[Non-match Collection] tabs.\n2- Only permanent, non-event-exclusive customization items are included in the Collection system.\n3- Positions of the [Banner] and [Loading Effect] interfaces have been moved. They were previously in the [Non-match Collection] tab of the original [Collection] system. You can now find them under the [Preparation] - [Customization] tab.",
+     "link": {
+      "type": "system",
+      "slug": "collection-system-upgrade",
+      "name": "Collection System Upgrade"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "wind-of-nature",
+     "title": "Wind of Nature",
+     "type": "nerf",
+     "summary": "Cooldown: 70s >> 90s",
+     "body": "Cooldown: 70s >> 90s",
+     "link": {
+      "type": "item",
+      "slug": "wind-of-nature",
+      "name": "Wind of Nature"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48224a25-f71b-4a52-8c0b-0a2356fe4256-wind-of-nature-icon-1242-1.png"
+    },
+    {
+     "id": "roaming-blessing-encourage",
+     "title": "Roaming Blessing - Encourage",
+     "type": "adjust",
+     "summary": "Reverted the previous adjustments.",
+     "body": "Reverted the previous adjustments.",
+     "link": {
+      "type": "item",
+      "slug": "encourage",
+      "name": "Encourage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a828ba8c-2cc0-4704-8e99-0316a2ccf7fd-encourage-icon-1242-1.png"
+    },
+    {
+     "id": "rose-gold-meteor",
+     "title": "Rose Gold Meteor",
+     "type": "nerf",
+     "summary": "[Price] (↓) 1820 >> 2030 Optimized the building order of [Fleeting Time], [Endless Battle], and [Queen's Wings].",
+     "body": "[Price] (↓)\n1820 >> 2030\nOptimized the building order of [Fleeting Time], [Endless Battle], and [Queen's Wings].",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "free-heroes",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/28/2025 05:01:00 to 03/07/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.) 8 Free Heroes: Aurora, Chou, Gusion, Popol and Kupa, Yu Zhong, Kadita, Khaleed, Yin 6 Extra StarLight Member Heroes: Dyrroth, Guinevere, Estes, Irithel, Chang'e, Leomord",
+     "body": "Server Time 02/28/2025 05:01:00 to 03/07/2025 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\n8 Free Heroes: Aurora, Chou, Gusion, Popol and Kupa, Yu Zhong, Kadita, Khaleed, Yin\n6 Extra StarLight Member Heroes: Dyrroth, Guinevere, Estes, Irithel, Chang'e, Leomord",
+     "link": {
+      "type": "event",
+      "slug": "free-heroes",
+      "name": "Free Heroes"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "gord": {
+   "passive": "Mystic Favor",
+   "skill_1": "Mystic Projectile",
+   "skill_2": "Mystic Injunction",
+   "ultimate": "Mystic Gush"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "pharsa": {
+   "passive": "Spiritual Unity",
+   "skill_1": "Curse of Crow",
+   "skill_2": "Energy Impact",
+   "ultimate": "Feathered Air Strike",
+   "skill_4": "Wings by Wings"
+  }
+ }
+}

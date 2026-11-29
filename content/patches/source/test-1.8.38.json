@@ -1,0 +1,306 @@
+{
+ "server": "test",
+ "version": "1.8.38",
+ "slug": "1-8-38-advanced",
+ "title": "Patch Notes 1.8.38 — Advance Server",
+ "summary": "",
+ "released": "2023-11-23",
+ "sourceUpdated": "2026-11-02T13:30:47.722Z",
+ "sections": [
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Nana",
+     "type": "buff",
+     "summary": null,
+     "body": "Revamped Nana: After some tests, we decided to keep her Molina Smooch adjustments and revert some of her Molina Blitz's changes.\n[Skill 2] (↑)\nControl Duration: 1.5s >> 1.8s\nSlow Effect: 50%-70% >> 30%\nNew Effect: Nana transforms all enemy heroes in the target area, and if there is none in range, she will leave Molina's minion there which lasts 5s.\n[Ultimate] (↑)\nOptimizations: The three-stage explosions are faster and smoother.",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Cici",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased Cici's survivability.\n[Attributes] (↑)\nBase HP: 2509 >> 2609\nHP Growth: 170 >> 180\n[Skill 1] (↑)\nThis skill now makes Cici take down Turrets slightly faster.\n[Skill 2] (↑)\nOptimized the control experience of the first-stage jump to shorter distances.",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Kimmy",
+     "type": "adjust",
+     "summary": null,
+     "body": "We have reverted all changes to damage and only kept the following.\n[Skill 1] (↑)\nEnergy Cost: 5 >> 4\n[Ultimate] (~)\nReduced backswing time.\nRemoved Effect: Energy Regen upon hits.",
+     "link": {
+      "type": "hero",
+      "slug": "kimmy",
+      "name": "Kimmy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/35935f25-c925-42d0-b273-ef99e8f07809-kimmy-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Alice",
+     "type": "adjust",
+     "summary": null,
+     "body": "We decided to lower Alice's early-game abilities and increase equipment attributes in late-game to give her more growth in Blood Ode and make the experience more like the Official Server version.\n[Ultimate] (~)\nBase Damage: 60-100 >> 30-90\nMagic Power Bonus: 20% >> 30%-50%\nBase HP Regen: 60-100 >> 40-100\nMagic Power HP Regen: 30% >> 30%-50%",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-scavenger-crabs",
+   "title": "Scavenger Crabs",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-scavenger-crabs-1",
+     "title": "Scavenger Crab's model is upgraded.",
+     "type": "info",
+     "summary": "Scavenger Crab's model is upgraded.",
+     "body": "Crab in Exp Lane now drops 3 EXP Scrolls, which can be picked for some EXP.\nIt's now easier to pick Crab drops because their picking range is larger.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments-equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "We hope that War Axe is more adaptable to all Fighters with good sustainability and that count on their skills to deal d",
+     "type": "info",
+     "summary": "We hope that War Axe is more adaptable to all Fighters with good sustainability and that count on their skills to deal damage, replacing Bloodlust Axe as the preferred equipment for this type of Fighter.",
+     "body": "Adjusted the stacking mechanics and the stack buff of War Axe and Brute Force Breastplate to make them more compatible with Fighter. Adjusted the recommended builds for some heroes; we recommend Terizla, Leomord, Paquito, and some other heroes to try out the War Axe and Brute Force Breastplate combination.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "War Axe",
+     "type": "adjust",
+     "summary": null,
+     "body": "Stacking Condition: Gain a stack per second after dealing damage to a hero >> Gain a stack per second after dealing damage\nBuff per Stack: 16 Physical Attack >> 16 Physical Attack and 2% Spell Vamp\nFull Stack Buff: 15% Spell Vamp and Damage Increase >> 15% Damage Increase",
+     "link": {
+      "type": "item",
+      "slug": "war-axe",
+      "name": "War Axe"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/064ac5e6-e577-4f62-9d76-f85f71bf9751-war-axe-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Brute Force Breastplate",
+     "type": "adjust",
+     "summary": null,
+     "body": "Stacking Condition: Gain a stack per second after taking damage from heroes >> Gain a stack per second after dealing damage\nBuff per Stack: 5 Hybrid Defense >> 8 Physical Attack and 2% Movement Speed",
+     "link": {
+      "type": "item",
+      "slug": "brute-force-breastplate",
+      "name": "Brute Force Breastplate"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/7655d446-68e2-4a02-9758-05489ab858ce-brute-force-breastplate-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-other",
+   "title": "Battlefield: Other",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-1",
+     "title": "Now Zhask can cast Inspire while in Nightmaric Spawn.",
+     "type": "info",
+     "summary": "Now Zhask can cast Inspire while in Nightmaric Spawn.",
+     "body": "Now Zhask can cast Inspire while in Nightmaric Spawn.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-2",
+     "title": "Optimized Weakness Finder. Now it doesn't trigger on minions after cooldown.",
+     "type": "adjust",
+     "summary": "Optimized Weakness Finder. Now it doesn't trigger on minions after cooldown.",
+     "body": "Optimized Weakness Finder. Now it doesn't trigger on minions after cooldown.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-3",
+     "title": "Fixed an issue where Starlium Scythe's extra damage would trigger Spell Vamp.",
+     "type": "fix",
+     "summary": "Fixed an issue where Starlium Scythe's extra damage would trigger Spell Vamp.",
+     "body": "Fixed an issue where Starlium Scythe's extra damage would trigger Spell Vamp.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-4",
+     "title": "Fixed an issue where the Flicker direction sometimes didn't match the joystick direction.",
+     "type": "fix",
+     "summary": "Fixed an issue where the Flicker direction sometimes didn't match the joystick direction.",
+     "body": "Fixed an issue where the Flicker direction sometimes didn't match the joystick direction.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-battlefield-adjustments-battlefield-other-5",
+     "title": "Optimized the distance and trigger logic of pursuit. Auto attack now chooses more reasonable targets.",
+     "type": "adjust",
+     "summary": "Optimized the distance and trigger logic of pursuit. Auto attack now chooses more reasonable targets.",
+     "body": "Optimized the distance and trigger logic of pursuit. Auto attack now chooses more reasonable targets.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-adjustments-1",
+     "title": "Season Settlement",
+     "type": "info",
+     "summary": "Season Settlement",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-2",
+     "title": "S30 will end at 23",
+     "type": "info",
+     "summary": "59:59 on November 24 (Server Time).",
+     "body": "59:59 on November 24 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-adjustments-3",
+     "title": "S31 will start from 02",
+     "type": "info",
+     "summary": "00:00 on November 25 (Server Time). Complete Ranked matches to claim rewards including S31 Skin, Yi Sun-shin \"Surging Torrent\", and S31 Avatar Border \"Splendor Galore\".",
+     "body": "00:00 on November 25 (Server Time). Complete Ranked matches to claim rewards including S31 Skin, Yi Sun-shin \"Surging Torrent\", and S31 Avatar Border \"Splendor Galore\".\nYou can complete Ranked Challenges in Road to Mythic to upgrade the seasonal skin tag and claim S30 Namecard Background and Profile Background, which will be upgraded after you reach Mythical Glory.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-system-other",
+   "title": "System: Other",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-system-other-1",
+     "title": "Lite Mode can be enabled in Settings > Interface. In Lite Mode, hero interactions and effects on the main interface will",
+     "type": "info",
+     "summary": "Lite Mode can be enabled in Settings > Interface. In Lite Mode, hero interactions and effects on the main interface will be disabled for a smoother experience.",
+     "body": "Lite Mode can be enabled in Settings > Interface. In Lite Mode, hero interactions and effects on the main interface will be disabled for a smoother experience.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-system-other-2",
+     "title": "Pro Setups now show the Battle Setups used by ranked players in their last Ranked Match.",
+     "type": "info",
+     "summary": "Pro Setups now show the Battle Setups used by ranked players in their last Ranked Match.",
+     "body": "Pro Setups now show the Battle Setups used by ranked players in their last Ranked Match.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-events",
+   "title": "Events",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-events-1",
+     "title": "Free Heroes",
+     "type": "info",
+     "summary": "Free Heroes",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-events-2",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 12/01/2023 05:01:00 to 12/08/2023 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 12/01/2023 05:01:00 to 12/08/2023 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)\nSun, Joy, Fanny, Beatrix, Baxia, Valentina, Minotaur, Arlott",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-events-events-3",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Valir, Granger, Diggie, Masha, Luo Yi, Belerick",
+     "body": "Valir, Granger, Diggie, Masha, Luo Yi, Belerick",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "kimmy": {
+   "passive": "Aerial Dominance",
+   "skill_1": "Anti-Grav Thruster",
+   "skill_2": "Starlium Beam",
+   "ultimate": "Traction Pulse"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  }
+ }
+}

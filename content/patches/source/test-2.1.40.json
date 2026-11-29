@@ -1,0 +1,283 @@
+{
+ "server": "test",
+ "version": "2.1.40",
+ "slug": "2-1-40-advanced",
+ "title": "Patch Notes 2.1.40",
+ "summary": "Advanced Server update buffing Angela, Gatotkaca, Leomord, Lolita and Rafaela while nerfing Benedetta and Freya and adjusting Harith.",
+ "released": "2025-12-05",
+ "sourceUpdated": "2026-06-25T03:58:38.989Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "angela",
+     "title": "Angela",
+     "type": "buff",
+     "summary": "To improve Angela's support capabilities when attached to allies, we've reduced the cooldown of Skill 1 when attached. Reverted some adjustments from the last patch. [Skill 1] (↑)",
+     "body": "To improve Angela's support capabilities when attached to allies, we've reduced the cooldown of Skill 1 when attached.\nReverted some adjustments from the last patch.\n[Skill 1] (↑)\nCooldown Reduction When Attached: 50% >> 60%\n[Ultimate] (↑)\nReverted adjustments from the last patch.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "benedetta",
+     "title": "Benedetta",
+     "type": "nerf",
+     "summary": "After reducing the foreswing of her Passive's Swordout Slash, the skill became overpowered. We've slightly reduced the damage of Swordout Slash to balance this. [Passive] (↓) Swordout Slash Damage: 215% Total Physical Attack >> 200% Total Physical Attack",
+     "body": "After reducing the foreswing of her Passive's Swordout Slash, the skill became overpowered. We've slightly reduced the damage of Swordout Slash to balance this.\n[Passive] (↓)\nSwordout Slash Damage: 215% Total Physical Attack >> 200% Total Physical Attack",
+     "link": {
+      "type": "hero",
+      "slug": "benedetta",
+      "name": "Benedetta"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7386f089-3da5-4447-89dc-dc9b3f1fe5b6-benedetta-head-icon-1242-1.png"
+    },
+    {
+     "id": "freya",
+     "title": "Freya",
+     "type": "nerf",
+     "summary": "Reverted some buffs made in the previous patch. [Skill 1] (↓) Airborne Duration: 0.6s >> 0.4s",
+     "body": "Reverted some buffs made in the previous patch.\n[Skill 1] (↓)\nAirborne Duration: 0.6s >> 0.4s\n[Ultimate] (↓)\nCooldown: 30-20s >> 34-26s",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "gatotkaca",
+     "title": "Gatotkaca",
+     "type": "buff",
+     "summary": "Reverted some nerfs to the taunt duration made in the previous patch. [Skill 2] (↑) Taunt Duration: 0.5-1.5s >> 0.9-1.5s",
+     "body": "Reverted some nerfs to the taunt duration made in the previous patch.\n[Skill 2] (↑)\nTaunt Duration: 0.5-1.5s >> 0.9-1.5s",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "harith",
+     "title": "Harith",
+     "type": "adjust",
+     "summary": "Reverted some of the previous adjustments. [Skill 2] (~) Enhanced Basic Attack's Magic Power Bonus: 50% >> 60%",
+     "body": "Reverted some of the previous adjustments.\n[Skill 2] (~)\nEnhanced Basic Attack's Magic Power Bonus: 50% >> 60%\nEnhanced Basic Attacks deal 50-100 extra base damage to Turrets.\nShield's Magic Power Bonus: 150% >> 120%",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    },
+    {
+     "id": "leomord",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": "Reverted some previous nerfs. [Passive] (↑) HP Regen on Crit Damage: +10% Extra Max HP >> +15% Extra Max HP",
+     "body": "Reverted some previous nerfs.\n[Passive] (↑)\nHP Regen on Crit Damage: +10% Extra Max HP >> +15% Extra Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "lolita",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": "We've increased Lolita's durability and the damage of Skill 1. [Passive] (↑) Shield Frequency: Every 7-4s >> Every 6-3s",
+     "body": "We've increased Lolita's durability and the damage of Skill 1.\n[Passive] (↑)\nShield Frequency: Every 7-4s >> Every 6-3s\n[Skill 1] (↑)\nBase Damage: 300-550 >> 400-650",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "rafaela",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": "Reverted the previous removal of Skill 1's effect. [Skill 1] (↑) Reverted Effect: Each stack of Light of Retribution increases the damage of the next Skill 1 by 20%.",
+     "body": "Reverted the previous removal of Skill 1's effect.\n[Skill 1] (↑)\nReverted Effect: Each stack of Light of Retribution increases the damage of the next Skill 1 by 20%.",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "zhuxin",
+     "title": "Zhuxin",
+     "type": "nerf",
+     "summary": "Reverted some previous buffs. [Skill 2] (↓) Damage Increase Against Targets That Cannot Stack Soul Snare: 25%-50% >> 15-25%",
+     "body": "Reverted some previous buffs.\n[Skill 2] (↓)\nDamage Increase Against Targets That Cannot Stack Soul Snare: 25%-50% >> 15-25%\n[Ultimate] (↓)\nShield: 600-1000 (+150% Total Magic Power) >> 400-700 (+100% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "zilong",
+     "title": "Zilong",
+     "type": "adjust",
+     "summary": "Based on player feedback, we decided to revert the cooldown reset mechanics of Zilong's skills. [Passive] (↓) Removed Effect: Triggering Dragon Flurry reduces the cooldown of Skills 1 & 2 by 2s.",
+     "body": "Based on player feedback, we decided to revert the cooldown reset mechanics of Zilong's skills.\n[Passive] (↓)\nRemoved Effect: Triggering Dragon Flurry reduces the cooldown of Skills 1 & 2 by 2s.\nReverted Effect: When the target's HP is below 50%, Zilong's skills and Basic Attacks deal increased damage.\n[Skill 2] (↑)\nCooldown: 9.5-7s >> 12-9s\nReverted Effect: Zilong resets the skill cooldown when killing an enemy.",
+     "link": {
+      "type": "hero",
+      "slug": "zilong",
+      "name": "Zilong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/56c55d08-ca2c-4cd6-a1c5-b2e7dd8da2eb-zilong-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "gameplay-test-golden-turtle",
+     "title": "Gameplay Test: Golden Turtle",
+     "type": "info",
+     "summary": "We have significantly optimized the visual effects of Golden Turtle and will keep this gameplay available on the Advanced Server. This test is available in Ranked matches for Master rank and above. Download the full resources to better experience the gameplay and ensure all visual effects are displayed correctly.",
+     "body": "We have significantly optimized the visual effects of Golden Turtle and will keep this gameplay available on the Advanced Server.\nThis test is available in Ranked matches for Master rank and above.\nDownload the full resources to better experience the gameplay and ensure all visual effects are displayed correctly.\nGather your teammates to defeat the Turtle and collect massive Gold!",
+     "link": {
+      "type": "system",
+      "slug": "gameplay-test-golden-turtle",
+      "name": "Gameplay Test: Golden Turtle"
+     },
+     "image": null
+    },
+    {
+     "id": "equipment-adjustment-demon-hunter-sword",
+     "title": "Equipment Adjustment: Demon Hunter Sword",
+     "type": "info",
+     "summary": null,
+     "body": "Equipment Adjustment: Demon Hunter Sword",
+     "link": {
+      "type": "system",
+      "slug": "equipment-adjustment-demon-hunter-sword",
+      "name": "Equipment Adjustment: Demon Hunter Sword"
+     },
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "demon-hunter-sword",
+     "title": "Demon Hunter Sword",
+     "type": "buff",
+     "summary": "[Unique Passive - Devour] (↑) HP Regen per Basic Attack: 10 (+4* Hero Level) >> 20 (+ 4* Hero Level)",
+     "body": "[Unique Passive - Devour] (↑)\nHP Regen per Basic Attack: 10 (+4* Hero Level) >> 20 (+ 4* Hero Level)",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "brawl-mode",
+     "title": "Brawl Mode",
+     "type": "info",
+     "summary": "Based on recent Brawl hero win and pick rates, we've made balance adjustments. Akai (↑): DMG Taken -6% >> -16% Baxia (↑): DMG Taken -12% >> -20%",
+     "body": "Based on recent Brawl hero win and pick rates, we've made balance adjustments.\nAkai (↑): DMG Taken -6% >> -16%\nBaxia (↑): DMG Taken -12% >> -20%\nFreya (↑): DMG Taken -6% >> -14%\nGrock (↓): DMG +10% >> +4%\nHylos (↑): DMG Taken -6% >> -16%\nKhufra (↑): DMG Taken -6% >> -16%\nLolita (↑): DMG Taken +20% >> +10%\nMinotaur (↑) Removed: DMG Taken +10%",
+     "link": {
+      "type": "other",
+      "slug": "brawl-mode",
+      "name": "Brawl Mode"
+     },
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "benedetta": {
+   "passive": "Elapsed Daytime",
+   "skill_1": "Phantom Slash",
+   "skill_2": "An Eye for An Eye",
+   "ultimate": "Alecto: Final Blow"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "zilong": {
+   "passive": "Dragon Flurry",
+   "skill_1": "Spear Flip",
+   "skill_2": "Spear Strike",
+   "ultimate": "Supreme Warrior"
+  }
+ }
+}

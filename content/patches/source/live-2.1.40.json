@@ -1,0 +1,1193 @@
+{
+ "server": "live",
+ "version": "2.1.40",
+ "slug": "2-1-40-original",
+ "title": "Patch Notes 2.1.40 — Original Server",
+ "summary": "",
+ "released": "2025-12-25",
+ "sourceUpdated": "2026-10-30T10:02:03.643Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we continue to optimize the experience for Roaming heroes, including some less-used ones and various Roam",
+     "type": "info",
+     "summary": "In this patch, we continue to optimize the experience for Roaming heroes, including some less-used ones and various Roaming Blessings. We hope every Roaming hero can show their unique strengths. Good luck ranking up on the battlefield!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-new-revamped-heroes",
+   "title": "New & Revamped Heroes",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-new-revamped-heroes-1",
+     "title": "New Hero: Shifting Cloud - Sora",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hero Feature: Adaptable cloud warrior with multiple combat styles.\n[Passive - Mystic Surge]\nSora can use his Ultimate to switch between Tank and Assassin styles. After ascending, dealing damage to heroes grants Cloudstep stacks that unlock different Ultimate effects.\nTank Style: Physical Attack converts to Max HP proportionally.\nAssassin Style: Converts a portion of Max HP into Physical Attack.\n[Skill 1 - Sundering Strike]\nSora strikes twice, dealing Physical Damage, then lunges forward and follows up with a straight punch.\nTank Style: Cannot move freely during the skill. Stuns the target when lunging forward.\nAssassin Style: Can move freely during the skill. Deals 2 additional strikes and extends the range of the lunge.\n[Skill 2 - Skyfall]\nSora leaps forward, stops when hitting an enemy hero or reaching max range to deal Physical Damage and slow the enemy.\nTank Style: The leap knocks enemies Airborne and knocks them back to the landing point. Landing at max range also knocks nearby enemies Airborne.\nAssassin Style: The leap passes through the enemy hero and deals large AOE Damage and slows the enemies when reaching max range, and can be cast again within a short duration on hit.\n[Skill 3 - Shifting Skies]\nWhen fully stacked, swipe right to ascend into Tank Style. And after a brief delay, deals Physical Damage to all nearby enemies and pulls them in with a spinning vortex.\nWhen fully stacked, swipe left to ascend into Assassin style. Gains a brief bonus Movement Speed and becomes untargetable, then continuously deals Physical Damage to all nearby enemies.\nStormbind (Tank Style Ultimate): Sora leaps and strikes the target area 5 times, stunning enemies. He can move freely during this skill.\nHeaven's Wrath (Assassin Style Ultimate): Sora leaps and strikes the target area 15 times. He can move freely during this skill.",
+     "link": {
+      "type": "hero",
+      "slug": "sora",
+      "name": "Sora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c41bea31-1be8-4be4-a142-54edb44cdeb0-sora-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "type": "buff",
+     "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Heroes with major changes in this patch",
+     "type": "info",
+     "summary": "Zhuxin (~), Leomord (↑), Angela (~), Lolita (↑), and Zilong (↑).",
+     "body": "Zhuxin (~), Leomord (↑), Angela (~), Lolita (↑), and Zilong (↑).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Freya",
+     "type": "buff",
+     "summary": null,
+     "body": "Freya's combat effectiveness was relatively weak without her Ultimate. To improve balance while preserving her highlight performance during Ultimate, we've reduced its cooldown.\n[Ultimate] (↑)\nCooldown: 54-46s (Starts on cast) >> 34-26s (Starts after cast)\nGain 50% damage reduction while diving down.\nSlightly increased the speed when diving down.",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Zhuxin",
+     "type": "adjust",
+     "summary": null,
+     "body": "Reduced Zhuxin's excessive sustained control capabilities, but increased her damage.\n[Passive] (↓)\nMana Regen from Each Crimson Butterfly: 5% >> 3%\nMana Regen Interval: 0.25s >> 0.33s\n[Skill 2] (~)\nBase Damage: 33-88 (+28% Total Magic Power) >> 45-95 (+30% Total Magic Power) (Magic Power Bonus increased to 60% against minions)\nBase Smash Damage: 300-800 >> 200-300 (+10%-15% of the captured target's Max HP) (Can now capture Tigreal and throw him onto Layla, dealing damage to Layla based on Tigreal's Max HP)\nSoul Snare Stacking Interval: 0.25s >> 0.33s\nNew Effect: After successfully knocking enemy heroes airborne, the target cannot be marked with Soul Snare again for 4s. During this time, this skill deals 15%-25% increased damage to that target.\nMana Cost Adjustment: Applying Soul Snare to enemy heroes costs 120-150 Mana >> Activating Skill 2 costs 90 Mana every 0.33s\n[Ultimate] (↑)\nSoul Snare Stacking Interval: 1s >> 0.5s",
+     "link": {
+      "type": "hero",
+      "slug": "zhuxin",
+      "name": "Zhuxin"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e85760ee-1414-471b-8395-9770108df90f-zhuxin-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Leomord",
+     "type": "buff",
+     "summary": null,
+     "body": "Leomord's Passive relied on enemies being at low health to be effective, which didn't align with our design expectations. We want Leomord to take the initiative by gaining Oath Keeper energy through combat to deal Crit Damage while recovering HP for sustainability, making him a knight capable of charging into battle.\nWe've also increased Skill 1's damage against creeps to improve Leomord's jungle clearing efficiency.\nTo balance this, we've removed the shield granted in skill 1.\n[Passive] (Revamped)\nLeomord's Basic Attacks and skills gain 25 Oath Keeper energy for each target damaged. When the energy reaches 100, his next Basic Attack deals 200% Crit Damage and recovers 100 (+10*Hero Level) (+15% Extra Max HP) HP.\nLeomord's Basic Attacks cannot normally Crit, and every 1% Crit Chance is converted to 1% Crit Damage.\nMounted State: Each Oath Keeper energy gain is increased by 200%.\n[Skill 1] (～)\nRemoved the effect of gaining a shield.\nNew Effect: Damage against creeps increases to 200%.",
+     "link": {
+      "type": "hero",
+      "slug": "leomord",
+      "name": "Leomord"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c676d31-7d87-4df3-9e4d-914ff01e67df-leomord-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Angela",
+     "type": "adjust",
+     "summary": null,
+     "body": "Increased the duration of Angela's Ultimate when attached to allies and the cast frequency of Skill 1. Additionally, the cooldown now runs while attached.\nTo balance, we've reduced the Movement Speed boost of the Passive and increased the cooldown of the Ultimate.\n[Passive] (↓)\nMovement Speed Boost per Stack: 7.5% >> 5%\n[Skill 1] (↑)\nCooldown: 7s >> 8s\nNew Effect: When attached, this skill's cooldown is reduced by 50%.\n[Ultimate] (～)\nCooldown: 20s >> 60s\nAttaching State Duration: 12s >> 20s\nShield Duration: 6s >> the shield remains until detached\nAdjusted the cooldown mechanics to start immediately after casting the Ultimate.",
+     "link": {
+      "type": "hero",
+      "slug": "angela",
+      "name": "Angela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3c420944-83ed-4974-84f2-cdb7ed794e80-angela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Rafaela",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased Rafaela's healing and speed-up effects as a Support.\n[Skill 2] (↑)\nMagic Bonus on the Additional Healing for Self and the Most Injured Allied Hero: 45% >> 65%\nThe Movement Speed bonus increases by 1% for every 20 Magic Power >> The Movement Speed bonus increases by 1% for every 10 Magic Power\n[Ultimate] (↑)\nCooldown: 42-34s >> 38-30s",
+     "link": {
+      "type": "hero",
+      "slug": "rafaela",
+      "name": "Rafaela"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3ef3cfb6-50d7-4705-8f5b-2f536d8b7787-rafaela-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Estes",
+     "type": "buff",
+     "summary": null,
+     "body": "Enhanced Estes's sustained healing and the ability to protect fragile heroes.\n[Skill 1] (↑)\nSustained Healing: 250-400 (+ 60% Total Magic Power) >> 360-585 (+ 90% Total Magic Power)\nDuration of Hybrid Defense Increase: 3s >> 5s\nCooldown: 11-7s >> 11-8.5s\nMana Cost: 110-210 >> 60-120\n[Ultimate] (↑)\nEnhanced Moonlight Immersion doubles the Hybrid Defense increase.\nOptimized the skill description.",
+     "link": {
+      "type": "hero",
+      "slug": "estes",
+      "name": "Estes"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9f283703-ca6c-41ff-93a8-87e1079a9019-estes-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Lolita",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the frequency of Lolita's shield in the mid and late game, and increased the damage and slow effect of her Ultimate.\nTo balance this, we've reduced the shield effect granted to allies.\n[Passive] (～)\nRemoved the effect where the shield is periodically granted to nearby allied heroes. Shield can still be granted to nearby allied heroes when using skills.\nShield Frequency: Every 6s >> Every 6-3s (scales with the Noumenon Blast level)\n[Skill 1] (↑)\nCooldown: Fixed at 10s >> 10-8s\nBase Damage: 300-550 >> 400-650\n[Ultimate] (↑)\nSlow Effect: 50% >> 60%\nBase Damage: 500-900 >> 600-1200\nNew Passive: Each level-up reduces the interval of the shield granted by the Noumenon Energy Core by 1s.",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Tigreal",
+     "type": "buff",
+     "summary": null,
+     "body": "Slightly increased the hero's ability to secure kills and Ultimate damage.\n[Skill 2] (↑)\nCharge Speed: 6 >> 8\n[Ultimate] (↑)\nBase Damage: 270-430 >> 600-1000",
+     "link": {
+      "type": "hero",
+      "slug": "tigreal",
+      "name": "Tigreal"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/07b52ec1-0f53-40f9-abaa-8b27c6f11306-tigreal-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Johnson",
+     "type": "buff",
+     "summary": null,
+     "body": "Adjusted Johnson's Damage Bonus. Damage dealt directly by his wrench and car form now scales with Physical Defense to improve damage output for defense-build Johnson.\nThe Sustained Damage dealt by the electrified zones left behind by Skill 2 and the Ultimate's explosion continues to scale with Magic Power.\n[Ultimate] (↑)\nExplosion Damage Bonus Upon Hitting Enemies: 160%-240% Total Magic Power >> 240%-360% Total Physical Defense",
+     "link": {
+      "type": "hero",
+      "slug": "johnson",
+      "name": "Johnson"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0f91d1b7-20d1-40a3-8dfe-b5ba74b5f487-johnson-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Khufra",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved Khufra's poke capability in the early to mid game.\n[Passive] (↑)\nCooldown: 12s >> 8s",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Atlas",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased the stability of Atlas's Skill 1 damage.\n[Skill 1] (↑)\nDamage: 215-390 (+ 60% Total Magic Power) >> 400-600 (+ 100% Total Magic Power)\nNew Effect: Each target can be damaged only once.",
+     "link": {
+      "type": "hero",
+      "slug": "atlas",
+      "name": "Atlas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/ef987b4a-0774-4b3d-b1dd-78f963883b84-atlas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Hayabusa",
+     "type": "nerf",
+     "summary": null,
+     "body": "Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we've reduced its distance. To compensate, we've also increased his skill cast frequency.\n[Skill 2] (↓)\nReduced Hayabusa's and his phantoms' travel distance by 20%.\nCooldown: 20-16s >> 16-14s\n[Ultimate] (↑)\nCooldown: 50s >> 40s",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Lylia",
+     "type": "buff",
+     "summary": null,
+     "body": "Due to Lylia's Skill 2 short casting range and Gloom's small area of effect after devouring Shadow Energy, she has struggled in the current meta.\nTherefore, we've increased the cast range of her Skills 1 and 2, and increased the area of effect after Gloom devours Shadow Energy.\n[Skill 1] (↑)\nCast Range: 7 >> 7.5\n[Skill 2] (↑)\nRange: 5 >> 5.5\nArea of Effect After Gloom Devours Shadow Energy: 5 >> 5.5",
+     "link": {
+      "type": "hero",
+      "slug": "lylia",
+      "name": "Lylia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9d1b8919-c5e4-4f8f-a284-3900a94d8802-lylia-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Nana",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) and decreasing Skill 2 (control skill).\n[Skill 1] (↑)\nDamage: 300-400 (+ 90% Total Magic Power) >> 300-500 (+ 100% Total Magic Power)\n[Skill 2] (↓)\nDamage: 250-375 (+ 50% Total Magic Power) >> 150-275 (+ 30% Total Magic Power)",
+     "link": {
+      "type": "hero",
+      "slug": "nana",
+      "name": "Nana"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d76ae737-1a60-4c20-9df1-b449cd3db1ef-nana-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Zetian",
+     "type": "buff",
+     "summary": null,
+     "body": "Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage output.\n[Skill 1] (↑)\nDamage for First Two Waves: 200-275 (+ 30% Total Magic Power) >> 150-275 (+ 50% Total Magic Power)\nDamage for the Third Wave: 385-660 (+ 120% Total Magic Power) >> 360-660 (+ 120% Total Magic Power)\nMana Cost: 70-120 >> 50-75\nCooldown: 6s >> 5s",
+     "link": {
+      "type": "hero",
+      "slug": "zetian",
+      "name": "Zetian"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc56ebc1-90cc-4171-9a80-ab15855e9910-zetian-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Aurora",
+     "type": "buff",
+     "summary": null,
+     "body": "Aurora was slightly underperforming among Mages. Therefore, we've enhanced her overall ability scaling.\n[Skill 2] (↑)\nNew Effect: Gain 0.06s additional freezing time for every 100 Magic Power.",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Barats",
+     "type": "buff",
+     "summary": null,
+     "body": "The payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.\n[Ultimate] (↑)\nNew Effect: If the Ultimate misses, its cooldown will be reduced by 50%.\nNew Effect: If the Ultimate hits, Detona immediately gains max stacks of Big Guy.\nEffect Change: 60% cooldown refund when the cast is canceled >> 50% cooldown refund when the cast is canceled\nRemoved Effect: Detona gains Big Guy stacks upon respawn.\nHP Bonus of the Additional Damage: 1.8% Total HP >> 5% Total HP",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Zilong",
+     "type": "buff",
+     "summary": null,
+     "body": "Improved Zilong's early and mid game combat ability.\n[Attributes] (↑)\nBasic Attack Speed: 1.2 >> 1.05\nPhysical Attack Growth: 6.65 >> 9\n[Passive] (↑)\nBasic Attack Damage: 100% Total Physical Attack >> 100 (+80% Total Physical Attack)\nDragon Flurry Damage: 30 (+40% Total Physical Attack) >> 80 (+30% Total Physical Attack)\nDragon Flurry Trigger Condition: Deals damage 3 times with Basic Attacks >> Deals damage 3 times with Basic Attacks or skills\n[Skill 2] (↓)\nRemoved Effect: Launches a Basic Attack after casting the skill.",
+     "link": {
+      "type": "hero",
+      "slug": "zilong",
+      "name": "Zilong"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/56c55d08-ca2c-4cd6-a1c5-b2e7dd8da2eb-zilong-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": null,
+     "body": "To improve Sacred Beast's viability in the current meta, we've increased his sustained damage capability.\n[Skill 2] (↑)\nCooldown: 14-8s >> 12-8s\nLightning Storm's Damage (Extra Damage): 40 >> 50-100",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Paquito",
+     "type": "buff",
+     "summary": null,
+     "body": "To let this skill‑based Fighter unleash combos more frequently, we've made adjustments.\n[Skill 2] (↑)\nCooldown: 8-6s >> 7-5.5s\n[Ultimate] (↑)\nCooldown: 17-13s >> 15-12s",
+     "link": {
+      "type": "hero",
+      "slug": "paquito",
+      "name": "Paquito"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/98923cd0-2452-4dd9-893e-ee46afba1c69-paquito-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-23",
+     "title": "Grock",
+     "type": "nerf",
+     "summary": null,
+     "body": "Grock boasted incredible durability and could gain Control Immunity from his Passive. Therefore, we've slightly reduced his ability. Grock can still cast his skills uninterrupted, but he will be affected by control effects.\n[Passive] (↓)\nRemoved Effect: Gains Control Immunity while casting skills.\nNew Effect: The skill cannot be interrupted.\n[Ultimate] (↑)\nNew Effect: Gains Control Immunity while charging.",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-24",
+     "title": "Gatotkaca",
+     "type": "nerf",
+     "summary": null,
+     "body": "Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was too long and easy to cast.\n[Skill 2] (↓)\nTaunt Duration: Fixed 1.5s >> 0.9-1.5s (scales with channel time)\nSprint Distance: 3-4.4 >> 2.2-4.4",
+     "link": {
+      "type": "hero",
+      "slug": "gatotkaca",
+      "name": "Gatotkaca"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/e4ea2bfc-9a0a-4eec-8b7a-94b2862cf7e4-gatotkaca-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-25",
+     "title": "Miya",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased her early to mid game mobility and mid to late game damage.\n[Passive] (↑)\nMoonlight Shadow's Total Physical Attack Bonus: 20% >> 25%\nMoonlight Shadow's Inherited Portion of Attack Effects: 20% >> 25%\n[Ultimate] (↑)\nMovement Speed Bonus: 35%-65% >> 65% at all levels",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-26",
+     "title": "Granger",
+     "type": "nerf",
+     "summary": null,
+     "body": "Granger has been crowding out other Marksmen in the Gold Lane. To address this, we've reduced his early to mid game scaling and damage output.\n[Skill 1] (↓)\nBase Damage: 60-120 >> 60-100\nNo longer deals additional damage to minions and creeps.",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-27",
+     "title": "Harith",
+     "type": "nerf",
+     "summary": null,
+     "body": "Harith has been crowding out other Marksmen in the Gold Lane. To address this, his mid to late game damage has been reduced, while his survivability has been increased to adjust his power curve.\n[Skill 2] (↓)\nEnhanced Basic Attack Damage Bonus: 90% Total Physical Attack (+90% Total Magic Power) >> 100% Total Physical Attack (+60% Total Magic Power)\nShield: 120-270 (+100% Total Magic Power) >> 120-270 (+120% Total Magic Power) (up to 3 stacks).\nEnhanced Basic Attacks only deal 50-100 and normal Basic Attack damage to Turrets.",
+     "link": {
+      "type": "hero",
+      "slug": "harith",
+      "name": "Harith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/21ad9b4f-0479-4893-8f23-abb725a64c3e-harith-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-mythic-battlefield",
+   "title": "Mythic Battlefield",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-mythic-battlefield-1",
+     "title": "Changed to [Mythical Honor Battlefield]. Mythic Battlefield's exclusive stat adjustments now only take effect after reac",
+     "type": "adjust",
+     "summary": "Changed to [Mythical Honor Battlefield]. Mythic Battlefield's exclusive stat adjustments now only take effect after reaching Mythical Honor.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-stat-adjustments",
+   "title": "Stat Adjustments",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-stat-adjustments-1",
+     "title": "We've noticed that in high",
+     "type": "info",
+     "summary": "rank matches, more Fighters are taking the Gold Lane, severely limiting the viability of Marksmen. Therefore, we've made Mythic Honor Battlefield adjustments to address this.",
+     "body": "rank matches, more Fighters are taking the Gold Lane, severely limiting the viability of Marksmen. Therefore, we've made Mythic Honor Battlefield adjustments to address this.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-gold-lane-siege-minion",
+   "title": "Gold Lane Siege Minion",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-gold-lane-siege-minion-1",
+     "title": "Extra Gold",
+     "type": "info",
+     "summary": "30% >> 40%",
+     "body": "30% >> 40%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-base-turret",
+   "title": "Base Turret",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-base-turret-1",
+     "title": "HP",
+     "type": "info",
+     "summary": "7300 >> 8200",
+     "body": "7300 >> 8200",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-base",
+   "title": "Base",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-base-1",
+     "title": "HP",
+     "type": "info",
+     "summary": "7900 >> 9000",
+     "body": "7900 >> 9000",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-roaming-blessings",
+   "title": "Roaming Blessings",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-roaming-blessings-1",
+     "title": "Different types of Roaming heroes have different playstyles, so we've reworked how some Roaming Blessings gain extra Gol",
+     "type": "info",
+     "summary": "Different types of Roaming heroes have different playstyles, so we've reworked how some Roaming Blessings gain extra Gold and EXP.",
+     "body": "As match time increases, Gold from minions and creeps rises, while vision reveals and damage opportunities for roamers decrease in the late game. Therefore, we've adjusted the reward values for Roaming heroes' different actions to balance the Gold income of different Roaming styles.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-roaming-blessings-2",
+     "title": "All Blessings",
+     "type": "buff",
+     "summary": null,
+     "body": "Gold Gained from Vision Reveal: 30 >> 30 (+ 1*Hero Level)\nEXP Gained from Vision Reveal: 30 in first 2 min, 60 after 2 min >> 25 + (5 * Hero Level)\nGold Gained Every 5s After 8 Min: 9 >> 10; EXP Gained Every 5s After 8 Min: 18 >> 20\n* [Conceal] & [Dire Hit] (~)\nNo longer gains income from minions and creeps killed by nearby allies.\nNew Effect: Gain (30 + 2 * Hero Level) Gold and (20 + 8 * Hero Level) EXP after dealing damage to enemy heroes. Cooldown: 15s.\n* [Encourage] & [Favor] (↓)\nIncome from Minions and Creeps Killed by Nearby Allies: 40% >> 35%",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-other-roaming-blessings-3",
+     "title": "Encourage",
+     "type": "adjust",
+     "summary": null,
+     "body": "Grants nearby allied heroes 20 Hybrid Defense.",
+     "link": {
+      "type": "item",
+      "slug": "encourage",
+      "name": "Encourage"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/a828ba8c-2cc0-4704-8e99-0316a2ccf7fd-encourage-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-roaming-blessings-4",
+     "title": "Demon Hunter Sword",
+     "type": "buff",
+     "summary": null,
+     "body": "Enhanced hero's sustainability provided by the three-piece Attack Speed equipment set.\n[Attributes] (↓)\nRemoved 8% Lifesteal.\n[Unique Passive - Devour] (Rework)\nBasic Attacks grant 2% Lifesteal >> Each Basic Attack recovers (20+4*Hero Level) HP, and counts as an Attack Effect",
+     "link": {
+      "type": "item",
+      "slug": "demon-hunter-sword",
+      "name": "Demon Hunter Sword"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/9d7fc766-f7bc-46d4-96d7-2ecbb3d33a41-demon-hunter-sword-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-roaming-blessings-5",
+     "title": "Rose Gold Meteor",
+     "type": "adjust",
+     "summary": null,
+     "body": "Adjusted the equipment scaling to make it easier to reach the max Hybrid Defense from equipment. Removed the dependency on Lifesteal from Basic Attacks to improve flexibility, and slightly reduced Physical Attack for balance.\n[Attributes] (↓)\nPhysical Attack: 40 >> 30\n[Unique Passive - Dragon Scale] (↑)\nEvery 1% Lifesteal increases Hybrid Defense by 1 >> Every 4 extra Physical Attack increases Hybrid Defense by 1\n[Unique Passive - Lifeline] (↑)\nThis effect now requires taking damage from enemy heroes to trigger.",
+     "link": {
+      "type": "item",
+      "slug": "rose-gold-meteor",
+      "name": "Rose Gold Meteor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f8c305fb-0751-4124-8501-463120584cd4-rose-gold-meteor-icon-1242-1.png"
+    },
+    {
+     "id": "entry-other-roaming-blessings-6",
+     "title": "Queen's Wings",
+     "type": "buff",
+     "summary": null,
+     "body": "Optimized Queen's Wings' Passive - Demonize. This effect now requires taking damage from enemy heroes to trigger.",
+     "link": {
+      "type": "item",
+      "slug": "queens-wings",
+      "name": "Queen's Wings"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/1bf5d7b4-4735-444f-9e0b-1e4d0eb10293-queens-wings-icon-1242-1.png"
+    },
+    {
+     "id": "entry-battlefield-adjustments-battle-spells-1",
+     "title": "Ice Retribution",
+     "type": "nerf",
+     "summary": null,
+     "body": "Slightly reduced Ice Retribution's control and kiting potential.\nMovement Speed Stolen: 70 (+ 2 * Hero Level) >> 50 (+ 2 * Hero Level)",
+     "link": {
+      "type": "item",
+      "slug": "ice-retribution",
+      "name": "Ice Retribution"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/474b9089-1ddb-487d-9b16-9716e8aefff3-ice-retribution-icon.png"
+    }
+   ]
+  },
+  {
+   "key": "spell-adjustments",
+   "title": "Spell Adjustments",
+   "kind": "spell-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battle-spells-2",
+     "title": "Vengeance",
+     "type": "nerf",
+     "summary": null,
+     "body": "We found that some offensive Fighters using Vengeance posed too great a threat to the backline, so we've reduced its damage to the attacker.\nDamage: 35% of damage taken (before reduction) >> 25% of damage taken (before reduction)",
+     "link": {
+      "type": "spell",
+      "slug": "vengeance",
+      "name": "Vengeance"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/spells/icons/6475ae56-666a-4619-bc18-acb4ce369636-vengeance-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-in-match-quick-communication",
+   "title": "In-match Quick Communication",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-in-match-quick-communication-1",
+     "title": "Optimized signal trigger timing and added 4 new signals",
+     "type": "new",
+     "summary": "Enemy No Ultimate, Enemy Invading Jungle, Enemy No Battle Spell, and Enemy No Active Equipment.",
+     "body": "Enemy No Ultimate, Enemy Invading Jungle, Enemy No Battle Spell, and Enemy No Active Equipment.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments-ranked",
+   "title": "Ranked",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "entry-system-adjustments-ranked-1",
+     "title": "S38 will end at 21",
+     "type": "info",
+     "summary": "59:59 on 12/17 (Server Time).",
+     "body": "59:59 on 12/17 (Server Time).",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-system-adjustments-ranked-2",
+     "title": "S39 will start from 00",
+     "type": "info",
+     "summary": "00:00 on 12/18 (Server Time). Complete Ranked matches to claim rewards, including S39 Seasonal Skin: Balmond \"Ironhide Berserker\" and S39 Avatar Border \"Cloudrise\".",
+     "body": "00:00 on 12/18 (Server Time). Complete Ranked matches to claim rewards, including S39 Seasonal Skin: Balmond \"Ironhide Berserker\" and S39 Avatar Border \"Cloudrise\".\nWe wish you an enjoyable gaming experience and smooth rank progression!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-the-following-rewards-are-exclusive-to-surprise-flip",
+   "title": "The following rewards are exclusive to Surprise Flip",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-the-following-rewards-are-exclusive-to-surprise-flip-1",
+     "title": "Added 4 Aurora",
+     "type": "new",
+     "summary": "themed Battle Emotes and an Aurora-themed Avatar Border.",
+     "body": "themed Battle Emotes and an Aurora-themed Avatar Border.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mlbb-rising-open-optimizations",
+   "title": "MLBB Rising Open Optimizations",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mlbb-rising-open-optimizations-1",
+     "title": "You can now gain Hero Power in the MLBB Rising Open system. As your MRO level increases, the Hero Power bonus also incre",
+     "type": "info",
+     "summary": "You can now gain Hero Power in the MLBB Rising Open system. As your MRO level increases, the Hero Power bonus also increases.",
+     "body": "",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-mlbb-rising-open-optimizations-2",
+     "title": "You can now view your MLBB Rising Open stats in Profile",
+     "type": "info",
+     "summary": "Battlefield - Statistics.",
+     "body": "Battlefield - Statistics.\nYou can now preview Pack items and the guaranteed draw count directly in the MLBB Rising Open Shop.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-new-free-recording",
+   "title": "New Free Recording",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-new-free-recording-1",
+     "title": "You can enable this feature in Settings",
+     "type": "info",
+     "summary": "Free Recording to view and share your recorded videos. Once enabled, a draggable floating recording button will appear in matches, allowing you to quickly record gameplay highlights (due to performance considerations,...",
+     "body": "Free Recording to view and share your recorded videos. Once enabled, a draggable floating recording button will appear in matches, allowing you to quickly record gameplay highlights (due to performance considerations, this feature is disabled on some low-performance devices).",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battle-achievement-video-sharing",
+   "title": "Battle Achievement Video Sharing",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battle-achievement-video-sharing-1",
+     "title": "You can tap to record the full animation on the Battle Achievement screen. The recorded video can be shared on social pl",
+     "type": "info",
+     "summary": "You can tap to record the full animation on the Battle Achievement screen. The recorded video can be shared on social platforms or saved locally (due to performance considerations, this feature is disabled on some low-performance devices).",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-highlights-notification-optimizations",
+   "title": "Highlights Notification Optimizations",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-highlights-notification-optimizations-1",
+     "title": "Added \"Clutch Control\" highlight. Trigger condition",
+     "type": "new",
+     "summary": "Perform Clutch Control in team fights and assist allies in killing key enemy heroes.",
+     "body": "Perform Clutch Control in team fights and assist allies in killing key enemy heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-highlights-notification-optimizations-2",
+     "title": "Added \"Superb AOE / Brilliant AOE / Flawless AOE\" highlights. Trigger condition",
+     "type": "new",
+     "summary": "Hit multiple enemies with an AOE skill, deal massive damage, and secure kills.",
+     "body": "Hit multiple enemies with an AOE skill, deal massive damage, and secure kills.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-result-screen-optimization",
+   "title": "Result Screen Optimization",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-result-screen-optimization-1",
+     "title": "On the Result Screen, tap another player's avatar to view their Namecard. You can also view the basic info and skill inf",
+     "type": "info",
+     "summary": "On the Result Screen, tap another player's avatar to view their Namecard. You can also view the basic info and skill info of the hero they played in this match within the Namecard.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-other",
+   "title": "Other",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-other-1",
+     "title": "To avoid confusion regarding the seasonal squad verification badges, we have optimized the display of the squad verifica",
+     "type": "adjust",
+     "summary": "To avoid confusion regarding the seasonal squad verification badges, we have optimized the display of the squad verification badge for the Top 20 squads of each season.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-balance-adjustments",
+   "title": "Hero Balance Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-1",
+     "title": "Franco (↑)",
+     "type": "info",
+     "summary": "DMG Taken -20% >> -24%",
+     "body": "DMG Taken -20% >> -24%",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-2",
+     "title": "Kalea (↑) Added",
+     "type": "new",
+     "summary": "DMG Taken -6%",
+     "body": "DMG Taken -6%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-3",
+     "title": "Valentina (↑)",
+     "type": "info",
+     "summary": "DMG +16% >> +20%",
+     "body": "DMG +16% >> +20%",
+     "link": {
+      "type": "hero",
+      "slug": "valentina",
+      "name": "Valentina"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cd03bf8d-91f9-40d7-b37b-84e81d10c9b7-valentina-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-4",
+     "title": "Fanny (↑)",
+     "type": "info",
+     "summary": "DMG Taken -12% >> -16%",
+     "body": "DMG Taken -12% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "fanny",
+      "name": "Fanny"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa912929-ec72-4934-9343-dc33ea0c6174-fanny-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-5",
+     "title": "Hanzo (↑)",
+     "type": "info",
+     "summary": "DMG +12% >> +16%",
+     "body": "DMG +12% >> +16%",
+     "link": {
+      "type": "hero",
+      "slug": "hanzo",
+      "name": "Hanzo"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/40b20e63-0ade-4b11-b093-10ac97be1208-hanzo-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-6",
+     "title": "Alice (↓)",
+     "type": "info",
+     "summary": "DMG Taken -6% >> +10%",
+     "body": "DMG Taken -6% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "alice",
+      "name": "Alice"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d985838c-55a0-43ba-a3ec-a4dc6cbc13c5-alice-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-7",
+     "title": "Lapu",
+     "type": "new",
+     "summary": "Lapu (↓) Added: DMG Taken +12%",
+     "body": "Lapu (↓) Added: DMG Taken +12%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-8",
+     "title": "Grock (↓)",
+     "type": "info",
+     "summary": "DMG +10% >> +4%",
+     "body": "DMG +10% >> +4%",
+     "link": {
+      "type": "hero",
+      "slug": "grock",
+      "name": "Grock"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/69f65f69-d866-44eb-8ecc-b416a8132fb8-grock-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-9",
+     "title": "Khufra (↑)",
+     "type": "info",
+     "summary": "DMG Taken -6% >> -16%",
+     "body": "DMG Taken -6% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "khufra",
+      "name": "Khufra"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7d5d85cf-917b-4b95-9490-e7238d5e2cdb-khufra-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-10",
+     "title": "Hylos (↑)",
+     "type": "info",
+     "summary": "DMG Taken -6% >> -16%",
+     "body": "DMG Taken -6% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "hylos",
+      "name": "Hylos"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/746d5716-1cc6-4cbb-96ff-836f904d0678-hylos-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-11",
+     "title": "Lolita (↑)",
+     "type": "info",
+     "summary": "DMG Taken +20% >> +10%",
+     "body": "DMG Taken +20% >> +10%",
+     "link": {
+      "type": "hero",
+      "slug": "lolita",
+      "name": "Lolita"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0a6cb9e5-d8c4-4225-b3f8-351017f4ea40-lolita-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-12",
+     "title": "Minotaur (↑) Removed",
+     "type": "removed",
+     "summary": "DMG Taken +10%",
+     "body": "DMG Taken +10%",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-13",
+     "title": "Freya (↑)",
+     "type": "info",
+     "summary": "DMG Taken -6% >> -14%",
+     "body": "DMG Taken -6% >> -14%",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-14",
+     "title": "Akai (↑)",
+     "type": "info",
+     "summary": "DMG Taken -6% >> -16%",
+     "body": "DMG Taken -6% >> -16%",
+     "link": {
+      "type": "hero",
+      "slug": "akai",
+      "name": "Akai"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1b7c18dd-fa82-4d2e-9155-41f1c35c764a-akai-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-balance-adjustments-15",
+     "title": "Baxia (↑)",
+     "type": "info",
+     "summary": "DMG Taken -12% >> -20%",
+     "body": "DMG Taken -12% >> -20%",
+     "link": {
+      "type": "hero",
+      "slug": "baxia",
+      "name": "Baxia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c2836b25-9650-4658-ab3b-0867e5d9224d-baxia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "other-hyper-blend",
+   "title": "Hyper Blend",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-hyper-blend-1",
+     "title": "Available Time",
+     "type": "info",
+     "summary": "Limited full-day access from 12/26/2025 to 01/27/2026.",
+     "body": "Limited full-day access from 12/26/2025 to 01/27/2026.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-guide",
+   "title": "Guide",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-guide-1",
+     "title": "In Hyper Blend, the system will randomly assign two heroes to each player from the pool of heroes available for the mode",
+     "type": "info",
+     "summary": "In Hyper Blend, the system will randomly assign two heroes to each player from the pool of heroes available for the mode.",
+     "body": "After selecting a hero, players can choose an Ultimate from another hero. Each chosen Ultimate grants a Physical or Magic Bonus. By combining different heroes and skills, you can create a unique and powerful hero and let your wildest ideas dominate the battlefield!",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "sora": {
+   "passive": "Mystic Surge",
+   "skill_1": "Sundering Strike",
+   "skill_2": "Windstride",
+   "ultimate": "Shifting Skies"
+  },
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "zhuxin": {
+   "passive": "Crimson Butterflies",
+   "skill_1": "Fluttering Grace",
+   "skill_2": "Lantern Flare",
+   "ultimate": "Crimson Beacon"
+  },
+  "leomord": {
+   "passive": "The Oath Keeper",
+   "skill_1": "Momentum",
+   "skill_2": "Decimation Assault",
+   "ultimate": "Phantom Steed"
+  },
+  "angela": {
+   "passive": "Smart Heart",
+   "skill_1": "Love Waves",
+   "skill_2": "Puppet-on-a-String",
+   "ultimate": "Heartguard"
+  },
+  "rafaela": {
+   "passive": "Divine Resurrection",
+   "skill_1": "Light of Retribution",
+   "skill_2": "Holy Healing",
+   "ultimate": "Holy Baptism"
+  },
+  "estes": {
+   "passive": "Scripture of the Moon Elf",
+   "skill_1": "Moonlight Immersion",
+   "skill_2": "Domain of Moon Goddess",
+   "ultimate": "Blessing of Moon Goddess"
+  },
+  "lolita": {
+   "passive": "Noumenon Energy Core",
+   "skill_1": "Power Charge",
+   "skill_2": "Guardian's Reflection",
+   "ultimate": "Noumenon Blast"
+  },
+  "tigreal": {
+   "passive": "Fearless",
+   "skill_1": "Attack Wave",
+   "skill_2": "Sacred Hammer",
+   "ultimate": "Implosion"
+  },
+  "johnson": {
+   "passive": "Electro Airbag",
+   "skill_1": "Impact Wrench",
+   "skill_2": "Electromagnetic Waves",
+   "ultimate": "Full Throttle"
+  },
+  "khufra": {
+   "passive": "Spell Curse",
+   "skill_1": "Tyrant's Revenge",
+   "skill_2": "Bouncing Ball",
+   "ultimate": "Tyrant's Rage"
+  },
+  "atlas": {
+   "passive": "Frigid Breath",
+   "skill_1": "Annihilate",
+   "skill_2": "Perfect Match",
+   "ultimate": "Fatal Links"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "lylia": {
+   "passive": "Angry Gloom",
+   "skill_1": "Magic Shockwave",
+   "skill_2": "Shadow Energy",
+   "ultimate": "Black Shoes"
+  },
+  "nana": {
+   "passive": "Molina's Gift",
+   "skill_1": "Magic Boomerang",
+   "skill_2": "Molina Smooch",
+   "ultimate": "Molina Blitz"
+  },
+  "zetian": {
+   "passive": "Celestial Armament",
+   "skill_1": "Phoenix Strike",
+   "skill_2": "Phoenix Descent",
+   "ultimate": "Fury of the Phoenix"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "zilong": {
+   "passive": "Dragon Flurry",
+   "skill_1": "Spear Flip",
+   "skill_2": "Spear Strike",
+   "ultimate": "Supreme Warrior"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "paquito": {
+   "passive": "Champ Stance",
+   "skill_1": "Heavy Left Punch",
+   "skill_2": "Jab",
+   "ultimate": "Knockout Strike"
+  },
+  "grock": {
+   "passive": "Bastion of Stone",
+   "skill_1": "Mighty Swing",
+   "skill_2": "Earthen Rampart",
+   "ultimate": "Tectonic Charge"
+  },
+  "gatotkaca": {
+   "passive": "Steel Bones",
+   "skill_1": "Blast Iron Fist",
+   "skill_2": "Unbreakable",
+   "ultimate": "Avatar of the Guardian"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "harith": {
+   "passive": "Key Insight",
+   "skill_1": "Synchro Fission",
+   "skill_2": "Chrono Dash",
+   "ultimate": "Zaman Force"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "valentina": {
+   "passive": "Primal Force",
+   "skill_1": "Shadow Strike",
+   "skill_2": "Arcane Shade",
+   "ultimate": "I Am You"
+  },
+  "fanny": {
+   "passive": "Air Superiority",
+   "skill_1": "Tornado Strike",
+   "skill_2": "Steel Cable",
+   "ultimate": "Cut Throat"
+  },
+  "hanzo": {
+   "passive": "Ame no Habakiri",
+   "skill_1": "Ninjutsu: Demon Feast",
+   "skill_2": "Ninjutsu: Dark Mist",
+   "ultimate": "Kinjutsu: Pinnacle Ninja"
+  },
+  "alice": {
+   "passive": "Crimson Blood Banquet",
+   "skill_1": "Crimson Gleam",
+   "skill_2": "Doom Waltz",
+   "ultimate": "Throne of Ruin"
+  },
+  "hylos": {
+   "passive": "Thickened Blood",
+   "skill_1": "Law and Order",
+   "skill_2": "Ring of Punishment",
+   "ultimate": "Glorious Pathway"
+  },
+  "akai": {
+   "passive": "Tai Chi",
+   "skill_1": "Headbutt",
+   "skill_2": "Body Slam",
+   "ultimate": "Heavy Spin"
+  },
+  "baxia": {
+   "passive": "Baxia Mark",
+   "skill_1": "Baxia-Shield Unity",
+   "skill_2": "Shield of Spirit",
+   "ultimate": "Tortoise’s Puissance"
+  }
+ }
+}

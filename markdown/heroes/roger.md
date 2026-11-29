@@ -27,7 +27,7 @@ D
 
 0,1%
 
-[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
+[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
 
@@ -335,6 +335,12 @@ D
 Роджер прыгает в указанном направлении и превращается в волчью форму, нанося 150 (+100% дополнительной физической атаки) единиц физического урона пораженным врагам и замедляя их на 90% на 0.8 сек.
 
 **Пассивный:** в волчьей форме Роджер получает 20 и 25 скорости передвижения.
+
+## Изменения Роджера в патчах
+
+С 4 ноября 2025 года Роджер не менялся в патчах основного сервера.
+
+[Все патчи MLBB](https://boostmlbb.ru/patches/)
 
 ## Контрпики Роджера
 

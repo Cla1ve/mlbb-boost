@@ -27,7 +27,7 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -339,6 +339,32 @@ Cooldown **45 Mana Cost: 110 s**
 
 Benedetta clenches Alecto, dashes forward (Benedetta is untargetable during the dash), and performs a slash after a short delay, detonating the Sword Intent along the path. For 2.5s, the Sword Intent deals up to a total of 1560 (+1105% Extra Physical Attack) Physical Damage to enemies within and slows them by 50%.
 
+## Benedetta patch history
+
+Test servernot in the game yet
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#benedetta)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/benedetta-1.webp)Skill 1_▲_
+
+-   Shadow damage200/240/280/320/360/400→200/240/290/350/420/500
+-   Slash damage75/100/125/150/175/200→75/90/110/135/165/200
+
+#### ![](/images/mlbb/skills/benedetta-3.webp)Ultimate_▲_
+
+-   Base damage1560/1820/2080→1560/1885/2405
+
+#### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)November 4, 2025_▲_Buff
+
+When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash. Therefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly and improving control fluidity and responsiveness. Additionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the controls of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage. It now only takes 3 hits from Basic Attacks or skills to fully charge her Sword Intent. We've also fixed an issue where Benedetta would continue charging Swordout Slash after being interrupted by control effects, which could cause her to cast it unintentionally once the control effect ended.
+
+#### ![](/images/mlbb/skills/benedetta-0.webp)Passive_▲_
+
+-   Sword Intent Gained from Dealing Damage30→34 The detection time for entering the Swordout state when holding the Basic Attack button has been reduced by 40%
+-   Note: When Benedetta is interrupted by control effects while charging Swordout Slash, the charge state will be interrupted, and her current Sword Intent will be retained. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state. When Benedetta is in Swordout state and gets controlled while Sword Intent decays, her Swordout state will be interrupted and restored to full Sword Intent. After the control effect ends, she needs to hold down Basic Attack again to enter the charge state.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Benedetta counters
 
 ### Who counters Benedetta
@@ -390,3 +416,7 @@ Tier C, #82 of 133 heroes and #24 among fighters. The tier counts how often the 
 What is the best build for Benedetta?
 
 The most popular ranked build: Blade of the Heptaseas, Malefic Roar and Hunter Strike as core items, the Fighter emblem with Rupture, Weapons Master and Lethal Ignition, and Petrify. It wins 54.27% of matches.
+
+When was Benedetta last changed?
+
+In patch 2.1.30 (November 4, 2025) Benedetta was buffed. The test server (2.2.36) already has another buff coming.

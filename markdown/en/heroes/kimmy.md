@@ -27,7 +27,7 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -332,6 +332,21 @@ Kimmy charges up and fires a Traction Pulse in the target direction. Upon hittin
 
 After 1s, the field contracts, pulling enemy heroes within it to its center and dealing 15% of their current as Magic Damage. It also slows them by 50% for 2s. Each enemy hero hit grants Kimmy 40 Starlium.
 
+## Kimmy patch history
+
+#### [Patch 2.1.61](https://boostmlbb.ru/en/patches/2-1-61.html#kimmy)March 11, 2026_◆_Adjusted
+
+Adjusted the hero to align with Mage Attributes adjustments.
+
+#### Attributes_◆_
+
+-   Base HP2450→2380
+-   HP Growth117.5→145
+-   Base Physical Defense22→17
+-   Physical Defense Growth4.3→4
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
 ## Kimmy counters
 
 ### Who counters Kimmy
@@ -383,3 +398,7 @@ Tier A, #15 of 133 heroes and #3 among mages. The tier counts how often the hero
 What is the best build for Kimmy?
 
 The most popular ranked build: Feather of Heaven, Sky Piercer and Concentrated Energy as core items, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder, and Purify. It wins 53.78% of matches.
+
+When was Kimmy last changed?
+
+In patch 2.1.61 (March 11, 2026) Kimmy was adjusted.

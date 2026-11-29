@@ -1,0 +1,809 @@
+{
+ "server": "test",
+ "version": "1.8.60",
+ "slug": "1-8-60-advanced",
+ "title": "Patch Notes 1.8.60 — Advance Server",
+ "summary": "",
+ "released": "2024-02-07",
+ "sourceUpdated": "2026-11-02T13:46:08.723Z",
+ "sections": [
+  {
+   "key": "other-from-the-designers",
+   "title": "From the Designers",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-from-the-designers-1",
+     "title": "In this patch, we've improved the Move and Attack control experience. It now feels smoother to Move and Attack with the",
+     "type": "buff",
+     "summary": "In this patch, we've improved the Move and Attack control experience. It now feels smoother to Move and Attack with the same DPS. Meanwhile, many heroes who specialize in Basic Attack have had their damage increased, requiring nerfs for balance.",
+     "body": "In addition, we hope to increase Marksmen's Basic Attack damage in the early game, while nerfing their HP in the early game to maintain balance.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-1",
+     "title": "Masha",
+     "type": "adjust",
+     "summary": null,
+     "body": "Experimental Adjustments: The previous adjustments didn't meet our expectations, and we are still trying to make Masha the one who leads the charge and fights bravely in a crowd. While she had high damage, she couldn't get much out of defense equipment, making her very vulnerable when she was strongest on her last HP bar. In this patch, Masha will enhance herself each time she loses an HP bar and reset her Ultimate so she can spam skills. We also optimized her Energy Regen to give her better control over her HP.\n[Passive]\nWhen Masha only has two HP bars left, the duration of control effects on her will be reduced by 50% and skills will only require half of their original HP Cost to cast.\nWhen Masha only has one HP bar left, she becomes immune to control effects and doesn't need to spend HP to cast skills.\n[Skill 1]\nPassive: Masha gains Power of the Wild which causes her Basic Attacks to deal extra Physical Damage equal to a percentage of the enemy's Max HP.\nActive: Masha spends some HP to increase her Movement and Attack Speed, enhance the next two Basic Attacks, increase the extra damage from Power of the Wild, and gain extra Energy.\n[Skill 2]\nMasha spends some HP to roar at enemies, dealing Physical Damage and reducing their Attack Speed.\n[Ultimate]\nMasha spends some HP to lunge at an enemy hero (immune to control effects during the lunge), dealing Physical Damage, slowing them, and knocking back nearby enemies.\nThe cooldown of this skill will be reset each time Masha loses an HP bar.\n[Special Skill]\nMasha gains Energy when dealing damage and can accumulate up to 100.\nShe gains a great amount of Energy when hitting with her Wild Power.\nAfter leaving combat for 3s, Masha can spend 50 Energy to recover a full HP bar.",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-2",
+     "title": "Chip",
+     "type": "adjust",
+     "summary": null,
+     "body": "Improved some of his gameplay experience.\n[Skill 1] (↑)\nEnhanced Basic Attack Range: 3.5 >> 4.5\n[Ultimate] (~)\nMinimum distance between Chip and Connecting Portals near allies: 8 units >> 10 units\n[Special Skill] (↓)\nThis skill can only be used when not in combat.",
+     "link": {
+      "type": "hero",
+      "slug": "chip",
+      "name": "Chip"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8eb63f33-1119-4a53-b3e0-feb254dbbfdd-chip-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-3",
+     "title": "Helcurt",
+     "type": "adjust",
+     "summary": null,
+     "body": "We found that Helcurt's burst damage was quite low, while his skills recharge quickly when he's out of enemy sight. This has made it too difficult for him to kill enemies in even situations, but too easy for him to quickly farm enemies once the team has gained an economic advantage. Therefore, we intend to solve this problem by increasing his burst damage and slowing the rate at which his skills recharge.\n[Passive] (↓)\nHP Regen in Stealth: Removed 20 Base HP Regen\n[Skill 1] (~)\nDamage: 75-150 (+35% Total Physical Attack) >> 150-300 (+70% Total Physical Attack)\nCooldown decrease speed in Stealth: 4 >> 3 times\nNo longer terrifies Creeps\n[Skill 2] (~)\nDamage Bonus: (+40% Extra Physical Attack) >> (+50% Extra Physical Attack)\nCharge speed in Stealth: 1 stack per 1 second >> 1 stack per 1.5 seconds",
+     "link": {
+      "type": "hero",
+      "slug": "helcurt",
+      "name": "Helcurt"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7fe7ca66-31b1-40bf-9d78-4e83eb728dde-helcurt-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-4",
+     "title": "Aurora",
+     "type": "nerf",
+     "summary": null,
+     "body": "Aurora can use her Hailstone Blast at a very high frequency with Max level and CD reduction, which basically allows her to spam this skill for very little cost.\n[Skill 1] (↓)\nCooldown: 6-4s >> 5.5s",
+     "link": {
+      "type": "hero",
+      "slug": "aurora",
+      "name": "Aurora"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3957b249-59e2-4245-8008-769292c12317-aurora-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-5",
+     "title": "Hayabusa",
+     "type": "buff",
+     "summary": null,
+     "body": "Compared to other junglers, Hayabusa seems weak in early-game combat and jungling.\n[Skill 1] (↑)\nBase Damage: 150-250 >> 180-250",
+     "link": {
+      "type": "hero",
+      "slug": "hayabusa",
+      "name": "Hayabusa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/86a7925c-8e32-4baa-8b34-0672fc02eccd-hayabusa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-6",
+     "title": "Edith",
+     "type": "adjust",
+     "summary": null,
+     "body": "We've fixed the issue where Edith's Passive \"Damage to Minions increased to 300%\" didn't work. In the last patch, we greatly increased her Passive's damage, so the damage bonus to Minions has been changed accordingly.\n[Passive] (~)\nDamage on Minions increased to 200% (a buff during laning)",
+     "link": {
+      "type": "hero",
+      "slug": "edith",
+      "name": "Edith"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/87317344-3b4b-4782-a112-d06a091a6bef-edith-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-7",
+     "title": "Guinevere",
+     "type": "nerf",
+     "summary": null,
+     "body": "Adding Stun to Guinevere's Skill 2 has benefited Guinevere players' control experience, but as a Fighter, she is now too powerful against enemy back-row heroes.\n[Skill 2] (↓)\nCast Range: 6 >> 5",
+     "link": {
+      "type": "hero",
+      "slug": "guinevere",
+      "name": "Guinevere"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c7723d0-5dff-43b3-b45e-a9376d898dce-guinevere-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-8",
+     "title": "Silvanna",
+     "type": "buff",
+     "summary": null,
+     "body": "Based on the previous changes to Silvanna, we've removed the feature of her Imperial Justice locking on enemy heroes, which allows her to use her Imperial Justice without a target while also allowing enemies to dodge her Imperial Justice; we've kept the change to Cometic Lance 2 and enhanced Spiral Strangling.\n[Skill 1] (~)\nSkill Revamp: It now has only one stage where she dashes in the target direction, dealing damage to nearby enemies and stunning them. The dash distance is reduced.\nCooldown: 12-9s >> 7s\n[Skill 2] (↑)\nBase Shield: 250-400 >> 350-500\nCooldown: 9-7s, upon skill casting >> 7-5s, after the skill ends",
+     "link": {
+      "type": "hero",
+      "slug": "silvanna",
+      "name": "Silvanna"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/123f9618-a188-4afe-ad74-2137c7847f18-silvanna-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-9",
+     "title": "Miya",
+     "type": "buff",
+     "summary": null,
+     "body": "Increased Arrow of Eclipse hit rate and early game damage.\n[Attributes] (↑)\nBase Physical Attack: 100 >> 120\nPhysical Attack Growth: 14 >> 12\nBase HP: 2524 >> 2225\nHP Growth: 138.5 >> 153\n[Skill 2] (↑)\nBase Damage: 90-240 >> 180-330\nSlightly reduced the delay time.",
+     "link": {
+      "type": "hero",
+      "slug": "miya",
+      "name": "Miya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bc3f9ff7-979a-4033-aa71-1de4001b948d-miya-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-10",
+     "title": "Layla",
+     "type": "buff",
+     "summary": null,
+     "body": "Due to her Malefic Gun, Layla can only deal a lot of damage to enemies from a distance, but her lack of mobility makes it difficult for her to get away from enemies. So we'll lower the damage bonus and increase her attack instead.\n[Attributes] (↑)\nBase Physical Attack: 125 >> 130\nPhysical Attack Growth: 7.5 >> 10\nBase HP: 2500 >> 2250\nHP Growth: 133.5 >> 152\n[Passive] (↓)\nMax Damage Increase: 130% >> 115%",
+     "link": {
+      "type": "hero",
+      "slug": "layla",
+      "name": "Layla"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dd6ef9df-a1a9-4e64-b431-ca32a96cd416-layla-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-11",
+     "title": "Bruno",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase HP: 2522 >> 2270\nHP Growth: 142.5 >> 160",
+     "link": {
+      "type": "hero",
+      "slug": "bruno",
+      "name": "Bruno"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/dde3eaa7-0446-4c38-a24b-bf5700f067c4-bruno-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-12",
+     "title": "Clint",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 115 >> 127\nPhysical Attack Growth: 14.5 >> 13.5\nBase HP: 2530 >> 2285\nHP Growth: 152.8 >> 170",
+     "link": {
+      "type": "hero",
+      "slug": "clint",
+      "name": "Clint"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c74a5fb5-b340-42ed-92fb-135902d1442d-clint-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-13",
+     "title": "Karrie",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase HP: 2578 >> 2278\nHP Growth: 155.5 >> 165",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-14",
+     "title": "Irithel",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nBase Physical Attack: 118 >> 130\nPhysical Attack Growth: 8.5 >> 10\nBase HP: 2540 >> 2300\nHP Growth: 142.7 >> 160",
+     "link": {
+      "type": "hero",
+      "slug": "irithel",
+      "name": "Irithel"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/43f6cd71-4fad-4ca1-acd0-a6884ec6ec57-irithel-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-15",
+     "title": "Lesley",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 140 >> 145\nBase HP: 2490 >> 2280\nHP Growth: 125.5 >> 140",
+     "link": {
+      "type": "hero",
+      "slug": "lesley",
+      "name": "Lesley"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cecae113-d30c-4cc4-9ddc-3ba9d9db2b96-lesley-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-16",
+     "title": "Hanabi",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 105 >> 119\nPhysical Attack Growth: 10 >> 9\nBase HP: 2510 >> 2260\nHP Growth: 110.5 >> 128",
+     "link": {
+      "type": "hero",
+      "slug": "hanabi",
+      "name": "Hanabi"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9568340b-be05-4ebc-993f-3f846c839834-hanabi-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-17",
+     "title": "Claude",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 97 >> 100\nBase HP: 2370 >> 2250\nHP Growth: 127.5 >> 133",
+     "link": {
+      "type": "hero",
+      "slug": "claude",
+      "name": "Claude"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1e549ae2-4a86-416f-827d-694bdcd8ba93-claude-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-18",
+     "title": "Granger",
+     "type": "buff",
+     "summary": null,
+     "body": "[Attributes] (↑)\nBase Physical Attack: 100 >> 120\nBase HP: 2450 >> 2260\nHP Growth: 133.5 >> 146",
+     "link": {
+      "type": "hero",
+      "slug": "granger",
+      "name": "Granger"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/9c461a5d-8c83-4322-94ee-3bf73436e082-granger-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-19",
+     "title": "Wanwan",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 95 >> 110\nPhysical Attack Growth: 10.5 >> 9\nBase HP: 2540 >> 2300\nHP Growth: 133.5 >> 150",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-20",
+     "title": "Popol and Kupa",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 95 >> 100\nBase HP: 2425 >>2300",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-21",
+     "title": "Brody",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Attributes] (↓)\nBase HP: 2490 >> 2290\nHP Growth: 150.5 >> 165",
+     "link": {
+      "type": "hero",
+      "slug": "brody",
+      "name": "Brody"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/7c299134-3d31-44f2-bb80-133f385a507d-brody-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-22",
+     "title": "Beatrix",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 102 >> 110\nPhysical Attack Growth: 10 >> 9.5\nBase HP: 2550 >> 2280\nHP Growth: 153.5 >> 170",
+     "link": {
+      "type": "hero",
+      "slug": "beatrix",
+      "name": "Beatrix"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/6929e4c2-71a9-43bb-b9e2-be2044f5387a-beatrix-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-23",
+     "title": "Natan",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nBase Physical Attack: 115 >> 120\nPhysical Attack Growth: 11.8 >> 11\nBase HP: 2530 >> 2285\nHP Growth: 142.4 >> 160",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-24",
+     "title": "Melissa",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nPhysical Attack Growth: 6.6 >> 7\nBase HP: 2460 >> 2288\nHP Growth: 148 >> 160",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "entry-hero-adjustments-hero-adjustments-25",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": null,
+     "body": "[Attributes] (~)\nPhysical Attack Growth: 7.5 >> 8.5\nBase HP: 2620 >> 2320\nHP Growth: 148.5 >> 170",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments-battlefield-all-heroes-attack-speed",
+   "title": "Battlefield: All Heroes' Attack Speed",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "entry-hero-adjustments-battlefield-all-heroes-attack-speed-1",
+     "title": "In line with the improvements to the Move and Attack control experience, we've reduced the base Attack Speed by 10% for",
+     "type": "info",
+     "summary": "In line with the improvements to the Move and Attack control experience, we've reduced the base Attack Speed by 10% for all heroes except for Irithel, Brody, Kimmy, Wanwan, and Leomord (who do not benefit from the improvements).",
+     "body": "Meanwhile, we've also lowered the Attack Speed of certain Attack Speed Equipment.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "equipment-adjustments",
+   "title": "Equipment Adjustments",
+   "kind": "equipment-adjustments",
+   "entries": [
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-1",
+     "title": "Concentrated Energy",
+     "type": "buff",
+     "summary": null,
+     "body": "We hope that Magic Fighters who rely partially on Basic Attack damage will also benefit from this equipment.\n[Attributes] (↑)\n20% Spell Vamp >> 20% Hybrid Lifesteal\nMax HP: 700 >> 400",
+     "link": {
+      "type": "item",
+      "slug": "concentrated-energy",
+      "name": "Concentrated Energy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/d8288f54-218b-4e20-ab99-cfd8ae80f180-concentrated-energy-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-2",
+     "title": "Oracle",
+     "type": "buff",
+     "summary": null,
+     "body": "We hope to make this equipment stats more universal.\n[Attributes] (~)\nMagic Defense: 42 >> 25\nAdded 25 Physical Defense and we've also changed the build path.",
+     "link": {
+      "type": "item",
+      "slug": "oracle",
+      "name": "Oracle"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/48c1019e-e2e9-488b-a697-d3ecf886ea92-oracle-icon-1242-1.png"
+    },
+    {
+     "id": "entry-equipment-adjustments-equipment-adjustments-3",
+     "title": "Radiant Armor",
+     "type": "adjust",
+     "summary": null,
+     "body": "Changed the build path.",
+     "link": {
+      "type": "item",
+      "slug": "radiant-armor",
+      "name": "Radiant Armor"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/items/icons/f22fe3c2-4dc6-42b9-9a4c-d9e1f81a84b9-radiant-armor-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments-battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "entry-battlefield-adjustments-battlefield-adjustments-1",
+     "title": "Optimized the targeting logic with Creeps around.",
+     "type": "adjust",
+     "summary": "Optimized the targeting logic with Creeps around.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "bug-fixes-bug-fixes",
+   "title": "Bug Fixes",
+   "kind": "bug-fixes",
+   "entries": [
+    {
+     "id": "entry-bug-fixes-bug-fixes-1",
+     "title": "Fixed an issue where the control duration of Nana's Molina Smooch was longer than expected.",
+     "type": "fix",
+     "summary": "Fixed an issue where the control duration of Nana's Molina Smooch was longer than expected.",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-allstar",
+   "title": "ALLSTAR",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-allstar-1",
+     "title": "Participate in the ALLSTAR events in advance starting on 2/9!",
+     "type": "info",
+     "summary": "Participate in the ALLSTAR events in advance starting on 2/9!",
+     "body": "You can check the available time for each event on the ALLSTAR page and enter these events using the shortcuts! Don't miss out!\nDuring the ALLSTAR events, you can exchange any unclaimed ALLSTAR rewards in the ALLSTAR Shop for free!\nFrom 2/1 to 2/28, participate in the Random Elite Skin Chest event to receive a random Elite Skin Chest for free!\nFrom 2/9 to 2/18, participate in the ALLSTAR SPARKLE Support event to receive free SPARKLE Glow Sticks that can be exchanged for new Spawn Effects and Hero Selection Chest in the ALLSTAR Shop!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-allstar-2",
+     "title": "From 2/9 to 2122, participate in the TEAM UP, ENJOY THE BEATS! event to claim the all",
+     "type": "new",
+     "summary": "new skin and its painted skin, Avatar Border, and more!",
+     "body": "new skin and its painted skin, Avatar Border, and more!\nFrom 2/9 to 2/29, participate in the ALLSTAR Last Encore event to claim a permanent limited edition skin of your choice!\nFrom 2/9 to 3/2, participate in the ALLSTAR Login Gifts event and log in to claim SPARKLE Glow Sticks, Infernal Wyrmlord Token, and more!\nFrom 2/10 to 2/28, participate in the Star Memories and test your Spirit Animal!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-allstar-3",
+     "title": "From 2/17 to 2/20, enjoy these Battle Privileges in ALLSTAR Rave",
+     "type": "info",
+     "summary": "All Heroes Free Trial, Team Star Protection, and Team Triple Star-Raising Points!",
+     "body": "All Heroes Free Trial, Team Star Protection, and Team Triple Star-Raising Points!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-allstar-4",
+     "title": "Note",
+     "type": "info",
+     "summary": "Some of the event rewards on the Advanced Server are subject to change and may not be the actual rewards on the Official Server.",
+     "body": "Some of the event rewards on the Advanced Server are subject to change and may not be the actual rewards on the Official Server.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-sparkle-melissa",
+   "title": "SPARKLE Melissa",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-sparkle-melissa-1",
+     "title": "Pre",
+     "type": "info",
+     "summary": "launch phase duration: server time 2/2 00:00 - 2/4 23:59. Don't miss out on a limited-time offer of over 70% OFF (was 1,199 Diamonds) once the event begins!",
+     "body": "launch phase duration: server time 2/2 00:00 - 2/4 23:59. Don't miss out on a limited-time offer of over 70% OFF (was 1,199 Diamonds) once the event begins!",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-sparkle-melissa-2",
+     "title": "Log in to claim the daily rewards of the SPARKLE Melissa event from server time 2/5 00",
+     "type": "info",
+     "summary": "00 to 2/29 23:59. Purchase the SPARKLE Melissa Classic Album to unlock rewards and the SPARKLE Melissa Deluxe Album to unlock all rewards.",
+     "body": "00 to 2/29 23:59. Purchase the SPARKLE Melissa Classic Album to unlock rewards and the SPARKLE Melissa Deluxe Album to unlock all rewards.\nDuring the event, after purchasing the SPARKLE Melissa Album, you can spend diamonds to unlock corresponding rewards in advance.\nOnce you have purchased a SPARKLE Melissa album, you can purchase her other albums as gifts for your friends.\nEach purchase of a SPARKLE Melissa Classic Album gives you 100 points, and each purchase of a Deluxe Album gives you 200 points. Upgrading from Classic to Deluxe by paying the price difference will give you 100 points plus an extra 100 points! During the event, the Leaderboard will be determined based on the specific points accumulated by all players. The Leaderboard will be settled at server time on 02/29/2024 at 23:59:59.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-sparkle-melissa-3",
+     "title": "Leaderboard showcase duration",
+     "type": "info",
+     "summary": "server time 3/1 00:00 - 3/3 23:59. During this time, no other actions are allowed, including purchasing albums. The event page will display the top 100 players on the leaderboards.",
+     "body": "server time 3/1 00:00 - 3/3 23:59. During this time, no other actions are allowed, including purchasing albums. The event page will display the top 100 players on the leaderboards.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-infernal-wyrmlord-draw-event",
+   "title": "Infernal Wyrmlord Draw Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-infernal-wyrmlord-draw-event-1",
+     "title": "The Infernal Wyrmlord Draw event will be available from 2/9 to 2/29 (server time) with the new ALLSTAR Exclusive Skin Mo",
+     "type": "new",
+     "summary": "The Infernal Wyrmlord Draw event will be available from 2/9 to 2/29 (server time) with the new ALLSTAR Exclusive Skin Moskov \"Infernal Wyrmlord\" and its exclusive ID Tag!",
+     "body": "You'll receive the exclusive ID Tag when you draw, exchange, or receive the Moskov \"Infernal Wyrmlord\" skin. You'll receive the Golden ID Tag from 2/9 00:00 to 2/16 24:00, and the Silver ID Tag from 2/17 00:00 to 2/29 24:00.\nEnjoy the Premium Supply event from 2/17 to 2/20 and 2/24 to 2127 server time. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "events-shining-star-draw-event",
+   "title": "Shining Star Draw Event",
+   "kind": "events",
+   "entries": [
+    {
+     "id": "entry-events-shining-star-draw-event-1",
+     "title": "The Shining Star Draw event will be available from 2/9 to 2/29 (server time). Hanabi \"Moonlit Ninja\" is guaranteed withi",
+     "type": "info",
+     "summary": "The Shining Star Draw event will be available from 2/9 to 2/29 (server time). Hanabi \"Moonlit Ninja\" is guaranteed within 200 draws!",
+     "body": "Enjoy the Premium Supply event from 2/17 to 2/20 server time. Log in to claim a Token for free and complete tasks to get extra ones!",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-mega-draw",
+   "title": "Mega Draw",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-mega-draw-1",
+     "title": "Starting on 2/10, purchase Mega Draw Packs to receive Dragon Seal Wish Tokens and a Lucky Number from them, giving you a",
+     "type": "info",
+     "summary": "Starting on 2/10, purchase Mega Draw Packs to receive Dragon Seal Wish Tokens and a Lucky Number from them, giving you a chance to win up to 50,000 Diamonds. The more lucky numbers you have, the more chances you have to win!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-daily-recharge-rebate",
+   "title": "Daily Recharge Rebate",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-daily-recharge-rebate-1",
+     "title": "Starting on 2/10, complete Daily Recharge Tasks to receive Dragon Seal Wish Token x1 for the first 3 days, and complete",
+     "type": "info",
+     "summary": "Starting on 2/10, complete Daily Recharge Tasks to receive Dragon Seal Wish Token x1 for the first 3 days, and complete Recharge Tasks on days 5 and 8 to receive the Exclusive Emote \"Like I Care\" and Dragon Seal Wish Token x2!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-lucky-flip",
+   "title": "Lucky Flip",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-lucky-flip-1",
+     "title": "Starting on 2/10, collect 3 Lucky Cards with as low as 75 Diamonds to claim Epic skins!",
+     "type": "info",
+     "summary": "Starting on 2/10, collect 3 Lucky Cards with as low as 75 Diamonds to claim Epic skins!",
+     "body": "",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "other-free-rotation",
+   "title": "Free Rotation",
+   "kind": "other",
+   "entries": [
+    {
+     "id": "entry-other-free-rotation-1",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/09/2024 05:00:00 to 02/16/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/09/2024 05:00:00 to 02/16/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nHanzo, Sun, Diggie, Silvanna, Uranus, Kimmy, Angela, Minotaur",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-2",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Chang'e, Irithel, Yi Sun-shin, Roger, Valir, Selena",
+     "body": "Chang'e, Irithel, Yi Sun-shin, Roger, Valir, Selena",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-3",
+     "title": "8 Free Heroes",
+     "type": "info",
+     "summary": "Server Time 02/16/2024 05:00:00 to 02/23/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)",
+     "body": "Server Time 02/16/2024 05:00:00 to 02/23/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)\nBelerick, Natalia, Yu Zhong, Lancelot, Aamon, Bane, Ling, Akai",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "entry-other-free-rotation-4",
+     "title": "6 Extra StarLight Member Heroes",
+     "type": "info",
+     "summary": "Valentina, Jawhead, X.Borg, Gatotkaca, Mathilda, Kaja",
+     "body": "Valentina, Jawhead, X.Borg, Gatotkaca, Mathilda, Kaja",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "masha": {
+   "passive": "Ancient Strength",
+   "skill_1": "Wild Power",
+   "skill_2": "Howl Shock",
+   "ultimate": "Thunderclap",
+   "skill_4": "Life Recovery"
+  },
+  "chip": {
+   "passive": "Snack Time!",
+   "skill_1": "Crash Course",
+   "skill_2": "Overtime",
+   "ultimate": "Shortcut",
+   "skill_4": "Why Walk?"
+  },
+  "helcurt": {
+   "passive": "Shadow of Styx",
+   "skill_1": "Hidden Terror",
+   "skill_2": "Deadly Stinger",
+   "ultimate": "Dark Night Falls"
+  },
+  "aurora": {
+   "passive": "Pride of Ice",
+   "skill_1": "Hailstone Blast",
+   "skill_2": "Frosty Breeze",
+   "ultimate": "Frigid Glacier"
+  },
+  "hayabusa": {
+   "passive": "Ninjutsu: Trace of Shadow",
+   "skill_1": "Ninjutsu: Phantom Shuriken",
+   "skill_2": "Ninjutsu: Quad Shadow",
+   "ultimate": "Ougi: Shadow Kill"
+  },
+  "edith": {
+   "passive": "Overload",
+   "skill_1": "Earth Shatter",
+   "skill_2": "Onward",
+   "ultimate": "Primal Wrath"
+  },
+  "guinevere": {
+   "passive": "Super Magic",
+   "skill_1": "Energy Wave",
+   "skill_2": "Spatial Migration",
+   "ultimate": "Violet Requiem"
+  },
+  "silvanna": {
+   "passive": "Knightess' Resolve",
+   "skill_1": "Cometic Lance",
+   "skill_2": "Spiral Strangling",
+   "ultimate": "Imperial Justice"
+  },
+  "miya": {
+   "passive": "Moon Blessing",
+   "skill_1": "Moon Arrow",
+   "skill_2": "Arrow of Eclipse",
+   "ultimate": "Hidden Moonlight"
+  },
+  "layla": {
+   "passive": "Malefic Gun",
+   "skill_1": "Malefic Bomb",
+   "skill_2": "Void Projectile",
+   "ultimate": "Destruction Rush"
+  },
+  "bruno": {
+   "passive": "Mecha Legs",
+   "skill_1": "Volley Shot",
+   "skill_2": "Flying Tackle",
+   "ultimate": "Worldie"
+  },
+  "clint": {
+   "passive": "Double Shot",
+   "skill_1": "Quick Draw",
+   "skill_2": "Trapping Recoil",
+   "ultimate": "Grenade Bombardment"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  },
+  "irithel": {
+   "passive": "Jungle Heart",
+   "skill_1": "Strafe",
+   "skill_2": "Force of The Queen",
+   "ultimate": "Heavy Crossbow"
+  },
+  "lesley": {
+   "passive": "Lethal Shot",
+   "skill_1": "Master of Camouflage",
+   "skill_2": "Tactical Grenade",
+   "ultimate": "Ultimate Snipe"
+  },
+  "hanabi": {
+   "passive": "Ninjutsu: Petal Barrage",
+   "skill_1": "Ninjutsu: Equinox",
+   "skill_2": "Ninjutsu: Soul Scroll",
+   "ultimate": "Forbidden Jutsu: Higanbana"
+  },
+  "claude": {
+   "passive": "Battle Side-by-side",
+   "skill_1": "Art of Thievery",
+   "skill_2": "Battle Mirror Image",
+   "ultimate": "Blazing Duet"
+  },
+  "granger": {
+   "passive": "Capriccio",
+   "skill_1": "Rhapsody",
+   "skill_2": "Rondo",
+   "ultimate": "Death Sonata"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "brody": {
+   "passive": "Abyss Corrosion",
+   "skill_1": "Abyss Impact",
+   "skill_2": "Corrosive Strike",
+   "ultimate": "Torn-Apart Memory"
+  },
+  "beatrix": {
+   "passive": "Mechanical Genius",
+   "skill_1": "Masterful Gunner",
+   "skill_2": "Tactical Reposition",
+   "ultimate": "Renner's Apathy",
+   "skill_4": "Need Backup"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  }
+ }
+}
