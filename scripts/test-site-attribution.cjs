@@ -12,7 +12,8 @@ const telegram = 'https://t.me/cla1ve_boost_bot?start=siteq1_s_3-1-2_5-1-2_0_n_0
 function page(url, referrer, storage = new Map()) {
   const handlers = new Map();
   const location = new URL(url);
-  const window = { addEventListener() {} };
+  const events = [];
+  const window = { addEventListener() {}, gtag: (_command, event, details) => events.push({ event, details }) };
   const document = {
     referrer,
     documentElement: { lang: 'ru' },
@@ -30,9 +31,12 @@ function page(url, referrer, storage = new Map()) {
   vm.runInNewContext(code, { URL, location, window, document, localStorage });
   return {
     start: () => new URL(window.mlbbSiteBotLink(telegram)).searchParams.get('start'),
-    click: (href) => {
+    events,
+    click: (href, offer) => {
       const link = new URL(href);
-      link.closest = () => null;
+      link.closest = selector => selector.startsWith('[data-rank-offer]') && offer
+        ? { dataset: { rankOffer: offer } }
+        : null;
       for (const listener of handlers.get('click') || []) listener({ target: { closest: () => link } });
       return link.href;
     }
@@ -50,3 +54,14 @@ const known = new Map([['mlbb_first_landing_v1', 'Rskalea'], ['mlbb_consent_acce
 assert.match(page(orderLink, article, known).start(), /__Rskalea$/, 'First recorded page takes precedence');
 assert.equal(new URL(page(article, '').click(origin + '/prices.html')).searchParams.has('site_entry'), false);
 console.log('Site attribution: consenting visit, consent-free article-to-calculator, direct and older links passed.');
+
+const visitor = page(article, 'https://www.google.com/', known);
+const faceitLink = visitor.click(calculator, 'faceit-inline');
+assert.equal(new URL(faceitLink).searchParams.get('offer'), 'faceit-inline');
+assert.equal(new URL(faceitLink).hash, '#calculator-container');
+assert.equal(visitor.events.find(event => event.event === 'calculator_link_click').details.offer_id, 'faceit-inline');
+assert.equal(page(faceitLink, article, known).events[0].details.offer_id, 'faceit-inline');
+const direct = page(calculator + '&offer=invalid', '', known);
+assert.equal(direct.events[0].details.offer_id, 'direct');
+assert.deepEqual(page(faceitLink, article).events, [], 'No consent means no measurement');
+console.log('Calculator attribution: offer survives navigation and unknown offers are ignored.');

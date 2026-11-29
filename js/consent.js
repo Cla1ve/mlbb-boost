@@ -135,6 +135,21 @@
   const entryParam = 'site_entry';
   const destination = new URL(location.href);
   const isCalculator = destination.pathname.endsWith('/order.html');
+  const offerParam = 'offer';
+  const offerIds = new Set(['nickname-results', 'faceit-inline', 'article-inline', 'article-end', 'reviews', 'profile', 'landing', 'navigation', 'home', 'other']);
+  const incomingOffer = destination.searchParams.get(offerParam);
+  const calculatorOffer = offerIds.has(incomingOffer) ? incomingOffer : 'direct';
+  const offerSelector = '[data-rank-offer], .rank-cta, .hero-cta';
+
+  function identifyOffer(link) {
+    const block = link.closest(offerSelector);
+    const configured = block?.dataset.rankOffer;
+    if (offerIds.has(configured)) return configured;
+    if (block?.matches('.rank-cta')) return 'article-end';
+    if (block?.matches('.lp-actions, .prices-hero .hero-cta')) return 'landing';
+    if (block) return 'profile';
+    return link.closest('.site-header, .site-footer') ? 'navigation' : 'other';
+  }
   const validCode = value => /^[REre](?:[hsingbtp])[a-z0-9_-]*$/.test(value || '') && value.length <= 62;
   const asPrevious = value => value ? value[0].toLowerCase() + value.slice(1) : '';
   let referrer;
@@ -160,9 +175,12 @@
   function markCalculatorLink(link) {
     if (isCalculator || link.origin !== location.origin || !link.pathname.endsWith('/order.html')) return;
     const source = code || asPrevious(landingCode(location.pathname));
-    if (!validCode(source)) return;
     const url = new URL(link.href);
-    url.searchParams.set(entryParam, source);
+    if (validCode(source)) url.searchParams.set(entryParam, source);
+    const offer = identifyOffer(link);
+    url.searchParams.set(offerParam, offer);
+    if (['nickname-results', 'faceit-inline', 'article-inline', 'reviews'].includes(offer))
+      url.hash = 'calculator-container';
     link.href = url.href;
   }
   function tracked(href) {
@@ -183,20 +201,28 @@
     try {
       if (localStorage.getItem('mlbb_consent_accepted') !== 'true') return;
       const section = routes[code[1]] || (code ? code.slice(2) || 'home' : 'unknown');
-      const params = { first_section: section, content_language: document.documentElement.lang, ...details };
+      const params = {
+        first_section: section,
+        content_language: document.documentElement.lang,
+        ...(isCalculator ? { offer_id: calculatorOffer } : {}),
+        ...details
+      };
       window.gtag?.('event', event, params);
       window.ym?.(99684184, 'reachGoal', event, params);
     } catch { /* Measurement must not interrupt navigation. */ }
   }
   window.mlbbMeasure = measure;
-  const offerSelector = '.rank-cta, .hero-cta';
   function startMeasurement() {
     if (!hasStoredConsent()) return;
     if (location.pathname.endsWith('/order.html')) measure('calculator_open');
     if (!window.IntersectionObserver) return;
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) if (entry.intersectionRatio >= 0.5) {
-        measure('rank_offer_view', { offer_position: entry.target.matches('.rank-cta') ? 'article' : 'profile' });
+        const link = entry.target.querySelector('a[href*="order.html"]');
+        if (link) measure('rank_offer_view', {
+          offer_id: identifyOffer(link),
+          offer_position: entry.target.matches('.rank-cta') ? 'article' : entry.target.matches('.hero-cta') ? 'profile' : 'other'
+        });
         observer.unobserve(entry.target);
       }
     }, { threshold: 0.5 });
@@ -213,8 +239,20 @@
     const link = event.target.closest?.('a[href]');
     if (!link) return;
     if (link.hostname === 't.me' && link.pathname === '/cla1ve_boost_bot') measure('site_bot_click');
-    if (link.origin === location.origin && link.pathname.endsWith('/order.html')) measure('calculator_link_click', { offer_position: link.closest('.rank-cta') ? 'article' : link.closest('.hero-cta') ? 'profile' : 'other' });
+    if (link.origin === location.origin && link.pathname.endsWith('/order.html'))
+      measure('calculator_link_click', {
+        offer_id: identifyOffer(link),
+        offer_position: link.closest('.rank-cta') ? 'article' : link.closest('.hero-cta') ? 'profile' : 'other'
+      });
   }, true);
+  if (isCalculator) {
+    const start = event => {
+      if (!event.target.matches('#rank-from, #rank-to') || !event.target.value || !hasStoredConsent()) return;
+      measure('calculator_start');
+      document.removeEventListener('change', start);
+    };
+    document.addEventListener('change', start);
+  }
   const decorate = () => document.querySelectorAll('a[href^="https://t.me/cla1ve_boost_bot"]').forEach(a => { a.href = tracked(a.href); });
   decorate();
   for (const event of ['pointerdown','click','contextmenu','focusin']) document.addEventListener(event, e => {

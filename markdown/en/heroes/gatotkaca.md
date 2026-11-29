@@ -57,7 +57,7 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB fighters**26 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [Best MLBB fighters**27 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [Best MLBB tanks**15 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [Best MLBB roamers**20 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -370,7 +370,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Gatotkaca strong in the current meta?
 
-Tier C, #86 of 133 heroes and #15 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 44.3% win rate. In professional games over the last month the hero is drafted in 18.1% of them.
+Tier C, #89 of 133 heroes and #15 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 44.3% win rate. In professional games over the last month the hero is drafted in 16.3% of them.
 
 What is the best build for Gatotkaca?
 

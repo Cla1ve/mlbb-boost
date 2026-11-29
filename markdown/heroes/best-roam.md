@@ -209,7 +209,7 @@ S
 
 69,8%
 
-90,5%
+87,7%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 14,5%
 
-99,8%
+99,7%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 37,3%
 
-54,5%
+54,1%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 57,0%
 
-40,8%
+38,0%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 7,9%
 
-75,3%
+75,1%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 34,8%
 
-24,4%
+26,6%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 33,1%
 
-11,1%
+14,9%
 
 8
 
@@ -307,7 +307,7 @@ A
 
 10,4%
 
-11,7%
+11,3%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 30,3%
 
-0,5%
+0,7%
 
 10
 
@@ -349,23 +349,9 @@ B
 
 14,3%
 
-3,8%
+5,2%
 
 12
-
-[![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
-
-B
-
-49,6%
-
-1,9%
-
-11,2%
-
-0,2%
-
-13
 
 [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
@@ -377,7 +363,21 @@ B
 
 8,6%
 
-5,0%
+7,7%
+
+13
+
+[![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+
+B
+
+49,6%
+
+1,9%
+
+11,2%
+
+0,3%
 
 14
 
@@ -391,7 +391,7 @@ B
 
 5,3%
 
-5,5%
+2,7%
 
 15
 
@@ -405,7 +405,7 @@ B
 
 1,9%
 
-23,9%
+24,4%
 
 16
 
@@ -419,7 +419,7 @@ B
 
 4,2%
 
-2,9%
+3,6%
 
 17
 
@@ -461,7 +461,7 @@ C
 
 4,3%
 
-2,8%
+3,5%
 
 20
 
@@ -475,7 +475,7 @@ C
 
 0,1%
 
-18,1%
+16,3%
 
 21
 
@@ -535,20 +535,6 @@ C
 
 25
 
-[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
-
-D
-
-50,5%
-
-0,1%
-
-0,4%
-
-0,4%
-
-26
-
 [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 D
@@ -559,23 +545,9 @@ D
 
 0,1%
 
-2,4%
+3,0%
 
-27
-
-[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
-
-C
-
-45,9%
-
-0,3%
-
-0,5%
-
-1,0%
-
-28
+26
 
 [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
@@ -587,7 +559,35 @@ C
 
 0,1%
 
-1,4%
+2,5%
+
+27
+
+[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+
+D
+
+50,5%
+
+0,1%
+
+0,4%
+
+0,5%
+
+28
+
+[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+
+C
+
+45,9%
+
+0,3%
+
+0,5%
+
+1,3%
 
 29
 
@@ -619,17 +619,17 @@ D
 
 31
 
-[![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
-C
+D
 
-40,5%
+44,0%
 
-0,7%
+0,2%
 
-1,8%
+0,2%
 
-—
+2,3%
 
 32
 
@@ -643,21 +643,21 @@ D
 
 0,2%
 
-1,1%
+1,8%
 
 33
 
-[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
-D
+C
 
-44,0%
+40,5%
 
-0,2%
+0,7%
 
-0,2%
+1,8%
 
-1,2%
+—
 
 34
 
@@ -671,7 +671,7 @@ D
 
 0,1%
 
-1,0%
+1,3%
 
 ## Что собирают чаще всего
 

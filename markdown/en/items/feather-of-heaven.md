@@ -55,8 +55,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/harith.webp)Harith55.4%](https://boostmlbb.ru/en/heroes/harith.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon57.1%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/julian.webp)Julian52.8%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.8%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/edith.webp)Edith60.9%](https://boostmlbb.ru/en/heroes/edith.html#build)
 
 ## Story
@@ -71,7 +71,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#magic)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -87,4 +87,4 @@ What does Feather of Heaven give?
 
 Which heroes build Feather of Heaven?
 
-It is in the popular ranked builds of 7 heroes, among them Kimmy, Harith, Silvanna, Aamon, Julian and Natan.
+It is in the popular ranked builds of 7 heroes, among them Kimmy, Harith, Silvanna, Aamon, Natan and Julian.

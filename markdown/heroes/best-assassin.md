@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Нолан, Хирара и Пакито. Нолан: 50,5% побед и бан в 42,3% матчей Мифической славы за 7 дней. В списке 29 героев, из них 5 в тире S или A.
+Среди убийц сейчас лидируют Нолан, Хирара и Пакито. Нолан: 50,5% побед и бан в 42,3% матчей Мифической славы за 7 дней. В списке 29 героев, из них 4 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -209,7 +209,7 @@ S
 
 42,3%
 
-80,4%
+82,8%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 84,3%
 
-64,0%
+65,0%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 10,2%
 
-66,0%
+69,3%
 
 4
 
@@ -251,13 +251,13 @@ A
 
 3,4%
 
-33,9%
+32,9%
 
 5
 
 [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
-A
+B
 
 49,4%
 
@@ -265,7 +265,7 @@ A
 
 2,0%
 
-26,8%
+25,3%
 
 6
 
@@ -279,21 +279,21 @@ B
 
 14,3%
 
-3,8%
+5,2%
 
 7
 
-[![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+[![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 B
 
-43,0%
+49,5%
 
-0,8%
+0,9%
 
-1,6%
+3,1%
 
-42,6%
+23,7%
 
 8
 
@@ -307,23 +307,9 @@ B
 
 5,7%
 
-5,4%
+6,8%
 
 9
-
-[![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
-
-B
-
-49,5%
-
-0,9%
-
-3,1%
-
-19,9%
-
-10
 
 [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 
@@ -335,7 +321,21 @@ B
 
 0,8%
 
-23,2%
+22,9%
+
+10
+
+[![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+
+B
+
+43,0%
+
+0,8%
+
+1,6%
+
+32,2%
 
 11
 
@@ -367,6 +367,20 @@ B
 
 13
 
+[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+
+B
+
+48,0%
+
+0,7%
+
+0,9%
+
+12,5%
+
+14
+
 [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 B
@@ -376,20 +390,6 @@ B
 0,9%
 
 5,3%
-
-—
-
-14
-
-[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
-
-B
-
-48,9%
-
-1,2%
-
-1,9%
 
 —
 
@@ -405,23 +405,51 @@ B
 
 1,4%
 
-1,7%
+2,5%
 
 16
 
-[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+
+B
+
+48,9%
+
+1,2%
+
+1,9%
+
+—
+
+17
+
+[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 C
 
-48,0%
+48,4%
 
 0,7%
 
-0,9%
+0,6%
 
-9,1%
+3,1%
 
-17
+18
+
+[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+C
+
+51,7%
+
+0,5%
+
+0,3%
+
+1,4%
+
+19
 
 [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
@@ -434,34 +462,6 @@ C
 1,0%
 
 —
-
-18
-
-[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
-
-C
-
-48,4%
-
-0,7%
-
-0,6%
-
-2,5%
-
-19
-
-[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
-
-C
-
-51,7%
-
-0,5%
-
-0,3%
-
-0,9%
 
 20
 
@@ -559,7 +559,7 @@ D
 
 0,2%
 
-1,0%
+1,3%
 
 27
 
@@ -587,7 +587,7 @@ D
 
 0,2%
 
-1,2%
+2,3%
 
 29
 
@@ -601,7 +601,7 @@ C
 
 0,2%
 
-0,6%
+0,7%
 
 ## Что собирают чаще всего
 

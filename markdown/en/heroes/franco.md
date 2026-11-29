@@ -57,8 +57,8 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB tanks**23 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**31 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [Best MLBB tanks**24 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [Best MLBB roamers**33 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 ## Build
 
@@ -369,7 +369,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier C, #128 of 133 heroes and #23 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.8% of matches, 40.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #130 of 133 heroes and #24 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.8% of matches, 40.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Franco?
 

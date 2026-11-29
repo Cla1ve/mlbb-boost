@@ -11,8 +11,6 @@ language: en
 
 [
 
-Popular
-
 ### Standard boost
 
 Account boosting requires game account access. Confirm the route and start time before ordering.
@@ -28,8 +26,6 @@ Order
 
 
 ](https://boostmlbb.ru/en/order.html?type=standard)[
-
-Duo
 
 ### Duo boost
 
@@ -76,8 +72,6 @@ Order
 
 
 ](https://boostmlbb.ru/en/order.html?type=hero)[
-
-Hot
 
 ### Rising boost
 

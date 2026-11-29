@@ -377,7 +377,7 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier C, #102 of 133 heroes and #17 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 52.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #101 of 133 heroes and #17 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 52.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Edith?
 

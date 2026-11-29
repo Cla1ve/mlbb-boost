@@ -1,6 +1,6 @@
 ---
 title: "Лучшие мидеры MLBB: рейтинг на ноябрь 2026 | MLBB Boost"
-description: "Рейтинг мидеров Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Эйдора, Кимми и Валир."
+description: "Рейтинг мидеров Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Кимми, Эйдора и Валир."
 canonical: https://boostmlbb.ru/heroes/best-mid.html
 language: ru
 ---
@@ -13,67 +13,13 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди мидеров сейчас лидируют Эйдора, Кимми и Валир. Эйдора: 50,1% побед и бан в 32,8% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
+Среди мидеров сейчас лидируют Кимми, Эйдора и Валир. Кимми: 48,1% побед и бан в 0,5% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
-[![](/images/heroes/art/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html)
-
-1
-
-### [Эйдора](https://boostmlbb.ru/heroes/eudora.html)
-
-A
-
-Победы
-
-50,1%
-
-Выбор
-
-1,6%
-
-Баны
-
-32,8%
-
-[
-
-![](/images/mlbb/items/2014.webp)
-
-Пронзающий небеса
-
-
-
-](https://boostmlbb.ru/items/sky-piercer.html)[
-
-![](/images/mlbb/items/3111.webp)
-
-Палочка гения
-
-
-
-](https://boostmlbb.ru/items/genius-wand.html)[
-
-![](/images/mlbb/items/3108.webp)
-
-Кровавые крылья
-
-
-
-](https://boostmlbb.ru/items/blood-wings.html)
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 [![](/images/heroes/art/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html)
 
-2
+1
 
 ### [Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
@@ -124,6 +70,60 @@ A
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
+
+[![](/images/heroes/art/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html)
+
+2
+
+### [Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+
+A
+
+Победы
+
+50,1%
+
+Выбор
+
+1,6%
+
+Баны
+
+32,8%
+
+[
+
+![](/images/mlbb/items/2014.webp)
+
+Пронзающий небеса
+
+
+
+](https://boostmlbb.ru/items/sky-piercer.html)[
+
+![](/images/mlbb/items/3111.webp)
+
+Палочка гения
+
+
+
+](https://boostmlbb.ru/items/genius-wand.html)[
+
+![](/images/mlbb/items/3108.webp)
+
+Кровавые крылья
+
+
+
+](https://boostmlbb.ru/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 [![](/images/heroes/art/valir.webp)](https://boostmlbb.ru/heroes/valir.html)
 
@@ -199,20 +199,6 @@ A
 
 1
 
-[![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
-
-A
-
-50,1%
-
-1,6%
-
-32,8%
-
-29,7%
-
-2
-
 [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 A
@@ -223,7 +209,21 @@ A
 
 0,5%
 
-64,7%
+73,1%
+
+2
+
+[![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+
+A
+
+50,1%
+
+1,6%
+
+32,8%
+
+24,7%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 4,3%
 
-37,2%
+40,7%
 
 4
 
@@ -251,7 +251,7 @@ A
 
 0,5%
 
-66,5%
+73,9%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 3,2%
 
-36,9%
+39,6%
 
 6
 
@@ -279,23 +279,9 @@ A
 
 3,4%
 
-33,9%
+32,9%
 
 7
-
-[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
-
-B
-
-47,6%
-
-0,5%
-
-0,2%
-
-41,0%
-
-8
 
 [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
@@ -307,23 +293,23 @@ B
 
 1,5%
 
-2,6%
+1,0%
 
-9
+8
 
-[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
 B
 
-51,9%
+47,6%
 
-0,9%
+0,5%
 
-2,0%
+0,2%
 
-10,9%
+37,3%
 
-10
+9
 
 [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 
@@ -335,37 +321,23 @@ B
 
 0,8%
 
-23,2%
+22,9%
+
+10
+
+[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+
+B
+
+51,9%
+
+0,9%
+
+2,0%
+
+5,2%
 
 11
-
-[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
-
-B
-
-50,5%
-
-1,1%
-
-1,5%
-
-0,4%
-
-12
-
-[![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
-
-B
-
-48,3%
-
-1,1%
-
-1,9%
-
-3,6%
-
-13
 
 [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
@@ -377,7 +349,35 @@ B
 
 0,1%
 
-29,1%
+32,8%
+
+12
+
+[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+
+B
+
+50,5%
+
+1,1%
+
+1,5%
+
+0,5%
+
+13
+
+[![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
+
+B
+
+48,3%
+
+1,1%
+
+1,9%
+
+4,5%
 
 14
 
@@ -447,9 +447,23 @@ C
 
 0,1%
 
-0,9%
+1,4%
 
 19
+
+[![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+
+C
+
+51,3%
+
+0,1%
+
+0,0%
+
+16,6%
+
+20
 
 [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
@@ -462,20 +476,6 @@ C
 0,1%
 
 —
-
-20
-
-[![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
-
-C
-
-51,3%
-
-0,1%
-
-0,0%
-
-13,6%
 
 21
 
@@ -517,7 +517,7 @@ C
 
 0,1%
 
-—
+0,3%
 
 24
 
@@ -559,7 +559,7 @@ D
 
 0,4%
 
-0,4%
+0,5%
 
 27
 
@@ -587,7 +587,7 @@ D
 
 0,1%
 
-0,5%
+0,6%
 
 29
 
@@ -644,7 +644,7 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Эйдора: тир A, 50,1% побед, бан в 32,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Валир. Данные на 28 ноября 2026 года.
+Кимми: тир A, 48,1% побед, бан в 0,5% матчей Мифической славы за 7 дней. Следом идут Эйдора и Валир. Данные на 28 ноября 2026 года.
 
 Что выбрать новичку среди мидеров?
 

@@ -56,9 +56,9 @@ Malefic Roar
 -   [![](/images/heroes/chou.webp)Чу51,2%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,3%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт56,0%](https://boostmlbb.ru/heroes/arlott.html#build)
--   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса51,4%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта54,3%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер46,3%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн51,6%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья60,6%](https://boostmlbb.ru/heroes/natalia.html#build)
@@ -77,7 +77,7 @@ Malefic Roar
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 

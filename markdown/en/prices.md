@@ -29,7 +29,7 @@ On hero 65 ₽/⭐
 
 In party 95 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=warrior-3&fs=1&to=master-4&ts=1)
 
 ![Master](/images/ranks/Master.webp) ![Grandmaster](/images/ranks/Grandmaster.webp)
 
@@ -43,7 +43,7 @@ On hero 105 ₽/⭐
 
 In party 120 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=master-4&fs=1&to=epic-5&ts=1)
 
 ![Epic](/images/ranks/Epic.webp)
 
@@ -57,7 +57,7 @@ On hero 120 ₽/⭐
 
 In party 185 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=epic-5&fs=1&to=legend-5&ts=1)
 
 ![Legend](/images/ranks/Legend.webp)
 
@@ -71,7 +71,7 @@ On hero 120 ₽/⭐
 
 In party 185 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)
 
 ![Mythic placement](/images/ranks/Mythic.webp)
 
@@ -99,7 +99,7 @@ On hero 145 ₽/⭐
 
 In party 240 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=0&to=honor&ts=25)
 
 ![Mythical Honor](/images/ranks/Mythical_Honor.webp)
 
@@ -113,7 +113,7 @@ On hero 145 ₽/⭐
 
 In party 255 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)
 
 ![Mythical Glory](/images/ranks/Mythical_Glory.webp)
 
@@ -127,7 +127,7 @@ On hero 155 ₽/⭐
 
 In party 295 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)
 
 ![Mythical Immortal](/images/ranks/Mythical_Immortal.webp)
 
@@ -141,7 +141,7 @@ On hero 175 ₽/⭐
 
 In party 320 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
 
 ![Rising](/images/ranks/rising.webp)
 

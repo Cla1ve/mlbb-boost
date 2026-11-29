@@ -27,7 +27,7 @@ Boots
 
 [![](/images/mlbb/items/2308.webp)720Ботинки демонаБыстрая регенерация маны](https://boostmlbb.ru/items/demon-boots.html)[![](/images/mlbb/items/2301.webp)720Сапоги воинаНакапливаемая физ. защита](https://boostmlbb.ru/items/warrior-boots.html)[![](/images/mlbb/items/2306.webp)720Сапоги-скороходыВысокая скорость передвижения](https://boostmlbb.ru/items/rapid-boots.html)[![](/images/mlbb/items/2305.webp)720Сапоги спешкиСкорость АТК](https://boostmlbb.ru/items/swift-boots.html)[![](/images/mlbb/items/2304.webp)720Сапоги заклинателяМаг. проникновение](https://boostmlbb.ru/items/arcane-boots.html)[![](/images/mlbb/items/2303.webp)720Магические ботинкиСокращение перезарядки](https://boostmlbb.ru/items/magic-boots.html)[![](/images/mlbb/items/2302.webp)720Прочные сапогиСокращение длительности контроля](https://boostmlbb.ru/items/tough-boots.html)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 

@@ -56,8 +56,8 @@ Antique Cuirass
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача50,8%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон55,9%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/grock.webp)Грок54,0%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/franco.webp)Франко44,3%](https://boostmlbb.ru/heroes/franco.html#build)
 -   [![](/images/heroes/chip.webp)Чип53,0%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Франко44,3%](https://boostmlbb.ru/heroes/franco.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий51,8%](https://boostmlbb.ru/heroes/baxia.html#build)
 
 ## История
@@ -72,7 +72,7 @@ Antique Cuirass
 
 [Все предметы](https://boostmlbb.ru/items/#defense)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 

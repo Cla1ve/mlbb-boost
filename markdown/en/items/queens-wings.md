@@ -55,15 +55,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/barats.webp)Barats59.4%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou53.5%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/lukas.webp)Lukas54.9%](https://boostmlbb.ru/en/heroes/lukas.html#build)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong55.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela61.9%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela61.9%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong55.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
 -   [![](/images/heroes/guinevere.webp)Guinevere57.3%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus57.1%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops61.9%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn61.1%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca55.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/alpha.webp)Alpha55.0%](https://boostmlbb.ru/en/heroes/alpha.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca55.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/thamuz.webp)Thamuz57.1%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla57.1%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby56.7%](https://boostmlbb.ru/en/heroes/ruby.html#build)
@@ -83,7 +83,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#defense)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -99,4 +99,4 @@ What does Queen's Wings give?
 
 Which heroes build Queen's Wings?
 
-It is in the popular ranked builds of 19 heroes, among them Hirara, Barats, Suyou, Lukas, Yu Zhong and Rafaela.
+It is in the popular ranked builds of 19 heroes, among them Hirara, Barats, Suyou, Lukas, Sora and Rafaela.

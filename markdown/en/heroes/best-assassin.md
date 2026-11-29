@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Nolan, Hirara and Paquito lead the assassins right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 42.3% of them. The list has 29 heroes, 5 of them in tier S or A.
+Nolan, Hirara and Paquito lead the assassins right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 42.3% of them. The list has 29 heroes, 4 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -209,7 +209,7 @@ S
 
 42.3%
 
-80.4%
+82.8%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 84.3%
 
-64.0%
+65.0%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 10.2%
 
-66.0%
+69.3%
 
 4
 
@@ -251,13 +251,13 @@ A
 
 3.4%
 
-33.9%
+32.9%
 
 5
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
-A
+B
 
 49.4%
 
@@ -265,7 +265,7 @@ A
 
 2.0%
 
-26.8%
+25.3%
 
 6
 
@@ -279,21 +279,21 @@ B
 
 14.3%
 
-3.8%
+5.2%
 
 7
 
-[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 B
 
-43.0%
+49.5%
 
-0.8%
+0.9%
 
-1.6%
+3.1%
 
-42.6%
+23.7%
 
 8
 
@@ -307,23 +307,9 @@ B
 
 5.7%
 
-5.4%
+6.8%
 
 9
-
-[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
-
-B
-
-49.5%
-
-0.9%
-
-3.1%
-
-19.9%
-
-10
 
 [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 
@@ -335,7 +321,21 @@ B
 
 0.8%
 
-23.2%
+22.9%
+
+10
+
+[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+
+B
+
+43.0%
+
+0.8%
+
+1.6%
+
+32.2%
 
 11
 
@@ -367,6 +367,20 @@ B
 
 13
 
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+
+B
+
+48.0%
+
+0.7%
+
+0.9%
+
+12.5%
+
+14
+
 [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 B
@@ -376,20 +390,6 @@ B
 0.9%
 
 5.3%
-
-—
-
-14
-
-[![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
-
-B
-
-48.9%
-
-1.2%
-
-1.9%
 
 —
 
@@ -405,23 +405,51 @@ B
 
 1.4%
 
-1.7%
+2.5%
 
 16
 
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+
+B
+
+48.9%
+
+1.2%
+
+1.9%
+
+—
+
+17
+
+[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 C
 
-48.0%
+48.4%
 
 0.7%
 
-0.9%
+0.6%
 
-9.1%
+3.1%
 
-17
+18
+
+[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+
+C
+
+51.7%
+
+0.5%
+
+0.3%
+
+1.4%
+
+19
 
 [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
@@ -434,34 +462,6 @@ C
 1.0%
 
 —
-
-18
-
-[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
-
-C
-
-48.4%
-
-0.7%
-
-0.6%
-
-2.5%
-
-19
-
-[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
-
-C
-
-51.7%
-
-0.5%
-
-0.3%
-
-0.9%
 
 20
 
@@ -559,7 +559,7 @@ D
 
 0.2%
 
-1.0%
+1.3%
 
 27
 
@@ -587,7 +587,7 @@ D
 
 0.2%
 
-1.2%
+2.3%
 
 29
 
@@ -601,7 +601,7 @@ C
 
 0.2%
 
-0.6%
+0.7%
 
 ## What they build most
 

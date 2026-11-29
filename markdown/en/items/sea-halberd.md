@@ -1,6 +1,6 @@
 ---
 title: "Sea Halberd MLBB: 2,050 gold, recipe and effect | MLBB Boost"
-description: "Sea Halberd in Mobile Legends: +80 Physical Attack, +20% Attack Speed. Unique passive Lifebane. Builds from Legion Sword and Regular Spear. Built by Paquito, Lesley and Beatrix."
+description: "Sea Halberd in Mobile Legends: +80 Physical Attack, +20% Attack Speed. Unique passive Lifebane. Builds from Legion Sword and Regular Spear. Built by Paquito, Lesley and Arlott."
 canonical: https://boostmlbb.ru/en/items/sea-halberd.html
 language: en
 ---
@@ -53,8 +53,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/paquito.webp)Paquito53.5%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley52.8%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix51.5%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott56.0%](https://boostmlbb.ru/en/heroes/arlott.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix51.5%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia56.1%](https://boostmlbb.ru/en/heroes/ixia.html#build)
 -   [![](/images/heroes/granger.webp)Granger39.6%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/bane.webp)Bane50.5%](https://boostmlbb.ru/en/heroes/bane.html#build)
@@ -76,7 +76,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -92,4 +92,4 @@ What does Sea Halberd give?
 
 Which heroes build Sea Halberd?
 
-It is in the popular ranked builds of 12 heroes, among them Paquito, Lesley, Beatrix, Arlott, Ixia and Granger.
+It is in the popular ranked builds of 12 heroes, among them Paquito, Lesley, Arlott, Beatrix, Ixia and Granger.

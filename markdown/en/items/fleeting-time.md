@@ -54,8 +54,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/tigreal.webp)Tigreal48.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson52.3%](https://boostmlbb.ru/en/heroes/johnson.html#build)
 -   [![](/images/heroes/akai.webp)Akai55.3%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/franco.webp)Franco44.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
 -   [![](/images/heroes/chip.webp)Chip53.0%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Franco44.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 
@@ -69,7 +69,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 

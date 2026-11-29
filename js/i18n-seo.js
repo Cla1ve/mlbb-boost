@@ -108,5 +108,8 @@ Object.assign(window.MLBB_DICT, {
   "Винрейт": "Win rate",
   "Положительных оценок": "Positive ratings",
   "Герои": "Heroes",
-  "Буст рангов Mobile Legends с ноября 2025 года. Заказ, оплата и ход буста — в Telegram-боте, отзыв — после каждого заказа.": "Mobile Legends rank boosting since November 2025. Ordering, payment and boost progress happen in the Telegram bot, with a review after every order."
+  "Буст рангов Mobile Legends с ноября 2025 года. Заказ, оплата и ход буста — в Telegram-боте, отзыв — после каждого заказа.": "Mobile Legends rank boosting since November 2025. Ordering, payment and boost progress happen in the Telegram bot, with a review after every order.",
+  "Отзыв пишут в Telegram-боте после выполненного заказа. Там же считают цену и оформляют буст.": "Reviews are written in the Telegram bot after a completed order. The bot also shows prices and takes orders.",
+  "Открыть бота": "Open the bot",
+  "Открыть Telegram-бота": "Open the Telegram bot"
 });

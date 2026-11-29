@@ -25,7 +25,7 @@ Unique passive
 
 Upon purchase, grants 500 Max HP and 5% Damage Reduction for 120s.
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 

@@ -58,10 +58,10 @@ Endless Battle
 -   [![](/images/heroes/ling.webp)Линг57,8%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син53,6%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/leomord.webp)Леоморд56,4%](https://boostmlbb.ru/heroes/leomord.html#build)
 -   [![](/images/heroes/yin.webp)Инь57,5%](https://boostmlbb.ru/heroes/yin.html#build)
--   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
+-   [![](/images/heroes/leomord.webp)Леоморд56,4%](https://boostmlbb.ru/heroes/leomord.html#build)
 -   [![](/images/heroes/ruby.webp)Руби58,9%](https://boostmlbb.ru/heroes/ruby.html#build)
+-   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
 -   [![](/images/heroes/martis.webp)Мартис51,1%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот49,9%](https://boostmlbb.ru/heroes/lancelot.html#build)
 
@@ -77,7 +77,7 @@ Endless Battle
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 

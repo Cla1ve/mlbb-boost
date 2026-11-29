@@ -51,8 +51,8 @@ Ice Queen Wand
 -   [![](/images/heroes/valir.webp)Валир59,4%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь56,5%](https://boostmlbb.ru/heroes/zhuxin.html#build)
 -   [![](/images/heroes/rafaela.webp)Рафаэль57,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/gord.webp)Горд57,8%](https://boostmlbb.ru/heroes/gord.html#build)
 -   [![](/images/heroes/yve.webp)Ив57,7%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/gord.webp)Горд57,8%](https://boostmlbb.ru/heroes/gord.html#build)
 
 ## История
 
@@ -66,7 +66,7 @@ Ice Queen Wand
 
 [Все предметы](https://boostmlbb.ru/items/#magic)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -82,4 +82,4 @@ Ice Queen Wand
 
 Каким героям собирать «Жезл снежной королевы»?
 
-Предмет есть в популярных сборках 5 героев в рейтинге, среди них Валир, Чжусинь, Рафаэль, Горд и Ив.
+Предмет есть в популярных сборках 5 героев в рейтинге, среди них Валир, Чжусинь, Рафаэль, Ив и Горд.

@@ -57,7 +57,7 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB roamers**13 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [Best MLBB roamers**12 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 ## Build
 
@@ -368,7 +368,7 @@ Support, played on roam.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #39 of 133 heroes and #9 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 8.6% of matches, 53.4% win rate. In professional games over the last month the hero is drafted in 5.0% of them.
+Tier B, #34 of 133 heroes and #8 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 8.6% of matches, 53.4% win rate. In professional games over the last month the hero is drafted in 7.7% of them.
 
 What is the best build for Rafaela?
 

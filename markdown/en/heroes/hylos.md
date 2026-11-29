@@ -57,8 +57,8 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB tanks**21 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**28 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [Best MLBB tanks**20 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [Best MLBB roamers**26 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 ## Build
 
@@ -375,7 +375,7 @@ Tank, played on roam.
 
 Is Hylos strong in the current meta?
 
-Tier C, #120 of 133 heroes and #21 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.0% win rate. In professional games over the last month the hero is drafted in 1.4% of them.
+Tier C, #117 of 133 heroes and #20 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.0% win rate. In professional games over the last month the hero is drafted in 2.5% of them.
 
 What is the best build for Hylos?
 

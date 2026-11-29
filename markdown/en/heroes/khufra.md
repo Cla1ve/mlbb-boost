@@ -370,7 +370,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier B, #50 of 133 heroes and #11 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 4.2% of matches, 55.0% win rate. In professional games over the last month the hero is drafted in 2.9% of them.
+Tier B, #48 of 133 heroes and #11 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 4.2% of matches, 55.0% win rate. In professional games over the last month the hero is drafted in 3.6% of them.
 
 What is the best build for Khufra?
 

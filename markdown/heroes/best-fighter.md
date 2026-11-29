@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 58,9% побед и бан в 66,1% матчей Мифической славы за 7 дней. В списке 44 героя, из них 7 в тире S или A.
+Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 58,9% побед и бан в 66,1% матчей Мифической славы за 7 дней. В списке 44 героя, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -223,7 +223,7 @@ S
 
 11,9%
 
-98,7%
+98,4%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 14,5%
 
-99,8%
+99,7%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 16,3%
 
-76,3%
+77,8%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 10,2%
 
-66,0%
+69,3%
 
 6
 
@@ -293,13 +293,13 @@ A
 
 2,9%
 
-41,2%
+42,2%
 
 8
 
 [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
-A
+B
 
 49,4%
 
@@ -307,7 +307,7 @@ A
 
 2,0%
 
-26,8%
+25,3%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 27,5%
 
-3,8%
+2,9%
 
 10
 
@@ -335,23 +335,9 @@ B
 
 0,7%
 
-33,9%
+40,8%
 
 11
-
-[![](/images/heroes/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
-
-B
-
-48,8%
-
-0,8%
-
-0,3%
-
-28,0%
-
-12
 
 [![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
@@ -363,7 +349,21 @@ B
 
 3,1%
 
-19,9%
+23,7%
+
+12
+
+[![](/images/heroes/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+
+B
+
+48,8%
+
+0,8%
+
+0,3%
+
+27,9%
 
 13
 
@@ -377,7 +377,7 @@ B
 
 5,3%
 
-5,5%
+2,7%
 
 14
 
@@ -391,7 +391,7 @@ B
 
 1,9%
 
-23,9%
+24,4%
 
 15
 
@@ -405,7 +405,7 @@ B
 
 1,0%
 
-4,7%
+5,2%
 
 16
 
@@ -419,7 +419,7 @@ B
 
 1,3%
 
-2,7%
+3,4%
 
 17
 
@@ -437,6 +437,34 @@ B
 
 18
 
+[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+
+B
+
+48,0%
+
+0,7%
+
+0,9%
+
+12,5%
+
+19
+
+[![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+
+B
+
+48,5%
+
+0,3%
+
+0,5%
+
+18,3%
+
+20
+
 [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 
 B
@@ -448,34 +476,6 @@ B
 2,8%
 
 —
-
-19
-
-[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
-
-C
-
-48,0%
-
-0,7%
-
-0,9%
-
-9,1%
-
-20
-
-[![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
-
-C
-
-48,5%
-
-0,3%
-
-0,5%
-
-15,8%
 
 21
 
@@ -503,7 +503,7 @@ C
 
 4,3%
 
-2,8%
+3,5%
 
 23
 
@@ -521,6 +521,20 @@ C
 
 24
 
+[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+C
+
+51,7%
+
+0,5%
+
+0,3%
+
+1,4%
+
+25
+
 [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 C
@@ -533,35 +547,7 @@ C
 
 —
 
-25
-
-[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
-
-C
-
-51,7%
-
-0,5%
-
-0,3%
-
-0,9%
-
 26
-
-[![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
-
-C
-
-44,3%
-
-0,3%
-
-0,1%
-
-18,1%
-
-27
 
 [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
@@ -573,23 +559,23 @@ C
 
 0,2%
 
-1,0%
+1,3%
 
-28
+27
 
-[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+[![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 C
 
-48,3%
+44,3%
 
-0,6%
+0,3%
 
-0,5%
+0,1%
 
-2,8%
+16,3%
 
-29
+28
 
 [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
@@ -601,7 +587,21 @@ C
 
 0,9%
 
+0,9%
+
+29
+
+[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+
+C
+
+48,3%
+
+0,6%
+
 0,5%
+
+1,7%
 
 30
 
@@ -633,20 +633,6 @@ C
 
 32
 
-[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
-
-C
-
-50,0%
-
-0,3%
-
-0,2%
-
-2,4%
-
-33
-
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 C
@@ -658,6 +644,20 @@ C
 0,5%
 
 —
+
+33
+
+[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+
+C
+
+50,0%
+
+0,3%
+
+0,2%
+
+1,0%
 
 34
 
@@ -671,9 +671,23 @@ C
 
 0,1%
 
-0,4%
+0,5%
 
 35
+
+[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+
+C
+
+49,0%
+
+0,4%
+
+0,1%
+
+0,8%
+
+36
 
 [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
@@ -686,20 +700,6 @@ C
 0,1%
 
 —
-
-36
-
-[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
-
-C
-
-49,0%
-
-0,4%
-
-0,1%
-
-0,4%
 
 37
 
@@ -727,7 +727,7 @@ C
 
 0,1%
 
-1,4%
+1,7%
 
 39
 
@@ -741,7 +741,7 @@ D
 
 0,1%
 
-2,4%
+3,0%
 
 40
 
@@ -755,7 +755,7 @@ C
 
 0,5%
 
-1,0%
+1,3%
 
 41
 
@@ -783,7 +783,7 @@ C
 
 0,2%
 
-0,2%
+0,3%
 
 43
 

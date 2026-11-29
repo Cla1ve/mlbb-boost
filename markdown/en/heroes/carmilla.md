@@ -371,7 +371,7 @@ Tank and support, played on roam.
 
 Is Carmilla strong in the current meta?
 
-Tier S, #8 of 133 heroes and #2 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 37.3% of matches, 52.2% win rate. In professional games over the last month the hero is drafted in 54.5% of them.
+Tier S, #8 of 133 heroes and #2 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 37.3% of matches, 52.2% win rate. In professional games over the last month the hero is drafted in 54.1% of them.
 
 What is the best build for Carmilla?
 

@@ -1740,3 +1740,11 @@
 }
 /* Make the first meaningful heading visible immediately. */
 .hero .glowing-text, .hero .hero-badge, .hero .hero-subtitle { animation: none; }
+
+/* The character art fades out under the headline instead of ending with a hard edge. */
+@media (min-width: 769px) {
+  .hero-character {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, .25) 18%, #000 40%);
+    mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, .25) 18%, #000 40%);
+  }
+}

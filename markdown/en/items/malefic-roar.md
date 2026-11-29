@@ -54,9 +54,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/chou.webp)Chou51.2%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.3%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott56.0%](https://boostmlbb.ru/en/heroes/arlott.html#build)
--   [![](/images/heroes/aldous.webp)Aldous59.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa51.4%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta54.3%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous59.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/granger.webp)Granger46.3%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/bane.webp)Bane51.6%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/natalia.webp)Natalia60.6%](https://boostmlbb.ru/en/heroes/natalia.html#build)
@@ -75,7 +75,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 

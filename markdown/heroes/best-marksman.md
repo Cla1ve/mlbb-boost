@@ -209,7 +209,7 @@ S
 
 66,1%
 
-43,1%
+44,8%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0,5%
 
-64,7%
+73,1%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 0,6%
 
-41,6%
+37,0%
 
 4
 
@@ -251,21 +251,21 @@ B
 
 5,7%
 
-5,4%
+6,8%
 
 5
 
-[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
 
 B
 
-51,5%
+50,1%
 
-1,6%
+0,9%
 
-1,6%
+0,4%
 
-5,6%
+22,1%
 
 6
 
@@ -279,51 +279,23 @@ B
 
 1,0%
 
-18,6%
+15,1%
 
 7
 
-[![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 B
 
-50,1%
+51,5%
 
-0,9%
+1,6%
 
-0,4%
+1,6%
 
-19,3%
+0,7%
 
 8
-
-[![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
-
-B
-
-48,4%
-
-1,0%
-
-0,1%
-
-21,7%
-
-9
-
-[![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
-
-B
-
-52,4%
-
-0,4%
-
-0,5%
-
-19,0%
-
-10
 
 [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
@@ -335,9 +307,23 @@ B
 
 0,1%
 
-7,6%
+7,5%
 
-11
+9
+
+[![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+
+B
+
+48,4%
+
+1,0%
+
+0,1%
+
+16,4%
+
+10
 
 [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
@@ -349,7 +335,21 @@ B
 
 1,7%
 
-1,1%
+1,4%
+
+11
+
+[![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+
+B
+
+52,4%
+
+0,4%
+
+0,5%
+
+11,0%
 
 12
 
@@ -363,7 +363,7 @@ B
 
 1,4%
 
-1,7%
+2,5%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 0,4%
 
-1,7%
+2,1%
 
 14
 
@@ -433,7 +433,7 @@ C
 
 0,6%
 
-2,6%
+1,1%
 
 18
 
@@ -447,7 +447,7 @@ C
 
 1,0%
 
-0,5%
+0,6%
 
 19
 
@@ -461,7 +461,7 @@ C
 
 0,1%
 
-0,8%
+1,0%
 
 20
 
@@ -517,7 +517,7 @@ D
 
 0,1%
 
-0,8%
+0,9%
 
 ## Что собирают чаще всего
 

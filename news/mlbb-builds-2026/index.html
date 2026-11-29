@@ -69,7 +69,7 @@
   <link rel="stylesheet" href="/styles/main.css?v=4">
   <link rel="stylesheet" href="/styles/legal.css?v=2">
   <link rel="stylesheet" href="/styles/icons.css?v=30">
-  <link rel="stylesheet" href="/styles/ui.css?v=36">
+  <link rel="stylesheet" href="/styles/ui.css?v=37">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
   <link rel="stylesheet" href="/styles/journal.css?v=7">
   <script type="application/ld+json">{
@@ -2181,6 +2181,19 @@
     <button type="button" class="bf-more" data-build-more hidden>Показать всех героев (133)</button>
   </div>
 <p>Герои идут по популярности за последние 30 дней. Запасные сборки, навыки и контрпики есть в профиле каждого героя.</p>
+
+      <aside class="rank-cta rank-cta--reader rank-cta--ranks" data-rank-offer="article-inline" aria-labelledby="builds-rank-inline">
+        <span class="rank-cta__ranks" aria-hidden="true"><img src="/images/ranks/Legend.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><img src="/images/ranks/Mythic.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span>
+        <div class="rank-cta__copy">
+          <p class="rank-cta__title" id="builds-rank-inline">Сборка есть. Сколько стоит поднять ранг?</p>
+          <span>Укажите текущий ранг и цель. Цена появится сразу на сайте.</span>
+        </div>
+        <div class="rank-cta__action">
+          <a href="/order.html?type=standard" data-news-cta data-cta-position="before-items">
+            <span class="rank-cta__button-label">Рассчитать цену</span>
+          </a>
+        </div>
+      </aside>
 <h2 id="items">Самые частые предметы</h2>
 
       <div class="article-table-wrap article-table-wrap--cols-2" role="region" aria-label="Самые частые ключевые предметы" data-scroll-region>
@@ -2220,9 +2233,10 @@
         <details><summary>Где посмотреть сборку на конкретного героя MLBB?</summary><p>На странице героя в нашем тир-листе: там самая популярная сборка в рейтинге, эмблема с тремя талантами, заклинание и два запасных варианта. Данные обновляются раз в несколько дней.</p></details><details><summary>Какую эмблему чаще всего берут в MLBB?</summary><p>Эмблема убийцы — у 37 героев из 133. Дальше идут эмблема мага и эмблема бойца.</p></details><details><summary>Какое заклинание лучше брать в Mobile Legends?</summary><p>Чаще всего — «Вспышка»: она основная у 60 героев из 133. Лесники берут «Возмездие».</p></details>
       </section>
 
-      <aside class="rank-cta" aria-labelledby="builds-rank">
+      <aside class="rank-cta" data-rank-offer="article-end" aria-labelledby="builds-rank">
+
         <div class="rank-cta__copy">
-          <h2 id="builds-rank">Узнайте цену буста до нужного ранга</h2>
+          <h2 class="rank-cta__title" id="builds-rank">Узнайте цену буста до нужного ранга</h2>
           <span>Укажите ранг сейчас и цель — калькулятор сразу покажет стоимость.</span>
         </div>
         <div class="rank-cta__action">
@@ -2316,7 +2330,7 @@
     </div>
   </footer>
 
-  <script defer src="/js/consent.js?v=34"></script>
+  <script defer src="/js/consent.js?v=35"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>
 </body>

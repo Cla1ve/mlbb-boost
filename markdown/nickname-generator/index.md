@@ -31,6 +31,12 @@ language: ru
 -   Lumxnот слова LumenПримерить
 -   Mizukiпрекрасная лунаПримерить
 -   QuasarквазарПримерить
+-   **Сколько стоит поднять ранг?**
+
+    Укажите текущий и желаемый ранг. Стоимость появится прямо на сайте.
+
+    [Узнать стоимость](https://boostmlbb.ru/order.html?type=standard)
+
 -   vex no mercyПримерить
 -   Wavelvetсплав Wave и VelvetПримерить
 -   LethalHazeПримерить

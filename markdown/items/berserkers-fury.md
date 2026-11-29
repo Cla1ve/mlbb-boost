@@ -1,6 +1,6 @@
 ---
 title: "Ярость берсерка в MLBB: цена 2390, сборка и эффект | MLBB Boost"
-description: "Ярость берсерка (Berserker's Fury) в Mobile Legends: +40% крит. урон, +65 физическая атака, +25% шанс крит. удара. Пассивка «Рок». Собирается из: Меч легионера и Копье ×2. Собирают Бруно, Лесли и Мелисса."
+description: "Ярость берсерка (Berserker's Fury) в Mobile Legends: +40% крит. урон, +65 физическая атака, +25% шанс крит. удара. Пассивка «Рок». Собирается из: Меч легионера и Копье ×2. Собирают Бруно, Лесли и Мия."
 canonical: https://boostmlbb.ru/items/berserkers-fury.html
 language: ru
 ---
@@ -49,9 +49,9 @@ Berserker's Fury
 
 -   [![](/images/heroes/bruno.webp)Бруно61,6%](https://boostmlbb.ru/heroes/bruno.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия55,8%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Аргус68,9%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/ling.webp)Линг57,8%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,9%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/layla.webp)Лейла54,9%](https://boostmlbb.ru/heroes/layla.html#build)
@@ -71,7 +71,7 @@ Berserker's Fury
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -87,4 +87,4 @@ Berserker's Fury
 
 Каким героям собирать «Ярость берсерка»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Бруно, Лесли, Мелисса, Мия, Аргус и Линг.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Бруно, Лесли, Мия, Аргус, Мелисса и Линг.

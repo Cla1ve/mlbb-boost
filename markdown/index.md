@@ -31,15 +31,11 @@ MCC PRO игроки
 
 ### Обычный буст
 
-Популярный
-
 Со входом в аккаунт
 
 ](https://boostmlbb.ru/order.html?type=standard)[
 
 ### Совместный буст
-
-Duo
 
 Играем вместе с вами
 
@@ -58,8 +54,6 @@ Duo
 ](https://boostmlbb.ru/order.html?type=hero)[
 
 ### Rising буст
-
-Hot
 
 Прохождение режима
 
@@ -113,12 +107,6 @@ Team Spirit выиграла финал у Yangon Galacticos со счётом 4
 
 [Написать @Cla1ve](https://t.me/Cla1ve)
 
-## Готовы заказать буст Mobile Legends?
-
-Согласуйте заказ и условия скидки на первый заказ
-
-[Купить буст](https://t.me/cla1ve_boost_bot?start=site) [Рассчитать цену](https://boostmlbb.ru/order.html)
-
 НАЧАТЬ ЗАКАЗ
 
 ## Как заказать буст
@@ -144,7 +132,7 @@ Team Spirit выиграла финал у Yangon Galacticos со счётом 4
     Откройте Telegram-бота, согласуйте заказ и удобное время начала.
 
 
-[Рассчитать стоимость буста](https://boostmlbb.ru/order.html)
+[Рассчитать стоимость буста](https://boostmlbb.ru/order.html)[Открыть Telegram-бота](https://t.me/cla1ve_boost_bot?start=site)
 
 Полезное
 

@@ -56,8 +56,8 @@ Fleeting Time
 -   [![](/images/heroes/tigreal.webp)Тигрил48,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон52,3%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/akai.webp)Акай55,3%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/franco.webp)Франко44,3%](https://boostmlbb.ru/heroes/franco.html#build)
 -   [![](/images/heroes/chip.webp)Чип53,0%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Франко44,3%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 
@@ -71,7 +71,7 @@ Fleeting Time
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 

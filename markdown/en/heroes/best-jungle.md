@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Nolan, Hirara and Freya lead the junglers right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 42.3% of them. The list has 37 heroes, 7 of them in tier S or A.
+Nolan, Hirara and Freya lead the junglers right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 42.3% of them. The list has 37 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -209,7 +209,7 @@ S
 
 42.3%
 
-80.4%
+82.8%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 84.3%
 
-64.0%
+65.0%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 11.9%
 
-98.7%
+98.4%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 16.3%
 
-76.3%
+77.8%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 10.2%
 
-66.0%
+69.3%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 8.2%
 
-59.9%
+57.7%
 
 7
 
@@ -299,7 +299,7 @@ B
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
-A
+B
 
 49.4%
 
@@ -307,7 +307,7 @@ A
 
 2.0%
 
-26.8%
+25.3%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 27.5%
 
-3.8%
+2.9%
 
 10
 
@@ -335,23 +335,9 @@ B
 
 14.3%
 
-3.8%
+5.2%
 
 11
-
-[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
-
-B
-
-43.0%
-
-0.8%
-
-1.6%
-
-42.6%
-
-12
 
 [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 
@@ -363,7 +349,21 @@ B
 
 0.8%
 
-23.2%
+22.9%
+
+12
+
+[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+
+B
+
+43.0%
+
+0.8%
+
+1.6%
+
+32.2%
 
 13
 
@@ -377,7 +377,7 @@ B
 
 1.0%
 
-4.7%
+5.2%
 
 14
 
@@ -409,6 +409,20 @@ B
 
 16
 
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
+B
+
+48.5%
+
+1.1%
+
+1.4%
+
+2.5%
+
+17
+
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 B
@@ -420,20 +434,6 @@ B
 1.9%
 
 —
-
-17
-
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
-
-B
-
-48.5%
-
-1.1%
-
-1.4%
-
-1.7%
 
 18
 
@@ -451,6 +451,20 @@ C
 
 19
 
+[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+
+C
+
+48.4%
+
+0.7%
+
+0.6%
+
+3.1%
+
+20
+
 [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
 C
@@ -462,20 +476,6 @@ C
 1.0%
 
 —
-
-20
-
-[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
-
-C
-
-48.4%
-
-0.7%
-
-0.6%
-
-2.5%
 
 21
 
@@ -489,7 +489,7 @@ C
 
 0.2%
 
-1.0%
+1.3%
 
 22
 
@@ -517,7 +517,7 @@ C
 
 0.5%
 
-2.8%
+1.7%
 
 24
 
@@ -549,20 +549,6 @@ C
 
 26
 
-[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
-
-C
-
-50.0%
-
-0.3%
-
-0.2%
-
-2.4%
-
-27
-
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 C
@@ -575,7 +561,7 @@ C
 
 —
 
-28
+27
 
 [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
@@ -589,7 +575,7 @@ D
 
 —
 
-29
+28
 
 [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
@@ -602,6 +588,20 @@ C
 0.5%
 
 —
+
+29
+
+[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+C
+
+50.0%
+
+0.3%
+
+0.2%
+
+1.0%
 
 30
 
@@ -657,7 +657,7 @@ D
 
 0.2%
 
-1.0%
+1.3%
 
 34
 
@@ -671,7 +671,7 @@ C
 
 0.2%
 
-0.2%
+0.3%
 
 35
 
@@ -699,7 +699,7 @@ C
 
 0.2%
 
-0.6%
+0.7%
 
 37
 
@@ -713,7 +713,7 @@ D
 
 0.1%
 
-1.0%
+1.3%
 
 ## What they build most
 

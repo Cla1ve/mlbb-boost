@@ -374,7 +374,7 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier B, #64 of 133 heroes and #12 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 5.1% of matches, 45.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier B, #67 of 133 heroes and #12 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 5.1% of matches, 45.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Tigreal?
 

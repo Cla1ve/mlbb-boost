@@ -31,15 +31,11 @@ Scroll down
 
 ### Standard boost
 
-Popular
-
 With account login
 
 ](https://boostmlbb.ru/en/order.html?type=standard)[
 
 ### Duo boost
-
-Duo
 
 We play together with you
 
@@ -58,8 +54,6 @@ Choose a hero
 ](https://boostmlbb.ru/en/order.html?type=hero)[
 
 ### Rising boost
-
-Hot
 
 Mode completion
 
@@ -113,12 +107,6 @@ Refer a friend with an order of 25+ stars and get 5 stars free!
 
 [Message @Cla1ve](https://t.me/Cla1ve)
 
-## Ready to order a Mobile Legends boost?
-
-Confirm your order and first-order discount eligibility
-
-[Buy boost](https://t.me/cla1ve_boost_bot?start=site) [Calculate price](https://boostmlbb.ru/en/order.html)
-
 GET STARTED
 
 ## How to order a boost
@@ -144,7 +132,7 @@ Choose a format, check the price and arrange a convenient time.
     Open the Telegram bot to arrange your order and confirm the start time.
 
 
-[Calculate boost price](https://boostmlbb.ru/en/order.html)
+[Calculate boost price](https://boostmlbb.ru/en/order.html)[Message us on Telegram](https://t.me/Cla1ve)
 
 Useful
 

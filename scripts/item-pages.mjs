@@ -211,7 +211,7 @@ export function itemGuides(itemsData, heroesData, academy) {
       if (item.story) blocks.push(`<section class="atlas-section" id="story"><h2>${t('История', 'Story')}</h2><div class="arena-lore"><blockquote>${esc(item.story[lang])}</blockquote><a class="arena-lore-official" href="https://liquipedia.net/mobilelegends/${encodeURIComponent(item.liquipedia).replace(/%27/g, "'")}#Version_History" target="_blank" rel="noopener">${t('Изменения по патчам', 'Patch history')} <span aria-hidden="true">↗</span></a></div></section>`);
       if (similar.length) blocks.push(`<section class="atlas-section" id="more"><h2>${t(`Другие предметы ${tabGen(primary, lang)}`, `More ${tabGen(primary, lang)} items`)}</h2><div class="shop-grid">${similar.map(other => ware(other, lang)).join('')}</div><p class="list-more"><a href="/items/#${primary}">${t('Все предметы', 'All items')}</a></p></section>`);
       return `<div class="item-chapters">${blocks.join('')}</div>
-        <aside class="hero-cta"><div><strong>${t('Поднимем ранг, пока вы заняты', 'We rank up while you are busy')}</strong><span>${t('Цена считается в калькуляторе', 'The calculator shows the price')}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>`;
+        <aside class="hero-cta"><div><strong>${t('Сколько стоит поднять ранг?', 'How much does a rank boost cost?')}</strong><span>${t('Укажите текущий и желаемый ранг. Цена появится на сайте.', 'Choose your current and target ranks to see the price on the site.')}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>`;
     };
     const head = lang => {
       const en = lang === 'en';
@@ -281,7 +281,7 @@ export function itemGuides(itemsData, heroesData, academy) {
         <section class="atlas-section" id="rules"><h2>${t('Как работает', 'How it works')}</h2><div class="effects">${rules}</div></section>
         <section class="atlas-section" id="boots"><h2>${t('Какие ботинки зачаровать', 'Boots you can enchant')}</h2><div class="shop-grid">${boots.map(item => ware(item, lang)).join('')}</div></section>
       </div>
-      <aside class="hero-cta"><div><strong>${t('Поднимем ранг, пока вы заняты', 'We rank up while you are busy')}</strong><span>${t('Цена считается в калькуляторе', 'The calculator shows the price')}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>`;
+      <aside class="hero-cta"><div><strong>${t('Сколько стоит поднять ранг?', 'How much does a rank boost cost?')}</strong><span>${t('Укажите текущий и желаемый ранг. Цена появится на сайте.', 'Choose your current and target ranks to see the price on the site.')}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>`;
     };
     const head = lang => {
       const copy = blessing[lang];

@@ -57,10 +57,10 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB junglers**12 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB mages**12 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB assassins**10 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [Best MLBB mid laners**10 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [Best MLBB junglers**11 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [Best MLBB mages**11 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [Best MLBB assassins**9 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [Best MLBB mid laners**9 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 ## Build
 
@@ -376,7 +376,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #48 of 133 heroes and #10 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.8% of matches, 48.8% win rate. In professional games over the last month the hero is drafted in 23.2% of them.
+Tier B, #45 of 133 heroes and #9 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.8% of matches, 48.8% win rate. In professional games over the last month the hero is drafted in 22.9% of them.
 
 What is the best build for Harley?
 

@@ -21,13 +21,17 @@ language: en
 
 [Open the channel](https://t.me/cla1ve_boost)
 
+[Check the price for your rank](https://boostmlbb.ru/en/order.html?type=standard)
+
 Review filters
 
 Reset filters
 
 ## Leave a review
 
-You can leave a review only after a purchase
+Reviews are written in the Telegram bot after a completed order. The bot also shows prices and takes orders.
+
+[Open the bot](https://t.me/cla1ve_boost_bot?start=site)
 
 ## Latest customer reviews
 

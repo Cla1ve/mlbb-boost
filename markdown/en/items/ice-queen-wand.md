@@ -49,8 +49,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/valir.webp)Valir59.4%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin56.5%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela57.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/gord.webp)Gord57.8%](https://boostmlbb.ru/en/heroes/gord.html#build)
 -   [![](/images/heroes/yve.webp)Yve57.7%](https://boostmlbb.ru/en/heroes/yve.html#build)
+-   [![](/images/heroes/gord.webp)Gord57.8%](https://boostmlbb.ru/en/heroes/gord.html#build)
 
 ## Story
 
@@ -64,7 +64,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#magic)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -80,4 +80,4 @@ What does Ice Queen Wand give?
 
 Which heroes build Ice Queen Wand?
 
-It is in the popular ranked builds of 5 heroes, among them Valir, Zhuxin, Rafaela, Gord and Yve.
+It is in the popular ranked builds of 5 heroes, among them Valir, Zhuxin, Rafaela, Yve and Gord.

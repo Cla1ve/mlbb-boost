@@ -49,8 +49,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/marcel.webp)Marcel64.5%](https://boostmlbb.ru/en/heroes/marcel.html#build)
 -   [![](/images/heroes/belerick.webp)Belerick61.4%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/uranus.webp)Uranus58.6%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja55.8%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus58.6%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/badang.webp)Badang57.5%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.7%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.1%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
@@ -59,8 +59,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.3%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo53.8%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.7%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/hylos.webp)Hylos54.9%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
 
 ## Story
 
@@ -74,7 +74,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#defense)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -90,4 +90,4 @@ What does Thunder Belt give?
 
 Which heroes build Thunder Belt?
 
-It is in the popular ranked builds of 16 heroes, among them Masha, Marcel, Belerick, Sun, Uranus and Kaja.
+It is in the popular ranked builds of 16 heroes, among them Masha, Marcel, Belerick, Sun, Kaja and Uranus.

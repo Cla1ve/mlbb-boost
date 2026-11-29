@@ -56,10 +56,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/ling.webp)Ling57.8%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin53.6%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous59.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/leomord.webp)Leomord56.4%](https://boostmlbb.ru/en/heroes/leomord.html#build)
 -   [![](/images/heroes/yin.webp)Yin57.5%](https://boostmlbb.ru/en/heroes/yin.html#build)
--   [![](/images/heroes/alucard.webp)Alucard59.6%](https://boostmlbb.ru/en/heroes/alucard.html#build)
+-   [![](/images/heroes/leomord.webp)Leomord56.4%](https://boostmlbb.ru/en/heroes/leomord.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby58.9%](https://boostmlbb.ru/en/heroes/ruby.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard59.6%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/martis.webp)Martis51.1%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot49.9%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
@@ -75,7 +75,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 

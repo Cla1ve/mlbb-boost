@@ -49,9 +49,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/selena.webp)Selena57.3%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/xavier.webp)Xavier59.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/harley.webp)Harley48.6%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina50.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura54.7%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria53.7%](https://boostmlbb.ru/en/heroes/novaria.html#build)
--   [![](/images/heroes/valentina.webp)Valentina50.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita56.6%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.5%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/vexana.webp)Vexana55.0%](https://boostmlbb.ru/en/heroes/vexana.html#build)
@@ -74,7 +74,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#magic)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -90,4 +90,4 @@ What does Lightning Truncheon give?
 
 Which heroes build Lightning Truncheon?
 
-It is in the popular ranked builds of 17 heroes, among them Eudora, Zetian, Selena, Xavier, Harley and Kagura.
+It is in the popular ranked builds of 17 heroes, among them Eudora, Zetian, Selena, Xavier, Harley and Valentina.

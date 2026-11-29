@@ -51,8 +51,8 @@ Flask of the Oasis
 -   [![](/images/heroes/estes.webp)Эстес58,9%](https://boostmlbb.ru/heroes/estes.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,5%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин53,9%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/rafaela.webp)Рафаэль57,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,2%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита58,4%](https://boostmlbb.ru/heroes/lolita.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда52,4%](https://boostmlbb.ru/heroes/mathilda.html#build)
@@ -69,7 +69,7 @@ Flask of the Oasis
 
 [Все предметы](https://boostmlbb.ru/items/#magic)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -85,4 +85,4 @@ Flask of the Oasis
 
 Каким героям собирать «Фляга Оазиса»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Марсель, Эстес, Минотавр, Флорин, Ангела и Рафаэль.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Марсель, Эстес, Минотавр, Флорин, Рафаэль и Ангела.

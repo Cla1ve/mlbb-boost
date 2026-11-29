@@ -50,16 +50,16 @@ Brute Force Breastplate
 -   [![](/images/heroes/alice.webp)Алиса54,9%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/valir.webp)Валир60,7%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/barats.webp)Бартс59,4%](https://boostmlbb.ru/heroes/barats.html#build)
+-   [![](/images/heroes/cici.webp)Чичи58,3%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/kaja.webp)Кайя54,7%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/saber.webp)Сабер57,3%](https://boostmlbb.ru/heroes/saber.html#build)
--   [![](/images/heroes/cici.webp)Чичи58,3%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Сора53,7%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус55,9%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра57,3%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин61,1%](https://boostmlbb.ru/heroes/fredrinn.html#build)
+-   [![](/images/heroes/yve.webp)Ив52,5%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо53,8%](https://boostmlbb.ru/heroes/hanzo.html#build)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг55,0%](https://boostmlbb.ru/heroes/x-borg.html#build)
--   [![](/images/heroes/yve.webp)Ив52,5%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,4%](https://boostmlbb.ru/heroes/leomord.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот49,9%](https://boostmlbb.ru/heroes/lancelot.html#build)
 
@@ -75,7 +75,7 @@ Brute Force Breastplate
 
 [Все предметы](https://boostmlbb.ru/items/#defense)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -91,4 +91,4 @@ Brute Force Breastplate
 
 Каким героям собирать «Кираса грубой силы»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Аулус, Алиса, Валир, Бартс, Кайя и Сабер.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Аулус, Алиса, Валир, Бартс, Чичи и Кайя.

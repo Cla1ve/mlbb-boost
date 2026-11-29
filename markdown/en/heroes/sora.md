@@ -57,8 +57,8 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB fighters**12 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB assassins**9 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [Best MLBB fighters**11 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [Best MLBB assassins**7 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 ## Build
 
@@ -380,7 +380,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #41 of 133 heroes and #12 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 3.1% of matches, 49.5% win rate. In professional games over the last month the hero is drafted in 19.9% of them.
+Tier B, #33 of 133 heroes and #11 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 3.1% of matches, 49.5% win rate. In professional games over the last month the hero is drafted in 23.7% of them.
 
 What is the best build for Sora?
 

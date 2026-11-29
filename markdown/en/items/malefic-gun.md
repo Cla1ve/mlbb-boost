@@ -1,6 +1,6 @@
 ---
 title: "Malefic Gun MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Malefic Gun in Mobile Legends: +40 Physical Attack, +20% Attack Speed. Unique passive Armor Buster. Builds from Fury Hammer and Knife ×2. Built by Bruno, Lesley and Brody."
+description: "Malefic Gun in Mobile Legends: +40 Physical Attack, +20% Attack Speed. Unique passive Armor Buster. Builds from Fury Hammer and Knife ×2. Built by Bruno, Lesley and Clint."
 canonical: https://boostmlbb.ru/en/items/malefic-gun.html
 language: en
 ---
@@ -51,8 +51,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/bruno.webp)Bruno61.6%](https://boostmlbb.ru/en/heroes/bruno.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley57.0%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/brody.webp)Brody53.3%](https://boostmlbb.ru/en/heroes/brody.html#build)
 -   [![](/images/heroes/clint.webp)Clint51.8%](https://boostmlbb.ru/en/heroes/clint.html#build)
+-   [![](/images/heroes/brody.webp)Brody53.3%](https://boostmlbb.ru/en/heroes/brody.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa60.3%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/beatrix.webp)Beatrix51.5%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia56.1%](https://boostmlbb.ru/en/heroes/ixia.html#build)
@@ -69,7 +69,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 
@@ -85,4 +85,4 @@ What does Malefic Gun give?
 
 Which heroes build Malefic Gun?
 
-It is in the popular ranked builds of 7 heroes, among them Bruno, Lesley, Brody, Clint, Melissa and Beatrix.
+It is in the popular ranked builds of 7 heroes, among them Bruno, Lesley, Clint, Brody, Melissa and Beatrix.

@@ -69,7 +69,7 @@
   <link rel="stylesheet" href="/styles/main.css?v=4">
   <link rel="stylesheet" href="/styles/legal.css?v=2">
   <link rel="stylesheet" href="/styles/icons.css?v=30">
-  <link rel="stylesheet" href="/styles/ui.css?v=36">
+  <link rel="stylesheet" href="/styles/ui.css?v=37">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
   <link rel="stylesheet" href="/styles/journal.css?v=7">
   <script type="application/ld+json">{
@@ -348,6 +348,19 @@
       <ul class="article-list">
         <li>A ranked win adds one star and a loss removes one.</li><li>The star protection bar fills up when you play well. When it is full, your next loss does not cost a star.</li><li>In Epic and Legend good matches also build star raising points: when the bar fills, you get an extra star.</li><li>In Mythic placement a win gives two stars, and a loss uses a match but removes no stars.</li>
       </ul>
+
+      <aside class="rank-cta rank-cta--reader rank-cta--ranks" data-rank-offer="article-inline" aria-labelledby="ranks-route-price-inline">
+        <span class="rank-cta__ranks" aria-hidden="true"><img src="/images/ranks/Epic.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><img src="/images/ranks/Mythic.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span>
+        <div class="rank-cta__copy">
+          <p class="rank-cta__title" id="ranks-route-price-inline">How much is a boost to the rank you want?</p>
+          <span>Pick your current rank and target to see the price right away.</span>
+        </div>
+        <div class="rank-cta__action">
+          <a href="/en/order.html?type=standard" data-news-cta data-cta-position="before-matches">
+            <span class="rank-cta__button-label">Check the price</span>
+          </a>
+        </div>
+      </aside>
 <h2 id="matches">Matches to reach Mythic</h2>
 <p>Win rate decides everything. At 50% wins your stars barely move: losses cancel the wins, and only star protection pushes you forward. Every extra five percent of wins cuts the road several times. We estimated the number of matches including star protection and placement.</p>
 
@@ -367,9 +380,10 @@
         <details><summary>How many ranks are there in Mobile Legends?</summary><p>10: Warrior, Elite, Master, Grandmaster, Epic, Legend, Mythic, Mythical Honor, Mythical Glory and Mythical Immortal. The first six have divisions; the Mythic ranks do not.</p></details><details><summary>How many stars do you need to reach Mythic?</summary><p>112 stars from the start of Warrior. Grandmaster, Epic and Legend take the most — 25 stars each.</p></details><details><summary>How many stars does Mythical Glory start at?</summary><p>At 50. Mythical Honor starts at 25 stars and Mythical Immortal at 100.</p></details><details><summary>How does Mythic placement work?</summary><p>In the first 10 Mythic matches a win gives two stars, and a loss uses up a match but removes no stars. After that stars go one at a time again.</p></details>
       </section>
 
-      <aside class="rank-cta" aria-labelledby="ranks-route-price">
+      <aside class="rank-cta" data-rank-offer="article-end" aria-labelledby="ranks-route-price">
+
         <div class="rank-cta__copy">
-          <h2 id="ranks-route-price">Check the boost price to your rank</h2>
+          <h2 class="rank-cta__title" id="ranks-route-price">Check the boost price to your rank</h2>
           <span>Choose your current rank and goal — the calculator shows the price.</span>
         </div>
         <div class="rank-cta__action">
@@ -463,7 +477,7 @@
     </div>
   </footer>
 
-  <script defer src="/js/consent.js?v=34"></script>
+  <script defer src="/js/consent.js?v=35"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>
 </body>

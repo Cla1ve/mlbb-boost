@@ -58,8 +58,8 @@ Dashed line: 50% win rate
 ### Places in the rankings
 
 -   [Best MLBB fighters**40 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB tanks**20 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**27 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [Best MLBB tanks**21 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [Best MLBB roamers**28 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 ## Build
 
@@ -375,7 +375,7 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier C, #118 of 133 heroes and #20 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 45.9% win rate. In professional games over the last month the hero is drafted in 1.0% of them.
+Tier C, #119 of 133 heroes and #21 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 45.9% win rate. In professional games over the last month the hero is drafted in 1.3% of them.
 
 What is the best build for Grock?
 

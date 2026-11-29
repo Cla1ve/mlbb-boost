@@ -69,7 +69,7 @@
   <link rel="stylesheet" href="/styles/main.css?v=4">
   <link rel="stylesheet" href="/styles/legal.css?v=2">
   <link rel="stylesheet" href="/styles/icons.css?v=30">
-  <link rel="stylesheet" href="/styles/ui.css?v=36">
+  <link rel="stylesheet" href="/styles/ui.css?v=37">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
   <link rel="stylesheet" href="/styles/journal.css?v=7">
   <script type="application/ld+json">{
@@ -2181,6 +2181,19 @@
     <button type="button" class="bf-more" data-build-more hidden>Show all heroes (133)</button>
   </div>
 <p>Heroes are listed by popularity over the last 30 days. Each hero profile also has alternative builds, skills and counters.</p>
+
+      <aside class="rank-cta rank-cta--reader rank-cta--ranks" data-rank-offer="article-inline" aria-labelledby="builds-rank-inline">
+        <span class="rank-cta__ranks" aria-hidden="true"><img src="/images/ranks/Legend.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><img src="/images/ranks/Mythic.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span>
+        <div class="rank-cta__copy">
+          <p class="rank-cta__title" id="builds-rank-inline">Build sorted. What does a rank boost cost?</p>
+          <span>Pick your current rank and target to see the price right away.</span>
+        </div>
+        <div class="rank-cta__action">
+          <a href="/en/order.html?type=standard" data-news-cta data-cta-position="before-items">
+            <span class="rank-cta__button-label">Check the price</span>
+          </a>
+        </div>
+      </aside>
 <h2 id="items">Most common items</h2>
 
       <div class="article-table-wrap article-table-wrap--cols-2" role="region" aria-label="The most common core items" data-scroll-region>
@@ -2220,9 +2233,10 @@
         <details><summary>Where can I see the build for a specific MLBB hero?</summary><p>On the hero page in our tier list: the most popular ranked build, the emblem with three talents, the battle spell and two alternatives. The data refreshes every few days.</p></details><details><summary>Which emblem is picked most in MLBB?</summary><p>The Assassin emblem: 37 heroes out of 133. The Mage and Fighter emblems come next.</p></details><details><summary>Which battle spell is best in Mobile Legends?</summary><p>Flicker most often: it is the main spell for 60 heroes out of 133. Junglers take Retribution.</p></details>
       </section>
 
-      <aside class="rank-cta" aria-labelledby="builds-rank">
+      <aside class="rank-cta" data-rank-offer="article-end" aria-labelledby="builds-rank">
+
         <div class="rank-cta__copy">
-          <h2 id="builds-rank">See the price of a boost to your rank</h2>
+          <h2 class="rank-cta__title" id="builds-rank">See the price of a boost to your rank</h2>
           <span>Enter your rank and goal — the calculator shows the price right away.</span>
         </div>
         <div class="rank-cta__action">
@@ -2316,7 +2330,7 @@
     </div>
   </footer>
 
-  <script defer src="/js/consent.js?v=34"></script>
+  <script defer src="/js/consent.js?v=35"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>
 </body>

@@ -1528,14 +1528,14 @@ function renderCommonHead(locale = 'ru') {
   <link rel="stylesheet" href="/styles/main.css?v=4">
   <link rel="stylesheet" href="/styles/legal.css?v=2">
   <link rel="stylesheet" href="/styles/icons.css?v=30">
-  <link rel="stylesheet" href="/styles/ui.css?v=36">
+  <link rel="stylesheet" href="/styles/ui.css?v=37">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
   <link rel="stylesheet" href="/styles/journal.css?v=7">`;
 }
 
 function renderScripts() {
   return `
-  <script defer src="/js/consent.js?v=34"></script>
+  <script defer src="/js/consent.js?v=35"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>`;
 }
@@ -2036,24 +2036,64 @@ function renderBlock(block, locale = 'ru') {
         <small>${escapeHtml(block.description)}</small>
         ${block.href.startsWith(SITE_ORIGIN + '/') ? '' : '<b aria-hidden="true">↗</b>'}
       </a>`;
-    case 'cta':
+    case 'cta': {
+      // A mid-article offer is a quiet aside: its title is not a section heading of the article.
+      const titleTag = block.placement ? 'p' : 'h2';
+      const ranks = (block.ranks || []).map(rank => `<img src="/images/ranks/${escapeHtml(rank)}.webp" width="48" height="48" alt="" loading="lazy" decoding="async">`).join('');
       return `
-      <aside class="rank-cta" aria-labelledby="${escapeHtml(block.id)}">
+      <aside class="rank-cta${block.placement ? ' rank-cta--reader' : ''}${ranks ? ' rank-cta--ranks' : ''}" data-rank-offer="${block.offerId || 'article-end'}" aria-labelledby="${escapeHtml(block.id)}">
+        ${ranks ? `<span class="rank-cta__ranks" aria-hidden="true">${ranks}</span>` : ''}
         <div class="rank-cta__copy">
-          <h2 id="${escapeHtml(block.id)}">${escapeHtml(block.title)}</h2>
+          <${titleTag} class="rank-cta__title" id="${escapeHtml(block.id)}">${escapeHtml(block.title)}</${titleTag}>
           <span>${escapeHtml(block.text)}</span>
         </div>
         <div class="rank-cta__action">
           <a href="${escapeHtml(siteHref(block.href, locale))}" data-news-cta data-cta-position="${escapeHtml(block.position)}">
-            <span class="rank-cta__button-label">${locale === 'en' ? 'Check my rank boost price' : 'Узнать цену для моего ранга'}</span>
+            <span class="rank-cta__button-label">${escapeHtml(block.placement ? block.button : (locale === 'en' ? 'Check my rank boost price' : 'Узнать цену для моего ранга'))}</span>
           </a>
         </div>
       </aside>`;
+    }
     default:
       throw new Error(`Неизвестный тип контент-блока: ${block.type}`);
   }
 }
 
+
+// One quiet offer in the middle of long reads, worded for the article. The closing offer stays where it was.
+// FACEIT readers often leave for a platform before the end, so that guide keeps a single offer after its intro.
+const RU_RANKS_TEXT = 'Укажите текущий ранг и цель. Цена появится сразу на сайте.';
+const EN_RANKS_TEXT = 'Pick your current rank and target to see the price right away.';
+const INLINE_OFFERS = {
+  'mlbb-meta-tier-list': { before: 'bans', href: '/order.html?type=standard&from=honor&fs=25&to=glory&ts=50', ranks: ['Mythical_Honor', 'Mythical_Glory'],
+    ru: { title: 'Сколько стоит подняться до Славы?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
+    en: { title: 'What does a boost to Mythical Glory cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
+  'mlbb-who-to-ban': { before: 'by-rank', ranks: ['Mythic', 'Mythical_Honor'],
+    ru: { title: 'Сколько стоит подняться на ранг выше?', text: 'Укажите текущий ранг и цель. Цена появится сразу, без регистрации.', button: 'Рассчитать цену' },
+    en: { title: 'How much is a boost to the next rank?', text: 'Pick your current rank and target. The price shows up right away, no sign-up.', button: 'Check the price' } },
+  'mlbb-rank-up-solo': { before: 'heroes', href: '/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0', ranks: ['Legend', 'Mythic'],
+    ru: { title: 'Сколько стоит этот путь с бустером?', text: 'Посчитайте цену от вашего ранга до Мифика. Калькулятор покажет её сразу.', button: 'Рассчитать цену' },
+    en: { title: 'What would this climb cost with a booster?', text: 'Check the price from your rank to Mythic. The calculator shows it right away.', button: 'Check the price' } },
+  'mlbb-ranks-in-order': { before: 'matches', ranks: ['Epic', 'Mythic'],
+    ru: { title: 'Сколько стоит дойти до нужного ранга?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
+    en: { title: 'How much is a boost to the rank you want?', text: EN_RANKS_TEXT, button: 'Check the price' } },
+  'mlbb-season-end-rank-reset': { before: 'rewards', href: '/order.html?type=standard&from=legend-5&fs=1&to=glory&ts=50', ranks: ['Legend', 'Mythical_Glory'],
+    ru: { title: 'Сколько стоит вернуть ранг после сброса?', text: 'Посчитайте путь от Легенды V до прежнего ранга. Цена появится сразу.', button: 'Рассчитать цену' },
+    en: { title: 'What does it cost to win your rank back?', text: 'Check the climb from Legend V to your old rank. The price shows up right away.', button: 'Check the price' } },
+  'mlbb-builds-2026': { before: 'items', ranks: ['Legend', 'Mythic'],
+    ru: { title: 'Сборка есть. Сколько стоит поднять ранг?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
+    en: { title: 'Build sorted. What does a rank boost cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
+  'mlbb-emblems': { before: 'examples', ranks: ['Epic', 'Legend'],
+    ru: { title: 'Сколько стоит поднять ранг?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
+    en: { title: 'How much does a rank boost cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
+  'mlbb-starlight': { before: 'year-2026', ranks: ['Mythic', 'Mythical_Glory'],
+    ru: { title: 'Звёзды ранга за алмазы не купить', text: 'Их поднимет бустер. Укажите текущий ранг и цель, цена появится сразу.', button: 'Рассчитать цену' },
+    en: { title: 'Rank stars are not sold for diamonds', text: 'A booster can earn them for you. Pick your ranks to see the price right away.', button: 'Check the price' } },
+  'mlbb-server-region-id': { before: 'top', href: '/order.html?type=hero', ranks: ['Mythical_Immortal'],
+    ru: { title: 'Не хватает силы героя для топа?', text: 'Бустер поднимет рейтинг выбранного героя. Цена появится в калькуляторе.', button: 'Рассчитать цену' },
+    en: { title: 'Not enough hero power for the top?', text: "A booster can raise your chosen hero's rating. The calculator shows the price.", button: 'Check the price' } },
+  'mlbb-faceit': { before: 'sky', offerId: 'faceit-inline', replaceEnd: true, ranks: ['Mythic', 'Mythical_Glory'] }
+};
 
 const articleRoutes = {
   'msc-2026-playoff-schedule': ['results', 'Результаты матчей', 'Match results'],
@@ -2082,6 +2122,22 @@ function renderArticle(post, { preview = false, locale = 'ru', related = [] } = 
   const primary = articleRoutes[post.slug];
   const contents = post.blocks.filter(block => block.type !== 'cta');
   const callToAction = post.blocks.find(block => block.type === 'cta');
+  let footerOffer = callToAction && { ...callToAction, position: 'end-of-article' };
+  const inline = INLINE_OFFERS[post.slug];
+  if (inline && callToAction) {
+    const next = contents.findIndex(block => block.id === inline.before);
+    if (next >= 0) {
+      const own = inline[locale] || {};
+      contents.splice(next, 0, {
+        ...callToAction, ...own,
+        id: inline.replaceEnd ? callToAction.id : `${callToAction.id}-inline`,
+        href: inline.href || callToAction.href,
+        ranks: inline.ranks,
+        position: `before-${inline.before}`, placement: 'inline', offerId: inline.offerId || 'article-inline'
+      });
+      if (inline.replaceEnd) footerOffer = null;
+    }
+  }
   const tool = TOOLS[post.tool] || null;
   const toc = [...(tool ? tool.toc(locale) : []), ...post.blocks.filter((block) => block.type === 'heading')];
   const newsArticle = {
@@ -2232,7 +2288,7 @@ ${GENERATED_MARKER}
           <details class="journal-contents"><summary>${escapeHtml(articleCopy.tocTitle)}</summary><nav aria-label="${escapeHtml(articleCopy.tocAria)}">${toc.map(item=>`<a href="#${escapeHtml(item.id)}">${escapeHtml(item.text)}</a>`).join('')}</nav></details>
           ${tool ? tool.lead(locale) : ''}
           ${contents.map(block => renderBlock(block, locale)).join('\n')}
-          ${callToAction ? renderBlock({ ...callToAction, position: 'end-of-article' }, locale) : ''}
+          ${footerOffer ? renderBlock(footerOffer, locale) : ''}
 
           <footer class="article-footer"><a href="${EDITOR_TELEGRAM_URL}" rel="noopener noreferrer" target="_blank" aria-label="${escapeHtml(config.editorContactLabel)}">${locale === 'ru' ? 'Сообщить об ошибке' : 'Report a correction'}</a></footer>
         </div>

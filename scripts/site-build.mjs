@@ -119,8 +119,18 @@ function block(document, tag, content) {
   document.querySelector('main').append(...wrapper.childNodes);
 }
 const guideOf = file => config.guides.find(g => g.file === file);
+// Footer links: catalogue sections and service pages first, then guides. Two short columns read better than one list of twenty.
+const footerSections = [
+  ['/heroes/', 'Тир-лист MLBB', 'MLBB tier list'],
+  ['/items/', 'Предметы MLBB', 'MLBB items'],
+  ['/skins/', 'Скины MLBB', 'MLBB skins'],
+  ['/nickname-generator/', 'Генератор ников', 'Name generator'],
+  ['/news/', 'Новости и гайды', 'News and guides'],
+  ['/boost/mythic.html', 'Буст Мифика', 'Mythic boost'],
+  ['/boost/hero.html', 'Буст на герое', 'Hero boost'],
+  ['/guides/mythic-placement.html', 'Калибровка Мифика', 'Mythic placement']
+];
 const footerGuides = [
-  ['/nickname-generator/', 'Ники для MLBB', 'MLBB name generator'],
   ['/news/m8-istanbul-world-road/', 'M8: расписание', 'M8 schedule'],
   ['/news/mlbb-ranks-in-order/', 'Ранги по порядку', 'Ranks in order'],
   ['/news/mlbb-season-end-rank-reset/', 'Конец сезона и сброс', 'Season end and reset'],
@@ -128,18 +138,12 @@ const footerGuides = [
   ['/news/mlbb-who-to-ban/', 'Кого банить в MLBB', 'Who to ban in MLBB'],
   ['/news/mlbb-builds-2026/', 'Сборки на героев MLBB', 'MLBB hero builds'],
   ['/news/mlbb-emblems/', 'Эмблемы и таланты', 'Emblems and talents'],
-  ['/news/mlbb-starlight/', 'Звёздный участник: все облики', 'StarLight: every skin'],
-  ['/news/mlbb-collaborations/', 'Все коллаборации MLBB', 'Every MLBB collaboration'],
+  ['/news/mlbb-starlight/', 'Звёздный участник', 'StarLight skins'],
+  ['/news/mlbb-collaborations/', 'Коллаборации MLBB', 'MLBB collaborations'],
   ['/news/mlbb-account-bind-recover/', 'Аккаунт MLBB: привязка', 'MLBB account binding'],
-  ['/news/mlbb-server-region-id/', 'Сервер, регион и ID MLBB', 'MLBB server, region and ID'],
+  ['/news/mlbb-server-region-id/', 'Сервер, регион и ID', 'Server, region and ID'],
   ['/news/mlbb-faceit/', 'Фейсит для MLBB', 'FACEIT for MLBB'],
-  ['/news/mlbb-not-working/', 'Почему не запускается MLBB', 'MLBB launch and lag fixes'],
-  ['/boost/mythic.html', 'Буст Мифика', 'Mythic boost'],
-  ['/boost/hero.html', 'Буст на герое', 'Hero boost'],
-  ['/guides/mythic-placement.html', 'Калибровка Мифика', 'Mythic placement'],
-  ['/heroes/', 'Тир-лист MLBB', 'MLBB tier list'],
-  ['/items/', 'Предметы MLBB', 'MLBB items'],
-  ['/skins/', 'Скины MLBB', 'MLBB skins']
+  ['/news/mlbb-not-working/', 'Почему не запускается MLBB', 'MLBB launch and lag fixes']
 ];
 const typeLabels = { ru: { standard: 'Обычный', role: 'На роли', hero: 'На герое', party: 'В пати' }, en: { standard: 'Account', role: 'Role', hero: 'Hero', party: 'Party' } };
 const typeOrder = ['standard', 'role', 'hero', 'party'];
@@ -171,9 +175,11 @@ function rankCards(list, highlight, lang) {
   const body = rows.map(row => `<tr><th scope="row"><span class="lp-ptable__rank"><span class="lp-ptable__icons" aria-hidden="true">${rankImages[row.category].map(name => `<img src="/images/ranks/${name}.webp" width="40" height="40" alt="" loading="lazy" decoding="async">`).join('')}</span><span>${categoryName(row, lang)}</span></span></th>${typeOrder.map(type => `<td${hl(type)}>${money(priceOf(row.category, type), lang)}</td>`).join('')}</tr>`).join('');
   return `<div class="lp-ptable-wrap"><table class="lp-ptable"><caption>${note}</caption>${head}<tbody>${body}</tbody></table></div><a class="lp-ptable__cta" href="${localized('/order.html', lang)}?type=${highlight || 'standard'}">${en ? 'Calculate your order' : 'Рассчитать свой заказ'} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>`;
 }
+// A route tile opens the calculator on that exact route, so the reader sees the full price in one tap.
+const routeQuery = { legend: 'from=legend-5&fs=1&to=mythic&ts=0', mythic: 'from=mythic&fs=10&to=honor&ts=25', honor: 'from=honor&fs=25&to=glory&ts=50', glory: 'from=glory&fs=50&to=immortal&ts=100', immortal: 'from=immortal&fs=100&to=immortal&ts=150' };
 function routeTiles(type, lang) {
   const en = lang === 'en';
-  return `<div class="lp-routes">${routeExamples.map(([category, stars, , , from, to, time]) => `<a class="lp-route" href="${localized('/order.html', lang)}?type=${type}"><span class="lp-route__icons" aria-hidden="true"><img src="/images/ranks/${from[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><i class="fas fa-arrow-right"></i><img src="/images/ranks/${to[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span><span class="lp-route__name">${en ? from[1] : from[0]} → ${en ? to[1] : to[0]}</span><span class="lp-route__meta">${stars} ${en ? 'stars' : 'звёзд'}${time ? ` · ${en ? time[1] : time[0]}` : ''}</span><strong class="lp-route__price">${en ? 'from' : 'от'} ${money(priceOf(category, type) * stars, lang)}</strong></a>`).join('')}</div>`;
+  return `<div class="lp-routes">${routeExamples.map(([category, stars, , , from, to, time]) => `<a class="lp-route" href="${localized('/order.html', lang)}?type=${type}${routeQuery[category] ? `&amp;${routeQuery[category]}` : ''}"><span class="lp-route__icons" aria-hidden="true"><img src="/images/ranks/${from[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><i class="fas fa-arrow-right"></i><img src="/images/ranks/${to[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span><span class="lp-route__name">${en ? from[1] : from[0]} → ${en ? to[1] : to[0]}</span><span class="lp-route__meta">${stars} ${en ? 'stars' : 'звёзд'}${time ? ` · ${en ? time[1] : time[0]}` : ''}</span><strong class="lp-route__price">${en ? 'from' : 'от'} ${money(priceOf(category, type) * stars, lang)}</strong></a>`).join('')}</div>`;
 }
 function fillTokens(html, lang) {
   const en = lang === 'en';
@@ -425,7 +431,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const description = metadata?.[1] || (lang === 'en' ? translate(document.querySelector('meta[name="description"]')?.content || '', file) : document.querySelector('meta[name="description"]')?.content || '');
     if (guide) document.querySelector('main').innerHTML = guideArticle(guide, lang);
     if (guide?.kind === 'tool') {
-      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=6']) {
+      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=7']) {
         const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style);
       }
     }
@@ -438,11 +444,16 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     }
     const footerGrid = document.querySelector('.site-footer .footer-grid');
     if (footerGrid) {
-      footerGrid.querySelector('.footer-guides')?.remove();
-      const column = document.createElement('div'); column.className = 'footer-column footer-guides'; column.setAttribute('data-i18n-skip', '');
-      column.innerHTML = `<h4>${lang === 'en' ? 'Guides' : 'Полезное'}</h4><ul>${footerGuides.map(([href, ru, en]) => `<li><a href="${href}">${lang === 'en' ? en : ru}</a></li>`).join('')}</ul>`;
+      footerGrid.querySelectorAll('.footer-guides, .footer-sections').forEach(node => node.remove());
+      const linkColumn = (className, ru, en, links) => {
+        const column = document.createElement('div'); column.className = `footer-column ${className}`; column.setAttribute('data-i18n-skip', '');
+        column.innerHTML = `<h4>${lang === 'en' ? en : ru}</h4><ul>${links.map(([href, ruText, enText]) => `<li><a href="${href}">${lang === 'en' ? enText : ruText}</a></li>`).join('')}</ul>`;
+        return column;
+      };
+      const sections = linkColumn('footer-sections', 'Разделы', 'Sections', footerSections);
+      const guides = linkColumn('footer-guides', 'Гайды', 'Guides', footerGuides);
       const columns = [...footerGrid.children].filter(node => node.classList.contains('footer-column'));
-      if (columns[1]) columns[1].after(column); else footerGrid.append(column);
+      if (columns[1]) columns[1].after(sections, guides); else footerGrid.append(sections, guides);
     }
     document.title = title;
     for (const [name, value, property] of [
@@ -504,12 +515,17 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     }
     const main = document.querySelector('main');
     if (main) main.id = 'main-content';
+    if (file === 'reviews.html') {
+      main.querySelector('.reviews-price-link')?.remove();
+      main.querySelector('.telegram-banner')?.insertAdjacentHTML('afterend',
+        `<p class="reviews-price-link" data-i18n-skip data-rank-offer="reviews"><a href="/order.html?type=standard">${lang === 'en' ? 'Check the price for your rank' : 'Рассчитать стоимость для своего ранга'}</a></p>`);
+    }
     if (!document.querySelector('.skip-link')) { const skip = document.createElement('a'); skip.className = 'skip-link'; skip.href = '#main-content'; skip.textContent = lang === 'en' ? 'Skip to content' : 'Перейти к содержимому'; document.body.prepend(skip); }
     if (!document.querySelector('link[href*="/styles/seo.css"]')) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/styles/seo.css'; document.head.append(style); }
     if (['hero', 'item', 'skin'].includes(guideOf(file)?.kind)) {
       const arenaStyle = document.createElement('link'); arenaStyle.rel = 'stylesheet'; arenaStyle.href = '/styles/arena.css?v=9';
       document.head.append(arenaStyle);
-      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=15';
+      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=16';
       document.head.append(heroStyle);
       if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=2'; document.head.append(itemStyle); }
       // Skin cards also sit on hero profiles (the Skins tab).
@@ -522,7 +538,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.querySelector('link[rel="stylesheet"]')?.before(font);
     }
     document.querySelector('link[href*="/styles/ui.css"]')?.remove();
-    const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=36'; document.head.append(interfaceStyle);
+    const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=37'; document.head.append(interfaceStyle);
     document.querySelector('script[src*="/js/ui.js"]')?.remove();
     if (['prices.html', 'reviews.html'].includes(file)) {
       const interfaceScript = document.createElement('script'); interfaceScript.src = '/js/ui.js?v=30'; interfaceScript.setAttribute('defer', ''); document.head.append(interfaceScript);
@@ -533,7 +549,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const attribute = node.tagName === 'SCRIPT' ? 'src' : 'href';
       const asset = new URL(node.getAttribute(attribute), origin);
       if (['/js/main.js', '/js/prices.js', '/js/reviews.js', '/js/consent.js', '/js/calculator.js', '/js/i18n.js', '/js/i18n-seo.js', '/styles/seo.css'].includes(asset.pathname)) {
-        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '34' : asset.pathname === '/styles/seo.css' ? '46' : asset.pathname === '/js/consent.js' ? '34' : asset.pathname === '/js/prices.js' ? '31' : '30');
+        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '35' : asset.pathname === '/styles/seo.css' ? '46' : asset.pathname === '/js/consent.js' ? '35' : asset.pathname === '/js/prices.js' ? '31' : '30');
         node.setAttribute(attribute, asset.pathname + asset.search);
       }
     }
@@ -576,8 +592,11 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       bar.innerHTML = `<span class="price-format-label">${lang === 'en' ? 'Compare rates by format' : 'Сравните тарифы по формату'}</span><div class="price-format-options" role="group" aria-label="${lang === 'en' ? 'Boost format' : 'Формат буста'}">${formats.map(([value,label]) => `<button type="button" data-price-format="${value}" aria-pressed="${value === 'all'}">${label}</button>`).join('')}</div>`;
       const grid = document.querySelector('#prices-grid'); grid.before(bar);
       grid.querySelectorAll('.price-card-link').forEach(node => node.remove());
+      // Each card opens the calculator on the route through that rank, so the price is shown at once.
+      const cardRoutes = { warrior_elite: 'from=warrior-3&fs=1&to=master-4&ts=1', master_gm: 'from=master-4&fs=1&to=epic-5&ts=1', epic: 'from=epic-5&fs=1&to=legend-5&ts=1', legend: 'from=legend-5&fs=1&to=mythic&ts=0', mythic: 'from=mythic&fs=0&to=honor&ts=25', honor: 'from=honor&fs=25&to=glory&ts=50', glory: 'from=glory&fs=50&to=immortal&ts=100', immortal: 'from=immortal&fs=100&to=immortal&ts=150' };
       grid.querySelectorAll('.rank-info').forEach(node => {
-        const link = document.createElement('a'); link.href = localized('/order.html', lang); link.className = 'price-card-link'; link.setAttribute('data-i18n-skip', ''); link.innerHTML = `${lang === 'en' ? 'Calculate order' : 'Рассчитать заказ'} <i class="fas fa-arrow-right" aria-hidden="true"></i>`; node.append(link);
+        const route = cardRoutes[node.closest('[data-category]')?.getAttribute('data-category')];
+        const link = document.createElement('a'); link.href = localized('/order.html', lang) + (route ? `?type=standard&${route}` : ''); link.className = 'price-card-link'; link.setAttribute('data-i18n-skip', ''); link.innerHTML = `${lang === 'en' ? 'Calculate order' : 'Рассчитать заказ'} <i class="fas fa-arrow-right" aria-hidden="true"></i>`; node.append(link);
       });
     }
     document.querySelector('#particles-js')?.setAttribute('aria-hidden', 'true');

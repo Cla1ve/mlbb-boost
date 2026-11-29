@@ -67,9 +67,44 @@ function isEnglish() {
 
 document.addEventListener('DOMContentLoaded', () => {
   initCalculator();
+  initQuickRoutes();
   parseUrlParams();
   initAnimations();
 });
+
+// Frequent routes: one tap fills both ranks and shows the price.
+const QUICK_ROUTES = [
+  ['legend-5', 1, 'mythic', 0, 'Легенда → Мифик', 'Legend → Mythic'],
+  ['mythic', 10, 'honor', 25, 'Мифик → Честь', 'Mythic → Honor'],
+  ['honor', 25, 'glory', 50, 'Честь → Слава', 'Honor → Glory'],
+  ['glory', 50, 'immortal', 100, 'Слава → Бессмертный', 'Glory → Immortal']
+];
+
+function initQuickRoutes() {
+  const progress = document.querySelector('#calculator-form .calc-progress');
+  if (!progress || document.getElementById('quick-routes')) return;
+  const en = isEnglishPage();
+  const nav = document.createElement('div');
+  nav.className = 'quick-routes';
+  nav.id = 'quick-routes';
+  nav.setAttribute('data-i18n-skip', '');
+  nav.setAttribute('role', 'group');
+  nav.setAttribute('aria-label', en ? 'Popular routes' : 'Частые маршруты');
+  nav.innerHTML = `<span class="quick-routes__label">${en ? 'Popular routes' : 'Частые маршруты'}</span>` +
+    QUICK_ROUTES.map(([from, fromStars, to, toStars, ru, english], index) =>
+      `<button type="button" class="quick-routes__btn" data-route="${index}">${en ? english : ru}</button>`).join('');
+  nav.addEventListener('click', event => {
+    const button = event.target.closest('[data-route]');
+    if (!button) return;
+    const [from, fromStars, to, toStars] = QUICK_ROUTES[Number(button.dataset.route)];
+    if (currentBoostType === 'rising') selectBoostType('standard');
+    const applied = applyRankParam('from', from, String(fromStars)) && applyRankParam('to', to, String(toStars));
+    nav.querySelectorAll('[data-route]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    window.mlbbMeasure?.('calculator_quick_route', { boost_type: currentBoostType, route: `${from}_${to}` });
+    if (applied) calculatePrice();
+  });
+  progress.after(nav);
+}
 
 function initCalculator() {
   generateRankOptions();
@@ -713,28 +748,31 @@ function parseUrlParams() {
     selectBoostType(type);
   }
   // Route prefill from guide tools: ?from=legend-5&fs=1&to=glory&ts=60
+  // When a link brings both ranks, the reader sees the price without another tap.
   if (type !== 'rising') {
-    applyRankParam('from', params.get('from'), params.get('fs'));
-    applyRankParam('to', params.get('to'), params.get('ts'));
+    const fromApplied = applyRankParam('from', params.get('from'), params.get('fs'));
+    const toApplied = applyRankParam('to', params.get('to'), params.get('ts'));
+    if (fromApplied && toApplied) setTimeout(() => calculatePrice(), 0);
   }
 }
 
 function applyRankParam(type, rankParam, starsParam) {
-  if (!rankParam || !/^[a-z]+(?:-[1-5])?$/.test(rankParam)) return;
+  if (!rankParam || !/^[a-z]+(?:-[1-5])?$/.test(rankParam)) return false;
   const select = document.getElementById(`rank-${type}`);
-  if (!select) return;
+  if (!select) return false;
   const value = rankParam.includes('-') ? rankParam.replace('-', '|') : `${rankParam}|mythic`;
   const option = [...select.options].find(item => item.value === value && !item.disabled);
-  if (!option) return;
+  if (!option) return false;
   select.value = value;
   select.dispatchEvent(new Event('change', { bubbles: true }));
   const stars = Number(starsParam);
   const field = document.getElementById(`stars-${type}`);
-  if (!field || starsParam === null || starsParam === '' || !Number.isInteger(stars)) return;
-  if (field.tagName === 'SELECT' && ![...field.options].some(item => item.value === String(stars))) return;
+  if (!field || starsParam === null || starsParam === '' || !Number.isInteger(stars)) return true;
+  if (field.tagName === 'SELECT' && ![...field.options].some(item => item.value === String(stars))) return true;
   field.value = String(stars);
   field.dispatchEvent(new Event('input', { bubbles: true }));
   field.dispatchEvent(new Event('change', { bubbles: true }));
+  return true;
 }
 
 function selectBoostType(type) {
@@ -819,33 +857,44 @@ function validateSelectedStars(type) {
  * Расчёт стоимости
  */
 async function calculatePrice() {
+  const boostType = currentBoostType;
+  const dimensions = { boost_type: boostType };
+  const reportError = reason => window.mlbbMeasure?.('calculator_error', { ...dimensions, error_kind: reason });
+  window.mlbbMeasure?.('calculator_attempt', dimensions);
   hideError();
   const rankFrom = buildRankString('from');
   const rankTo = buildRankString('to', requestedCalibrationTargetStars);
   const isWeakAccount = document.getElementById('weak-account')?.checked || false;
 
   if (!rankFrom) {
+    reportError('current_rank');
     showError('Пожалуйста, выберите текущий ранг', 'rank-from');
     return;
   }
   
   if (!rankTo) {
+    reportError('target_rank');
     showError('Пожалуйста, выберите желаемый ранг', 'rank-to');
     return;
   }
 
-  if (!validateSelectedStars('from') || !validateSelectedStars('to')) return;
+  if (!validateSelectedStars('from') || !validateSelectedStars('to')) {
+    reportError('invalid_stars');
+    return;
+  }
 
   const fromStars = calculateAbsoluteStars('from');
   const toStars = calculateAbsoluteStars('to', requestedCalibrationTargetStars);
   const starsDiff = toStars - fromStars;
   
   if (starsDiff <= 0) {
+    reportError('rank_order');
     showError('Желаемый ранг должен быть выше текущего', 'rank-to');
     return;
   }
 
   if (starsDiff < MIN_STARS_ORDER) {
+    reportError('minimum_stars');
     showError(`Минимальный заказ — ${MIN_STARS_ORDER} звёзд. Выберите более высокий целевой ранг.`, 'stars-to');
     return;
   }
@@ -854,11 +903,11 @@ async function calculatePrice() {
   try {
     calibration = readCalibration();
   } catch (error) {
+    reportError('calibration');
     showError(error.message, error.fieldId);
     return;
   }
 
-  const boostType = currentBoostType;
   const orderUrl = isEnglishPage() ? OWNER_DM_URL : buildBotOrderUrl(boostType, isWeakAccount, calibration);
 
   const calculateBtn = document.getElementById('calculate-btn');
@@ -902,7 +951,6 @@ async function calculatePrice() {
     if (result.success && result.total !== undefined) {
       const orderButton = document.getElementById('order-btn');
       if (orderButton) orderButton.href = window.mlbbSiteBotLink?.(orderUrl) || orderUrl;
-      window.mlbbMeasure?.('calculator_result');
       displayResult(
         result.total, 
         formatResultRank(result.rank_from, rankFrom),
@@ -911,13 +959,16 @@ async function calculatePrice() {
         result.winrate || 'уточняется',
         result
       );
+      window.mlbbMeasure?.('calculator_result', dimensions);
     } else {
+      reportError('api_rejected');
       showError(document.documentElement.lang === 'en'
         ? 'Could not calculate the price. Check your selected ranks and try again.'
         : 'Не удалось рассчитать стоимость. Проверьте выбранные ранги и попробуйте ещё раз.');
     }
   } catch (error) {
     if (revision !== calculationRevision) return;
+    reportError('request_failed');
     console.error('Ошибка расчёта:', error);
     
     showError(document.documentElement.lang === 'en'

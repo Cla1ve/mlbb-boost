@@ -57,7 +57,7 @@ Near allied heroes you gain 30% of the EXP and Gold from minions and creeps. Dam
 
 [![](/images/mlbb/items/2308.webp)720Demon BootsFast Mana regen](https://boostmlbb.ru/en/items/demon-boots.html)[![](/images/mlbb/items/2306.webp)720Rapid BootsHigh Movement Speed](https://boostmlbb.ru/en/items/rapid-boots.html)[![](/images/mlbb/items/2305.webp)720Swift BootsAttack Speed](https://boostmlbb.ru/en/items/swift-boots.html)[![](/images/mlbb/items/2304.webp)720Arcane BootsMagic Penetration](https://boostmlbb.ru/en/items/arcane-boots.html)[![](/images/mlbb/items/2303.webp)720Magic BootsCooldown Reduction](https://boostmlbb.ru/en/items/magic-boots.html)[![](/images/mlbb/items/2302.webp)720Tough BootsShorter crowd control](https://boostmlbb.ru/en/items/tough-boots.html)[![](/images/mlbb/items/2301.webp)720Warrior BootsStacking Physical Defense](https://boostmlbb.ru/en/items/warrior-boots.html)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 

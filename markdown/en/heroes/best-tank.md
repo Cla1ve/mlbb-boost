@@ -223,7 +223,7 @@ S
 
 37.3%
 
-54.5%
+54.1%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 57.0%
 
-40.8%
+38.0%
 
 4
 
@@ -251,7 +251,7 @@ A
 
 7.9%
 
-75.3%
+75.1%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 1.4%
 
-81.4%
+76.4%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 8.2%
 
-59.9%
+57.7%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 34.8%
 
-24.4%
+26.6%
 
 8
 
@@ -307,7 +307,7 @@ A
 
 2.9%
 
-41.2%
+42.2%
 
 9
 
@@ -321,7 +321,7 @@ A
 
 10.4%
 
-11.7%
+11.3%
 
 10
 
@@ -335,7 +335,7 @@ B
 
 0.1%
 
-49.3%
+39.0%
 
 11
 
@@ -349,7 +349,7 @@ B
 
 4.2%
 
-2.9%
+3.6%
 
 12
 
@@ -391,7 +391,7 @@ C
 
 4.3%
 
-2.8%
+3.5%
 
 15
 
@@ -405,7 +405,7 @@ C
 
 0.1%
 
-18.1%
+16.3%
 
 16
 
@@ -461,23 +461,9 @@ C
 
 0.1%
 
-0.4%
-
-20
-
-[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
-
-C
-
-45.9%
-
-0.3%
-
 0.5%
 
-1.0%
-
-21
+20
 
 [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
@@ -489,7 +475,21 @@ C
 
 0.1%
 
-1.4%
+2.5%
+
+21
+
+[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+
+C
+
+45.9%
+
+0.3%
+
+0.5%
+
+1.3%
 
 22
 
@@ -507,6 +507,20 @@ D
 
 23
 
+[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+
+D
+
+48.3%
+
+0.1%
+
+0.2%
+
+1.8%
+
+24
+
 [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 C
@@ -518,20 +532,6 @@ C
 1.8%
 
 —
-
-24
-
-[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
-
-D
-
-48.3%
-
-0.1%
-
-0.2%
-
-1.1%
 
 25
 
@@ -545,7 +545,7 @@ D
 
 0.1%
 
-1.0%
+1.3%
 
 ## What they build most
 

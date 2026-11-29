@@ -386,7 +386,7 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier C, #72 of 133 heroes and #13 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.2% of matches, 52.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #73 of 133 heroes and #13 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.2% of matches, 52.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Fredrinn?
 

@@ -372,7 +372,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier B, #29 of 133 heroes and #10 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 49.3% of them.
+Tier B, #40 of 133 heroes and #10 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 39.0% of them.
 
 What is the best build for Uranus?
 

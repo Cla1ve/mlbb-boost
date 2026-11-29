@@ -11,8 +11,6 @@ language: ru
 
 [
 
-Популярный
-
 ### Обычный буст
 
 Обычный буст выполняется со входом в игровой аккаунт. Маршрут и время начала согласуются перед заказом.
@@ -28,8 +26,6 @@ language: ru
 
 
 ](https://boostmlbb.ru/order.html?type=standard)[
-
-Duo
 
 ### Совместный буст
 
@@ -76,8 +72,6 @@ Duo
 
 
 ](https://boostmlbb.ru/order.html?type=hero)[
-
-Hot
 
 ### Rising буст
 

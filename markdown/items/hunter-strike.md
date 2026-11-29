@@ -51,8 +51,8 @@ Hunter Strike
 -   [![](/images/heroes/paquito.webp)Пакито53,5%](https://boostmlbb.ru/heroes/paquito.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё53,5%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас54,9%](https://boostmlbb.ru/heroes/lukas.html#build)
--   [![](/images/heroes/saber.webp)Сабер59,8%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/cici.webp)Чичи58,3%](https://boostmlbb.ru/heroes/cici.html#build)
+-   [![](/images/heroes/saber.webp)Сабер59,8%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Чонг55,1%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
 -   [![](/images/heroes/clint.webp)Клинт51,8%](https://boostmlbb.ru/heroes/clint.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус55,9%](https://boostmlbb.ru/heroes/dyrroth.html#build)
@@ -79,7 +79,7 @@ Hunter Strike
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -95,4 +95,4 @@ Hunter Strike
 
 Каким героям собирать «Удар охотника»?
 
-Предмет есть в популярных сборках 20 героев в рейтинге, среди них Нолан, Хирара, Пакито, Су Ё, Лукас и Сабер.
+Предмет есть в популярных сборках 20 героев в рейтинге, среди них Нолан, Хирара, Пакито, Су Ё, Лукас и Чичи.

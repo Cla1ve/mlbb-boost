@@ -1,6 +1,6 @@
 ---
 title: "Трезубец в MLBB: цена 2050, сборка и эффект | MLBB Boost"
-description: "Трезубец (Sea Halberd) в Mobile Legends: +80 физическая атака, +20% скорость атаки. Пассивка «Гибель жизни». Собирается из: Меч легионера и Обычное копье. Собирают Пакито, Лесли и Беатрис."
+description: "Трезубец (Sea Halberd) в Mobile Legends: +80 физическая атака, +20% скорость атаки. Пассивка «Гибель жизни». Собирается из: Меч легионера и Обычное копье. Собирают Пакито, Лесли и Арлотт."
 canonical: https://boostmlbb.ru/items/sea-halberd.html
 language: ru
 ---
@@ -55,8 +55,8 @@ Sea Halberd
 
 -   [![](/images/heroes/paquito.webp)Пакито53,5%](https://boostmlbb.ru/heroes/paquito.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли52,8%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис51,5%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт56,0%](https://boostmlbb.ru/heroes/arlott.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис51,5%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия56,1%](https://boostmlbb.ru/heroes/ixia.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер39,6%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн50,5%](https://boostmlbb.ru/heroes/bane.html#build)
@@ -78,7 +78,7 @@ Sea Halberd
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -94,4 +94,4 @@ Sea Halberd
 
 Каким героям собирать «Трезубец»?
 
-Предмет есть в популярных сборках 12 героев в рейтинге, среди них Пакито, Лесли, Беатрис, Арлотт, Иксия и Грейнджер.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Пакито, Лесли, Арлотт, Беатрис, Иксия и Грейнджер.

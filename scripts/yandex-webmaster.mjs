@@ -86,15 +86,23 @@ async function indexNow() {
 }
 
 // ---------- Yandex Webmaster API ----------
-async function api(method, path, body, retry = true) {
-  const response = await fetch(`${API}${path}`, {
-    method, headers: { Authorization: `OAuth ${token}`, 'Content-Type': 'application/json; charset=utf-8' },
-    body: body ? JSON.stringify(body) : undefined
-  });
+// Yandex answers 5xx and drops connections now and then: three more tries with a growing pause.
+const RETRY_PAUSES = [5000, 15000, 30000];
+async function api(method, path, body, attempt = 0) {
+  let response;
+  try {
+    response = await fetch(`${API}${path}`, {
+      method, headers: { Authorization: `OAuth ${token}`, 'Content-Type': 'application/json; charset=utf-8' },
+      body: body ? JSON.stringify(body) : undefined
+    });
+  } catch (networkError) {
+    if (attempt < RETRY_PAUSES.length) { await new Promise(resolve => setTimeout(resolve, RETRY_PAUSES[attempt])); return api(method, path, body, attempt + 1); }
+    throw networkError;
+  }
   const text = await response.text();
   let data = {};
   try { data = text ? JSON.parse(text) : {}; } catch { data = { raw: text.slice(0, 200) }; }
-  if (response.status >= 500 && retry) { await new Promise(resolve => setTimeout(resolve, 5000)); return api(method, path, body, false); }
+  if (response.status >= 500 && attempt < RETRY_PAUSES.length) { await new Promise(resolve => setTimeout(resolve, RETRY_PAUSES[attempt])); return api(method, path, body, attempt + 1); }
   if (!response.ok) { const error = new Error(`${method} ${path}: HTTP ${response.status} ${data.error_code || ''} ${data.error_message || ''}`.trim()); error.status = response.status; error.code = data.error_code; throw error; }
   return data;
 }
@@ -146,7 +154,7 @@ async function webmaster() {
     }
   } catch (error) {
     say(error.code === 'HOST_NOT_LOADED'
-      ? 'Вебмастер: Яндекс ещё загружает данные о сайте (HOST_NOT_LOADED), список страниц в поиске пока недоступен. Обычно это проходит за 1–2 дня.'
+      ? `Вебмастер: Яндекс не отдаёт данные о сайте для аккаунта ${user} (HOST_NOT_LOADED). Если это держится больше недели, сайт в этом аккаунте добавлен недавно или не тот: откройте Вебмастер под аккаунтом токена и проверьте, что там подтверждён https://boostmlbb.ru. Ручной переобход в интерфейсе работает и без этого.`
       : `Вебмастер: список страниц в поиске не получен (${error.message}).`);
   }
 

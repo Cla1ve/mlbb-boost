@@ -31,6 +31,12 @@ New ideas
 -   Lumxnfrom LumenTry it
 -   Mizukibeautiful moonTry it
 -   QuasarTry it
+-   **How much does a rank boost cost?**
+
+    Choose your current and target ranks to see the price on the site.
+
+    [Check the price](https://boostmlbb.ru/en/order.html?type=standard)
+
 -   vex no mercyTry it
 -   WavelvetWave + VelvetTry it
 -   LethalHazeTry it

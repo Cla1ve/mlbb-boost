@@ -35,7 +35,7 @@ Parts cost 530, assembly adds 190 gold.
 
 [All items](https://boostmlbb.ru/en/items/#movement)
 
-**We rank up while you are busy**The calculator shows the price
+**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
 
 [Calculate price](https://boostmlbb.ru/en/order.html)
 

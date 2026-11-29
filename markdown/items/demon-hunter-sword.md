@@ -1,6 +1,6 @@
 ---
 title: "Меч охотника на демонов в MLBB: цена 2180, сборка и эффект | MLBB Boost"
-description: "Меч охотника на демонов (Demon Hunter Sword) в Mobile Legends: +35 физическая атака, +20% скорость атаки. Пассивка «Поглощение». Собирается из: Обычное копье, Булава вампира и Нож. Собирают Обсидия, Сан и Ханаби."
+description: "Меч охотника на демонов (Demon Hunter Sword) в Mobile Legends: +35 физическая атака, +20% скорость атаки. Пассивка «Поглощение». Собирается из: Обычное копье, Булава вампира и Нож. Собирают Обсидия, Сан и Баданг."
 canonical: https://boostmlbb.ru/items/demon-hunter-sword.html
 language: ru
 ---
@@ -54,12 +54,12 @@ Demon Hunter Sword
 
 -   [![](/images/heroes/obsidia.webp)Обсидия57,2%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Сан58,3%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/badang.webp)Баданг57,5%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/claude.webp)Клауд53,5%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса54,4%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Москов55,4%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/claude.webp)Клауд53,5%](https://boostmlbb.ru/heroes/claude.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,3%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса54,4%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар58,9%](https://boostmlbb.ru/heroes/minsitthar.html#build)
 -   [![](/images/heroes/karrie.webp)Кэрри55,9%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт51,9%](https://boostmlbb.ru/heroes/helcurt.html#build)
@@ -76,7 +76,7 @@ Demon Hunter Sword
 
 [Все предметы](https://boostmlbb.ru/items/#attack)
 
-**Поднимем ранг, пока вы заняты**Цена считается в калькуляторе
+**Сколько стоит поднять ранг?**Укажите текущий и желаемый ранг. Цена появится на сайте.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html)
 
@@ -92,4 +92,4 @@ Demon Hunter Sword
 
 Каким героям собирать «Меч охотника на демонов»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Сан, Ханаби, Баданг, Клауд и Мелисса.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Сан, Баданг, Ханаби, Москов и Клауд.

@@ -475,3 +475,20 @@ body:has(.arena-profile) { overflow-x: clip; overflow-y: visible; }
   .atlas-nav { position: static; flex-wrap: wrap; gap: 0 16px; height: auto; }
   .atlas-nav a { padding-block: 10px; }
 }
+
+/* Hero rows never end with a half-empty line: one row on wide screens, a swipeable strip below that. */
+.meters strong { white-space: nowrap; }
+@media (min-width: 1025px) {
+  .banners { grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); }
+}
+@media (max-width: 1024px) {
+  .banners { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 16px) / 3.3); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none; padding-bottom: 4px; }
+  .banners::-webkit-scrollbar { display: none; }
+  .banner { scroll-snap-align: start; }
+}
+@media (min-width: 641px) and (max-width: 1024px) {
+  .banners { grid-auto-columns: calc((100% - 5 * 16px) / 6.3); }
+}
+@media (max-width: 640px) {
+  .meters li { grid-template-columns: 88px minmax(0, 1fr) auto; }
+}
