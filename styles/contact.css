@@ -234,6 +234,49 @@
   transition: transform 0.3s ease;
 }
 
+/* Reviews strip under the calculator: same width as the calculator card */
+.telegram-channels--wide .channel-link {
+  max-width: none;
+  padding: 0.9rem 1.25rem;
+}
+
+.channel-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-light);
+}
+
+.channel-stars {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  color: #FFC107;
+}
+
+@media (max-width: 480px) {
+  .telegram-channels--wide .channel-link {
+    padding: 0.75rem 1rem;
+  }
+
+  .telegram-channels--wide .channel-title,
+  .telegram-channels--wide .channel-desc {
+    white-space: nowrap;
+  }
+
+  /* One star next to the rating on phones instead of five */
+  .channel-stars {
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .channel-stars::before {
+    content: '★';
+    font-size: 0.85rem;
+  }
+}
+
 .channel-link:hover .channel-arrow {
   transform: translateX(3px);
   color: var(--accent-green);

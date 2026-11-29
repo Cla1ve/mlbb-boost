@@ -159,7 +159,7 @@ Rising
 
 1332 отзывов Реальные клиенты
 
-](https://boostmlbb.ru/reviews.html)
+5.0★★★★★](https://boostmlbb.ru/reviews.html)
 
 ### Почему выбирают нас
 
