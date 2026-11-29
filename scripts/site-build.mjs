@@ -542,7 +542,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.head.append(heroStyle);
       document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
       if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }
-      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = '/styles/patches.css?v=1'; document.head.append(patchStyle); }
+      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = '/styles/patches.css?v=2'; document.head.append(patchStyle); }
       if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=3'; document.head.append(itemStyle); }
       // Skin cards also sit on hero profiles (the Skins tab).
       if (guideOf(file).kind === 'skin' || (guideOf(file).kind === 'hero' && skins)) { const skinStyle = document.createElement('link'); skinStyle.rel = 'stylesheet'; skinStyle.href = '/styles/skins.css?v=2'; document.head.append(skinStyle); }

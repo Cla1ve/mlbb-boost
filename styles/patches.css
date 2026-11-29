@@ -135,8 +135,10 @@ a.pt-who:hover b, .pt-who b a:hover { color: var(--arena-accent); }
 .pt-feature + .pt-feature { margin-top: 12px; }
 .pt-feature__art { aspect-ratio: 12 / 5; overflow: hidden; background: var(--pt-raised); }
 .pt-feature__art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
-.pt-feature__art--card { aspect-ratio: auto; height: 320px; }
-.pt-feature__art--card img { object-position: 50% 12%; }
+/* A hero with only a card portrait (new on the test server): the portrait in its own proportions beside the text. */
+.pt-feature--card { grid-template-columns: 240px minmax(0, 1fr); }
+.pt-feature__art--card { position: sticky; top: 132px; aspect-ratio: 240 / 390; align-self: start; }
+.pt-feature__art--card img { object-position: 50% 0; }
 .pt-feature__text { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); column-gap: 32px; padding: 24px; }
 .pt-feature__text .pt-card__head { grid-column: 1; }
 .pt-feature__text .pt-card__body { grid-column: 2; grid-row: 1 / span 2; }
@@ -264,7 +266,9 @@ a.pt-who:hover b, .pt-who b a:hover { color: var(--arena-accent); }
   .pt-pager { grid-template-columns: 1fr; }
   .pt-pager__next { grid-column: 1; text-align: left; }
   .pt-feature__art { aspect-ratio: 16 / 9; }
-  .pt-feature__art--card { height: 260px; }
+  .pt-feature--card { grid-template-columns: minmax(0, 1fr); }
+  .pt-feature__art--card { position: static; aspect-ratio: 4 / 3; }
+  .pt-feature__art--card img { object-position: 50% 8%; }
   .pt-quote { padding-left: 16px; }
   .pt-quote p { font-size: 1rem; }
 }
