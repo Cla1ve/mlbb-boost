@@ -157,13 +157,9 @@ Discount **10%** on your first order!
 
 [
 
-Main channel News and promos
-
-](https://t.me/Cla1ve_boost_mlbb)[
-
 1332 reviews Real clients
 
-](https://t.me/cla1ve_boost)
+](https://boostmlbb.ru/en/reviews.html)
 
 ### Why players choose us
 

@@ -87,6 +87,15 @@ for (const lang of ['ru', 'en']) {
   assert.equal(fields['order-btn'].href, 'https://t.me/Cla1ve', 'English orders go to the owner DM');
   vm.runInContext('hideResult()', context);
   assert.equal(fields['order-btn'].href, 'https://t.me/Cla1ve');
+  Object.assign(fields, {
+    'result-type': { textContent: 'Standard boost' },
+    'result-route': { textContent: 'Legend V, 1⭐ → Mythic, 0⭐' },
+    'discounted-price': { textContent: ' $26.03 ' },
+  });
+  assert.equal(vm.runInContext('englishOrderMessage()', context),
+    'https://t.me/Cla1ve?text=' + encodeURIComponent("Hello! I'd like to order: Standard boost, Legend V, 1⭐ → Mythic, 0⭐, $26.03."),
+    'The English direct message carries the visible route and price');
+  for (const id of ['result-type', 'result-route', 'discounted-price']) delete fields[id];
   context.document.documentElement.lang = 'ru';
   console.log('Bot links: both languages, all Rank types, original placement target and stale responses passed.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

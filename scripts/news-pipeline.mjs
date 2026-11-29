@@ -1535,7 +1535,7 @@ function renderCommonHead(locale = 'ru') {
 
 function renderScripts() {
   return `
-  <script defer src="/js/consent.js?v=35"></script>
+  <script defer src="/js/consent.js?v=36"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>`;
 }
@@ -2288,7 +2288,7 @@ ${GENERATED_MARKER}
           ${contents.map(block => renderBlock(block, locale)).join('\n')}
           ${footerOffer ? renderBlock(footerOffer, locale) : ''}
 
-          <footer class="article-footer"><a href="${EDITOR_TELEGRAM_URL}" rel="noopener noreferrer" target="_blank" aria-label="${escapeHtml(config.editorContactLabel)}">${locale === 'ru' ? 'Сообщить об ошибке' : 'Report a correction'}</a></footer>
+          <footer class="article-footer"><a href="${EDITOR_TELEGRAM_URL}" rel="noopener noreferrer" target="_blank" aria-label="${escapeHtml(config.editorContactLabel)}" data-tg-text="correction">${locale === 'ru' ? 'Сообщить об ошибке' : 'Report a correction'}</a></footer>
         </div>
       </div>
     </article>

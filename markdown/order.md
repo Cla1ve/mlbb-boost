@@ -157,13 +157,9 @@ Rising
 
 [
 
-Основной канал Новости и акции
-
-](https://t.me/Cla1ve_boost_mlbb)[
-
 1332 отзывов Реальные клиенты
 
-](https://t.me/cla1ve_boost)
+](https://boostmlbb.ru/reviews.html)
 
 ### Почему выбирают нас
 

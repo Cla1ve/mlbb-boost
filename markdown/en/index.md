@@ -87,7 +87,7 @@ Always in touch, we reply within 5 minutes
 
 Read real reviews from our clients
 
-[All reviews](https://boostmlbb.ru/en/reviews.html) [Reviews channel](https://t.me/cla1ve_boost)
+[All reviews](https://boostmlbb.ru/en/reviews.html)
 
  [![Golden trophy under a spotlight on an arena stage in Paris with confetti and fans; MSC 2026 final scoreboard: Team Spirit 4, Yangon Galacticos 3](/images/news/msc-2026-playoff-schedule.jpg)
 

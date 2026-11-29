@@ -277,3 +277,32 @@
     }, true);
   }
 })();
+
+/* Messages to the owner open with a ready first line: t.me/<user>?text=… (Telegram deep link). */
+(() => {
+  const en = () => document.documentElement.lang === 'en';
+  const pageName = () => String(document.querySelector('h1')?.textContent || document.title || '')
+    .replace(/\s+/g, ' ').trim().slice(0, 90);
+  const priceIntent = /\/(order|prices|services)\.html$/;
+  function draft(link) {
+    const preset = link.dataset?.tgText;
+    if (preset === 'correction') return en()
+      ? `Hello! There is a mistake on the page "${pageName()}": `
+      : `Здравствуйте! На странице «${pageName()}» ошибка: `;
+    if (preset) return preset;
+    if (priceIntent.test(location.pathname)) return en()
+      ? 'Hello! I would like to know the price of an MLBB boost.'
+      : 'Здравствуйте! Хочу узнать стоимость буста MLBB.';
+    return en() ? 'Hello! I have a question about an MLBB boost.' : 'Здравствуйте! Есть вопрос по бусту MLBB.';
+  }
+  function withDraft(link) {
+    let url;
+    try { url = new URL(link.href); } catch { return; }
+    if (url.hostname !== 't.me' || url.pathname.toLowerCase() !== '/cla1ve' || url.search) return;
+    link.href = `${url.origin}${url.pathname}?text=${encodeURIComponent(draft(link))}`;
+  }
+  for (const type of ['pointerdown', 'click', 'contextmenu', 'focusin']) document.addEventListener(type, event => {
+    const link = event.target?.closest?.('a[href]');
+    if (link) withDraft(link);
+  }, true);
+})();

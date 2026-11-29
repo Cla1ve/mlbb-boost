@@ -56,6 +56,68 @@ function isEnglishPage() {
 function defaultOrderUrl() {
   return isEnglishPage() ? OWNER_DM_URL : BOT_ORDER_URL;
 }
+// A direct message opens with a ready first line (t.me/<user>?text=). Spaces stay %20, not "+".
+function ownerMessageUrl(text) {
+  return `${OWNER_DM_URL}?text=${encodeURIComponent(text)}`;
+}
+function visibleText(id) {
+  return (document.getElementById(id)?.textContent || '').replace(/\s+/g, ' ').trim();
+}
+function englishOrderMessage() {
+  const details = [visibleText('result-type'), visibleText('result-route'), visibleText('discounted-price')].filter(Boolean);
+  return details.length ? ownerMessageUrl(`Hello! I'd like to order: ${details.join(', ')}.`) : OWNER_DM_URL;
+}
+
+// Desktop visitors often have Telegram only on the phone, so the finished calculation shows a QR code of the same order link.
+const ORDER_QR_MEDIA = '(hover: hover) and (pointer: fine) and (min-width: 900px)';
+let orderQrLibrary = null;
+function loadOrderQrLibrary() {
+  if (window.qrcode) return Promise.resolve(window.qrcode);
+  orderQrLibrary ||= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = '/js/vendor/qrcode.min.js?v=1';
+    script.async = true;
+    script.onload = () => (window.qrcode ? resolve(window.qrcode) : reject(new Error('QR library is unavailable')));
+    script.onerror = () => {
+      orderQrLibrary = null;
+      reject(new Error('QR library failed to load'));
+    };
+    document.head.append(script);
+  });
+  return orderQrLibrary;
+}
+function hideOrderQr() {
+  const box = document.getElementById('result-qr');
+  if (box) box.hidden = true;
+}
+async function renderOrderQr(revision) {
+  const box = document.getElementById('result-qr');
+  if (!box || !window.matchMedia?.(ORDER_QR_MEDIA).matches) return;
+  try {
+    const qrcode = await loadOrderQrLibrary();
+    const href = document.getElementById('order-btn')?.href;
+    if (revision !== calculationRevision || !href) return;
+    // Level L: the code is shown on a screen, not printed, so fewer modules matter more than damage tolerance.
+    const qr = qrcode(0, 'L');
+    qr.addData(href);
+    qr.make();
+    const count = qr.getModuleCount();
+    const quiet = 4;
+    let path = '';
+    for (let row = 0; row < count; row++) {
+      for (let col = 0; col < count; col++) if (qr.isDark(row, col)) path += `M${col} ${row}h1v1h-1z`;
+    }
+    const en = isEnglishPage();
+    const title = en ? 'Telegram on your phone?' : 'Telegram на телефоне?';
+    const hint = en
+      ? 'Point the camera at the code — the chat opens with this order.'
+      : 'Наведите камеру на код — бот откроется с этим расчётом.';
+    box.innerHTML = `<svg class="result-qr__code" viewBox="${-quiet} ${-quiet} ${count + quiet * 2} ${count + quiet * 2}" role="img" aria-label="${en ? 'QR code of the order link' : 'QR-код ссылки на заказ'}" shape-rendering="crispEdges"><rect x="${-quiet}" y="${-quiet}" width="${count + quiet * 2}" height="${count + quiet * 2}" fill="#fff"/><path d="${path}" fill="#0b1a2b"/></svg><p class="result-qr__text"><strong>${title}</strong><span>${hint}</span></p>`;
+    box.hidden = false;
+  } catch {
+    box.hidden = true;
+  }
+}
 
 function calibrationStatus() {
   return document.querySelector('input[name="calibration-status"]:checked')?.value || '';
@@ -778,6 +840,13 @@ function selectRisingStage(stageElement) {
   });
   stageElement.classList.add('selected');
   stageElement.setAttribute('aria-pressed', 'true');
+  const button = document.querySelector('.rising-order-btn');
+  if (!button) return;
+  const stage = stageElement.dataset.stage;
+  const price = stageElement.querySelector('.stage-price')?.textContent.replace(/\s+/g, ' ').trim();
+  button.href = ownerMessageUrl(isEnglishPage()
+    ? `Hello! I'd like to order Rising, stage ${stage}${price ? ` (${price})` : ''}.`
+    : `Здравствуйте! Хочу заказать Rising, этап ${stage}${price ? ` (${price})` : ''}.`);
 }
 
 /**
@@ -928,6 +997,11 @@ async function calculatePrice() {
         result.winrate || 'уточняется',
         result
       );
+      // Let translation observers finish with the result card before reading it for the message and the QR code.
+      await new Promise(resolve => setTimeout(resolve, 0));
+      if (revision !== calculationRevision) return;
+      if (orderButton && isEnglishPage()) orderButton.href = englishOrderMessage();
+      renderOrderQr(revision);
       window.mlbbMeasure?.('calculator_result', dimensions);
     } else {
       reportError('api_rejected');
@@ -1126,6 +1200,7 @@ function hideResult() {
   calculationRevision++;
   const orderButton = document.getElementById('order-btn');
   if (orderButton) orderButton.href = defaultOrderUrl();
+  hideOrderQr();
   document.getElementById('calculation-result')?.classList.add('hidden');
 }
 

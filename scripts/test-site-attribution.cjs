@@ -65,3 +65,10 @@ const direct = page(calculator + '&offer=invalid', '', known);
 assert.equal(direct.events[0].details.offer_id, 'direct');
 assert.deepEqual(page(faceitLink, article).events, [], 'No consent means no measurement');
 console.log('Calculator attribution: offer survives navigation and unknown offers are ignored.');
+
+const ownerMessage = page(origin + '/prices.html', '').click('https://t.me/Cla1ve');
+assert.equal(new URL(ownerMessage).searchParams.get('text'), 'Здравствуйте! Хочу узнать стоимость буста MLBB.');
+assert.match(ownerMessage, /\?text=[^+]*%20/, 'Telegram drafts encode spaces as %20');
+assert.equal(new URL(page(article, '').click('https://t.me/Cla1ve')).searchParams.get('text'), 'Здравствуйте! Есть вопрос по бусту MLBB.');
+assert.equal(page(article, '').click('https://t.me/Cla1ve?text=ready'), 'https://t.me/Cla1ve?text=ready', 'A prepared message is kept');
+console.log('Owner messages: links to the personal chat open with a ready first line.');

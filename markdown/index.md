@@ -87,7 +87,7 @@ VPN защита, никаких банов за всю историю рабо�
 
 Читайте реальные отзывы наших клиентов
 
-[Все отзывы](https://boostmlbb.ru/reviews.html) [Канал отзывов](https://t.me/cla1ve_boost)
+[Все отзывы](https://boostmlbb.ru/reviews.html)
 
  [![Золотой кубок под прожектором на сцене арены в Париже, конфетти и зрители; табло финала MSC 2026: Team Spirit 4, Yangon Galacticos 3](/images/news/msc-2026-playoff-schedule.jpg)
 

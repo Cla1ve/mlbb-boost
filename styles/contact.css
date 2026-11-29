@@ -1698,6 +1698,45 @@
   color: rgba(10, 26, 47, 0.7);
 }
 
+/* QR of the same order link: shown only on desktop, only in the finished calculation */
+.result-qr {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  text-align: left;
+}
+
+.result-qr[hidden] {
+  display: none;
+}
+
+.result-qr__code {
+  flex: 0 0 auto;
+  width: 124px;
+  height: 124px;
+  border-radius: 8px;
+}
+
+.result-qr__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text-gray);
+}
+
+.result-qr__text strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-white, #e6edf3);
+}
+
 /* ============================================
    CALCULATION ERROR
    ============================================ */
