@@ -354,7 +354,7 @@ A
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/kimmy)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=71)
 
-**Поднимем ранг на герое «Кимми»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Кимми»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

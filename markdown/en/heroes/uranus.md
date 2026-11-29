@@ -348,7 +348,7 @@ Uranus directly gains 5 stacks of Radiance, increasing shields received and HP R
 
 [Read the full story ↗](https://kazukiofficial.com/stories/uranus)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=59)
 
-**Rank up on Uranus**The calculator shows the price
+**How much is a boost on Uranus?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

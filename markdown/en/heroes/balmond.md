@@ -349,7 +349,7 @@ Damage dealt to non-hero units is capped at 1000 True Damage.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/balmond)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=2)
 
-**Rank up on Balmond**The calculator shows the price
+**How much is a boost on Balmond?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

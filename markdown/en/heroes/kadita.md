@@ -290,7 +290,7 @@ This skill can only be interrupted by Suppression.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/kadita)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=75)
 
-**Rank up on Kadita**The calculator shows the price
+**How much is a boost on Kadita?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

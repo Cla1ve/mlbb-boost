@@ -357,7 +357,7 @@ B
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Yi_Sunshin)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=30)
 
-**Поднимем ранг на герое «Ли Сун-Син»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Ли Сун-Син»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -346,7 +346,7 @@ Claude and Dexter rapidly fire at nearby enemies for 3s, dealing 40 (+40% Total 
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Claude)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=65)
 
-**Rank up on Claude**The calculator shows the price
+**How much is a boost on Claude?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

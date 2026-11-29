@@ -301,7 +301,7 @@ D
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Wanwan)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=89)
 
-**Поднимем ранг на герое «Ванван»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Ванван»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

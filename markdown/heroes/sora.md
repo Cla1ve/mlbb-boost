@@ -356,7 +356,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/sora)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=131)
 
-**Поднимем ранг на герое «Сора»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Сора»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

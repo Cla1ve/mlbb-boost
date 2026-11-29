@@ -349,7 +349,7 @@ During this time, she gains 30 Movement Speed, generates Jungle Heart faster, an
 
 [Read the full story ↗](https://kazukiofficial.com/stories/irithel)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=43)
 
-**Rank up on Irithel**The calculator shows the price
+**How much is a boost on Irithel?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

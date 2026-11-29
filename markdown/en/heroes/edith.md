@@ -353,7 +353,7 @@ Cooldown **40 s**
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Edith)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=111)
 
-**Rank up on Edith**The calculator shows the price
+**How much is a boost on Edith?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

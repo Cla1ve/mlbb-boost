@@ -361,7 +361,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/lukas)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=127)
 
-**Поднимем ранг на герое «Лукас»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Лукас»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

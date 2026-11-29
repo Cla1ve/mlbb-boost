@@ -348,7 +348,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Layla)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=18)
 
-**Поднимем ранг на герое «Лейла»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Лейла»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

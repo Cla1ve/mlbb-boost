@@ -678,9 +678,9 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/barats.webp)Barats5 of 32](https://boostmlbb.ru/en/heroes/barats.html)
 6.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
-**We can rank up on any of the mages**The calculator shows the price
+**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
+[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
 
 ## Frequently asked questions
 

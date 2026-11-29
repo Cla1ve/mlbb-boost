@@ -15,7 +15,6 @@ function start(root) {
   const resultBox = $('[data-nick-result]'), saveBtn = $('[data-save-result]'), toast = $('.ng-toast');
   const favBox = $('.ng-favs'), favList = $('.ng-favs ul');
   const art = $('.ng-player__art');
-  const offer = $('.ng-rank-offer');
   const heroes = JSON.parse(root.dataset.heroes || '[]');
   const narrow = matchMedia('(max-width: 980px)');
   const store = {
@@ -73,9 +72,7 @@ function start(root) {
   function fill() {
     state.seen.clear();
     const batch = generate({ style: state.style, gender: state.gender, input: input.value, count: narrow.matches ? 10 : 12, seen: state.seen });
-    const cards = batch.map(card);
-    if (offer) cards.splice(6, 0, offer);
-    list.replaceChildren(...cards);
+    list.replaceChildren(...batch.map(card));
     markSelected();
     if (batch[0] && !state.base) preview(batch[0].name, false);
   }

@@ -323,8 +323,6 @@ main [id] { scroll-margin-top:104px; }
 .rank-cta__ranks img + img { margin-left: -12px; }
 .article-content .rank-cta--reader .rank-cta__title { margin: 0; color: #edf5fb; font-size: 1.125rem; font-weight: 650; line-height: 1.3; text-wrap: balance; }
 .article-content .rank-cta--reader .rank-cta__copy span { font-size: .9375rem; color: #b1c3d4; }
-.reviews-price-link { margin: 0 auto 24px; text-align: center; }
-.reviews-price-link a { display: inline-flex; align-items: center; min-height: 44px; color: #9be7cb; text-underline-offset: .25em; }
 @media (max-width: 580px) {
   .rank-invite { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .rank-invite a { justify-self: start; }
@@ -358,31 +356,26 @@ main [id] { scroll-margin-top:104px; }
 .stars-select { padding-left:.75rem; padding-right:1.9rem; }
 .stars-group .select-arrow { right:.7rem; }
 
-/* Reviews: leaving a review leads to the bot, where the order and the review live. */
-.leave-review .leave-review__card { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:16px 20px; margin-top:8px; padding:22px 24px; border:1px solid var(--ui-border); border-radius:16px; background:#10243b; }
+/* Reviews end with one block: the price in the calculator, the order and the review in the bot. */
+.leave-review .leave-review__card { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:16px 22px; margin-top:8px; padding:22px 24px; border:1px solid var(--ui-border); border-radius:16px; background:#10243b; }
 .leave-review h2 { margin:0 0 4px; font-size:1.25rem; text-align:left; }
 .leave-review__copy p { margin:0; color:var(--ui-muted); font-size:.98rem; line-height:1.55; }
-.leave-review__icon { display:grid; place-items:center; width:48px; height:48px; border-radius:12px; background:rgba(42,171,238,.14); color:#2aabee; font-size:1.4rem; }
-.leave-review__btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:12px; background:var(--accent-green,#00ff9d); color:#05221d; font-weight:700; text-decoration:none; white-space:nowrap; }
-.leave-review__btn:hover { background:#00e68d; }
+.leave-review__rank { width:56px; height:56px; object-fit:contain; }
+.leave-review__actions { display:flex; flex-wrap:wrap; gap:10px; }
+.leave-review__btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:0 20px; border:1px solid #00ff9d; border-radius:12px; background:#00ff9d; color:#05221d; font-weight:700; text-decoration:none; white-space:nowrap; }
+.leave-review__btn:hover { background:#00e68d; border-color:#00e68d; }
+.leave-review__btn--bot { background:transparent; border-color:rgba(150,188,216,.32); color:#e6f1fa; }
+.leave-review__btn--bot:hover { background:rgba(0,255,157,.08); border-color:#00ff9d; }
+.leave-review__btn--bot i { color:#2aabee; }
 .leave-review__btn:focus-visible { outline:3px solid #e9f4fc; outline-offset:3px; }
-@media (max-width:640px) {
+@media (max-width:760px) {
   .leave-review .leave-review__card { grid-template-columns:auto minmax(0,1fr); padding:18px; }
-  .leave-review__btn { grid-column:1 / -1; width:100%; }
+  .leave-review__rank { width:44px; height:44px; }
+  .leave-review__actions { grid-column:1 / -1; display:grid; grid-template-columns:1fr 1fr; }
+  .leave-review__btn { min-width:0; padding:0 12px; white-space:normal; text-align:center; line-height:1.25; }
 }
+@media (max-width:380px) { .leave-review__actions { grid-template-columns:1fr; } }
 
-/* Calculator: frequent routes fill both ranks in one tap. */
-.quick-routes { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:4px 0 20px; }
-.quick-routes__label { flex-basis:100%; color:var(--ui-muted); font-size:.875rem; }
-.quick-routes__btn { min-height:40px; padding:0 14px; border:1px solid rgba(150,188,216,.28); border-radius:999px; background:rgba(255,255,255,.03); color:#e6f1fa; font-size:.9rem; font-weight:600; transition:border-color .15s ease, background-color .15s ease; }
-.quick-routes__btn:hover { border-color:#00ff9d; }
-.quick-routes__btn[aria-pressed="true"] { border-color:#00ff9d; background:rgba(0,255,157,.12); color:#bfffe3; }
-.quick-routes__btn:focus-visible { outline:2px solid #a0f7cd; outline-offset:2px; }
-@media (max-width:600px) {
-  .quick-routes { display:grid; grid-template-columns:1fr 1fr; }
-  .quick-routes__label { grid-column:1 / -1; }
-  .quick-routes__btn { padding:0 8px; font-size:.85rem; }
-}
 
 /* Reviews on phones: the three numbers share one row instead of filling a whole screen. */
 @media (max-width:600px) {
@@ -392,4 +385,10 @@ main [id] { scroll-margin-top:104px; }
   .stats-grid .stat-value { font-size:1.35rem; }
   .stats-grid .stat-label { font-size:.72rem; line-height:1.3; text-align:center; }
   .stats-grid .stars { display:none; }
+}
+
+/* News filters fit one row on phones instead of leaving "Киберспорт" alone on a second line. */
+@media (max-width:400px) {
+  .news-page .news-filters { gap:2px; }
+  .news-page .news-filter { padding-inline:8px; font-size:.875rem; }
 }

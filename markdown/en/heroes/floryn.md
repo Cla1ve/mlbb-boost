@@ -344,7 +344,7 @@ Floryn resonates with Dew's power, recovering 250 (+100% Total Magic Power) HP f
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Floryn)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=112)
 
-**Rank up on Floryn**The calculator shows the price
+**How much is a boost on Floryn?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -349,7 +349,7 @@ While active, Kaja can drag the lasso, shrinking its radius and pulling enemies 
 
 [Read the full story ↗](https://kazukiofficial.com/stories/kaja)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=62)
 
-**Rank up on Kaja**The calculator shows the price
+**How much is a boost on Kaja?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -2061,38 +2061,36 @@ function renderBlock(block, locale = 'ru') {
 
 
 // One quiet offer in the middle of long reads, worded for the article. The closing offer stays where it was.
-// FACEIT readers often leave for a platform before the end, so that guide keeps a single offer after its intro.
 const RU_RANKS_TEXT = 'Укажите текущий ранг и цель. Цена появится сразу на сайте.';
 const EN_RANKS_TEXT = 'Pick your current rank and target to see the price right away.';
 const INLINE_OFFERS = {
-  'mlbb-meta-tier-list': { before: 'bans', href: '/order.html?type=standard&from=honor&fs=25&to=glory&ts=50', ranks: ['Mythical_Honor', 'Mythical_Glory'],
-    ru: { title: 'Сколько стоит подняться до Славы?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
-    en: { title: 'What does a boost to Mythical Glory cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
-  'mlbb-who-to-ban': { before: 'by-rank', ranks: ['Mythic', 'Mythical_Honor'],
+  'mlbb-meta-tier-list': { before: 'bans', href: '/order.html?type=standard&to=immortal&ts=100', ranks: ['Mythical_Immortal'],
+    ru: { title: 'Сколько стоит дойти до Бессмертного?', text: 'Цель уже выбрана в калькуляторе, укажите только свой текущий ранг.', button: 'Рассчитать цену' },
+    en: { title: 'What does a boost to Mythical Immortal cost?', text: 'The target is already set in the calculator, just pick your current rank.', button: 'Check the price' } },
+  'mlbb-who-to-ban': { before: 'by-rank', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит подняться на ранг выше?', text: 'Укажите текущий ранг и цель. Цена появится сразу, без регистрации.', button: 'Рассчитать цену' },
     en: { title: 'How much is a boost to the next rank?', text: 'Pick your current rank and target. The price shows up right away, no sign-up.', button: 'Check the price' } },
-  'mlbb-rank-up-solo': { before: 'heroes', href: '/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0', ranks: ['Legend', 'Mythic'],
-    ru: { title: 'Сколько стоит этот путь с бустером?', text: 'Посчитайте цену от вашего ранга до Мифика. Калькулятор покажет её сразу.', button: 'Рассчитать цену' },
-    en: { title: 'What would this climb cost with a booster?', text: 'Check the price from your rank to Mythic. The calculator shows it right away.', button: 'Check the price' } },
-  'mlbb-ranks-in-order': { before: 'matches', ranks: ['Epic', 'Mythic'],
+  'mlbb-rank-up-solo': { before: 'heroes', href: '/order.html?type=standard&to=mythic&ts=0', ranks: ['Mythic'],
+    ru: { title: 'Сколько стоит этот путь с бустером?', text: 'Цель «Мифик» уже выбрана в калькуляторе, укажите свой текущий ранг.', button: 'Рассчитать цену' },
+    en: { title: 'What would this climb cost with a booster?', text: 'Mythic is already set as the target, just pick your current rank.', button: 'Check the price' } },
+  'mlbb-ranks-in-order': { before: 'matches', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит дойти до нужного ранга?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
     en: { title: 'How much is a boost to the rank you want?', text: EN_RANKS_TEXT, button: 'Check the price' } },
-  'mlbb-season-end-rank-reset': { before: 'rewards', href: '/order.html?type=standard&from=legend-5&fs=1&to=glory&ts=50', ranks: ['Legend', 'Mythical_Glory'],
-    ru: { title: 'Сколько стоит вернуть ранг после сброса?', text: 'Посчитайте путь от Легенды V до прежнего ранга. Цена появится сразу.', button: 'Рассчитать цену' },
-    en: { title: 'What does it cost to win your rank back?', text: 'Check the climb from Legend V to your old rank. The price shows up right away.', button: 'Check the price' } },
-  'mlbb-builds-2026': { before: 'items', ranks: ['Legend', 'Mythic'],
+  'mlbb-season-end-rank-reset': { before: 'rewards', href: '/order.html?type=standard&from=legend-5&fs=1', ranks: ['Mythical_Immortal'],
+    ru: { title: 'Сколько стоит вернуть ранг после сброса?', text: 'Бессмертный и Слава начинают сезон с Легенды V. Она уже стоит в калькуляторе, выберите свою цель.', button: 'Рассчитать цену' },
+    en: { title: 'What does it cost to win your rank back?', text: 'Immortal and Glory restart from Legend V. It is already set, pick your target.', button: 'Check the price' } },
+  'mlbb-builds-2026': { before: 'items', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сборка есть. Сколько стоит поднять ранг?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
     en: { title: 'Build sorted. What does a rank boost cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
-  'mlbb-emblems': { before: 'examples', ranks: ['Epic', 'Legend'],
+  'mlbb-emblems': { before: 'examples', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит поднять ранг?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
     en: { title: 'How much does a rank boost cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
-  'mlbb-starlight': { before: 'year-2026', ranks: ['Mythic', 'Mythical_Glory'],
+  'mlbb-starlight': { before: 'year-2026', ranks: ['Mythical_Immortal'],
     ru: { title: 'Звёзды ранга за алмазы не купить', text: 'Их поднимет бустер. Укажите текущий ранг и цель, цена появится сразу.', button: 'Рассчитать цену' },
     en: { title: 'Rank stars are not sold for diamonds', text: 'A booster can earn them for you. Pick your ranks to see the price right away.', button: 'Check the price' } },
   'mlbb-server-region-id': { before: 'top', href: '/order.html?type=hero', ranks: ['Mythical_Immortal'],
     ru: { title: 'Не хватает силы героя для топа?', text: 'Бустер поднимет рейтинг выбранного героя. Цена появится в калькуляторе.', button: 'Рассчитать цену' },
-    en: { title: 'Not enough hero power for the top?', text: "A booster can raise your chosen hero's rating. The calculator shows the price.", button: 'Check the price' } },
-  'mlbb-faceit': { before: 'sky', offerId: 'faceit-inline', replaceEnd: true, ranks: ['Mythic', 'Mythical_Glory'] }
+    en: { title: 'Not enough hero power for the top?', text: "A booster can raise your chosen hero's rating. The calculator shows the price.", button: 'Check the price' } }
 };
 
 const articleRoutes = {

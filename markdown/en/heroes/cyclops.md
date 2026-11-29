@@ -345,7 +345,7 @@ Cyclops creates a Planetary Sphere that tracks the target enemy hero or creep, d
 
 [Read the full story ↗](https://kazukiofficial.com/stories/cyclops)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=33)
 
-**Rank up on Cyclops**The calculator shows the price
+**How much is a boost on Cyclops?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

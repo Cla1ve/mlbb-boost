@@ -290,7 +290,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/kadita)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=75)
 
-**Поднимем ранг на герое «Кадита»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Кадита»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

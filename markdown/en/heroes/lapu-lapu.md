@@ -354,7 +354,7 @@ This skill cannot be interrupted.
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Lapu_Lapu)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=37)
 
-**Rank up on Lapu-Lapu**The calculator shows the price
+**How much is a boost on Lapu-Lapu?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

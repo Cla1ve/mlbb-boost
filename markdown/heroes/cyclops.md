@@ -345,7 +345,7 @@ C
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/cyclops)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=33)
 
-**Поднимем ранг на герое «Циклоп»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Циклоп»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

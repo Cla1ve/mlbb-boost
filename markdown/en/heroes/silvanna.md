@@ -354,7 +354,7 @@ Silvanna gains 100% Attack Speed and 40% Lifesteal when in the Circle.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/silvanna)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=90)
 
-**Rank up on Silvanna**The calculator shows the price
+**How much is a boost on Silvanna?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

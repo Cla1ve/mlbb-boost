@@ -351,7 +351,7 @@ A
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Bruno)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=12)
 
-**Поднимем ранг на герое «Бруно»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Бруно»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

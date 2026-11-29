@@ -706,9 +706,9 @@ D
 5.  [![](/images/heroes/zilong.webp)Зилонг6 из 34](https://boostmlbb.ru/heroes/zilong.html)
 6.  [![](/images/heroes/alice.webp)Алиса5 из 34](https://boostmlbb.ru/heroes/alice.html)
 
-**Поднимем ранг на любом из роумеров**Цена считается в калькуляторе
+**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
 
 ## Частые вопросы
 

@@ -153,8 +153,8 @@ export function rankingGuides(ctx) {
       ];
 
       const body = `<div class="list-page">${chips(lang, def.key)}${intro}${spotlight}${table}${usage}${soloSection}${threatSection}${cta(
-        t(`Поднимем ранг на любом из ${text.gen}`, `We can rank up on any of the ${text.gen}`),
-        t('Цена считается в калькуляторе', 'The calculator shows the price'), BOT_PRICE, t('Рассчитать цену', 'Calculate price'))}</div>
+        t('Сколько стоит буст на роли?', 'How much is a role boost?'),
+        t('Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.', 'The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.'), '/order.html?type=role', t('Рассчитать цену', 'Calculate price'))}</div>
         <script src="/js/hero-finder.js?v=10" defer></script>`;
       const title = t(`${text.h1}: рейтинг на ${when} | MLBB Boost`, `${text.h1}: ranking for ${when} | MLBB Boost`);
       const description = t(

@@ -347,7 +347,7 @@ When a linked enemy takes damage or becomes controlled, all the other linked tar
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Carmilla)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=92)
 
-**Rank up on Carmilla**The calculator shows the price
+**How much is a boost on Carmilla?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

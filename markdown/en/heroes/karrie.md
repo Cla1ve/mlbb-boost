@@ -348,7 +348,7 @@ Karrie enters Dual Wield state for 10s, gaining 30% Movement Speed. Each Basic A
 
 [Read the full story ↗](https://kazukiofficial.com/stories/karrie)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=40)
 
-**Rank up on Karrie**The calculator shows the price
+**How much is a boost on Karrie?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

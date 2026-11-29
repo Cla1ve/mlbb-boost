@@ -43,7 +43,7 @@ language: ru
 
 Согласуйте заказ и условия скидки на первый заказ
 
-[Написать @Cla1ve](https://t.me/Cla1ve) [Telegram бот](https://t.me/cla1ve_boost_bot?start=site)
+[Открыть бота](https://t.me/cla1ve_boost_bot?start=site) [Написать @Cla1ve](https://t.me/Cla1ve)
 
 Сервис в цифрах
 

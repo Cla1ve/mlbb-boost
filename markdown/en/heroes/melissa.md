@@ -375,7 +375,7 @@ The field will move with Melissa once, when she's about to move out of the bound
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Melissa)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=114)
 
-**Rank up on Melissa**The calculator shows the price
+**How much is a boost on Melissa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

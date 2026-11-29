@@ -44,7 +44,7 @@ No account sharing
 
 Confirm your order and first-order discount eligibility
 
-[Message @Cla1ve](https://t.me/Cla1ve) [Telegram bot](https://t.me/cla1ve_boost_bot?start=site)
+[Open the bot](https://t.me/cla1ve_boost_bot?start=site) [Message @Cla1ve](https://t.me/Cla1ve)
 
 The service in numbers
 
@@ -77,8 +77,6 @@ Figures from the Telegram bot that handles every order, as of 22 November 2026.
 Source: https://boostmlbb.ru/en/faq.html
 
 # Mobile Legends boost questions
-
-Didn't find an answer? Message us on Telegram[](https://t.me/Cla1ve)
 
 ### How long does the boost take?
 
@@ -475,7 +473,7 @@ On hero 65 ₽/⭐
 
 In party 95 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=warrior-3&fs=1&to=master-4&ts=1)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=warrior-3&fs=1)
 
 ![Master](/images/ranks/Master.webp) ![Grandmaster](/images/ranks/Grandmaster.webp)
 
@@ -489,7 +487,7 @@ On hero 105 ₽/⭐
 
 In party 120 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=master-4&fs=1&to=epic-5&ts=1)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=master-4&fs=1)
 
 ![Epic](/images/ranks/Epic.webp)
 
@@ -503,7 +501,7 @@ On hero 120 ₽/⭐
 
 In party 185 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=epic-5&fs=1&to=legend-5&ts=1)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=epic-5&fs=1)
 
 ![Legend](/images/ranks/Legend.webp)
 
@@ -517,7 +515,7 @@ On hero 120 ₽/⭐
 
 In party 185 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1)
 
 ![Mythic placement](/images/ranks/Mythic.webp)
 
@@ -545,7 +543,7 @@ On hero 145 ₽/⭐
 
 In party 240 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=0&to=honor&ts=25)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=0)
 
 ![Mythical Honor](/images/ranks/Mythical_Honor.webp)
 
@@ -559,7 +557,7 @@ On hero 145 ₽/⭐
 
 In party 255 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25)
 
 ![Mythical Glory](/images/ranks/Mythical_Glory.webp)
 
@@ -573,7 +571,7 @@ On hero 155 ₽/⭐
 
 In party 295 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50)
 
 ![Mythical Immortal](/images/ranks/Mythical_Immortal.webp)
 
@@ -587,7 +585,7 @@ On hero 175 ₽/⭐
 
 In party 320 ₽/⭐
 
-[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
+[Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=immortal&fs=100)
 
 ![Rising](/images/ranks/rising.webp)
 
@@ -663,17 +661,17 @@ Source: https://boostmlbb.ru/en/reviews.html
 
 [Open the channel](https://t.me/cla1ve_boost)
 
-[Check the price for your rank](https://boostmlbb.ru/en/order.html?type=standard)
-
 Review filters
 
 Reset filters
 
-## Leave a review
+![](/images/ranks/Mythical_Immortal.webp)
 
-Reviews are written in the Telegram bot after a completed order. The bot also shows prices and takes orders.
+## How much would your boost cost?
 
-[Open the bot](https://t.me/cla1ve_boost_bot?start=site)
+The calculator shows the price. Ordering, payment and a review after the job happen in the Telegram bot.
+
+[Check the price](https://boostmlbb.ru/en/order.html?type=standard) [Open the bot](https://t.me/cla1ve_boost_bot?start=site)
 
 ## Latest customer reviews
 
@@ -3710,12 +3708,6 @@ New ideas
 -   Lumxnfrom LumenTry it
 -   Mizukibeautiful moonTry it
 -   QuasarTry it
--   **How much does a rank boost cost?**
-
-    Choose your current and target ranks to see the price on the site.
-
-    [Check the price](https://boostmlbb.ru/en/order.html?type=standard)
-
 -   vex no mercyTry it
 -   WavelvetWave + VelvetTry it
 -   LethalHazeTry it
@@ -3745,4 +3737,4 @@ Copy name
 
 Check the name in the rename field before buying a card: the game tells you right away if a character is not allowed.
 
-[📖**How to change your nickname in MLBB**Where to find the rename option and what a Rename Card costs](https://boostmlbb.ru/en/news/mlbb-change-nickname/)
+[📖**How to change your nickname in MLBB**Where to find the rename option and what a Rename Card costs](https://boostmlbb.ru/en/news/mlbb-change-nickname/)[![](/images/ranks/Mythical_Immortal.webp)**How much does a rank boost cost?**Pick your current rank and target, the price shows up on the site](https://boostmlbb.ru/en/order.html?type=standard)

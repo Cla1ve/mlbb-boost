@@ -21,17 +21,17 @@ language: en
 
 [Open the channel](https://t.me/cla1ve_boost)
 
-[Check the price for your rank](https://boostmlbb.ru/en/order.html?type=standard)
-
 Review filters
 
 Reset filters
 
-## Leave a review
+![](/images/ranks/Mythical_Immortal.webp)
 
-Reviews are written in the Telegram bot after a completed order. The bot also shows prices and takes orders.
+## How much would your boost cost?
 
-[Open the bot](https://t.me/cla1ve_boost_bot?start=site)
+The calculator shows the price. Ordering, payment and a review after the job happen in the Telegram bot.
+
+[Check the price](https://boostmlbb.ru/en/order.html?type=standard) [Open the bot](https://t.me/cla1ve_boost_bot?start=site)
 
 ## Latest customer reviews
 

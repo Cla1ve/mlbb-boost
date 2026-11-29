@@ -348,7 +348,7 @@ Estes casts an enhanced Moonlight Immersion on himself and all nearby allied her
 
 [Read the full story ↗](https://kazukiofficial.com/stories/estes)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=34)
 
-**Rank up on Estes**The calculator shows the price
+**How much is a boost on Estes?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

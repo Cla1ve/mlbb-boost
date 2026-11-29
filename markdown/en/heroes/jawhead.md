@@ -346,7 +346,7 @@ Jawhead charges into the target enemy hero, dealing 350 (+150% Total Physical At
 
 [Read the full story ↗](https://kazukiofficial.com/stories/jawhead)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=54)
 
-**Rank up on Jawhead**The calculator shows the price
+**How much is a boost on Jawhead?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

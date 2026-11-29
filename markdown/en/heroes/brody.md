@@ -353,7 +353,7 @@ For each target with Abyss Mark stacks, all stacks are consumed, dealing additio
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Brody)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=100)
 
-**Rank up on Brody**The calculator shows the price
+**How much is a boost on Brody?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

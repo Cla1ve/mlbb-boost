@@ -346,7 +346,7 @@ C
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/jawhead)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=54)
 
-**Поднимем ранг на герое «Кусака»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Кусака»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -368,7 +368,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Zhask)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=50)
 
-**Поднимем ранг на герое «Заск»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Заск»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -351,7 +351,7 @@ Atlas hurls chains around and starts to channel (can only be interrupted by Supp
 
 [Read the full story ↗](https://kazukiofficial.com/stories/atlas)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=93)
 
-**Rank up on Atlas**The calculator shows the price
+**How much is a boost on Atlas?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

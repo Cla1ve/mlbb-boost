@@ -347,7 +347,7 @@ This skill unlocks when Joy acquires Beat Energy. Casting this skill with 3 Beat
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Joy)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=118)
 
-**Rank up on Joy**The calculator shows the price
+**How much is a boost on Joy?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -166,3 +166,9 @@ a.recipe__node:hover .recipe__name { color: var(--arena-accent); }
 @media (prefers-reduced-motion: reduce) {
   .ware img, .recipe__node img { transition: none; }
 }
+
+/* Item names break by syllables, not in the middle of a letter run ("Благосклонност|ь"). */
+.ware__name, .part__name { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+/* "More items": full rows only — four per row on wide screens, six in two rows on phones. */
+@media (min-width: 741px) { #more .shop-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 740px) { #more .shop-grid > :nth-child(n+7) { display: none; } }

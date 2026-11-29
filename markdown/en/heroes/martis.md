@@ -353,7 +353,7 @@ If the enemy is killed by this skill, Martis can cast the skill again within 10s
 
 [Read the full story ↗](https://kazukiofficial.com/stories/martis)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=58)
 
-**Rank up on Martis**The calculator shows the price
+**How much is a boost on Martis?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

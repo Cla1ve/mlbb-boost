@@ -350,7 +350,7 @@ Belerick conjures spreading vines around him, dealing 100 (+30% Total Magic Powe
 
 [Read the full story ↗](https://kazukiofficial.com/stories/belerick)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=70)
 
-**Rank up on Belerick**The calculator shows the price
+**How much is a boost on Belerick?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

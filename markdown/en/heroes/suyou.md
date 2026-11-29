@@ -355,7 +355,7 @@ Suyou can be controlled while charging, but the skill cannot be interrupted.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/suyou)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=126)
 
-**Rank up on Suyou**The calculator shows the price
+**How much is a boost on Suyou?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -352,7 +352,7 @@ While tethered, Obsidia can move through obstacles and use Basic Attacks while m
 
 [Read the full story ↗](https://kazukiofficial.com/stories/obsidia)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=130)
 
-**Rank up on Obsidia**The calculator shows the price
+**How much is a boost on Obsidia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

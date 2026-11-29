@@ -352,7 +352,7 @@ D
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Faramis)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=76)
 
-**Поднимем ранг на герое «Фарамис»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Фарамис»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

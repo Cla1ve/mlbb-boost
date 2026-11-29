@@ -150,4 +150,9 @@
 .nickname-guide strong { display: block; color: var(--j-accent); font-weight: 650; }
 .nickname-guide small { display: block; margin-top: 3px; color: var(--j-muted); font-size: .875rem; line-height: 1.5; }
 
-.ng-rank-offer { grid-column: 1 / -1; min-width: 0; }
+/* After the tool: two equal next steps, the in-game rename guide and the rank price. */
+.nickname-guide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.nickname-guide a { grid-template-columns: 40px minmax(0, 1fr); }
+.nickname-guide__icon { display: grid; place-items: center; width: 40px; font-size: 1.4rem; }
+.nickname-guide__rank { width: 40px; height: 40px; object-fit: contain; }
+@media (max-width: 720px) { .nickname-guide { grid-template-columns: minmax(0, 1fr); } }

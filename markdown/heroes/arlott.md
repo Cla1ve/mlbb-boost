@@ -350,7 +350,7 @@ B
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Arlott)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=120)
 
-**Поднимем ранг на герое «Арлотт»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Арлотт»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

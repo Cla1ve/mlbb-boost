@@ -359,7 +359,7 @@ D
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Chip)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=124)
 
-**Поднимем ранг на герое «Чип»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Чип»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

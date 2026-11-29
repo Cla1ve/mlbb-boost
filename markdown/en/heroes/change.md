@@ -351,7 +351,7 @@ Chang'e gains 10% Movement Speed for 4s. During this time, she fires 30 meteors 
 
 [Read the full story ↗](https://kazukiofficial.com/stories/chang-e)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=61)
 
-**Rank up on Chang'e**The calculator shows the price
+**How much is a boost on Chang'e?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

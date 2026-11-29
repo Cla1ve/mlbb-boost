@@ -21,17 +21,17 @@ language: ru
 
 [Открыть канал](https://t.me/cla1ve_boost)
 
-[Рассчитать стоимость для своего ранга](https://boostmlbb.ru/order.html?type=standard)
-
 Фильтры отзывов
 
 Сбросить фильтры
 
-## Оставить отзыв
+![](/images/ranks/Mythical_Immortal.webp)
 
-Отзыв пишут в Telegram-боте после выполненного заказа. Там же считают цену и оформляют буст.
+## Сколько стоит ваш буст?
 
-[Открыть бота](https://t.me/cla1ve_boost_bot?start=site)
+Цену покажет калькулятор. Заказ, оплата и отзыв после выполнения — в Telegram-боте.
+
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=standard) [Открыть бота](https://t.me/cla1ve_boost_bot?start=site)
 
 ## Последние отзывы клиентов
 

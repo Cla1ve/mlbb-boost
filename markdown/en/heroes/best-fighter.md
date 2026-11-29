@@ -846,9 +846,9 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/phoveus.webp)Phoveus7 of 44](https://boostmlbb.ru/en/heroes/phoveus.html)
 6.  [![](/images/heroes/x-borg.webp)X.Borg7 of 44](https://boostmlbb.ru/en/heroes/x-borg.html)
 
-**We can rank up on any of the fighters**The calculator shows the price
+**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
+[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
 
 ## Frequently asked questions
 

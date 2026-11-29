@@ -353,7 +353,7 @@ Yve cannot be displaced while the Starfield is active, and the Starfield will re
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Yve)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=101)
 
-**Rank up on Yve**The calculator shows the price
+**How much is a boost on Yve?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

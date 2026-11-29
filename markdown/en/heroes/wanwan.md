@@ -301,7 +301,7 @@ Crossbow of Tang can only be cast on enemy heroes with all their weaknesses hit 
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Wanwan)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=89)
 
-**Rank up on Wanwan**The calculator shows the price
+**How much is a boost on Wanwan?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

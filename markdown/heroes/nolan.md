@@ -348,7 +348,7 @@ S
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Nolan)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=122)
 
-**Поднимем ранг на герое «Нолан»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Нолан»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

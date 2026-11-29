@@ -351,7 +351,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/hylos)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=49)
 
-**Поднимем ранг на герое «Хилос»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Хилос»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -343,7 +343,7 @@ C
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/vale)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=66)
 
-**Поднимем ранг на герое «Вэйл»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Вэйл»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

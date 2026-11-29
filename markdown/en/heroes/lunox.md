@@ -364,7 +364,7 @@ When Power of Chaos is dominant, she can cast Darkening to blink in a target dir
 
 [Read the full story ↗](https://kazukiofficial.com/stories/lunox)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=68)
 
-**Rank up on Lunox**The calculator shows the price
+**How much is a boost on Lunox?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

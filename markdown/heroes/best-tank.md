@@ -580,9 +580,9 @@ D
 5.  [![](/images/heroes/zilong.webp)Зилонг5 из 25](https://boostmlbb.ru/heroes/zilong.html)
 6.  [![](/images/heroes/argus.webp)Аргус4 из 25](https://boostmlbb.ru/heroes/argus.html)
 
-**Поднимем ранг на любом из танков**Цена считается в калькуляторе
+**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
 
 ## Частые вопросы
 

@@ -67,44 +67,10 @@ function isEnglish() {
 
 document.addEventListener('DOMContentLoaded', () => {
   initCalculator();
-  initQuickRoutes();
   parseUrlParams();
   initAnimations();
 });
 
-// Frequent routes: one tap fills both ranks and shows the price.
-const QUICK_ROUTES = [
-  ['legend-5', 1, 'mythic', 0, 'Легенда → Мифик', 'Legend → Mythic'],
-  ['mythic', 10, 'honor', 25, 'Мифик → Честь', 'Mythic → Honor'],
-  ['honor', 25, 'glory', 50, 'Честь → Слава', 'Honor → Glory'],
-  ['glory', 50, 'immortal', 100, 'Слава → Бессмертный', 'Glory → Immortal']
-];
-
-function initQuickRoutes() {
-  const progress = document.querySelector('#calculator-form .calc-progress');
-  if (!progress || document.getElementById('quick-routes')) return;
-  const en = isEnglishPage();
-  const nav = document.createElement('div');
-  nav.className = 'quick-routes';
-  nav.id = 'quick-routes';
-  nav.setAttribute('data-i18n-skip', '');
-  nav.setAttribute('role', 'group');
-  nav.setAttribute('aria-label', en ? 'Popular routes' : 'Частые маршруты');
-  nav.innerHTML = `<span class="quick-routes__label">${en ? 'Popular routes' : 'Частые маршруты'}</span>` +
-    QUICK_ROUTES.map(([from, fromStars, to, toStars, ru, english], index) =>
-      `<button type="button" class="quick-routes__btn" data-route="${index}">${en ? english : ru}</button>`).join('');
-  nav.addEventListener('click', event => {
-    const button = event.target.closest('[data-route]');
-    if (!button) return;
-    const [from, fromStars, to, toStars] = QUICK_ROUTES[Number(button.dataset.route)];
-    if (currentBoostType === 'rising') selectBoostType('standard');
-    const applied = applyRankParam('from', from, String(fromStars)) && applyRankParam('to', to, String(toStars));
-    nav.querySelectorAll('[data-route]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    window.mlbbMeasure?.('calculator_quick_route', { boost_type: currentBoostType, route: `${from}_${to}` });
-    if (applied) calculatePrice();
-  });
-  progress.after(nav);
-}
 
 function initCalculator() {
   generateRankOptions();
@@ -753,6 +719,9 @@ function parseUrlParams() {
     const fromApplied = applyRankParam('from', params.get('from'), params.get('fs'));
     const toApplied = applyRankParam('to', params.get('to'), params.get('ts'));
     if (fromApplied && toApplied) setTimeout(() => calculatePrice(), 0);
+    // Only the goal is known (an article about Mythic or Immortal): the reader starts from their own rank.
+    else if (toApplied && !fromApplied) setTimeout(() => document.getElementById('rank-from')?.focus({ preventScroll: true }), 0);
+    else if (fromApplied && !toApplied) setTimeout(() => document.getElementById('rank-to')?.focus({ preventScroll: true }), 0);
   }
 }
 

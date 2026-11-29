@@ -352,7 +352,7 @@ Airborne enemies hit will be knocked airborne again, up to 8 additional times.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/guinevere)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=80)
 
-**Rank up on Guinevere**The calculator shows the price
+**How much is a boost on Guinevere?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

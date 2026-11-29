@@ -636,9 +636,9 @@ C
 5.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
 6.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
 
-**Поднимем ранг на любом из убийц**Цена считается в калькуляторе
+**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
 
 ## Частые вопросы
 

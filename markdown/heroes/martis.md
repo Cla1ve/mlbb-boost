@@ -353,7 +353,7 @@ C
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/martis)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=58)
 
-**Поднимем ранг на герое «Мартис»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Мартис»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

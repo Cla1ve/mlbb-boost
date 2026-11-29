@@ -347,7 +347,7 @@ Saber charges at the target enemy hero, knocking them airborne for 1.2s (unaffec
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Saber)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=3)
 
-**Rank up on Saber**The calculator shows the price
+**How much is a boost on Saber?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

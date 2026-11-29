@@ -31,12 +31,6 @@ New ideas
 -   Lumxnfrom LumenTry it
 -   Mizukibeautiful moonTry it
 -   QuasarTry it
--   **How much does a rank boost cost?**
-
-    Choose your current and target ranks to see the price on the site.
-
-    [Check the price](https://boostmlbb.ru/en/order.html?type=standard)
-
 -   vex no mercyTry it
 -   WavelvetWave + VelvetTry it
 -   LethalHazeTry it
@@ -66,4 +60,4 @@ Copy name
 
 Check the name in the rename field before buying a card: the game tells you right away if a character is not allowed.
 
-[📖**How to change your nickname in MLBB**Where to find the rename option and what a Rename Card costs](https://boostmlbb.ru/en/news/mlbb-change-nickname/)
+[📖**How to change your nickname in MLBB**Where to find the rename option and what a Rename Card costs](https://boostmlbb.ru/en/news/mlbb-change-nickname/)[![](/images/ranks/Mythical_Immortal.webp)**How much does a rank boost cost?**Pick your current rank and target, the price shows up on the site](https://boostmlbb.ru/en/order.html?type=standard)

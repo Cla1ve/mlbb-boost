@@ -552,9 +552,9 @@ D
 5.  [![](/images/heroes/atlas.webp)Атлас3 из 23](https://boostmlbb.ru/heroes/atlas.html)
 6.  [![](/images/heroes/balmond.webp)Бальмонд3 из 23](https://boostmlbb.ru/heroes/balmond.html)
 
-**Поднимем ранг на любом из стрелков**Цена считается в калькуляторе
+**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
 
 ## Частые вопросы
 

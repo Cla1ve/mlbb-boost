@@ -7,8 +7,6 @@ language: en
 
 # Mobile Legends boost questions
 
-Didn't find an answer? Message us on Telegram[](https://t.me/Cla1ve)
-
 ### How long does the boost take?
 
 Timing depends on the route, boost type, player availability and account requirements. The calculator estimate is preliminary. Confirm the start time and expected timing with support before paying.

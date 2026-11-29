@@ -290,7 +290,7 @@ Consecutive hits from Molina Blitz on the same enemy stun them for 1s.
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Nana)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=5)
 
-**Rank up on Nana**The calculator shows the price
+**How much is a boost on Nana?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -43,7 +43,7 @@ No account sharing
 
 Confirm your order and first-order discount eligibility
 
-[Message @Cla1ve](https://t.me/Cla1ve) [Telegram bot](https://t.me/cla1ve_boost_bot?start=site)
+[Open the bot](https://t.me/cla1ve_boost_bot?start=site) [Message @Cla1ve](https://t.me/Cla1ve)
 
 The service in numbers
 

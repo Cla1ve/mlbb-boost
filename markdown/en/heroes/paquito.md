@@ -355,7 +355,7 @@ He then throws a haymaker, dealing 300 (+90% Total Physical Attack) Physical Dam
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Paquito)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=103)
 
-**Rank up on Paquito**The calculator shows the price
+**How much is a boost on Paquito?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

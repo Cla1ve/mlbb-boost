@@ -356,7 +356,7 @@ If the target is a Physical Damage hero, Valentina gains (+100% Total Magic Powe
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Valentina)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=110)
 
-**Rank up on Valentina**The calculator shows the price
+**How much is a boost on Valentina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

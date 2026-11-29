@@ -299,7 +299,7 @@ function guideArticle(guide, lang) {
   const faq = rawFaq.map(([q, a]) => [q, fillTokens(a, lang)]);
   const crumbs = guide.crumb ? [localized(guide.crumb[0], lang), en ? guide.crumb[2] : guide.crumb[1]] : [localized('/services.html', lang), en ? 'Services' : 'Услуги'];
   const faqHTML = faq.length ? `<section class="seo-faq" aria-labelledby="faq-${guide.file.replace(/\W+/g, '-')}"><h2 id="faq-${guide.file.replace(/\W+/g, '-')}">${en ? 'Frequently asked questions' : 'Частые вопросы'}</h2>${faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>` : '';
-  if (guide.kind === 'tool') return `<article class="news-page nickname-page"><header class="container nickname-intro"><h1>${guide[lang][0].split(' | ')[0]}</h1><p>${guide[lang][1]}</p></header>${renderNickTool(lang)}<aside class="container nickname-guide"><a href="${localized('/news/mlbb-change-nickname/', lang)}"><span class="nickname-guide__icon" aria-hidden="true">📖</span><span><strong>${en ? 'How to change your nickname in MLBB' : 'Как сменить ник в MLBB'}</strong><small>${en ? 'Where to find the rename option and what a Rename Card costs' : 'Где сменить имя и сколько стоит карта смены ника'}</small></span></a></aside></article>`;
+  if (guide.kind === 'tool') return `<article class="news-page nickname-page"><header class="container nickname-intro"><h1>${guide[lang][0].split(' | ')[0]}</h1><p>${guide[lang][1]}</p></header>${renderNickTool(lang)}<aside class="container nickname-guide" aria-label="${en ? 'Next steps' : 'Что дальше'}"><a href="${localized('/news/mlbb-change-nickname/', lang)}"><span class="nickname-guide__icon" aria-hidden="true">📖</span><span><strong>${en ? 'How to change your nickname in MLBB' : 'Как сменить ник в MLBB'}</strong><small>${en ? 'Where to find the rename option and what a Rename Card costs' : 'Где сменить имя и сколько стоит карта смены ника'}</small></span></a><a href="${localized('/order.html', lang)}?type=standard" data-rank-offer="nickname-results"><img class="nickname-guide__rank" src="/images/ranks/Mythical_Immortal.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><span><strong>${en ? 'How much does a rank boost cost?' : 'Сколько стоит поднять ранг?'}</strong><small>${en ? 'Pick your current rank and target, the price shows up on the site' : 'Укажите текущий ранг и цель, цена появится на сайте'}</small></span></a></aside></article>`;
   if (guide.kind === 'hero') {
     const head = guide[lang][4];
     const profile = Boolean(head.portrait);
@@ -431,7 +431,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const description = metadata?.[1] || (lang === 'en' ? translate(document.querySelector('meta[name="description"]')?.content || '', file) : document.querySelector('meta[name="description"]')?.content || '');
     if (guide) document.querySelector('main').innerHTML = guideArticle(guide, lang);
     if (guide?.kind === 'tool') {
-      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=7']) {
+      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=8']) {
         const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style);
       }
     }
@@ -515,11 +515,8 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     }
     const main = document.querySelector('main');
     if (main) main.id = 'main-content';
-    if (file === 'reviews.html') {
-      main.querySelector('.reviews-price-link')?.remove();
-      main.querySelector('.telegram-banner')?.insertAdjacentHTML('afterend',
-        `<p class="reviews-price-link" data-i18n-skip data-rank-offer="reviews"><a href="/order.html?type=standard">${lang === 'en' ? 'Check the price for your rank' : 'Рассчитать стоимость для своего ранга'}</a></p>`);
-    }
+    // Reviews end with one block: the price and the bot. No loose text link under the banner.
+    if (file === 'reviews.html') main.querySelector('.reviews-price-link')?.remove();
     if (!document.querySelector('.skip-link')) { const skip = document.createElement('a'); skip.className = 'skip-link'; skip.href = '#main-content'; skip.textContent = lang === 'en' ? 'Skip to content' : 'Перейти к содержимому'; document.body.prepend(skip); }
     if (!document.querySelector('link[href*="/styles/seo.css"]')) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/styles/seo.css'; document.head.append(style); }
     if (['hero', 'item', 'skin'].includes(guideOf(file)?.kind)) {
@@ -527,7 +524,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.head.append(arenaStyle);
       const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=16';
       document.head.append(heroStyle);
-      if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=2'; document.head.append(itemStyle); }
+      if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=3'; document.head.append(itemStyle); }
       // Skin cards also sit on hero profiles (the Skins tab).
       if (guideOf(file).kind === 'skin' || (guideOf(file).kind === 'hero' && skins)) { const skinStyle = document.createElement('link'); skinStyle.rel = 'stylesheet'; skinStyle.href = '/styles/skins.css?v=2'; document.head.append(skinStyle); }
     }
@@ -592,8 +589,8 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       bar.innerHTML = `<span class="price-format-label">${lang === 'en' ? 'Compare rates by format' : 'Сравните тарифы по формату'}</span><div class="price-format-options" role="group" aria-label="${lang === 'en' ? 'Boost format' : 'Формат буста'}">${formats.map(([value,label]) => `<button type="button" data-price-format="${value}" aria-pressed="${value === 'all'}">${label}</button>`).join('')}</div>`;
       const grid = document.querySelector('#prices-grid'); grid.before(bar);
       grid.querySelectorAll('.price-card-link').forEach(node => node.remove());
-      // Each card opens the calculator on the route through that rank, so the price is shown at once.
-      const cardRoutes = { warrior_elite: 'from=warrior-3&fs=1&to=master-4&ts=1', master_gm: 'from=master-4&fs=1&to=epic-5&ts=1', epic: 'from=epic-5&fs=1&to=legend-5&ts=1', legend: 'from=legend-5&fs=1&to=mythic&ts=0', mythic: 'from=mythic&fs=0&to=honor&ts=25', honor: 'from=honor&fs=25&to=glory&ts=50', glory: 'from=glory&fs=50&to=immortal&ts=100', immortal: 'from=immortal&fs=100&to=immortal&ts=150' };
+      // A card opens the calculator with its rank as the starting point; the reader picks the goal.
+      const cardRoutes = { warrior_elite: 'from=warrior-3&fs=1', master_gm: 'from=master-4&fs=1', epic: 'from=epic-5&fs=1', legend: 'from=legend-5&fs=1', mythic: 'from=mythic&fs=0', honor: 'from=honor&fs=25', glory: 'from=glory&fs=50', immortal: 'from=immortal&fs=100' };
       grid.querySelectorAll('.rank-info').forEach(node => {
         const route = cardRoutes[node.closest('[data-category]')?.getAttribute('data-category')];
         const link = document.createElement('a'); link.href = localized('/order.html', lang) + (route ? `?type=standard&${route}` : ''); link.className = 'price-card-link'; link.setAttribute('data-i18n-skip', ''); link.innerHTML = `${lang === 'en' ? 'Calculate order' : 'Рассчитать заказ'} <i class="fas fa-arrow-right" aria-hidden="true"></i>`; node.append(link);

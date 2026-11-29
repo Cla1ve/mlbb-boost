@@ -364,7 +364,7 @@ Her weapon selection is interrupted if she commits any action or is controlled d
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Beatrix)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=105)
 
-**Rank up on Beatrix**The calculator shows the price
+**How much is a boost on Beatrix?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

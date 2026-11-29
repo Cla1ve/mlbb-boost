@@ -350,7 +350,7 @@ Upon exiting the Conceal state, Miya gains maximum stacks of Moon Blessing.
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Miya)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=1)
 
-**Rank up on Miya**The calculator shows the price
+**How much is a boost on Miya?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

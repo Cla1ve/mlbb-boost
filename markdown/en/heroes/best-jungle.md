@@ -748,9 +748,9 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/alice.webp)Alice5 of 37](https://boostmlbb.ru/en/heroes/alice.html)
 6.  [![](/images/heroes/gloo.webp)Gloo5 of 37](https://boostmlbb.ru/en/heroes/gloo.html)
 
-**We can rank up on any of the junglers**The calculator shows the price
+**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
+[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
 
 ## Frequently asked questions
 

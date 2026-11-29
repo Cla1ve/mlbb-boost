@@ -349,7 +349,7 @@ B
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/PhoveusRE)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=106)
 
-**Поднимем ранг на герое «Фовиус»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Фовиус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

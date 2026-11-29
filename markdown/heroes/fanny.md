@@ -346,7 +346,7 @@ B
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Fanny)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=17)
 
-**Поднимем ранг на герое «Фанни»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Фанни»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

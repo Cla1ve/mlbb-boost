@@ -362,7 +362,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Fredrinn)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=117)
 
-**Поднимем ранг на герое «Фредрин»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Фредрин»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

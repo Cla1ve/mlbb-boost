@@ -355,7 +355,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/lylia)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=86)
 
-**Поднимем ранг на герое «Лилия»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Лилия»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

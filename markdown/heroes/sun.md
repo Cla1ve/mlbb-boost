@@ -363,7 +363,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/sun)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=27)
 
-**Поднимем ранг на герое «Сан»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Сан»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

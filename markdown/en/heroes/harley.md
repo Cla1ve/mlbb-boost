@@ -352,7 +352,7 @@ Harley casts a magic ring of fire at an enemy hero, dealing 200 (+60% Total Magi
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Harley)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=42)
 
-**Rank up on Harley**The calculator shows the price
+**How much is a boost on Harley?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

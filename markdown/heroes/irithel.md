@@ -349,7 +349,7 @@ C
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/irithel)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=43)
 
-**Поднимем ранг на герое «Иритель»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Иритель»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -346,7 +346,7 @@ Khufra pushes back all enemy targets around him toward his front (this skill can
 
 [Read the full story ↗](https://kazukiofficial.com/stories/khufra)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=78)
 
-**Rank up on Khufra**The calculator shows the price
+**How much is a boost on Khufra?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

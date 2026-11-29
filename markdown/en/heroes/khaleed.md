@@ -352,7 +352,7 @@ Upon reaching the destination, Khaleed will smash the ground, dealing 450 (+160%
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Khaleed)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=98)
 
-**Rank up on Khaleed**The calculator shows the price
+**How much is a boost on Khaleed?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

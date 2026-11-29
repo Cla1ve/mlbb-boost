@@ -353,7 +353,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Yve)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=101)
 
-**Поднимем ранг на герое «Ив»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Ив»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

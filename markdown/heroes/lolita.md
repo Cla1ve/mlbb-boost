@@ -349,7 +349,7 @@ D
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Lolita)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=20)
 
-**Поднимем ранг на герое «Лолита»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Лолита»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

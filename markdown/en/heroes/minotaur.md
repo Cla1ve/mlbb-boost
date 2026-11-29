@@ -351,7 +351,7 @@ The Enraged state lasts 12s and enhances Minotaur's skills for the duration.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/minotaur)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=19)
 
-**Rank up on Minotaur**The calculator shows the price
+**How much is a boost on Minotaur?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -343,7 +343,7 @@ Cast the skill again to chase up the target, dealing a total of 480 (+240% Extra
 
 [Read the full story ↗](https://kazukiofficial.com/stories/chou)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=26)
 
-**Rank up on Chou**The calculator shows the price
+**How much is a boost on Chou?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

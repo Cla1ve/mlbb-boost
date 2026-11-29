@@ -359,7 +359,7 @@ Chip has 4 fixed Beacons on the map when the battle starts. Use this skill to te
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Chip)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=124)
 
-**Rank up on Chip**The calculator shows the price
+**How much is a boost on Chip?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

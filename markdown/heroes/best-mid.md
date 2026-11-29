@@ -636,9 +636,9 @@ D
 5.  [![](/images/heroes/hylos.webp)Хилос5 из 29](https://boostmlbb.ru/heroes/hylos.html)
 6.  [![](/images/heroes/valir.webp)Валир5 из 29](https://boostmlbb.ru/heroes/valir.html)
 
-**Поднимем ранг на любом из мидеров**Цена считается в калькуляторе
+**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
 
 ## Частые вопросы
 

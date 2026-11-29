@@ -353,7 +353,7 @@ Mathilda gains Control Immunity and a 400 (+180% Total Magic Power) shield for t
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Mathilda)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=102)
 
-**Rank up on Mathilda**The calculator shows the price
+**How much is a boost on Mathilda?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -350,7 +350,7 @@ Kalea grabs an enemy hero with her tail and slams them down in the Joystick's di
 
 [Read the full story ↗](https://kazukiofficial.com/stories/kalea)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=128)
 
-**Rank up on Kalea**The calculator shows the price
+**How much is a boost on Kalea?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

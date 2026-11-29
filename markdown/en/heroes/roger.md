@@ -354,7 +354,7 @@ Roger lunges in the target direction and turns into wolf form, dealing 150 (+100
 
 [Read the full story ↗](https://kazukiofficial.com/stories/roger)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=39)
 
-**Rank up on Roger**The calculator shows the price
+**How much is a boost on Roger?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

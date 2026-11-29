@@ -339,7 +339,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Vexana)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=38)
 
-**Поднимем ранг на герое «Вексана»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Вексана»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

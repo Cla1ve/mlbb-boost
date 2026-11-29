@@ -349,7 +349,7 @@ Zhuxin blinks to the target location, gaining a 400 (+100% Total Magic Power) sh
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Zhuxin)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=125)
 
-**Rank up on Zhuxin**The calculator shows the price
+**How much is a boost on Zhuxin?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

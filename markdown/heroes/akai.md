@@ -352,7 +352,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Akai)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=9)
 
-**Поднимем ранг на герое «Акай»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Акай»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

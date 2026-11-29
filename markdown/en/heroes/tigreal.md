@@ -350,7 +350,7 @@ The first half of the channeling can be interrupted by control effects, while th
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Tigreal)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=6)
 
-**Rank up on Tigreal**The calculator shows the price
+**How much is a boost on Tigreal?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

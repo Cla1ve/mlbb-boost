@@ -352,7 +352,7 @@ After 3s, his mecha suit detonates, dealing 300 (+ 15% target's ) True Damage. I
 
 [Read the full story ↗](https://kazukiofficial.com/stories/x-borg)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=83)
 
-**Rank up on X.Borg**The calculator shows the price
+**How much is a boost on X.Borg?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

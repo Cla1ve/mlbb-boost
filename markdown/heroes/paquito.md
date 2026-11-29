@@ -355,7 +355,7 @@ A
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Paquito)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=103)
 
-**Поднимем ранг на герое «Пакито»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Пакито»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

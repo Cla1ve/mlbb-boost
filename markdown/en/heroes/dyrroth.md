@@ -361,7 +361,7 @@ Damage dealt to non-hero enemies is capped at 1500.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/dyrroth)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=85)
 
-**Rank up on Dyrroth**The calculator shows the price
+**How much is a boost on Dyrroth?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -282,7 +282,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/reAurora)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=36)
 
-**Поднимем ранг на герое «Аврора»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Аврора»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

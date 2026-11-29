@@ -349,7 +349,7 @@ Infernal Pursuit can only be used when there are enemies with Sinner's Mark near
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/PhoveusRE)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=106)
 
-**Rank up on Phoveus**The calculator shows the price
+**How much is a boost on Phoveus?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

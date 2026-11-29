@@ -294,7 +294,7 @@ Gusion dashes to the target location, resetting the cooldowns of Sword Spike and
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Gusion)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=56)
 
-**Rank up on Gusion**The calculator shows the price
+**How much is a boost on Gusion?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -31,12 +31,6 @@ language: ru
 -   Lumxnот слова LumenПримерить
 -   Mizukiпрекрасная лунаПримерить
 -   QuasarквазарПримерить
--   **Сколько стоит поднять ранг?**
-
-    Укажите текущий и желаемый ранг. Стоимость появится прямо на сайте.
-
-    [Узнать стоимость](https://boostmlbb.ru/order.html?type=standard)
-
 -   vex no mercyПримерить
 -   Wavelvetсплав Wave и VelvetПримерить
 -   LethalHazeПримерить
@@ -66,4 +60,4 @@ Aether
 
 Проверьте ник в поле смены имени до покупки карточки: если знак не подходит, игра скажет об этом сразу.
 
-[📖**Как сменить ник в MLBB**Где сменить имя и сколько стоит карта смены ника](https://boostmlbb.ru/news/mlbb-change-nickname/)
+[📖**Как сменить ник в MLBB**Где сменить имя и сколько стоит карта смены ника](https://boostmlbb.ru/news/mlbb-change-nickname/)[![](/images/ranks/Mythical_Immortal.webp)**Сколько стоит поднять ранг?**Укажите текущий ранг и цель, цена появится на сайте](https://boostmlbb.ru/order.html?type=standard)

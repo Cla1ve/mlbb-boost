@@ -361,7 +361,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Benedetta)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=97)
 
-**Поднимем ранг на герое «Бенедетта»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Бенедетта»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

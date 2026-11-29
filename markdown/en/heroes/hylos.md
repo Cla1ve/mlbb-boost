@@ -351,7 +351,7 @@ When on the pathway, Hylos gains Slow Immunity and recovers 3% per second. Allie
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/hylos)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=49)
 
-**Rank up on Hylos**The calculator shows the price
+**How much is a boost on Hylos?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

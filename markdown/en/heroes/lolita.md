@@ -349,7 +349,7 @@ Cooldown **55 Mana Cost: 100 s**
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Lolita)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=20)
 
-**Rank up on Lolita**The calculator shows the price
+**How much is a boost on Lolita?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

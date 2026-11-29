@@ -348,7 +348,7 @@ Badang is immune to control effects for the duration.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/badang)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=77)
 
-**Rank up on Badang**The calculator shows the price
+**How much is a boost on Badang?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

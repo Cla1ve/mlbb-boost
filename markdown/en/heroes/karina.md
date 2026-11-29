@@ -357,7 +357,7 @@ The Shadow Sigil and Shadowform both last 5s. If the target dies during this tim
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Karina)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=8)
 
-**Rank up on Karina**The calculator shows the price
+**How much is a boost on Karina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

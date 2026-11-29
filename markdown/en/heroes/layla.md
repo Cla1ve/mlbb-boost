@@ -348,7 +348,7 @@ Cooldown **37 Mana Cost: 130 s**
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Layla)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=18)
 
-**Rank up on Layla**The calculator shows the price
+**How much is a boost on Layla?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

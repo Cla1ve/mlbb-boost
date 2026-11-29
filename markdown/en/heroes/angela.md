@@ -350,7 +350,7 @@ Angela can cast this skill again to cancel the channeling or detach herself from
 
 [Read the full story ↗](https://kazukiofficial.com/stories/angela)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=55)
 
-**Rank up on Angela**The calculator shows the price
+**How much is a boost on Angela?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

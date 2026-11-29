@@ -357,7 +357,7 @@ C
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/aldous)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=64)
 
-**Поднимем ранг на герое «Алдос»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Алдос»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -344,7 +344,7 @@ The direction of the beam can be adjusted using the Joystick.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/gord)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=23)
 
-**Rank up on Gord**The calculator shows the price
+**How much is a boost on Gord?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

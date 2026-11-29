@@ -355,7 +355,7 @@ During this skill, Aulus gains 20% Damage Reduction and a short burst of Movemen
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Aulus)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=108)
 
-**Rank up on Aulus**The calculator shows the price
+**How much is a boost on Aulus?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

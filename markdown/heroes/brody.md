@@ -353,7 +353,7 @@ B
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Brody)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=100)
 
-**Поднимем ранг на герое «Броуди»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Броуди»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

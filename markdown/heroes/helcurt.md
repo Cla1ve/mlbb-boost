@@ -356,7 +356,7 @@ C
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/HelcurtRE)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=51)
 
-**Поднимем ранг на герое «Хелкарт»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Хелкарт»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

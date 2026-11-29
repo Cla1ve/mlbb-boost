@@ -370,7 +370,7 @@ During this time, Kupa turns into Alpha Wolf Form.
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Popol-and-Kupa)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=94)
 
-**Rank up on Popol and Kupa**The calculator shows the price
+**How much is a boost on Popol and Kupa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -21,10 +21,6 @@ export function renderNickTool(locale) {
   const styles = STYLES.map(([id, ru, english]) => `<button type="button" class="ng-chip" data-style="${id}" aria-pressed="${id === 'mix'}">${en ? english : ru}</button>`).join('');
   const gender = [['any', t('Всем', 'Anyone')], ['m', t('Парню', 'For him')], ['f', t('Девушке', 'For her')]]
     .map(([id, text]) => `<button type="button" data-gender="${id}" aria-pressed="${id === 'any'}">${text}</button>`).join('');
-  const offer = `<li class="ng-rank-offer"><aside class="rank-invite" data-rank-offer="nickname-results" aria-label="${t('Стоимость буста', 'Rank boost price')}"><div>
-    <strong>${t('Сколько стоит поднять ранг?', 'How much does a rank boost cost?')}</strong>
-    <p>${t('Укажите текущий и желаемый ранг. Стоимость появится прямо на сайте.', 'Choose your current and target ranks to see the price on the site.')}</p>
-  </div><a href="${en ? '/en' : ''}/order.html?type=standard">${t('Узнать стоимость', 'Check the price')}</a></aside></li>`;
   const card = item => `<li class="ng-card"><button type="button" class="ng-card__try" data-try="${esc(item.name)}"><span class="ng-card__name">${esc(item.name)}</span>${(en ? item.en : item.ru) ? `<span class="ng-card__note">${esc(en ? item.en : item.ru)}</span>` : ''}<span class="ng-card__cta">${t('Примерить', 'Try it')}</span></button></li>`;
   return `<section class="container nickgen" id="generator" data-nickgen data-lang="${locale}" data-heroes='${JSON.stringify(PREVIEW_HEROES)}' aria-labelledby="ng-title">
     <div class="ng-main">
@@ -49,7 +45,7 @@ export function renderNickTool(locale) {
         <p class="ng-status" aria-live="polite">${t('Нажмите на ник, чтобы примерить', 'Tap a name to try it')}</p>
         <button type="button" class="ng-reroll" data-reroll>${ICON.shuffle}<span>${t('Другие варианты', 'New ideas')}</span></button>
       </div>
-      <ul class="ng-results">${first.slice(0, 6).map(card).join('')}${offer}${first.slice(6).map(card).join('')}</ul>
+      <ul class="ng-results">${first.map(card).join('')}</ul>
       <div class="ng-favs" hidden><h3>${t('Избранное', 'Saved')}</h3><ul></ul></div>
     </div>
     <aside class="ng-bench" aria-label="${t('Примерочная', 'Preview')}">
@@ -84,5 +80,5 @@ export function renderNickTool(locale) {
     </aside>
     <div class="ng-toast" role="status" aria-live="polite" hidden></div>
   </section>
-  <script type="module" src="/js/nicknames/app.js?v=5"></script>`;
+  <script type="module" src="/js/nicknames/app.js?v=6"></script>`;
 }

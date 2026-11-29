@@ -354,7 +354,7 @@ After 1s, the field contracts, pulling enemy heroes within it to its center and 
 
 [Read the full story ↗](https://kazukiofficial.com/stories/kimmy)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=71)
 
-**Rank up on Kimmy**The calculator shows the price
+**How much is a boost on Kimmy?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

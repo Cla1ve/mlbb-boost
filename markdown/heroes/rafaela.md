@@ -344,7 +344,7 @@ B
 
 [Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Rafaela)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=14)
 
-**Поднимем ранг на герое «Рафаэль»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Рафаэль»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

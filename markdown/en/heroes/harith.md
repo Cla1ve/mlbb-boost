@@ -351,7 +351,7 @@ When Harith comes into contact with the rift using Chrono Dash, he absorbs its e
 
 [Read the full story ↗](https://kazukiofficial.com/stories/harith)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=73)
 
-**Rank up on Harith**The calculator shows the price
+**How much is a boost on Harith?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

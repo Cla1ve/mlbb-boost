@@ -356,7 +356,7 @@ Swipe right to ascend into Torrent for 10s. Sora gains Control Immunity. After a
 
 [Read the full story ↗](https://kazukiofficial.com/stories/sora)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=131)
 
-**Rank up on Sora**The calculator shows the price
+**How much is a boost on Sora?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

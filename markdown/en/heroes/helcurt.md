@@ -356,7 +356,7 @@ The Dark Night makes it easier for Helcurt to leave enemies' sight range.
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/HelcurtRE)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=51)
 
-**Rank up on Helcurt**The calculator shows the price
+**How much is a boost on Helcurt?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

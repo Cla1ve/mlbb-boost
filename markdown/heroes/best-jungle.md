@@ -748,9 +748,9 @@ D
 5.  [![](/images/heroes/alice.webp)Алиса5 из 37](https://boostmlbb.ru/heroes/alice.html)
 6.  [![](/images/heroes/gloo.webp)Глу5 из 37](https://boostmlbb.ru/heroes/gloo.html)
 
-**Поднимем ранг на любом из лесников**Цена считается в калькуляторе
+**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
+[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
 
 ## Частые вопросы
 

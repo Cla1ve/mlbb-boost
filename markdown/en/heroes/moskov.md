@@ -350,7 +350,7 @@ When Spear of Destruction hits an enemy hero, it creates a shadow behind them an
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Moskov)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=31)
 
-**Rank up on Moskov**The calculator shows the price
+**How much is a boost on Moskov?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

@@ -336,7 +336,7 @@ After a short delay, she deals damage again at the target location, dealing 2 ti
 
 [Read the full story ↗](https://kazukiofficial.com/stories/hirara)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=133)
 
-**Rank up on Hirara**The calculator shows the price
+**How much is a boost on Hirara?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

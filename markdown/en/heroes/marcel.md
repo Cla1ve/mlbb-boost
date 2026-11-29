@@ -355,7 +355,7 @@ Allied heroes with the Platinum Snap shield can move freely within the area.
 
 [Read the full story ↗](https://kazukiofficial.com/stories/marcel)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=132)
 
-**Rank up on Marcel**The calculator shows the price
+**How much is a boost on Marcel?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

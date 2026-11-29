@@ -353,7 +353,7 @@ Ultimate
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/LuoYi)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=96)
 
-**Rank up on Luo Yi**The calculator shows the price
+**How much is a boost on Luo Yi?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

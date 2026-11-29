@@ -339,7 +339,7 @@ Vexana summons an Eternal Guard at the target location, dealing 480 (+60% Total 
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Vexana)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=38)
 
-**Rank up on Vexana**The calculator shows the price
+**How much is a boost on Vexana?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

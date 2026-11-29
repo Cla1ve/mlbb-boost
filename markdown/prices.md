@@ -29,7 +29,7 @@ language: ru
 
 В пати 95 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=warrior-3&fs=1&to=master-4&ts=1)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=warrior-3&fs=1)
 
 ![Master](/images/ranks/Master.webp) ![Grandmaster](/images/ranks/Grandmaster.webp)
 
@@ -43,7 +43,7 @@ language: ru
 
 В пати 120 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=master-4&fs=1&to=epic-5&ts=1)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=master-4&fs=1)
 
 ![Epic](/images/ranks/Epic.webp)
 
@@ -57,7 +57,7 @@ language: ru
 
 В пати 185 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=epic-5&fs=1&to=legend-5&ts=1)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=epic-5&fs=1)
 
 ![Legend](/images/ranks/Legend.webp)
 
@@ -71,7 +71,7 @@ language: ru
 
 В пати 185 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1)
 
 ![Мифическая калибровка](/images/ranks/Mythic.webp)
 
@@ -99,7 +99,7 @@ language: ru
 
 В пати 240 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=0&to=honor&ts=25)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=0)
 
 ![Mythical Honor](/images/ranks/Mythical_Honor.webp)
 
@@ -113,7 +113,7 @@ language: ru
 
 В пати 255 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25)
 
 ![Mythical Glory](/images/ranks/Mythical_Glory.webp)
 
@@ -127,7 +127,7 @@ language: ru
 
 В пати 295 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50)
 
 ![Mythical Immortal](/images/ranks/Mythical_Immortal.webp)
 
@@ -141,7 +141,7 @@ language: ru
 
 В пати 320 ₽/⭐
 
-[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
+[Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100)
 
 ![Rising](/images/ranks/rising.webp)
 

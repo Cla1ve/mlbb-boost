@@ -346,7 +346,7 @@ Fanny leaps at the target enemy hero or Creep with her blades, dealing 400 (+200
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Fanny)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=17)
 
-**Rank up on Fanny**The calculator shows the price
+**How much is a boost on Fanny?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

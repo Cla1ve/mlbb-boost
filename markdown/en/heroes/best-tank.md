@@ -580,9 +580,9 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/zilong.webp)Zilong5 of 25](https://boostmlbb.ru/en/heroes/zilong.html)
 6.  [![](/images/heroes/argus.webp)Argus4 of 25](https://boostmlbb.ru/en/heroes/argus.html)
 
-**We can rank up on any of the tanks**The calculator shows the price
+**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
+[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
 
 ## Frequently asked questions
 

@@ -356,7 +356,7 @@ D
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/pharsa)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=52)
 
-**Поднимем ранг на герое «Фаша»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Фаша»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

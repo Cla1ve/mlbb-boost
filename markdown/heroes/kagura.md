@@ -347,7 +347,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/kagura)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=25)
 
-**Поднимем ранг на герое «Кагура»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Кагура»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

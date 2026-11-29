@@ -373,7 +373,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/argus)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=45)
 
-**Поднимем ранг на герое «Аргус»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Аргус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

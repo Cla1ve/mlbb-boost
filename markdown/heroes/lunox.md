@@ -364,7 +364,7 @@ B
 
 [Читать полную историю ↗](https://kazukiofficial.com/stories/lunox)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=68)
 
-**Поднимем ранг на герое «Люнокс»**Цена считается в калькуляторе
+**Сколько стоит буст на герое «Люнокс»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
 [Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
 

@@ -347,7 +347,7 @@ Terizla jumps to the designated area, dealing 300 (+100% Total Physical Attack) 
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Terizla)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=82)
 
-**Rank up on Terizla**The calculator shows the price
+**How much is a boost on Terizla?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 

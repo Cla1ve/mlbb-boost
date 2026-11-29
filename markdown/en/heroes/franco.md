@@ -345,7 +345,7 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 [Read the full story ↗](https://play.mobilelegends.com/lore/hero/Franco)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=10)
 
-**Rank up on Franco**The calculator shows the price
+**How much is a boost on Franco?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
 [Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 
