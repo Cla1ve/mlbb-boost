@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB roamers
 
-34 heroes · Updated 27 November
+34 heroes · Updated 28 November
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Marcel, Kalea and Carmilla lead the roamers right now. Marcel wins 56.9% of Mythical Glory games over 7 days and is banned in 69.9% of them. The list has 34 heroes, 8 of them in tier S or A.
+Marcel, Kalea and Carmilla lead the roamers right now. Marcel wins 56.9% of Mythical Glory games over 7 days and is banned in 69.8% of them. The list has 34 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-69.9%
+69.8%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Win rate
 
-51.8%
+51.9%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-37.4%
+37.3%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0.4%
 
-69.9%
+69.8%
 
-87.7%
+90.5%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-51.8%
+51.9%
 
 0.9%
 
 14.5%
 
-99.7%
+99.8%
 
 3
 
@@ -235,9 +235,9 @@ S
 
 1.6%
 
-37.4%
+37.3%
 
-54.1%
+54.5%
 
 4
 
@@ -249,9 +249,9 @@ S
 
 1.7%
 
-56.9%
+57.0%
 
-38.0%
+40.8%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 A
 
-48.9%
+49.0%
 
 1.0%
 
-8.0%
+7.9%
 
-75.1%
+75.3%
 
 6
 
@@ -277,9 +277,9 @@ A
 
 0.7%
 
-35.1%
+34.8%
 
-26.6%
+24.4%
 
 7
 
@@ -291,9 +291,9 @@ A
 
 0.6%
 
-32.9%
+33.1%
 
-14.9%
+11.1%
 
 8
 
@@ -305,9 +305,9 @@ A
 
 1.3%
 
-10.3%
+10.4%
 
-11.3%
+11.7%
 
 9
 
@@ -319,9 +319,9 @@ B
 
 0.9%
 
-30.6%
+30.3%
 
-0.7%
+0.5%
 
 10
 
@@ -333,7 +333,7 @@ B
 
 1.3%
 
-14.2%
+14.3%
 
 —
 
@@ -347,25 +347,11 @@ B
 
 0.9%
 
-13.9%
+14.3%
 
-5.2%
+3.8%
 
 12
-
-[![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
-
-B
-
-53.3%
-
-0.8%
-
-8.8%
-
-7.7%
-
-13
 
 [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
@@ -375,9 +361,23 @@ B
 
 1.9%
 
-11.1%
+11.2%
 
-0.3%
+0.2%
+
+13
+
+[![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+
+B
+
+53.4%
+
+0.8%
+
+8.6%
+
+5.0%
 
 14
 
@@ -385,13 +385,13 @@ B
 
 B
 
-49.9%
+50.0%
 
 1.5%
 
-5.2%
+5.3%
 
-2.7%
+5.5%
 
 15
 
@@ -405,7 +405,7 @@ B
 
 1.9%
 
-24.4%
+23.9%
 
 16
 
@@ -417,9 +417,9 @@ B
 
 0.6%
 
-4.1%
+4.2%
 
-3.6%
+2.9%
 
 17
 
@@ -431,7 +431,7 @@ B
 
 0.3%
 
-5.5%
+5.6%
 
 —
 
@@ -441,11 +441,11 @@ B
 
 B
 
-45.1%
+45.2%
 
 1.7%
 
-5.0%
+5.1%
 
 —
 
@@ -459,9 +459,9 @@ C
 
 0.4%
 
-4.2%
+4.3%
 
-3.5%
+2.8%
 
 20
 
@@ -469,15 +469,29 @@ C
 
 C
 
-44.2%
+44.3%
 
 0.3%
 
 0.1%
 
-16.3%
+18.1%
 
 21
+
+[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+
+C
+
+48.1%
+
+0.5%
+
+0.7%
+
+—
+
+22
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
@@ -487,21 +501,7 @@ C
 
 0.4%
 
-2.3%
-
-—
-
-22
-
-[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
-
-C
-
-48.0%
-
-0.5%
-
-0.7%
+2.4%
 
 —
 
@@ -535,34 +535,6 @@ C
 
 25
 
-[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
-
-D
-
-49.0%
-
-0.1%
-
-0.1%
-
-3.0%
-
-26
-
-[![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
-
-C
-
-47.0%
-
-0.3%
-
-0.1%
-
-2.5%
-
-27
-
 [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 D
@@ -573,9 +545,23 @@ D
 
 0.4%
 
-0.5%
+0.4%
 
-28
+26
+
+[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+
+D
+
+49.0%
+
+0.1%
+
+0.1%
+
+2.4%
+
+27
 
 [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
@@ -587,7 +573,21 @@ C
 
 0.5%
 
-1.3%
+1.0%
+
+28
+
+[![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+
+C
+
+47.0%
+
+0.3%
+
+0.1%
+
+1.4%
 
 29
 
@@ -609,7 +609,7 @@ C
 
 D
 
-52.5%
+52.6%
 
 0.1%
 
@@ -618,34 +618,6 @@ D
 —
 
 31
-
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
-
-D
-
-44.0%
-
-0.2%
-
-0.2%
-
-2.3%
-
-32
-
-[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
-
-D
-
-48.1%
-
-0.1%
-
-0.2%
-
-1.8%
-
-33
 
 [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
@@ -659,6 +631,34 @@ C
 
 —
 
+32
+
+[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+
+D
+
+48.3%
+
+0.1%
+
+0.2%
+
+1.1%
+
+33
+
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+
+D
+
+44.0%
+
+0.2%
+
+0.2%
+
+1.2%
+
 34
 
 [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
@@ -671,7 +671,7 @@ D
 
 0.1%
 
-1.3%
+1.0%
 
 ## What they build most
 
@@ -690,7 +690,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 1.  [![](/images/heroes/minotaur.webp)Minotaur54.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/rafaela.webp)Rafaela54.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
-3.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
+3.  [![](/images/heroes/khufra.webp)Khufra54.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 4.  [![](/images/heroes/floryn.webp)Floryn54.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 5.  [![](/images/heroes/atlas.webp)Atlas53.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/hilda.webp)Hilda53.1%](https://boostmlbb.ru/en/heroes/hilda.html)
@@ -701,10 +701,10 @@ How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/johnson.webp)Johnson8 of 34](https://boostmlbb.ru/en/heroes/johnson.html)
 2.  [![](/images/heroes/helcurt.webp)Helcurt6 of 34](https://boostmlbb.ru/en/heroes/helcurt.html)
-3.  [![](/images/heroes/saber.webp)Saber6 of 34](https://boostmlbb.ru/en/heroes/saber.html)
-4.  [![](/images/heroes/zilong.webp)Zilong6 of 34](https://boostmlbb.ru/en/heroes/zilong.html)
-5.  [![](/images/heroes/alice.webp)Alice5 of 34](https://boostmlbb.ru/en/heroes/alice.html)
-6.  [![](/images/heroes/natalia.webp)Natalia5 of 34](https://boostmlbb.ru/en/heroes/natalia.html)
+3.  [![](/images/heroes/natalia.webp)Natalia6 of 34](https://boostmlbb.ru/en/heroes/natalia.html)
+4.  [![](/images/heroes/saber.webp)Saber6 of 34](https://boostmlbb.ru/en/heroes/saber.html)
+5.  [![](/images/heroes/zilong.webp)Zilong6 of 34](https://boostmlbb.ru/en/heroes/zilong.html)
+6.  [![](/images/heroes/alice.webp)Alice5 of 34](https://boostmlbb.ru/en/heroes/alice.html)
 
 **We can rank up on any of the roamers**The calculator shows the price
 
@@ -714,7 +714,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best roamer in MLBB right now?
 
-Marcel: tier S, 56.9% win rate, banned in 69.9% of Mythical Glory games over 7 days. Kalea and Carmilla follow. Data as of 27 November 2026.
+Marcel: tier S, 56.9% win rate, banned in 69.8% of Mythical Glory games over 7 days. Kalea and Carmilla follow. Data as of 28 November 2026.
 
 Which of the roamers should a beginner pick?
 
@@ -722,11 +722,11 @@ Carmilla, Belerick and Tigreal are the easiest to play: their difficulty on the 
 
 Which roamers get banned most?
 
-Marcel (69.9%), Belerick (56.9%) and Carmilla (37.4%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Marcel (69.8%), Belerick (57.0%) and Carmilla (37.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many roamers are there in Mobile Legends?
 
-34 of 133 heroes as of 27 November 2026. The list has every hero that plays roam, according to the game.
+34 of 133 heroes as of 28 November 2026. The list has every hero that plays roam, according to the game.
 
 Which items do roamers build most often?
 

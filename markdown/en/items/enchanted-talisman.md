@@ -1,6 +1,6 @@
 ---
 title: "Enchanted Talisman MLBB: 2,070 gold, recipe and effect | MLBB Boost"
-description: "Enchanted Talisman in Mobile Legends: +75 Magic Power, +300 HP, +15% Cooldown Reduction. Unique passive Mana Spring. Builds from Tome of Evil, Magic Wand and Magic Necklace. Built by Esmeralda, Estes and Rafaela."
+description: "Enchanted Talisman in Mobile Legends: +75 Magic Power, +300 HP, +15% Cooldown Reduction. Unique passive Mana Spring. Builds from Tome of Evil, Magic Wand and Magic Necklace. Built by Esmeralda, Estes and Lylia."
 canonical: https://boostmlbb.ru/en/items/enchanted-talisman.html
 language: en
 ---
@@ -54,15 +54,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.4%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
 -   [![](/images/heroes/estes.webp)Estes58.9%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela57.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/angela.webp)Angela56.7%](https://boostmlbb.ru/en/heroes/angela.html#build)
--   [![](/images/heroes/xavier.webp)Xavier59.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/lylia.webp)Lylia52.4%](https://boostmlbb.ru/en/heroes/lylia.html#build)
+-   [![](/images/heroes/xavier.webp)Xavier59.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/angela.webp)Angela56.7%](https://boostmlbb.ru/en/heroes/angela.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela57.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.9%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/cecilion.webp)Cecilion55.4%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis54.1%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda52.4%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.0%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda52.4%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 
 ## Story
 
@@ -92,4 +92,4 @@ What does Enchanted Talisman give?
 
 Which heroes build Enchanted Talisman?
 
-It is in the popular ranked builds of 11 heroes, among them Esmeralda, Estes, Rafaela, Angela, Xavier and Lylia.
+It is in the popular ranked builds of 11 heroes, among them Esmeralda, Estes, Lylia, Xavier, Angela and Rafaela.

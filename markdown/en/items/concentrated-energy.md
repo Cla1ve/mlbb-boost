@@ -53,8 +53,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/cyclops.webp)Cyclops57.9%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca55.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/julian.webp)Julian52.8%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/joy.webp)Joy54.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
 
 ## Story

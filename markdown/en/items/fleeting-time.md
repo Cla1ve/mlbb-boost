@@ -54,8 +54,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/tigreal.webp)Tigreal48.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson52.3%](https://boostmlbb.ru/en/heroes/johnson.html#build)
 -   [![](/images/heroes/akai.webp)Akai55.3%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/chip.webp)Chip53.0%](https://boostmlbb.ru/en/heroes/chip.html#build)
 -   [![](/images/heroes/franco.webp)Franco44.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/chip.webp)Chip53.0%](https://boostmlbb.ru/en/heroes/chip.html#build)
 
 ## Story
 

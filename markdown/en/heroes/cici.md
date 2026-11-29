@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.42% win rate, tier B."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.38% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -41,9 +41,19 @@ Ban rate
 -   Damage
 -   Regen
 
+### Win rate by rank, 30 days
+
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ### Places in the rankings
 
@@ -319,7 +329,7 @@ During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the 
 
 ### Who counters Cici
 
-[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Who Cici counters
 
@@ -345,7 +355,7 @@ During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the 
 
 Who counters Cici in MLBB?
 
-Over the last 30 days the toughest opponents are Balmond, Thamuz, Alice, Hylos and Belerick.
+Over the last 30 days the toughest opponents are Thamuz, Balmond, Alice, Hylos and Belerick.
 
 How do you play Cici?
 
@@ -353,7 +363,7 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even t
 
 What is Cici’s win rate right now?
 
-48.42% at Mythical Glory over the last 7 days and 49.28% across all ranks over 30 days, as of 27 November 2026.
+48.38% at Mythical Glory over the last 7 days and 49.26% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Cici play?
 
@@ -361,7 +371,7 @@ Fighter, played in the EXP Lane.
 
 Is Cici strong in the current meta?
 
-Tier B, #29 of 133 heroes and #10 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 48.4% win rate. In professional games over the last month the hero is drafted in 40.8% of them.
+Tier B, #34 of 133 heroes and #10 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 48.4% win rate. In professional games over the last month the hero is drafted in 33.9% of them.
 
 What is the best build for Cici?
 

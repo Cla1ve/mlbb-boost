@@ -21,11 +21,11 @@ A
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
-8,3%
+8,2%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -41,6 +41,16 @@ A
 -   Рывок
 -   Регенерация
 
+### Победы по рангам, 30 дней
+
+1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
@@ -48,8 +58,8 @@ A
 ### Места в рейтингах
 
 -   [Лучшие лесники MLBB**6 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие маги MLBB**1 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие танки MLBB**5 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+-   [Лучшие маги MLBB**2 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
+-   [Лучшие танки MLBB**6 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
 
 ## Сборка
 
@@ -363,7 +373,7 @@ A
 
 Какой процент побед у Алисы сейчас?
 
-50,31% в Мифической славе за последние 7 дней и 50,58% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+50,31% в Мифической славе за последние 7 дней и 50,56% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Алисы?
 
@@ -371,7 +381,7 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 13-е место из 133 героев и 5-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 8,3% матчей, 50,3% побед. В профессиональных матчах за месяц героя драфтуют в 57,7% катков.
+Тир A, 14-е место из 133 героев и 6-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 8,2% матчей, 50,3% побед. В профессиональных матчах за месяц героя драфтуют в 59,9% катков.
 
 Какая сборка на Алису лучшая?
 

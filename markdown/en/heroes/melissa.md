@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.42% win rate, tier B."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.41% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -41,13 +41,23 @@ Ban rate
 -   Finisher
 -   Damage
 
+### Win rate by rank, 30 days
+
+1.  **47.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ### Places in the rankings
 
--   [Best MLBB marksmen**11 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [Best MLBB marksmen**9 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 ## Build
 
@@ -381,7 +391,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-52.42% at Mythical Glory over the last 7 days and 50.46% across all ranks over 30 days, as of 27 November 2026.
+52.41% at Mythical Glory over the last 7 days and 50.53% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Melissa play?
 
@@ -389,7 +399,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier B, #59 of 133 heroes and #11 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 52.4% win rate. In professional games over the last month the hero is drafted in 11.0% of them.
+Tier B, #51 of 133 heroes and #9 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 52.4% win rate. In professional games over the last month the hero is drafted in 19.0% of them.
 
 What is the best build for Melissa?
 

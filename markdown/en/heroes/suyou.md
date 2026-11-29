@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.40% win rate, tier B."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.37% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Suyou
 
-B
+A
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.6%
+1.7%
 
 Ban rate
 
@@ -40,6 +40,16 @@ Ban rate
 
 -   Chase
 -   Burst
+
+### Win rate by rank, 30 days
+
+1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
 
 ### More fighters on this lane
 
@@ -361,7 +371,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.40% at Mythical Glory over the last 7 days and 49.68% across all ranks over 30 days, as of 27 November 2026.
+49.37% at Mythical Glory over the last 7 days and 49.67% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Suyou play?
 
@@ -369,7 +379,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier B, #27 of 133 heroes and #8 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.0% of matches, 49.4% win rate. In professional games over the last month the hero is drafted in 25.3% of them.
+Tier A, #27 of 133 heroes and #8 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.0% of matches, 49.4% win rate. In professional games over the last month the hero is drafted in 26.8% of them.
 
 What is the best build for Suyou?
 

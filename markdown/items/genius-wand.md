@@ -1,6 +1,6 @@
 ---
 title: "Палочка гения в MLBB: цена 2000, сборка и эффект | MLBB Boost"
-description: "Палочка гения (Genius Wand) в Mobile Legends: +10 магическое проникновение, +75 магическая сила, +5% скорость передвижения. Пассивка «Магия». Собирается из: Иноземная маска и Волшебная палочка. Собирают Эйдора, Харли и Люнокс."
+description: "Палочка гения (Genius Wand) в Mobile Legends: +10 магическое проникновение, +75 магическая сила, +5% скорость передвижения. Пассивка «Магия». Собирается из: Иноземная маска и Волшебная палочка. Собирают Эйдора, Люнокс и Харли."
 canonical: https://boostmlbb.ru/items/genius-wand.html
 language: ru
 ---
@@ -47,8 +47,8 @@ Genius Wand
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/eudora.webp)Эйдора54,1%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/harley.webp)Харли48,9%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс53,9%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/harley.webp)Харли48,9%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/kagura.webp)Кагура54,7%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита56,6%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,5%](https://boostmlbb.ru/heroes/gusion.html#build)
@@ -91,4 +91,4 @@ Genius Wand
 
 Каким героям собирать «Палочка гения»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Харли, Люнокс, Кагура, Кадита и Госсен.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Люнокс, Харли, Кагура, Кадита и Госсен.

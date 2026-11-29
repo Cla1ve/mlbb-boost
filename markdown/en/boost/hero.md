@@ -195,6 +195,34 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+D
+
+Booster
+
+Dere
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+StartМифическая слава, 58⭐
+
+TargetМифическая слава, 74⭐
+
+быстро, качественно, все супер🫶
+
+HeroКсавьер, Сесилион, Новария
+
+Time6ч 15м после оплаты
+
+28 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2311)
+
 V
 
 Booster
@@ -250,34 +278,6 @@ Time5ч 2м после оплаты
 25 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2297)
-
-C
-
-Booster
-
-Chenger
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-StartМифическая слава, 61⭐
-
-TargetМифическая слава, 70⭐
-
-Всё выполнено в срок, качественно. Бустер вежливый
-
-HeroКсавьер
-
-Time3ч 53м после оплаты
-
-15 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2249)
 
 ## What your hero costs
 

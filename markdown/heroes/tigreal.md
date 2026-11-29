@@ -1,6 +1,6 @@
 ---
 title: "Тигрил MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,13% побед, тир B."
+description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,16% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/tigreal.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-45,1%
+45,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-5,0%
+5,1%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -39,6 +39,16 @@ B
 -   Сложность**10**
 
 -   Массовый контроль
+
+### Победы по рангам, 30 дней
+
+1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
 
 ### Другие танки этой линии
 
@@ -322,11 +332,11 @@ B
 
 ### Кто контрит Тигрила
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### Кого контрит Тигрил
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Скины Тигрила
 
@@ -348,7 +358,7 @@ B
 
 Кто контрит Тигрила в MLBB?
 
-За последние 30 дней Тигрила чаще всего обыгрывают Эстес, Зилонг, Алукард, Лесли и Франко.
+За последние 30 дней Тигрила чаще всего обыгрывают Эстес, Зилонг, Лесли, Франко и Алукард.
 
 Как играть за Тигрила?
 
@@ -356,7 +366,7 @@ B
 
 Какой процент побед у Тигрила сейчас?
 
-45,13% в Мифической славе за последние 7 дней и 45,32% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+45,16% в Мифической славе за последние 7 дней и 45,33% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Тигрила?
 
@@ -364,7 +374,7 @@ B
 
 Стоит ли брать Тигрила в текущей мете?
 
-Тир B, 69-е место из 133 героев и 12-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,0% матчей, 45,1% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 64-е место из 133 героев и 12-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,1% матчей, 45,2% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Тигрила лучшая?
 

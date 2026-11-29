@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.89% win rate, tier C."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.94% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -41,9 +41,19 @@ Ban rate
 -   Burst
 -   Crowd Control
 
+### Win rate by rank, 30 days
+
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ### Places in the rankings
 
@@ -319,7 +329,7 @@ Terizla jumps to the designated area, dealing 300 (+100% Total Physical Attack) 
 
 ### Who counters Terizla
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ### Who Terizla counters
 
@@ -345,7 +355,7 @@ Terizla jumps to the designated area, dealing 300 (+100% Total Physical Attack) 
 
 Who counters Terizla in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Phoveus, Popol and Kupa, Odette and Lolita.
+Over the last 30 days the toughest opponents are Argus, Phoveus, Popol and Kupa, Odette and Tigreal.
 
 How do you play Terizla?
 
@@ -353,7 +363,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-49.89% at Mythical Glory over the last 7 days and 50.60% across all ranks over 30 days, as of 27 November 2026.
+49.94% at Mythical Glory over the last 7 days and 50.61% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Terizla play?
 
@@ -361,7 +371,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Terizla strong in the current meta?
 
-Tier C, #108 of 133 heroes and #19 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 0.5% of them.
+Tier C, #108 of 133 heroes and #19 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 0.4% of them.
 
 What is the best build for Terizla?
 

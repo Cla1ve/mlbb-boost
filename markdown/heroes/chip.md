@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,13% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,25% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,1%
+48,3%
 
 Выбор
 
@@ -41,13 +41,23 @@ D
 -   Поддержка
 -   Массовый контроль
 
+### Победы по рангам, 30 дней
+
+1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Места в рейтингах
 
--   [Лучшие танки MLBB**23 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+-   [Лучшие танки MLBB**24 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
 -   [Лучшие роумеры MLBB**32 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
 
 ## Сборка
@@ -331,7 +341,7 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Чип
 
@@ -357,7 +367,7 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Селена, Валентина и Флорин.
+За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Селена, Наталья и Матильда.
 
 Как играть за Чипа?
 
@@ -365,7 +375,7 @@ D
 
 Какой процент побед у Чипа сейчас?
 
-48,13% в Мифической славе за последние 7 дней и 47,60% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,25% в Мифической славе за последние 7 дней и 47,62% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -373,7 +383,7 @@ D
 
 Стоит ли брать Чипа в текущей мете?
 
-Тир D, 129-е место из 133 героев и 23-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 48,1% побед. В профессиональных матчах за месяц героя драфтуют в 1,8% катков.
+Тир D, 129-е место из 133 героев и 24-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 1,1% катков.
 
 Какая сборка на Чипа лучшая?
 

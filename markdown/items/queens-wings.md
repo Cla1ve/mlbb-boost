@@ -57,15 +57,15 @@ Queen's Wings
 -   [![](/images/heroes/barats.webp)Бартс59,4%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё53,5%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас54,9%](https://boostmlbb.ru/heroes/lukas.html#build)
--   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Чонг55,1%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра57,3%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус57,1%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп61,9%](https://boostmlbb.ru/heroes/cyclops.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин61,1%](https://boostmlbb.ru/heroes/fredrinn.html#build)
--   [![](/images/heroes/alpha.webp)Альфа55,0%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача55,0%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/alpha.webp)Альфа55,0%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/thamuz.webp)Тамуз57,1%](https://boostmlbb.ru/heroes/thamuz.html#build)
 -   [![](/images/heroes/terizla.webp)Тэризла57,1%](https://boostmlbb.ru/heroes/terizla.html#build)
 -   [![](/images/heroes/ruby.webp)Руби56,7%](https://boostmlbb.ru/heroes/ruby.html#build)
@@ -101,4 +101,4 @@ Queen's Wings
 
 Каким героям собирать «Крылья королевы»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Хирара, Бартс, Су Ё, Лукас, Сора и Рафаэль.
+Предмет есть в популярных сборках 19 героев в рейтинге, среди них Хирара, Бартс, Су Ё, Лукас, Чонг и Рафаэль.

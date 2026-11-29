@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.36% win rate, tier C."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.31% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.4%
+52.3%
 
 Pick rate
 
@@ -43,17 +43,17 @@ Ban rate
 
 ### Win rate by rank, 30 days
 
-1.  **53.6%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
-3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **53.7%**![](/images/ranks/Epic.webp)Epic
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
+3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 Dashed line: 50% win rate
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ### Places in the rankings
 
@@ -335,11 +335,11 @@ Cooldown **40 s**
 
 ### Who counters Edith
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
 
 ### Who Edith counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Edith skins
 
@@ -361,7 +361,7 @@ Cooldown **40 s**
 
 Who counters Edith in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Harith, Silvanna, Faramis and Claude.
+Over the last 30 days the toughest opponents are Alice, Silvanna, Harith, Faramis and Claude.
 
 How do you play Edith?
 
@@ -369,7 +369,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.36% at Mythical Glory over the last 7 days and 52.79% across all ranks over 30 days, as of 27 November 2026.
+52.31% at Mythical Glory over the last 7 days and 52.83% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Edith play?
 
@@ -377,7 +377,7 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier C, #101 of 133 heroes and #17 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 52.4% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #102 of 133 heroes and #17 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 52.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Edith?
 

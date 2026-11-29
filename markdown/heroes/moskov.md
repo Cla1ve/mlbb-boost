@@ -1,6 +1,6 @@
 ---
 title: "Москов MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 51,36% побед, тир B."
+description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 51,34% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/moskov.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-51,4%
+51,3%
 
 Выбор
 
@@ -41,13 +41,23 @@ B
 -   Добивание
 -   Преследование
 
+### Победы по рангам, 30 дней
+
+1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ### Места в рейтингах
 
--   [Лучшие стрелки MLBB**8 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [Лучшие стрелки MLBB**10 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
 
 ## Сборка
 
@@ -356,7 +366,7 @@ B
 
 Какой процент побед у Москова сейчас?
 
-51,36% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+51,34% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -364,7 +374,7 @@ B
 
 Стоит ли брать Москова в текущей мете?
 
-Тир B, 49-е место из 133 героев и 8-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,4% побед. В профессиональных матчах за месяц героя драфтуют в 7,5% катков.
+Тир B, 52-е место из 133 героев и 10-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,3% побед. В профессиональных матчах за месяц героя драфтуют в 7,6% катков.
 
 Какая сборка на Москова лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 48,31% побед, тир B."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 48,33% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -41,14 +41,24 @@ B
 -   Разрушительный урон
 -   Поук
 
+### Победы по рангам, 30 дней
+
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Места в рейтингах
 
--   [Лучшие маги MLBB**15 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**13 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+-   [Лучшие маги MLBB**14 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
+-   [Лучшие мидеры MLBB**12 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
 
 ## Сборка
 
@@ -317,7 +327,7 @@ B
 
 ### Кто контрит Новарию
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ## Скины Новарии
 
@@ -339,7 +349,7 @@ B
 
 Кто контрит Новарию в MLBB?
 
-За последние 30 дней Новарию чаще всего обыгрывают Дигги, Валир, Бэйн, Ханаби и Ло Йи.
+За последние 30 дней Новарию чаще всего обыгрывают Дигги, Валир, Ханаби, Ло Йи и Бэйн.
 
 Как играть за Новарию?
 
@@ -347,7 +357,7 @@ B
 
 Какой процент побед у Новарии сейчас?
 
-48,31% в Мифической славе за последние 7 дней и 49,37% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,33% в Мифической славе за последние 7 дней и 49,34% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Новарии?
 
@@ -355,7 +365,7 @@ B
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир B, 60-е место из 133 героев и 15-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 4,5% катков.
+Тир B, 59-е место из 133 героев и 14-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 3,6% катков.
 
 Какая сборка на Новарию лучшая?
 

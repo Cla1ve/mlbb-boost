@@ -1,6 +1,6 @@
 ---
 title: "Ксавьер MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 53,25% побед, тир B."
+description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 53,17% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/xavier.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,3%
+53,2%
 
 Выбор
 
@@ -41,14 +41,24 @@ B
 -   Урон
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ### Места в рейтингах
 
--   [Лучшие маги MLBB**9 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**7 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+-   [Лучшие маги MLBB**10 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
+-   [Лучшие мидеры MLBB**8 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
 
 ## Сборка
 
@@ -324,7 +334,7 @@ B
 
 ### Кто контрит Ксавьера
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### Кого контрит Ксавьер
 
@@ -350,7 +360,7 @@ B
 
 Кто контрит Ксавьера в MLBB?
 
-За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Пополь и Купа, Атлас, Глу и Кармилла.
+За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Пополь и Купа, Атлас, Глу и Уранус.
 
 Как играть за Ксавьера?
 
@@ -358,7 +368,7 @@ B
 
 Какой процент побед у Ксавьера сейчас?
 
-53,25% в Мифической славе за последние 7 дней и 52,08% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+53,17% в Мифической славе за последние 7 дней и 52,14% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Ксавьера?
 
@@ -366,7 +376,7 @@ B
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир B, 36-е место из 133 героев и 9-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,5% матчей, 53,3% побед. В профессиональных матчах за месяц героя драфтуют в 1,0% катков.
+Тир B, 36-е место из 133 героев и 10-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,5% матчей, 53,2% побед. В профессиональных матчах за месяц героя драфтуют в 2,6% катков.
 
 Какая сборка на Ксавьера лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,05% побед, тир C."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,11% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,0%
+48,1%
 
 Выбор
 
@@ -44,8 +44,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -58,7 +58,7 @@ C
 ### Места в рейтингах
 
 -   [Лучшие танки MLBB**16 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**22 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+-   [Лучшие роумеры MLBB**21 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
 
 ## Сборка
 
@@ -330,7 +330,7 @@ C
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Джонсон
 
@@ -356,7 +356,7 @@ C
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Дариус и Франко.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Дариус и Валентина.
 
 Как играть за Джонсона?
 
@@ -364,7 +364,7 @@ C
 
 Какой процент побед у Джонсона сейчас?
 
-48,05% в Мифической славе за последние 7 дней и 49,44% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,11% в Мифической славе за последние 7 дней и 49,48% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -372,7 +372,7 @@ C
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир C, 100-е место из 133 героев и 16-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 48,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 100-е место из 133 героев и 16-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 48,1% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Джонсона лучшая?
 

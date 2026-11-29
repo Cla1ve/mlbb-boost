@@ -41,9 +41,19 @@ Ban rate
 -   Finisher
 -   Burst
 
+### Win rate by rank, 30 days
+
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Places in the rankings
 
@@ -321,7 +331,7 @@ During this time, she gains 30 Movement Speed, generates Jungle Heart faster, an
 
 ### Who counters Irithel
 
-[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Irithel counters
 
@@ -347,7 +357,7 @@ During this time, she gains 30 Movement Speed, generates Jungle Heart faster, an
 
 Who counters Irithel in MLBB?
 
-Over the last 30 days the toughest opponents are Yin, Wanwan, Beatrix, Benedetta and Marcel.
+Over the last 30 days the toughest opponents are Yin, Wanwan, Beatrix, Benedetta and X.Borg.
 
 How do you play Irithel?
 
@@ -355,7 +365,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-53.29% at Mythical Glory over the last 7 days and 52.85% across all ranks over 30 days, as of 27 November 2026.
+53.29% at Mythical Glory over the last 7 days and 52.86% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Irithel play?
 
@@ -363,7 +373,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier C, #78 of 133 heroes and #15 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 53.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #74 of 133 heroes and #15 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 53.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Irithel?
 

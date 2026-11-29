@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,28% побед, тир B."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,24% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-51,3%
+51,2%
 
 Выбор
 
@@ -53,7 +53,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ### Места в рейтингах
 
@@ -368,7 +368,7 @@ B
 
 Какой процент побед у Гвиневры сейчас?
 
-51,28% в Мифической славе за последние 7 дней и 51,23% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+51,24% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -376,7 +376,7 @@ B
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир B, 53-е место из 133 героев и 16-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,3% матчей, 51,3% побед. В профессиональных матчах за месяц героя драфтуют в 3,4% катков.
+Тир B, 54-е место из 133 героев и 16-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,3% матчей, 51,2% побед. В профессиональных матчах за месяц героя драфтуют в 2,7% катков.
 
 Какая сборка на Гвиневру лучшая?
 

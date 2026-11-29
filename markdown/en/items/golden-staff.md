@@ -53,9 +53,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/freya.webp)Freya60.0%](https://boostmlbb.ru/en/heroes/freya.html#build)
 -   [![](/images/heroes/sun.webp)Sun58.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.5%](https://boostmlbb.ru/en/heroes/claude.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa54.4%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar58.9%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie55.9%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo53.8%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
@@ -88,4 +88,4 @@ What does Golden Staff give?
 
 Which heroes build Golden Staff?
 
-It is in the popular ranked builds of 9 heroes, among them Freya, Sun, Hanabi, Moskov, Claude and Melissa.
+It is in the popular ranked builds of 9 heroes, among them Freya, Sun, Hanabi, Claude, Melissa and Moskov.

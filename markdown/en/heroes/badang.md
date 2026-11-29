@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.92% win rate, tier B."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.96% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.9%
+50.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.2%
+5.3%
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
@@ -41,9 +41,19 @@ Ban rate
 -   Charge
 -   Burst
 
+### Win rate by rank, 30 days
+
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ### Places in the rankings
 
@@ -354,7 +364,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-49.92% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 27 November 2026.
+49.96% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Badang play?
 
@@ -362,7 +372,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier B, #43 of 133 heroes and #13 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 5.2% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 2.7% of them.
+Tier B, #44 of 133 heroes and #13 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 5.3% of matches, 50.0% win rate. In professional games over the last month the hero is drafted in 5.5% of them.
 
 What is the best build for Badang?
 

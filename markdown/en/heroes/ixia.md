@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.57% win rate, tier C."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.54% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.6%
+50.5%
 
 Pick rate
 
@@ -41,9 +41,19 @@ Ban rate
 -   Finisher
 -   Damage
 
+### Win rate by rank, 30 days
+
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Places in the rankings
 
@@ -363,7 +373,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.57% at Mythical Glory over the last 7 days and 50.13% across all ranks over 30 days, as of 27 November 2026.
+50.54% at Mythical Glory over the last 7 days and 50.13% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Ixia play?
 
@@ -371,7 +381,7 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier C, #75 of 133 heroes and #14 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 50.6% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #73 of 133 heroes and #14 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 50.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Ixia?
 

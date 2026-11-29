@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,80% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,77% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -41,16 +41,26 @@ B
 -   Разрушительный урон
 -   Поук
 
+### Победы по рангам, 30 дней
+
+1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ### Места в рейтингах
 
--   [Лучшие лесники MLBB**11 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие маги MLBB**11 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие убийцы MLBB**9 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие мидеры MLBB**9 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+-   [Лучшие лесники MLBB**12 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [Лучшие маги MLBB**12 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
+-   [Лучшие убийцы MLBB**10 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [Лучшие мидеры MLBB**10 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
 
 ## Сборка
 
@@ -358,7 +368,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,80% в Мифической славе за последние 7 дней и 48,29% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,77% в Мифической славе за последние 7 дней и 48,30% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -366,7 +376,7 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 44-е место из 133 героев и 9-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,8% матчей, 48,8% побед. В профессиональных матчах за месяц героя драфтуют в 22,9% катков.
+Тир B, 48-е место из 133 героев и 10-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,8% матчей, 48,8% побед. В профессиональных матчах за месяц героя драфтуют в 23,2% катков.
 
 Какая сборка на Харли лучшая?
 

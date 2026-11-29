@@ -25,7 +25,7 @@ B
 
 Баны
 
-1,8%
+1,9%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -41,14 +41,24 @@ B
 -   Разрушительный урон
 -   Магический урон
 
+### Победы по рангам, 30 дней
+
+1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 ### Места в рейтингах
 
--   [Лучшие лесники MLBB**17 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**16 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [Лучшие лесники MLBB**16 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [Лучшие убийцы MLBB**14 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [Лучшие мидеры MLBB**15 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
 
 ## Сборка
@@ -266,7 +276,7 @@ B
 
 ### Кто контрит Госсена
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Кого контрит Госсен
 
@@ -292,7 +302,7 @@ B
 
 Кто контрит Госсена в MLBB?
 
-За последние 30 дней Госсена чаще всего обыгрывают Эймон, Ив, Валир, Икс.Борг и Наталья.
+За последние 30 дней Госсена чаще всего обыгрывают Эймон, Валир, Ив, Икс.Борг и Наталья.
 
 Как играть за Госсена?
 
@@ -300,7 +310,7 @@ B
 
 Какой процент побед у Госсена сейчас?
 
-48,93% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,93% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -308,7 +318,7 @@ B
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир B, 68-е место из 133 героев и 16-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,8% матчей, 48,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 65-е место из 133 героев и 14-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 48,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Госсена лучшая?
 

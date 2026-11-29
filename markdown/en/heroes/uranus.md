@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.72% win rate, tier B."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.67% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -43,7 +43,7 @@ Ban rate
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -52,7 +52,7 @@ Dashed line: 50% win rate
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Places in the rankings
 
@@ -334,7 +334,7 @@ Uranus directly gains 5 stacks of Radiance, increasing shields received and HP R
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## Uranus skins
 
@@ -364,7 +364,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.72% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 27 November 2026.
+48.67% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Uranus play?
 
@@ -372,7 +372,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier B, #40 of 133 heroes and #10 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 39.0% of them.
+Tier B, #29 of 133 heroes and #10 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 49.3% of them.
 
 What is the best build for Uranus?
 

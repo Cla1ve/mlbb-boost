@@ -41,14 +41,24 @@ Ban rate
 -   Guard
 -   Initiator
 
+### Win rate by rank, 30 days
+
+1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More tanks on this lane
 
 [![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### Places in the rankings
 
--   [Best MLBB tanks**20 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**26 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [Best MLBB tanks**21 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [Best MLBB roamers**28 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 ## Build
 
@@ -357,7 +367,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-46.97% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 27 November 2026.
+46.97% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Hylos play?
 
@@ -365,7 +375,7 @@ Tank, played on roam.
 
 Is Hylos strong in the current meta?
 
-Tier C, #117 of 133 heroes and #20 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.0% win rate. In professional games over the last month the hero is drafted in 2.5% of them.
+Tier C, #120 of 133 heroes and #21 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.0% win rate. In professional games over the last month the hero is drafted in 1.4% of them.
 
 What is the best build for Hylos?
 

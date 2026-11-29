@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.1%
+4.2%
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
@@ -47,7 +47,7 @@ Ban rate
 2.  **54.6%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **54.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **54.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 Dashed line: 50% win rate
 
@@ -332,7 +332,7 @@ Khufra pushes back all enemy targets around him toward his front (this skill can
 
 ### Who Khufra counters
 
-[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Khufra skins
 
@@ -362,7 +362,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-54.95% at Mythical Glory over the last 7 days and 54.75% across all ranks over 30 days, as of 27 November 2026.
+54.95% at Mythical Glory over the last 7 days and 54.76% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Khufra play?
 
@@ -370,7 +370,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier B, #48 of 133 heroes and #11 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 4.1% of matches, 55.0% win rate. In professional games over the last month the hero is drafted in 3.6% of them.
+Tier B, #50 of 133 heroes and #11 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 4.2% of matches, 55.0% win rate. In professional games over the last month the hero is drafted in 2.9% of them.
 
 What is the best build for Khufra?
 

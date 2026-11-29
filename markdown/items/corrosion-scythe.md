@@ -59,10 +59,10 @@ Corrosion Scythe
 -   [![](/images/heroes/obsidia.webp)Обсидия57,2%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Сан58,3%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Москов55,4%](https://boostmlbb.ru/heroes/moskov.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,5%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/argus.webp)Аргус61,5%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/moskov.webp)Москов55,4%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/argus.webp)Аргус61,5%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар58,9%](https://boostmlbb.ru/heroes/minsitthar.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия56,1%](https://boostmlbb.ru/heroes/ixia.html#build)
 -   [![](/images/heroes/karrie.webp)Кэрри55,9%](https://boostmlbb.ru/heroes/karrie.html#build)
@@ -100,4 +100,4 @@ Corrosion Scythe
 
 Каким героям собирать «Коса коррозии»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Маша, Фрейя, Обсидия, Сан, Ханаби и Москов.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Маша, Фрейя, Обсидия, Сан, Ханаби и Клауд.

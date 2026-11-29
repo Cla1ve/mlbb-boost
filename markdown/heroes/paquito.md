@@ -25,7 +25,7 @@ A
 
 Баны
 
-10,3%
+10,2%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -41,9 +41,19 @@ A
 -   Преследование
 -   Урон
 
+### Победы по рангам, 30 дней
+
+1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ### Места в рейтингах
 
@@ -361,7 +371,7 @@ A
 
 Какой процент побед у Пакито сейчас?
 
-50,16% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+50,16% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Пакито?
 
@@ -369,7 +379,7 @@ A
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир A, 11-е место из 133 героев и 5-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 10,3% матчей, 50,2% побед. В профессиональных матчах за месяц героя драфтуют в 69,3% катков.
+Тир A, 11-е место из 133 героев и 5-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 10,2% матчей, 50,2% побед. В профессиональных матчах за месяц героя драфтуют в 66,0% катков.
 
 Какая сборка на Пакито лучшая?
 

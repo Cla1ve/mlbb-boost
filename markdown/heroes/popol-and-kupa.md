@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 48,88% побед, тир C."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 49,02% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,9%
+49,0%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-0,7%
+0,6%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -43,17 +43,17 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 Пунктир: 50% побед
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ### Места в рейтингах
 
@@ -352,11 +352,11 @@ C
 
 ### Кто контрит Пополя и Купу
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 
 ### Кого контрит Пополь и Купа
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ## Скины Пополя и Купы
 
@@ -378,7 +378,7 @@ C
 
 Кто контрит Пополя и Купу в MLBB?
 
-За последние 30 дней Пополя и Купу чаще всего обыгрывают Кусака, Харли, Чан'Э, Зилонг и Селена.
+За последние 30 дней Пополя и Купу чаще всего обыгрывают Кусака, Харли, Чан'Э, Зилонг и Лесли.
 
 Как играть за Пополя и Купу?
 
@@ -386,7 +386,7 @@ C
 
 Какой процент побед у Пополя и Купы сейчас?
 
-48,88% в Мифической славе за последние 7 дней и 51,50% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+49,02% в Мифической славе за последние 7 дней и 51,38% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -394,7 +394,7 @@ C
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир C, 111-е место из 133 героев и 21-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 48,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 111-е место из 133 героев и 21-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,6% матчей, 49,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Пополя и Купу лучшая?
 

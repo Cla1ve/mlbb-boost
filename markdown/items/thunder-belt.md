@@ -51,8 +51,8 @@ Thunder Belt
 -   [![](/images/heroes/marcel.webp)Марсель64,5%](https://boostmlbb.ru/heroes/marcel.html#build)
 -   [![](/images/heroes/belerick.webp)Белерик61,4%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,6%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/kaja.webp)Кайя55,8%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус58,6%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя55,8%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/badang.webp)Баданг57,5%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,7%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус56,1%](https://boostmlbb.ru/heroes/phoveus.html#build)
@@ -61,8 +61,8 @@ Thunder Belt
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача57,3%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо53,8%](https://boostmlbb.ru/heroes/hanzo.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид55,7%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,9%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,9%](https://boostmlbb.ru/heroes/hylos.html#build)
 
 ## История
 
@@ -92,4 +92,4 @@ Thunder Belt
 
 Каким героям собирать «Штормовой пояс»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Маша, Марсель, Белерик, Сан, Кайя и Уранус.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Маша, Марсель, Белерик, Сан, Уранус и Кайя.

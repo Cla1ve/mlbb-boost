@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB assassins
 
-29 heroes · Updated 27 November
+29 heroes · Updated 28 November
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Nolan, Hirara and Paquito lead the assassins right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 41.5% of them. The list has 29 heroes, 4 of them in tier S or A.
+Nolan, Hirara and Paquito lead the assassins right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 42.3% of them. The list has 29 heroes, 5 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-41.5%
+42.3%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-84.4%
+84.3%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-10.3%
+10.2%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 2.4%
 
-41.5%
+42.3%
 
-82.8%
+80.4%
 
 2
 
@@ -221,9 +221,9 @@ S
 
 0.8%
 
-84.4%
+84.3%
 
-65.0%
+64.0%
 
 3
 
@@ -235,9 +235,9 @@ A
 
 1.4%
 
-10.3%
+10.2%
 
-69.3%
+66.0%
 
 4
 
@@ -245,27 +245,27 @@ A
 
 A
 
-48.3%
+48.4%
 
 1.4%
 
 3.4%
 
-32.9%
+33.9%
 
 5
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
-B
+A
 
 49.4%
 
-1.6%
+1.7%
 
 2.0%
 
-25.3%
+26.8%
 
 6
 
@@ -277,53 +277,11 @@ B
 
 0.9%
 
-13.9%
+14.3%
 
-5.2%
+3.8%
 
 7
-
-[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
-
-B
-
-49.5%
-
-0.9%
-
-3.1%
-
-23.7%
-
-8
-
-[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
-
-B
-
-48.7%
-
-2.0%
-
-5.5%
-
-6.8%
-
-9
-
-[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
-
-B
-
-48.8%
-
-0.7%
-
-0.8%
-
-22.9%
-
-10
 
 [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
@@ -335,7 +293,49 @@ B
 
 1.6%
 
-32.2%
+42.6%
+
+8
+
+[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+
+B
+
+48.7%
+
+2.0%
+
+5.7%
+
+5.4%
+
+9
+
+[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+
+B
+
+49.5%
+
+0.9%
+
+3.1%
+
+19.9%
+
+10
+
+[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+
+B
+
+48.8%
+
+0.7%
+
+0.8%
+
+23.2%
 
 11
 
@@ -343,7 +343,7 @@ B
 
 B
 
-51.8%
+51.7%
 
 0.9%
 
@@ -375,23 +375,23 @@ B
 
 0.9%
 
-5.1%
+5.3%
 
 —
 
 14
 
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 B
 
-48.1%
+48.9%
 
-0.7%
+1.2%
 
-0.9%
+1.9%
 
-12.5%
+—
 
 15
 
@@ -405,23 +405,37 @@ B
 
 1.4%
 
-2.5%
+1.7%
 
 16
 
-[![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
-B
+C
 
-48.9%
+48.0%
 
-1.2%
+0.7%
 
-1.8%
+0.9%
+
+9.1%
+
+17
+
+[![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+
+C
+
+49.3%
+
+0.7%
+
+1.0%
 
 —
 
-17
+18
 
 [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
@@ -433,9 +447,9 @@ C
 
 0.6%
 
-3.1%
+2.5%
 
-18
+19
 
 [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
@@ -447,21 +461,7 @@ C
 
 0.3%
 
-1.4%
-
-19
-
-[![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
-
-C
-
-49.5%
-
-0.7%
-
-1.0%
-
-—
+0.9%
 
 20
 
@@ -469,7 +469,7 @@ C
 
 C
 
-49.2%
+49.3%
 
 0.4%
 
@@ -501,25 +501,11 @@ C
 
 0.4%
 
-2.3%
+2.4%
 
 —
 
 23
-
-[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
-
-C
-
-49.9%
-
-0.3%
-
-0.5%
-
-—
-
-24
 
 [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
@@ -530,6 +516,20 @@ D
 0.2%
 
 1.2%
+
+—
+
+24
+
+[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+C
+
+49.9%
+
+0.3%
+
+0.5%
 
 —
 
@@ -557,9 +557,9 @@ D
 
 0.2%
 
-0.1%
+0.2%
 
-1.3%
+1.0%
 
 27
 
@@ -587,7 +587,7 @@ D
 
 0.2%
 
-2.3%
+1.2%
 
 29
 
@@ -601,7 +601,7 @@ C
 
 0.2%
 
-0.7%
+0.6%
 
 ## What they build most
 
@@ -629,7 +629,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/x-borg.webp)X.Borg14 of 29](https://boostmlbb.ru/en/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)X.Borg15 of 29](https://boostmlbb.ru/en/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Natalia7 of 29](https://boostmlbb.ru/en/heroes/natalia.html)
 3.  [![](/images/heroes/yve.webp)Yve6 of 29](https://boostmlbb.ru/en/heroes/yve.html)
 4.  [![](/images/heroes/atlas.webp)Atlas5 of 29](https://boostmlbb.ru/en/heroes/atlas.html)
@@ -644,7 +644,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Nolan: tier S, 50.5% win rate, banned in 41.5% of Mythical Glory games over 7 days. Hirara and Paquito follow. Data as of 27 November 2026.
+Nolan: tier S, 50.5% win rate, banned in 42.3% of Mythical Glory games over 7 days. Hirara and Paquito follow. Data as of 28 November 2026.
 
 Which of the assassins should a beginner pick?
 
@@ -652,11 +652,11 @@ Zilong, Saber and Alucard are the easiest to play: their difficulty on the in-ga
 
 Which assassins get banned most?
 
-Hirara (84.4%), Nolan (41.5%) and Saber (13.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (84.3%), Nolan (42.3%) and Saber (14.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many assassins are there in Mobile Legends?
 
-29 of 133 heroes as of 27 November 2026. The list has every hero with the Assassin role.
+29 of 133 heroes as of 28 November 2026. The list has every hero with the Assassin role.
 
 Which items do assassins build most often?
 

@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.9%
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
@@ -41,14 +41,24 @@ Ban rate
 -   Burst
 -   Magic Damage
 
+### Win rate by rank, 30 days
+
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ### Places in the rankings
 
--   [Best MLBB junglers**17 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**16 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [Best MLBB junglers**16 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [Best MLBB assassins**14 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [Best MLBB mid laners**15 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 ## Build
@@ -266,7 +276,7 @@ Gusion dashes to the target location, resetting the cooldowns of Sword Spike and
 
 ### Who counters Gusion
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Who Gusion counters
 
@@ -292,7 +302,7 @@ Gusion dashes to the target location, resetting the cooldowns of Sword Spike and
 
 Who counters Gusion in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Yve, Valir, X.Borg and Natalia.
+Over the last 30 days the toughest opponents are Aamon, Valir, Yve, X.Borg and Natalia.
 
 How do you play Gusion?
 
@@ -300,7 +310,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-48.93% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 27 November 2026.
+48.93% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Gusion play?
 
@@ -308,7 +318,7 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier B, #68 of 133 heroes and #16 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.8% of matches, 48.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier B, #65 of 133 heroes and #14 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.9% of matches, 48.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Gusion?
 

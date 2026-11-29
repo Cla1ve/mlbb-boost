@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,82% побед, тир B."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,84% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -25,7 +25,7 @@ B
 
 Баны
 
-28,6%
+27,5%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -41,9 +41,19 @@ B
 -   Регенерация
 -   Урон
 
+### Победы по рангам, 30 дней
+
+1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ### Места в рейтингах
 
@@ -333,7 +343,7 @@ B
 
 ### Кто контрит Лукаса
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Лукас
 
@@ -359,7 +369,7 @@ B
 
 Кто контрит Лукаса в MLBB?
 
-За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Фанни, Хелкарт и Арлотт.
+За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Фанни, Арлотт и Хелкарт.
 
 Как играть за Лукаса?
 
@@ -367,7 +377,7 @@ B
 
 Какой процент побед у Лукаса сейчас?
 
-50,82% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+50,84% в Мифической славе за последние 7 дней и 51,62% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -375,7 +385,7 @@ B
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир B, 28-е место из 133 героев и 9-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 28,6% матчей, 50,8% побед. В профессиональных матчах за месяц героя драфтуют в 2,9% катков.
+Тир B, 28-е место из 133 героев и 9-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 27,5% матчей, 50,8% побед. В профессиональных матчах за месяц героя драфтуют в 3,8% катков.
 
 Какая сборка на Лукаса лучшая?
 

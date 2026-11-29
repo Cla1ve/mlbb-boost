@@ -1,6 +1,6 @@
 ---
 title: "Броуди MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 49,90% побед, тир B."
+description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 49,91% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
 ---
@@ -41,9 +41,19 @@ B
 -   Разрушительный урон
 -   Добивание
 
+### Победы по рангам, 30 дней
+
+1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ### Места в рейтингах
 
@@ -359,7 +369,7 @@ B
 
 Какой процент побед у Броуди сейчас?
 
-49,90% в Мифической славе за последние 7 дней и 49,97% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+49,91% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Броуди?
 
@@ -367,7 +377,7 @@ B
 
 Стоит ли брать Броуди в текущей мете?
 
-Тир B, 42-е место из 133 героев и 6-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 49,9% побед. В профессиональных матчах за месяц героя драфтуют в 15,1% катков.
+Тир B, 43-е место из 133 героев и 6-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 49,9% побед. В профессиональных матчах за месяц героя драфтуют в 18,6% катков.
 
 Какая сборка на Броуди лучшая?
 

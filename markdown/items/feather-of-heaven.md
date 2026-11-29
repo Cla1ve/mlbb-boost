@@ -57,8 +57,8 @@ Feather of Heaven
 -   [![](/images/heroes/harith.webp)Харит55,4%](https://boostmlbb.ru/heroes/harith.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана56,9%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон57,1%](https://boostmlbb.ru/heroes/aamon.html#build)
--   [![](/images/heroes/natan.webp)Натан54,2%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/julian.webp)Джулиан52,8%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Натан54,2%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/edith.webp)Эдит60,9%](https://boostmlbb.ru/heroes/edith.html#build)
 
 ## История
@@ -89,4 +89,4 @@ Feather of Heaven
 
 Каким героям собирать «Райское перо»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Кимми, Харит, Сильвана, Эймон, Натан и Джулиан.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Кимми, Харит, Сильвана, Эймон, Джулиан и Натан.

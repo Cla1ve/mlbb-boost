@@ -1,6 +1,6 @@
 ---
 title: "Demon Hunter Sword MLBB: 2,180 gold, recipe and effect | MLBB Boost"
-description: "Demon Hunter Sword in Mobile Legends: +35 Physical Attack, +20% Attack Speed. Unique passive Engulf. Builds from Regular Spear, Vampire Mallet and Knife. Built by Obsidia, Sun and Badang."
+description: "Demon Hunter Sword in Mobile Legends: +35 Physical Attack, +20% Attack Speed. Unique passive Engulf. Builds from Regular Spear, Vampire Mallet and Knife. Built by Obsidia, Sun and Hanabi."
 canonical: https://boostmlbb.ru/en/items/demon-hunter-sword.html
 language: en
 ---
@@ -52,12 +52,12 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/obsidia.webp)Obsidia57.2%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Sun58.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/badang.webp)Badang57.5%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/badang.webp)Badang57.5%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.5%](https://boostmlbb.ru/en/heroes/claude.html#build)
--   [![](/images/heroes/argus.webp)Argus63.3%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa54.4%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.3%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar58.9%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie55.9%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt51.9%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
@@ -90,4 +90,4 @@ What does Demon Hunter Sword give?
 
 Which heroes build Demon Hunter Sword?
 
-It is in the popular ranked builds of 11 heroes, among them Obsidia, Sun, Badang, Hanabi, Moskov and Claude.
+It is in the popular ranked builds of 11 heroes, among them Obsidia, Sun, Hanabi, Badang, Claude and Melissa.

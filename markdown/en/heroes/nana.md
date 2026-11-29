@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.20% win rate, tier C."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.23% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -41,13 +41,23 @@ Ban rate
 -   Poke
 -   Burst
 
+### Win rate by rank, 30 days
+
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **45.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Places in the rankings
 
--   [Best MLBB mages**24 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [Best MLBB mages**25 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [Best MLBB mid laners**22 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 ## Build
@@ -296,7 +306,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.20% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 27 November 2026.
+45.23% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Nana play?
 
@@ -304,7 +314,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier C, #97 of 133 heroes and #24 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.9% of matches, 45.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #98 of 133 heroes and #25 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.9% of matches, 45.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Nana?
 

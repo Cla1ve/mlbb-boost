@@ -41,13 +41,23 @@ Ban rate
 -   Chase
 -   Damage
 
+### Win rate by rank, 30 days
+
+1.  **45.7%**![](/images/ranks/Epic.webp)Epic
+2.  **45.0%**![](/images/ranks/Legend.webp)Legend
+3.  **44.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ### Places in the rankings
 
--   [Best MLBB mages**17 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [Best MLBB mages**20 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
 
 ## Build
 
@@ -323,7 +333,7 @@ When Harith comes into contact with the rift using Chrono Dash, he absorbs its e
 
 ### Who counters Harith
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Harith counters
 
@@ -349,7 +359,7 @@ When Harith comes into contact with the rift using Chrono Dash, he absorbs its e
 
 Who counters Harith in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Karina, Johnson, Suyou and Lapu-Lapu.
+Over the last 30 days the toughest opponents are Lolita, Johnson, Karina, Suyou and Lapu-Lapu.
 
 How do you play Harith?
 
@@ -357,7 +367,7 @@ Level "Synchro Fission" first and take the ultimate whenever it is available. St
 
 What is Harith’s win rate right now?
 
-48.70% at Mythical Glory over the last 7 days and 47.10% across all ranks over 30 days, as of 27 November 2026.
+48.70% at Mythical Glory over the last 7 days and 47.15% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Harith play?
 
@@ -365,7 +375,7 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #71 of 133 heroes and #17 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.0% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 19.7% of them.
+Tier C, #79 of 133 heroes and #20 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.0% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 15.3% of them.
 
 What is the best build for Harith?
 

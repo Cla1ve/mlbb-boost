@@ -1,6 +1,6 @@
 ---
 title: "Клауд MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 48,42% побед, тир B."
+description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 48,39% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
 ---
@@ -41,13 +41,23 @@ B
 -   Разрушительный урон
 -   Преследование
 
+### Победы по рангам, 30 дней
+
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ### Места в рейтингах
 
--   [Лучшие стрелки MLBB**9 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [Лучшие стрелки MLBB**8 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
 
 ## Сборка
 
@@ -352,7 +362,7 @@ B
 
 Какой процент побед у Клауда сейчас?
 
-48,42% в Мифической славе за последние 7 дней и 48,84% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,39% в Мифической славе за последние 7 дней и 48,83% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Клауда?
 
@@ -360,7 +370,7 @@ B
 
 Стоит ли брать Клауда в текущей мете?
 
-Тир B, 50-е место из 133 героев и 9-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 48,4% побед. В профессиональных матчах за месяц героя драфтуют в 16,4% катков.
+Тир B, 47-е место из 133 героев и 8-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 48,4% побед. В профессиональных матчах за месяц героя драфтуют в 21,7% катков.
 
 Какая сборка на Клауда лучшая?
 

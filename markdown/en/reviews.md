@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1327 Reviews
+1332 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1327 published reviews with screenshots
+1332 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -31,7 +31,87 @@ You can leave a review only after a purchase
 
 ## Latest customer reviews
 
-1327 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1332 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+E
+
+Booster
+
+Elleana
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+StartМифический бессмертный, 363⭐
+
+TargetМифический бессмертный, 370⭐
+
+Все круто, даже не заметил что все
+
+Time5м после оплаты
+
+29 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2313)
+
+D
+
+Booster
+
+Dere
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+StartМифическая слава, 58⭐
+
+TargetМифическая слава, 74⭐
+
+быстро, качественно, все супер🫶
+
+HeroКсавьер, Сесилион, Новария
+
+Time6ч 15м после оплаты
+
+28 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2311)
+
+K
+
+Booster
+
+Koldunishkawkwk
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+StartЭпик I, 1⭐
+
+TargetМифик, 10⭐
+
+От души, быстро и качественно всё сделал :3
+
+Time21ч 19м после оплаты
+
+28 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2310)
 
 K
 
@@ -1556,83 +1636,3 @@ Time5ч 23м после оплаты
 1 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2167)
-
-E
-
-Booster
-
-Elleana
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-StartМифическая честь, 47⭐
-
-TargetМифическая слава, 55⭐
-
-Все круто, быстро, качественно
-
-Time2ч 49м после оплаты
-
-1 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2165)
-
-E
-
-Booster
-
-Elleana
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-StartМифический бессмертный, 232⭐
-
-TargetМифический бессмертный, 255⭐
-
-Да вообще умничка)
-
-Time10ч 41м после оплаты
-
-31 October 2026
-
-[Open review](https://t.me/Cla1ve_boost/2164)
-
-B
-
-Booster
-
-britanskiy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-StartЛегенда IV, 3⭐
-
-TargetМифический бессмертный, 400⭐
-
-Просто босс блять, Потом начальник нахуй
-
-HeroФрейя
-
-Time22д 23ч 40м после оплаты
-
-31 October 2026
-
-[Open review](https://t.me/Cla1ve_boost/2160)

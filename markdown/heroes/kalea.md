@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 51,82% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 51,87% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-51,8%
+51,9%
 
 Выбор
 
@@ -40,6 +40,16 @@ S
 
 -   Контроль
 -   Регенерация
+
+### Победы по рангам, 30 дней
+
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
 
 ### Другие бойцы этой линии
 
@@ -326,7 +336,7 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Калеа
 
@@ -348,7 +358,7 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Халид, Хелкарт и Лолита.
+За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Халид, Хелкарт и Хуфра.
 
 Как играть за Калеа?
 
@@ -356,7 +366,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-51,82% в Мифической славе за последние 7 дней и 50,57% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+51,87% в Мифической славе за последние 7 дней и 50,60% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -364,7 +374,7 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 6-е место из 133 героев и 3-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,5% матчей, 51,8% побед. В профессиональных матчах за месяц героя драфтуют в 99,7% катков.
+Тир S, 6-е место из 133 героев и 3-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,5% матчей, 51,9% побед. В профессиональных матчах за месяц героя драфтуют в 99,8% катков.
 
 Какая сборка на Калеа лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.37% win rate, tier C."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -40,6 +40,16 @@ Ban rate
 
 -   Guard
 -   Crowd Control
+
+### Win rate by rank, 30 days
+
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
 
 ### More tanks on this lane
 
@@ -358,7 +368,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.37% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 27 November 2026.
+49.39% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Akai play?
 

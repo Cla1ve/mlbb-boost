@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,52% побед, тир S."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,53% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-41,5%
+42,3%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -41,9 +41,19 @@ S
 -   Преследование
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ### Места в рейтингах
 
@@ -354,7 +364,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 49,76% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+50,53% в Мифической славе за последние 7 дней и 49,78% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -362,7 +372,7 @@ S
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 3-е место из 133 героев и 1-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 41,5% матчей, 50,5% побед. В профессиональных матчах за месяц героя драфтуют в 82,8% катков.
+Тир S, 3-е место из 133 героев и 1-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 42,3% матчей, 50,5% побед. В профессиональных матчах за месяц героя драфтуют в 80,4% катков.
 
 Какая сборка на Нолана лучшая?
 

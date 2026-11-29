@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,26% побед, тир C."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,30% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -41,9 +41,19 @@ C
 -   Добивание
 -   Урон
 
+### Победы по рангам, 30 дней
+
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ### Места в рейтингах
 
@@ -354,7 +364,7 @@ C
 
 Какой процент побед у Лейлы сейчас?
 
-48,26% в Мифической славе за последние 7 дней и 49,44% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,30% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -362,7 +372,7 @@ C
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир C, 80-е место из 133 героев и 16-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,6% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 78-е место из 133 героев и 16-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,6% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Лейлу лучшая?
 

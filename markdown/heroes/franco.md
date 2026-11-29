@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 40,49% побед, тир C."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 40,46% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -41,14 +41,24 @@ C
 -   Инициатор
 -   Контроль
 
+### Победы по рангам, 30 дней
+
+1.  **44,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **42,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **41,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **41,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **40,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Места в рейтингах
 
--   [Лучшие танки MLBB**24 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**33 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+-   [Лучшие танки MLBB**23 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+-   [Лучшие роумеры MLBB**31 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
 
 ## Сборка
 
@@ -321,7 +331,7 @@ C
 
 ### Кого контрит Франко
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ## Скины Франко
 
@@ -351,7 +361,7 @@ C
 
 Какой процент побед у Франко сейчас?
 
-40,49% в Мифической славе за последние 7 дней и 41,59% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+40,46% в Мифической славе за последние 7 дней и 41,59% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -359,7 +369,7 @@ C
 
 Стоит ли брать Франко в текущей мете?
 
-Тир C, 130-е место из 133 героев и 24-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,8% матчей, 40,5% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 128-е место из 133 героев и 23-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,8% матчей, 40,5% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Франко лучшая?
 

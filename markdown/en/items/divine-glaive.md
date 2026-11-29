@@ -45,9 +45,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/zetian.webp)Zetian57.0%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/selena.webp)Selena57.3%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox53.9%](https://boostmlbb.ru/en/heroes/lunox.html#build)
--   [![](/images/heroes/valentina.webp)Valentina50.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura54.7%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria56.0%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina50.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/vexana.webp)Vexana55.0%](https://boostmlbb.ru/en/heroes/vexana.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon54.6%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/odette.webp)Odette52.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
@@ -86,4 +86,4 @@ What does Divine Glaive give?
 
 Which heroes build Divine Glaive?
 
-It is in the popular ranked builds of 16 heroes, among them Kimmy, Zetian, Selena, Lunox, Valentina and Kagura.
+It is in the popular ranked builds of 16 heroes, among them Kimmy, Zetian, Selena, Lunox, Kagura and Novaria.

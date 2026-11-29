@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,24% побед, тир C."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,30% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-44,2%
+44,3%
 
 Выбор
 
@@ -41,13 +41,23 @@ C
 -   Массовый контроль
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **44,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Места в рейтингах
 
--   [Лучшие бойцы MLBB**27 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [Лучшие бойцы MLBB**26 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [Лучшие танки MLBB**15 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
 -   [Лучшие роумеры MLBB**20 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -322,7 +332,7 @@ C
 
 ### Кого контрит Гатоткача
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ## Скины Гатоткачи
 
@@ -352,7 +362,7 @@ C
 
 Какой процент побед у Гатоткачи сейчас?
 
-44,24% в Мифической славе за последние 7 дней и 45,39% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+44,30% в Мифической славе за последние 7 дней и 45,40% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -360,7 +370,7 @@ C
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир C, 89-е место из 133 героев и 15-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 44,2% побед. В профессиональных матчах за месяц героя драфтуют в 16,3% катков.
+Тир C, 86-е место из 133 героев и 15-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 44,3% побед. В профессиональных матчах за месяц героя драфтуют в 18,1% катков.
 
 Какая сборка на Гатоткачу лучшая?
 

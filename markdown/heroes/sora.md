@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,55% побед, тир B."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,51% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -41,14 +41,24 @@ B
 -   Рывок
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ### Места в рейтингах
 
--   [Лучшие бойцы MLBB**11 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**7 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [Лучшие бойцы MLBB**12 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [Лучшие убийцы MLBB**9 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
 
 ## Сборка
 
@@ -362,7 +372,7 @@ B
 
 Какой процент побед у Соры сейчас?
 
-49,55% в Мифической славе за последние 7 дней и 49,51% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+49,51% в Мифической славе за последние 7 дней и 49,51% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -370,7 +380,7 @@ B
 
 Стоит ли брать Сору в текущей мете?
 
-Тир B, 33-е место из 133 героев и 11-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 3,1% матчей, 49,5% побед. В профессиональных матчах за месяц героя драфтуют в 23,7% катков.
+Тир B, 41-е место из 133 героев и 12-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 3,1% матчей, 49,5% побед. В профессиональных матчах за месяц героя драфтуют в 19,9% катков.
 
 Какая сборка на Сору лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Лесли MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,74% побед, тир B."
+description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,72% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lesley.html
 language: ru
 ---
@@ -25,7 +25,7 @@ B
 
 Баны
 
-5,5%
+5,7%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -40,6 +40,16 @@ B
 
 -   Добивание
 -   Разрушительный урон
+
+### Победы по рангам, 30 дней
+
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
 
 ### Места в рейтингах
 
@@ -329,7 +339,7 @@ B
 
 ### Кого контрит Лесли
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Скины Лесли
 
@@ -359,7 +369,7 @@ B
 
 Какой процент побед у Лесли сейчас?
 
-48,74% в Мифической славе за последние 7 дней и 48,34% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,72% в Мифической славе за последние 7 дней и 48,34% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Лесли?
 
@@ -367,7 +377,7 @@ B
 
 Стоит ли брать Лесли в текущей мете?
 
-Тир B, 38-е место из 133 героев и 8-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,5% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 6,8% катков.
+Тир B, 40-е место из 133 героев и 8-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,7% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 5,4% катков.
 
 Какая сборка на Лесли лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,66% побед, тир C."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,67% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -47,18 +47,18 @@ C
 2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 Пунктир: 50% побед
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ### Места в рейтингах
 
--   [Лучшие бойцы MLBB**23 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**18 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [Лучшие бойцы MLBB**25 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [Лучшие убийцы MLBB**19 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
 
 ## Сборка
 
@@ -377,7 +377,7 @@ C
 
 Какой процент побед у Бенедетты сейчас?
 
-51,66% в Мифической славе за последние 7 дней и 52,06% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+51,67% в Мифической славе за последние 7 дней и 52,06% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -385,7 +385,7 @@ C
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир C, 81-е место из 133 героев и 23-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,3% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 1,4% катков.
+Тир C, 85-е место из 133 героев и 25-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,3% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 0,9% катков.
 
 Какая сборка на Бенедетту лучшая?
 

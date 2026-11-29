@@ -57,10 +57,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/obsidia.webp)Obsidia57.2%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Sun58.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.5%](https://boostmlbb.ru/en/heroes/claude.html#build)
--   [![](/images/heroes/argus.webp)Argus61.5%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa61.6%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/argus.webp)Argus61.5%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar58.9%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia56.1%](https://boostmlbb.ru/en/heroes/ixia.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie55.9%](https://boostmlbb.ru/en/heroes/karrie.html#build)
@@ -98,4 +98,4 @@ What does Corrosion Scythe give?
 
 Which heroes build Corrosion Scythe?
 
-It is in the popular ranked builds of 17 heroes, among them Masha, Freya, Obsidia, Sun, Hanabi and Moskov.
+It is in the popular ranked builds of 17 heroes, among them Masha, Freya, Obsidia, Sun, Hanabi and Claude.

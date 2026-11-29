@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,57% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,53% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Фовиус
 
-B
+C
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта
 
 Победы
 
-48,6%
+48,5%
 
 Выбор
 
@@ -41,13 +41,23 @@ B
 -   Регенерация
 -   Урон
 
+### Победы по рангам, 30 дней
+
+1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ### Места в рейтингах
 
--   [Лучшие бойцы MLBB**19 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [Лучшие бойцы MLBB**20 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
 
 ## Сборка
 
@@ -355,7 +365,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,57% в Мифической славе за последние 7 дней и 48,23% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,53% в Мифической славе за последние 7 дней и 48,24% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -363,7 +373,7 @@ B
 
 Стоит ли брать Фовиуса в текущей мете?
 
-Тир B, 65-е место из 133 героев и 19-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 48,6% побед. В профессиональных матчах за месяц героя драфтуют в 18,3% катков.
+Тир C, 70-е место из 133 героев и 20-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 48,5% побед. В профессиональных матчах за месяц героя драфтуют в 15,8% катков.
 
 Какая сборка на Фовиуса лучшая?
 

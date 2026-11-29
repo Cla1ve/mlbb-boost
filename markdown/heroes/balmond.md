@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,03% побед, тир C."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,02% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -25,7 +25,7 @@ C
 
 Баны
 
-0,1%
+0,2%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -41,9 +41,19 @@ C
 -   Урон
 -   Регенерация
 
+### Победы по рангам, 30 дней
+
+1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ### Места в рейтингах
 
@@ -355,7 +365,7 @@ C
 
 Какой процент побед у Бальмонда сейчас?
 
-45,03% в Мифической славе за последние 7 дней и 46,59% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+45,02% в Мифической славе за последние 7 дней и 46,58% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -363,7 +373,7 @@ C
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир C, 124-е место из 133 героев и 42-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 45,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,3% катков.
+Тир C, 124-е место из 133 героев и 42-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 45,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,2% катков.
 
 Какая сборка на Бальмонда лучшая?
 

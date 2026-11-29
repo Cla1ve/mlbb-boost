@@ -1,6 +1,6 @@
 ---
 title: "Genius Wand MLBB: 2,000 gold, recipe and effect | MLBB Boost"
-description: "Genius Wand in Mobile Legends: +10 Magic Penetration, +75 Magic Power, +5% Movement Speed. Unique passive Magic. Builds from Exotic Veil and Magic Wand. Built by Eudora, Harley and Lunox."
+description: "Genius Wand in Mobile Legends: +10 Magic Penetration, +75 Magic Power, +5% Movement Speed. Unique passive Magic. Builds from Exotic Veil and Magic Wand. Built by Eudora, Lunox and Harley."
 canonical: https://boostmlbb.ru/en/items/genius-wand.html
 language: en
 ---
@@ -45,8 +45,8 @@ Parts cost 1,420, assembly adds 580 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/eudora.webp)Eudora54.1%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/harley.webp)Harley48.9%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox53.9%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/harley.webp)Harley48.9%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura54.7%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita56.6%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.5%](https://boostmlbb.ru/en/heroes/gusion.html#build)
@@ -89,4 +89,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 16 heroes, among them Eudora, Harley, Lunox, Kagura, Kadita and Gusion.
+It is in the popular ranked builds of 16 heroes, among them Eudora, Lunox, Harley, Kagura, Kadita and Gusion.

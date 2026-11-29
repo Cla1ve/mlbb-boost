@@ -1,6 +1,6 @@
 ---
 title: "Эдит MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,36% побед, тир C."
+description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,31% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/edith.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-52,4%
+52,3%
 
 Выбор
 
@@ -43,17 +43,17 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 Пунктир: 50% побед
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ### Места в рейтингах
 
@@ -335,11 +335,11 @@ C
 
 ### Кто контрит Эдит
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
 
 ### Кого контрит Эдит
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Скины Эдит
 
@@ -361,7 +361,7 @@ C
 
 Кто контрит Эдит в MLBB?
 
-За последние 30 дней Эдит чаще всего обыгрывают Алиса, Харит, Сильвана, Фарамис и Клауд.
+За последние 30 дней Эдит чаще всего обыгрывают Алиса, Сильвана, Харит, Фарамис и Клауд.
 
 Как играть за Эдит?
 
@@ -369,7 +369,7 @@ C
 
 Какой процент побед у Эдит сейчас?
 
-52,36% в Мифической славе за последние 7 дней и 52,79% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+52,31% в Мифической славе за последние 7 дней и 52,83% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Эдит?
 
@@ -377,7 +377,7 @@ C
 
 Стоит ли брать Эдит в текущей мете?
 
-Тир C, 101-е место из 133 героев и 17-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 52,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 102-е место из 133 героев и 17-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 52,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Эдит лучшая?
 

@@ -41,14 +41,24 @@ C
 -   Защита
 -   Инициатор
 
+### Победы по рангам, 30 дней
+
+1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Места в рейтингах
 
--   [Лучшие танки MLBB**20 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**26 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+-   [Лучшие танки MLBB**21 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+-   [Лучшие роумеры MLBB**28 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
 
 ## Сборка
 
@@ -357,7 +367,7 @@ C
 
 Какой процент побед у Хилоса сейчас?
 
-46,97% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+46,97% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -365,7 +375,7 @@ C
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир C, 117-е место из 133 героев и 20-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 47,0% побед. В профессиональных матчах за месяц героя драфтуют в 2,5% катков.
+Тир C, 120-е место из 133 героев и 21-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 47,0% побед. В профессиональных матчах за месяц героя драфтуют в 1,4% катков.
 
 Какая сборка на Хилоса лучшая?
 

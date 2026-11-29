@@ -41,13 +41,23 @@ C
 -   Преследование
 -   Урон
 
+### Победы по рангам, 30 дней
+
+1.  **45,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **44,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Места в рейтингах
 
--   [Лучшие маги MLBB**17 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
+-   [Лучшие маги MLBB**20 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
 
 ## Сборка
 
@@ -323,7 +333,7 @@ C
 
 ### Кто контрит Харита
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Харит
 
@@ -349,7 +359,7 @@ C
 
 Кто контрит Харита в MLBB?
 
-За последние 30 дней Харита чаще всего обыгрывают Лолита, Карина, Джонсон, Су Ё и Лапу-Лапу.
+За последние 30 дней Харита чаще всего обыгрывают Лолита, Джонсон, Карина, Су Ё и Лапу-Лапу.
 
 Как играть за Харита?
 
@@ -357,7 +367,7 @@ C
 
 Какой процент побед у Харита сейчас?
 
-48,70% в Мифической славе за последние 7 дней и 47,10% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+48,70% в Мифической славе за последние 7 дней и 47,15% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -365,7 +375,7 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 71-е место из 133 героев и 17-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,0% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 19,7% катков.
+Тир C, 79-е место из 133 героев и 20-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,0% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 15,3% катков.
 
 Какая сборка на Харита лучшая?
 

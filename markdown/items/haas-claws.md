@@ -1,6 +1,6 @@
 ---
 title: "Когти Хааса в MLBB: цена 2020, сборка и эффект | MLBB Boost"
-description: "Когти Хааса (Haas's Claws) в Mobile Legends: +20% вампиризм, +40 физическая атака, +15% скорость атаки. Пассивка «Бешенство». Собирается из: Кистень грабителя, Булава вампира и Кинжал. Собирают Обсидия, Бруно и Мия."
+description: "Когти Хааса (Haas's Claws) в Mobile Legends: +20% вампиризм, +40 физическая атака, +15% скорость атаки. Пассивка «Бешенство». Собирается из: Кистень грабителя, Булава вампира и Кинжал. Собирают Обсидия, Бруно и Мелисса."
 canonical: https://boostmlbb.ru/items/haas-claws.html
 language: ru
 ---
@@ -50,14 +50,14 @@ Haas's Claws
 
 -   [![](/images/heroes/obsidia.webp)Обсидия55,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/bruno.webp)Бруно61,6%](https://boostmlbb.ru/heroes/bruno.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия55,8%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Аргус61,5%](https://boostmlbb.ru/heroes/argus.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/ling.webp)Линг57,8%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,9%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/layla.webp)Лейла54,9%](https://boostmlbb.ru/heroes/layla.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван57,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Роджер56,5%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван57,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,8%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
@@ -88,4 +88,4 @@ Haas's Claws
 
 Каким героям собирать «Когти Хааса»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Бруно, Мия, Аргус, Мелисса и Линг.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Бруно, Мелисса, Мия, Аргус и Линг.

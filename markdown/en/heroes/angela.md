@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.58% win rate, tier B."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.56% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-11.1%
+11.2%
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
@@ -57,7 +57,7 @@ Dashed line: 50% win rate
 
 ### Places in the rankings
 
--   [Best MLBB roamers**13 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [Best MLBB roamers**12 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 ## Build
 
@@ -366,7 +366,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.58% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 27 November 2026.
+49.56% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Angela play?
 
@@ -374,7 +374,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier B, #35 of 133 heroes and #9 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 11.1% of matches, 49.6% win rate. In professional games over the last month the hero is drafted in 0.3% of them.
+Tier B, #37 of 133 heroes and #8 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 11.2% of matches, 49.6% win rate. In professional games over the last month the hero is drafted in 0.2% of them.
 
 What is the best build for Angela?
 

@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,40% побед, тир B."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,41% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -47,13 +47,13 @@ B
 2.  **56,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **56,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **57,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **57,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 Пунктир: 50% побед
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ### Места в рейтингах
 
@@ -389,7 +389,7 @@ B
 
 Какой процент побед у Аргуса сейчас?
 
-57,40% в Мифической славе за последние 7 дней и 56,89% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+57,41% в Мифической славе за последние 7 дней и 56,91% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -397,7 +397,7 @@ B
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир B, 55-е место из 133 героев и 17-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 57,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 56-е место из 133 героев и 17-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 57,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Аргуса лучшая?
 

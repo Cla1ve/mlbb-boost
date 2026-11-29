@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,39% побед, тир C."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,43% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -41,6 +41,16 @@ C
 -   Преследование
 -   Урон
 
+### Победы по рангам, 30 дней
+
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
@@ -48,7 +58,7 @@ C
 ### Места в рейтингах
 
 -   [Лучшие лесники MLBB**30 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**36 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [Лучшие бойцы MLBB**35 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [Лучшие убийцы MLBB**25 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
 
 ## Сборка
@@ -299,7 +309,7 @@ C
 
 Какой процент побед у Алукарда сейчас?
 
-49,39% в Мифической славе за последние 7 дней и 48,97% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+49,43% в Мифической славе за последние 7 дней и 48,99% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Алукарда?
 
@@ -307,7 +317,7 @@ C
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир C, 110-е место из 133 героев и 36-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 49,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 109-е место из 133 героев и 35-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 49,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Алукарда лучшая?
 

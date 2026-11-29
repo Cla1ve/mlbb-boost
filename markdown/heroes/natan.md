@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,42% побед, тир C."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,38% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -41,9 +41,19 @@ C
 -   Разрушительный урон
 -   Магический урон
 
+### Победы по рангам, 30 дней
+
+1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ### Места в рейтингах
 
@@ -358,7 +368,7 @@ C
 
 Какой процент побед у Натана сейчас?
 
-51,42% в Мифической славе за последние 7 дней и 51,37% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+51,38% в Мифической славе за последние 7 дней и 51,38% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -366,7 +376,7 @@ C
 
 Стоит ли брать Натана в текущей мете?
 
-Тир C, 93-е место из 133 героев и 19-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,4% побед. В профессиональных матчах за месяц героя драфтуют в 1,0% катков.
+Тир C, 94-е место из 133 героев и 19-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,8% катков.
 
 Какая сборка на Натана лучшая?
 

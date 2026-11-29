@@ -41,9 +41,19 @@ C
 -   Добивание
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ### Места в рейтингах
 
@@ -321,7 +331,7 @@ C
 
 ### Кто контрит Иритель
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Иритель
 
@@ -347,7 +357,7 @@ C
 
 Кто контрит Иритель в MLBB?
 
-За последние 30 дней Иритель чаще всего обыгрывают Инь, Ванван, Беатрис, Бенедетта и Марсель.
+За последние 30 дней Иритель чаще всего обыгрывают Инь, Ванван, Беатрис, Бенедетта и Икс.Борг.
 
 Как играть за Иритель?
 
@@ -355,7 +365,7 @@ C
 
 Какой процент побед у Иритель сейчас?
 
-53,29% в Мифической славе за последние 7 дней и 52,85% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+53,29% в Мифической славе за последние 7 дней и 52,86% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Иритель?
 
@@ -363,7 +373,7 @@ C
 
 Стоит ли брать Иритель в текущей мете?
 
-Тир C, 78-е место из 133 героев и 15-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 53,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 74-е место из 133 героев и 15-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 53,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Иритель лучшая?
 

@@ -25,7 +25,7 @@ B
 
 Баны
 
-4,1%
+4,2%
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -47,7 +47,7 @@ B
 2.  **54,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **54,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **54,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 Пунктир: 50% побед
 
@@ -332,7 +332,7 @@ B
 
 ### Кого контрит Хуфра
 
-[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ## Скины Хуфры
 
@@ -362,7 +362,7 @@ B
 
 Какой процент побед у Хуфры сейчас?
 
-54,95% в Мифической славе за последние 7 дней и 54,75% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+54,95% в Мифической славе за последние 7 дней и 54,76% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -370,7 +370,7 @@ B
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир B, 48-е место из 133 героев и 11-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 4,1% матчей, 55,0% побед. В профессиональных матчах за месяц героя драфтуют в 3,6% катков.
+Тир B, 50-е место из 133 героев и 11-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 4,2% матчей, 55,0% побед. В профессиональных матчах за месяц героя драфтуют в 2,9% катков.
 
 Какая сборка на Хуфру лучшая?
 

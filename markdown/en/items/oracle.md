@@ -1,6 +1,6 @@
 ---
 title: "Oracle MLBB: 1,860 gold, recipe and effect | MLBB Boost"
-description: "Oracle in Mobile Legends: +850 HP, +20 Physical Defense, +20 Magic Defense. Unique passive Bless. Builds from Vitality Crystal and Hero's Ring ×2. Built by Kalea, Alice and Esmeralda."
+description: "Oracle in Mobile Legends: +850 HP, +20 Physical Defense, +20 Magic Defense. Unique passive Bless. Builds from Vitality Crystal and Hero's Ring ×2. Built by Kalea, Esmeralda and Alice."
 canonical: https://boostmlbb.ru/en/items/oracle.html
 language: en
 ---
@@ -45,12 +45,12 @@ Parts cost 1,200, assembly adds 660 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/kalea.webp)Kalea51.4%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/alice.webp)Alice54.9%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.4%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
+-   [![](/images/heroes/alice.webp)Alice54.9%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/gloo.webp)Gloo57.2%](https://boostmlbb.ru/en/heroes/gloo.html#build)
--   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus58.6%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott56.2%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus57.1%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn61.1%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
@@ -60,8 +60,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/ruby.webp)Ruby56.7%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu56.1%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond52.8%](https://boostmlbb.ru/en/heroes/balmond.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda53.2%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 -   [![](/images/heroes/chip.webp)Chip53.4%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda53.2%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 
 ## Story
 
@@ -91,4 +91,4 @@ What does Oracle give?
 
 Which heroes build Oracle?
 
-It is in the popular ranked builds of 18 heroes, among them Kalea, Alice, Esmeralda, Sun, Gloo and Sora.
+It is in the popular ranked builds of 18 heroes, among them Kalea, Esmeralda, Alice, Sun, Gloo and Uranus.

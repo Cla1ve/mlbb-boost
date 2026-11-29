@@ -1,6 +1,6 @@
 ---
 title: "Оракул в MLBB: цена 1860, сборка и эффект | MLBB Boost"
-description: "Оракул (Oracle) в Mobile Legends: +850 оз, +20 физическая защита, +20 магическая защита. Пассивка «Благословение». Собирается из: Кристалл здоровья и Кольцо героя ×2. Собирают Калеа, Алиса и Эсмеральда."
+description: "Оракул (Oracle) в Mobile Legends: +850 оз, +20 физическая защита, +20 магическая защита. Пассивка «Благословение». Собирается из: Кристалл здоровья и Кольцо героя ×2. Собирают Калеа, Эсмеральда и Алиса."
 canonical: https://boostmlbb.ru/items/oracle.html
 language: ru
 ---
@@ -47,12 +47,12 @@ Oracle
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/kalea.webp)Калеа51,4%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/alice.webp)Алиса54,9%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда55,4%](https://boostmlbb.ru/heroes/esmeralda.html#build)
+-   [![](/images/heroes/alice.webp)Алиса54,9%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,6%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
--   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус58,6%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт56,2%](https://boostmlbb.ru/heroes/arlott.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус57,1%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин61,1%](https://boostmlbb.ru/heroes/fredrinn.html#build)
@@ -62,8 +62,8 @@ Oracle
 -   [![](/images/heroes/ruby.webp)Руби56,7%](https://boostmlbb.ru/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу56,1%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд52,8%](https://boostmlbb.ru/heroes/balmond.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда53,2%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/chip.webp)Чип53,4%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда53,2%](https://boostmlbb.ru/heroes/mathilda.html#build)
 
 ## История
 
@@ -93,4 +93,4 @@ Oracle
 
 Каким героям собирать «Оракул»?
 
-Предмет есть в популярных сборках 18 героев в рейтинге, среди них Калеа, Алиса, Эсмеральда, Сан, Глу и Сора.
+Предмет есть в популярных сборках 18 героев в рейтинге, среди них Калеа, Эсмеральда, Алиса, Сан, Глу и Уранус.

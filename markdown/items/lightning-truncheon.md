@@ -51,9 +51,9 @@ Lightning Truncheon
 -   [![](/images/heroes/selena.webp)Селена57,3%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/xavier.webp)Ксавьер59,4%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/harley.webp)Харли48,6%](https://boostmlbb.ru/heroes/harley.html#build)
--   [![](/images/heroes/valentina.webp)Валентина50,9%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/kagura.webp)Кагура54,7%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/novaria.webp)Новария53,7%](https://boostmlbb.ru/heroes/novaria.html#build)
+-   [![](/images/heroes/valentina.webp)Валентина50,9%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита56,6%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,5%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана55,0%](https://boostmlbb.ru/heroes/vexana.html#build)
@@ -92,4 +92,4 @@ Lightning Truncheon
 
 Каким героям собирать «Жезл молний»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Эйдора, Цзэтянь, Селена, Ксавьер, Харли и Валентина.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Эйдора, Цзэтянь, Селена, Ксавьер, Харли и Кагура.

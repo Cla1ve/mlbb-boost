@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие стрелки MLBB
 
-23 героя · Обновлено 27 ноября
+23 героя · Обновлено 28 ноября
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди стрелков сейчас лидируют Обсидия, Кимми и Бруно. Обсидия: 52,5% побед и бан в 65,9% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
+Среди стрелков сейчас лидируют Обсидия, Кимми и Бруно. Обсидия: 52,5% побед и бан в 66,1% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-65,9%
+66,1%
 
 [
 
@@ -85,7 +85,7 @@ A
 
 Выбор
 
-0,9%
+0,8%
 
 Баны
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-54,5%
+54,6%
 
 Выбор
 
@@ -207,9 +207,9 @@ S
 
 2,3%
 
-65,9%
+66,1%
 
-44,8%
+43,1%
 
 2
 
@@ -219,11 +219,11 @@ A
 
 48,1%
 
-0,9%
+0,8%
 
 0,5%
 
-73,1%
+64,7%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-54,5%
+54,6%
 
 1,0%
 
 0,6%
 
-37,0%
+41,6%
 
 4
 
@@ -249,23 +249,23 @@ B
 
 2,0%
 
-5,5%
+5,7%
 
-6,8%
+5,4%
 
 5
 
-[![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 B
 
-50,1%
+51,5%
 
-0,9%
+1,6%
 
-0,4%
+1,6%
 
-22,1%
+5,6%
 
 6
 
@@ -279,37 +279,23 @@ B
 
 1,0%
 
-15,1%
+18,6%
 
 7
 
-[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
 
 B
 
-51,5%
+50,1%
 
-1,6%
+0,9%
 
-1,6%
+0,4%
 
-0,7%
+19,3%
 
 8
-
-[![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
-
-B
-
-51,4%
-
-1,1%
-
-0,1%
-
-7,5%
-
-9
 
 [![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
 
@@ -321,23 +307,9 @@ B
 
 0,1%
 
-16,4%
+21,7%
 
-10
-
-[![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
-
-B
-
-50,0%
-
-1,4%
-
-1,7%
-
-1,4%
-
-11
+9
 
 [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
@@ -349,7 +321,35 @@ B
 
 0,5%
 
-11,0%
+19,0%
+
+10
+
+[![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+
+B
+
+51,3%
+
+1,1%
+
+0,1%
+
+7,6%
+
+11
+
+[![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+
+B
+
+50,0%
+
+1,4%
+
+1,7%
+
+1,1%
 
 12
 
@@ -363,7 +363,7 @@ B
 
 1,4%
 
-2,5%
+1,7%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 0,4%
 
-2,1%
+1,7%
 
 14
 
@@ -385,7 +385,7 @@ C
 
 C
 
-50,6%
+50,5%
 
 0,8%
 
@@ -427,13 +427,13 @@ C
 
 C
 
-49,2%
+49,3%
 
 0,6%
 
 0,6%
 
-1,1%
+2,6%
 
 18
 
@@ -447,7 +447,7 @@ C
 
 1,0%
 
-0,6%
+0,5%
 
 19
 
@@ -461,7 +461,7 @@ C
 
 0,1%
 
-1,0%
+0,8%
 
 20
 
@@ -469,7 +469,7 @@ C
 
 C
 
-52,4%
+52,3%
 
 0,3%
 
@@ -483,29 +483,15 @@ C
 
 C
 
-48,9%
+49,0%
 
 0,3%
 
-0,7%
+0,6%
 
 —
 
 22
-
-[![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
-
-D
-
-47,1%
-
-0,2%
-
-0,1%
-
-0,9%
-
-23
 
 [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
@@ -518,6 +504,20 @@ D
 0,1%
 
 —
+
+23
+
+[![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+
+D
+
+47,0%
+
+0,2%
+
+0,1%
+
+0,8%
 
 ## Что собирают чаще всего
 
@@ -536,7 +536,7 @@ D
 
 1.  [![](/images/heroes/hanabi.webp)Ханаби53,7%](https://boostmlbb.ru/heroes/hanabi.html)
 2.  [![](/images/heroes/edith.webp)Эдит53,6%](https://boostmlbb.ru/heroes/edith.html)
-3.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,2%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+3.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 4.  [![](/images/heroes/irithel.webp)Иритель52,6%](https://boostmlbb.ru/heroes/irithel.html)
 5.  [![](/images/heroes/bruno.webp)Бруно52,4%](https://boostmlbb.ru/heroes/bruno.html)
 6.  [![](/images/heroes/natan.webp)Натан50,9%](https://boostmlbb.ru/heroes/natan.html)
@@ -560,7 +560,7 @@ D
 
 Кто лучший стрелок в MLBB сейчас?
 
-Обсидия: тир S, 52,5% побед, бан в 65,9% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 27 ноября 2026 года.
+Обсидия: тир S, 52,5% побед, бан в 66,1% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 28 ноября 2026 года.
 
 Что выбрать новичку среди стрелков?
 
@@ -568,11 +568,11 @@ D
 
 Каких стрелков чаще всего банят?
 
-Обсидия (65,9%), Лесли (5,5%) и Мия (1,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Обсидия (66,1%), Лесли (5,7%) и Мия (1,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько стрелков в Mobile Legends?
 
-23 из 133 героев на 27 ноября 2026 года. В списке все герои роли «Стрелок».
+23 из 133 героев на 28 ноября 2026 года. В списке все герои роли «Стрелок».
 
 Какие предметы чаще всего собирают на стрелках?
 

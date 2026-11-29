@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T10:36:13.014Z",
+  "checkedAt": "2026-11-29T10:37:21.958Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -283,11 +283,50 @@
     }
   ],
   "reviewStats": {
-    "count": 1327,
+    "count": 1332,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2382,
+      "rating": 5,
+      "text": "Все круто, даже не заметил что все",
+      "messageLink": "https://t.me/Cla1ve_boost/2313",
+      "boostType": "standard",
+      "rankFrom": "Мифический бессмертный, 363⭐",
+      "rankTo": "Мифический бессмертный, 370⭐",
+      "hero": null,
+      "duration": "5м после оплаты",
+      "booster": "Elleana",
+      "published": "2026-11-29"
+    },
+    {
+      "id": 2380,
+      "rating": 5,
+      "text": "быстро, качественно, все супер🫶",
+      "messageLink": "https://t.me/Cla1ve_boost/2311",
+      "boostType": "hero",
+      "rankFrom": "Мифическая слава, 58⭐",
+      "rankTo": "Мифическая слава, 74⭐",
+      "hero": "Ксавьер, Сесилион, Новария",
+      "duration": "6ч 15м после оплаты",
+      "booster": "Dere",
+      "published": "2026-11-28"
+    },
+    {
+      "id": 2379,
+      "rating": 5,
+      "text": "От души, быстро и качественно всё сделал :3",
+      "messageLink": "https://t.me/Cla1ve_boost/2310",
+      "boostType": "role",
+      "rankFrom": "Эпик I, 1⭐",
+      "rankTo": "Мифик, 10⭐",
+      "hero": null,
+      "duration": "21ч 19м после оплаты",
+      "booster": "Koldunishkawkwk",
+      "published": "2026-11-28"
+    },
     {
       "id": 2372,
       "rating": 5,
@@ -1028,45 +1067,6 @@
       "duration": "5ч 23м после оплаты",
       "booster": "valetace",
       "published": "2026-11-01"
-    },
-    {
-      "id": 2263,
-      "rating": 5,
-      "text": "Все круто, быстро, качественно",
-      "messageLink": "https://t.me/Cla1ve_boost/2165",
-      "boostType": "standard",
-      "rankFrom": "Мифическая честь, 47⭐",
-      "rankTo": "Мифическая слава, 55⭐",
-      "hero": null,
-      "duration": "2ч 49м после оплаты",
-      "booster": "Elleana",
-      "published": "2026-11-01"
-    },
-    {
-      "id": 2261,
-      "rating": 5,
-      "text": "Да вообще умничка)",
-      "messageLink": "https://t.me/Cla1ve_boost/2164",
-      "boostType": "standard",
-      "rankFrom": "Мифический бессмертный, 232⭐",
-      "rankTo": "Мифический бессмертный, 255⭐",
-      "hero": null,
-      "duration": "10ч 41м после оплаты",
-      "booster": "Elleana",
-      "published": "2026-10-31"
-    },
-    {
-      "id": 2260,
-      "rating": 5,
-      "text": "Просто босс блять,  Потом начальник нахуй",
-      "messageLink": "https://t.me/Cla1ve_boost/2160",
-      "boostType": "hero",
-      "rankFrom": "Легенда IV, 3⭐",
-      "rankTo": "Мифический бессмертный, 400⭐",
-      "hero": "Фрейя",
-      "duration": "22д 23ч 40м после оплаты",
-      "booster": "britanskiy",
-      "published": "2026-10-31"
     }
   ]
 }

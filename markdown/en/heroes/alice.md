@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-1.0%
+0.9%
 
 Ban rate
 
-8.3%
+8.2%
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
 
@@ -41,6 +41,16 @@ Ban rate
 -   Charge
 -   Regen
 
+### Win rate by rank, 30 days
+
+1.  **50.4%**![](/images/ranks/Epic.webp)Epic
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More tanks on this lane
 
 [![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
@@ -48,8 +58,8 @@ Ban rate
 ### Places in the rankings
 
 -   [Best MLBB junglers**6 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB mages**1 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB tanks**5 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [Best MLBB mages**2 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [Best MLBB tanks**6 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 ## Build
 
@@ -363,7 +373,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.31% at Mythical Glory over the last 7 days and 50.58% across all ranks over 30 days, as of 27 November 2026.
+50.31% at Mythical Glory over the last 7 days and 50.56% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Alice play?
 
@@ -371,7 +381,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #13 of 133 heroes and #5 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 8.3% of matches, 50.3% win rate. In professional games over the last month the hero is drafted in 57.7% of them.
+Tier A, #14 of 133 heroes and #6 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 8.2% of matches, 50.3% win rate. In professional games over the last month the hero is drafted in 59.9% of them.
 
 What is the best build for Alice?
 

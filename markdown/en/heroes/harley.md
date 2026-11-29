@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.80% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.77% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -41,16 +41,26 @@ Ban rate
 -   Burst
 -   Poke
 
+### Win rate by rank, 30 days
+
+1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+
+Dashed line: 50% win rate
+
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 ### Places in the rankings
 
--   [Best MLBB junglers**11 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB mages**11 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB assassins**9 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [Best MLBB mid laners**9 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [Best MLBB junglers**12 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [Best MLBB mages**12 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [Best MLBB assassins**10 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [Best MLBB mid laners**10 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 ## Build
 
@@ -358,7 +368,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.80% at Mythical Glory over the last 7 days and 48.29% across all ranks over 30 days, as of 27 November 2026.
+48.77% at Mythical Glory over the last 7 days and 48.30% across all ranks over 30 days, as of 28 November 2026.
 
 What role and lane does Harley play?
 
@@ -366,7 +376,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #44 of 133 heroes and #9 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.8% of matches, 48.8% win rate. In professional games over the last month the hero is drafted in 22.9% of them.
+Tier B, #48 of 133 heroes and #10 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.8% of matches, 48.8% win rate. In professional games over the last month the hero is drafted in 23.2% of them.
 
 What is the best build for Harley?
 

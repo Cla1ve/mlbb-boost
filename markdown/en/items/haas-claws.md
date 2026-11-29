@@ -1,6 +1,6 @@
 ---
 title: "Haas's Claws MLBB: 2,020 gold, recipe and effect | MLBB Boost"
-description: "Haas's Claws in Mobile Legends: +20% Lifesteal, +40 Physical Attack, +15% Attack Speed. Unique passive Frenzy. Builds from Rogue Meteor, Vampire Mallet and Dagger. Built by Obsidia, Bruno and Miya."
+description: "Haas's Claws in Mobile Legends: +20% Lifesteal, +40 Physical Attack, +15% Attack Speed. Unique passive Frenzy. Builds from Rogue Meteor, Vampire Mallet and Dagger. Built by Obsidia, Bruno and Melissa."
 canonical: https://boostmlbb.ru/en/items/haas-claws.html
 language: en
 ---
@@ -48,14 +48,14 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/obsidia.webp)Obsidia55.1%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/bruno.webp)Bruno61.6%](https://boostmlbb.ru/en/heroes/bruno.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa61.6%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Miya55.8%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Argus61.5%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/melissa.webp)Melissa61.6%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/ling.webp)Ling57.8%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.9%](https://boostmlbb.ru/en/heroes/irithel.html#build)
 -   [![](/images/heroes/layla.webp)Layla54.9%](https://boostmlbb.ru/en/heroes/layla.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan57.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Roger56.5%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan57.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.8%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
@@ -86,4 +86,4 @@ What does Haas's Claws give?
 
 Which heroes build Haas's Claws?
 
-It is in the popular ranked builds of 11 heroes, among them Obsidia, Bruno, Miya, Argus, Melissa and Ling.
+It is in the popular ranked builds of 11 heroes, among them Obsidia, Bruno, Melissa, Miya, Argus and Ling.

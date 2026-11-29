@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,01% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 43,96% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -41,6 +41,16 @@ D
 -   Инициатор
 -   Защита
 
+### Победы по рангам, 30 дней
+
+1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **43,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+
+Пунктир: 50% побед
+
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
@@ -48,7 +58,7 @@ D
 ### Места в рейтингах
 
 -   [Лучшие убийцы MLBB**28 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие роумеры MLBB**31 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+-   [Лучшие роумеры MLBB**33 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
 
 ## Сборка
 
@@ -329,7 +339,7 @@ D
 
 ### Кого контрит Матильда
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Скины Матильды
 
@@ -359,7 +369,7 @@ D
 
 Какой процент побед у Матильды сейчас?
 
-44,01% в Мифической славе за последние 7 дней и 44,45% на всех рангах за 30 дней, данные на 27 ноября 2026 года.
+43,96% в Мифической славе за последние 7 дней и 44,45% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -367,7 +377,7 @@ D
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 128-е место из 133 героев и 28-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 44,0% побед. В профессиональных матчах за месяц героя драфтуют в 2,3% катков.
+Тир D, 131-е место из 133 героев и 28-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 44,0% побед. В профессиональных матчах за месяц героя драфтуют в 1,2% катков.
 
 Какая сборка на Матильду лучшая?
 
