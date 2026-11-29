@@ -210,7 +210,7 @@ async function main() {
 }
 
 // A hero that is only on the test server has no portrait on the site yet: take the one from the patch note and make
-// a square icon (96 px, like images/heroes/) and a card (240x390, like images/heroes/art/).
+// a square icon (96 px, like images/heroes/).
 async function newcomerPortraits() {
   const known = new Set(JSON.parse(await readFile(path.join(root, 'content/heroes.json'), 'utf8')).heroes.map(hero => hero.slug));
   const outDir = path.join(root, 'images/patches/heroes');
@@ -236,8 +236,6 @@ async function newcomerPortraits() {
       const meta = await sharp(buffer).metadata();
       const side = Math.min(meta.width, Math.round(meta.height * 0.62));
       await sharp(buffer).extract({ left: Math.round((meta.width - side) / 2), top: Math.round(meta.height * 0.06), width: side, height: side }).resize(96, 96).webp({ quality: 82 }).toFile(icon);
-      // Twice the shown size (240x390) so the portrait stays sharp on dense screens.
-      await sharp(buffer).resize(480, 780, { fit: 'cover', position: 'top' }).webp({ quality: 80 }).toFile(path.join(outDir, `${slug}-art.webp`));
       console.log(`  portrait for ${slug}`);
     } catch (error) { console.warn(`  portrait for ${slug}: ${error.message}`); }
   }

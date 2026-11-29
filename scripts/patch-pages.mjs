@@ -105,12 +105,12 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
   function revampCard(record, patch, lang) {
     const hero = record.hero;
     const type = typeOf(record) || 'rework';
-    const art = splash(hero) || (hero.newcomer && fileExists(`images/patches/heroes/${hero.slug}-art.webp`) ? `/images/patches/heroes/${hero.slug}-art.webp` : '');
+    // Only a wide official splash goes across the card; a hero with just a card portrait gets no picture here.
+    const art = splash(hero);
     const url = heroUrl(hero);
     const name = heroName(hero, lang);
-    const portrait = !splash(hero) && Boolean(art);
-    return `<article class="pt-feature${portrait ? ' pt-feature--card' : ''}" id="${hero.anchor || hero.slug}" data-type="${type}" data-roles="${(hero.roles || []).map(r => r.toLowerCase()).join(' ')}" data-name="${esc([hero.ru, hero.en].join(' ').toLowerCase())}">
-      ${art ? `<div class="pt-feature__art${portrait ? ' pt-feature__art--card' : ''}"><img src="${art}" alt=""${portrait ? ' width="240" height="390"' : ''} loading="lazy" decoding="async"></div>` : ''}
+    return `<article class="pt-feature" id="${hero.anchor || hero.slug}" data-type="${type}" data-roles="${(hero.roles || []).map(r => r.toLowerCase()).join(' ')}" data-name="${esc([hero.ru, hero.en].join(' ').toLowerCase())}">
+      ${art ? `<div class="pt-feature__art"><img src="${art}" alt="" loading="lazy" decoding="async"></div>` : ''}
       <div class="pt-feature__text">
         <header class="pt-card__head"><div class="pt-who"><img src="${heroIcon(hero)}" width="56" height="56" alt="" loading="lazy" decoding="async"><span><b>${url ? `<a href="${url}">${esc(name)}</a>` : esc(name)}</b><small>${esc(roles(hero, lang)) || t(lang, 'Новый герой', 'New hero')}</small></span></div>${tag(type, lang)}</header>
         <div class="pt-card__body">${body(record, lang)}</div>
