@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.04% win rate, tier C."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.04% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Diggie
 
-C
+D
 
 ![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#68**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Diggie build
 
@@ -351,7 +351,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier C, #66 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 5.6%) and wins 56.0%.
+Tier D, #68 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 5.6%) and wins 56.0%.
 
 What is the best build for Diggie?
 

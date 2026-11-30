@@ -1,6 +1,6 @@
 ---
 title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 48,85% побед, тир C."
+description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 48,85% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Карина
 
-C
+D
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№16**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№67**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -72,7 +72,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Карину
 
@@ -380,7 +380,7 @@ C
 
 Стоит ли брать Карину в текущей мете?
 
-Тир C, 65-е место из 133 героев и 13-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 14,5% матчей (бан 5,5%) и выигрывает 48,9%.
+Тир D, 67-е место из 133 героев и 13-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,5% матчей (бан 5,5%) и выигрывает 48,9%.
 
 Какая сборка на Карину лучшая?
 

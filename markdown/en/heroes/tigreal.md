@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#79**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#14**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#21**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#24**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Tigreal build
 
@@ -371,7 +371,7 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #79 of 133 heroes and #14 among tanks. In professional games over the last month Tigreal is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 22.0% of matches (banned in 5.2%) and wins 45.2%.
+Tier D, #99 of 133 heroes and #16 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.0% of matches (banned in 5.2%) and wins 45.2%.
 
 What is the best build for Tigreal?
 

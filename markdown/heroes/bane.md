@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№108**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Бэйна
 
@@ -380,7 +380,7 @@ D
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир D, 108-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,5%.
+Тир D, 109-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,5%.
 
 Какая сборка на Бэйна лучшая?
 

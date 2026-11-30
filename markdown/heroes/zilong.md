@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№132**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№133**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№44**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№29**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Зилонга
 
@@ -402,7 +402,7 @@ D
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 132-е место из 133 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,3%) и выигрывает 44,8%.
+Тир D, 133-е место из 133 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,3%) и выигрывает 44,8%.
 
 Какая сборка на Зилонга лучшая?
 

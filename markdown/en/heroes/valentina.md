@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#41**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#11**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#31**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Valentina build
 
@@ -398,7 +398,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier B, #41 of 133 heroes and #11 among mages. In professional games over the last month Valentina is picked or banned in 22.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 44.5%.
+Tier B, #31 of 133 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 31.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 44.5%.
 
 What is the best build for Valentina?
 

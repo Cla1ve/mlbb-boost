@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#14**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 38](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#2**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#16**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#4**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -420,7 +420,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #14 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 62.1% of them; at Mythical Glory over 7 days the hero is in the draft of 17.4% of matches (banned in 8.2%) and wins 50.3%.
+Tier A, #16 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 59.2% of them; at Mythical Glory over 7 days the hero is in the draft of 17.4% of matches (banned in 8.2%) and wins 50.3%.
 
 What is the best build for Alice?
 

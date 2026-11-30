@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#119**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#120**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -506,7 +506,7 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier D, #119 of 133 heroes and #21 among tanks. In professional games over the last month Edith is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 52.3%.
+Tier D, #120 of 133 heroes and #22 among tanks. In professional games over the last month Edith is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 52.3%.
 
 What is the best build for Edith?
 

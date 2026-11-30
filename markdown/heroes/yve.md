@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,25% побед, тир C."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,25% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Ив
 
-C
+B
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№55**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№15**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№44**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№10**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Ив
 
@@ -455,7 +455,7 @@ C
 
 Стоит ли брать Ив в текущей мете?
 
-Тир C, 55-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Ив берут или банят в 12,6% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,0%) и выигрывает 51,3%.
+Тир B, 44-е место из 133 героев и 12-е среди магов. В турнирах за последний месяц Ив берут или банят в 10,3% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,0%) и выигрывает 51,3%.
 
 Какая сборка на Ив лучшая?
 

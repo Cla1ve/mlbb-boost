@@ -58,8 +58,8 @@ Malefic Roar
 -   [![](/images/heroes/hayabusa.webp)Хаябуса51,4%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта54,0%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Наталья60,5%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь53,7%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья60,5%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака57,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер46,5%](https://boostmlbb.ru/heroes/granger.html#build)
 

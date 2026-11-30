@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.60% win rate, tier B."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.60% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Kaja
 
-B
+C
 
 ![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#47**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Kaja build
 
@@ -447,7 +447,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier B, #42 of 133 heroes and #6 among supports. In professional games over the last month Kaja is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 38.6% of matches (banned in 29.9%) and wins 49.6%.
+Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 38.6% of matches (banned in 29.9%) and wins 49.6%.
 
 What is the best build for Kaja?
 

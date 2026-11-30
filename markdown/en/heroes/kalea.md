@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#3**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#6**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#3**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#3**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -471,7 +471,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #3 of 133 heroes and #2 among fighters. In professional games over the last month Kalea is picked or banned in 99.8% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 14.5%) and wins 51.9%.
+Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 85.3% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 14.5%) and wins 51.9%.
 
 What is the best build for Kalea?
 

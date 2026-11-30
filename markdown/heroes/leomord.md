@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№75**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№66**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№14**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Сборка на Леоморда
 
@@ -440,7 +440,7 @@ D
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир D, 75-е место из 133 героев и 22-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 3,8% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,2%) и выигрывает 50,0%.
+Тир D, 66-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,2%) и выигрывает 50,0%.
 
 Какая сборка на Леоморда лучшая?
 

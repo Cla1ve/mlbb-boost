@@ -1,6 +1,6 @@
 ---
 title: "Древняя кираса в MLBB: цена 2170, сборка и эффект | MLBB Boost"
-description: "Древняя кираса (Antique Cuirass) в Mobile Legends: +920 оз, +40 физическая защита, +4 регенерация оз. Пассивка «Сдерживание». Собирается из: Пояс Ареса и Броня неустрашимости. Собирают Атлас, Белерик и Кармилла."
+description: "Древняя кираса (Antique Cuirass) в Mobile Legends: +920 оз, +40 физическая защита, +4 регенерация оз. Пассивка «Сдерживание». Собирается из: Пояс Ареса и Броня неустрашимости. Собирают Атлас, Кармилла и Белерик."
 canonical: https://boostmlbb.ru/items/antique-cuirass.html
 language: ru
 ---
@@ -48,18 +48,18 @@ Antique Cuirass
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/atlas.webp)Атлас55,8%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/belerick.webp)Белерик53,7%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/carmilla.webp)Кармилла57,3%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача50,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик53,7%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус56,1%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача50,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/badang.webp)Баданг57,3%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра59,3%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги58,3%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/grock.webp)Грок53,4%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон56,0%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид53,2%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/chip.webp)Чип52,6%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон56,0%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий52,0%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Чип52,6%](https://boostmlbb.ru/heroes/chip.html#build)
 -   [![](/images/heroes/franco.webp)Франко44,2%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## Изменения в патчах
@@ -100,4 +100,4 @@ Antique Cuirass
 
 Каким героям собирать «Древняя кираса»?
 
-Предмет есть в популярных сборках 14 героев в рейтинге, среди них Атлас, Белерик, Кармилла, Гатоткача, Фовиус и Баданг.
+Предмет есть в популярных сборках 14 героев в рейтинге, среди них Атлас, Кармилла, Белерик, Фовиус, Гатоткача и Баданг.

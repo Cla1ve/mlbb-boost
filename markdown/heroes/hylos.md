@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№127**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№33**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Хилоса
 
@@ -365,11 +365,11 @@ D
 
 Какая роль и линия у Хилоса?
 
-Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (28%) — доля от всех выходов героя за 60 дней.
+Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (30%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 98-е место из 133 героев и 18-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,0%.
+Тир D, 127-е место из 133 героев и 24-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 5,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,0%.
 
 Какая сборка на Хилоса лучшая?
 

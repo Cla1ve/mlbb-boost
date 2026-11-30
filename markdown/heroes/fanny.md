@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№20**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№7**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -75,7 +75,7 @@ A
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Фанни
 
@@ -436,7 +436,7 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 20-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 49,8% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 1,6%) и выигрывает 43,0%.
+Тир A, 19-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 44,2% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 1,6%) и выигрывает 43,0%.
 
 Какая сборка на Фанни лучшая?
 

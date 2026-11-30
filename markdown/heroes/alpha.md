@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№82**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№22**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№69**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Альфу
 
@@ -465,7 +465,7 @@ D
 
 Стоит ли брать Альфу в текущей мете?
 
-Тир D, 82-е место из 133 героев и 25-е среди бойцов. В турнирах за последний месяц Альфу берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,2%) и выигрывает 48,0%.
+Тир D, 69-е место из 133 героев и 22-е среди бойцов. В турнирах за последний месяц Альфу берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,2%) и выигрывает 48,0%.
 
 Какая сборка на Альфу лучшая?
 

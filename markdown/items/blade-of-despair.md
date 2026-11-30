@@ -1,6 +1,6 @@
 ---
 title: "Клинок отчаяния в MLBB: цена 3010, сборка и эффект | MLBB Boost"
-description: "Клинок отчаяния (Blade of Despair) в Mobile Legends: +160 физическая атака, +5% скорость передвижения. Пассивка «Отчаяние». Собирается из: Меч легионера ×2. Собирают Чу, Лесли и Беатрис."
+description: "Клинок отчаяния (Blade of Despair) в Mobile Legends: +160 физическая атака, +5% скорость передвижения. Пассивка «Отчаяние». Собирается из: Меч легионера ×2. Собирают Чу, Лесли и Альфа."
 canonical: https://boostmlbb.ru/items/blade-of-despair.html
 language: ru
 ---
@@ -49,8 +49,8 @@ Blade of Despair
 
 -   [![](/images/heroes/chou.webp)Чу51,2%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис51,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/alpha.webp)Альфа60,0%](https://boostmlbb.ru/heroes/alpha.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис51,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта57,9%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
@@ -83,4 +83,4 @@ Blade of Despair
 
 Каким героям собирать «Клинок отчаяния»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Чу, Лесли, Беатрис, Альфа, Бенедетта и Алукард.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Чу, Лесли, Альфа, Беатрис, Бенедетта и Алукард.

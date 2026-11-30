@@ -54,8 +54,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/ling.webp)Ling57.7%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/layla.webp)Layla54.7%](https://boostmlbb.ru/en/heroes/layla.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.8%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/roger.webp)Roger56.5%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan57.4%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Roger56.5%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.8%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story

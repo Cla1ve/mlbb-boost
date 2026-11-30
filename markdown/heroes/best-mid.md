@@ -209,7 +209,7 @@ A
 
 0,5%
 
-67,5%
+72,4%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0,5%
 
-63,4%
+57,4%
 
 3
 
@@ -237,51 +237,9 @@ A
 
 32,6%
 
-31,4%
+34,2%
 
 4
-
-[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
-
-A
-
-53,4%
-
-1,3%
-
-4,5%
-
-34,5%
-
-5
-
-[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
-
-A
-
-47,7%
-
-0,5%
-
-0,2%
-
-42,4%
-
-6
-
-[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
-
-A
-
-50,1%
-
-1,8%
-
-3,2%
-
-32,6%
-
-7
 
 [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 
@@ -293,37 +251,51 @@ A
 
 3,3%
 
-31,4%
+34,4%
+
+5
+
+[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+
+A
+
+50,1%
+
+1,8%
+
+3,2%
+
+29,2%
+
+6
+
+[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+
+A
+
+47,7%
+
+0,5%
+
+0,2%
+
+34,2%
+
+7
+
+[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+
+A
+
+53,4%
+
+1,3%
+
+4,5%
+
+26,1%
 
 8
-
-[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
-
-B
-
-52,6%
-
-0,6%
-
-33,3%
-
-11,5%
-
-9
-
-[![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
-
-B
-
-48,7%
-
-0,7%
-
-0,8%
-
-20,4%
-
-10
 
 [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
@@ -335,37 +307,37 @@ B
 
 0,1%
 
-22,3%
+31,8%
+
+9
+
+[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+
+B
+
+52,6%
+
+0,6%
+
+33,3%
+
+9,7%
+
+10
+
+[![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+
+B
+
+51,3%
+
+0,1%
+
+0,0%
+
+10,3%
 
 11
-
-[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
-
-C
-
-51,9%
-
-0,9%
-
-2,0%
-
-12,3%
-
-12
-
-[![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
-
-C
-
-53,1%
-
-1,9%
-
-1,6%
-
-4,4%
-
-13
 
 [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
@@ -377,23 +349,65 @@ C
 
 8,5%
 
-4,5%
+10,2%
 
-14
+12
 
-[![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 C
 
-51,3%
+51,9%
+
+0,9%
+
+2,0%
+
+11,1%
+
+13
+
+[![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+
+C
+
+49,5%
+
+1,9%
+
+11,2%
+
+2,5%
+
+14
+
+[![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+
+C
+
+53,1%
+
+1,9%
+
+1,6%
+
+3,8%
+
+15
+
+[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
+
+C
+
+50,6%
+
+0,7%
 
 0,1%
 
-0,0%
+6,3%
 
-12,6%
-
-15
+16
 
 [![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
@@ -405,27 +419,13 @@ C
 
 2,0%
 
-3,7%
-
-16
-
-[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
-
-C
-
-50,5%
-
-1,1%
-
-1,5%
-
-0,5%
+4,1%
 
 17
 
 [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
-C
+D
 
 48,9%
 
@@ -433,13 +433,27 @@ C
 
 1,9%
 
-—
+0,1%
 
 18
 
+[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+
+D
+
+50,5%
+
+1,1%
+
+1,5%
+
+0,3%
+
+19
+
 [![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
-C
+D
 
 51,2%
 
@@ -447,21 +461,7 @@ C
 
 1,9%
 
-0,5%
-
-19
-
-[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
-
-D
-
-50,6%
-
 0,7%
-
-0,1%
-
-2,0%
 
 20
 
@@ -475,7 +475,7 @@ D
 
 0,4%
 
-—
+0,5%
 
 21
 
@@ -489,9 +489,23 @@ D
 
 0,7%
 
-—
+0,1%
 
 22
+
+[![](/images/heroes/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+
+D
+
+46,7%
+
+0,2%
+
+0,1%
+
+1,2%
+
+23
 
 [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
@@ -505,7 +519,7 @@ D
 
 0,5%
 
-23
+24
 
 [![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
 
@@ -517,21 +531,7 @@ D
 
 0,1%
 
-—
-
-24
-
-[![](/images/heroes/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
-
-D
-
-46,7%
-
-0,2%
-
-0,1%
-
-1,0%
+0,3%
 
 25
 
@@ -545,9 +545,23 @@ D
 
 0,1%
 
-—
+0,1%
 
 26
+
+[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+
+D
+
+50,6%
+
+0,1%
+
+0,4%
+
+0,8%
+
+27
 
 [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
@@ -556,20 +570,6 @@ D
 49,0%
 
 0,3%
-
-0,1%
-
-—
-
-27
-
-[![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
-
-D
-
-46,2%
-
-0,4%
 
 0,1%
 
@@ -591,17 +591,17 @@ D
 
 29
 
-[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
 D
 
-50,6%
-
-0,1%
+46,2%
 
 0,4%
 
-0,3%
+0,1%
+
+—
 
 30
 
@@ -615,7 +615,7 @@ D
 
 0,0%
 
-—
+0,2%
 
 31
 
@@ -636,11 +636,11 @@ D
 -   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 20 из 31](https://boostmlbb.ru/items/glowing-wand.html)
 -   [![](/images/mlbb/items/3110.webp)Жезл молнийу 12 из 31](https://boostmlbb.ru/items/lightning-truncheon.html)
 -   [![](/images/mlbb/items/3101.webp)Божественный мечу 11 из 31](https://boostmlbb.ru/items/divine-glaive.html)
--   [![](/images/mlbb/items/3111.webp)Палочка генияу 10 из 31](https://boostmlbb.ru/items/genius-wand.html)
--   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 7 из 31](https://boostmlbb.ru/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/3111.webp)Палочка генияу 9 из 31](https://boostmlbb.ru/items/genius-wand.html)
+-   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 8 из 31](https://boostmlbb.ru/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/2112.webp)Фонарь желанийу 7 из 31](https://boostmlbb.ru/items/wishing-lantern.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 21 и «Огненный выстрел» у 4. Эмблема мага у 18, эмблема убийцы у 8.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 22 и «Огненный выстрел» у 3. Эмблема мага у 18, эмблема убийцы у 7.
 
 ## Кого брать в соло
 
@@ -659,10 +659,10 @@ D
 
 1.  [![](/images/heroes/lolita.webp)Лолита13 из 31](https://boostmlbb.ru/heroes/lolita.html)
 2.  [![](/images/heroes/alice.webp)Алиса6 из 31](https://boostmlbb.ru/heroes/alice.html)
-3.  [![](/images/heroes/valir.webp)Валир6 из 31](https://boostmlbb.ru/heroes/valir.html)
-4.  [![](/images/heroes/gloo.webp)Глу5 из 31](https://boostmlbb.ru/heroes/gloo.html)
-5.  [![](/images/heroes/hylos.webp)Хилос5 из 31](https://boostmlbb.ru/heroes/hylos.html)
-6.  [![](/images/heroes/natalia.webp)Наталья5 из 31](https://boostmlbb.ru/heroes/natalia.html)
+3.  [![](/images/heroes/gloo.webp)Глу5 из 31](https://boostmlbb.ru/heroes/gloo.html)
+4.  [![](/images/heroes/hylos.webp)Хилос5 из 31](https://boostmlbb.ru/heroes/hylos.html)
+5.  [![](/images/heroes/natalia.webp)Наталья5 из 31](https://boostmlbb.ru/heroes/natalia.html)
+6.  [![](/images/heroes/valir.webp)Валир5 из 31](https://boostmlbb.ru/heroes/valir.html)
 
 **Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
@@ -680,7 +680,7 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (33,3%), Эйдора (32,6%) и Рафаэль (8,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (33,3%), Эйдора (32,6%) и Ангела (11,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 

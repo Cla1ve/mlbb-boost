@@ -50,8 +50,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/gusion.webp)Gusion55.6%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita56.5%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/odette.webp)Odette57.6%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/joy.webp)Joy54.5%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Odette57.6%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask58.6%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 
 ## Patch changes

@@ -1,6 +1,6 @@
 ---
 title: "Genius Wand MLBB: 2,000 gold, recipe and effect | MLBB Boost"
-description: "Genius Wand in Mobile Legends: +10 Magic Penetration, +75 Magic Power, +5% Movement Speed. Unique passive Magic. Builds from Exotic Veil and Magic Wand. Built by Eudora, Harley and Lunox."
+description: "Genius Wand in Mobile Legends: +10 Magic Penetration, +75 Magic Power, +5% Movement Speed. Unique passive Magic. Builds from Exotic Veil and Magic Wand. Built by Eudora, Harley and Yve."
 canonical: https://boostmlbb.ru/en/items/genius-wand.html
 language: en
 ---
@@ -46,18 +46,18 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/eudora.webp)Eudora54.1%](https://boostmlbb.ru/en/heroes/eudora.html#build)
 -   [![](/images/heroes/harley.webp)Harley49.3%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/lunox.webp)Lunox54.0%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/yve.webp)Yve52.3%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.0%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/lunox.webp)Lunox54.0%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.6%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.0%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita56.5%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/odette.webp)Odette52.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/joy.webp)Joy54.5%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Odette52.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis57.1%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/vale.webp)Vale55.0%](https://boostmlbb.ru/en/heroes/vale.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask58.6%](https://boostmlbb.ru/en/heroes/zhask.html#build)
--   [![](/images/heroes/faramis.webp)Faramis57.1%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi50.0%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
 -   [![](/images/heroes/nana.webp)Nana52.4%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
@@ -89,4 +89,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 16 heroes, among them Eudora, Harley, Lunox, Yve, Kagura and Gusion.
+It is in the popular ranked builds of 16 heroes, among them Eudora, Harley, Yve, Lunox, Gusion and Kagura.

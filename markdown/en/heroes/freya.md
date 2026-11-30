@@ -29,9 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#6**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#3**among junglersof 38](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#3**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#5**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Freya build
 
@@ -490,11 +489,11 @@ What is Freya’s win rate right now?
 
 What role and lane does Freya play?
 
-Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (54%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (60%) of the hero's picks over 60 days.
 
 Is Freya strong in the current meta?
 
-Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Freya is picked or banned in 93.1% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 12.1%) and wins 52.1%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 91.8% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 12.1%) and wins 52.1%.
 
 What is the best build for Freya?
 

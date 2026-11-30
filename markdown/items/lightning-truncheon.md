@@ -1,6 +1,6 @@
 ---
 title: "Жезл молний в MLBB: цена 2250, сборка и эффект | MLBB Boost"
-description: "Жезл молний (Lightning Truncheon) в Mobile Legends: +75 магическая сила, +400 мана, +10% сокращение перезарядки. Пассивка «Резонанс». Собирается из: Волшебная палочка, Книга мудрости и Кристалл силы. Собирают Эйдора, Цзэтянь и Селена."
+description: "Жезл молний (Lightning Truncheon) в Mobile Legends: +75 магическая сила, +400 мана, +10% сокращение перезарядки. Пассивка «Резонанс». Собирается из: Волшебная палочка, Книга мудрости и Кристалл силы. Собирают Эйдора, Селена и Цзэтянь."
 canonical: https://boostmlbb.ru/items/lightning-truncheon.html
 language: ru
 ---
@@ -47,20 +47,20 @@ Lightning Truncheon
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/eudora.webp)Эйдора56,4%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,9%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/selena.webp)Селена57,2%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь56,9%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина50,8%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/xavier.webp)Ксавьер59,5%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/yve.webp)Ив58,0%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер59,5%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/novaria.webp)Новария53,7%](https://boostmlbb.ru/heroes/novaria.html#build)
--   [![](/images/heroes/kagura.webp)Кагура55,0%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,6%](https://boostmlbb.ru/heroes/gusion.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура55,0%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита56,5%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана55,0%](https://boostmlbb.ru/heroes/vexana.html#build)
--   [![](/images/heroes/aurora.webp)Аврора53,9%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша51,7%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/change.webp)Чан'Э54,4%](https://boostmlbb.ru/heroes/change.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора53,9%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис57,8%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э54,4%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
@@ -91,4 +91,4 @@ Lightning Truncheon
 
 Каким героям собирать «Жезл молний»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Цзэтянь, Селена, Валентина, Ксавьер и Ив.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Селена, Цзэтянь, Валентина, Ив и Ксавьер.

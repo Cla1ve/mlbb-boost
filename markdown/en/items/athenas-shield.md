@@ -1,6 +1,6 @@
 ---
 title: "Athena's Shield MLBB: 2,150 gold, recipe and effect | MLBB Boost"
-description: "Athena's Shield in Mobile Legends: +900 HP, +48 Magic Defense, +2 HP Regen. Unique passive Shield. Builds from Silence Robe and Vitality Crystal. Built by Belerick, Carmilla and Minotaur."
+description: "Athena's Shield in Mobile Legends: +900 HP, +48 Magic Defense, +2 HP Regen. Unique passive Shield. Builds from Silence Robe and Vitality Crystal. Built by Carmilla, Belerick and Minotaur."
 canonical: https://boostmlbb.ru/en/items/athenas-shield.html
 language: en
 ---
@@ -44,8 +44,8 @@ Parts cost 1,320, assembly adds 830 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/belerick.webp)Belerick53.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/carmilla.webp)Carmilla58.3%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick53.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.6%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
 -   [![](/images/heroes/tigreal.webp)Tigreal48.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson52.3%](https://boostmlbb.ru/en/heroes/johnson.html#build)
@@ -79,4 +79,4 @@ What does Athena's Shield give?
 
 Which heroes build Athena's Shield?
 
-It is in the popular ranked builds of 6 heroes, among them Belerick, Carmilla, Minotaur, Tigreal, Johnson and Franco.
+It is in the popular ranked builds of 6 heroes, among them Carmilla, Belerick, Minotaur, Tigreal, Johnson and Franco.

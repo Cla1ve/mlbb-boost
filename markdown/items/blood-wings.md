@@ -47,9 +47,9 @@ Blood Wings
 -   [![](/images/heroes/eudora.webp)Эйдора54,1%](https://boostmlbb.ru/heroes/eudora.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина52,2%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра56,2%](https://boostmlbb.ru/heroes/guinevere.html#build)
--   [![](/images/heroes/aurora.webp)Аврора54,7%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша53,0%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша53,0%](https://boostmlbb.ru/heroes/pharsa.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора54,7%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
@@ -80,4 +80,4 @@ Blood Wings
 
 Каким героям собирать «Кровавые крылья»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Эйдора, Валентина, Гвиневра, Аврора, Фаша и Матильда.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Эйдора, Валентина, Гвиневра, Матильда, Фаша и Аврора.

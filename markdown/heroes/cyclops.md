@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№21**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ## Сборка на Циклопа
 
@@ -343,7 +343,7 @@ D
 
 Стоит ли брать Циклопа в текущей мете?
 
-Тир D, 84-е место из 133 героев и 21-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,7%) и выигрывает 51,0%.
+Тир D, 83-е место из 133 героев и 21-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,7%) и выигрывает 51,0%.
 
 Какая сборка на Циклопа лучшая?
 

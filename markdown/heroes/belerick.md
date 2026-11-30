@@ -29,9 +29,9 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№11**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№4**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№5**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№13**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№6**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ## Сборка на Белерика
 
@@ -391,11 +391,11 @@ S
 
 Какая роль и линия у Белерика?
 
-Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (26%) — доля от всех выходов героя за 60 дней.
+Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (36%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Белерика в текущей мете?
 
-Тир S, 11-е место из 133 героев и 4-е среди танков. В турнирах за последний месяц Белерика берут или банят в 43,4% игр; в Мифической славе за 7 дней герой попадает в драфт 74,1% матчей (бан 57,0%) и выигрывает 50,5%.
+Тир S, 13-е место из 133 героев и 5-е среди танков. В турнирах за последний месяц Белерика берут или банят в 43,6% игр; в Мифической славе за 7 дней герой попадает в драфт 74,1% матчей (бан 57,0%) и выигрывает 50,5%.
 
 Какая сборка на Белерика лучшая?
 

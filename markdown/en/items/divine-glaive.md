@@ -1,6 +1,6 @@
 ---
 title: "Divine Glaive MLBB: 1,970 gold, recipe and effect | MLBB Boost"
-description: "Divine Glaive in Mobile Legends: +40% Magic Penetration, +60 Magic Power. Unique passive Spellbreaker. Builds from Magic Wand. Built by Kimmy, Zetian and Selena."
+description: "Divine Glaive in Mobile Legends: +40% Magic Penetration, +60 Magic Power. Unique passive Spellbreaker. Builds from Magic Wand. Built by Kimmy, Selena and Zetian."
 canonical: https://boostmlbb.ru/en/items/divine-glaive.html
 language: en
 ---
@@ -42,8 +42,8 @@ Parts cost 820, assembly adds 1,150 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/kimmy.webp)Kimmy48.3%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/zetian.webp)Zetian56.9%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/selena.webp)Selena57.2%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/zetian.webp)Zetian56.9%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina50.8%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox54.0%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria56.2%](https://boostmlbb.ru/en/heroes/novaria.html#build)
@@ -52,10 +52,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/aamon.webp)Aamon54.4%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/pharsa.webp)Pharsa51.7%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/odette.webp)Odette52.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/vale.webp)Vale55.0%](https://boostmlbb.ru/en/heroes/vale.html#build)
--   [![](/images/heroes/change.webp)Chang'e54.4%](https://boostmlbb.ru/en/heroes/change.html#build)
--   [![](/images/heroes/zhask.webp)Zhask58.2%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis57.8%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Vale55.0%](https://boostmlbb.ru/en/heroes/vale.html#build)
+-   [![](/images/heroes/zhask.webp)Zhask58.2%](https://boostmlbb.ru/en/heroes/zhask.html#build)
+-   [![](/images/heroes/change.webp)Chang'e54.4%](https://boostmlbb.ru/en/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
@@ -86,4 +86,4 @@ What does Divine Glaive give?
 
 Which heroes build Divine Glaive?
 
-It is in the popular ranked builds of 16 heroes, among them Kimmy, Zetian, Selena, Valentina, Lunox and Novaria.
+It is in the popular ranked builds of 16 heroes, among them Kimmy, Selena, Zetian, Valentina, Lunox and Novaria.

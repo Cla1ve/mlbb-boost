@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№96**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№22**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№22**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№23**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№23**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ## Сборка на Горда
 
@@ -367,7 +367,7 @@ D
 
 Стоит ли брать Горда в текущей мете?
 
-Тир D, 96-е место из 133 героев и 22-е среди магов. В турнирах за последний месяц Горда берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,1%) и выигрывает 51,8%.
+Тир D, 98-е место из 133 героев и 23-е среди магов. В турнирах за последний месяц Горда берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,1%) и выигрывает 51,8%.
 
 Какая сборка на Горда лучшая?
 

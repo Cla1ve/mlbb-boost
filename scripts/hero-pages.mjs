@@ -32,32 +32,61 @@ const TIERS = ['S', 'A', 'B', 'C', 'D'];
 
 // Tier = how contested a hero is in current drafts ("meta"), one rule for every hero, no per-hero values and no caps.
 // Both sources measure the same thing on the same scale, the share of drafts in which the hero was picked or banned:
-// 1. Tournaments: professional games of the last 30 days (content/pro-meta.json: tournaments from $10,000 prize pools,
-//    every game dated on its own, weighted by tournament tier and freshness).
+// 1. Tournaments: professional games (content/pro-meta.json: tournaments from $10,000 prize pools, a month of games that
+//    grows to 45-60 days in the off-season until 400 games, weighted by tournament tier and freshness).
 // 2. Ranked: the last 7 days in Mythical Glory, Immortal included (official MOONTON statistics). A pick rate there is a share
 //    of all picks (ten per match) and a ban rate is a share of matches, so 10 * pick + ban is the share of matches in which
 //    the hero was in the draft.
-// Meta = 65% tournaments + 35% ranked: what the pros draft weighs more, so a hero the pros never draft tops out at A.
-// With fewer than 150 tournament games in the window the tournament share shrinks toward the ranked one.
+// Meta = 75% tournaments + 25% ranked: a hero the pros never draft tops out at 25, the edge of A (calibrated 30.11 on the
+// feedback of experienced players: Sun, banned in 60% of Glory matches and never drafted by the pros, read as A at 65/35).
+// With fewer than 150 tournament games the tournament share shrinks toward the ranked one.
 // The win rate only nudges the result: below 48% it takes off up to 8 points (less when the pros draft the hero, since a low
 // ranked win rate of a pro staple is about difficulty, not strength), above 52% it adds up to 4.
 // Tiers halve: S is drafted in at least half of the games, A in a quarter, B in an eighth, C from 4%, D almost never.
-export const TIER_WEIGHTS = { pro: 0.65, ranked: 0.35 };
+export const TIER_WEIGHTS = { pro: 0.75, ranked: 0.25 };
 export const PRO_FULL_GAMES = 150;
 export const TIER_CUTS = [['S', 50], ['A', 25], ['B', 12.5], ['C', 4]];
-export const WIN_NUDGE = { low: 48, perPoint: 2, maxDown: 8, proImmune: 30, high: 52, maxUp: 4 };
-// A lane the pros play the hero in, beyond the official ones: at least 8 picks in that slot over the last 60 days and a
-// quarter of the hero's picks (Freya in the gold lane, Masha roaming).
-export const PRO_LANE = { picks: 8, share: 0.25 };
+// A hero keeps yesterday's tier while its score stays within 1 point past the edge: the data move a little every day and
+// without this margin heroes near an edge (29 of them on 30.11) would jump between tiers back and forth.
+export const TIER_MARGIN = 1;
+export const WIN_NUDGE = { low: 48, perPoint: 2, maxDown: 8, proImmune: 30, high: 52, maxUp: 4, proPicks: 30 };
+// Lanes. A tier is per lane: the tournament part of the score is scaled by how much the hero belongs to the lane.
+// Liquipedia lists the picks of a team by position (EXP, Jungle, Mid, Gold, Roam), so the last 60 days of pro games tell
+// the share of the hero's games in each lane. With 10 or more pro picks:
+//  - a lane with a quarter of the hero's games or more is a real option there: full score (Masha in the EXP lane 16% ->
+//    0.64 of her score, Carmilla and Belerick 26-28% -> full, Aulus 9% -> 0.36, Paquito 6% -> 0.24);
+//  - below a quarter the score falls in proportion;
+//  - an official lane under 5% of the hero's games is left out (Harley in mid, Freya in the jungle);
+//  - a lane that is not official is added with 8+ picks and a quarter of the hero's games (Freya in the gold lane).
+// Heroes with fewer pro picks keep their official lanes at full score. (First version, 30.11: the factor was relative to
+// the main lane and cut genuine flex picks too hard; recalibrated the same night.)
+export const PRO_LANE = { picks: 8, share: 0.25, minPicks: 10, drop: 0.05, full: 0.25 };
 const LANE_KEYS = { exp: 'EXP Lane', jungle: 'Jungle', mid: 'Mid Lane', gold: 'Gold Lane', roam: 'Roam' };
-export function proLanes(hero) {
-  const lanes = hero.pro?.lanes || {};
-  const total = Object.values(lanes).reduce((sum, value) => sum + value, 0);
-  return Object.entries(lanes).filter(([, count]) => count >= PRO_LANE.picks && count / total >= PRO_LANE.share)
-    .sort((a, b) => b[1] - a[1]).map(([key, count]) => ({ lane: LANE_KEYS[key], share: Math.round(count / total * 100) }));
+const LANE_ORDER = ['EXP Lane', 'Jungle', 'Mid Lane', 'Gold Lane', 'Roam'];
+export function laneFactors(hero) {
+  const counts = Object.fromEntries(Object.entries(hero.pro?.lanes || {}).map(([key, count]) => [LANE_KEYS[key], count]));
+  const total = Object.values(counts).reduce((sum, value) => sum + value, 0);
+  const official = hero.lanes || [];
+  const out = {};
+  for (const lane of LANE_ORDER) {
+    const count = counts[lane] || 0;
+    const isOfficial = official.includes(lane);
+    if (total < PRO_LANE.minPicks) { if (isOfficial) out[lane] = { factor: 1, share: total ? Math.round(count / total * 100) : null, official: true }; continue; }
+    const share = count / total;
+    const factor = Math.min(1, share / PRO_LANE.full);
+    if (isOfficial && share >= PRO_LANE.drop) out[lane] = { factor, share: Math.round(share * 100), official: true };
+    else if (!isOfficial && count >= PRO_LANE.picks && share >= PRO_LANE.share) out[lane] = { factor, share: Math.round(share * 100), official: false };
+  }
+  // A hero must stay somewhere: if nothing qualified, keep the official lanes.
+  if (!Object.keys(out).length) for (const lane of official) out[lane] = { factor: 1, share: null, official: true };
+  return out;
 }
-// Official lanes plus the lanes the pros actually play the hero in: the lane filter and the lane lists use this.
-export const metaLanes = hero => [...new Set([...(hero.lanes || []), ...proLanes(hero).map(item => item.lane)])];
+// Lanes the pros play the hero in beyond the official ones (shown on the profile as "in tournaments").
+export function proLanes(hero) {
+  return Object.entries(laneFactors(hero)).filter(([, item]) => !item.official).map(([lane, item]) => ({ lane, share: item.share }));
+}
+// The lanes a hero is listed in: the lane filter and the lane lists use this.
+export const metaLanes = hero => Object.keys(laneFactors(hero));
 // Ranks of the official statistics page (the 7-day tables). Glory is the top bracket and includes Immortal players;
 // "top" is the mean of Mythic, Honor and Glory. Glory is the default: it is where drafts are contested hardest.
 export const RANKS = [
@@ -75,21 +104,47 @@ export const statsOf = (hero, key = DEFAULT_RANK) => (key === 'top' ? hero.top :
 const meta = hero => statsOf(hero);
 // Ranked draft share: 10 * pick + ban (a pick rate is a share of all ten picks of a match, a ban rate a share of matches).
 export const rankedDraft = (hero, key = DEFAULT_RANK) => { const m = statsOf(hero, key); return Math.min(100, 10 * m.pick + m.ban); };
-export function rateHeroes(list, key = DEFAULT_RANK, proGames = list.proGames) {
+export function rateHeroes(list, key = DEFAULT_RANK, proGames = list.proGames, previous = list.previousTiers || null) {
   const games = proGames ?? (list.some(hero => hero.pro?.presence > 0) ? PRO_FULL_GAMES : 0);
   const proWeight = TIER_WEIGHTS.pro * Math.min(1, games / PRO_FULL_GAMES);
+  const raw = score => (TIER_CUTS.find(([, cut]) => score >= cut) || ['D'])[0];
+  const ORDER = 'SABCD';
+  // The tier with the margin: stay in the previous tier unless the score is more than TIER_MARGIN past the edge.
+  const settle = (score, before) => {
+    const now = raw(score);
+    if (!before || before === now || Math.abs(ORDER.indexOf(before) - ORDER.indexOf(now)) !== 1) return now;
+    const upper = ORDER[Math.min(ORDER.indexOf(before), ORDER.indexOf(now))];
+    const edge = TIER_CUTS.find(([name]) => name === upper)[1];
+    return Math.abs(score - edge) <= TIER_MARGIN ? before : now;
+  };
   const rated = list.map(hero => {
     const m = statsOf(hero, key);
     const ranked = rankedDraft(hero, key);
     const pro = hero.pro?.presence || 0;
     // The win rate of a rarely picked hero says little: pull it toward 50% by how often the hero is picked.
     const win = 50 + (m.win - 50) * (m.pick / (m.pick + 0.3));
+    // A hero the pros pick 30+ times is judged by its tournament win rate (pulled toward 50% by 100 games); the others
+    // by the ranked one, whose penalty fades for heroes the pros draft (a low ranked win rate of a pro staple is difficulty).
+    const proPicks = hero.pro?.picks || 0, proWin = hero.pro?.win;
+    const useProWin = proPicks >= WIN_NUDGE.proPicks && proWin != null;
+    const shrunk = useProWin ? 50 + (proWin - 50) * proPicks / (proPicks + 100) : win;
     let nudge = 0;
-    if (win < WIN_NUDGE.low) nudge = -Math.min(WIN_NUDGE.maxDown, (WIN_NUDGE.low - win) * WIN_NUDGE.perPoint) * (1 - Math.min(pro, WIN_NUDGE.proImmune) / WIN_NUDGE.proImmune);
-    else if (win > WIN_NUDGE.high) nudge = Math.min(WIN_NUDGE.maxUp, win - WIN_NUDGE.high);
-    const score = Math.max(0, proWeight * pro + (1 - proWeight) * ranked + nudge);
-    const tier = (TIER_CUTS.find(([, cut]) => score >= cut) || ['D'])[0];
-    return { ...hero, winRank: hero.rank, presence: Math.round(ranked * 10) / 10, proPresence: pro, score: Math.round(score * 10) / 10, nudge: Math.round(nudge * 10) / 10, tier, metaLanes: metaLanes(hero), proLaneShares: proLanes(hero) };
+    if (shrunk < WIN_NUDGE.low) nudge = -Math.min(WIN_NUDGE.maxDown, (WIN_NUDGE.low - shrunk) * WIN_NUDGE.perPoint) * (useProWin ? 1 : 1 - Math.min(pro, WIN_NUDGE.proImmune) / WIN_NUDGE.proImmune);
+    else if (shrunk > WIN_NUDGE.high) nudge = Math.min(WIN_NUDGE.maxUp, shrunk - WIN_NUDGE.high);
+    const round = value => Math.round(Math.max(0, value) * 10) / 10;
+    const score = round(proWeight * pro + (1 - proWeight) * ranked + nudge);
+    const factors = laneFactors(hero);
+    // The tournament part follows the lane share. Ranked statistics have no lanes: the ranked part is split evenly between
+    // the official lanes unless the pros show a bigger share (Masha, one official lane: all of it in EXP; Aulus, EXP and
+    // jungle: half to each), and a lane only the pros use gets the pro share.
+    const officialCount = Math.max(1, Object.values(factors).filter(f => f.official).length);
+    const laneScores = Object.fromEntries(Object.entries(factors).map(([lane, f]) => [lane, round(proWeight * pro * f.factor + (1 - proWeight) * ranked * (f.official ? Math.max(f.factor, 1 / officialCount) : f.factor) + nudge)]));
+    const past = previous?.[hero.slug];
+    const laneTiers = Object.fromEntries(Object.entries(laneScores).map(([lane, value]) => [lane, settle(value, past?.[2]?.[lane])]));
+    // What the tournament part is worth in each lane (the table shows it with a lane chosen).
+    const lanePro = Object.fromEntries(Object.entries(factors).map(([lane, f]) => [lane, Math.round(pro * f.factor * 10) / 10]));
+    return { ...hero, winRank: hero.rank, presence: Math.round(ranked * 10) / 10, proPresence: pro, score, nudge: Math.round(nudge * 10) / 10, tier: settle(score, past?.[0]), lanePro,
+      metaLanes: Object.keys(factors), laneScores, laneTiers, proLaneShares: proLanes(hero), winSource: useProWin ? 'pro' : 'ranked' };
   });
   // The order follows the score, so a table sorted by tier never mixes tiers.
   const sorted = [...rated].sort((a, b) => b.score - a.score || b.proPresence - a.proPresence || a.winRank - b.winRank);
@@ -517,7 +572,7 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     const tile = hero => {
       const label = esc(name(hero, lang));
       const m = meta(hero);
-      return `<a class="tile" href="/heroes/${hero.slug}.html" data-tier="${hero.tier}" data-roles="${hero.roles.join(' ')}" data-lanes="${esc(hero.metaLanes.join('|'))}" data-names="${esc(hero.ru + ' ' + hero.en)}" data-slug="${hero.slug}" data-name="${label}" data-rank="${hero.rank}" data-win="${m.win}" data-pick="${m.pick}" data-ban="${m.ban}" data-draft="${hero.presence}"${hasPro ? ` data-pro="${hero.pro?.presence || 0}"` : ''}><img src="/images/heroes/${hero.slug}.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><span class="tile__name">${label}</span></a>`;
+      return `<a class="tile" href="/heroes/${hero.slug}.html" data-tier="${hero.tier}" data-roles="${hero.roles.join(' ')}" data-lanes="${esc(hero.metaLanes.join('|'))}" data-names="${esc(hero.ru + ' ' + hero.en)}" data-slug="${hero.slug}" data-name="${label}" data-rank="${hero.rank}" data-win="${m.win}" data-pick="${m.pick}" data-ban="${m.ban}" data-draft="${hero.presence}" data-score="${hero.score}" data-lane-tiers="${esc(hero.metaLanes.map(lane => `${lane}:${hero.laneTiers[lane]}:${hero.laneScores[lane]}:${hero.lanePro[lane]}`).join('|'))}"${hasPro ? ` data-pro="${hero.pro?.presence || 0}"` : ''}><img src="/images/heroes/${hero.slug}.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><span class="tile__name">${label}</span></a>`;
     };
     const tiersHTML = TIERS.map(tier => {
       const members = heroes.filter(hero => hero.tier === tier);
@@ -530,7 +585,7 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     };
     const laneButtons = option('', null, t('Все', 'All'), t('Все линии', 'All lanes')) + Object.entries(LANE).map(([key, lane]) => option(key, LANE_ICONS[key], LANE_SHORT[key][en ? 1 : 0], lane[lang])).join('');
     const headings = [['name', t('Герой', 'Hero')], ['rank', t('Тир', 'Tier')],
-      ...(hasPro ? [['pro', t('Турниры', 'Pro'), t('Доля турнирных игр за 30 дней, где героя взяли или забанили', 'Share of pro games over 30 days in which the hero was picked or banned')]] : []),
+      ...(hasPro ? [['pro', t('Турниры', 'Pro'), t('Доля турнирных игр, где героя взяли или забанили; с выбранной линией — часть, которая приходится на эту линию', 'Share of pro games in which the hero was picked or banned; with a lane chosen, the part that falls on that lane')]] : []),
       ['draft', t('Рейтинг', 'Ranked'), t('Доля матчей Мифической славы за 7 дней, где героя взяли или забанили', 'Share of Mythical Glory matches over 7 days in which the hero was picked or banned')],
       ['win', t('Победы', 'Win')], ['pick', t('Выбор', 'Pick')], ['ban', t('Баны', 'Ban')]];
 
@@ -560,8 +615,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     ].join('');
     const cut = tier => { const value = TIER_CUTS.find(([name]) => name === tier)[1]; return fmt(value, lang, value % 1 ? 1 : 0); };
     const method = hasPro
-      ? t(`Тир показывает мету: как часто героя берут или банят. Считаются две доли драфтов. Турниры — игры последних 30 дней на турнирах с призовым от $10 000. Рейтинг — матчи Мифической славы за 7 дней по официальной статистике MOONTON, Бессмертные входят сюда же. Турниры весят 65%, рейтинг — 35%: героя, которого не берут профессионалы, рейтинг поднимет не выше A. Процент побед почти не влияет: ниже 48% он снимает до 8 пунктов, выше 52% добавляет до 4. Каждый следующий тир вдвое реже: S — в драфте половины игр и чаще, A — от ${cut('A')}%, B — от ${cut('B')}%, C — от ${cut('C')}%, D — почти не встречается. Правило одно для всех героев. В фильтре линий герой стоит и там, куда его ставят на турнирах, если это не меньше четверти его выходов (Фрейя на золоте).`,
-          `The tier shows the meta: how often a hero is picked or banned. Two draft shares count. Pro: games of the last 30 days at tournaments with prize pools of $10,000 or more. Ranked: Mythical Glory matches over 7 days from official MOONTON statistics, Immortal included. Pro games weigh 65%, ranked 35%, so ranked numbers alone lift a hero the pros ignore to A at most. The win rate barely matters: below 48% it takes off up to 8 points, above 52% it adds up to 4. Each tier is half as frequent as the one above: S is in the draft of half the games or more, A from ${cut('A')}%, B from ${cut('B')}%, C from ${cut('C')}%, D almost never. The same rule applies to every hero. The lane filter also lists a hero in a lane the pros play it in, when that is at least a quarter of its picks (Freya in the gold lane).`)
+      ? t(`Тир показывает мету: как часто героя берут или банят. Считаются две доли драфтов. Турниры — игры текущего патча на турнирах с призовым от $10 000. Если на патче меньше 300 игр, добавляется прошлый патч с половинным весом (не дальше 60 дней), а у героев, которых изменили в новом патче, их старые игры весят ещё вдвое меньше. Свежие игры весят больше. Рейтинг — матчи Мифической славы за 7 дней по официальной статистике MOONTON, Бессмертные входят сюда же. Турниры весят 75%, рейтинг — 25%: героя, которого не берут профессионалы, рейтинг поднимет не выше границы A. Процент побед почти не влияет: ниже 48% он снимает до 8 пунктов, выше 52% добавляет до 4. Для героев, которых на турнирах взяли 30 раз и больше, берутся победы на турнирах, для остальных — в рейтинге. Каждый следующий тир вдвое реже: S — в драфте половины игр и чаще, A — от ${cut('A')}%, B — от ${cut('B')}%, C — от ${cut('C')}%, D — почти не встречается. Правило одно для всех героев. Чтобы герои у границы не прыгали между тирами каждый день, тир меняется, только когда балл уходит за границу больше чем на 1 пункт. У каждой линии свой тир. Турниры показывают, на какой линии играют героя: если на линию приходится четверть его игр и больше, турнирная часть считается полностью (Маша, Кармилла и Белерик в опыте), если меньше — пропорционально (Аулус в опыте — 9% игр). Рейтинговая часть делится между официальными линиями героя. Официальная линия, куда профессионалы ставят героя реже чем в 5% игр, из фильтра убирается: Харли нет на миду, Фрейи — в лесу. Линия, на которой героя играют часто, но которой нет в игре, добавляется (Фрейя на золоте).`,
+          `The tier shows the meta: how often a hero is picked or banned. Two draft shares count. Pro: games of the current patch at tournaments with prize pools of $10,000 or more. With fewer than 300 games on the patch, the previous patch joins at half weight (60 days at most), and a hero changed in the new patch counts its older games at half weight again. Recent games weigh more. Ranked: Mythical Glory matches over 7 days from official MOONTON statistics, Immortal included. Pro games weigh 75%, ranked 25%, so ranked numbers alone lift a hero the pros ignore to the edge of A at most. The win rate barely matters: below 48% it takes off up to 8 points, above 52% it adds up to 4. Heroes picked 30 times or more by the pros are judged by their tournament win rate, the others by the ranked one. Each tier is half as frequent as the one above: S is in the draft of half the games or more, A from ${cut('A')}%, B from ${cut('B')}%, C from ${cut('C')}%, D almost never. The same rule applies to every hero. So that heroes near an edge do not jump between tiers every day, a tier changes only when the score goes more than 1 point past the edge. Each lane has its own tier. Pro drafts show where a hero is played: with a quarter of its games or more in a lane, the pro part counts in full (Masha, Carmilla and Belerick in the EXP lane), with less it counts in proportion (Aulus in the EXP lane, 9% of his games). The ranked part is split between the hero's official lanes. An official lane the pros use for the hero in under 5% of its games is dropped from the filter: no Harley in mid, no Freya in the jungle. A lane the pros use often but the game does not list is added (Freya in the gold lane).`)
       : t('Тир строится на официальных данных MOONTON за 7 дней в Мифической славе: как часто героя берут и банят.', 'The tier uses official MOONTON data for 7 days in Mythical Glory: how often a hero is picked and banned.');
     return `<div class="arena-workspace">
       <div class="atlas-tools" hidden>
@@ -578,7 +633,7 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     <details class="tier-method"><summary>${t('Как считается тир', 'How the tier is calculated')}</summary><p>${method}</p></details>
     ${section('week', t('Что изменилось', 'What changed'), `<div class="atlas-roles">${changes}</div>`)}
     ${section('roles', t('Лучшие герои по ролям', 'Best heroes by role'), `<div class="atlas-roles">${roleLists}</div>`)}
-    <script src="/js/hero-finder.js?v=11" defer></script>`;
+    <script src="/js/hero-finder.js?v=12" defer></script>`;
   };
   const hubHead = lang => {
     const en = lang === 'en';

@@ -34,6 +34,12 @@ const heroesData = JSON.parse(await read('content/heroes.json'));
 // Professional draft statistics (scripts/pro-meta.mjs) feed the tier calculation; the pages still build without them.
 const proMeta = await read('content/pro-meta.json').then(JSON.parse).catch(() => null);
 if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[hero.slug]; heroesData.heroes.proGames = proMeta.games; }
+// Tiers keep a margin at the edges against the previous day's snapshot (scripts/tier-history.mjs).
+{
+  const history = await read('content/tier-history.json').then(JSON.parse).catch(() => null);
+  const statsDate = String(heroesData.recentUpdated || heroesData.updated).slice(0, 10);
+  heroesData.heroes.previousTiers = history?.snapshots.filter(item => item.date < statsDate).at(-1)?.tiers || null;
+}
 const HOME_NEWS_SLUG = 'msc-2026-playoff-schedule';
 const newsPosts = JSON.parse(await read('content/news/posts.json')).posts.filter(post => post.status === 'published');
 // Builds, skills and teammates (scripts/heroes-academy.mjs); pages still build without it.

@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,56% побед, тир D."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,56% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Сесилион
 
-D
+C
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№72**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№19**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№57**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№15**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ## Сборка на Сесилиона
 
@@ -409,7 +409,7 @@ D
 
 Стоит ли брать Сесилиона в текущей мете?
 
-Тир D, 72-е место из 133 героев и 19-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,1%) и выигрывает 50,6%.
+Тир C, 57-е место из 133 героев и 16-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 6,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,1%) и выигрывает 50,6%.
 
 Какая сборка на Сесилиона лучшая?
 

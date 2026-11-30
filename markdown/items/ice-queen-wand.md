@@ -1,6 +1,6 @@
 ---
 title: "Жезл снежной королевы в MLBB: цена 2040, сборка и эффект | MLBB Boost"
-description: "Жезл снежной королевы (Ice Queen Wand) в Mobile Legends: +60 магическая сила, +10% вампиризм навыков, +300 оз. Пассивка «Ледяные оковы». Собирается из: Иноземная маска, Загадочный сосуд и Магическая книга. Собирают Чжусинь, Валир и Рафаэль."
+description: "Жезл снежной королевы (Ice Queen Wand) в Mobile Legends: +60 магическая сила, +10% вампиризм навыков, +300 оз. Пассивка «Ледяные оковы». Собирается из: Иноземная маска, Загадочный сосуд и Магическая книга. Собирают Чжусинь, Валир и Ив."
 canonical: https://boostmlbb.ru/items/ice-queen-wand.html
 language: ru
 ---
@@ -50,8 +50,8 @@ Ice Queen Wand
 
 -   [![](/images/heroes/zhuxin.webp)Чжусинь56,7%](https://boostmlbb.ru/heroes/zhuxin.html#build)
 -   [![](/images/heroes/valir.webp)Валир59,4%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль56,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/yve.webp)Ив58,0%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль56,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/gord.webp)Горд57,7%](https://boostmlbb.ru/heroes/gord.html#build)
 
 ## Изменения в патчах
@@ -96,4 +96,4 @@ Ice Queen Wand
 
 Каким героям собирать «Жезл снежной королевы»?
 
-Предмет есть в популярных сборках 5 героев в рейтинге, среди них Чжусинь, Валир, Рафаэль, Ив и Горд.
+Предмет есть в популярных сборках 5 героев в рейтинге, среди них Чжусинь, Валир, Ив, Рафаэль и Горд.

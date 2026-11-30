@@ -1,6 +1,6 @@
 ---
 title: "Clock of Destiny MLBB: 2,030 gold, recipe and effect | MLBB Boost"
-description: "Clock of Destiny in Mobile Legends: +45 Magic Power, +400 HP, +400 Mana. Unique passive Destiny. Builds from Elegant Gem and Book of Sages. Built by Alice, Zhuxin and Cecilion."
+description: "Clock of Destiny in Mobile Legends: +45 Magic Power, +400 HP, +400 Mana. Unique passive Destiny. Builds from Elegant Gem and Book of Sages. Built by Zhuxin, Alice and Cecilion."
 canonical: https://boostmlbb.ru/en/items/clock-of-destiny.html
 language: en
 ---
@@ -51,8 +51,8 @@ Parts cost 1,150, assembly adds 880 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin56.7%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/hylos.webp)Hylos54.9%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 
@@ -84,4 +84,4 @@ What does Clock of Destiny give?
 
 Which heroes build Clock of Destiny?
 
-It is in the popular ranked builds of 4 heroes, among them Alice, Zhuxin, Cecilion and Hylos.
+It is in the popular ranked builds of 4 heroes, among them Zhuxin, Alice, Cecilion and Hylos.

@@ -1,6 +1,6 @@
 ---
 title: "Трезубец в MLBB: цена 2050, сборка и эффект | MLBB Boost"
-description: "Трезубец (Sea Halberd) в Mobile Legends: +80 физическая атака, +20% скорость атаки. Пассивка «Гибель жизни». Собирается из: Меч легионера и Обычное копье. Собирают Пакито, Сан и Лесли."
+description: "Трезубец (Sea Halberd) в Mobile Legends: +80 физическая атака, +20% скорость атаки. Пассивка «Гибель жизни». Собирается из: Меч легионера и Обычное копье. Собирают Пакито, Сан и Арлотт."
 canonical: https://boostmlbb.ru/items/sea-halberd.html
 language: ru
 ---
@@ -55,14 +55,14 @@ Sea Halberd
 
 -   [![](/images/heroes/paquito.webp)Пакито53,4%](https://boostmlbb.ru/heroes/paquito.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,9%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/lesley.webp)Лесли52,8%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт56,1%](https://boostmlbb.ru/heroes/arlott.html#build)
+-   [![](/images/heroes/lesley.webp)Лесли52,8%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/beatrix.webp)Беатрис51,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия56,0%](https://boostmlbb.ru/heroes/ixia.html#build)
 -   [![](/images/heroes/martis.webp)Мартис51,2%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн50,7%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/natalia.webp)Наталья56,5%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь53,7%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья56,5%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака50,8%](https://boostmlbb.ru/heroes/jawhead.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер39,8%](https://boostmlbb.ru/heroes/granger.html#build)
@@ -95,4 +95,4 @@ Sea Halberd
 
 Каким героям собирать «Трезубец»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Пакито, Сан, Лесли, Арлотт, Беатрис и Иксия.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Пакито, Сан, Арлотт, Лесли, Беатрис и Иксия.

@@ -13,7 +13,7 @@ language: ru
 
 C
 
-![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
+![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/mid.webp)Средняя линияв турнирах
 
 Победы
 
@@ -29,8 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№48**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№49**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№14**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№13**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,7 +72,7 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Ангелу
 
@@ -432,11 +433,11 @@ C
 
 Какая роль и линия у Ангелы?
 
-Поддержка, играет в роуме.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (71%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир C, 48-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,4% матчей (бан 11,2%) и выигрывает 49,5%.
+Тир C, 49-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 30,4% матчей (бан 11,2%) и выигрывает 49,5%.
 
 Какая сборка на Ангелу лучшая?
 

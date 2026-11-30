@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№9**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ S
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Обсидию
 
@@ -514,7 +514,7 @@ S
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 9-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 37,2% игр; в Мифической славе за 7 дней герой попадает в драфт 89,3% матчей (бан 66,3%) и выигрывает 52,5%.
+Тир S, 10-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 48,0% игр; в Мифической славе за 7 дней герой попадает в драфт 89,3% матчей (бан 66,3%) и выигрывает 52,5%.
 
 Какая сборка на Обсидию лучшая?
 

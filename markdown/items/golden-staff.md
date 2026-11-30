@@ -1,6 +1,6 @@
 ---
 title: "Золотой посох в MLBB: цена 2000, сборка и эффект | MLBB Boost"
-description: "Золотой посох (Golden Staff) в Mobile Legends: +55 физическая атака, +15% скорость атаки. Пассивка «Быстрота». Собирается из: Обычное копье и Кинжал ×2. Собирают Фрейя, Сан и Клауд."
+description: "Золотой посох (Golden Staff) в Mobile Legends: +55 физическая атака, +15% скорость атаки. Пассивка «Быстрота». Собирается из: Обычное копье и Кинжал ×2. Собирают Фрейя, Клауд и Сан."
 canonical: https://boostmlbb.ru/items/golden-staff.html
 language: ru
 ---
@@ -53,8 +53,8 @@ Golden Staff
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/freya.webp)Фрейя59,9%](https://boostmlbb.ru/heroes/freya.html#build)
--   [![](/images/heroes/sun.webp)Сан58,3%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,4%](https://boostmlbb.ru/heroes/claude.html#build)
+-   [![](/images/heroes/sun.webp)Сан58,3%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса54,2%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Москов55,4%](https://boostmlbb.ru/heroes/moskov.html#build)
@@ -90,4 +90,4 @@ Golden Staff
 
 Каким героям собирать «Золотой посох»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Сан, Клауд, Мелисса, Ханаби и Москов.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Клауд, Сан, Мелисса, Ханаби и Москов.

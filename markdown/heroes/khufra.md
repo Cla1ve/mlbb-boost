@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№60**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№61**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№18**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№17**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ## Сборка на Хуфру
 
@@ -391,7 +391,7 @@ C
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 60-е место из 133 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 4,3%) и выигрывает 55,0%.
+Тир C, 61-е место из 133 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 4,3%) и выигрывает 55,0%.
 
 Какая сборка на Хуфру лучшая?
 

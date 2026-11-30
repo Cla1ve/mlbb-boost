@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#112**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#32**among junglersof 38](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#114**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#25**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -362,7 +362,7 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #112 of 133 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.1%) and wins 49.4%.
+Tier D, #114 of 133 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.1%) and wins 49.4%.
 
 What is the best build for Alucard?
 

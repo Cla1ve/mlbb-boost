@@ -34,7 +34,12 @@ export const LIST_DEFS = ALL_DEFS.filter(def => !def.off);
 export const BEGINNER = { key: 'beginners', file: 'heroes/for-beginners.html', url: '/heroes/for-beginners.html' };
 export const listFile = def => `heroes/best-${def.key}.html`;
 export const listUrl = def => `/heroes/best-${def.key}.html`;
-export const members = (def, heroes) => heroes.filter(hero => def.by === 'lane' ? (hero.metaLanes || hero.lanes).includes(def.value) : hero.roles.includes(def.value));
+// A lane list uses the lane's own tier and order (Aulus is a top jungler, not a top EXP laner); a role list uses the hero's tier.
+export const members = (def, heroes) => def.by === 'lane'
+  ? heroes.filter(hero => (hero.metaLanes || hero.lanes).includes(def.value))
+    .map(hero => hero.laneScores ? { ...hero, tier: hero.laneTiers[def.value], score: hero.laneScores[def.value] } : hero)
+    .sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || a.rank - b.rank)
+  : heroes.filter(hero => hero.roles.includes(def.value));
 
 // "ноябрь 2026" / "November 2026" from a data stamp (2026-11-24 ...).
 export const monthLabelOf = (lang, stamp, monthsEn) => { const [y, mo] = stamp.slice(0, 10).split('-').map(Number); return lang === 'en' ? `${monthsEn[mo - 1]} ${y}` : `${MONTHS_NOM_RU[mo - 1]} ${y}`; };

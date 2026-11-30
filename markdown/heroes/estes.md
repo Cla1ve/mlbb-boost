@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№31**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№8**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№36**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№9**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Эстеса
 
@@ -391,11 +391,11 @@ B
 
 Какая роль и линия у Эстеса?
 
-Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (45%) — доля от всех выходов героя за 60 дней.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (33%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Эстеса в текущей мете?
 
-Тир B, 31-е место из 133 героев и 4-е среди героев поддержки. В турнирах за последний месяц Эстеса берут или банят в 11,5% игр; в Мифической славе за 7 дней герой попадает в драфт 39,5% матчей (бан 33,3%) и выигрывает 52,6%.
+Тир B, 36-е место из 133 героев и 5-е среди героев поддержки. В турнирах за последний месяц Эстеса берут или банят в 9,7% игр; в Мифической славе за 7 дней герой попадает в драфт 39,5% матчей (бан 33,3%) и выигрывает 52,6%.
 
 Какая сборка на Эстеса лучшая?
 

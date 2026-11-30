@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#47**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#54**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -375,7 +375,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #47 of 133 heroes and #9 among assassins. In professional games over the last month Lesley is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 5.8%) and wins 48.7%.
+Tier C, #54 of 133 heroes and #11 among assassins. In professional games over the last month Lesley is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 5.8%) and wins 48.7%.
 
 What is the best build for Lesley?
 

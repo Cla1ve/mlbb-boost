@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№53**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ## Сборка на Ксавьера
 
@@ -441,7 +441,7 @@ C
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир C, 50-е место из 133 героев и 13-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 4,4% игр; в Мифической славе за 7 дней герой попадает в драфт 20,7% матчей (бан 1,6%) и выигрывает 53,1%.
+Тир C, 53-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 3,8% игр; в Мифической славе за 7 дней герой попадает в драфт 20,7% матчей (бан 1,6%) и выигрывает 53,1%.
 
 Какая сборка на Ксавьера лучшая?
 

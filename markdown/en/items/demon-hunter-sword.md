@@ -1,6 +1,6 @@
 ---
 title: "Demon Hunter Sword MLBB: 2,180 gold, recipe and effect | MLBB Boost"
-description: "Demon Hunter Sword in Mobile Legends: +35 Physical Attack, +20% Attack Speed. Unique passive Engulf. Builds from Regular Spear, Vampire Mallet and Knife. Built by Obsidia, Sun and Claude."
+description: "Demon Hunter Sword in Mobile Legends: +35 Physical Attack, +20% Attack Speed. Unique passive Engulf. Builds from Regular Spear, Vampire Mallet and Knife. Built by Obsidia, Claude and Sun."
 canonical: https://boostmlbb.ru/en/items/demon-hunter-sword.html
 language: en
 ---
@@ -51,8 +51,8 @@ Parts cost 1,280, assembly adds 900 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/obsidia.webp)Obsidia56.9%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
--   [![](/images/heroes/sun.webp)Sun58.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.4%](https://boostmlbb.ru/en/heroes/claude.html#build)
+-   [![](/images/heroes/sun.webp)Sun58.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa54.2%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
@@ -109,4 +109,4 @@ What does Demon Hunter Sword give?
 
 Which heroes build Demon Hunter Sword?
 
-It is in the popular ranked builds of 10 heroes, among them Obsidia, Sun, Claude, Melissa, Hanabi and Moskov.
+It is in the popular ranked builds of 10 heroes, among them Obsidia, Claude, Sun, Melissa, Hanabi and Moskov.

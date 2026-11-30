@@ -52,8 +52,8 @@ Holy Crystal
 -   [![](/images/heroes/gusion.webp)Госсен55,6%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита56,5%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон53,9%](https://boostmlbb.ru/heroes/aamon.html#build)
--   [![](/images/heroes/odette.webp)Одетта57,6%](https://boostmlbb.ru/heroes/odette.html#build)
 -   [![](/images/heroes/joy.webp)Джой54,5%](https://boostmlbb.ru/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Одетта57,6%](https://boostmlbb.ru/heroes/odette.html#build)
 -   [![](/images/heroes/zhask.webp)Заск58,6%](https://boostmlbb.ru/heroes/zhask.html#build)
 
 ## Изменения в патчах

@@ -56,8 +56,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/hayabusa.webp)Hayabusa51.4%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta54.0%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous59.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Natalia60.5%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin53.7%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia60.5%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead57.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 -   [![](/images/heroes/granger.webp)Granger46.5%](https://boostmlbb.ru/en/heroes/granger.html#build)
 

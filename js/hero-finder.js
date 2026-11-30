@@ -30,10 +30,20 @@
   const collator = new Intl.Collator(language);
   const normalize = text => text.toLowerCase().replaceAll('ё', 'е').trim();
   const columns = sortButtons.map(button => button.dataset.heroSort).filter(key => !['name', 'rank'].includes(key));
-  const entries = [...board.querySelectorAll('.tile')].map(tile => ({
-    tile, tier: tile.dataset.tier, ...tile.dataset,
-    names: normalize(tile.dataset.names), lanes: tile.dataset.lanes.split('|')
-  }));
+  // Every tile knows its tier and score in each lane it is listed in ("Jungle:S:62|EXP Lane:B:13.2"): with a lane chosen
+  // the board and the table use the lane's tiers and order, with "All" the hero's overall tier.
+  const entries = [...board.querySelectorAll('.tile')].map((tile, index) => {
+    const lanes = {};
+    for (const part of (tile.dataset.laneTiers || '').split('|')) {
+      const [lane, tier, score, pro] = part.split(':');
+      if (lane) lanes[lane] = { tier, score: Number(score), pro: Number(pro) };
+    }
+    return {
+      tile, ...tile.dataset, index, baseTier: tile.dataset.tier, baseScore: Number(tile.dataset.score), basePro: Number(tile.dataset.pro || 0), laneTiers: lanes,
+      names: normalize(tile.dataset.names), lanes: tile.dataset.lanes.split('|')
+    };
+  });
+  const rosters = Object.fromEntries(rows.map(row => [row.dataset.tier, row.querySelector('.tier-roster')]));
   const state = new URLSearchParams(location.search);
   query.value = state.get('q') || '';
   for (const filter of filters) {
@@ -63,9 +73,9 @@
     // Sorting by tier keeps tiers together (S, then A…), the place in the list orders heroes inside a tier.
     const tierOrder = 'SABCD';
     const compare = sort === 'name' ? (a, b) => collator.compare(a.name, b.name)
-      : sort === 'rank' ? (a, b) => tierOrder.indexOf(a.tier) - tierOrder.indexOf(b.tier) || Number(a.rank) - Number(b.rank)
+      : sort === 'rank' ? (a, b) => tierOrder.indexOf(a.tier) - tierOrder.indexOf(b.tier) || b.score - a.score || a.index - b.index
       : (a, b) => Number(a[sort]) - Number(b[sort]);
-    matches.sort((a, b) => (ascending ? 1 : -1) * compare(a, b) || Number(a.rank) - Number(b.rank));
+    matches.sort((a, b) => (ascending ? 1 : -1) * compare(a, b) || a.index - b.index);
     const fragment = document.createDocumentFragment();
     for (const entry of matches) {
       const row = document.createElement('tr');
@@ -105,7 +115,19 @@
       (!lane || entry.lanes.includes(lane))
     );
     const shown = new Set(matches.map(entry => entry.tile));
-    for (const entry of entries) entry.tile.hidden = !shown.has(entry.tile);
+    for (const entry of entries) {
+      entry.tile.hidden = !shown.has(entry.tile);
+      const inLane = lane && entry.laneTiers[lane];
+      entry.tier = inLane ? inLane.tier : entry.baseTier;
+      entry.score = inLane ? inLane.score : entry.baseScore;
+      entry.pro = inLane && !Number.isNaN(inLane.pro) ? inLane.pro : entry.basePro;
+    }
+    // Move the tiles into the rows of their current tier, best score first (the server order when no lane is chosen).
+    const placed = [...entries].sort((a, b) => lane ? b.score - a.score || a.index - b.index : a.index - b.index);
+    for (const entry of placed) {
+      const roster = rosters[entry.tier];
+      if (roster) roster.append(entry.tile);
+    }
     for (const row of rows) {
       const count = row.querySelectorAll('.tile:not([hidden])').length;
       row.hidden = !count;

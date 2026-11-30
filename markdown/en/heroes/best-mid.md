@@ -209,7 +209,7 @@ A
 
 0.5%
 
-67.5%
+72.4%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0.5%
 
-63.4%
+57.4%
 
 3
 
@@ -237,51 +237,9 @@ A
 
 32.6%
 
-31.4%
+34.2%
 
 4
-
-[![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
-
-A
-
-53.4%
-
-1.3%
-
-4.5%
-
-34.5%
-
-5
-
-[![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
-
-A
-
-47.7%
-
-0.5%
-
-0.2%
-
-42.4%
-
-6
-
-[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
-
-A
-
-50.1%
-
-1.8%
-
-3.2%
-
-32.6%
-
-7
 
 [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 
@@ -293,37 +251,51 @@ A
 
 3.3%
 
-31.4%
+34.4%
+
+5
+
+[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+
+A
+
+50.1%
+
+1.8%
+
+3.2%
+
+29.2%
+
+6
+
+[![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
+
+A
+
+47.7%
+
+0.5%
+
+0.2%
+
+34.2%
+
+7
+
+[![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+A
+
+53.4%
+
+1.3%
+
+4.5%
+
+26.1%
 
 8
-
-[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
-
-B
-
-52.6%
-
-0.6%
-
-33.3%
-
-11.5%
-
-9
-
-[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
-
-B
-
-48.7%
-
-0.7%
-
-0.8%
-
-20.4%
-
-10
 
 [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
@@ -335,37 +307,37 @@ B
 
 0.1%
 
-22.3%
+31.8%
+
+9
+
+[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+
+B
+
+52.6%
+
+0.6%
+
+33.3%
+
+9.7%
+
+10
+
+[![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+
+B
+
+51.3%
+
+0.1%
+
+0.0%
+
+10.3%
 
 11
-
-[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
-
-C
-
-51.9%
-
-0.9%
-
-2.0%
-
-12.3%
-
-12
-
-[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
-
-C
-
-53.1%
-
-1.9%
-
-1.6%
-
-4.4%
-
-13
 
 [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
@@ -377,23 +349,65 @@ C
 
 8.5%
 
-4.5%
+10.2%
 
-14
+12
 
-[![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 C
 
-51.3%
+51.9%
+
+0.9%
+
+2.0%
+
+11.1%
+
+13
+
+[![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+
+C
+
+49.5%
+
+1.9%
+
+11.2%
+
+2.5%
+
+14
+
+[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+
+C
+
+53.1%
+
+1.9%
+
+1.6%
+
+3.8%
+
+15
+
+[![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
+
+C
+
+50.6%
+
+0.7%
 
 0.1%
 
-0.0%
+6.3%
 
-12.6%
-
-15
+16
 
 [![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
@@ -405,27 +419,13 @@ C
 
 2.0%
 
-3.7%
-
-16
-
-[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
-
-C
-
-50.5%
-
-1.1%
-
-1.5%
-
-0.5%
+4.1%
 
 17
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-C
+D
 
 48.9%
 
@@ -433,13 +433,27 @@ C
 
 1.9%
 
-—
+0.1%
 
 18
 
+[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+
+D
+
+50.5%
+
+1.1%
+
+1.5%
+
+0.3%
+
+19
+
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
-C
+D
 
 51.2%
 
@@ -447,21 +461,7 @@ C
 
 1.9%
 
-0.5%
-
-19
-
-[![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
-
-D
-
-50.6%
-
 0.7%
-
-0.1%
-
-2.0%
 
 20
 
@@ -475,7 +475,7 @@ D
 
 0.4%
 
-—
+0.5%
 
 21
 
@@ -489,9 +489,23 @@ D
 
 0.7%
 
-—
+0.1%
 
 22
+
+[![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+
+D
+
+46.7%
+
+0.2%
+
+0.1%
+
+1.2%
+
+23
 
 [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
@@ -505,7 +519,7 @@ D
 
 0.5%
 
-23
+24
 
 [![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
 
@@ -517,21 +531,7 @@ D
 
 0.1%
 
-—
-
-24
-
-[![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
-
-D
-
-46.7%
-
-0.2%
-
-0.1%
-
-1.0%
+0.3%
 
 25
 
@@ -545,9 +545,23 @@ D
 
 0.1%
 
-—
+0.1%
 
 26
+
+[![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+
+D
+
+50.6%
+
+0.1%
+
+0.4%
+
+0.8%
+
+27
 
 [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
@@ -556,20 +570,6 @@ D
 49.0%
 
 0.3%
-
-0.1%
-
-—
-
-27
-
-[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
-
-D
-
-46.2%
-
-0.4%
 
 0.1%
 
@@ -591,17 +591,17 @@ D
 
 29
 
-[![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 
 D
 
-50.6%
-
-0.1%
+46.2%
 
 0.4%
 
-0.3%
+0.1%
+
+—
 
 30
 
@@ -615,7 +615,7 @@ D
 
 0.0%
 
-—
+0.2%
 
 31
 
@@ -636,11 +636,11 @@ D
 -   [![](/images/mlbb/items/3105.webp)Glowing Wand20 of 31](https://boostmlbb.ru/en/items/glowing-wand.html)
 -   [![](/images/mlbb/items/3110.webp)Lightning Truncheon12 of 31](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 -   [![](/images/mlbb/items/3101.webp)Divine Glaive11 of 31](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/3111.webp)Genius Wand10 of 31](https://boostmlbb.ru/en/items/genius-wand.html)
--   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 31](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/3111.webp)Genius Wand9 of 31](https://boostmlbb.ru/en/items/genius-wand.html)
+-   [![](/images/mlbb/items/2106.webp)Enchanted Talisman8 of 31](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/2112.webp)Wishing Lantern7 of 31](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 4. Mage on 18, Assassin on 8.
+The three core items of every hero’s most common build. Spell: Flicker on 22 and Flameshot on 3. Mage on 18, Assassin on 7.
 
 ## Who to pick solo
 
@@ -659,10 +659,10 @@ How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita13 of 31](https://boostmlbb.ru/en/heroes/lolita.html)
 2.  [![](/images/heroes/alice.webp)Alice6 of 31](https://boostmlbb.ru/en/heroes/alice.html)
-3.  [![](/images/heroes/valir.webp)Valir6 of 31](https://boostmlbb.ru/en/heroes/valir.html)
-4.  [![](/images/heroes/gloo.webp)Gloo5 of 31](https://boostmlbb.ru/en/heroes/gloo.html)
-5.  [![](/images/heroes/hylos.webp)Hylos5 of 31](https://boostmlbb.ru/en/heroes/hylos.html)
-6.  [![](/images/heroes/natalia.webp)Natalia5 of 31](https://boostmlbb.ru/en/heroes/natalia.html)
+3.  [![](/images/heroes/gloo.webp)Gloo5 of 31](https://boostmlbb.ru/en/heroes/gloo.html)
+4.  [![](/images/heroes/hylos.webp)Hylos5 of 31](https://boostmlbb.ru/en/heroes/hylos.html)
+5.  [![](/images/heroes/natalia.webp)Natalia5 of 31](https://boostmlbb.ru/en/heroes/natalia.html)
+6.  [![](/images/heroes/valir.webp)Valir5 of 31](https://boostmlbb.ru/en/heroes/valir.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -680,7 +680,7 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mid laners get banned most?
 
-Estes (33.3%), Eudora (32.6%) and Rafaela (8.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (33.3%), Eudora (32.6%) and Angela (11.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 

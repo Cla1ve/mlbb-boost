@@ -1,6 +1,6 @@
 ---
 title: "Dominance Ice MLBB: 2,010 gold, recipe and effect | MLBB Boost"
-description: "Dominance Ice in Mobile Legends: +40 Physical Defense, +40 Magic Defense, +5% Movement Speed. Unique passive Fortress Shield. Builds from Black Ice Shield, Leather Jerkin and Magic Resist Cloak. Built by Marcel, Kalea and Esmeralda."
+description: "Dominance Ice in Mobile Legends: +40 Physical Defense, +40 Magic Defense, +5% Movement Speed. Unique passive Fortress Shield. Builds from Black Ice Shield, Leather Jerkin and Magic Resist Cloak. Built by Marcel, Kalea and Atlas."
 canonical: https://boostmlbb.ru/en/items/dominance-ice.html
 language: en
 ---
@@ -53,33 +53,33 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/marcel.webp)Marcel64.4%](https://boostmlbb.ru/en/heroes/marcel.html#build)
 -   [![](/images/heroes/kalea.webp)Kalea51.5%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/esmeralda.webp)Esmeralda55.4%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/belerick.webp)Belerick61.1%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/carmilla.webp)Carmilla57.3%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda55.4%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick61.1%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus58.7%](https://boostmlbb.ru/en/heroes/uranus.html#build)
--   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.6%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
--   [![](/images/heroes/kaja.webp)Kaja55.7%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.1%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja55.7%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/badang.webp)Badang57.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie60.2%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal48.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/x-borg.webp)X.Borg55.0%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
 -   [![](/images/heroes/grock.webp)Grock53.4%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Johnson56.0%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.9%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.9%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/aldous.webp)Aldous62.3%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal48.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson56.0%](https://boostmlbb.ru/en/heroes/johnson.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla59.5%](https://boostmlbb.ru/en/heroes/terizla.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous62.3%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/akai.webp)Akai55.3%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/jawhead.webp)Jawhead50.8%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 -   [![](/images/heroes/edith.webp)Edith60.5%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/jawhead.webp)Jawhead50.8%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita60.5%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.9%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/franco.webp)Franco46.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Patch changes
@@ -138,4 +138,4 @@ What does Dominance Ice give?
 
 Which heroes build Dominance Ice?
 
-It is in the popular ranked builds of 30 heroes, among them Marcel, Kalea, Esmeralda, Atlas, Belerick and Carmilla.
+It is in the popular ranked builds of 30 heroes, among them Marcel, Kalea, Atlas, Carmilla, Esmeralda and Belerick.

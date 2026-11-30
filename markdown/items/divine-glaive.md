@@ -1,6 +1,6 @@
 ---
 title: "Божественный меч в MLBB: цена 1970, сборка и эффект | MLBB Boost"
-description: "Божественный меч (Divine Glaive) в Mobile Legends: +40% магическое проникновение, +60 магическая сила. Пассивка «Разрушитель чар». Собирается из: Волшебная палочка. Собирают Кимми, Цзэтянь и Селена."
+description: "Божественный меч (Divine Glaive) в Mobile Legends: +40% магическое проникновение, +60 магическая сила. Пассивка «Разрушитель чар». Собирается из: Волшебная палочка. Собирают Кимми, Селена и Цзэтянь."
 canonical: https://boostmlbb.ru/items/divine-glaive.html
 language: ru
 ---
@@ -44,8 +44,8 @@ Divine Glaive
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/kimmy.webp)Кимми48,3%](https://boostmlbb.ru/heroes/kimmy.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,9%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/selena.webp)Селена57,2%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь56,9%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина50,8%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс54,0%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/novaria.webp)Новария56,2%](https://boostmlbb.ru/heroes/novaria.html#build)
@@ -54,10 +54,10 @@ Divine Glaive
 -   [![](/images/heroes/aamon.webp)Эймон54,4%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша51,7%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/odette.webp)Одетта52,3%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/vale.webp)Вэйл55,0%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/change.webp)Чан'Э54,4%](https://boostmlbb.ru/heroes/change.html#build)
--   [![](/images/heroes/zhask.webp)Заск58,2%](https://boostmlbb.ru/heroes/zhask.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис57,8%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Вэйл55,0%](https://boostmlbb.ru/heroes/vale.html#build)
+-   [![](/images/heroes/zhask.webp)Заск58,2%](https://boostmlbb.ru/heroes/zhask.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э54,4%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
@@ -88,4 +88,4 @@ Divine Glaive
 
 Каким героям собирать «Божественный меч»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Кимми, Цзэтянь, Селена, Валентина, Люнокс и Новария.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Кимми, Селена, Цзэтянь, Валентина, Люнокс и Новария.

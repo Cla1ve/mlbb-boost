@@ -1,6 +1,6 @@
 ---
 title: "Кадита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 51,20% побед, тир C."
+description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 51,20% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kadita.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Кадита
 
-C
+D
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№71**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№18**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№16**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№18**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№73**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№19**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№19**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -425,7 +425,7 @@ C
 
 Стоит ли брать Кадиту в текущей мете?
 
-Тир C, 71-е место из 133 героев и 16-е среди убийц. В турнирах за последний месяц Кадиту берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,9%) и выигрывает 51,2%.
+Тир D, 73-е место из 133 героев и 15-е среди убийц. В турнирах за последний месяц Кадиту берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,9%) и выигрывает 51,2%.
 
 Какая сборка на Кадиту лучшая?
 

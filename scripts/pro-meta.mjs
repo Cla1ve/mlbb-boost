@@ -28,10 +28,14 @@ const args = process.argv.slice(2);
 const flag = name => args.includes(name);
 
 export const PRIZE_STEPS = [10000, 5000, 2500, 1000];
-export const WINDOW_DAYS = 30;                           // only games played in the last month
-const MIN_GAMES = 150;                                   // below this the prize threshold steps down
+// The window follows the balance patches of the live server (see main): the current patch, plus the previous one at half
+// weight when the current patch has too few games. Within it a game loses half its weight every 20 days.
+export const WINDOW_DAYS = 30;
+export const WINDOW_STEPS = [30, 45, 60];
+const TARGET_GAMES = 300;                                // below this many games on the current patch, the previous patch joins
+const MIN_GAMES = 150;                                   // below this (at 60 days) the prize threshold steps down
 const TIER_WEIGHT = { 1: 1, 2: 0.7, 3: 0.45 };           // S, A, B
-const HALF_LIFE_DAYS = 12;
+const HALF_LIFE_DAYS = 20;
 export const LANE_DAYS = 60;                             // horizon for the lanes heroes are played in
 export const LANES = ['exp', 'jungle', 'mid', 'gold', 'roam'];
 const SKIP_PAGE = /statistics|qualif|results|prize|teams|rosters/i;
@@ -133,21 +137,35 @@ async function readJson(file, fallback = null) { try { return JSON.parse(await r
 const idOf = page => page.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
 const daysBetween = (a, b) => (new Date(a) - new Date(b)) / 864e5;
 
+export function patchRange(text) {
+  const head = String(text).split(/\n==[^=]/)[0];
+  const field = name => (head.match(new RegExp(`\\|\\s*${name}\\s*=\\s*([^\\n|}]*)`)) || [])[1] || '';
+  const version = value => (String(value).match(/(\d+\.\d+\.\d+[a-z]?)/) || [])[1] || '';
+  return { patch: version(field('patch')), epatch: version(field('epatch')) };
+}
+
 async function loadGames(item, today, todayIso) {
   const id = idOf(item.page);
   const file = path.join(CACHE_DIR, `${id}.json`);
   const cached = await readJson(file);
   const running = item.end >= todayIso || daysBetween(todayIso, item.end) <= 2;
-  if (cached && (flag('--recompute') || (!flag('--force') && !(running && cached.fetchedAt.slice(0, 10) !== todayIso)))) return cached;
-  if (false && !(running && cached.fetchedAt.slice(0, 10) !== todayIso)) return cached;
+  const known = cached && 'patch' in cached;
+  if (cached && (flag('--recompute') || (known && !flag('--force') && !(running && cached.fetchedAt.slice(0, 10) !== todayIso)))) return cached;
   const { query: { prefixsearch } } = await call({ action: 'query', list: 'prefixsearch', pssearch: `${item.page}/`, pslimit: '30' });
   const titles = [item.page, ...prefixsearch.map(entry => entry.title)].filter((title, index, all) => all.indexOf(title) === index && !SKIP_PAGE.test(title.slice(item.page.length)));
   const games = [];
+  let patch = '', epatch = '';
   for (let from = 0; from < titles.length; from += 8) {
     const { query: { pages } } = await call({ action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', titles: titles.slice(from, from + 8).join('|') });
-    for (const page of pages) if (page.revisions) games.push(...parseGames(page.revisions[0].slots.main.content));
+    for (const page of pages) {
+      if (!page.revisions) continue;
+      const text = page.revisions[0].slots.main.content;
+      // The infobox says on which game versions the tournament was played ("|patch=2.2.16 |epatch=2.2.23").
+      if (page.title === item.page) { ({ patch, epatch } = patchRange(text)); }
+      games.push(...parseGames(text));
+    }
   }
-  const entry = { id, page: item.page, name: item.name, tier: item.tier, prize: item.prize, start: item.start, end: item.end, fetchedAt: today.toISOString(), games };
+  const entry = { id, page: item.page, name: item.name, tier: item.tier, prize: item.prize, start: item.start, end: item.end, patch, epatch, fetchedAt: today.toISOString(), games };
   await writeFile(file, JSON.stringify(entry) + '\n');
   return entry;
 }
@@ -157,34 +175,62 @@ async function main() {
   const todayIso = today.toISOString().slice(0, 10);
   await mkdir(CACHE_DIR, { recursive: true });
   const previous = await readJson(OUT, null);
-  // A week-old file is good enough: skip the network entirely.
-  if (!flag('--force') && !flag('--discover') && !flag('--recompute') && previous && daysBetween(todayIso, previous.updated.slice(0, 10)) < 6) {
-    console.log(`pro-meta: data from ${previous.updated.slice(0, 10)} is fresh, skipped`);
+  // Patches of the live server, newest first; "majors" are the balance patches (2.2.23), hotfixes (2.2.16a) belong to theirs.
+  const patchIndex = await readJson(path.join(root, 'content/patches/index.json'), { patches: [] });
+  const livePatches = patchIndex.patches.filter(patch => patch.server !== 'test' && patch.released <= todayIso).sort((a, b) => b.released.localeCompare(a.released));
+  const majors = livePatches.filter(patch => /^\d+\.\d+\.\d+$/.test(patch.version));
+  const current = majors[0] || null;
+  // Once a day, and at once when a new patch is out (a running tournament changes every day, and so does the window).
+  if (!flag('--force') && !flag('--discover') && !flag('--recompute') && previous && previous.updated.slice(0, 10) === todayIso && previous.patch?.current === (current?.version || null)) {
+    console.log(`pro-meta: already updated today for patch ${current?.version}, skipped`);
     return;
   }
-  const cutoff = new Date(today.getTime() - WINDOW_DAYS * 864e5).toISOString().slice(0, 10);
-  const candidates = (await discover(today)).filter(item => item.start <= todayIso && item.end >= cutoff);
-  console.log(`pro-meta: ${candidates.length} tournaments ended since ${cutoff}`);
+  const widest = new Date(today.getTime() - WINDOW_STEPS.at(-1) * 864e5).toISOString().slice(0, 10);
+  const candidates = (await discover(today)).filter(item => item.start <= todayIso && item.end >= widest);
+  console.log(`pro-meta: ${candidates.length} tournaments ended since ${widest}`);
   if (flag('--discover')) { for (const item of candidates) console.log(`  T${item.tier} ${item.start}..${item.end}  $${item.prize}  ${item.name}`); return; }
 
-  // Raise the pool of tournaments step by step until enough games are in the window.
-  let chosen = [], prizeUsed = PRIZE_STEPS[0], windowGames = [];
+  // The window follows the live server's balance patches, not a fixed number of days. Every game gets a patch: by its date,
+  // corrected by the tournament's own range from Liquipedia (a league that kept the old client after a release stays on the
+  // old patch). The current patch counts in full, every patch back at half the weight of the next one, and older patches
+  // join only while the window has fewer than TARGET_GAMES games (60 days at most). On the day of a new patch there are no
+  // games on it yet, so the window is the previous patch at the same relative weights: the tier list does not jump, and
+  // the new patch takes over as its games come in.
+  const majorOf = version => majors.find(patch => patch.version === String(version).replace(/[a-z]$/i, '')) || null;
+  const byDate = day => majors.find(patch => patch.released <= day) || majors.at(-1) || null;
+  const patchOfGame = (game, item) => {
+    let patch = byDate(game.d);
+    const end = item.epatch ? majorOf(item.epatch) : null, start = item.patch ? majorOf(item.patch) : null;
+    if (patch && end && end.released < patch.released) patch = end;
+    if (patch && start && start.released > patch.released) patch = start;
+    return patch;
+  };
+  const stepsBack = patch => Math.max(0, majors.indexOf(patch));
+  let chosen = [], prizeUsed = PRIZE_STEPS[0], windowGames = [], cutoff = widest, patchesUsed = 1;
   for (const step of PRIZE_STEPS) {
-    prizeUsed = step;
-    chosen = [];
-    windowGames = [];
+    const pool = [];
+    const picked = new Map();
     for (const item of candidates.filter(candidate => candidate.prize >= step)) {
       const entry = await loadGames(item, today, todayIso);
-      const inWindow = entry.games.filter(game => game.d >= cutoff && game.d <= todayIso);
-      if (!inWindow.length) continue;
-      chosen.push({ ...item, games: inWindow.length });
-      windowGames.push(...inWindow.map(game => ({ ...game, tier: item.tier })));
+      for (const game of entry.games) {
+        if (game.d < widest || game.d > todayIso) continue;
+        const patch = patchOfGame(game, entry);
+        pool.push({ ...game, tier: item.tier, patch: patch?.version || null, back: patch ? stepsBack(patch) : majors.length, item });
+      }
     }
-    console.log(`  prize >= $${step}: ${chosen.length} tournaments, ${windowGames.length} games`);
+    for (patchesUsed = 1; patchesUsed <= Math.max(1, majors.length); patchesUsed++) {
+      windowGames = pool.filter(game => game.back < patchesUsed);
+      if (windowGames.length >= TARGET_GAMES) break;
+    }
+    patchesUsed = Math.min(patchesUsed, Math.max(1, majors.length));
+    for (const game of windowGames) picked.set(game.item.name, { ...game.item, games: (picked.get(game.item.name)?.games || 0) + 1 });
+    chosen = [...picked.values()];
+    prizeUsed = step;
+    cutoff = windowGames.map(game => game.d).sort()[0] || widest;
+    console.log(`  prize >= $${step}: ${windowGames.length} games from ${chosen.length} tournaments, patches ${majors.slice(0, patchesUsed).map(patch => patch.version).join(', ')}`);
     if (windowGames.length >= MIN_GAMES) break;
   }
-  if (windowGames.length < 40) throw new Error(`only ${windowGames.length} games in the window; keeping the previous file`);
-
+  const patchStart = current?.released || widest;
   const heroesFile = await readJson(path.join(root, 'content/heroes.json'));
   const bySlug = Object.fromEntries(heroesFile.heroes.flatMap(hero => [[slugify(hero.en), hero.slug], [slugify(hero.slug), hero.slug]]));
   // Liquipedia often writes short forms (esme, paqu, obsi): exact name, a few fixed aliases, then a unique prefix.
@@ -201,11 +247,38 @@ async function main() {
 
   const heroes = Object.fromEntries(heroesFile.heroes.map(hero => [hero.slug, { presence: 0, pick: 0, ban: 0, win: null, games: 0, picks: 0, wins: 0 }]));
   const unknown = new Set();
+  // Heroes whose balance changed in each live patch: the hero sections of the patch notes (buff, nerf, adjustment, rework,
+  // new hero). Brawl-only tweaks (Zhuxin "DMG +16% >> +20%" in 2.2.23) and items or battlefield changes do not count.
+  const touched = [];
+  for (const patch of livePatches) {
+    const source = await readJson(path.join(root, 'content/patches/source', `live-${patch.version}.json`));
+    const slugs = new Set();
+    for (const section of source?.sections || []) {
+      const label = `${section.id || ''} ${section.title || ''}`;
+      if (/brawl/i.test(label) || !/hero/i.test(label)) continue;
+      for (const entry of section.entries || section.items || []) {
+        if (entry.link?.type !== 'hero' || !['buff', 'nerf', 'adjust', 'rework', 'new'].includes(entry.type)) continue;
+        const slug = slugOf(entry.link.name || entry.title || '');
+        if (slug) slugs.add(slug);
+      }
+    }
+    touched.push({ released: patch.released, version: patch.version, slugs });
+  }
+  const changedAfter = new Map();
+  const changedSince = day => {
+    if (!changedAfter.has(day)) changedAfter.set(day, new Set(touched.filter(patch => patch.released > day).flatMap(patch => [...patch.slugs])));
+    return changedAfter.get(day);
+  };
+  // A hero's share has its own denominator: games before a change of that hero weigh half.
   let total = 0;
+  const discount = {};
   for (const game of windowGames) {
     const age = Math.max(0, daysBetween(todayIso, game.d));
-    const weight = (TIER_WEIGHT[game.tier] ?? 0.4) * 0.5 ** (age / HALF_LIFE_DAYS);
-    total += weight;
+    const base = (TIER_WEIGHT[game.tier] ?? 0.4) * 0.5 ** (age / HALF_LIFE_DAYS) * 0.5 ** game.back;
+    total += base;
+    const changed = changedSince(majors.find(patch => patch.version === game.patch)?.released || game.d);
+    for (const slug of changed) discount[slug] = (discount[slug] || 0) + base / 2;
+    const heroWeight = slug => changed.has(slug) ? base / 2 : base;
     // A hero counts once per game: picked, or else banned (both teams may ban the same hero).
     const picked = new Map();
     game.p.forEach((name, index) => { const slug = slugOf(name); if (slug) picked.set(slug, index < 5 ? 1 : 2); else if (clean(name)) unknown.add(name); });
@@ -213,13 +286,15 @@ async function main() {
     for (const name of game.b) { const slug = slugOf(name); if (slug && !picked.has(slug)) banned.add(slug); else if (!slug && clean(name)) unknown.add(name); }
     for (const [slug, side] of picked) {
       const hero = heroes[slug];
+      const weight = heroWeight(slug);
       hero.pick += weight; hero.presence += weight; hero.picks++; hero.games++;
       if (game.w && game.w === side) hero.wins++;
     }
-    for (const slug of banned) { heroes[slug].ban += weight; heroes[slug].presence += weight; heroes[slug].games++; }
+    for (const slug of banned) { const weight = heroWeight(slug); heroes[slug].ban += weight; heroes[slug].presence += weight; heroes[slug].games++; }
   }
-  const pct = value => Math.round(value / total * 10000) / 100;
-  for (const hero of Object.values(heroes)) {
+  for (const [slug, hero] of Object.entries(heroes)) {
+    const denominator = total - (discount[slug] || 0);
+    const pct = value => denominator > 0 ? Math.round(value / denominator * 10000) / 100 : 0;
     hero.presence = pct(hero.presence); hero.pick = pct(hero.pick); hero.ban = pct(hero.ban);
     hero.win = hero.picks >= 5 ? Math.round(hero.wins / hero.picks * 10000) / 100 : null;
     delete hero.wins;
@@ -248,7 +323,7 @@ async function main() {
   }
   const unused = Object.values(heroes).filter(hero => hero.presence === 0).length;
   const output = {
-    updated: today.toISOString(), source: 'Liquipedia Mobile Legends (CC BY-SA)', windowDays: WINDOW_DAYS, windowStart: cutoff, minPrize: prizeUsed,
+    updated: today.toISOString(), source: 'Liquipedia Mobile Legends (CC BY-SA)', windowDays: Math.round(daysBetween(todayIso, cutoff)), windowStart: cutoff, halfLifeDays: HALF_LIFE_DAYS, patch: { current: current?.version || null, since: patchStart, used: majors.slice(0, patchesUsed).map(patch => patch.version), games: Object.fromEntries(majors.slice(0, patchesUsed).map(patch => [patch.version, windowGames.filter(game => game.patch === patch.version).length])) }, minPrize: prizeUsed,
     games: windowGames.length, laneDays: LANE_DAYS, laneGames, tournaments: chosen.map(item => ({ name: item.name, tier: item.tier, prize: item.prize, end: item.end, games: item.games })), unused, heroes
   };
   await writeFile(OUT, JSON.stringify(output, null, 1) + '\n');
