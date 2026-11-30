@@ -347,8 +347,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Centaur guarding the Misty Mountains
 
-Centaur guarding the Misty Mountains.
-
 He lives in the Misty Mountains and belongs to the Centaur race. He has the ability to convert natural magic into life force, and at the same time he can continuously punish any enemy who invades the Misty Mountains by consuming his own life force.
 
 Amidst the misty mountains within the northern reaches of the Land of Dawn, resides the ancient and mysterious race of Centaurs, half-man, half-horse creatures. The Centaurs guard a fountain that rests among the highest mountain peak. This fountain is said to give the gift of Immortality and Infinite wisdom. Dark forces have relentlessly tried to gain the power found within the waters of this fountain, but only to be time and time again be thwarted by the centaurs.

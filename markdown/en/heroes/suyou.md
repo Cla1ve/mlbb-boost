@@ -370,8 +370,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > An exorcist from Zhu'an who has inherited the power of the Immortal Nuo.
 
-An exorcist from Zhu'an who has inherited the power of the Immortal Nuo.
-
 As the last descendant of the Exorcists of Nuo, Suyou carried the power of the immortal deity
 
 within his body, using it to guide the people toward enlightenment. He walked the mortal

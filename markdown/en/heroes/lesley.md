@@ -351,8 +351,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Adopted daughter of House Vance, a clandestine sniper.
 
-Adopted daughter of House Vance, a clandestine sniper.
-
 After the death of her father, she was adopted by House Vance and became Harley's sister. Lesley regarded her younger brother as everything to her, and kept protecting Harley secretly.
 
 Lesley grew up in the Vance household, where her father presided over the noble family's security. During an unexpected attack by a rival family, Lesley's father was killed. As the assailants approached the Vance household, Lesley took up her father's black long rifle and fulfilled her late father's mission. Tears rolled down Lesley's cheeks as she fired shot after shot, surprisingly, each one taking down an assassin. The final tear came as the final shot took down the last of the rival family's men.

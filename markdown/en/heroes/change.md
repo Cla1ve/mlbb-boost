@@ -343,8 +343,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Naughty and cute disciple of the Great Dragon
 
-Naughty and cute disciple of the Great Dragon.
-
 The Great Dragon's youngest disciple. Because she was mischievous, the Great Dragon handed her over to Zilong for discipline. After Zilong took on the huge responsibility of protecting the Cadia Riverlands and left the Dragon Altar, Chang'e regained her willful nature. the Great Dragon was unable to bear it and drove her out of the Dragon Altar and ask her to help Zilong to make up for her mistake.
 
 Chang'e is the youngest disciple of the Great Dragon and from an early age, she exhibited amazing magical potential, quickly mastering the Great Dragon's greatest spell―The Sacred Satellite. From then on, Chang'e earned the Great Dragon's eternal love. However, Chang'e had an energetic and fun-loving personality that gave the Great Dragon quite a few headaches.

@@ -293,8 +293,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > The guardian of Solari Isle who wields the immense power of a sea beast.
 
-The guardian of Solari Isle who wields the immense power of a sea beast.
-
 Badang, Guardian of Solari Isle, was raised by its tides and storms. When the Tidecaller, a sea beast, fell to the Abyss and was driven mad, Badang rallied the islanders and fought to free it from corruption. In return, he earned the sea beast's recognition and a Gem of Power imbued with its strength. With it, Badang cleansed other corrupted sea creatures and guided Kalea, the proud descendant of the Great Serpent, to claim her own power. The people place their faith in him—not only for the surging might of his fists, but also the unshakable courage in his heart.
 
 Summer lingers on Solari Isle.

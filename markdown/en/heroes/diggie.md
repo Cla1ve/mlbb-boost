@@ -321,8 +321,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > The owl scholar who can control time
 
-The owl scholar who can control time.
-
 Diggie is a scholar from Eruditio. With his "Time Nest" Diggie can turn back time and even take others to a time travel with him unhindered by any outside forces.
 
 Scholars and thinkers from all over the world are known to finally gather at the city of Antoinerei. It is here where the commonly overlooked Diggie lives. Many don't take five seconds to look to Diggie due to his small frame, until they come upon his research in chronoscience. Diggie loves clocks, he believes that within these little mechanical toys lies many more yet to be discovered secrets.

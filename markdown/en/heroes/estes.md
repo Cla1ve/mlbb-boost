@@ -362,8 +362,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Elf King who rules the Moon Elves
 
-Elf King who rules the Moon Elves.
-
 The Elf King who ruled the Moon Elves fell into a deep sleep after contracting a serious injury of the Second Plane War. When the Moon Elves were once again in imminent danger because of the awakening of the Abyss, he woke up early on a night of lightning and thunder.
 
 At the habitat of the moon elves, somewhere west of the Moonlake, lies the legendary Emerald Woodland, which was the birthplace of the first generation of elves. Every elven king was born in the Tree of Life at the center of the Emerald Woodland.

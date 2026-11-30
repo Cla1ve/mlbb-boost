@@ -322,8 +322,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Intelligent robot used to protect little Ailee
 
-Intelligent robot used to protect little Ailee.
-
 This intelligent robot developed by Henry and his wife is armed with weapons and strong defensive capabilities, and can also act as a housekeeper. It is responsible for protecting the couple's daughter little Ailee after their disappearance.
 
 Clandestine organizations have existed throughout the many ages of the Land of Dawn's history. No one knows the true purpose of these organizations, but one thing is for sure: whenever a crisis is at hand, mysterious figures emerge from the shadows to restore order to the world.

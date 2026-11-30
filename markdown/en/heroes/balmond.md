@@ -336,8 +336,6 @@ Win rate gain with this hero on the team, 30 days.
 
 One day, the Orcs will break free from their shackles.
 
-One day, the Orcs will break free from their shackles.
-
 Across the boundless plain, the Orcs had fought tooth and nail in the name of "hope," an idea that spread like wildfire across the bloodied earth. This tainted hope was their poison—a sweet toxin lulling them towards death, yet the Orcs embraced it, convinced it was their fate.
 
 Balmond had not forgotten the truth. Even while serving beneath the Abyss's command, an untamed ferocity surged through his veins. Beneath the mask, ambition roiled inside. For Balmond, only two things mattered: freedom and revenge. And no one could stand in his way.

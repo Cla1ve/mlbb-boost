@@ -384,11 +384,9 @@ Win rate gain with this hero on the team, 30 days.
 
 ## Dyrroth story
 
-> ‎Once a noble prince of the Moniyan Empire, he was abducted by Alice, the Queen of the Blood Demons and transformed into the Prince of The Abyss
+> Once a noble prince of the Moniyan Empire, he was abducted by Alice, the Queen of the Blood Demons and transformed into the Prince of The Abyss
 
-Once a noble prince of the Moniyan Empire, he was abducted by Alice, the Queen of the Blood Demons, and transformed into the Prince of the Abyss.
-
-‎Dyrroth, once the Prince of Light from the Moniyan Empire, has become the Abyss's most defiant Son of Darkness. Bound by blood, his sister Silvanna never gave up her vigilant search for him, while Alice, his abductor, meticulously shaped him into the Abyss's fiercest and most loyal companion. Though not born of demon blood, Dyrroth flourished in the depths of the Abyss by embracing it's savage nature. In a realm where power is revered above all, he willfully hastened his own corruption to prove his allegiance, reforging his flesh in the darkness and severing all bonds with the light.
+Dyrroth, once the Prince of Light from the Moniyan Empire, has become the Abyss's most defiant Son of Darkness. Bound by blood, his sister Silvanna never gave up her vigilant search for him, while Alice, his abductor, meticulously shaped him into the Abyss's fiercest and most loyal companion. Though not born of demon blood, Dyrroth flourished in the depths of the Abyss by embracing it's savage nature. In a realm where power is revered above all, he willfully hastened his own corruption to prove his allegiance, reforging his flesh in the darkness and severing all bonds with the light.
 
 Blood, everything in sight was bathed in crimson. At the highest point of the Sanguine Lair, an enormous blood droplet hung, suspended in the air like an ever-beating heart. Drawing in and Pumping forth, drop by drop, until the flowing blood gathered into a pool, flooding everything in sight—this was Alice's pool for nurturing Blood Demons.
 
@@ -408,13 +406,13 @@ His body had long since completed it's transformation, yet the wound from the ho
 
 Years ago, Alice had snatched him from the Empire while he was still an infant, and in doing so, she also laid all of the Abyss before him as his birthright.
 
-‎The past in Dyrroth's memories wasn't the justice his "sister" proclaimed while brandishing her holy spear; what he remembered was Alice's constant companionship, Thamuz's teachings and all of the Abyss rejoicing at the birth of the "Son of Darkness"—and everything that had been destined since
+The past in Dyrroth's memories wasn't the justice his "sister" proclaimed while brandishing her holy spear; what he remembered was Alice's constant companionship, Thamuz's teachings and all of the Abyss rejoicing at the birth of the "Son of Darkness"—and everything that had been destined since
 
 Dyrroth would fight for the Abyss
 
 He wasn't born a Demon but those Moniyans who claimed to yearn for his return have already revealed through their looks of terror and hatred. The Empire could never be his home. He had grown up in the Abyss and long since embraced it's savage ways. The child of the Abyss was destined to fight for it.
 
-Dyrroth threw his wrist blades into the pool of demon blood. ‎The pool's transformation was meant to be irreversible—it was birth, and it was death. Blood Demons who had already been transformed had no reason to return, yet Dyrroth craved power. Whether to exact vengeance upon his "sister" or to return to the Abyss... The Abyss revered strength, and he knew he must become stronger.
+Dyrroth threw his wrist blades into the pool of demon blood. The pool's transformation was meant to be irreversible—it was birth, and it was death. Blood Demons who had already been transformed had no reason to return, yet Dyrroth craved power. Whether to exact vengeance upon his "sister" or to return to the Abyss... The Abyss revered strength, and he knew he must become stronger.
 
 Dyrroth descended into the pool.
 

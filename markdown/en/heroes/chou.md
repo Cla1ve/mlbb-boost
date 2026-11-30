@@ -385,8 +385,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A talented fighter with a heart of chivalry
 
-A talented fighter with a heart of chivalry.
-
 Chou is a gifted martial artist born in the slums. He learned the ancient oriental martial arts under the tutelage of a mysterious monk. He is agile and skilled in the use of the nunchaku.
 
 Chou was born in a secluded slum deep in the hearts of poverty, living the lowest quality of life. Despite the dreadful conditions, Chou kept his heart of kindness, as day in and day out he continued to look after the old and the young there with passion. During this time, there was great turmoil and unrest in the Land of the Dawn; mayhem spread throughout the land and eventually started to affect this small remote area.

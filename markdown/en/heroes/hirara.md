@@ -393,8 +393,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A geisha ninja from the Scarlet Shadow, armed with dual fans and adorned in crimson maple and the meisen. In her twisted mind, death is the ultimate salvation.
 
-A geisha ninja from the Scarlet Shadow, armed with dual fans and adorned in crimson maple and the meisen. In her twisted mind, death is the ultimate salvation.
-
 Hirara, a tragic streak of crimson in the Scarlet Shadow, walks the path to hell in the guise of a geisha. Seeking the ultimate power to "save" her master, she willingly sacrificed herself to wield the forbidden Great Armament, "Ukifune." In her twisted mind, death is the ultimate salvation. She loathes the rot that the fleeting world has inflicted upon Hanabi and is resolved to perform a grand ritual of death to carve her master's beauty into eternity.
 
 I am but a dancer beneath the Meisen. Life is as fleeting as the morning dew, and death, serene as the autumn leaves. I only wish to burn away the crimson leaves, to carve your peerless beauty into eternity.

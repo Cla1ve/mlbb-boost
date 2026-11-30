@@ -445,8 +445,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A legendary Sacred Beast that can take the form of a rambunctious young man
 
-A legendary Sacred Beast that can take the form of a rambunctious young man.
-
 Lukas is a recently revived from inside the Imperial Sanctuary. Endowed with a special bloodline that allows him to take human form, he was once befriended by Emperor Gaius and fought alongside him to create the glorious Moniyan Empire. After a millennium-long slumber, he was awakened by Silvanna and vowed to herald a new era for the Empire at her side. Beneath his brazen and rambunctious appearance lies a pure and earnest heart. For Lukas, fighting is not only his duty but the instinctive expression of his spirit. He firmly believes he will create something as brilliant as the dawning sun to illuminate every corner of the Moniyan Empire and rewrite the legend of the Beast of Light.
 
 In the heart of the Imperial Sanctuary is a statue that has stood there for a thousand years, symbolizing the past glories of the Moniyan Empire. But it has long been neglected and nearly unrecognizable these days.

@@ -367,8 +367,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Crow Princess of Askati Forest
 
-Crow Princess of Askati Forest.
-
 As princess of the Crow Clan of Askati Forest, she was born with mutated blood. The mutation could gain her amazing abilities if she is awakened. When Alice invaded Askati Forest, the awakened Pharsa drove Alice away and lost her eyesight. After that, her lover turned himself into a crow to replace her eyes.
 
 The Crow people of Askati Forest are one of the oldest races to still exist in the Land of Dawn. This race was united by the Crow King, Osana, under whose venerable leadership they perfected the art of Sky Magic. This unique school of magic allows its wielder to transform into a bird, soar across the skies, and grants the ability to strike from enormous distances, however, only those who have had their blood "awakened" can use it.

@@ -328,8 +328,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A red-haired elf who lives and fights alongside her companion Leo.
 
-A red-haired elf who lives and fights alongside her companion Leo.
-
 Irithel is the swift and nimble guardian of the Moonlit Forest. With her special crossbow in hand, no human who dared threaten the forest has ever escaped her aim. But she does not walk this path alone. Always by her side is her family and closest companion, Leo. And whenever she took up her crossbow, she could feel her mother, the Primal Matriarch, there as well.
 
 A strange scent appeared once more in the Moonlit Forest, and the wind carried the intruder's trail to Irithel.

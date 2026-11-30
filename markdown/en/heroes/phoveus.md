@@ -378,8 +378,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A former soldier from the border of the Empire who took on the chains of sin to defend his people.
 
-A former soldier from the border of the Empire who took on the chains of sin to defend his people.
-
 Phoveus was framed. Having been severely punished, he was then sent to fight with the vanguard. Once battle was over, Phoveus came across a most mysterious cage; and which was sealed the spirit of Astaros, God of Terror. Bewitched by Astaros, Phoveus sacrificed his own two eyes in exchange for a great power, and now the two head ever deeper into the Dread Caves to awaken the body off that's numbers within.
 
 Phoveus was once a Moniyan soldier from the borders of the Lantis Mountains. His unit, consisting of fourteen hardened warriors, was well known among the locals for their reckless bravery, fighting against the Abyss using questionable yet effective methods.

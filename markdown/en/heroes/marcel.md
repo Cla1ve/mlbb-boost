@@ -444,8 +444,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Hailing from House Paxley, he is an elegant, mysterious, and bizarre artist whose split soul has fused with his camera.
 
-Hailing from House Paxley, he is an elegant, mysterious, and bizarre artist whose split soul has fused with his camera.
-
 Marcel Paxley, the elegant yet mysterious talent from Castle Aberleen.
 
 He himself is a masterfully composed double exposure: the first exposure captured the refined character of House Paxley—Marcel, the boy; the second exposure captured a torn soul, fragmented by dark magic—Clemar, his camera. Since then, they have gazed at the world through two viewfinders.

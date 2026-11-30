@@ -377,8 +377,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Leader of Nazar who guards the Celestial Palace
 
-Leader of Nazar who guards the Celestial Palace.
-
 Born of thunder, Kaja, the Nazar King, was once the Ancient Ones' most loyal blade. With lightning whip in hand, he judged the sins of all creatures and safeguarded the sanctity of Sanctum Island. But after the war against the two gods, he fell into a long slumber. When he finally awoke, the allies and foes he once knew had been lost to time. Faced with an unfamiliar world, Kaja spread his wings—still shining as they once did. The Ancient Ones may be gone, but his justice will roar across the skies like thunder once more.
 
 They were a race born of courage and defiance.

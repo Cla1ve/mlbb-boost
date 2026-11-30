@@ -392,8 +392,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A funny and witted little witch
 
-A funny and witted little witch.
-
 A descendant of the great magician of the Magic Academy and known as the "Little Witch". Though at a young age, she has mastered the techniques to control little creature "Gloom".
 
 Hundreds of years ago, when Magic reigned high, in the Land of Dawn, Dark Mages were important precursors of the creation of the Magic Academy. However, there had always been a big gap between them and White Magic. They had completely different opinions on magic ideas.

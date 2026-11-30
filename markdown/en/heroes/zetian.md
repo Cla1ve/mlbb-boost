@@ -366,8 +366,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Recognized by the Heavens and cherished by her people, the Celestial Empress of the Cadia Riverlands ascends to bring peace to the mortal realm.
 
-Recognized by the Heavens and cherished by her people, the Celestial Empress of the Cadia Riverlands ascends to bring peace to the mortal realm.
-
 Zetian is the Empress of Shendu, Divine Capital of the Cadia Riverlands, as well as the "Tomb Keeper" who erected the unmarked monument in memory of the Ancient Ones. Millennia ago, she used the last of her phoenix spirit's power to create Shendu, a sanctuary for the mortals of the Cadia Riverlands. Exhausted by this feat, she fell into a deep slumber. A thousand years passed before she was reincarnated at the Lake of Reflection, and returned to the Divine Capital as a mortal to once again ascend to divinity. Over millennia of introspection, her resolve remained unshaken; the phoenix found its eternal roost in the Divine Capital. Now, she ascends the throne as Empress once more to usher in an era of unprecedented peace and prosperity for a realm in bloom.
 
 Spring has graced the Divine Capital, painting it with a riot of blossoms.

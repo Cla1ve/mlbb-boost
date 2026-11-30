@@ -378,8 +378,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A pure and free-spirited boy with unshakeable resolve, drifting across the golden sands.
 
-A pure and free-spirited boy with unshakeable resolve, drifting across the golden sands.
-
 Amidst the windswept sands of the Agelta Drylands, a boy named Sora drifts as freely as the flowing clouds. Pure and free-spirited, he wields fists wreathed in ever-shifting clouds—sometimes as thunderclouds crackling with fierce lightning, other times accumulating into thick cumulus clouds to shield against the desert's fury. Adventure calls to Sora like an alluring song, drawing him deep into uncharted desert ruins where he seeks out mysterious wonders. Yet the people know that when droughts loom and despair takes hold he will come riding the winds, bearing the precious rains their parched lands crave. Now Sora continues his journey along the ancient Emerald Road, carrying rain-bearing clouds to every corner of the desert, and hope to every desperate tribe.
 
 Ninety-nine oases crossed, ninety-nine sandstorms weathered.

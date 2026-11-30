@@ -353,8 +353,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Sealed ancient tyrant
 
-Sealed ancient tyrant.
-
 The ruler of the ancient city of Tivacan was furious, cold blooded and greedy. In order to obtain the help of the astrologers, the astrologer Esmeralda launched a crazy pursuit. Esmeralda was bewitched by him at first, but she awakened and sealed him up. Now he is about to wake up and continue to battle of destiny with the descendants of the astrologers.
 
 In the far reaches of the Western Desert, an ancient city lays hidden among the sands. Despite ages passing by, the desert sands were unable to devour this city, which stands proud and majestic in a sea of emptiness. Scholars of antiquities have long spoke of this fabled city, whose most infamous ruler was none other than Khufra.

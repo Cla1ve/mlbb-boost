@@ -383,8 +383,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A girl who grew up with Roger's help
 
-A girl who grew up with Roger's help.
-
 The village where Ruby lived was attacked by werewolves. At the time of crisis, Roger appeared to help them repel the werewolves. Roger taught Ruby how to fight and gave her a sickle so that she could protect herself and the village.
 
 It could have been just another peaceful night in a remote village, near the outskirts of the Dark Forest, but they were interrupted by the vicious howling of the wolves from afar. In a small cabin, a little girl was kneeling beside her bed, praying. Next to her stood a disproportionately giant scythes. Indeed, she was praying for the return of the legendary Hunter - Roger. Only he could save the village from being vandalized by the wolves.

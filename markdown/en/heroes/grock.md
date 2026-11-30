@@ -317,8 +317,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Stone man awakened from sleep
 
-Stone man awakened from sleep.
-
 Through the morning mists of the Land of Dawn strides the towering Fortress Titan, pausing to listen as migrating birds share tales from distant shores. Though it has weathered countless ages as the last creation of the Ancient Ones, it still sees the world with the wonderment of a child. Upon its shoulders rests a broken castle tower—a most unlikely weapon—while the very stones of its composition were a record of the Ancient Ones' brave defiance across these lands. It roams the Land of Dawn in an endless quest, seeking both its creators and kindred spirits who will carry on the legacy of the Ancients.
 
 When the magical veins of ore resonated for the thousandth time, Master Thoth, a mage who could read the rocks and ley lines, implanted a mysterious Thunder Core into a stone embryo. And thus, a new being, the stone golem, was born. This newly awakened life was named "Grock" by Thoth—just one of countless wonders created by him and his companions.

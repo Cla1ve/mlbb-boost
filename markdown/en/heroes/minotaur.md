@@ -387,8 +387,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Minoan prince determined to restore his homeland.
 
-Minoan prince determined to restore his homeland.
-
 In olden times, there was once a state named Minoa in Agelta Drylands. The prince in the state, Minotaur fatally injured his father in a fit of rage, after which he exiled himself to the Minoan Labyrinth in shame and regret. When he stepped out of the Labyrinth again, he found his state had long perished, his kin long gone. With his teeth set, Monitor embark on the path to restoring his homeland to its former glory.
 
 In olden times, the Minoans founded a mysterious and prosperous state named Minoa in Agelta Drylands.

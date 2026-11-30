@@ -342,8 +342,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Aristocratic girl with a strange temperament, loved by her elder brother Lancelot.
 
-Aristocratic girl with a strange temperament, loved by her elder brother Lancelot.
-
 As the youngest daughter of one of the few noble households in the Land of Dawn, House Baroque, she studied at the Magic Academy since she was a child, and is extremely talented in magic. The household wanted her to marry into another household with a higher status. Unwilling to be used as a political bargaining chip, Guinevere decided to seek help from her elder brother Lancelot.
 
 The Baroque family is one of the few nobles on the Land of Dawn. The most prestigious skill of theirs, fencing, the family's forte, discourages countless opponents from even thinking about attacking. In addition, beauty and wisdom are also the most perfect genetic signs of the Baroque family, just like the eternal beauty and love of Violet.

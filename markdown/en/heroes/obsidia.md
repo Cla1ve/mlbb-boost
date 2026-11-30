@@ -438,8 +438,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > The ancient Sovereign of the Abyss, risen from ruin, now seeks to slay the God of Darkness and hunt down its Spawns of Decay.
 
-The ancient Sovereign of the Abyss, risen from ruin, now seeks to slay the God of Darkness and hunt down its Spawns of Decay.
-
 Obsidia once ruled the Abyss as its great sovereign, a figure of such terrible majesty that her subjects trembled in her presence, earning her the title of the Goddess of Death. In an ancient battle, she grievously wounded the God of Darkness, but was struck down by its vengeful power. Her remains have been sealed away by the subjects of the Abyss ever since. Now she has awakened from her remnants to find the God of Darkness's corrupting influence once again threatening her domain. Wielding weapons forged from her very bones, Obsidia hunts the Spawns of Decay, reclaiming her power with each kill, as she prepares to slay the God of Darkness once and for all.
 
 Deep in the vast, dark depths of the Abyss, Obsidia hunts. The stench of rot emanates from ancient blood, like beacons flickering in the darkness, marking the path of her prey—the Spawns of Decay. As her power grows, the bones of her weapon multiply, swaying in her wake.

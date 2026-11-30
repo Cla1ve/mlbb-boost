@@ -66,8 +66,22 @@ async function story(slug) {
   const head = text.lastIndexOf('"quote":', at);
   const quote = head > 0 ? JSON.parse(`"${(/^"quote":"((?:[^"\\]|\\.)*)"/.exec(text.slice(head)) || [])[1] || ''}"`) : '';
   const rows = textRows(text);
-  const paragraphs = (body || []).filter(part => part.type === 'paragraph').map(part => resolveText(part.text || '', rows)).flatMap(part => part.split(/\n{2,}/)).map(part => part.replace(/\s+/g, ' ').trim()).filter(Boolean);
-  return paragraphs.length ? { quote, paragraphs } : null;
+  const paragraphs = dedupe((body || []).filter(part => part.type === 'paragraph').map(part => resolveText(part.text || '', rows)).flatMap(part => part.split(/\n{2,}/)).map(part => part.replace(/[​-‏﻿]/g, '').replace(/\s+/g, ' ').trim()).filter(Boolean));
+  return paragraphs.length ? { quote: quote.replace(/[​-‏﻿]/g, '').trim(), paragraphs } : null;
+}
+
+// Some stories carry an earlier draft followed by the final text (Angela, Martis): a long paragraph whose words are
+// almost all repeated in the next few paragraphs is that draft and is dropped. Short refrains stay.
+export function dedupe(paragraphs) {
+  const words = text => text.toLowerCase().match(/[a-z0-9']+/g) || [];
+  return paragraphs.filter((text, index) => {
+    if (text.length < 200) return true;
+    const later = paragraphs.slice(index + 1, index + 4).join(' ');
+    if (later.length < text.length * 0.9) return true;
+    const pool = new Set(words(later));
+    const own = words(text);
+    return own.filter(word => pool.has(word)).length / own.length < 0.85;
+  });
 }
 
 async function main() {

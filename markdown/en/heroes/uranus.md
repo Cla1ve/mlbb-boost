@@ -355,8 +355,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Guardian made from lightning and air, guards the Celestial Palace.
 
-Guardian made from lightning and air, guards the Celestial Palace.
-
 The Celestial Palace - legend foretold that this city floating above the skies of the Land of Dawn was once home to the gods. It is also said that this mysterious place holds the key to ruling the world. Eons ago, the ruler of the Celestial Palace used the technological secrets of the Ancient Ones to create Uranus, and commanded his creation to guard the city and wait for the emergence of a new ruler.
 
 When scholars from the Land of Dawn found and opened the gates to the Celestial Palace, the battle between the Dawn Zenith and the Dark Abyss quickly spread throughout the realm, disrupting the quietude of this ancient city. The two camps sought to occupy the Celestial Palace as a symbol of victory, their heroes unleashing the full extent of their power before finally reaching an impasse. The massive energy released throughout their incessant battles eventually awakened the ancient city's defense system, and was converted directly into lighting power which fed and reawakened Uranus, who lay dormant in depths of the Celestial Palace. "Leave now, intruders!" he roared upon awakening, and then charged to the battlefield, fueled by lightning, aether, and boundless rage. The guardian has returned, and is now ready to fulfill his destiny. His goal -- to expel these savage intruders disturbing the tranquility of the Celestial Palace.

@@ -324,8 +324,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Princess of the Moniyan Empire and queen regent.
 
-Princess of the Moniyan Empire and queen regent.
-
 The princess of the Moniyan Empire. After her younger brother disappeared, she took up the burden of the country and joined the Empire Chevaliers, becoming the best female knight of the Empire Chevaliers.
 
 The prince had gone missing and no one knew if he were dead or alive! For the sake of the country and the safety of its people, King Aurelius II had decreed to expand the Imperial Knight's Order and set up fortresses within the outskirts of Moniyan, to reinforce the empire's defense. In the meantime, the Imperial Knights continued their search for any clues or whereabouts of the prince. The Imperial Knight's searched day after night. They had almost crossed the entire Land of Dawn, but all they could find was endless waiting. The Aurelius royal family was drowning in sorrow. To young Silvanna, the tragic memory of that time was too heavy. As a princess, Silvanna had always had a heart of justice and compassion since she was little. After her brother's disappearance, she had been keeping the queen's company almost every day. For years, the two of them had been waiting for a miracle to happen in the Imperial castle. However, waiting, day after day, and year after year later the queen eventually became ill and bedridden from physical and mental exhaustion.

@@ -394,8 +394,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > The lord of the Fire Demons who seeks to reignite the flames of the Abyss through war and violence.
 
-The lord of the Fire Demons who seeks to reignite the flames of the Abyss through war and violence.
-
 In the deepest depths of the Abyss, molten magma churns at the birthplace of the formidable Fire Demons. Among them was Thamuz, who rose to become the mightiest Fire Demon and their leader. With his overwhelming strength and blazing temper, he controls the depths of the Abyss with an iron first. Now, as the corruption seeping through the Abyss threatens to wipe out his race, Thamuz seeks to ascend to godhood and crush fate with his own hands. To this end, he and his Fire Demons will burn everything to ash, until nothing is left.
 
 Thamuz still remembered the words of the former Lord of Lava. Thamuz was just a general back then — when the Sovereign of the Abyss ordered them to go to war, he forged his scythes from obsidian and lava, and reaped the battlefield with his blazing flames. However, the former lord saw in him not just strength that surpassed all others, but also wisdom rare among their kind. After the sovereign issued another call to arms, the former lord summoned Thamuz once more to the birthplace of the Fire Demons.

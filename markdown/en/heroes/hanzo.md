@@ -413,8 +413,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Genius ninja in the Shadow Sect who is at the crossroads
 
-Genius ninja in the Shadow Sect who is at the crossroads.
-
 A genius ninja of the Shadow Sect in the Scarlet Shadow. In order to pursue great power, he absorbed the "Hanekage" into his body, and used the enemy's flesh and blood to provide nourishment for the "Hanekage". After gaining power, he took away the most powerful supreme ninjutsu and Ame no Habakiri in the Scarlet Shadow, and went further and further on the road of killing.
 
 "To protect the secrets of the Sacred Tools is your duty; value it more than your life."

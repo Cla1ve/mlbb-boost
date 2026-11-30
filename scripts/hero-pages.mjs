@@ -387,7 +387,11 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       const short = ac?.story?.[lang] || '';
       const story = lore?.[lang]?.[hero.slug];
       const quote = story?.quote ? `<blockquote class="lore__quote">${esc(story.quote)}</blockquote>` : '';
-      if (short || story) add('lore', t(`История ${gen(hero)}`, `${hero.en} story`), `<article class="lore">${quote}${short ? `<p class="lore__lead">${esc(short)}</p>` : ''}${story ? story.paragraphs.map(text => `<p>${esc(text)}</p>`).join('') : ''}</article>`, t('История', 'Story'));
+      // The short line often repeats the quote or the opening of the story word for word: then it is left out.
+      const bare = text => String(text || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+      const repeats = story && [story.quote, story.paragraphs[0]].some(text => bare(text) && (bare(text).includes(bare(short)) || bare(short).includes(bare(text))));
+      const lead = short && !repeats ? `<p class="lore__lead">${esc(short)}</p>` : '';
+      if (short || story) add('lore', t(`История ${gen(hero)}`, `${hero.en} story`), `<article class="lore">${quote}${lead}${story ? story.paragraphs.map(text => `<p>${esc(text)}</p>`).join('') : ''}</article>`, t('История', 'Story'));
       const heroName = en ? hero.en : `«${hero.ru}»`;
       const wanted = ['overview', 'build', 'howto', 'skills', 'patches', 'draft', 'skins', 'lore'];
       sections.sort((a, b) => wanted.indexOf(a.id) - wanted.indexOf(b.id));

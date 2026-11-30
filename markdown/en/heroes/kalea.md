@@ -397,8 +397,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > With her serpent tail, this proud descendant of the Great Serpent swims gracefully through the Vonetis Sea, aspiring to one day carry the full power of her heritage.
 
-With her serpent tail, this proud descendant of the Great Serpent swims gracefully through the Vonetis Sea, aspiring to one day carry the full power of her heritage.
-
 The descendant of the legendary Great Serpent, Kalea once had trouble accepting her human-like body. But after discovering who she was, she learned to fight with her fists and powerful serpent tail while healing allies with the power of the Great Serpent surging inside her. Always full of energy, she is the proud protector of the Vonetis Sea. However, when faced with gratitude from others, she tends to put on a facade of arrogance to hide her shyness—after all, she has to live up to her reputation as the descendant of the Great Serpent!
 
 Out in the Vonetis Sea, an island called Solari Isle was facing the storm of the century. As the waves rose higher and higher, muffled thunder rumbled through the gray clouds.
