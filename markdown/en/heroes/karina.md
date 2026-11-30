@@ -324,7 +324,7 @@ Win rate gain with this hero on the team, 30 days.
 
 Killer from the Dark Elf tribe who is fighting to rescue her sister Selena.
 
-"Karina could barely stop herself from shaking as she stared at Selena before her, a woman now almost unrecognizable. Rage, regret, desperation... A thousand different emotions flooded within her. Yet she knew that what mattered is that, right now, her little sister was standing against her like this. She'd never even imagined this could happen.
+Karina could barely stop herself from shaking as she stared at Selena before her, a woman now almost unrecognizable. Rage, regret, desperation... A thousand different emotions flooded within her. Yet she knew that what mattered is that, right now, her little sister was standing against her like this. She'd never even imagined this could happen.
 
 Karina had once staunchly believed herself capable of protecting her sister, Selena. They had always been inseparable, depending on each other for as long as she could remember: elegant and mild young Elves that bounded throughout the lush forests. Yet with the spread of the Abyss' corruption, the Shadow Swamp they called home was tainted and fell to its evil; all Elves who remained were similarly corrupted as they became Dark Elves in servitude of the Abyss.
 
@@ -362,7 +362,7 @@ Karina failed. Facing defeat at the hands of the sister so familiar, yet now so 
 
 With that, Karina left the Shadow Swamp to roam the Land of Despair. She was reborn from darkness, laying the full fury of her vengeance upon the Abyss and demons that had taken her dear sister. She swore that she would make them pay.
 
-All the while, she held on to that belief: that, one day, she would finally be able to take Selena home again."
+All the while, she held on to that belief: that, one day, she would finally be able to take Selena home again.
 
 **How much is a boost on Karina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

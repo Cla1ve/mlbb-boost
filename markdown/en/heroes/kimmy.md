@@ -386,45 +386,35 @@ Win rate gain with this hero on the team, 30 days.
 
 Born into a military family, she earned recognition through her own merit as the bold yet laid-back "tough girl" of the Border Guard.
 
-Born into a traditional military family in the Moniyan Empire, she received military education from an early age, so she was a little boyish. At the same time, Kimmy is not bound by tradition. She is obsessed with technology and inventions In order to prove herself to her father, Kimmy picks up her invention and joined the Imperial Expeditionary Army.
+Born into a traditional military family in the Moniyan Empire, she received military education from an early age, so she was a little boyish. At the same time, Kimmy is not bound by tradition. She is obsessed with technology and inventions. In order to prove herself to her father, Kimmy picks up her invention and joined the Imperial Expeditionary Army.
 
 If you were to ask Kimmy about her most vivid childhood memory, she would tell you without hesitation - it was the weight of the medals adorning her father's military uniform. Born into a military family, the young girl secretly vowed to become an even greater soldier than her father.
 
-But when she enthusiastically shared her dream with him, his usual gentle demeanor turned stern as he rejected her aspirations. Putting his calloused hand
-
-over her little head, he said, "I want my daughter to have a peaceful, carefree life."
+But when she enthusiastically shared her dream with him, his usual gentle demeanor turned stern as he rejected her aspirations. Putting his calloused hand over her little head, he said, "I want my daughter to have a peaceful, carefree life."
 
 Though her wings were confined within the cage her father built, Kimmy never abandoned her dreams of soaring. She read military books in secret, looked through her family's military records, and even after being sent to Eruditio for schooling, she never stopped dreaming.
 
 Perhaps Kimmy's most carefree and joyful days were spent in Eruditio. She cut her hair short and made many friends, and one in particular, Beatrix, became her closest companion. The two were drawn together by the fierce determination they shared. Kimmy helped Beatrix test various weapons - no matter how complex their design or intricate their controls, she always seemed to bring out their true potential.
 
-"Why not just go for it? Enlist first and tell him later!" Kimmy's heart raced at
+"Why not just go for it? Enlist first and tell him later!" Kimmy's heart raced at Beatrix's suggestion. As their fists bumped together, their rebellious alliance was officially sealed.
 
-Beatrix's suggestion. As their fists bumped together, their rebellious alliance was officially sealed.
+Kimmy packed up and left Eruditio to join the Moniyan Empire's Western Border Guard. The closer she got to the military outpost, the more desolate the surroundings became, but her heart had never felt more fulfilled. She stretched her hand upward, as though she could grasp the sky itself.
 
-Kimmy packed up and left Eruditio to join the Moniyan Empire's Western Border Guard. The closer she got to the military outpost, the more desolate the surroundings became, but her heart had
+Kimmy's early days in the Border Guard were anything but easy. Her time spent in Eruditio and her young age led many of the hardened soldiers to dismiss her as a privileged girl who was just looking for some cheap thrills. She paid their gossip no mind, instead throwing herself into her training, using her pent-up ambition as fuel for her fire, and the results showed; she came first in the Imperial Joint Tactical Exercise and demonstrated extraordinary talent in both marksmanship and close-quarters combat. Her achievements finally silenced the rumors and naysayers. Many began to see Kimmy in a new light, and some were even inspired to train harder.
 
-never felt more fulfilled. She stretched her hand upward, as though she could grasp the sky itself.
-
-Kimmy's early days in the Border Guard were anything but easy. Her time spent in Eruditio and her young age led many of the hardened soldiers to dismiss her as a privileged girl who was just looking for some cheap thrills. She paid their gossip no mind, instead throwing herself into her training, using her pent-up ambition as fuel for her fire, and the results showed; she came first in the Imperial Joint Tactical Exercise and demonstrated extraordinary talent in both marksmanship and close- quarters combat. Her achievements finally silenced the rumors and naysayers. Many began to see Kimmy in a new light, and some were even inspired to train harder.
-
-It was then that the Weapons Department invented a new weapon - a Starlium- powered jetpack and rifle. However, its complex operation was too much for most of the testers, yet Kimmy's talent and experience allowed her to master it almost immediately. The weapon found its full potential in her hands, shocking even the researchers. The flashes of the muzzle illuminated Kimmy's path forward - the Hoverjet Blaster became her weapon, and together they would shine in battle.
+It was then that the Weapons Department invented a new weapon - a Starlium-powered jetpack and rifle. However, its complex operation was too much for most of the testers, yet Kimmy's talent and experience allowed her to master it almost immediately. The weapon found its full potential in her hands, shocking even the researchers. The flashes of the muzzle illuminated Kimmy's path forward - the Hoverjet Blaster became her weapon, and together they would shine in battle.
 
 Kimmy paid no mind to others' cold stares, focusing solely on her own efforts. The fledging had shed her down and was ready to spread her wings and soar. Yet... thoughts of her father still filled her with doubt.
 
 Soon after, Kimmy was assigned to an elite squad, deploying her weapon into battle for the first time on an important rescue mission. The enemy, highly mobile and intimate with the terrain, had the upper hand. Though it was Kimmy's first real combat mission, she remained remarkably calm. She quickly identified the enemy's movement patterns, tracked them to a small outpost, and launched a successful first strike on her own.
 
-Before the thrill of victory could fade, the full scope of the enemy's operations was revealed: they had kidnapped military
-
-researchers to force them to create new weapons. Worse still, they had already used stolen weapons to ambush the front- line troops, causing heavy casualties. With no time to call for backup, Kimmy disguised herself with the enemy's attire and infiltrated their stronghold, quickly locating the holding cells.
+Before the thrill of victory could fade, the full scope of the enemy's operations was revealed: they had kidnapped military researchers to force them to create new weapons. Worse still, they had already used stolen weapons to ambush the front-line troops, causing heavy casualties. With no time to call for backup, Kimmy disguised herself with the enemy's attire and infiltrated their stronghold, quickly locating the holding cells.
 
 Behind iron bars were over a dozen imprisoned allies. Kimmy acted decisively, blasting open the prison doors with her rifle. The sound alerted her comrades waiting to launch their attack outside. With their coordinated assault from both inside and out, chaos erupted in the enemy stronghold, leading to their quick defeat.
 
 As Kimmy evacuated the prisoners, an older officer, slowed due to his injuries, caught her attention. Those familiar shoulders, that crew cut of gray hair - it was her father. The usually fearless Kimmy felt her confidence waver. She had never told her strict father about enlisting. As their eyes met, Kimmy braced for the worst. However, after a moment's pause, he simply gave her a formal military salute pretending not to recognize his masked daughter. His voice was no longer as deep as she remembered, and his injured stature seemed smaller than she remembered. He advised the "new recruit" to make something of herself in the military. Kimmy shouldered her weapon and nodded solemnly while trying to keep her voice from trembling.
 
-New missions awaited on the horizon. Kimmy looked to the sky, knowing that her wings now carried her father's
-
-expectations. She was bound for even greater heights.
+New missions awaited on the horizon. Kimmy looked to the sky, knowing that her wings now carried her father's expectations. She was bound for even greater heights.
 
 **How much is a boost on Kimmy?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

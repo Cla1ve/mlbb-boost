@@ -66,8 +66,27 @@ async function story(slug) {
   const head = text.lastIndexOf('"quote":', at);
   const quote = head > 0 ? JSON.parse(`"${(/^"quote":"((?:[^"\\]|\\.)*)"/.exec(text.slice(head)) || [])[1] || ''}"`) : '';
   const rows = textRows(text);
-  const paragraphs = dedupe((body || []).filter(part => part.type === 'paragraph').map(part => resolveText(part.text || '', rows)).flatMap(part => part.split(/\n{2,}/)).map(part => part.replace(/[​-‏﻿]/g, '').replace(/\s+/g, ' ').trim()).filter(Boolean));
+  const paragraphs = tidy(dedupe((body || []).filter(part => part.type === 'paragraph').map(part => resolveText(part.text || '', rows)).flatMap(part => part.split(/\n{2,}/)).map(part => part.replace(/[​-‏﻿]/g, '').replace(/\s+/g, ' ').trim()).filter(Boolean)));
   return paragraphs.length ? { quote: quote.replace(/[​-‏﻿]/g, '').trim(), paragraphs } : null;
+}
+
+// Source slips: a sentence broken over several paragraphs ("...the immortal deity" + "within his body..."), doubled
+// quotes (""word""), one quote mark opening the first paragraph and closing the last, a missing space after a full stop.
+export function tidy(paragraphs) {
+  const out = [];
+  for (const text of paragraphs) {
+    const previous = out[out.length - 1];
+    const broken = previous && !/[.!?…"'»”)\]:—-]$/.test(previous) && (/^[a-z]/.test(text) || /\b(at|of|the|to|a|an|and|with|from|in|on|for|by|his|her|their)$/i.test(previous));
+    if (broken) out[out.length - 1] = `${previous} ${text}`;
+    else out.push(text);
+  }
+  const fixed = out.map(text => text.replace(/""/g, '"').replace(/([a-z][.!?])([A-Z])/g, '$1 $2').replace(/([a-z])- ([a-z])/g, '$1-$2'));
+  const quotes = fixed.join('').split('"').length - 1;
+  if (fixed.length > 1 && quotes % 2 === 0 && fixed[0].startsWith('"') && fixed[fixed.length - 1].endsWith('"') && (fixed[0].split('"').length - 1) % 2 === 1) {
+    fixed[0] = fixed[0].slice(1);
+    fixed[fixed.length - 1] = fixed[fixed.length - 1].slice(0, -1);
+  }
+  return fixed;
 }
 
 // Some stories carry an earlier draft followed by the final text (Angela, Martis): a long paragraph whose words are

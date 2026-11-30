@@ -392,7 +392,7 @@ The campaign must have been brutal and arduous, he could only surmise. Leomord o
 
 The people of Ridgeburg greeted the evening with festivity and cheer. The time had come at last for Atticus to give Vexana the wedding ring. However, as the Duke opened the box, what came out instead was a pair of magic wings, as a deep, grating voice shook the stone walls of the fortress:
 
-Embrace the world of death!Atticus and his men turned into demons at that exact moment, their eyes burning with malice. They reeked of foul magic—rotten and vile—the putrid blight of the Abyss. The once devoted guardians of the city became destroyers and the bane of their existence; the holy wedding morphed into a massacre.
+Embrace the world of death! Atticus and his men turned into demons at that exact moment, their eyes burning with malice. They reeked of foul magic—rotten and vile—the putrid blight of the Abyss. The once devoted guardians of the city became destroyers and the bane of their existence; the holy wedding morphed into a massacre.
 
 Leomord clasped at the Sword of Oath, his mind blank as bloodcurdling screams pierced his ears and drilled into his skull. He couldn't fathom what was happening before him, and most importantly, why Atticus would draw his blade against the people he'd loved as his own, against the girl he'd sworn to protect to his death.
 

@@ -387,7 +387,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Minoan prince determined to restore his homeland.
 
-In olden times, there was once a state named Minoa in Agelta Drylands. The prince in the state, Minotaur fatally injured his father in a fit of rage, after which he exiled himself to the Minoan Labyrinth in shame and regret. When he stepped out of the Labyrinth again, he found his state had long perished, his kin long gone. With his teeth set, Monitor embark on the path to restoring his homeland to its former glory.
+In olden times, there was once a state named Minoa in Agelta Drylands. The prince in the state, Minotaur fatally injured his father in a fit of rage, after which he exiled himself to the Minoan Labyrinth in shame and regret. When he stepped out of the Labyrinth again, he found his state had long perished, his kin long gone. With his teeth set, Minotaur embarked on the path to restoring his homeland to its former glory.
 
 In olden times, the Minoans founded a mysterious and prosperous state named Minoa in Agelta Drylands.
 
@@ -405,7 +405,7 @@ In the end, the mysterious figure defeated the "invincible" Minotaur with measur
 
 The crowd cheered for the strong and graceful victor, yet Minotaur was overwhelmed by rage and shame.
 
-And when the mysterious figure stretched out his hand to help Minotaur get back to his feet, Minotaur grabbed the unsuspecting hand and pinned the grabbed the unsuspecting hand and pinned the mysterious figure to the ground, before throwing a series of vicious punches at him.
+And when the mysterious figure stretched out his hand to help Minotaur get back to his feet, Minotaur grabbed the unsuspecting hand and pinned the mysterious figure to the ground, before throwing a series of vicious punches at him.
 
 As his fists were covered in blood and the mysterious figure stopped struggling, Minotaur tore off the latter's mask amidst the boos of the crowd-and that was when his whole body stiffened. The severely injured figure on the ground was actually his father!
 
@@ -415,7 +415,7 @@ Consumed by shame and regret, Minotaur headed to the Minoan Labyrinth-the burial
 
 Over time, Minotaur gradually gained control over his rage and became able to tap into his raging powers at will.
 
-As Minotaur thrust himself into this arduous training, an unexpected catastrophe struck. The entire Minoa. was flattened by the explosion of the Twilight Orb, and only Minotaur was left unharmed under the protection of the Labyrinth. Minotaur rushed toward the state amidst the tremors, wanting to find out what had happened, when a broken piece from the Twilight Orb plummeted into the Labyrinth and sealed it whole. Minotaur, who was half a step out of the Labyrinth, was sealed altogether and put into a deep slumber.
+As Minotaur thrust himself into this arduous training, an unexpected catastrophe struck. The entire Minoa was flattened by the explosion of the Twilight Orb, and only Minotaur was left unharmed under the protection of the Labyrinth. Minotaur rushed toward the state amidst the tremors, wanting to find out what had happened, when a broken piece from the Twilight Orb plummeted into the Labyrinth and sealed it whole. Minotaur, who was half a step out of the Labyrinth, was sealed altogether and put into a deep slumber.
 
 The catastrophe erased all traces of the Minoan civilization, leaving only the Minoan Labyrinth half-hidden in the sand. After countless days and nights, the broken piece from the Twilight Orb turned into Lunox and left.
 

@@ -422,7 +422,7 @@ Win rate gain with this hero on the team, 30 days.
 
 A swordsman in pursuit of invincibility, used by Laboratory 1718.
 
-"Deep in the northern mountains of the Cadia Riverlands lies a quiet and peaceful village. This village is home to the legendary Tianyin Swordmaster Sect, and is also the place where Duan Meng spent his childhood perfecting his technique.
+Deep in the northern mountains of the Cadia Riverlands lies a quiet and peaceful village. This village is home to the legendary Tianyin Swordmaster Sect, and is also the place where Duan Meng spent his childhood perfecting his technique.
 
 As soon as he was old enough to pick up a bamboo sword, Duan Meng was determined to become a great swordmaster. While everyone else was still sleeping, he would already be practicing hard, and would continue until the sun set and the moon was clear and bright.
 
@@ -430,9 +430,9 @@ He knew that the requirements for entering the Tianyin Swordmaster Sect were hig
 
 Over time, Duan Meng grew tired of the stoic life of personal cultivation in the mountains. His obsession with swordsmanship and his innate ambition made him eager to challenge stronger enemies so that he could create his own legend and spread it throughout the world like the legendary swordsmen that inspired his personal journey. However, Master Longma denied his request to descend the mountain.
 
-""It is not time yet. You have not yet become a truly invincible swordsman."" The young and vivacious Duan Meng refused to go along with his master's point of view. He was confident enough in his own ability and hoped to improve his swordsmanship through constant combat alone.
+"It is not time yet. You have not yet become a truly invincible swordsman." The young and vivacious Duan Meng refused to go along with his master's point of view. He was confident enough in his own ability and hoped to improve his swordsmanship through constant combat alone.
 
-In the following years, Duan Meng traveled all over the Cadia Riverlands, defeating one swordsman after another, including the adherents of the Dragon Altar. He kept climbing toward the title of ""The Best Swordsman"" without a single defeat.
+In the following years, Duan Meng traveled all over the Cadia Riverlands, defeating one swordsman after another, including the adherents of the Dragon Altar. He kept climbing toward the title of "The Best Swordsman" without a single defeat.
 
 This was until Duan Meng ran into a man who would become his ultimate rival, Zhixu. This man came from nowhere and had no teacher. His life was like that of a sword, perfectly formed and complete within itself.
 
@@ -440,7 +440,7 @@ In their battle, Duan Meng was defeated, utterly unable to even fight back. In o
 
 At the end of these three years, Duan Meng felt ready to fight Zhixu again, and emerged from the mountains. But as fate would have it, his opponent had made even greater progress in these three years. He was defeated again, and his sword was even slashed in half by his opponent.
 
-Duan Meng's repeated failure reminded him of his master's words: ""It is not time yet. You have not yet become a truly invincible swordsman."" However, Duan Meng knew that he had already done everything he could, and there was no way for the sword in his hand to become any faster or stronger.
+Duan Meng's repeated failure reminded him of his master's words: "It is not time yet. You have not yet become a truly invincible swordsman." However, Duan Meng knew that he had already done everything he could, and there was no way for the sword in his hand to become any faster or stronger.
 
 In order to seek out a truly invincible swordsmanship style, Duan Meng left the confines of the Cadia Riverlands and journeyed throughout the Land of Dawn. During his travels, he overheard rumors regarding Laboratory 1718 - that they could stimulate the potential of the human body through artificial transformation, granting one more power. Duan Meng could not resist inquiring further. If this rumor were true, he might still stand a chance of reaching the very peak of swordsmanship. As long as he could become stronger, he was willing to do anything.
 
@@ -454,7 +454,7 @@ Though his creators were convinced they had achieved great success, as time went
 
 Late one night, tormented by shards of his memories, Saber severed the neural control implant in his head, destroyed the humanoid weapon project laboratory, and embarked on the long and lonely road of exile.
 
-In the years that followed, Laboratory 1718 never gave up their pursuit of what they saw as a failed product. Through the constant fighting and wandering that followed, Saber was determined to rediscover his name and origin. The fragments of his memory constantly bubbled to the surface, guiding him to slowly find his past. There was one thing he was certain of - he knew he had not yet become a truly invincible swordsman, and that he still had a destined opponent awaiting his next challenge."
+In the years that followed, Laboratory 1718 never gave up their pursuit of what they saw as a failed product. Through the constant fighting and wandering that followed, Saber was determined to rediscover his name and origin. The fragments of his memory constantly bubbled to the surface, guiding him to slowly find his past. There was one thing he was certain of - he knew he had not yet become a truly invincible swordsman, and that he still had a destined opponent awaiting his next challenge.
 
 **How much is a boost on Saber?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

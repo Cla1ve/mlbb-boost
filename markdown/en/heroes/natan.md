@@ -343,7 +343,7 @@ Win rate gain with this hero on the team, 30 days.
 
 The savior who travels through time and space.
 
-"The Land of Dawn was born from the void, and to the void it shall return.
+The Land of Dawn was born from the void, and to the void it shall return.
 
 Over the past few centuries, the seal that holds back the Lord of the Abyss had been waning in power, while the cracks in the Abyss grew constantly. The Lantis Mountains could no longer withstand the crippling corruption of the Abyss, and humanity was forced further and further north in order to survive.
 
@@ -399,7 +399,7 @@ Natan took in the bleak scene before him, and started up the time machine with r
 
 The end of the world loomed before him, and at his back shone the hope of all others. Natan shouldered the expectations of humanity and stepped into the past.
 
-The future had to change. Even if it meant a lifetime spent searching the sprawling expanses of time and space, Natan would never give up hope, for such hope didn't belong to him alone. It was the hope of everyone in Moniyan. Just as long as he kept going, and never gave up, there was still a chance for the Land of Dawn's survival."
+The future had to change. Even if it meant a lifetime spent searching the sprawling expanses of time and space, Natan would never give up hope, for such hope didn't belong to him alone. It was the hope of everyone in Moniyan. Just as long as he kept going, and never gave up, there was still a chance for the Land of Dawn's survival.
 
 **How much is a boost on Natan?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

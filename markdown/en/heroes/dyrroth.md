@@ -406,9 +406,9 @@ His body had long since completed it's transformation, yet the wound from the ho
 
 Years ago, Alice had snatched him from the Empire while he was still an infant, and in doing so, she also laid all of the Abyss before him as his birthright.
 
-The past in Dyrroth's memories wasn't the justice his "sister" proclaimed while brandishing her holy spear; what he remembered was Alice's constant companionship, Thamuz's teachings and all of the Abyss rejoicing at the birth of the "Son of Darkness"—and everything that had been destined since
+The past in Dyrroth's memories wasn't the justice his "sister" proclaimed while brandishing her holy spear; what he remembered was Alice's constant companionship, Thamuz's teachings and all of the Abyss rejoicing at the birth of the "Son of Darkness"—and everything that had been destined since:
 
-Dyrroth would fight for the Abyss
+Dyrroth would fight for the Abyss.
 
 He wasn't born a Demon but those Moniyans who claimed to yearn for his return have already revealed through their looks of terror and hatred. The Empire could never be his home. He had grown up in the Abyss and long since embraced it's savage ways. The child of the Abyss was destined to fight for it.
 
@@ -420,9 +420,9 @@ The crimson liquid surged, engulfing his body. His wrist blades, now gorged with
 
 Drop by drop, the suspended blood orb pulsed its crimson essence into the pool, gradually synchronizing with Dyrroth's heartbeat.
 
-Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empire—Soon he would return to the Moniyan Empire and show the world the power of the "Prince of the Abyss" through overwhelming power. No longer hesitant, he would sever the blood ties that shackled him with his own hands, with blood as a tribute to complete this grand reunion
+Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empire—Soon he would return to the Moniyan Empire and show the world the power of the "Prince of the Abyss" through overwhelming power. No longer hesitant, he would sever the blood ties that shackled him with his own hands, with blood as a tribute to complete this grand reunion.
 
-"I awoke from the Abyss to extinguish the Light"
+"I awoke from the Abyss to extinguish the Light."
 
 **How much is a boost on Dyrroth?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

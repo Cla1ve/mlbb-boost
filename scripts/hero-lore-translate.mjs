@@ -18,7 +18,8 @@ const ruData = existsSync(RU) ? JSON.parse(readFileSync(RU, 'utf8')) : { note: '
 const heroes = JSON.parse(readFileSync(path.join(root, 'content/heroes.json'), 'utf8')).heroes;
 const nameRu = Object.fromEntries(heroes.map(hero => [hero.slug, hero.ru]));
 
-const valid = (slug, story) => story && Array.isArray(story.paragraphs) && story.paragraphs.length === en[slug]?.paragraphs.length && story.paragraphs.every(text => typeof text === 'string' && /[А-Яа-яЁё]/.test(text));
+// Every paragraph is Russian, except a pause the original has too ("...").
+const valid = (slug, story) => story && Array.isArray(story.paragraphs) && story.paragraphs.length === en[slug]?.paragraphs.length && story.paragraphs.every((text, index) => typeof text === 'string' && (/[А-Яа-яЁё]/.test(text) || !/[A-Za-z]/.test(en[slug].paragraphs[index])));
 function save(add) {
   let added = 0;
   for (const [slug, story] of Object.entries(add)) {

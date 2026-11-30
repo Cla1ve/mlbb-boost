@@ -341,7 +341,7 @@ Win rate gain with this hero on the team, 30 days.
 
 Little Leonin with no worries.
 
-"After the Endless War, The Land of Dawn was covered scars, but the Moonlit Forest of Azrya was still bathed in the light of the Moon Goddess. In addition to the elves, there were various other strange creatures living in this dense forest with a most unrestrained bearing. There were very few disputes.
+After the Endless War, The Land of Dawn was covered scars, but the Moonlit Forest of Azrya was still bathed in the light of the Moon Goddess. In addition to the elves, there were various other strange creatures living in this dense forest with a most unrestrained bearing. There were very few disputes.
 
 Leonins were the most peculiar race in this forest. They were few in number, but they were born with a cute appearance, agile demeanor, and some talent for using spiritual power. They used their spiritual power to bake apple pies, catch fish, and jump around in the woods... So long as the Leonins were awake, the Moonlit Forest was especially lively.
 
@@ -363,7 +363,7 @@ Nana walked all the way to the west, her path filled with strange creatures. She
 
 Molina understood Nana's guilt and and how she must be feeling. She told Nana: In the southern part of Azrya – the Shadow Swamp near the Land of Despair, there is a kind of mystical fruit that grows in dangerous places that can help the user to control their own energy.
 
-Nana was a little surprised that the little leopard cat was still following her, and she was a little moved. But Nana still refused Molina's request to go with her to the Shadow Swamp. She was worried that there would be some dangers on the way that would hurt her little friend. Nana pretended to frighten Molina harshly: ""You're so weak and small. Don't follow me.""
+Nana was a little surprised that the little leopard cat was still following her, and she was a little moved. But Nana still refused Molina's request to go with her to the Shadow Swamp. She was worried that there would be some dangers on the way that would hurt her little friend. Nana pretended to frighten Molina harshly: "You're so weak and small. Don't follow me."
 
 But shortly after she left, Molina caught up and stubbornly refused to leave.
 
@@ -373,15 +373,15 @@ The two passed through numerous obstacles and finally reached the Shadow Swamp. 
 
 Molina by her side noticed the danger. Seeing her good friend Nana was about to pick the fruit, she yelled and put to use the power of transformation that would only work from time to time – Molina became Nana's likeness and stood in front of the defenseless Nana.
 
-""As weak as I am, I can still protect my friend.""
+"As weak as I am, I can still protect my friend."
 
 Nana, who had gotten the fruit, was stunned by everything that had happened in front of her. With the help of the fruit, Nana sent a powerful force to repel the monster, but Molina was also dying. Nana cried and shared her spiritual power with Molina, but it was no use. Finally, Molina grabbed Nana's hand and shared her transformation power with Nana, hoping that she would be with her only friend forever.
 
-""Stay happy, stay happy forever.""
+"Stay happy, stay happy forever."
 
 It turned out that learning control was only the beginning of her growth. Nana continued on the road with Molina's blessing and entrustment.
 
-Those who have never forgotten will always survive in another way; those who have never forgotten their hometown will always return to their hometown."
+Those who have never forgotten will always survive in another way; those who have never forgotten their hometown will always return to their hometown.
 
 **How much is a boost on Nana?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

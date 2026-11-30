@@ -324,9 +324,9 @@ Win rate gain with this hero on the team, 30 days.
 
 Demon hunter who detests the darkness.
 
-"The last great war is a glorious memory for the Moniyans. The powerful Light's Order, together with the Imperial Border Guards, wiped out the demonic strongholds at the Moniyan and Barren Lands pass, driving the fiends back to the hinterlands of the Forsaken Wastes. But for young Alucard, the war was nothing but a terrible memory of pain and misery. His father's second regiment suffered heavy losses due to a rash lone advance. Alucard's father disappeared in the battle, and was later declared dead by the Light's Order.
+The last great war is a glorious memory for the Moniyans. The powerful Light's Order, together with the Imperial Border Guards, wiped out the demonic strongholds at the Moniyan and Barren Lands pass, driving the fiends back to the hinterlands of the Forsaken Wastes. But for young Alucard, the war was nothing but a terrible memory of pain and misery. His father's second regiment suffered heavy losses due to a rash lone advance. Alucard's father disappeared in the battle, and was later declared dead by the Light's Order.
 
-As they had disobeyed orders, the second regiment was not honored and praised for their sacrifice, but labeled ""disobedient"" and criticized for their lack of discipline. This was a huge blow to Alucard, who had always regarded his father as a hero and role model. Facing shame and ridicule everywhere he went, the flames of revenge burned within his chest, and he became determined to bring honor to his father's name and eliminate all the demons in the Land of Dawn. And so, he left his hometown and journeyed to the ancient and mysterious Monastery of Light. As the orphaned son of a dead soldier, Alucard was soon accepted into the Monastery of Light.
+As they had disobeyed orders, the second regiment was not honored and praised for their sacrifice, but labeled "disobedient" and criticized for their lack of discipline. This was a huge blow to Alucard, who had always regarded his father as a hero and role model. Facing shame and ridicule everywhere he went, the flames of revenge burned within his chest, and he became determined to bring honor to his father's name and eliminate all the demons in the Land of Dawn. And so, he left his hometown and journeyed to the ancient and mysterious Monastery of Light. As the orphaned son of a dead soldier, Alucard was soon accepted into the Monastery of Light.
 
 In the following years, Alucard studied a range of combat skills in the Monastery of Light. With his natural talent and undying determination, he soon became the most promising student among his peers. During his training, Tigreal, Commander of the Light's Order, who had once fought in the second regiment with his father, often visited Alucard in the Monastery of Light, teaching him various advanced combat skills and telling him of his father's heroic deeds.
 
@@ -344,7 +344,7 @@ For the sake of his father's honor, Alucard asked the Empire to reveal the truth
 
 In the following years, Alucard began wandering the Land of Dawn, annihilating demons everywhere he went on his own terms and searching for clues as to his father's whereabouts. His demonic right hand not only brought him great strength, but also became an unstable element which he was forced to hide under his heavy armor every day.
 
-After a string of epic battles, Alucard became known as one of the most legendary fighters in Moniyan. Soon, everyone knew that wherever demons ran rampant, the demon hunter with the dark right hand would no doubt descend from the sky and leave none alive."
+After a string of epic battles, Alucard became known as one of the most legendary fighters in Moniyan. Soon, everyone knew that wherever demons ran rampant, the demon hunter with the dark right hand would no doubt descend from the sky and leave none alive.
 
 **How much is a boost on Alucard?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

@@ -392,7 +392,7 @@ Win rate gain with this hero on the team, 30 days.
 
 A mortal hero who fights demons with nothing but his fists—and the iron will to protect his tribe.
 
-"The Abyss grew in power, thrusting the Land of Dawn once more into the thick mists of eternal war. It was a true calamity that spread suffering throughout the Land of Dawn. Especially the Moniyan Empire's southern frontier. The creeping threat and corruption of the Abyss plunged this place into ruins and it stands now as a barren wilderness.
+The Abyss grew in power, thrusting the Land of Dawn once more into the thick mists of eternal war. It was a true calamity that spread suffering throughout the Land of Dawn. Especially the Moniyan Empire's southern frontier. The creeping threat and corruption of the Abyss plunged this place into ruins and it stands now as a barren wilderness.
 
 The Empire had long since ceased even trying to reclaim these lands, and the numbers of those fleeing to the Moniyan heartlands for a new life grew by the day. Those unwilling to leave their homeland remained behind and strived to make ends meet, yet they failed to unite and provide a resistance to the advancing Abyss. Instead, they embraced brute force and violence in their toils to stake their claim to the land's dwindling resources. Conflict ruled over all.
 
@@ -420,7 +420,7 @@ Paquito forced the Domineer into defeat, and the master stared up at his former 
 
 It was then that Paquito shouldered his pack and prepared to hit the road once more, telling his master: this world of ours is bigger than we know, with mighty opponents that await our arrival, not to mention the powers of evil...
 
-He'd rely on his two fists. With them, he'd fight for the hopes and dreams of all who needed him."
+He'd rely on his two fists. With them, he'd fight for the hopes and dreams of all who needed him.
 
 **How much is a boost on Paquito?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

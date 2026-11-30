@@ -308,15 +308,15 @@ A mysterious demon hunter that operates outside the conventions of the Church of
 
 Granger, a demon hunter who walks the line between human and demon, always preferred to keep to himself. But if someone could enter his world, they would realize how terrifying it is—the incessant howls and shrill cries constantly deafening his ears and heart. When he draws his demon-devouring weapons and unleashes a hail of bullets, the agonizing howls of demons become a requiem playing in the depths of his soul. Only the intertwining of their death shrieks and the sound of gunfire can drown out the noise that torments him daily. Each shot fired by Granger is not only his performance against the Abyss, but also an expression of his lament.
 
-An unnamed town on the edge of the Moniyan Empire is Granger's destination for this journey
+An unnamed town on the edge of the Moniyan Empire is Granger's destination for this journey.
 
-He walked quietly, the bright red scarf around his neck giving off an eerie aura. His skin was as pale as parchment, with a high collar covering half his face, revealing only a pair of somber eyes
+He walked quietly, the bright red scarf around his neck giving off an eerie aura. His skin was as pale as parchment, with a high collar covering half his face, revealing only a pair of somber eyes.
 
-Granger made his way to the outskirts of town, fully aware of what was waiting for him. Although their deep growls were hard to catch, the ringing in his ears that he despises was getting louder
+Granger made his way to the outskirts of town, fully aware of what was waiting for him. Although their deep growls were hard to catch, the ringing in his ears that he despises was getting louder.
 
 Suddenly, a familiar melody caught Granger's attention. A child is sitting on the street, playing a tune on a flute. It's the "Hymn of Light," a song he often heard when he was young.
 
-Granger's childhood was tragic, to say the least
+Granger's childhood was tragic, to say the least.
 
 One night, his town was attacked by demons. With no place to run, Granger's parents hid him in a small space under the floorboards. As the demons broke in and dragged his parents away, their cries and the demonic snarls left an indelible shadow in his young heart. That memory turned into a constant ringing in his ears, torturing Granger night after night. The pain caused him to distance himself from others and he became increasingly reclusive. Until the day a beautiful and gentle melody calmed the ringing, like a warm hand across his heart, granting him a moment of peace that he had almost forgotten.
 

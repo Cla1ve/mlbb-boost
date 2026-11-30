@@ -418,7 +418,7 @@ Win rate gain with this hero on the team, 30 days.
 
 A ranger of the frontier with a right arm seeped in darkness, he channels pain into arrows to strike down invaders; he is the "Lone Star" that pierces the nights of the Barren Lands.
 
-"No one knew where Brody came from.
+No one knew where Brody came from.
 
 When he first arrived at this village, he was covered in blood and his right hand seemed to be corroded by the abyss. You could tell from his gloomy face he was lost. The kind villagers didn't dare let him into the village, so they put some water and food next to him instead.
 
@@ -480,7 +480,7 @@ All his loved ones, his friends and families, have passed away. And his homeland
 
 But fortunately, he still has someone to protect.
 
-Brody will fight on for his second homeland."
+Brody will fight on for his second homeland.
 
 **How much is a boost on Brody?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 

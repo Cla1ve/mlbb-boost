@@ -397,7 +397,7 @@ Lying on the cold floor, Faramis felt his life quickly draining out of him. He c
 
 Faramis never thought he could open his eyes again, and when he did, he saw a young lady leaning over, parting his lips to drop a bitter liquid into his mouth. With his mind in a haze, Faramis found the sight overlapped with his memory of the girl in the garden. Looking at the strange but familiar face, Faramis recognized that she was the very same noble girl who'd helped him back then.
 
-The girl who'd brought light to his childhood had come to his aid again!During his recovery, Faramis found himself smitten with the young lady who'd saved him from darkness twice. She was the only person who'd never given him up except for his parents.
+The girl who'd brought light to his childhood had come to his aid again! During his recovery, Faramis found himself smitten with the young lady who'd saved him from darkness twice. She was the only person who'd never given him up except for his parents.
 
 As soon as Faramis recovered, however, Vexana urged him to leave the place, saying it was dangerous for a living person to continue to stay in Necrokeep. The Mist was starting to overpower his enchanted staff. If he stayed any longer, he would soon meet a fate like theirs.
 
