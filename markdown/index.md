@@ -89,13 +89,13 @@ VPN защита, никаких банов за всю историю рабо�
 
 [Все отзывы](https://boostmlbb.ru/reviews.html)
 
- [![Золотой кубок под прожектором на сцене арены в Париже, конфетти и зрители; табло финала MSC 2026: Team Spirit 4, Yangon Galacticos 3](/images/news/msc-2026-playoff-schedule.jpg)
+ [![Карточка M8: Бангкок → Стамбул, декабрь 2026 и январь 2027, призовой фонд $1 000 000](/images/news/m8-istanbul-world-road.jpg)
 
-## MSC 2026 завершён: Team Spirit — чемпион, все результаты плей-офф
+## M8 по MLBB: расписание, сетка и результаты
 
-Team Spirit выиграла финал у Yangon Galacticos со счётом 4:3. MVP турнира стал KidBomba.
+Чемпионат мира с 17 декабря по 23 января, призовой фонд $1 000 000. Team Spirit, Team Yandex и Aurevia Team — время матчей по Москве.
 
-Открыть новость](https://boostmlbb.ru/news/msc-2026-playoff-schedule/)
+Открыть раздел](https://boostmlbb.ru/m8/)
 
 Бонус
 

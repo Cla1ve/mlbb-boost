@@ -5761,18 +5761,46 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://boostmlbb.ru/glossary/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/glossary/"/>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/en/glossary/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/glossary/"/>
+  </url>
+  <url>
     <loc>https://boostmlbb.ru/news/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/"/>
   </url>
   <url>
     <loc>https://boostmlbb.ru/en/news/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/"/>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/news/mlbb-beginner-guide/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-beginner-guide/"/>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/en/news/mlbb-beginner-guide/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-beginner-guide/"/>
   </url>
   <url>
     <loc>https://boostmlbb.ru/news/mlbb-faceit/</loc>
@@ -5860,14 +5888,14 @@
   </url>
   <url>
     <loc>https://boostmlbb.ru/news/mlbb-builds-2026/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-builds-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-builds-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-builds-2026/"/>
   </url>
   <url>
     <loc>https://boostmlbb.ru/en/news/mlbb-builds-2026/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/news/mlbb-builds-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/news/mlbb-builds-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/news/mlbb-builds-2026/"/>

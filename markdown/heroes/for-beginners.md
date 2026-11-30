@@ -69,7 +69,7 @@ S
 
 ![](/images/mlbb/spells/20050.webp)
 
-Восстановление
+Исцеление
 
 [![](/images/heroes/art/masha.webp)](https://boostmlbb.ru/heroes/masha.html)
 
@@ -123,7 +123,7 @@ S
 
 ![](/images/mlbb/spells/20070.webp)
 
-Окаменение
+Оцепенение
 
 [![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html)
 

@@ -82,7 +82,7 @@ for (const pathname of paths) {
   if (pathname.includes('404.html')) assert(document.querySelector('meta[name="robots"]').content.includes('noindex'));
   // Keep the parsed document only for the pages checked again below (home, prices, reviews, English service pages,
   // landings). Holding ~1 400 parsed catalog pages at once made newer Node versions crawl through garbage collection.
-  const keepDocument = !/^\/(?:en\/)?(?:heroes|items|skins|patches|m8|news|nickname-generator)\//.test(pathname);
+  const keepDocument = !/^\/(?:en\/)?(?:heroes|items|skins|patches|m8|news|nickname-generator|glossary)\//.test(pathname);
   pages.set(canonical, { document: keepDocument ? document : null, targets });
 }
 for (const [url, page] of pages) {

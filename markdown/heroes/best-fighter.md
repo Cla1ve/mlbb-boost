@@ -69,7 +69,7 @@ S
 
 ![](/images/mlbb/spells/20070.webp)
 
-Окаменение
+Оцепенение
 
 [![](/images/heroes/art/freya.webp)](https://boostmlbb.ru/heroes/freya.html)
 
@@ -822,7 +822,7 @@ D
 -   [![](/images/mlbb/items/3204.webp)Оракулу 8 из 44](https://boostmlbb.ru/items/oracle.html)
 -   [![](/images/mlbb/items/3208.webp)Кираса грубой силыу 8 из 44](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 18 и «Окаменение» у 9. Эмблема убийцы у 15, эмблема бойца у 15.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 18 и «Оцепенение» у 9. Эмблема убийцы у 15, эмблема бойца у 15.
 
 ## Кого брать в соло
 

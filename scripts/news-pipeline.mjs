@@ -1449,6 +1449,8 @@ function renderFooter(locale = 'ru') {
             <li><a href="${siteHref('/items/', locale)}">${locale === 'en' ? 'MLBB items' : 'Предметы MLBB'}</a></li>
             <li><a href="${siteHref('/skins/', locale)}">${locale === 'en' ? 'MLBB skins' : 'Скины MLBB'}</a></li>
             <li><a href="${siteHref('/patches/', locale)}">${locale === 'en' ? 'MLBB patches' : 'Патчи MLBB'}</a></li>
+            <li><a href="${siteHref('/glossary/', locale)}">${locale === 'en' ? 'MLBB slang' : 'Сленг MLBB'}</a></li>
+            <li><a href="${siteHref('/news/mlbb-beginner-guide/', locale)}">${locale === 'en' ? 'Beginner guide' : 'Гайд для новичков'}</a></li>
             <li><a href="${siteHref('/about.html', locale)}">${escapeHtml(copy.about)}</a></li>
             <li><a href="${siteHref('/faq.html', locale)}">${escapeHtml(copy.faq)}</a></li>
             <li><a href="${siteHref('/sitemap-page.html', locale)}">${escapeHtml(copy.sitemap)}</a></li>

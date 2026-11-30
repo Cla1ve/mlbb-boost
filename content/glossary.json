@@ -1,0 +1,3991 @@
+{
+ "updated": "2026-12-01",
+ "categories": [
+  {
+   "id": "roles",
+   "ru": "Роли и линии",
+   "en": "Roles and lanes"
+  },
+  {
+   "id": "map",
+   "ru": "Карта и объекты",
+   "en": "Map and objectives"
+  },
+  {
+   "id": "fight",
+   "ru": "Бой и тактика",
+   "en": "Fights and tactics"
+  },
+  {
+   "id": "draft",
+   "ru": "Драфт и рейтинг",
+   "en": "Draft and ranked"
+  },
+  {
+   "id": "items",
+   "ru": "Предметы и заклинания",
+   "en": "Items and spells"
+  },
+  {
+   "id": "cc",
+   "ru": "Контроль и механики",
+   "en": "Crowd control and mechanics"
+  },
+  {
+   "id": "chat",
+   "ru": "Чат и игроки",
+   "en": "Chat and players"
+  },
+  {
+   "id": "account",
+   "ru": "Аккаунт и донат",
+   "en": "Account and shop"
+  },
+  {
+   "id": "esports",
+   "ru": "Киберспорт",
+   "en": "Esports"
+  }
+ ],
+ "entries": [
+  {
+   "id": "jungler",
+   "cat": "roles",
+   "icon": "lane:jungle",
+   "link": "/heroes/best-jungle.html",
+   "ru": {
+    "term": "Лесник",
+    "alt": [
+     "джанглер",
+     "лес",
+     "JG",
+     "jungle"
+    ],
+    "def": "Игрок без линии, который фармит лесных монстров, забирает черепаху и лорда и приходит на помощь линиям. Ему обязательно нужно заклинание «Возмездие».",
+    "ex": "Лесник, черепаха через десять секунд, иду"
+   },
+   "en": {
+    "term": "Jungler",
+    "alt": [
+     "JG",
+     "jungle",
+     "jungling"
+    ],
+    "def": "The player without a lane who farms jungle monsters, secures Turtle and Lord and ganks the lanes. Always takes the Retribution spell.",
+    "ex": "jg turtle in 10, coming"
+   }
+  },
+  {
+   "id": "roam",
+   "cat": "roles",
+   "icon": "lane:roam",
+   "link": "/items/roam-blessings.html",
+   "ru": {
+    "term": "Роум",
+    "alt": [
+     "роумер",
+     "роумить",
+     "саппорт"
+    ],
+    "def": "Герой без своей линии, обычно танк или поддержка. Ходит по карте, защищает союзников и даёт обзор. Золото получает за счёт благословения роума на ботинках: рядом с союзниками ему достаётся часть золота с крипов.",
+    "ex": "Роум, стой с голдом первые минуты"
+   },
+   "en": {
+    "term": "Roam",
+    "alt": [
+     "roamer",
+     "roaming"
+    ],
+    "def": "A hero without a lane, usually a tank or support, who walks the map, protects allies and gives vision. Roam boots let them earn part of the gold from creeps killed near allies.",
+    "ex": "roam stay gold early"
+   }
+  },
+  {
+   "id": "gold-lane",
+   "cat": "roles",
+   "icon": "lane:gold",
+   "link": "/heroes/best-marksman.html",
+   "ru": {
+    "term": "Линия золота",
+    "alt": [
+     "голд",
+     "голд лайн",
+     "gold lane",
+     "голдлайнер"
+    ],
+    "def": "Линия стрелка. За крипов здесь больше золота, поэтому стрелок быстрее собирает предметы и к концу матча становится главным уроном команды."
+   },
+   "en": {
+    "term": "Gold lane",
+    "alt": [
+     "gold laner",
+     "gold"
+    ],
+    "def": "The marksman lane. Creeps give more gold here, so the marksman finishes items faster and becomes the main late-game damage."
+   }
+  },
+  {
+   "id": "exp-lane",
+   "cat": "roles",
+   "icon": "lane:exp",
+   "link": "/heroes/best-fighter.html",
+   "ru": {
+    "term": "Линия опыта",
+    "alt": [
+     "экспа",
+     "экспа лайн",
+     "экспер",
+     "опыт",
+     "EXP lane"
+    ],
+    "def": "Линия бойца. Герой здесь быстрее набирает уровни и часто первым начинает драку.",
+    "ex": "Экспа, свапнёмся, мне тяжело против Юин"
+   },
+   "en": {
+    "term": "EXP lane",
+    "alt": [
+     "exp laner",
+     "exp",
+     "offlane"
+    ],
+    "def": "The fighter lane. The hero levels up faster here and often starts the fights."
+   }
+  },
+  {
+   "id": "mid",
+   "cat": "roles",
+   "icon": "lane:mid",
+   "link": "/heroes/best-mid.html",
+   "ru": {
+    "term": "Мид",
+    "alt": [
+     "мидер",
+     "средняя линия",
+     "mid"
+    ],
+    "def": "Центральная линия, обычно для мага. Мидер быстро чистит волну крипов и помогает соседним линиям и лесу.",
+    "ex": "Мид, после волны иди на ганг вниз"
+   },
+   "en": {
+    "term": "Mid lane",
+    "alt": [
+     "mid laner",
+     "mid",
+     "midlaner"
+    ],
+    "def": "The centre lane, usually for a mage. The mid laner clears waves fast and helps the side lanes and the jungle."
+   }
+  },
+  {
+   "id": "top-bot",
+   "cat": "roles",
+   "ru": {
+    "term": "Топ и бот",
+    "alt": [
+     "верх",
+     "низ",
+     "top",
+     "bot",
+     "лайн",
+     "лайны"
+    ],
+    "def": "Верхняя и нижняя линии карты, лайн — любая линия. Какая из них станет линией золота, а какая опыта, зависит от стороны, за которую вы играете."
+   },
+   "en": {
+    "term": "Top, bot and lanes",
+    "alt": [
+     "top lane",
+     "bot lane",
+     "lane"
+    ],
+    "def": "The upper and lower lanes of the map. Which one is the gold lane and which is the EXP lane depends on your side of the map."
+   }
+  },
+  {
+   "id": "adc",
+   "cat": "roles",
+   "icon": "role:marksman",
+   "link": "/heroes/best-marksman.html",
+   "ru": {
+    "term": "АДК",
+    "alt": [
+     "ADC",
+     "адэка",
+     "АК"
+    ],
+    "def": "Так по привычке из других MOBA зовут стрелка с линии золота. Дословно — герой, который наносит основной урон автоатаками."
+   },
+   "en": {
+    "term": "ADC",
+    "alt": [
+     "attack damage carry"
+    ],
+    "def": "A habit from other MOBAs: the marksman on the gold lane, the hero who deals the main damage with basic attacks."
+   }
+  },
+  {
+   "id": "marksman",
+   "cat": "roles",
+   "icon": "role:marksman",
+   "link": "/heroes/best-marksman.html",
+   "ru": {
+    "term": "Стрелок",
+    "alt": [
+     "ММ",
+     "MM",
+     "marksman"
+    ],
+    "def": "Дальний герой с уроном от автоатак. Слаб в начале, силён в поздней игре."
+   },
+   "en": {
+    "term": "Marksman",
+    "alt": [
+     "MM"
+    ],
+    "def": "A ranged hero who deals damage with basic attacks. Weak early, strong late."
+   }
+  },
+  {
+   "id": "tank",
+   "cat": "roles",
+   "icon": "role:tank",
+   "link": "/heroes/best-tank.html",
+   "ru": {
+    "term": "Танк",
+    "alt": [
+     "tank",
+     "толстый"
+    ],
+    "def": "Герой с большим запасом здоровья. Принимает урон на себя и начинает драки контролем."
+   },
+   "en": {
+    "term": "Tank",
+    "alt": [
+     "TB"
+    ],
+    "def": "A hero with a lot of HP who takes damage for the team and starts fights with crowd control."
+   }
+  },
+  {
+   "id": "fighter",
+   "cat": "roles",
+   "icon": "role:fighter",
+   "link": "/heroes/best-fighter.html",
+   "ru": {
+    "term": "Боец",
+    "alt": [
+     "файтер",
+     "fighter"
+    ],
+    "def": "Герой ближнего боя с балансом урона и живучести. Обычно стоит на линии опыта."
+   },
+   "en": {
+    "term": "Fighter",
+    "alt": [],
+    "def": "A melee hero that balances damage and durability. Usually plays the EXP lane."
+   }
+  },
+  {
+   "id": "assassin",
+   "cat": "roles",
+   "icon": "role:assassin",
+   "link": "/heroes/best-assassin.html",
+   "ru": {
+    "term": "Убийца",
+    "alt": [
+     "ассасин",
+     "assassin"
+    ],
+    "def": "Быстрый герой с большим уроном по одной цели. Чаще всего играет в лесу."
+   },
+   "en": {
+    "term": "Assassin",
+    "alt": [],
+    "def": "A fast hero with high single-target damage. Usually plays in the jungle."
+   }
+  },
+  {
+   "id": "mage",
+   "cat": "roles",
+   "icon": "role:mage",
+   "link": "/heroes/best-mage.html",
+   "ru": {
+    "term": "Маг",
+    "alt": [
+     "mage"
+    ],
+    "def": "Наносит магический урон навыками, часто по площади. Обычно стоит на миде."
+   },
+   "en": {
+    "term": "Mage",
+    "alt": [],
+    "def": "Deals magic damage with skills, often in an area. Usually plays mid."
+   }
+  },
+  {
+   "id": "support",
+   "cat": "roles",
+   "icon": "role:support",
+   "link": "/heroes/best-roam.html",
+   "ru": {
+    "term": "Поддержка",
+    "alt": [
+     "саппорт",
+     "сап",
+     "support"
+    ],
+    "def": "Лечит, даёт щиты и ускоряет союзников. Играет в роуме вместе с танками."
+   },
+   "en": {
+    "term": "Support",
+    "alt": [],
+    "def": "Heals, shields and speeds up allies. Plays the roam position alongside tanks."
+   }
+  },
+  {
+   "id": "core",
+   "cat": "roles",
+   "ru": {
+    "term": "Кор",
+    "alt": [
+     "core",
+     "кор-герой"
+    ],
+    "def": "Главный источник урона, которому команда отдаёт ресурсы, — обычно лесник, иногда стрелок. «Играть от кора» значит защищать его и отдавать ему баффы.",
+    "ex": "Не забирай синий, он для кора"
+   },
+   "en": {
+    "term": "Core",
+    "alt": [
+     "core hero"
+    ],
+    "def": "The main damage source the team feeds resources to, usually the jungler, sometimes the marksman.",
+    "ex": "dont take blue, its for core"
+   }
+  },
+  {
+   "id": "carry",
+   "cat": "roles",
+   "ru": {
+    "term": "Керри",
+    "alt": [
+     "кэрри",
+     "керрить",
+     "тащить",
+     "carry"
+    ],
+    "def": "Тот, кто вытаскивает матч на себе. «Керрить» — тащить игру."
+   },
+   "en": {
+    "term": "Carry",
+    "alt": [
+     "hard carry"
+    ],
+    "def": "The player who wins the game for the team. To carry is to win it almost alone."
+   }
+  },
+  {
+   "id": "hyper",
+   "cat": "roles",
+   "en": {
+    "term": "Hyper",
+    "alt": [
+     "hyper carry"
+    ],
+    "def": "The hero the team builds around, usually a jungler who takes both buffs. A term from SEA esports casting."
+   }
+  },
+  {
+   "id": "utility",
+   "cat": "roles",
+   "en": {
+    "term": "Utility",
+    "alt": [
+     "utility roam",
+     "utility mage"
+    ],
+    "def": "A hero valued for control, vision or buffs rather than damage."
+   }
+  },
+  {
+   "id": "tb",
+   "cat": "roles",
+   "en": {
+    "term": "TB",
+    "alt": [
+     "tahan badan"
+    ],
+    "def": "Indonesian \"tahan badan\", hold the body: a tank asked to soak damage for the team."
+   }
+  },
+  {
+   "id": "frontline",
+   "cat": "roles",
+   "ru": {
+    "term": "Фронтлайн",
+    "alt": [
+     "фронт",
+     "передний ряд",
+     "frontline"
+    ],
+    "def": "Герои первого ряда, которые принимают урон: танки и бойцы."
+   },
+   "en": {
+    "term": "Frontline",
+    "alt": [
+     "front line"
+    ],
+    "def": "The heroes in front who take the damage: tanks and fighters."
+   }
+  },
+  {
+   "id": "backline",
+   "cat": "roles",
+   "ru": {
+    "term": "Бэклайн",
+    "alt": [
+     "задняя линия",
+     "backline"
+    ],
+    "def": "Дальние герои за спинами союзников: стрелок и маг. Их и надо защищать."
+   },
+   "en": {
+    "term": "Backline",
+    "alt": [
+     "back line"
+    ],
+    "def": "The ranged heroes behind the team, the marksman and the mage. They are the ones to protect."
+   }
+  },
+  {
+   "id": "squishy",
+   "cat": "roles",
+   "ru": {
+    "term": "Сквиш",
+    "alt": [
+     "тонкий",
+     "squishy"
+    ],
+    "def": "Хрупкий герой, которого легко убить одним прокастом: стрелок, маг, убийца."
+   },
+   "en": {
+    "term": "Squishy",
+    "alt": [
+     "squishies"
+    ],
+    "def": "A fragile hero that dies to one combo: marksman, mage or assassin."
+   }
+  },
+  {
+   "id": "main",
+   "cat": "roles",
+   "ru": {
+    "term": "Мейн",
+    "alt": [
+     "мейнить",
+     "мейнер",
+     "main"
+    ],
+    "def": "Герой, на котором вы играете чаще и лучше всего.",
+    "ex": "Покажи мейна, я подстроюсь"
+   },
+   "en": {
+    "term": "Main",
+    "alt": [
+     "one-trick",
+     "maining"
+    ],
+    "def": "The hero you play most and best."
+   }
+  },
+  {
+   "id": "flex",
+   "cat": "roles",
+   "ru": {
+    "term": "Флекс",
+    "alt": [
+     "флекс-герой",
+     "flex"
+    ],
+    "def": "Герой, которого ставят на разные линии: например, Машу в роум или на линию опыта."
+   },
+   "en": {
+    "term": "Flex",
+    "alt": [
+     "flex pick"
+    ],
+    "def": "A hero who works in several lanes, so the enemy cannot tell your plan from the draft."
+   }
+  },
+  {
+   "id": "murchalka",
+   "cat": "roles",
+   "icon": "hero:angela",
+   "link": "/heroes/angela.html",
+   "ru": {
+    "term": "Мурчалка",
+    "alt": [],
+    "def": "Шутливое прозвище Ангелы и других поддержек, которые весь матч «сидят» на союзнике: ульта Ангелы буквально прикрепляет её к герою."
+   }
+  },
+  {
+   "id": "gusion-nick",
+   "cat": "roles",
+   "icon": "hero:gusion",
+   "link": "/heroes/gusion.html",
+   "ru": {
+    "term": "Гусь",
+    "alt": [],
+    "def": "Прозвище Госсена: по-английски он Gusion."
+   }
+  },
+  {
+   "id": "turtle",
+   "cat": "map",
+   "link": "/patches/2-2-16.html",
+   "ru": {
+    "term": "Черепаха",
+    "alt": [
+     "turtle"
+    ],
+    "def": "Монстр у реки в начале матча. С 42 сезона щит за неё не дают: на самой сильной вражеской линии появляется ваша черепаха, которая толкает линию и быстро лечит союзников рядом.",
+    "ex": "Колю черепаху, роум дай обзор"
+   },
+   "en": {
+    "term": "Turtle",
+    "alt": [],
+    "def": "An early river monster. Since season 42 it gives no shield: an allied Turtle spawns on the enemy's strongest lane, pushes it and heals allies nearby."
+   }
+  },
+  {
+   "id": "lord",
+   "cat": "map",
+   "ru": {
+    "term": "Лорд",
+    "alt": [
+     "lord",
+     "усиленный лорд"
+    ],
+    "def": "Самый сильный нейтральный монстр. Убившая его команда получает Лорда в союзники: он идёт по линии и ломает башни. Позже в матче появляется усиленная версия.",
+    "ex": "Вайп, берём лорда"
+   },
+   "en": {
+    "term": "Lord",
+    "alt": [
+     "enhanced lord",
+     "evolved lord"
+    ],
+    "def": "The strongest neutral monster. The team that kills it gets the Lord as an ally that pushes a lane and breaks turrets. A stronger version appears later in the match."
+   }
+  },
+  {
+   "id": "buff",
+   "cat": "map",
+   "link": "/patches/",
+   "ru": {
+    "term": "Бафф",
+    "alt": [
+     "баф",
+     "синий",
+     "красный",
+     "buff"
+    ],
+    "def": "Временное усиление. Синий и красный баффы дают лесные монстры: синий помогает с маной и перезарядкой, красный усиливает атаки. В патчах баффом называют усиление героя.",
+    "ex": "Синий мой, красный отдай мидеру"
+   },
+   "en": {
+    "term": "Buff",
+    "alt": [
+     "blue buff",
+     "red buff"
+    ],
+    "def": "A temporary boost. The blue and red buffs come from jungle monsters: blue helps with mana and cooldowns, red powers up attacks. In patch notes a buff is a hero being made stronger."
+   }
+  },
+  {
+   "id": "creeps",
+   "cat": "map",
+   "ru": {
+    "term": "Крипы",
+    "alt": [
+     "миньоны",
+     "мобы",
+     "creeps"
+    ],
+    "def": "Отряды, которые волнами идут по линиям, и лесные монстры. За них дают золото и опыт."
+   },
+   "en": {
+    "term": "Creeps",
+    "alt": [
+     "minions",
+     "mobs"
+    ],
+    "def": "Minion waves that walk the lanes and jungle monsters. They give gold and experience."
+   }
+  },
+  {
+   "id": "wave",
+   "cat": "map",
+   "ru": {
+    "term": "Волна",
+    "alt": [
+     "вейв",
+     "пачка крипов",
+     "клир",
+     "wave"
+    ],
+    "def": "Группа крипов, которая идёт по линии. Клир — быстро зачистить волну."
+   },
+   "en": {
+    "term": "Wave",
+    "alt": [
+     "creep wave",
+     "clear"
+    ],
+    "def": "A group of minions walking down a lane. To clear is to kill the wave fast."
+   }
+  },
+  {
+   "id": "tower",
+   "cat": "map",
+   "link": "/patches/2-2-16.html",
+   "ru": {
+    "term": "Башня",
+    "alt": [
+     "тавер",
+     "турель",
+     "Т1",
+     "Т2",
+     "Т3",
+     "tower"
+    ],
+    "def": "На каждой линии по три башни: Т1 дальше всех от базы, Т3 у самой базы. С 42 сезона за каждую разрушенную башню вся команда получает заметно больше золота.",
+    "ex": "Т2 на боте падает, все туда"
+   },
+   "en": {
+    "term": "Turret",
+    "alt": [
+     "tower",
+     "T1",
+     "T2",
+     "T3",
+     "golden turret"
+    ],
+    "def": "Each lane has three turrets: T1 is the outer one, T3 sits by the base. Since season 42 every destroyed turret gives the whole team much more gold."
+   }
+  },
+  {
+   "id": "throne",
+   "cat": "map",
+   "ru": {
+    "term": "Трон",
+    "alt": [
+     "база",
+     "фонтан",
+     "base"
+    ],
+    "def": "Главное здание базы: разрушили трон — выиграли матч. Фонтан — место у трона, где герой возрождается и лечится."
+   },
+   "en": {
+    "term": "Base",
+    "alt": [
+     "throne",
+     "crystal",
+     "fountain"
+    ],
+    "def": "The main building: destroy it and you win. The fountain next to it is where heroes respawn and heal."
+   }
+  },
+  {
+   "id": "bush",
+   "cat": "map",
+   "ru": {
+    "term": "Куст",
+    "alt": [
+     "кусты",
+     "буш",
+     "bush"
+    ],
+    "def": "Трава, в которой героя не видно, пока враг не зайдёт туда сам или не получит обзор."
+   },
+   "en": {
+    "term": "Bush",
+    "alt": [
+     "brush",
+     "grass"
+    ],
+    "def": "Grass that hides a hero until an enemy walks in or gets vision of it."
+   }
+  },
+  {
+   "id": "vision",
+   "cat": "map",
+   "link": "/patches/2-2-16.html",
+   "ru": {
+    "term": "Обзор",
+    "alt": [
+     "вижн",
+     "vision"
+    ],
+    "def": "Часть карты, которую видит команда. С 42 сезона на карте есть огоньки: подобрали — огонёк найдёт и подсветит невидимых врагов поблизости."
+   },
+   "en": {
+    "term": "Vision",
+    "alt": [
+     "revealing wisps"
+    ],
+    "def": "The part of the map your team can see. Since season 42 Revealing Wisps on the map find and reveal hidden enemies nearby."
+   }
+  },
+  {
+   "id": "recall",
+   "cat": "map",
+   "ru": {
+    "term": "Бэк",
+    "alt": [
+     "бэкнуться",
+     "бекаться",
+     "реколл",
+     "back",
+     "recall"
+    ],
+    "def": "Вернуться на базу кнопкой возврата, чтобы вылечиться и купить предметы.",
+    "ex": "Бэкаюсь, прикройте мид"
+   },
+   "en": {
+    "term": "Back",
+    "alt": [
+     "recall",
+     "b"
+    ],
+    "def": "Return to base with the recall button to heal and buy items."
+   }
+  },
+  {
+   "id": "invade",
+   "cat": "map",
+   "ru": {
+    "term": "Инвейд",
+    "alt": [
+     "инвейдить",
+     "invade"
+    ],
+    "def": "Зайти во вражеский лес, чтобы украсть бафф или поймать лесника в начале матча.",
+    "ex": "Инвейд на красный, все вместе"
+   },
+   "en": {
+    "term": "Invade",
+    "alt": [
+     "counter-jungle"
+    ],
+    "def": "Enter the enemy jungle to steal a buff or catch their jungler early."
+   }
+  },
+  {
+   "id": "rotation",
+   "cat": "map",
+   "ru": {
+    "term": "Ротация",
+    "alt": [
+     "ротейт",
+     "rotation"
+    ],
+    "def": "Переход между линиями и лесом. У лесника ротация — порядок, в котором он берёт монстров: по ней видно, где ждать первый ганк."
+   },
+   "en": {
+    "term": "Rotation",
+    "alt": [
+     "rotate"
+    ],
+    "def": "Moving between lanes and the jungle. A jungler's rotation is the order of camps, which tells you where the first gank will come."
+   }
+  },
+  {
+   "id": "objective",
+   "cat": "map",
+   "ru": {
+    "term": "Объекты",
+    "alt": [
+     "обжективы",
+     "objective"
+    ],
+    "def": "Черепаха, лорд и башни: всё, что приближает победу сильнее, чем убийства."
+   },
+   "en": {
+    "term": "Objectives",
+    "alt": [
+     "objective"
+    ],
+    "def": "Turtle, Lord and turrets, the things that win games more than kills do."
+   }
+  },
+  {
+   "id": "gank",
+   "cat": "fight",
+   "ru": {
+    "term": "Ганк",
+    "alt": [
+     "ганг",
+     "гангать",
+     "ганкать",
+     "gank"
+    ],
+    "def": "Внезапное нападение на героя на линии, обычно силами лесника или роумера, чтобы убить его вдвоём или втроём.",
+    "ex": "Мид, ганк на топ через пять секунд"
+   },
+   "en": {
+    "term": "Gank",
+    "alt": [
+     "ganking"
+    ],
+    "def": "A surprise attack on a laning hero, usually by the jungler or roamer, to kill them two or three on one.",
+    "ex": "gank top in 5"
+   }
+  },
+  {
+   "id": "push",
+   "cat": "fight",
+   "ru": {
+    "term": "Пуш",
+    "alt": [
+     "пушить",
+     "push"
+    ],
+    "def": "Толкать линию: зачищать крипов и ломать башни."
+   },
+   "en": {
+    "term": "Push",
+    "alt": [
+     "pushing"
+    ],
+    "def": "Clear minions and destroy turrets on a lane."
+   }
+  },
+  {
+   "id": "split-push",
+   "cat": "fight",
+   "ru": {
+    "term": "Сплит-пуш",
+    "alt": [
+     "сплитпуш",
+     "сплит",
+     "split push"
+    ],
+    "def": "Один герой давит дальнюю линию, пока команда отвлекает врагов на другой стороне карты."
+   },
+   "en": {
+    "term": "Split push",
+    "alt": [
+     "split"
+    ],
+    "def": "One hero pressures a far lane while the team keeps the enemies busy on the other side."
+   }
+  },
+  {
+   "id": "slow-push",
+   "cat": "fight",
+   "ru": {
+    "term": "Слоу-пуш",
+    "alt": [
+     "slow push"
+    ],
+    "def": "Копить волну крипов, не добивая её, чтобы большая пачка сама дошла до вражеской башни и в нужный момент отвлекла кого-то из врагов."
+   },
+   "en": {
+    "term": "Slow push",
+    "alt": [],
+    "def": "Let a big minion wave build up so it reaches the enemy turret on its own and pulls an enemy away at the right moment."
+   }
+  },
+  {
+   "id": "backdoor",
+   "cat": "fight",
+   "ru": {
+    "term": "Бэкдор",
+    "alt": [
+     "backdoor"
+    ],
+    "def": "Ломать башню или трон без своих крипов, пока враги заняты в другом месте."
+   },
+   "en": {
+    "term": "Backdoor",
+    "alt": [],
+    "def": "Hit a turret or the base without your minions while the enemies are busy elsewhere."
+   }
+  },
+  {
+   "id": "teamfight",
+   "cat": "fight",
+   "ru": {
+    "term": "Тимфайт",
+    "alt": [
+     "файт",
+     "драка",
+     "teamfight"
+    ],
+    "def": "Командная драка, в которой участвуют почти все герои."
+   },
+   "en": {
+    "term": "Teamfight",
+    "alt": [
+     "fight",
+     "tf"
+    ],
+    "def": "A fight with most heroes of both teams."
+   }
+  },
+  {
+   "id": "engage",
+   "cat": "fight",
+   "ru": {
+    "term": "Инициация",
+    "alt": [
+     "ини",
+     "инициировать",
+     "энгейдж",
+     "го",
+     "engage"
+    ],
+    "def": "Начать драку: первым влететь во врагов, обычно танком с контролем.",
+    "ex": "Без ини не лезем, ждём Тигрила"
+   },
+   "en": {
+    "term": "Engage",
+    "alt": [
+     "initiate",
+     "go"
+    ],
+    "def": "Start a fight by jumping in first, usually with a tank's crowd control."
+   }
+  },
+  {
+   "id": "disengage",
+   "cat": "fight",
+   "ru": {
+    "term": "Дизенгейдж",
+    "alt": [
+     "отход",
+     "отступить",
+     "disengage"
+    ],
+    "def": "Выйти из драки, которую не выиграть, и не дать врагам себя догнать."
+   },
+   "en": {
+    "term": "Disengage",
+    "alt": [
+     "back off",
+     "retreat"
+    ],
+    "def": "Leave a fight you cannot win and keep the enemies from catching you."
+   }
+  },
+  {
+   "id": "dive",
+   "cat": "fight",
+   "ru": {
+    "term": "Дайв",
+    "alt": [
+     "дайвить",
+     "dive"
+    ],
+    "def": "Залезть под вражескую башню, чтобы добить героя."
+   },
+   "en": {
+    "term": "Dive",
+    "alt": [
+     "tower dive"
+    ],
+    "def": "Go under the enemy turret to finish off a hero."
+   }
+  },
+  {
+   "id": "poke",
+   "cat": "fight",
+   "ru": {
+    "term": "Поук",
+    "alt": [
+     "поукать",
+     "поукер",
+     "харас",
+     "харасить",
+     "poke"
+    ],
+    "def": "Бить врага с безопасной дистанции и понемногу снимать здоровье перед дракой. Известные поукеры — Лесли, Чан'Э, Ив и Валир.",
+    "ex": "Не деремся сейчас, нас поукают"
+   },
+   "en": {
+    "term": "Poke",
+    "alt": [
+     "harass",
+     "poker"
+    ],
+    "def": "Chip away at enemy HP from a safe distance before the fight. Known poke heroes are Lesley, Chang'e, Yve and Valir."
+   }
+  },
+  {
+   "id": "kite",
+   "cat": "fight",
+   "ru": {
+    "term": "Кайт",
+    "alt": [
+     "кайтить",
+     "kite"
+    ],
+    "def": "Атаковать и сразу отходить, не давая врагу подойти вплотную."
+   },
+   "en": {
+    "term": "Kite",
+    "alt": [
+     "kiting"
+    ],
+    "def": "Attack and step back so the enemy never reaches you."
+   }
+  },
+  {
+   "id": "burst",
+   "cat": "fight",
+   "ru": {
+    "term": "Бёрст",
+    "alt": [
+     "бурст",
+     "бурст-урон",
+     "бёрстовик",
+     "burst"
+    ],
+    "def": "Много урона за пару секунд: один прокаст навыков — и тонкий враг мёртв. Бёрстовые герои — Вейл, Госсен, Сабер."
+   },
+   "en": {
+    "term": "Burst",
+    "alt": [
+     "burst damage",
+     "one-shot"
+    ],
+    "def": "A lot of damage in a couple of seconds: one combo kills a squishy enemy. Burst heroes include Vale, Gusion and Saber."
+   }
+  },
+  {
+   "id": "dps",
+   "cat": "fight",
+   "ru": {
+    "term": "ДПС",
+    "alt": [
+     "DPS",
+     "урон в секунду"
+    ],
+    "def": "Урон в секунду. Так же называют героев, которые бьют долго и ровно, а не одним прокастом."
+   },
+   "en": {
+    "term": "DPS",
+    "alt": [
+     "damage per second"
+    ],
+    "def": "Damage per second, also a hero who deals steady damage over time rather than in one combo."
+   }
+  },
+  {
+   "id": "dd",
+   "cat": "fight",
+   "ru": {
+    "term": "ДД",
+    "alt": [
+     "дамагер",
+     "DD"
+    ],
+    "def": "Тот, кто наносит основной урон команды."
+   }
+  },
+  {
+   "id": "aoe",
+   "cat": "fight",
+   "ru": {
+    "term": "АОЕ",
+    "alt": [
+     "AoE",
+     "аое урон",
+     "массовый урон"
+    ],
+    "def": "Урон или контроль по площади, а не по одной цели."
+   },
+   "en": {
+    "term": "AoE",
+    "alt": [
+     "area of effect"
+    ],
+    "def": "Damage or crowd control that hits an area instead of one target."
+   }
+  },
+  {
+   "id": "focus",
+   "cat": "fight",
+   "ru": {
+    "term": "Фокус",
+    "alt": [
+     "фокусить",
+     "таргет",
+     "focus"
+    ],
+    "def": "Всей командой бить одну главную цель.",
+    "ex": "Фокус Лейлу, она без флика"
+   },
+   "en": {
+    "term": "Focus",
+    "alt": [
+     "target",
+     "focus fire"
+    ],
+    "def": "The whole team hits one priority target.",
+    "ex": "focus layla, no flicker"
+   }
+  },
+  {
+   "id": "peel",
+   "cat": "fight",
+   "ru": {
+    "term": "Пил",
+    "alt": [
+     "сейвить",
+     "защищать",
+     "peel"
+    ],
+    "def": "Защищать своего стрелка или мага от врывающихся врагов: контролем, щитом или телом."
+   },
+   "en": {
+    "term": "Peel",
+    "alt": [
+     "save",
+     "protect"
+    ],
+    "def": "Protect your marksman or mage from divers with crowd control, shields or your body."
+   }
+  },
+  {
+   "id": "zone",
+   "cat": "fight",
+   "ru": {
+    "term": "Зонить",
+    "alt": [
+     "зонинг",
+     "zone"
+    ],
+    "def": "Держать врага на расстоянии от союзника или объекта. Обычно этим занимается танк."
+   },
+   "en": {
+    "term": "Zone",
+    "alt": [
+     "zoning"
+    ],
+    "def": "Keep an enemy away from an ally or an objective, usually as a tank."
+   }
+  },
+  {
+   "id": "bait",
+   "cat": "fight",
+   "ru": {
+    "term": "Байт",
+    "alt": [
+     "байтить",
+     "бейт",
+     "bait"
+    ],
+    "def": "Притвориться лёгкой целью, чтобы враг полез и попал под союзников."
+   },
+   "en": {
+    "term": "Bait",
+    "alt": [
+     "baiting"
+    ],
+    "def": "Look like an easy target so the enemy walks into your team."
+   }
+  },
+  {
+   "id": "trade",
+   "cat": "fight",
+   "ru": {
+    "term": "Трейд",
+    "alt": [
+     "трейдиться",
+     "размен",
+     "trade"
+    ],
+    "def": "Обмен уроном с героем на линии. Выиграли трейд — сняли ему больше, чем он вам."
+   },
+   "en": {
+    "term": "Trade",
+    "alt": [
+     "trading"
+    ],
+    "def": "An exchange of damage with the laning enemy. You win the trade if they lose more HP than you."
+   }
+  },
+  {
+   "id": "snowball",
+   "cat": "fight",
+   "ru": {
+    "term": "Сноуболл",
+    "alt": [
+     "сноубол",
+     "snowball"
+    ],
+    "def": "Преимущество растёт как снежный ком: ранние убийства дают золото, золото — новые убийства. Ещё так зовут героев, которым нужно закончить матч до поздней игры."
+   },
+   "en": {
+    "term": "Snowball",
+    "alt": [
+     "snowballing"
+    ],
+    "def": "An early lead that keeps growing: kills give gold, gold gives more kills. Also a hero that must end the game before the late stage."
+   }
+  },
+  {
+   "id": "comeback",
+   "cat": "fight",
+   "ru": {
+    "term": "Камбэк",
+    "alt": [
+     "comeback"
+    ],
+    "def": "Победа после большого отставания по золоту."
+   },
+   "en": {
+    "term": "Comeback",
+    "alt": [],
+    "def": "Winning after falling far behind in gold."
+   }
+  },
+  {
+   "id": "throw",
+   "cat": "fight",
+   "ru": {
+    "term": "Троу",
+    "alt": [
+     "слить",
+     "throw"
+    ],
+    "def": "Проиграть выигранный матч из-за ошибки: полезли без нужды, отдали лорда."
+   },
+   "en": {
+    "term": "Throw",
+    "alt": [
+     "throwing"
+    ],
+    "def": "Lose a won game with one mistake, like a needless fight or a lost Lord."
+   }
+  },
+  {
+   "id": "overextend",
+   "cat": "fight",
+   "ru": {
+    "term": "Оверэкстенд",
+    "alt": [
+     "overextend"
+    ],
+    "def": "Зайти слишком далеко без поддержки и обзора. Обычно это заканчивается смертью."
+   },
+   "en": {
+    "term": "Overextend",
+    "alt": [],
+    "def": "Push too far without vision or allies, which usually ends in a death."
+   }
+  },
+  {
+   "id": "wipe",
+   "cat": "fight",
+   "ru": {
+    "term": "Вайп",
+    "alt": [
+     "wipe",
+     "wiped out"
+    ],
+    "def": "Вся команда врага мертва. В этот момент берут лорда или ломают трон."
+   },
+   "en": {
+    "term": "Wipe",
+    "alt": [
+     "wiped out",
+     "team wipe"
+    ],
+    "def": "The whole enemy team is dead, the moment to take the Lord or the base."
+   }
+  },
+  {
+   "id": "combo",
+   "cat": "fight",
+   "ru": {
+    "term": "Комбо",
+    "alt": [
+     "прокаст",
+     "скилл-чейн",
+     "чейн",
+     "combo"
+    ],
+    "def": "Последовательность навыков на максимум урона или контроля. Скилл-чейн — когда контроль подряд даёт вся команда."
+   },
+   "en": {
+    "term": "Combo",
+    "alt": [
+     "skill chain",
+     "chain CC"
+    ],
+    "def": "A sequence of skills for maximum damage or control. A skill chain is the whole team stacking crowd control one after another."
+   }
+  },
+  {
+   "id": "ult",
+   "cat": "fight",
+   "ru": {
+    "term": "Ульта",
+    "alt": [
+     "ульт",
+     "ультимейт",
+     "ult"
+    ],
+    "def": "Четвёртый, самый сильный навык героя.",
+    "ex": "Подождите, ульта через пять секунд"
+   },
+   "en": {
+    "term": "Ult",
+    "alt": [
+     "ultimate",
+     "SS",
+     "special skill"
+    ],
+    "def": "A hero's fourth and strongest skill. Some players call it SS, special skill.",
+    "ex": "wait, ult in 5"
+   }
+  },
+  {
+   "id": "cd",
+   "cat": "fight",
+   "ru": {
+    "term": "КД",
+    "alt": [
+     "кулдаун",
+     "откат",
+     "в КД",
+     "CD"
+    ],
+    "def": "Время перезарядки навыка. «Ульта в КД» значит, что навык сейчас не готов.",
+    "ex": "Не могу, флик в КД"
+   },
+   "en": {
+    "term": "CD",
+    "alt": [
+     "cooldown",
+     "on cd"
+    ],
+    "def": "A skill's recharge time. \"Ult on CD\" means it is not ready."
+   }
+  },
+  {
+   "id": "dry",
+   "cat": "fight",
+   "ru": {
+    "term": "Драй",
+    "alt": [],
+    "def": "«Я драй» — сейчас бесполезен в драке: мало здоровья или все навыки в перезарядке."
+   }
+  },
+  {
+   "id": "camp",
+   "cat": "fight",
+   "ru": {
+    "term": "Кемпить",
+    "alt": [
+     "кемп",
+     "camp"
+    ],
+    "def": "Сидеть в засаде в кустах или раз за разом ходить на одну и ту же линию."
+   },
+   "en": {
+    "term": "Camp",
+    "alt": [
+     "camping"
+    ],
+    "def": "Wait in a bush or keep ganking the same lane again and again."
+   }
+  },
+  {
+   "id": "check",
+   "cat": "fight",
+   "ru": {
+    "term": "Чек",
+    "alt": [
+     "чекнуть",
+     "фейсчек",
+     "check"
+    ],
+    "def": "Проверить куст. Фейсчек — зайти туда самому без обзора и рискнуть попасть в засаду."
+   },
+   "en": {
+    "term": "Face-check",
+    "alt": [
+     "check"
+    ],
+    "def": "Walk into a bush without vision and risk an ambush."
+   }
+  },
+  {
+   "id": "babysit",
+   "cat": "fight",
+   "ru": {
+    "term": "Ситинг",
+    "alt": [
+     "бэбиситинг",
+     "даблайн",
+     "babysit"
+    ],
+    "def": "Роумер весь матч стоит на линии с одним союзником, обычно стрелком, и защищает его фарм."
+   },
+   "en": {
+    "term": "Babysit",
+    "alt": [
+     "double lane",
+     "nice one baby"
+    ],
+    "def": "The roamer stays with one ally, usually the marksman, to protect their farm."
+   }
+  },
+  {
+   "id": "follow",
+   "cat": "fight",
+   "ru": {
+    "term": "Фоловить",
+    "alt": [
+     "фоллоу",
+     "follow"
+    ],
+    "def": "Поддержать того, кто начал драку: зайти следом."
+   },
+   "en": {
+    "term": "Follow up",
+    "alt": [
+     "follow"
+    ],
+    "def": "Join the fight right after your teammate engages."
+   }
+  },
+  {
+   "id": "contest",
+   "cat": "fight",
+   "ru": {
+    "term": "Контест",
+    "alt": [
+     "контестить",
+     "contest"
+    ],
+    "def": "Не отдать врагу черепаху или лорда без боя: прийти и помешать."
+   },
+   "en": {
+    "term": "Contest",
+    "alt": [],
+    "def": "Fight for a Turtle or Lord the enemy is taking instead of giving it up."
+   }
+  },
+  {
+   "id": "last-hit",
+   "cat": "fight",
+   "ru": {
+    "term": "Ласт хит",
+    "alt": [
+     "добивание",
+     "last hit"
+    ],
+    "def": "Последний удар по крипу или монстру: золото за него получает тот, кто добил."
+   },
+   "en": {
+    "term": "Last hit",
+    "alt": [],
+    "def": "The final blow on a minion or monster; it gives the gold."
+   }
+  },
+  {
+   "id": "freeze",
+   "cat": "fight",
+   "ru": {
+    "term": "Крипстоп",
+    "alt": [
+     "фризить",
+     "холдить",
+     "freeze"
+    ],
+    "def": "Держать волну крипов у своей башни, чтобы враг не мог спокойно фармить."
+   },
+   "en": {
+    "term": "Freeze",
+    "alt": [
+     "hold the wave"
+    ],
+    "def": "Keep the minion wave near your turret so the enemy cannot farm safely."
+   }
+  },
+  {
+   "id": "smoke",
+   "cat": "fight",
+   "ru": {
+    "term": "Смоук",
+    "alt": [
+     "smoke"
+    ],
+    "def": "Скрытно пройти через кусты и слепые зоны, чтобы зайти врагу в спину."
+   },
+   "en": {
+    "term": "Smoke",
+    "alt": [],
+    "def": "Move unseen through bushes and blind spots to flank the enemy."
+   }
+  },
+  {
+   "id": "positioning",
+   "cat": "fight",
+   "ru": {
+    "term": "Позиционка",
+    "alt": [
+     "позиционирование",
+     "positioning"
+    ],
+    "def": "Где стоит герой в драке. Хорошая позиционка у стрелка — бить издалека и не попадать под контроль."
+   },
+   "en": {
+    "term": "Positioning",
+    "alt": [],
+    "def": "Where a hero stands in a fight. Good marksman positioning means dealing damage from range without being caught."
+   }
+  },
+  {
+   "id": "range",
+   "cat": "fight",
+   "ru": {
+    "term": "Ренж",
+    "alt": [
+     "рейндж",
+     "range"
+    ],
+    "def": "Дальность атаки героя или башни."
+   },
+   "en": {
+    "term": "Range",
+    "alt": [],
+    "def": "How far a hero or a turret can attack."
+   }
+  },
+  {
+   "id": "sustain",
+   "cat": "fight",
+   "ru": {
+    "term": "Сустейн",
+    "alt": [
+     "sustain"
+    ],
+    "def": "Живучесть за счёт лечения, вампиризма и щитов."
+   },
+   "en": {
+    "term": "Sustain",
+    "alt": [],
+    "def": "Staying alive through healing, lifesteal and shields."
+   }
+  },
+  {
+   "id": "macro",
+   "cat": "fight",
+   "ru": {
+    "term": "Макро",
+    "alt": [
+     "макроигра",
+     "macro"
+    ],
+    "def": "Решения на уровне всей карты: куда идти и когда брать объекты."
+   },
+   "en": {
+    "term": "Macro",
+    "alt": [
+     "macro play"
+    ],
+    "def": "Map-wide decisions: where to go and when to take objectives."
+   }
+  },
+  {
+   "id": "micro",
+   "cat": "fight",
+   "ru": {
+    "term": "Микро",
+    "alt": [
+     "микроигра",
+     "micro"
+    ],
+    "def": "Как хорошо вы управляете героем: попадания навыками, уклонения, комбо."
+   },
+   "en": {
+    "term": "Micro",
+    "alt": [
+     "mechanics"
+    ],
+    "def": "How well you control your hero: hitting skills, dodging, combos."
+   }
+  },
+  {
+   "id": "wincon",
+   "cat": "fight",
+   "ru": {
+    "term": "Винкон",
+    "alt": [
+     "вин кондишн",
+     "win condition"
+    ],
+    "def": "Как команда собирается выиграть с этими героями: в ранней игре, через сплит-пуш или от сильного стрелка в конце матча."
+   },
+   "en": {
+    "term": "Win condition",
+    "alt": [
+     "wincon"
+    ],
+    "def": "How your draft plans to win: early fights, split push or a strong late-game marksman."
+   }
+  },
+  {
+   "id": "timing",
+   "cat": "fight",
+   "ru": {
+    "term": "Тайминг",
+    "alt": [
+     "timing"
+    ],
+    "def": "Удачный момент для действия: пока у врага в перезарядке ульта или пока лесник на другой стороне карты."
+   },
+   "en": {
+    "term": "Timing",
+    "alt": [],
+    "def": "The right moment to act, such as when the enemy ult is down or their jungler is on the other side."
+   }
+  },
+  {
+   "id": "early-game",
+   "cat": "fight",
+   "ru": {
+    "term": "Ранняя игра",
+    "alt": [
+     "эрли",
+     "early game",
+     "мидгейм"
+    ],
+    "def": "Первые минуты матча: фарм, первые ганки и черепахи. Мидгейм — середина, когда начинаются драки за объекты."
+   },
+   "en": {
+    "term": "Early game",
+    "alt": [
+     "mid game"
+    ],
+    "def": "The first minutes: farm, first ganks and Turtles. The mid game is when fights over objectives start."
+   }
+  },
+  {
+   "id": "late-game",
+   "cat": "fight",
+   "ru": {
+    "term": "Лейт",
+    "alt": [
+     "поздняя игра",
+     "глубокий лейт",
+     "late game"
+    ],
+    "def": "Поздняя стадия матча: у всех полные предметы, а стрелки и маги наносят больше всего урона."
+   },
+   "en": {
+    "term": "Late game",
+    "alt": [
+     "late"
+    ],
+    "def": "The late stage: everyone has full items and marksmen and mages hit hardest."
+   }
+  },
+  {
+   "id": "first-blood",
+   "cat": "fight",
+   "ru": {
+    "term": "ФБ",
+    "alt": [
+     "первая кровь",
+     "first blood",
+     "FB"
+    ],
+    "def": "Первое убийство в матче. Диктор объявляет его как First Blood."
+   },
+   "en": {
+    "term": "First Blood",
+    "alt": [
+     "FB"
+    ],
+    "def": "The first kill of the match, announced by the narrator."
+   }
+  },
+  {
+   "id": "maniac",
+   "cat": "fight",
+   "ru": {
+    "term": "Маньяк",
+    "alt": [
+     "Maniac",
+     "трипл",
+     "дабл"
+    ],
+    "def": "Четыре убийства подряд одним героем за короткое время. Перед ним идут Double Kill и Triple Kill."
+   },
+   "en": {
+    "term": "Maniac",
+    "alt": [
+     "double kill",
+     "triple kill"
+    ],
+    "def": "Four kills in quick succession by one hero, after Double Kill and Triple Kill."
+   }
+  },
+  {
+   "id": "savage",
+   "cat": "fight",
+   "ru": {
+    "term": "Сэвидж",
+    "alt": [
+     "саваж",
+     "савидж",
+     "Savage"
+    ],
+    "def": "Пять убийств подряд одним героем — вся вражеская команда. Самая громкая серия в матче."
+   },
+   "en": {
+    "term": "Savage",
+    "alt": [],
+    "def": "Five kills in quick succession by one hero, the whole enemy team."
+   }
+  },
+  {
+   "id": "streak",
+   "cat": "fight",
+   "ru": {
+    "term": "Серия убийств",
+    "alt": [
+     "Killing Spree",
+     "Godlike",
+     "Legendary"
+    ],
+    "def": "Объявления диктора за убийства без смертей: Killing Spree — 3, Mega Kill — 4, Unstoppable — 5, Monster Kill — 6, Godlike — 7, Legendary — 8."
+   },
+   "en": {
+    "term": "Kill streak",
+    "alt": [
+     "Killing Spree",
+     "Mega Kill",
+     "Unstoppable",
+     "Monster Kill",
+     "Godlike",
+     "Legendary"
+    ],
+    "def": "Narrator calls for kills without dying: Killing Spree at 3, Mega Kill at 4, Unstoppable at 5, Monster Kill at 6, Godlike at 7 and Legendary at 8."
+   }
+  },
+  {
+   "id": "steal",
+   "cat": "fight",
+   "ru": {
+    "term": "Стилить",
+    "alt": [
+     "стил",
+     "кил стил",
+     "KS"
+    ],
+    "def": "Забрать чужое: добить героя, на которого работал союзник, или увести монстра."
+   },
+   "en": {
+    "term": "KS",
+    "alt": [
+     "kill steal",
+     "steal"
+    ],
+    "def": "Taking a kill or a monster an ally worked for."
+   }
+  },
+  {
+   "id": "snipe",
+   "cat": "fight",
+   "ru": {
+    "term": "Заснайпить",
+    "alt": [
+     "снайп",
+     "snipe"
+    ],
+    "def": "Украсть лорда или черепаху «Возмездием» в последний момент."
+   },
+   "en": {
+    "term": "Snipe",
+    "alt": [
+     "retri steal"
+    ],
+    "def": "Steal the Lord or Turtle with Retribution at the last moment."
+   }
+  },
+  {
+   "id": "feed",
+   "cat": "fight",
+   "ru": {
+    "term": "Фидить",
+    "alt": [
+     "фид",
+     "фидер",
+     "кормить",
+     "feed"
+    ],
+    "def": "Часто умирать и этим кормить врагов золотом и опытом.",
+    "ex": "Хватит фидить, стой у башни"
+   },
+   "en": {
+    "term": "Feed",
+    "alt": [
+     "feeder",
+     "feeding"
+    ],
+    "def": "Dying again and again and giving the enemy gold and experience.",
+    "ex": "stop feeding, stay at tower"
+   }
+  },
+  {
+   "id": "frag",
+   "cat": "fight",
+   "ru": {
+    "term": "Фраг",
+    "alt": [
+     "килл",
+     "kill"
+    ],
+    "def": "Убийство вражеского героя."
+   },
+   "en": {
+    "term": "Kill",
+    "alt": [
+     "frag"
+    ],
+    "def": "Defeating an enemy hero."
+   }
+  },
+  {
+   "id": "assist",
+   "cat": "fight",
+   "ru": {
+    "term": "Ассист",
+    "alt": [
+     "assist"
+    ],
+    "def": "Участие в убийстве без последнего удара."
+   },
+   "en": {
+    "term": "Assist",
+    "alt": [],
+    "def": "Helping with a kill without landing the last hit."
+   }
+  },
+  {
+   "id": "nf",
+   "cat": "fight",
+   "en": {
+    "term": "NF",
+    "alt": [
+     "no flicker"
+    ],
+    "def": "The enemy has used Flicker, so they cannot escape: a call to go for the kill."
+   }
+  },
+  {
+   "id": "draft",
+   "cat": "draft",
+   "link": "/news/mlbb-who-to-ban/",
+   "ru": {
+    "term": "Драфт",
+    "alt": [
+     "пики и баны",
+     "draft"
+    ],
+    "def": "Этап перед матчем, когда команды по очереди запрещают и выбирают героев. В рейтинге он начинается с ранга Эпик."
+   },
+   "en": {
+    "term": "Draft",
+    "alt": [
+     "draft pick",
+     "pick and ban"
+    ],
+    "def": "The stage before the match where teams ban and pick heroes in turns. In ranked it starts at Epic."
+   }
+  },
+  {
+   "id": "pick",
+   "cat": "draft",
+   "ru": {
+    "term": "Пик",
+    "alt": [
+     "пикать",
+     "пикнуть",
+     "pick"
+    ],
+    "def": "Выбор героя."
+   },
+   "en": {
+    "term": "Pick",
+    "alt": [],
+    "def": "Choosing a hero."
+   }
+  },
+  {
+   "id": "ban",
+   "cat": "draft",
+   "link": "/news/mlbb-who-to-ban/",
+   "ru": {
+    "term": "Бан",
+    "alt": [
+     "банить",
+     "ban"
+    ],
+    "def": "Запрет героя в драфте: его не сможет взять ни одна команда."
+   },
+   "en": {
+    "term": "Ban",
+    "alt": [],
+    "def": "Removing a hero in the draft so no one can pick it."
+   }
+  },
+  {
+   "id": "first-pick",
+   "cat": "draft",
+   "ru": {
+    "term": "ФП",
+    "alt": [
+     "FP",
+     "первый пик",
+     "ласт пик",
+     "LP"
+    ],
+    "def": "Первый пик — тот, кто выбирает героя первым. Ласт пик выбирает последним и может взять контрпик."
+   },
+   "en": {
+    "term": "First pick",
+    "alt": [
+     "FP",
+     "last pick"
+    ],
+    "def": "The first player to pick. The last pick goes last and can counter-pick."
+   }
+  },
+  {
+   "id": "swap",
+   "cat": "draft",
+   "ru": {
+    "term": "Свап",
+    "alt": [
+     "свапнуть",
+     "свич",
+     "swap"
+    ],
+    "def": "Обмен местами в драфте, чтобы союзник выбрал героя раньше. В матче свапом зовут обмен линиями, например стрелка и бойца.",
+    "ex": "Свап? Мне нужен ранний пик"
+   },
+   "en": {
+    "term": "Swap",
+    "alt": [
+     "switch"
+    ],
+    "def": "Trade draft positions so an ally picks earlier. In game it means trading lanes, for example marksman and fighter.",
+    "ex": "swap? i need early pick"
+   }
+  },
+  {
+   "id": "counter",
+   "cat": "draft",
+   "link": "/heroes/",
+   "ru": {
+    "term": "Контрпик",
+    "alt": [
+     "контр",
+     "контрить",
+     "counter"
+    ],
+    "def": "Герой, который хорошо играет против конкретного вражеского героя."
+   },
+   "en": {
+    "term": "Counter",
+    "alt": [
+     "counter pick",
+     "counterpick"
+    ],
+    "def": "A hero who does well against a specific enemy hero."
+   }
+  },
+  {
+   "id": "meta",
+   "cat": "draft",
+   "link": "/heroes/",
+   "ru": {
+    "term": "Мета",
+    "alt": [
+     "метовый",
+     "meta"
+    ],
+    "def": "Герои и тактики, которые сейчас сильнее всего. Меняется с каждым патчем."
+   },
+   "en": {
+    "term": "Meta",
+    "alt": [
+     "meta hero"
+    ],
+    "def": "The heroes and tactics that are strongest right now. It shifts with every patch."
+   }
+  },
+  {
+   "id": "tier-list",
+   "cat": "draft",
+   "link": "/heroes/",
+   "ru": {
+    "term": "Тир-лист",
+    "alt": [
+     "тир",
+     "tier list"
+    ],
+    "def": "Рейтинг героев по силе, от S до D."
+   },
+   "en": {
+    "term": "Tier list",
+    "alt": [
+     "tier"
+    ],
+    "def": "A ranking of heroes by strength, from S to D."
+   }
+  },
+  {
+   "id": "op",
+   "cat": "draft",
+   "ru": {
+    "term": "Имба",
+    "alt": [
+     "ОП",
+     "OP",
+     "overpowered"
+    ],
+    "def": "Слишком сильный герой или предмет."
+   },
+   "en": {
+    "term": "OP",
+    "alt": [
+     "overpowered",
+     "imba"
+    ],
+    "def": "A hero or item that is too strong."
+   }
+  },
+  {
+   "id": "nerf",
+   "cat": "draft",
+   "link": "/patches/",
+   "ru": {
+    "term": "Нерф",
+    "alt": [
+     "понерфили",
+     "nerf"
+    ],
+    "def": "Ослабление героя или предмета в патче."
+   },
+   "en": {
+    "term": "Nerf",
+    "alt": [],
+    "def": "A patch change that makes a hero or item weaker."
+   }
+  },
+  {
+   "id": "revamp",
+   "cat": "draft",
+   "link": "/patches/",
+   "ru": {
+    "term": "Ревамп",
+    "alt": [
+     "переработка",
+     "revamp"
+    ],
+    "def": "Полная переработка героя: новые навыки или новый облик по умолчанию."
+   },
+   "en": {
+    "term": "Revamp",
+    "alt": [
+     "rework"
+    ],
+    "def": "A full rework of a hero: new skills or a new default look."
+   }
+  },
+  {
+   "id": "patch",
+   "cat": "draft",
+   "link": "/patches/",
+   "ru": {
+    "term": "Патч",
+    "alt": [
+     "обнова",
+     "patch"
+    ],
+    "def": "Обновление игры с изменениями героев, предметов и карты."
+   },
+   "en": {
+    "term": "Patch",
+    "alt": [
+     "update"
+    ],
+    "def": "A game update that changes heroes, items and the map."
+   }
+  },
+  {
+   "id": "advanced-server",
+   "cat": "draft",
+   "link": "/patches/test/",
+   "ru": {
+    "term": "Тестовый сервер",
+    "alt": [
+     "адванс",
+     "advanced server"
+    ],
+    "def": "Отдельный клиент, где изменения проверяют до основного сервера."
+   },
+   "en": {
+    "term": "Advanced server",
+    "alt": [
+     "test server"
+    ],
+    "def": "A separate client where changes are tested before the main server."
+   }
+  },
+  {
+   "id": "stars",
+   "cat": "draft",
+   "icon": "rank:Legend",
+   "link": "/news/mlbb-ranks-in-order/",
+   "ru": {
+    "term": "Звёзды",
+    "alt": [
+     "звезда",
+     "stars"
+    ],
+    "def": "Очки ранга: победа даёт звезду, поражение отнимает."
+   },
+   "en": {
+    "term": "Stars",
+    "alt": [],
+    "def": "Rank points: a win adds a star, a loss takes one."
+   }
+  },
+  {
+   "id": "mythic",
+   "cat": "draft",
+   "icon": "rank:Mythic",
+   "link": "/news/mlbb-ranks-in-order/",
+   "ru": {
+    "term": "Мифик",
+    "alt": [
+     "миф",
+     "мифический",
+     "Mythic"
+    ],
+    "def": "Ранг после Легенды. Дальше по числу звёзд: Мифическая честь с 25, Мифическая слава с 50 и Мифический бессмертный со 100."
+   },
+   "en": {
+    "term": "Mythic",
+    "alt": [
+     "Mythical Honor",
+     "Mythical Glory",
+     "Mythical Immortal"
+    ],
+    "def": "The rank after Legend. Then by stars: Mythical Honor from 25, Mythical Glory from 50 and Mythical Immortal from 100."
+   }
+  },
+  {
+   "id": "placement",
+   "cat": "draft",
+   "icon": "rank:Mythic",
+   "link": "/guides/mythic-placement.html",
+   "ru": {
+    "term": "Калибровка",
+    "alt": [
+     "placement"
+    ],
+    "def": "Первые 10 матчей на Мифике: победа даёт две звезды, поражение звёзд не снимает."
+   },
+   "en": {
+    "term": "Placement",
+    "alt": [
+     "placement matches"
+    ],
+    "def": "The first 10 matches in Mythic: a win gives two stars and a loss takes none."
+   }
+  },
+  {
+   "id": "pts",
+   "cat": "draft",
+   "ru": {
+    "term": "ПТС",
+    "alt": [
+     "пойнты",
+     "очки"
+    ],
+    "def": "Старое название очков на мифических рангах. Сейчас там тоже считают звёзды."
+   }
+  },
+  {
+   "id": "mmr",
+   "cat": "draft",
+   "link": "/boost/hero.html",
+   "ru": {
+    "term": "ММР",
+    "alt": [
+     "MMR",
+     "сила героя"
+    ],
+    "def": "Скрытый рейтинг для подбора соперников. «ММР героя» в разговорах чаще всего значит его силу в таблице лидеров."
+   },
+   "en": {
+    "term": "MMR",
+    "alt": [
+     "hero power"
+    ],
+    "def": "The hidden rating used for matchmaking. Hero MMR usually means the hero power shown on leaderboards."
+   }
+  },
+  {
+   "id": "pub",
+   "cat": "draft",
+   "ru": {
+    "term": "Паб",
+    "alt": [
+     "паблик",
+     "классика",
+     "pub"
+    ],
+    "def": "Обычный матч без рейтинга."
+   },
+   "en": {
+    "term": "Classic",
+    "alt": [
+     "pub",
+     "normal"
+    ],
+    "def": "A normal unranked match."
+   }
+  },
+  {
+   "id": "solo",
+   "cat": "draft",
+   "link": "/news/mlbb-rank-up-solo/",
+   "ru": {
+    "term": "Соло",
+    "alt": [
+     "соло ранг",
+     "solo"
+    ],
+    "def": "Играть рейтинг одному, без друзей."
+   },
+   "en": {
+    "term": "Solo queue",
+    "alt": [
+     "solo"
+    ],
+    "def": "Playing ranked alone."
+   }
+  },
+  {
+   "id": "party",
+   "cat": "draft",
+   "link": "/guides/party-boost.html",
+   "ru": {
+    "term": "Фулка",
+    "alt": [
+     "фулл пати",
+     "пати",
+     "дуо",
+     "трио",
+     "party"
+    ],
+    "def": "Пати — группа друзей в поиске, фулка — полная группа из пяти."
+   },
+   "en": {
+    "term": "Party",
+    "alt": [
+     "duo",
+     "trio",
+     "full party",
+     "5-man"
+    ],
+    "def": "A group of friends in the queue; a full party is five players."
+   }
+  },
+  {
+   "id": "brawl",
+   "cat": "draft",
+   "ru": {
+    "term": "РБ",
+    "alt": [
+     "режим боя",
+     "brawl"
+    ],
+    "def": "Режим боя: аркадные матчи на одной линии."
+   },
+   "en": {
+    "term": "Brawl",
+    "alt": [],
+    "def": "An arcade mode played on a single lane."
+   }
+  },
+  {
+   "id": "custom",
+   "cat": "draft",
+   "ru": {
+    "term": "Кастомка",
+    "alt": [
+     "custom"
+    ],
+    "def": "Пользовательский матч в своей комнате."
+   },
+   "en": {
+    "term": "Custom",
+    "alt": [
+     "custom room"
+    ],
+    "def": "A private match in your own room."
+   }
+  },
+  {
+   "id": "farm-opponents",
+   "cat": "draft",
+   "ru": {
+    "term": "Ферма",
+    "alt": [],
+    "def": "Слабые соперники, на которых легко поднимать звёзды."
+   }
+  },
+  {
+   "id": "winrate",
+   "cat": "draft",
+   "ru": {
+    "term": "Винрейт",
+    "alt": [
+     "ВР",
+     "WR",
+     "покажи ВР"
+    ],
+    "def": "Процент побед на герое или аккаунте. «Покажи ВР» в драфте — просьба показать статистику героя."
+   },
+   "en": {
+    "term": "Win rate",
+    "alt": [
+     "WR"
+    ],
+    "def": "The share of wins on a hero or account."
+   }
+  },
+  {
+   "id": "season",
+   "cat": "draft",
+   "link": "/news/mlbb-season-end-rank-reset/",
+   "ru": {
+    "term": "Сезон",
+    "alt": [
+     "сброс",
+     "season"
+    ],
+    "def": "Рейтинговый период. В конце сезона ранги сбрасываются вниз, а за итоговый ранг дают награды."
+   },
+   "en": {
+    "term": "Season",
+    "alt": [
+     "season reset"
+    ],
+    "def": "A ranked period. At the end ranks drop down and you get rewards for your final rank."
+   }
+  },
+  {
+   "id": "dark-system",
+   "cat": "draft",
+   "ru": {
+    "term": "Тёмная система",
+    "alt": [
+     "dark system"
+    ],
+    "def": "Так игроки называют подозрение, что после серии побед игра подбирает слабых союзников. MOONTON такую систему не подтверждала."
+   },
+   "en": {
+    "term": "Dark system",
+    "alt": [],
+    "def": "The players' name for the belief that matchmaking gives you weaker teammates after a win streak. MOONTON has not confirmed it."
+   }
+  },
+  {
+   "id": "tilt",
+   "cat": "draft",
+   "ru": {
+    "term": "Тильт",
+    "alt": [
+     "тильтануть",
+     "tilt"
+    ],
+    "def": "Злость после поражений, из-за которой играешь ещё хуже."
+   },
+   "en": {
+    "term": "Tilt",
+    "alt": [
+     "tilted"
+    ],
+    "def": "Frustration after losses that makes you play worse."
+   }
+  },
+  {
+   "id": "retribution",
+   "cat": "items",
+   "icon": "spell:20020",
+   "link": "/items/retribution.html",
+   "ru": {
+    "term": "Смайт",
+    "alt": [
+     "возмездие",
+     "ретри",
+     "smite"
+    ],
+    "def": "Заклинание лесника «Возмездие»: добивает монстров и помогает забрать лорда и черепаху.",
+    "ex": "Смайт готов, колю лорда"
+   },
+   "en": {
+    "term": "Retri",
+    "alt": [
+     "Retribution",
+     "smite"
+    ],
+    "def": "The jungler spell Retribution: it finishes monsters and secures the Lord and Turtle.",
+    "ex": "retri ready, lord"
+   }
+  },
+  {
+   "id": "flicker",
+   "cat": "items",
+   "icon": "spell:20100",
+   "ru": {
+    "term": "Флик",
+    "alt": [
+     "вспышка",
+     "flicker"
+    ],
+    "def": "Заклинание «Вспышка»: мгновенный рывок на короткое расстояние."
+   },
+   "en": {
+    "term": "Flicker",
+    "alt": [
+     "flick"
+    ],
+    "def": "A battle spell that instantly blinks you a short distance."
+   }
+  },
+  {
+   "id": "flameshot",
+   "cat": "items",
+   "icon": "spell:20140",
+   "ru": {
+    "term": "Флеймшот",
+    "alt": [
+     "огненный выстрел",
+     "flameshot"
+    ],
+    "def": "Заклинание «Огненный выстрел»: дальний снаряд, который добивает врага или отталкивает его от вас."
+   },
+   "en": {
+    "term": "Flameshot",
+    "alt": [],
+    "def": "A long-range shot that finishes enemies or knocks them away."
+   }
+  },
+  {
+   "id": "heal-spell",
+   "cat": "items",
+   "icon": "spell:20050",
+   "ru": {
+    "term": "Лужа",
+    "alt": [
+     "исцеление"
+    ],
+    "def": "Заклинание «Исцеление»: лечащая зона на земле, которая восстанавливает здоровье вам и союзникам рядом."
+   },
+   "en": {
+    "term": "Revitalize",
+    "alt": [
+     "heal"
+    ],
+    "def": "A battle spell that creates a healing area for you and nearby allies."
+   }
+  },
+  {
+   "id": "petrify",
+   "cat": "items",
+   "icon": "spell:20070",
+   "ru": {
+    "term": "Отцепа",
+    "alt": [
+     "оцепенение",
+     "оцепа"
+    ],
+    "def": "Заклинание «Оцепенение»: ненадолго обездвиживает врагов рядом с вами."
+   },
+   "en": {
+    "term": "Petrify",
+    "alt": [],
+    "def": "A battle spell that briefly turns nearby enemies to stone."
+   }
+  },
+  {
+   "id": "inspire",
+   "cat": "items",
+   "icon": "spell:20030",
+   "ru": {
+    "term": "Инспайр",
+    "alt": [
+     "вдохновение",
+     "inspire"
+    ],
+    "def": "Заклинание «Вдохновение»: на несколько секунд сильно ускоряет атаки."
+   },
+   "en": {
+    "term": "Inspire",
+    "alt": [],
+    "def": "A battle spell that greatly speeds up attacks for a few seconds."
+   }
+  },
+  {
+   "id": "purify",
+   "cat": "items",
+   "icon": "spell:20080",
+   "ru": {
+    "term": "Очищ",
+    "alt": [
+     "очищение",
+     "purify"
+    ],
+    "def": "Заклинание «Очищение»: снимает контроль и замедления. Подавление снять не может."
+   },
+   "en": {
+    "term": "Purify",
+    "alt": [],
+    "def": "A battle spell that removes crowd control and slows, except suppression."
+   }
+  },
+  {
+   "id": "anti-heal",
+   "cat": "items",
+   "icon": "item:dominance-ice",
+   "link": "/items/dominance-ice.html",
+   "ru": {
+    "term": "Антихил",
+    "alt": [
+     "anti heal"
+    ],
+    "def": "Предметы, которые режут лечение и щиты врага. Танкам и бойцам — Господство льда, магам — Пылающий жезл, стрелкам и лесникам — Трезубец.",
+    "ex": "Соберите антихил, у них Эстес"
+   },
+   "en": {
+    "term": "Anti-heal",
+    "alt": [
+     "antiheal"
+    ],
+    "def": "Items that cut enemy healing and shields: Dominance Ice for tanks and fighters, Glowing Wand for mages, Sea Halberd for marksmen and junglers.",
+    "ex": "buy antiheal, they have estes"
+   }
+  },
+  {
+   "id": "wind-of-nature",
+   "cat": "items",
+   "icon": "item:wind-of-nature",
+   "link": "/items/wind-of-nature.html",
+   "ru": {
+    "term": "Антифиз",
+    "alt": [
+     "ветер природы"
+    ],
+    "def": "«Ветер природы»: на 2 секунды делает стрелка невосприимчивым к физическому урону."
+   },
+   "en": {
+    "term": "Wind of Nature",
+    "alt": [
+     "WoN"
+    ],
+    "def": "Makes a marksman immune to physical damage for 2 seconds."
+   }
+  },
+  {
+   "id": "endless-battle",
+   "cat": "items",
+   "icon": "item:endless-battle",
+   "link": "/items/endless-battle.html",
+   "ru": {
+    "term": "ББ",
+    "alt": [
+     "бесконечная битва"
+    ],
+    "def": "Сокращение «Бесконечной битвы»."
+   },
+   "en": {
+    "term": "EB",
+    "alt": [
+     "Endless Battle"
+    ],
+    "def": "Short for Endless Battle."
+   }
+  },
+  {
+   "id": "heptaseas",
+   "cat": "items",
+   "icon": "item:blade-of-the-heptaseas",
+   "link": "/items/blade-of-the-heptaseas.html",
+   "ru": {
+    "term": "КСМ",
+    "alt": [
+     "клинок семи морей"
+    ],
+    "def": "Сокращение «Клинка семи морей», предмета для убийц и лесников."
+   },
+   "en": {
+    "term": "BotH",
+    "alt": [
+     "Blade of the Heptaseas",
+     "heptaseas"
+    ],
+    "def": "Short for Blade of the Heptaseas, an item for assassins and junglers."
+   }
+  },
+  {
+   "id": "windtalker",
+   "cat": "items",
+   "icon": "item:windtalker",
+   "link": "/items/windtalker.html",
+   "ru": {
+    "term": "ГСВ",
+    "alt": [
+     "говорящий с ветром"
+    ],
+    "def": "Сокращение «Говорящего с ветром»: автоатаки время от времени бьют до трёх врагов магическим уроном."
+   },
+   "en": {
+    "term": "Windtalker",
+    "alt": [
+     "WT"
+    ],
+    "def": "Every few seconds a basic attack hits up to three enemies with magic damage."
+   }
+  },
+  {
+   "id": "fleeting-time",
+   "cat": "items",
+   "icon": "item:fleeting-time",
+   "link": "/items/fleeting-time.html",
+   "ru": {
+    "term": "Мимолётка",
+    "alt": [
+     "мимолетное время"
+    ],
+    "def": "«Мимолётное время»: убийство или помощь сокращают перезарядку ульты на 30%."
+   }
+  },
+  {
+   "id": "sky-piercer",
+   "cat": "items",
+   "icon": "item:sky-piercer",
+   "link": "/items/sky-piercer.html",
+   "ru": {
+    "term": "Пронзайка",
+    "alt": [
+     "пронзающий небеса"
+    ],
+    "def": "«Пронзающий небеса»: мгновенно добивает героя с малым запасом здоровья. Порог растёт с каждым убийством."
+   }
+  },
+  {
+   "id": "meteor",
+   "cat": "items",
+   "icon": "item:rose-gold-meteor",
+   "link": "/items/rose-gold-meteor.html",
+   "ru": {
+    "term": "Метеор",
+    "alt": [
+     "золотой метеор"
+    ],
+    "def": "«Золотой метеор»: даёт щит, когда здоровье падает ниже 30%. По-английски он Rose Gold Meteor."
+   },
+   "en": {
+    "term": "Rose Gold Meteor",
+    "alt": [
+     "RGM",
+     "meteor"
+    ],
+    "def": "Gives a shield when HP drops below 30%."
+   }
+  },
+  {
+   "id": "crit",
+   "cat": "items",
+   "icon": "item:berserkers-fury",
+   "link": "/items/berserkers-fury.html",
+   "ru": {
+    "term": "Криты",
+    "alt": [
+     "крит",
+     "критический урон",
+     "crit"
+    ],
+    "def": "Критический урон. «Собрать криты» — взять предметы на шанс крита, например «Ярость берсерка»."
+   },
+   "en": {
+    "term": "Crit",
+    "alt": [
+     "critical hit",
+     "crit build"
+    ],
+    "def": "Critical damage. A crit build stacks crit chance items such as Berserker's Fury."
+   }
+  },
+  {
+   "id": "penetration",
+   "cat": "items",
+   "icon": "item:malefic-roar",
+   "link": "/items/malefic-roar.html",
+   "ru": {
+    "term": "Пробитие",
+    "alt": [
+     "проникновение",
+     "пенетрация",
+     "pen"
+    ],
+    "def": "Проникновение: часть защиты врага не учитывается. Так же зовут предметы на него, например «Злобный рык» или «Божественный меч»."
+   },
+   "en": {
+    "term": "Penetration",
+    "alt": [
+     "pen"
+    ],
+    "def": "Ignores part of the enemy's defense. Items like Malefic Roar and Divine Glaive give it."
+   }
+  },
+  {
+   "id": "build",
+   "cat": "items",
+   "link": "/news/mlbb-builds-2026/",
+   "ru": {
+    "term": "Сборка",
+    "alt": [
+     "билд",
+     "build"
+    ],
+    "def": "Набор предметов, эмблема и заклинание на матч."
+   },
+   "en": {
+    "term": "Build",
+    "alt": [],
+    "def": "The items, emblem and battle spell you take into a match."
+   }
+  },
+  {
+   "id": "core-item",
+   "cat": "items",
+   "ru": {
+    "term": "Кор-предмет",
+    "alt": [
+     "кор-итем",
+     "core item"
+    ],
+    "def": "Предмет, без которого сборка героя не работает."
+   },
+   "en": {
+    "term": "Core item",
+    "alt": [],
+    "def": "The item a hero's build cannot work without."
+   }
+  },
+  {
+   "id": "blessing",
+   "cat": "items",
+   "link": "/items/roam-blessings.html",
+   "ru": {
+    "term": "Благословение",
+    "alt": [
+     "зачарование",
+     "blessing"
+    ],
+    "def": "Улучшение ботинок у лесника и роумера. Лесник получает его вместе с «Возмездием», роумер — с ботинками роума."
+   },
+   "en": {
+    "term": "Blessing",
+    "alt": [
+     "jungle boots",
+     "roam boots"
+    ],
+    "def": "The boots upgrade for junglers and roamers."
+   }
+  },
+  {
+   "id": "emblem",
+   "cat": "items",
+   "icon": "emblem:20005",
+   "link": "/news/mlbb-emblems/",
+   "ru": {
+    "term": "Эмблемы",
+    "alt": [
+     "таланты",
+     "emblem"
+    ],
+    "def": "Набор бонусов и талантов, который выбирают до матча."
+   },
+   "en": {
+    "term": "Emblem",
+    "alt": [
+     "talents"
+    ],
+    "def": "The set of bonuses and talents picked before the match."
+   }
+  },
+  {
+   "id": "passive",
+   "cat": "items",
+   "ru": {
+    "term": "Пассивка",
+    "alt": [
+     "пассив",
+     "passive"
+    ],
+    "def": "Пассивный навык героя или предмета, который работает сам."
+   },
+   "en": {
+    "term": "Passive",
+    "alt": [],
+    "def": "A hero or item effect that works on its own."
+   }
+  },
+  {
+   "id": "stacks",
+   "cat": "items",
+   "ru": {
+    "term": "Стаки",
+    "alt": [
+     "стакать",
+     "стак",
+     "stack"
+    ],
+    "def": "Накопленные заряды навыка или предмета."
+   },
+   "en": {
+    "term": "Stacks",
+    "alt": [
+     "stack"
+    ],
+    "def": "Charges built up by a skill or item."
+   }
+  },
+  {
+   "id": "lifesteal",
+   "cat": "items",
+   "ru": {
+    "term": "Вампиризм",
+    "alt": [
+     "вамп",
+     "lifesteal"
+    ],
+    "def": "Лечение от нанесённого урона. Вампиризм навыков работает от урона навыками."
+   },
+   "en": {
+    "term": "Lifesteal",
+    "alt": [
+     "spell vamp",
+     "hybrid lifesteal"
+    ],
+    "def": "Healing from the damage you deal. Spell vamp works on skill damage."
+   }
+  },
+  {
+   "id": "adaptive",
+   "cat": "items",
+   "ru": {
+    "term": "Адаптивная атака",
+    "alt": [
+     "адаптив",
+     "adaptive"
+    ],
+    "def": "Атака, которая сама становится физической или магической — в зависимости от основного урона героя."
+   },
+   "en": {
+    "term": "Adaptive attack",
+    "alt": [
+     "adaptive"
+    ],
+    "def": "An attack stat that turns into physical or magic, whichever is the hero's main damage."
+   }
+  },
+  {
+   "id": "true-damage",
+   "cat": "items",
+   "ru": {
+    "term": "Чистый урон",
+    "alt": [
+     "true damage"
+    ],
+    "def": "Урон, который защита не уменьшает."
+   },
+   "en": {
+    "term": "True damage",
+    "alt": [],
+    "def": "Damage that ignores defense."
+   }
+  },
+  {
+   "id": "cc",
+   "cat": "cc",
+   "ru": {
+    "term": "Контроль",
+    "alt": [
+     "CC",
+     "станы",
+     "контролить"
+    ],
+    "def": "Всё, что мешает врагу двигаться или действовать: оглушение, замедление, подброс, немота."
+   },
+   "en": {
+    "term": "CC",
+    "alt": [
+     "crowd control",
+     "hard cc",
+     "soft cc"
+    ],
+    "def": "Anything that stops an enemy from moving or acting: stun, slow, knock-up, silence."
+   }
+  },
+  {
+   "id": "stun",
+   "cat": "cc",
+   "ru": {
+    "term": "Стан",
+    "alt": [
+     "оглушение",
+     "stun"
+    ],
+    "def": "Герой не может двигаться, атаковать и применять навыки."
+   },
+   "en": {
+    "term": "Stun",
+    "alt": [],
+    "def": "The hero cannot move, attack or use skills."
+   }
+  },
+  {
+   "id": "silence",
+   "cat": "cc",
+   "ru": {
+    "term": "Сайленс",
+    "alt": [
+     "немота",
+     "silence"
+    ],
+    "def": "Нельзя применять навыки, автоатаки работают."
+   },
+   "en": {
+    "term": "Silence",
+    "alt": [],
+    "def": "No skills, basic attacks still work."
+   }
+  },
+  {
+   "id": "knock-up",
+   "cat": "cc",
+   "ru": {
+    "term": "Подброс",
+    "alt": [
+     "knock-up",
+     "airborne"
+    ],
+    "def": "Враг взлетает и на это время беспомощен."
+   },
+   "en": {
+    "term": "Knock-up",
+    "alt": [
+     "airborne"
+    ],
+    "def": "The enemy is thrown into the air and helpless for that time."
+   }
+  },
+  {
+   "id": "suppression",
+   "cat": "cc",
+   "ru": {
+    "term": "Подавление",
+    "alt": [
+     "suppression"
+    ],
+    "def": "Самый жёсткий контроль: его не снимает даже «Очищение»."
+   },
+   "en": {
+    "term": "Suppression",
+    "alt": [],
+    "def": "The hardest crowd control: even Purify cannot remove it."
+   }
+  },
+  {
+   "id": "slow",
+   "cat": "cc",
+   "ru": {
+    "term": "Слоу",
+    "alt": [
+     "замедление",
+     "slow"
+    ],
+    "def": "Герой двигается медленнее."
+   },
+   "en": {
+    "term": "Slow",
+    "alt": [],
+    "def": "The hero moves slower."
+   }
+  },
+  {
+   "id": "root",
+   "cat": "cc",
+   "ru": {
+    "term": "Рут",
+    "alt": [
+     "обездвиживание",
+     "root"
+    ],
+    "def": "Нельзя двигаться, но можно атаковать и применять навыки."
+   },
+   "en": {
+    "term": "Root",
+    "alt": [
+     "immobilize"
+    ],
+    "def": "No movement, but attacks and skills still work."
+   }
+  },
+  {
+   "id": "taunt",
+   "cat": "cc",
+   "ru": {
+    "term": "Таунт",
+    "alt": [
+     "таунтить",
+     "провокация",
+     "taunt"
+    ],
+    "def": "Провокация заставляет врага атаковать вас. А в чате «таунтить» — раз за разом жать кнопку возврата перед врагом, чтобы подразнить его."
+   },
+   "en": {
+    "term": "Taunt",
+    "alt": [],
+    "def": "Forces the enemy to attack you. In chat it also means spamming recall in front of an enemy to mock them."
+   }
+  },
+  {
+   "id": "debuff",
+   "cat": "cc",
+   "ru": {
+    "term": "Дебафф",
+    "alt": [
+     "дебаф",
+     "debuff"
+    ],
+    "def": "Отрицательный эффект на герое: замедление, снижение защиты и тому подобное."
+   },
+   "en": {
+    "term": "Debuff",
+    "alt": [],
+    "def": "A negative effect on a hero, such as a slow or reduced defense."
+   }
+  },
+  {
+   "id": "hp",
+   "cat": "cc",
+   "ru": {
+    "term": "ХП",
+    "alt": [
+     "ОЗ",
+     "хп",
+     "лоу хп",
+     "HP"
+    ],
+    "def": "Очки здоровья. «Лоу хп» значит, что здоровья мало и героя можно добить."
+   },
+   "en": {
+    "term": "HP",
+    "alt": [
+     "low HP"
+    ],
+    "def": "Health points. \"Low HP\" means the hero can be finished off."
+   }
+  },
+  {
+   "id": "mana",
+   "cat": "cc",
+   "ru": {
+    "term": "Мана",
+    "alt": [
+     "MP",
+     "мана"
+    ],
+    "def": "Ресурс для навыков у большинства героев."
+   },
+   "en": {
+    "term": "Mana",
+    "alt": [
+     "MP"
+    ],
+    "def": "The resource most heroes spend on skills."
+   }
+  },
+  {
+   "id": "heal",
+   "cat": "cc",
+   "ru": {
+    "term": "Хил",
+    "alt": [
+     "хилить",
+     "heal"
+    ],
+    "def": "Лечение."
+   },
+   "en": {
+    "term": "Heal",
+    "alt": [
+     "healer"
+    ],
+    "def": "Healing."
+   }
+  },
+  {
+   "id": "gg",
+   "cat": "chat",
+   "ru": {
+    "term": "ГГ",
+    "alt": [
+     "GG",
+     "ГГ ВП",
+     "ВП",
+     "GGWP"
+    ],
+    "def": "«Хорошая игра». ГГ ВП — «хорошая игра, хорошо сыграно». После поражения иногда пишут с сарказмом."
+   },
+   "en": {
+    "term": "GG",
+    "alt": [
+     "GGWP",
+     "WP"
+    ],
+    "def": "Good game. GGWP means good game, well played."
+   }
+  },
+  {
+   "id": "glhf",
+   "cat": "chat",
+   "ru": {
+    "term": "ГЛ ХФ",
+    "alt": [
+     "GLHF"
+    ],
+    "def": "«Удачи и веселья», пишут перед матчем."
+   },
+   "en": {
+    "term": "GLHF",
+    "alt": [],
+    "def": "Good luck, have fun, said before the match."
+   }
+  },
+  {
+   "id": "ez",
+   "cat": "chat",
+   "ru": {
+    "term": "Изи",
+    "alt": [
+     "EZ",
+     "ez"
+    ],
+    "def": "«Легко». После матча обычно звучит как насмешка."
+   },
+   "en": {
+    "term": "EZ",
+    "alt": [
+     "ez"
+    ],
+    "def": "Easy. After a match it usually means mockery."
+   }
+  },
+  {
+   "id": "nt",
+   "cat": "chat",
+   "ru": {
+    "term": "НТ",
+    "alt": [
+     "NT",
+     "nice try"
+    ],
+    "def": "«Хорошая попытка» — поддержать союзника после неудачи."
+   },
+   "en": {
+    "term": "NT",
+    "alt": [
+     "nice try"
+    ],
+    "def": "Nice try, said to support a teammate."
+   }
+  },
+  {
+   "id": "noob",
+   "cat": "chat",
+   "ru": {
+    "term": "Нуб",
+    "alt": [
+     "нубас",
+     "noob"
+    ],
+    "def": "Новичок. Чаще звучит как оскорбление."
+   },
+   "en": {
+    "term": "Noob",
+    "alt": [
+     "newbie"
+    ],
+    "def": "A beginner, usually as an insult."
+   }
+  },
+  {
+   "id": "toxic",
+   "cat": "chat",
+   "ru": {
+    "term": "Токсик",
+    "alt": [
+     "токсичный",
+     "toxic"
+    ],
+    "def": "Игрок, который оскорбляет союзников и мешает команде."
+   },
+   "en": {
+    "term": "Toxic",
+    "alt": [],
+    "def": "A player who insults teammates and ruins the game."
+   }
+  },
+  {
+   "id": "report",
+   "cat": "chat",
+   "ru": {
+    "term": "Реп",
+    "alt": [
+     "репорт",
+     "+реп",
+     "report"
+    ],
+    "def": "Жалоба на игрока после матча. «+реп» — наоборот, похвала.",
+    "ex": "Реп лесника, весь матч фармил"
+   },
+   "en": {
+    "term": "Report",
+    "alt": [],
+    "def": "A complaint about a player after the match."
+   }
+  },
+  {
+   "id": "afk",
+   "cat": "chat",
+   "ru": {
+    "term": "АФК",
+    "alt": [
+     "AFK"
+    ],
+    "def": "Игрок стоит на месте или вышел из матча."
+   },
+   "en": {
+    "term": "AFK",
+    "alt": [
+     "away from keyboard"
+    ],
+    "def": "A player standing still or out of the match."
+   }
+  },
+  {
+   "id": "leave",
+   "cat": "chat",
+   "ru": {
+    "term": "Ливнуть",
+    "alt": [
+     "лив",
+     "leave"
+    ],
+    "def": "Выйти из матча до конца. За это игра наказывает."
+   },
+   "en": {
+    "term": "Leave",
+    "alt": [
+     "leaver"
+    ],
+    "def": "Quit the match before it ends, which the game punishes."
+   }
+  },
+  {
+   "id": "surrender",
+   "cat": "chat",
+   "ru": {
+    "term": "Сурить",
+    "alt": [
+     "сур",
+     "сдаться",
+     "surrender"
+    ],
+    "def": "Голосовать за сдачу матча."
+   },
+   "en": {
+    "term": "Surrender",
+    "alt": [
+     "ff",
+     "sur"
+    ],
+    "def": "Vote to give up the match."
+   }
+  },
+  {
+   "id": "diff",
+   "cat": "chat",
+   "ru": {
+    "term": "Дифф",
+    "alt": [
+     "джангл дифф",
+     "diff"
+    ],
+    "def": "«Jungle diff», «мид дифф» — лесник или мидер одной команды сыграл намного лучше другого. Обычно звучит как упрёк своему."
+   },
+   "en": {
+    "term": "Diff",
+    "alt": [
+     "jungle diff",
+     "gap"
+    ],
+    "def": "One player outplayed their counterpart, as in \"jungle diff\". Usually a jab at your own teammate."
+   }
+  },
+  {
+   "id": "ss",
+   "cat": "chat",
+   "ru": {
+    "term": "СС",
+    "alt": [
+     "мисс",
+     "миссинг"
+    ],
+    "def": "Враг пропал с линии. «СС мид» значит, что мидера не видно уже несколько секунд и он может идти на ганк.",
+    "ex": "СС мид, осторожно на топе"
+   },
+   "en": {
+    "term": "MIA",
+    "alt": [
+     "missing",
+     "ss"
+    ],
+    "def": "An enemy has left your lane and may be going for a gank.",
+    "ex": "mid mia, care top"
+   }
+  },
+  {
+   "id": "call",
+   "cat": "chat",
+   "ru": {
+    "term": "Колить",
+    "alt": [
+     "колл",
+     "колю",
+     "call"
+    ],
+    "def": "Звать команду на действие: «колю лорда» — идём на лорда. От английского call.",
+    "ex": "Колю черепаху, все сюда"
+   },
+   "en": {
+    "term": "Call",
+    "alt": [
+     "shotcall",
+     "shotcaller"
+    ],
+    "def": "Calling the team to an action. A shotcaller is the player who makes the calls."
+   }
+  },
+  {
+   "id": "info",
+   "cat": "chat",
+   "ru": {
+    "term": "Инфа",
+    "alt": [
+     "дать инфу",
+     "info"
+    ],
+    "def": "Сообщить команде, где враги и что с объектами."
+   },
+   "en": {
+    "term": "Info",
+    "alt": [],
+    "def": "Telling the team where enemies are and what is happening with objectives."
+   }
+  },
+  {
+   "id": "team",
+   "cat": "chat",
+   "ru": {
+    "term": "Тима",
+    "alt": [
+     "тиммейт",
+     "team"
+    ],
+    "def": "Команда и союзник по команде."
+   },
+   "en": {
+    "term": "Teammate",
+    "alt": [
+     "team"
+    ],
+    "def": "A player on your side."
+   }
+  },
+  {
+   "id": "impact",
+   "cat": "chat",
+   "ru": {
+    "term": "Импакт",
+    "alt": [
+     "impact"
+    ],
+    "def": "Насколько игрок повлиял на исход матча."
+   },
+   "en": {
+    "term": "Impact",
+    "alt": [],
+    "def": "How much a player affected the result."
+   }
+  },
+  {
+   "id": "kda",
+   "cat": "chat",
+   "ru": {
+    "term": "КДА",
+    "alt": [
+     "KDA"
+    ],
+    "def": "Убийства, смерти и помощь. По КДА грубо судят, как сыграл герой."
+   },
+   "en": {
+    "term": "KDA",
+    "alt": [],
+    "def": "Kills, deaths and assists, a rough measure of how a player did."
+   }
+  },
+  {
+   "id": "mvp",
+   "cat": "chat",
+   "ru": {
+    "term": "МВП",
+    "alt": [
+     "MVP"
+    ],
+    "def": "Лучший игрок матча по оценке игры."
+   },
+   "en": {
+    "term": "MVP",
+    "alt": [],
+    "def": "The best player of the match by the game's rating."
+   }
+  },
+  {
+   "id": "pro",
+   "cat": "chat",
+   "ru": {
+    "term": "Про",
+    "alt": [
+     "проигрок",
+     "pro"
+    ],
+    "def": "Профессиональный игрок или просто очень сильный."
+   },
+   "en": {
+    "term": "Pro",
+    "alt": [
+     "pro player"
+    ],
+    "def": "A professional or a very strong player."
+   }
+  },
+  {
+   "id": "lucky",
+   "cat": "chat",
+   "ru": {
+    "term": "Анлак",
+    "alt": [
+     "лаки",
+     "unlucky",
+     "lucky"
+    ],
+    "def": "Невезение и везение: анлак — не повезло, лаки — повезло."
+   },
+   "en": {
+    "term": "Unlucky",
+    "alt": [
+     "lucky"
+    ],
+    "def": "Bad and good luck."
+   }
+  },
+  {
+   "id": "diamonds",
+   "cat": "account",
+   "ru": {
+    "term": "Алмазы",
+    "alt": [
+     "алмы",
+     "diamonds"
+    ],
+    "def": "Платная валюта игры: на неё покупают облики, героев и попытки в событиях."
+   },
+   "en": {
+    "term": "Diamonds",
+    "alt": [
+     "dias"
+    ],
+    "def": "The paid currency for skins, heroes and event draws."
+   }
+  },
+  {
+   "id": "bp",
+   "cat": "account",
+   "ru": {
+    "term": "Боевые очки",
+    "alt": [
+     "БО",
+     "BP"
+    ],
+    "def": "Бесплатная валюта за матчи и задания. На неё покупают героев."
+   },
+   "en": {
+    "term": "BP",
+    "alt": [
+     "battle points"
+    ],
+    "def": "The free currency from matches and tasks, used to buy heroes."
+   }
+  },
+  {
+   "id": "skin",
+   "cat": "account",
+   "link": "/skins/",
+   "ru": {
+    "term": "Скин",
+    "alt": [
+     "облик",
+     "skin"
+    ],
+    "def": "Внешний вид героя. Меняет модель, эффекты навыков, иногда озвучку."
+   },
+   "en": {
+    "term": "Skin",
+    "alt": [],
+    "def": "A hero's look: model, skill effects and sometimes voice lines."
+   }
+  },
+  {
+   "id": "collector",
+   "cat": "account",
+   "link": "/skins/collector.html",
+   "ru": {
+    "term": "Коллектор",
+    "alt": [
+     "коллекционный",
+     "коллекционер",
+     "collector"
+    ],
+    "def": "Облик из коллекционного розыгрыша. Обычно самый дорогой в своём месяце."
+   },
+   "en": {
+    "term": "Collector",
+    "alt": [
+     "collector skin"
+    ],
+    "def": "A skin from the Collector draw, usually the most expensive of its month."
+   }
+  },
+  {
+   "id": "legend-skin",
+   "cat": "account",
+   "link": "/skins/legend.html",
+   "ru": {
+    "term": "Легендарка",
+    "alt": [
+     "легендарный скин",
+     "legend"
+    ],
+    "def": "Облик высшего класса «Легенда» с новой моделью, эффектами и озвучкой."
+   },
+   "en": {
+    "term": "Legend skin",
+    "alt": [
+     "legend"
+    ],
+    "def": "A top-class Legend skin with a new model, effects and voice."
+   }
+  },
+  {
+   "id": "starlight",
+   "cat": "account",
+   "link": "/news/mlbb-starlight/",
+   "ru": {
+    "term": "Старлайт",
+    "alt": [
+     "звёздный участник",
+     "SL",
+     "starlight"
+    ],
+    "def": "Ежемесячный пропуск «Звёздный участник» с эксклюзивным обликом."
+   },
+   "en": {
+    "term": "Starlight",
+    "alt": [
+     "SL",
+     "Starlight member"
+    ],
+    "def": "The monthly pass with an exclusive skin."
+   }
+  },
+  {
+   "id": "rose",
+   "cat": "account",
+   "ru": {
+    "term": "Роза",
+    "alt": [
+     "пара",
+     "партнёр"
+    ],
+    "def": "Значок отношений «пара» у друга: красная роза у ника. Такая пара может быть только одна. С предметом «Золотой метеор» (Rose Gold Meteor) это не связано."
+   }
+  },
+  {
+   "id": "affinity",
+   "cat": "account",
+   "en": {
+    "term": "Affinity",
+    "alt": [
+     "intimacy",
+     "couple",
+     "confidant",
+     "bestie"
+    ],
+    "def": "The friendship system: after enough games together you can set a relationship with a friend, such as couple (only one, marked with a rose), besties or confidants."
+   }
+  },
+  {
+   "id": "twink",
+   "cat": "account",
+   "ru": {
+    "term": "Твинк",
+    "alt": [
+     "смурф",
+     "альт",
+     "smurf"
+    ],
+    "def": "Второй аккаунт. Смурф — сильный игрок на низком ранге с нового аккаунта."
+   },
+   "en": {
+    "term": "Smurf",
+    "alt": [
+     "alt",
+     "second account"
+    ],
+    "def": "A strong player on a new low-rank account; an alt is any second account."
+   }
+  },
+  {
+   "id": "boost",
+   "cat": "account",
+   "link": "/boost/mythic.html",
+   "ru": {
+    "term": "Буст",
+    "alt": [
+     "бустить",
+     "забустить",
+     "boost"
+    ],
+    "def": "Помощь в поднятии ранга: опытный игрок играет с вами в пати или на вашем аккаунте."
+   },
+   "en": {
+    "term": "Boost",
+    "alt": [
+     "boosting"
+    ],
+    "def": "Help with ranking up: an experienced player plays with you or on your account."
+   }
+  },
+  {
+   "id": "joki",
+   "cat": "account",
+   "link": "/boost/mythic.html",
+   "en": {
+    "term": "Joki",
+    "alt": [
+     "pilot",
+     "jockey"
+    ],
+    "def": "Indonesian slang for a paid rank boost where someone plays your account. In the Philippines that player is often called a pilot."
+   }
+  },
+  {
+   "id": "id",
+   "cat": "account",
+   "link": "/news/mlbb-server-region-id/",
+   "ru": {
+    "term": "ID",
+    "alt": [
+     "айди",
+     "UID",
+     "сервер"
+    ],
+    "def": "Номер аккаунта и сервер в скобках. Их спрашивают при пополнении и добавлении в друзья."
+   },
+   "en": {
+    "term": "UID",
+    "alt": [
+     "ID",
+     "server ID",
+     "zone ID"
+    ],
+    "def": "Your account number and server in brackets, needed for top-ups and friend requests."
+   }
+  },
+  {
+   "id": "bind",
+   "cat": "account",
+   "link": "/news/mlbb-account-bind-recover/",
+   "ru": {
+    "term": "Привязка",
+    "alt": [
+     "бинд",
+     "привязать",
+     "bind"
+    ],
+    "def": "Связать аккаунт с Moonton ID, Google, Apple или соцсетью, чтобы не потерять его."
+   },
+   "en": {
+    "term": "Bind",
+    "alt": [
+     "account binding"
+    ],
+    "def": "Linking your account to Moonton ID, Google, Apple or a social network so you do not lose it."
+   }
+  },
+  {
+   "id": "cn",
+   "cat": "account",
+   "link": "/nickname-generator/",
+   "ru": {
+    "term": "Ник",
+    "alt": [
+     "ник нейм",
+     "никнейм",
+     "CN"
+    ],
+    "def": "Имя в игре. Сменить его можно картой смены имени."
+   },
+   "en": {
+    "term": "Nickname",
+    "alt": [
+     "IGN",
+     "CN",
+     "change name"
+    ],
+    "def": "Your in-game name; you change it with a rename card."
+   }
+  },
+  {
+   "id": "redeem",
+   "cat": "account",
+   "link": "/news/mlbb-redeem-codes-guide/",
+   "ru": {
+    "term": "Промокод",
+    "alt": [
+     "код",
+     "redeem"
+    ],
+    "def": "Код на награды из официальных акций. Вводится на отдельной странице MOONTON."
+   },
+   "en": {
+    "term": "Redeem code",
+    "alt": [
+     "code"
+    ],
+    "def": "A code for rewards from official events, entered on MOONTON's redeem page."
+   }
+  },
+  {
+   "id": "top-up",
+   "cat": "account",
+   "ru": {
+    "term": "Донат",
+    "alt": [
+     "задонатить",
+     "пополнить",
+     "top up"
+    ],
+    "def": "Покупка алмазов за реальные деньги."
+   },
+   "en": {
+    "term": "Top-up",
+    "alt": [
+     "recharge"
+    ],
+    "def": "Buying diamonds with real money."
+   }
+  },
+  {
+   "id": "mpl",
+   "cat": "esports",
+   "link": "/m8/",
+   "ru": {
+    "term": "MPL",
+    "alt": [
+     "МПЛ"
+    ],
+    "def": "Профессиональные лиги MLBB по странам: Индонезия, Филиппины, Малайзия и другие."
+   },
+   "en": {
+    "term": "MPL",
+    "alt": [
+     "MPL ID",
+     "MPL PH"
+    ],
+    "def": "The national pro leagues: Indonesia, the Philippines, Malaysia and others."
+   }
+  },
+  {
+   "id": "msc",
+   "cat": "esports",
+   "link": "/news/msc-2026-playoff-schedule/",
+   "ru": {
+    "term": "MSC",
+    "alt": [
+     "Mid Season Cup"
+    ],
+    "def": "Международный турнир середины сезона. В 2026 году его выиграла Team Spirit."
+   },
+   "en": {
+    "term": "MSC",
+    "alt": [
+     "Mid Season Cup"
+    ],
+    "def": "The mid-season international tournament. Team Spirit won it in 2026."
+   }
+  },
+  {
+   "id": "m-series",
+   "cat": "esports",
+   "link": "/m8/",
+   "ru": {
+    "term": "M8",
+    "alt": [
+     "M-серия",
+     "чемпионат мира",
+     "M7"
+    ],
+    "def": "Чемпионат мира по MLBB. M8 проходит с 17 декабря 2026 по 23 января 2027 года."
+   },
+   "en": {
+    "term": "M8",
+    "alt": [
+     "M-series",
+     "M World Championship"
+    ],
+    "def": "The MLBB world championship. M8 runs from December 17, 2026 to January 23, 2027."
+   }
+  },
+  {
+   "id": "mcc",
+   "cat": "esports",
+   "link": "/m8/",
+   "ru": {
+    "term": "MCC",
+    "alt": [
+     "MLBB Continental Championships"
+    ],
+    "def": "Континентальный турнир для СНГ и Европы. Через него Team Spirit, Aurevia Team и Team Yandex прошли на M8."
+   },
+   "en": {
+    "term": "MCC",
+    "alt": [
+     "MLBB Continental Championships"
+    ],
+    "def": "The continental tournament for the CIS and Europe that sends teams to the M-series."
+   }
+  },
+  {
+   "id": "scrim",
+   "cat": "esports",
+   "ru": {
+    "term": "Скрим",
+    "alt": [
+     "скримы",
+     "scrim"
+    ],
+    "def": "Тренировочный матч между командами."
+   },
+   "en": {
+    "term": "Scrim",
+    "alt": [
+     "scrims"
+    ],
+    "def": "A practice match between teams."
+   }
+  },
+  {
+   "id": "bo",
+   "cat": "esports",
+   "ru": {
+    "term": "BO3",
+    "alt": [
+     "BO5",
+     "бо3",
+     "best of"
+    ],
+    "def": "Формат серии: BO3 — до двух побед, BO5 — до трёх."
+   },
+   "en": {
+    "term": "BO3",
+    "alt": [
+     "BO5",
+     "best of"
+    ],
+    "def": "Series format: best of three or best of five games."
+   }
+  },
+  {
+   "id": "caster",
+   "cat": "esports",
+   "ru": {
+    "term": "Кастер",
+    "alt": [
+     "caster"
+    ],
+    "def": "Комментатор турнира."
+   },
+   "en": {
+    "term": "Caster",
+    "alt": [
+     "shoutcaster"
+    ],
+    "def": "A tournament commentator."
+   }
+  },
+  {
+   "id": "ube",
+   "cat": "esports",
+   "en": {
+    "term": "UBE strat",
+    "alt": [
+     "Ultimate Bonding Experience"
+    ],
+    "def": "Blacklist International's strategy of moving as one group of five around a sustain support. It won them M3."
+   }
+  }
+ ]
+}

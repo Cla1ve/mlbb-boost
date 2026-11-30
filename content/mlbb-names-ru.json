@@ -1,15 +1,15 @@
 {
-  "_source": "Item names: content/items.json (the game client, checked against in-game screenshots 25.11.2026). Emblems, talents: esports.ru wiki; spells: esports.ru guides. Unknown names fall back to English.",
+  "_source": "Item names: content/items.json (the game client, checked against in-game screenshots 25.11.2026). Emblems, talents: esports.ru wiki; spells: names from the Russian client as players use them (owner 01.12.2026: Оцепенение, Исцеление). Unknown names fall back to English.",
   "spells": {
     "Retribution": "Возмездие",
     "Flicker": "Вспышка",
     "Purify": "Очищение",
     "Flameshot": "Огненный выстрел",
     "Inspire": "Вдохновение",
-    "Revitalize": "Восстановление",
+    "Revitalize": "Исцеление",
     "Execute": "Кара",
     "Sprint": "Спринт",
-    "Petrify": "Окаменение",
+    "Petrify": "Оцепенение",
     "Aegis": "Эгида",
     "Vengeance": "Месть",
     "Arrival": "Прибытие"

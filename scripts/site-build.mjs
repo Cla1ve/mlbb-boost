@@ -1,4 +1,5 @@
 import { renderNickTool } from './nickname-page.mjs';
+import { glossaryGuide } from './glossary-page.mjs';
 import { gameMenu } from './game-menu.mjs';
 import { BACK_SCRIPT } from './page-back.mjs';
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
@@ -41,6 +42,13 @@ if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[h
   heroesData.heroes.previousTiers = history?.snapshots.filter(item => item.date < statsDate).at(-1)?.tiers || null;
 }
 const HOME_NEWS_SLUG = 'msc-2026-playoff-schedule';
+// A section pinned instead of an article (owner's choice 01.12: M8 for the time of the championship). The cover comes
+// from the article the section replaced. Set HOME_PIN = null to return to HOME_NEWS_SLUG.
+const HOME_PIN = {
+  href: '/m8/', cover: 'm8-istanbul-world-road',
+  ru: { title: 'M8 по MLBB: расписание, сетка и результаты', excerpt: 'Чемпионат мира с 17 декабря по 23 января, призовой фонд $1 000 000. Team Spirit, Team Yandex и Aurevia Team — время матчей по Москве.', action: 'Открыть раздел' },
+  en: { title: 'M8 MLBB: schedule, bracket and results', excerpt: 'The world championship runs from December 17 to January 23 with a $1,000,000 prize pool. Groups, Swiss stage, playoffs and team rosters.', action: 'Open the section' }
+};
 const newsPosts = JSON.parse(await read('content/news/posts.json')).posts.filter(post => post.status === 'published');
 // Builds, skills and teammates (scripts/heroes-academy.mjs); pages still build without it.
 const academyData = await read('content/heroes-academy.json').then(JSON.parse).catch(() => null);
@@ -75,6 +83,8 @@ if (patches) { config.guides.push(...patches.guides); await save('patches/rss.xm
   const teamsData = await read('content/esports/teams.json').then(JSON.parse).catch(() => null);
   config.guides.push(...m8Guides({ m8: m8Data, teamsData, heroes: rateHeroes(heroesData.heroes), proMeta, cases: heroCases }));
 }
+// The slang glossary (/glossary/): content/glossary.json, page and schema in scripts/glossary-page.mjs.
+config.guides.push(glossaryGuide(JSON.parse(await read('content/glossary.json')), { items: itemsData.items }));
 config.guides.push({
   file: 'nickname-generator/index.html', kind: 'tool', published: '2026-11-28',
   tool: { ru: 'Генератор ников и шрифтов для MLBB', en: 'MLBB nickname and font generator' },
@@ -158,12 +168,14 @@ const footerSections = [
   ['/patches/', 'Патчи MLBB', 'MLBB patches'],
   ['/m8/', 'M8 MLBB', 'M8 MLBB'],
   ['/nickname-generator/', 'Генератор ников', 'Name generator'],
+  ['/glossary/', 'Сленг MLBB', 'MLBB slang'],
   ['/news/', 'Новости и гайды', 'News and guides'],
   ['/boost/mythic.html', 'Буст Мифика', 'Mythic boost'],
   ['/boost/hero.html', 'Буст на герое', 'Hero boost'],
   ['/guides/mythic-placement.html', 'Калибровка Мифика', 'Mythic placement']
 ];
 const footerGuides = [
+  ['/news/mlbb-beginner-guide/', 'Гайд для новичков', 'Beginner guide'],
   ['/news/mlbb-ranks-in-order/', 'Ранги по порядку', 'Ranks in order'],
   ['/news/mlbb-season-end-rank-reset/', 'Конец сезона и сброс', 'Season end and reset'],
   ['/news/mlbb-rank-up-solo/', 'Как поднять ранг соло', 'Rank up solo'],
@@ -330,6 +342,7 @@ function guideArticle(guide, lang) {
   const faq = rawFaq.map(([q, a]) => [q, fillTokens(a, lang)]);
   const crumbs = guide.crumb ? [localized(guide.crumb[0], lang), en ? guide.crumb[2] : guide.crumb[1]] : [localized('/services.html', lang), en ? 'Services' : 'Услуги'];
   const faqHTML = faq.length ? `<section class="seo-faq" aria-labelledby="faq-${guide.file.replace(/\W+/g, '-')}"><h2 id="faq-${guide.file.replace(/\W+/g, '-')}">${en ? 'Frequently asked questions' : 'Частые вопросы'}</h2>${faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>` : '';
+  if (guide.kind === 'glossary') return guide.render(lang);
   if (guide.kind === 'tool') return `<article class="news-page nickname-page"><header class="container nickname-intro"><h1>${guide[lang][0].split(' | ')[0]}</h1><p>${guide[lang][1]}</p></header>${renderNickTool(lang)}<aside class="container nickname-guide" aria-label="${en ? 'Next steps' : 'Что дальше'}"><a href="${localized('/news/mlbb-change-nickname/', lang)}"><span class="nickname-guide__icon" aria-hidden="true">📖</span><span><strong>${en ? 'How to change your nickname in MLBB' : 'Как сменить ник в MLBB'}</strong><small>${en ? 'Where to find the rename option and what a Rename Card costs' : 'Где сменить имя и сколько стоит карта смены ника'}</small></span></a><a href="${localized('/order.html', lang)}?type=standard" data-rank-offer="nickname-results"><img class="nickname-guide__rank" src="/images/ranks/Mythical_Immortal.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><span><strong>${en ? 'How much does a rank boost cost?' : 'Сколько стоит поднять ранг?'}</strong><small>${en ? 'Pick your current rank and target, the price shows up on the site' : 'Укажите текущий ранг и цель, цена появится на сайте'}</small></span></a></aside></article>`;
   if (guide.kind === 'hero') {
     const head = guide[lang][4];
@@ -392,7 +405,7 @@ function schema(document, file, lang, title, description, url) {
   const guide = guideOf(file);
   const isHeroIndex = file === 'heroes/index.html';
   const isList = Boolean(guide?.list || guide?.itemList);
-  const isArticle = guide && !['tool','service'].includes(guide.kind) && !isHeroIndex && !isList;
+  const isArticle = guide && !['tool','service','glossary'].includes(guide.kind) && !isHeroIndex && !isList;
   const page = { '@type': isArticle ? 'Article' : file === 'about.html' ? 'AboutPage' : (isHeroIndex || isList || file === 'reviews.html') ? 'CollectionPage' : 'WebPage', '@id': `${url}#page`, url, name: title, description, inLanguage: lang, isPartOf: { '@id': web['@id'] }, publisher: { '@id': org['@id'] } };
   if (guide) { page.headline = heading; page.author = { '@id': org['@id'] }; page.image = guide.ogImage ? origin + guide.ogImage : guide.image ? `${origin}/images/guides/${guide.image}.jpg` : `${origin}/images/social-${lang}.png`; page.datePublished = guide.published || '2026-10-05'; page.dateModified = guide.updated || guide.published || '2026-10-05'; }
   if (['patch', 'esports'].includes(guide?.kind)) page.about = { '@type': 'VideoGame', name: 'Mobile Legends: Bang Bang', publisher: { '@type': 'Organization', name: 'MOONTON' } };
@@ -458,7 +471,19 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     if (file === 'index.html') {
       // The home "fresh article" card shows the pinned post (owner's choice), otherwise the newest one.
       const card = document.querySelector('.home-news-card');
-      const newest = newsPosts.find(post => post.slug === HOME_NEWS_SLUG) || [...newsPosts].sort((a, b) => Date.parse(b.datePublished) - Date.parse(a.datePublished))[0];
+      const coverPost = HOME_PIN && JSON.parse(await read('content/news/posts.json')).posts.find(post => post.slug === HOME_PIN.cover);
+      if (card && HOME_PIN && coverPost) {
+        const copy = HOME_PIN[lang];
+        card.setAttribute('href', localized(HOME_PIN.href, lang));
+        const source = card.querySelector('source');
+        if (source) { source.setAttribute('srcset', coverPost.hero.webpSrcset); source.removeAttribute('data-news-en-srcset'); }
+        const img = card.querySelector('img');
+        if (img) { img.setAttribute('src', coverPost.hero.src); img.setAttribute('alt', lang === 'en' ? (coverPost.translations.en.hero?.alt || coverPost.hero.alt) : coverPost.hero.alt); img.setAttribute('style', `object-position: ${coverPost.hero.focalPoint || '50% 50%'}`); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
+        const title = card.querySelector('h2'); if (title) { title.textContent = copy.title; title.setAttribute('data-i18n-skip', ''); }
+        const text = card.querySelector('.home-news-card__content p'); if (text) { text.textContent = copy.excerpt; text.setAttribute('data-i18n-skip', ''); }
+        const action = card.querySelector('.home-news-card__action'); if (action) { action.innerHTML = `${copy.action} <i class="fas fa-arrow-right" aria-hidden="true"></i>`; action.setAttribute('data-i18n-skip', ''); }
+      }
+      const newest = !(HOME_PIN && coverPost) && (newsPosts.find(post => post.slug === HOME_NEWS_SLUG) || [...newsPosts].sort((a, b) => Date.parse(b.datePublished) - Date.parse(a.datePublished))[0]);
       if (card && newest) {
         const post = lang === 'en' ? { ...newest, ...newest.translations.en, hero: { ...newest.hero, ...(newest.translations.en.hero || {}) } } : newest;
         card.setAttribute('href', `${lang === 'en' ? '/en' : ''}/news/${newest.slug}/`);
@@ -481,8 +506,8 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const title = fullTitle.length > 70 ? fullTitle.replace(/\s+\|\s+MLBB Boost(?: - boostmlbb\.ru)?$/, '') : fullTitle;
     const description = metadata?.[1] || (lang === 'en' ? translate(document.querySelector('meta[name="description"]')?.content || '', file) : document.querySelector('meta[name="description"]')?.content || '');
     if (guide) document.querySelector('main').innerHTML = guideArticle(guide, lang);
-    if (guide?.kind === 'tool') {
-      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=8']) {
+    if (guide?.kind === 'tool' || guide?.kind === 'glossary') {
+      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=8', ...(guide.kind === 'glossary' ? ['/styles/glossary.css?v=1'] : [])]) {
         const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style);
       }
     }
@@ -509,7 +534,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     document.title = title;
     for (const [name, value, property] of [
       ['description', description], ['robots', file === '404.html' ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'],
-      ['og:title', title, true], ['og:description', description, true], ['og:type', guide && guide.kind !== 'tool' ? 'article' : 'website', true], ['og:locale', lang === 'en' ? 'en_US' : 'ru_RU', true],
+      ['og:title', title, true], ['og:description', description, true], ['og:type', guide && !['tool', 'glossary'].includes(guide.kind) ? 'article' : 'website', true], ['og:locale', lang === 'en' ? 'en_US' : 'ru_RU', true],
       ['og:url', origin + localized(filePath(file), lang), true], ['og:image', guide?.ogImage ? origin + guide.ogImage : guide?.image ? `${origin}/images/guides/${guide.image}.jpg` : `${origin}/images/social-${lang}.png`, true],
       ['og:image:width', guide?.ogImage ? '1280' : '1200', true], ['og:image:height', guide?.ogImage ? '720' : guide?.image ? '675' : '630', true], ['og:image:alt', lang === 'en' ? 'MLBB Boost — rank boost options and calculator' : 'MLBB Boost — услуги буста и калькулятор', true],
       ['twitter:card', 'summary_large_image'], ['twitter:title', title], ['twitter:description', description], ['twitter:image', guide?.ogImage ? origin + guide.ogImage : guide?.image ? `${origin}/images/guides/${guide.image}.jpg` : `${origin}/images/social-${lang}.png`], ['theme-color', '#0A1A2F']

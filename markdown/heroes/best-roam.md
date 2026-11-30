@@ -69,7 +69,7 @@ S
 
 ![](/images/mlbb/spells/20070.webp)
 
-Окаменение
+Оцепенение
 
 [![](/images/heroes/art/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html)
 
@@ -123,7 +123,7 @@ S
 
 ![](/images/mlbb/spells/20050.webp)
 
-Восстановление
+Исцеление
 
 [![](/images/heroes/art/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html)
 
@@ -682,7 +682,7 @@ D
 -   [![](/images/mlbb/items/3203.webp)Древняя кирасау 6 из 34](https://boostmlbb.ru/items/antique-cuirass.html)
 -   [![](/images/mlbb/items/3212.webp)Наплечник наказанияу 6 из 34](https://boostmlbb.ru/items/chastise-pauldron.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 15 и «Восстановление» у 9. Эмблема танка у 15, эмблема поддержки у 12.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 15 и «Исцеление» у 9. Эмблема танка у 15, эмблема поддержки у 12.
 
 ## Кого брать в соло
 

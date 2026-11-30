@@ -89,13 +89,13 @@ Read real reviews from our clients
 
 [All reviews](https://boostmlbb.ru/en/reviews.html)
 
- [![Golden trophy under a spotlight on an arena stage in Paris with confetti and fans; MSC 2026 final scoreboard: Team Spirit 4, Yangon Galacticos 3](/images/news/msc-2026-playoff-schedule.jpg)
+ [![M8 card: Bangkok to Istanbul, December 2026 and January 2027, $1,000,000 prize pool](/images/news/m8-istanbul-world-road.jpg)
 
-## MSC 2026 Results: Team Spirit Win a Historic Mobile Legends Title
+## M8 MLBB: schedule, bracket and results
 
-Team Spirit beat Yangon Galacticos 4–3 in the final. KidBomba was named tournament MVP.
+The world championship runs from December 17 to January 23 with a $1,000,000 prize pool. Groups, Swiss stage, playoffs and team rosters.
 
-Open story](https://boostmlbb.ru/en/news/msc-2026-playoff-schedule/)
+Open the section](https://boostmlbb.ru/en/m8/)
 
 Bonus
 

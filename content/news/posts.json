@@ -8526,7 +8526,7 @@
         "Заклинания"
       ],
       "datePublished": "2026-11-23T18:04:00+03:00",
-      "dateModified": "2026-11-24T02:40:43+03:00",
+      "dateModified": "2026-12-01T02:01:03+03:00",
       "hero": {
         "src": "/images/news/mlbb-builds-2026.jpg",
         "width": 1600,
@@ -8764,11 +8764,11 @@
               "20"
             ],
             [
-              "Окаменение",
+              "Оцепенение",
               "12"
             ],
             [
-              "Восстановление",
+              "Исцеление",
               "11"
             ],
             [
@@ -15161,6 +15161,696 @@
                 {
                   "q": "Can I play with friends?",
                   "a": "On SKY, yes, parties of up to five. On Lockin matchmaking for ready teams is promised later."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "mlbb-beginner-guide",
+      "status": "published",
+      "title": "Гайд для новичков MLBB: с чего начать в Mobile Legends",
+      "seoTitle": "Гайд для новичков MLBB: как начать играть в Mobile Legends",
+      "description": "С чего начать в Mobile Legends: привязка аккаунта, пять позиций, простые герои, режимы, когда идти в рейтинг и какие ошибки мешают новичкам.",
+      "excerpt": "Привяжите аккаунт, выберите одну позицию и пару простых героев, наберите 8 уровень в классике — и можно в рейтинг. Весь путь по шагам и ошибки, на которых теряют звёзды.",
+      "category": "Гайды",
+      "categoryKey": "guides",
+      "tags": [
+        "Mobile Legends",
+        "Новичкам",
+        "Роли",
+        "Герои",
+        "Рейтинг"
+      ],
+      "datePublished": "2026-12-01T02:20:56+03:00",
+      "dateModified": "2026-12-01T02:25:59+03:00",
+      "hero": {
+        "src": "/images/news/mlbb-beginner-guide.jpg",
+        "width": 1600,
+        "height": 900,
+        "webpSrcset": "/images/news/mlbb-beginner-guide-768.webp 768w, /images/news/mlbb-beginner-guide-1200.webp 1200w, /images/news/mlbb-beginner-guide-1600.webp 1600w",
+        "focalPoint": "50% 50%",
+        "cardFit": "contain",
+        "alt": "Лейла в облике «Пылающая пушка», заголовок «Гайд для новичков» и пять игровых значков позиций: золото, опыт, мид, лес, роум",
+        "caption": "Иллюстрация Boost MLBB. Арт и значки — MOONTON.",
+        "provenance": {
+          "type": "original",
+          "creator": "Boost MLBB",
+          "created": "2026-12-01",
+          "sources": "Official MOONTON splash art of Layla (Blazing Gun skin) and in-game lane filter icons; text and layout by Boost MLBB.",
+          "rights": "MOONTON game assets used for editorial illustration; text and layout by Boost MLBB."
+        }
+      },
+      "sources": [
+        {
+          "title": "Patch 2.2.16 notes: map changes",
+          "publisher": "MOONTON",
+          "url": "https://boostmlbb.ru/patches/2-2-16.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "MLBB Rank System Explained 2026",
+          "publisher": "LootBar",
+          "url": "https://lootbar.gg/blog/en/mobile-legends-bang-bang-ranked-system-explained-lb.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "Сезон 42: изменения карты",
+          "publisher": "esports.ru",
+          "url": "https://esports.ru/mobile-legends/news/sezon-42-izmeneniya-karty-lechashchaya-cherepaha-zolotaya-bashnya/",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "Полный словарь терминов Mobile Legends: Bang Bang",
+          "publisher": "donatov.blog",
+          "url": "https://donatov.blog/post/polnyy-slovar-terminov-mobile-legends-bang-bang",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "editorialNote": "Порог рейтинга (8 уровень и пять героев) — по свежему разбору LootBar 2026 года, старые гайды пишут о шести героях. Изменения карты 42 сезона — по официальным патч-нотам 2.2.16. Список простых героев — снимок раздела сайта на 1 декабря 2026 года.",
+      "blocks": [
+        {
+          "type": "keyFacts",
+          "id": "brief",
+          "title": "Коротко",
+          "items": [
+            "Первым делом привяжите аккаунт. Без привязки его легко потерять вместе с героями и покупками.",
+            "В команде пять позиций: линия золота, линия опыта, мид, лес и роум. Начните с одной.",
+            "Рейтинг открывается на 8 уровне аккаунта, когда у вас есть хотя бы пять героев.",
+            "Баны и драфт в рейтинге начинаются с ранга Эпик.",
+            "Матч выигрывает команда, которая ломает башни и трон, а не та, у которой больше убийств."
+          ]
+        },
+        {
+          "type": "heading",
+          "id": "account",
+          "text": "Первый вечер: аккаунт, сервер и ник"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Пройдите обучение до конца. Оно короткое и показывает управление.",
+            "Привяжите аккаунт к Moonton ID, Google, Apple или соцсети. Без привязки аккаунт пропадёт вместе с телефоном или после переустановки игры.",
+            "Запомните ID и сервер, они в профиле под ником. Сервер аккаунта поменять нельзя.",
+            "Ник можно сменить позже, поэтому не тратьте на него много времени."
+          ]
+        },
+        {
+          "type": "linkCard",
+          "label": "Аккаунт",
+          "title": "Привязка и восстановление аккаунта",
+          "description": "Как привязать, сменить и вернуть аккаунт MLBB.",
+          "href": "https://boostmlbb.ru/news/mlbb-account-bind-recover/"
+        },
+        {
+          "type": "linkCard",
+          "label": "ID и сервер",
+          "title": "Где найти ID и сервер",
+          "description": "Что значит число в скобках и можно ли сменить сервер.",
+          "href": "https://boostmlbb.ru/news/mlbb-server-region-id/"
+        },
+        {
+          "type": "heading",
+          "id": "match",
+          "text": "Как устроен матч"
+        },
+        {
+          "type": "paragraph",
+          "text": "Две команды по пять героев, три линии и лес между ними. Цель — разрушить вражеский трон на базе. На каждой линии по три башни, и пока они стоят, к трону не пройти."
+        },
+        {
+          "type": "paragraph",
+          "text": "Золото и опыт дают крипы на линиях, лесные монстры, убийства и разрушенные башни. На золото по ходу матча покупают предметы, с опытом растёт уровень героя. Обычный матч длится от 10 до 20 минут."
+        },
+        {
+          "type": "callout",
+          "label": "С 42 сезона",
+          "text": "В патче 2.2.16 карта изменилась. За черепаху больше не дают щит. Вместо этого на самой сильной вражеской линии появляется ваша черепаха, которая толкает линию и лечит союзников. За каждую разрушенную башню команда получает заметно больше золота, а огоньки на карте подсвечивают невидимых врагов. Старые гайды об этом ещё не знают."
+        },
+        {
+          "type": "linkCard",
+          "label": "Патч 2.2.16",
+          "title": "Что изменилось на карте",
+          "description": "Черепаха, башни и огоньки с 42 сезона.",
+          "href": "https://boostmlbb.ru/patches/2-2-16.html"
+        },
+        {
+          "type": "heading",
+          "id": "roles",
+          "text": "Пять позиций в команде"
+        },
+        {
+          "type": "table",
+          "id": "roles-table",
+          "visuals": true,
+          "caption": "Кто где играет",
+          "headers": [
+            "Позиция",
+            "Кто играет",
+            "Задача"
+          ],
+          "rows": [
+            [
+              "Линия золота",
+              "Стрелок",
+              "Фармит линию, к концу матча наносит больше всех урона"
+            ],
+            [
+              "Линия опыта",
+              "Боец",
+              "Держит линию в одиночку и первым входит в драку"
+            ],
+            [
+              "Средняя линия",
+              "Маг",
+              "Быстро чистит волну крипов и помогает соседним линиям"
+            ],
+            [
+              "Лес",
+              "Убийца или боец",
+              "Фармит монстров, забирает черепаху и лорда"
+            ],
+            [
+              "Роум",
+              "Танк или поддержка",
+              "Защищает союзников, даёт обзор и начинает драки"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Новичку проще начать с линии золота или с роума. Стрелок учит фармить и держать позицию в драке, танк — смотреть на карту и выбирать момент для драки. Лес лучше отложить: лесник задаёт темп всей команде, и его ошибки стоят дороже всех. Леснику обязательно нужно заклинание «Возмездие», остальные чаще всего берут «Вспышку»."
+        },
+        {
+          "type": "heading",
+          "id": "heroes",
+          "text": "С каких героев начать"
+        },
+        {
+          "type": "paragraph",
+          "text": "Берите героев с простыми навыками, которые прощают ошибки. У нас есть список таких героев: он собирается по оценке сложности из игры и по проценту побед в Эпике и Легенде и обновляется каждый день. На 1 декабря в нём лидируют Марсель, Маша и Белерик. Сабер в таблице — на потом, когда освоитесь на карте."
+        },
+        {
+          "type": "table",
+          "id": "heroes-table",
+          "visuals": true,
+          "caption": "Простые герои по позициям",
+          "headers": [
+            "Позиция",
+            "С кого начать"
+          ],
+          "rows": [
+            [
+              "Линия золота",
+              "Ханаби, Обсидия, Лейла"
+            ],
+            [
+              "Линия опыта",
+              "Хильда, Минситтар, Сильвана"
+            ],
+            [
+              "Средняя линия",
+              "Валир, Горд, Цзэтянь"
+            ],
+            [
+              "Роум",
+              "Белерик, Марсель, Минотавр, Флорин"
+            ],
+            [
+              "Лес",
+              "Сабер"
+            ]
+          ]
+        },
+        {
+          "type": "linkCard",
+          "label": "Обновляется каждый день",
+          "title": "Лучшие герои для новичков",
+          "description": "Простые герои с высоким процентом побед и их сборки.",
+          "href": "https://boostmlbb.ru/heroes/for-beginners.html"
+        },
+        {
+          "type": "callout",
+          "label": "Где брать героев",
+          "text": "Героев покупают за боевые очки, их дают за матчи и задания. Алмазы — платная валюта, они нужны в основном для обликов и событий. Чтобы начать, денег тратить не нужно."
+        },
+        {
+          "type": "heading",
+          "id": "modes",
+          "text": "Режимы: где учиться и где играть на звёзды"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Против ИИ — тренировка без давления, чтобы спокойно разобрать навыки героя.",
+            "Классика — обычные матчи с живыми игроками, звёзды не теряются. Здесь удобно набрать 8 уровень и опробовать героев.",
+            "Рейтинг — матчи на звёзды и ранг. Открывается на 8 уровне аккаунта, когда у вас есть хотя бы пять героев.",
+            "Режим боя — короткие матчи на одной линии, чтобы размяться."
+          ]
+        },
+        {
+          "type": "heading",
+          "id": "build",
+          "text": "Предметы, эмблемы и заклинание"
+        },
+        {
+          "type": "paragraph",
+          "text": "Перед матчем выберите эмблему и боевое заклинание, в матче покупайте предметы. В магазине есть рекомендованная сборка героя, для первых матчей её хватит. Потом подбирайте предметы под врагов: против лечащих героев нужен антихил, против сильных стрелков — физическая защита."
+        },
+        {
+          "type": "linkCard",
+          "label": "Сборки",
+          "title": "Сборки на всех героев",
+          "description": "Предметы, эмблема и заклинание для каждого героя.",
+          "href": "https://boostmlbb.ru/news/mlbb-builds-2026/"
+        },
+        {
+          "type": "linkCard",
+          "label": "Эмблемы",
+          "title": "Эмблемы и таланты",
+          "description": "Какой набор взять и что дают таланты.",
+          "href": "https://boostmlbb.ru/news/mlbb-emblems/"
+        },
+        {
+          "type": "heading",
+          "id": "ranks",
+          "text": "Ранги и звёзды"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ранги идут от Воина до Мифика, дальше по числу звёзд — Мифическая честь, слава и бессмертный. Победа даёт звезду, поражение отнимает. С ранга Эпик в рейтинге начинается драфт, где команды по очереди банят и выбирают героев. К этому моменту стоит уверенно играть хотя бы на двух-трёх героях одной позиции, иначе их заберут или забанят."
+        },
+        {
+          "type": "paragraph",
+          "text": "Сезон длится около трёх месяцев. В конце ранги сбрасываются вниз, а за итоговый ранг дают награды."
+        },
+        {
+          "type": "linkCard",
+          "label": "Ранги",
+          "title": "Ранги MLBB по порядку",
+          "description": "Все ранги, звёзды и что открывается на каждом.",
+          "href": "https://boostmlbb.ru/news/mlbb-ranks-in-order/"
+        },
+        {
+          "type": "heading",
+          "id": "mistakes",
+          "text": "Ошибки, на которых новички теряют матчи"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Гоняются за убийствами и забывают про башни. Матч выигрывают башни и трон.",
+            "Не смотрят на мини-карту. Если вражеского мидера давно не видно, он может идти к вам — отойдите к башне.",
+            "Ходят по чужому лесу и кустам в одиночку, без обзора.",
+            "Берут лесника без «Возмездия». Монстры и лорд тогда идут слишком медленно.",
+            "Дерутся за черепаху и лорда вдвоём против пятерых.",
+            "Покупают одну и ту же сборку против любых врагов.",
+            "Ругаются в чате вместо игры. Команда перестаёт слушать, а за жалобы игра наказывает."
+          ]
+        },
+        {
+          "type": "cta",
+          "id": "stuck-rank",
+          "eyebrow": "Буст ранга",
+          "title": "Застряли на одном ранге?",
+          "text": "Посчитайте, сколько стоит поднять ранг с бустером. Цена появится сразу.",
+          "button": "Рассчитать стоимость",
+          "href": "/order.html?type=standard",
+          "note": "Без оплаты и обязательств.",
+          "position": "after-mistakes"
+        },
+        {
+          "type": "heading",
+          "id": "chat",
+          "text": "Как понимать чат"
+        },
+        {
+          "type": "paragraph",
+          "text": "В матче говорят коротко: «ганк», «пуш», «свап», «колю лорда», «СС мид». Если мелькнуло незнакомое слово, найдите его в словаре сленга. Там почти 200 слов с примерами из чата."
+        },
+        {
+          "type": "linkCard",
+          "label": "Словарь",
+          "title": "Сленг MLBB: словарь терминов",
+          "description": "Что значат поук, фидить, свап, кор и другие слова.",
+          "href": "https://boostmlbb.ru/glossary/"
+        },
+        {
+          "type": "faq",
+          "id": "faq",
+          "title": "Частые вопросы",
+          "items": [
+            {
+              "q": "С чего начать в Mobile Legends новичку?",
+              "a": "Привяжите аккаунт, выберите одну позицию и двух-трёх простых героев, наберите 8 уровень в классике и только потом идите в рейтинг."
+            },
+            {
+              "q": "Какую роль выбрать новичку в MLBB?",
+              "a": "Стрелка на линии золота или танка в роуме. Лес лучше отложить, пока не освоитесь на карте."
+            },
+            {
+              "q": "С какого уровня открывается рейтинг?",
+              "a": "С 8 уровня аккаунта, если у вас есть хотя бы пять героев."
+            },
+            {
+              "q": "Когда в рейтинге появляются баны?",
+              "a": "С ранга Эпик. С него начинается драфт, и команды по очереди банят и выбирают героев."
+            },
+            {
+              "q": "Нужно ли донатить, чтобы играть?",
+              "a": "Нет. Героев покупают за боевые очки, которые дают за матчи и задания. Алмазы нужны в основном для обликов."
+            },
+            {
+              "q": "Сколько длится матч в MLBB?",
+              "a": "Обычно от 10 до 20 минут. Равные матчи с поздней игрой идут дольше."
+            }
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "MLBB beginner guide: how to start Mobile Legends",
+          "seoTitle": "MLBB beginner guide: how to start Mobile Legends",
+          "description": "How to start Mobile Legends: account binding, five positions, easy heroes, modes, when to play ranked and the mistakes that hold beginners back.",
+          "excerpt": "Bind your account, pick one position and a couple of easy heroes, reach level 8 in Classic and you are ready for ranked. The whole route step by step.",
+          "category": "Guides",
+          "tags": [
+            "Mobile Legends",
+            "Beginners",
+            "Roles",
+            "Heroes",
+            "Ranked"
+          ],
+          "hero": {
+            "src": "/images/news/mlbb-beginner-guide-en.jpg",
+            "webpSrcset": "/images/news/mlbb-beginner-guide-en-768.webp 768w, /images/news/mlbb-beginner-guide-en-1200.webp 1200w, /images/news/mlbb-beginner-guide-en-1600.webp 1600w",
+            "alt": "Layla in the Blazing Gun skin, the title \"Beginner guide\" and five in-game position icons: gold, EXP, mid, jungle, roam",
+            "caption": "Boost MLBB illustration. Art and icons by MOONTON."
+          },
+          "editorialNote": "The ranked threshold (level 8 and five heroes) follows LootBar's 2026 breakdown; older guides say six heroes. Season 42 map changes follow the official 2.2.16 patch notes. The easy hero list is a snapshot of the site section on December 1, 2026.",
+          "blocks": [
+            {
+              "type": "keyFacts",
+              "id": "brief",
+              "title": "In brief",
+              "items": [
+                "Bind your account first. Without it you can lose it together with your heroes and purchases.",
+                "A team has five positions: gold lane, EXP lane, mid, jungle and roam. Start with one.",
+                "Ranked opens at account level 8 once you own at least five heroes.",
+                "Bans and the draft in ranked start at Epic rank.",
+                "The team that destroys turrets and the base wins, not the one with more kills."
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "account",
+              "text": "Your first evening: account, server and name"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Finish the tutorial. It is short and shows the controls.",
+                "Bind the account to Moonton ID, Google, Apple or a social network. Without binding it is gone with your phone or a reinstall.",
+                "Note your ID and server, they sit under your name in the profile. The server of an account cannot be changed.",
+                "You can change your name later, so do not spend long on it."
+              ]
+            },
+            {
+              "type": "linkCard",
+              "label": "Account",
+              "title": "Account binding and recovery",
+              "description": "How to bind, switch and recover an MLBB account.",
+              "href": "https://boostmlbb.ru/news/mlbb-account-bind-recover/"
+            },
+            {
+              "type": "linkCard",
+              "label": "ID and server",
+              "title": "Where to find your ID and server",
+              "description": "What the number in brackets means and whether the server can change.",
+              "href": "https://boostmlbb.ru/news/mlbb-server-region-id/"
+            },
+            {
+              "type": "heading",
+              "id": "match",
+              "text": "How a match works"
+            },
+            {
+              "type": "paragraph",
+              "text": "Two teams of five heroes, three lanes and the jungle between them. The goal is to destroy the enemy base. Each lane has three turrets, and while they stand you cannot reach the base."
+            },
+            {
+              "type": "paragraph",
+              "text": "Gold and experience come from lane minions, jungle monsters, kills and destroyed turrets. Gold buys items during the match, experience raises the hero level. A normal match lasts 10 to 20 minutes."
+            },
+            {
+              "type": "callout",
+              "label": "Since season 42",
+              "text": "Patch 2.2.16 changed the map. The Turtle no longer gives a shield. Instead, an allied Turtle spawns on the enemy's strongest lane, pushes it and heals allies. Every destroyed turret gives the team much more gold, and wisps on the map reveal hidden enemies. Older guides do not know this yet."
+            },
+            {
+              "type": "linkCard",
+              "label": "Patch 2.2.16",
+              "title": "What changed on the map",
+              "description": "Turtle, turrets and wisps since season 42.",
+              "href": "https://boostmlbb.ru/patches/2-2-16.html"
+            },
+            {
+              "type": "heading",
+              "id": "roles",
+              "text": "Five positions in a team"
+            },
+            {
+              "type": "table",
+              "id": "roles-table",
+              "visuals": true,
+              "caption": "Who plays where",
+              "headers": [
+                "Position",
+                "Who plays",
+                "Job"
+              ],
+              "rows": [
+                [
+                  "Gold Lane",
+                  "Marksman",
+                  "Farms the lane and deals the most damage late"
+                ],
+                [
+                  "EXP Lane",
+                  "Fighter",
+                  "Holds the lane alone and starts fights"
+                ],
+                [
+                  "Mid Lane",
+                  "Mage",
+                  "Clears waves fast and helps the side lanes"
+                ],
+                [
+                  "Jungle",
+                  "Assassin or fighter",
+                  "Farms monsters, takes Turtle and Lord"
+                ],
+                [
+                  "Roam",
+                  "Tank or support",
+                  "Protects allies, gives vision and starts fights"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A beginner has it easiest on the gold lane or in roam. The marksman teaches farming and positioning in fights, the tank teaches you to watch the map and pick the moment to fight. Leave the jungle for later: the jungler sets the pace of the whole team, and their mistakes cost the most. A jungler must take Retribution, others most often take Flicker."
+            },
+            {
+              "type": "heading",
+              "id": "heroes",
+              "text": "Which heroes to start with"
+            },
+            {
+              "type": "paragraph",
+              "text": "Pick heroes with simple skills that forgive mistakes. We keep a list of such heroes: it uses the game's difficulty rating and the win rate in Epic and Legend and updates every day. On December 1 it is led by Marcel, Masha and Belerick. Saber is in the table for later, once you know the map."
+            },
+            {
+              "type": "table",
+              "id": "heroes-table",
+              "visuals": true,
+              "caption": "Easy heroes by position",
+              "headers": [
+                "Position",
+                "Start with"
+              ],
+              "rows": [
+                [
+                  "Gold Lane",
+                  "Hanabi, Obsidia, Layla"
+                ],
+                [
+                  "EXP Lane",
+                  "Hilda, Minsitthar, Silvanna"
+                ],
+                [
+                  "Mid Lane",
+                  "Valir, Gord, Zetian"
+                ],
+                [
+                  "Roam",
+                  "Belerick, Marcel, Minotaur, Floryn"
+                ],
+                [
+                  "Jungle",
+                  "Saber"
+                ]
+              ]
+            },
+            {
+              "type": "linkCard",
+              "label": "Updated daily",
+              "title": "Best heroes for beginners",
+              "description": "Easy heroes with high win rates and their builds.",
+              "href": "https://boostmlbb.ru/heroes/for-beginners.html"
+            },
+            {
+              "type": "callout",
+              "label": "Where heroes come from",
+              "text": "Heroes are bought with battle points, which you earn from matches and tasks. Diamonds are the paid currency, mostly for skins and events. You do not need to spend money to start."
+            },
+            {
+              "type": "heading",
+              "id": "modes",
+              "text": "Modes: where to learn and where to play for stars"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Vs AI is practice without pressure, to learn your hero's skills.",
+                "Classic: normal matches with real players and no stars to lose. Good for reaching level 8 and trying heroes.",
+                "Ranked: matches for stars and rank. Opens at account level 8 once you own at least five heroes.",
+                "Brawl: short matches on a single lane to warm up."
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "build",
+              "text": "Items, emblems and battle spell"
+            },
+            {
+              "type": "paragraph",
+              "text": "Before the match pick an emblem and a battle spell, during the match buy items. The shop has a recommended build for each hero, which is enough for your first games. Later, build against the enemy: anti-heal against healing heroes, physical defense against strong marksmen."
+            },
+            {
+              "type": "linkCard",
+              "label": "Builds",
+              "title": "Builds for every hero",
+              "description": "Items, emblem and spell for each hero.",
+              "href": "https://boostmlbb.ru/news/mlbb-builds-2026/"
+            },
+            {
+              "type": "linkCard",
+              "label": "Emblems",
+              "title": "Emblems and talents",
+              "description": "Which set to take and what the talents do.",
+              "href": "https://boostmlbb.ru/news/mlbb-emblems/"
+            },
+            {
+              "type": "heading",
+              "id": "ranks",
+              "text": "Ranks and stars"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ranks go from Warrior to Mythic, then by stars to Mythical Honor, Glory and Immortal. A win gives a star, a loss takes one. From Epic, ranked uses the draft, where teams take turns banning and picking heroes. By then you should be confident on at least two or three heroes of one position, or they will be taken or banned."
+            },
+            {
+              "type": "paragraph",
+              "text": "A season lasts about three months. At the end ranks drop down, and you get rewards for your final rank."
+            },
+            {
+              "type": "linkCard",
+              "label": "Ranks",
+              "title": "MLBB ranks in order",
+              "description": "Every rank, stars and what each one unlocks.",
+              "href": "https://boostmlbb.ru/news/mlbb-ranks-in-order/"
+            },
+            {
+              "type": "heading",
+              "id": "mistakes",
+              "text": "Mistakes that cost beginners their matches"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Chasing kills and forgetting turrets. Turrets and the base win matches.",
+                "Ignoring the minimap. If the enemy mid laner has been missing for a while, they may be coming for you: step back to your turret.",
+                "Walking through the enemy jungle and bushes alone, without vision.",
+                "Playing jungle without Retribution. Monsters and the Lord then take far too long.",
+                "Fighting for Turtle or Lord two against five.",
+                "Buying the same build against any enemy.",
+                "Arguing in chat instead of playing. The team stops listening, and reports get you punished."
+              ]
+            },
+            {
+              "type": "cta",
+              "id": "stuck-rank",
+              "eyebrow": "Rank boost",
+              "title": "Stuck on the same rank?",
+              "text": "See what a boost from your rank costs. The price shows up right away.",
+              "button": "Calculate the price",
+              "href": "/order.html?type=standard",
+              "note": "No payment, no commitment.",
+              "position": "after-mistakes"
+            },
+            {
+              "type": "heading",
+              "id": "chat",
+              "text": "How to read the chat"
+            },
+            {
+              "type": "paragraph",
+              "text": "Players talk in short words: gank, push, swap, Lord call, mid MIA. If an unfamiliar word pops up, look it up in the slang glossary. It has almost 200 terms with chat examples."
+            },
+            {
+              "type": "linkCard",
+              "label": "Glossary",
+              "title": "MLBB slang glossary",
+              "description": "What poke, feed, swap, core and other terms mean.",
+              "href": "https://boostmlbb.ru/glossary/"
+            },
+            {
+              "type": "faq",
+              "id": "faq",
+              "title": "Frequently asked questions",
+              "items": [
+                {
+                  "q": "How should a beginner start Mobile Legends?",
+                  "a": "Bind your account, pick one position and two or three easy heroes, reach level 8 in Classic and only then go to ranked."
+                },
+                {
+                  "q": "Which role should a beginner pick in MLBB?",
+                  "a": "Marksman on the gold lane or tank in roam. Leave the jungle until you know the map."
+                },
+                {
+                  "q": "At what level does ranked open?",
+                  "a": "At account level 8, once you own at least five heroes."
+                },
+                {
+                  "q": "When do bans appear in ranked?",
+                  "a": "From Epic rank, when the draft starts and teams take turns banning and picking heroes."
+                },
+                {
+                  "q": "Do you need to pay to play?",
+                  "a": "No. Heroes are bought with battle points from matches and tasks. Diamonds are mostly for skins."
+                },
+                {
+                  "q": "How long is an MLBB match?",
+                  "a": "Usually 10 to 20 minutes. Even matches that go late take longer."
                 }
               ]
             }

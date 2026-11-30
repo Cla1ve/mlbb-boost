@@ -3,6 +3,22 @@
   "directoryListing": false,
   "rewrites": [
     {
+      "source": "/glossary/",
+      "destination": "/glossary/index.html"
+    },
+    {
+      "source": "/glossary",
+      "destination": "/glossary/index.html"
+    },
+    {
+      "source": "/en/glossary/",
+      "destination": "/en/glossary/index.html"
+    },
+    {
+      "source": "/en/glossary",
+      "destination": "/en/glossary/index.html"
+    },
+    {
       "source": "/nickname-generator/",
       "destination": "/nickname-generator/index.html"
     },
@@ -445,6 +461,22 @@
     {
       "source": "/en/m8",
       "destination": "/en/m8/index.html"
+    },
+    {
+      "source": "/news/mlbb-beginner-guide/",
+      "destination": "/news/mlbb-beginner-guide/index.html"
+    },
+    {
+      "source": "/news/mlbb-beginner-guide",
+      "destination": "/news/mlbb-beginner-guide/index.html"
+    },
+    {
+      "source": "/en/news/mlbb-beginner-guide/",
+      "destination": "/en/news/mlbb-beginner-guide/index.html"
+    },
+    {
+      "source": "/en/news/mlbb-beginner-guide",
+      "destination": "/en/news/mlbb-beginner-guide/index.html"
     }
   ]
 }
