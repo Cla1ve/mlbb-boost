@@ -1,5 +1,5 @@
 ---
-title: "Popol and Kupa MLBB: build, combos and counters | MLBB Boost"
+title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
 description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.02% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Popol and Kupa build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+4.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,123 +66,36 @@ Ban rate
 4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#popol-and-kupa)[**Patch 2.2.23**November 11, 2026_✦_RevampHero Feature: A marksman who fights alongside Kupa and uses traps to control the battlefield. With this revamp, we aim to address the following issues and improve Popol and Kupa's overall gameplay experience:](https://boostmlbb.ru/en/patches/2-2-23.html#popol-and-kupa)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Popol and Kupa build
 
--   [Best MLBB junglers**31 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB marksmen**21 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1pick-offBuild 2pick-offBuild 3durability
 
-## Build
+### Jungle · pick-off
 
-Build 1Build 2Build 3
+11,830 gold · patch 2.2.23
 
-Win rate
-
-52.9%
-
-Pick rate
-
-5.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Blade of Despair
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-Win rate
-
-54.8%
-
-Pick rate
-
-4.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Blade of Despair
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
 
 #### Emblem and talents
 
@@ -186,47 +116,22 @@ Marksman
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-54.2%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-2.3%
+### Gold · pick-off
 
-#### Core items
+11,780 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Rose Gold Meteor
-
-
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
 
 #### Emblem and talents
 
@@ -246,6 +151,48 @@ Marksman
 
     Quantum Charge
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Gold · durability
+
+11,900 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Popol and Kupa
 
@@ -274,14 +221,12 @@ When facing an enemy, use Popol's 1st Skill to slow them, then immediately use h
 
 Stronger late: 51.8% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **49.1**10–12
-2.  **46.3**12–14
-3.  **45.6**14–16
-4.  **48.1**16–18
-5.  **49.7**18–20
-6.  **51.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **49.1**10–12 min
+2.  **46.3**12–14 min
+3.  **45.6**14–16 min
+4.  **48.1**16–18 min
+5.  **49.7**18–20 min
+6.  **51.8**20+ min
 
 ### Level-up priority
 
@@ -346,7 +291,7 @@ Cooldown **38 Mana Cost: 100 s**
 
 Popol and Kupa enter the Enraged state for 9s.
 
-During this time, Kupa turns into Alpha Wolf Form.
+During this time, Kupa turns into Alpha Wolf Form, immediately recovering full HP and gaining extra Max HP, while enhancing its other skills.
 
 ## Popol and Kupa patch history
 
@@ -444,17 +389,60 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 [![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 
+### Best teammates for Popol and Kupa
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/layla.webp)Layla+2.7%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.5%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan+2.3%](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/granger.webp)Granger+2.3%](https://boostmlbb.ru/en/heroes/granger.html)
+
 ## Popol and Kupa skins
 
 [![](/images/skins/cards/popol-and-kupa/proto-hunter.webp)Proto HunterExceptional · 2025](https://boostmlbb.ru/en/skins/popol-and-kupa/proto-hunter.html)[![](/images/skins/cards/popol-and-kupa/spirit-of-the-brush.webp)Spirit of the BrushExquisite · 2023](https://boostmlbb.ru/en/skins/popol-and-kupa/spirit-of-the-brush.html)[![](/images/skins/cards/popol-and-kupa/trouble-makers.webp)Trouble MakersExceptional · 2022](https://boostmlbb.ru/en/skins/popol-and-kupa/trouble-makers.html)[![](/images/skins/cards/popol-and-kupa/soundwave-ravage.webp)Soundwave & RavageGrand · 2022](https://boostmlbb.ru/en/skins/popol-and-kupa/soundwave-ravage.html)[![](/images/skins/cards/popol-and-kupa/tribal-howl.webp)Tribal HowlCommon · 2020](https://boostmlbb.ru/en/skins/popol-and-kupa/tribal-howl.html)[![](/images/skins/cards/popol-and-kupa/hunting-pals.webp)Hunting PalsCommon · 2020](https://boostmlbb.ru/en/skins/popol-and-kupa/hunting-pals.html)
 
 [All 6 Popol and Kupa skins: prices and how to get them](https://boostmlbb.ru/en/skins/popol-and-kupa.html)
 
-## Lore
+## Popol and Kupa story
 
-> Boy and an Icefield Wolf, partners who understand each other well.
+> Popol and Kupa are the best partners in the world!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Popol-and-Kupa)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=94)
+Boy and an Icefield Wolf, partners who understand each other well.
+
+The Feldans are an ordinary nomad tribe in the middle of Northern Vale. Like many local people, they reside near the forest and live a peaceful and slow-paced life as hunters.
+
+But there was one exception. Popol, a naughty boy who had been known as the expert prankster and little adventurer of the tribe, always seemed to be at the center of attention. Unlike the other quiet and composed Northern Valers, he was full of vigor and imagination. Thanks to the warrior tradition of Northern Vale, Popol mastered the art of spear-throwing since his childhood. He often joined the adults in their hunting and returned with a cart full of prey.
+
+Listening to the adults singing songs about legendary heroes after drinking was his favorite pastime. He dreamt of becoming one of them and also have his name sung by others like Popol the Fearless.
+
+However, his tribesmen didn't take his ambition seriously and laughed about it as some childish daydream. Popol apparently couldn't stand that. In order to impress the others, he pulled all kinds of well-schemed pranks on them, resulting only in the villagers, especially kids, seeing him as a freak and stayed away from him.
+
+The more alienated he was, the more eager he became to draw their attention by pulling even more pranks. However, that kept achieving opposite effects. In the end he had no friends left.
+
+Alone and desperate, he decided to do something extraordinary to reverse his image once and for all.
+
+On a dark night, Popol left the village and ventured into the mountains. He planned to kill a ferocious frost wolf all by himself to impress the others.
+
+He stumbled into the thick forest and investigated his surroundings curiously. He lost orientation in the dark and fell into a trap.
+
+The first thing he saw at the bottom of the hole was a pair of green glowing eyes, which scared him off his feet. But when moonlight shone into the trap, he saw the owner of the eyes - a trapped frost wolf whom he later gave the name Kupa. One of its front feet was clamped by a beast trap and due to starvation, it could barely move.
+
+Popol could have killed Kupa there and then, but when he raised his spear, he saw the same loneliness in Kupa's eyes. If he killed Kupa, he would be completely alone in the darkness of the trap. Hesitantly, he put down the spear and tried to help Kupa.
+
+At first they were defensive and hostile towards other . But in time, the two lonely souls finally lowered their guard and regarded the other as the same kind. The beast trap became the bridge of their friendship. And perhaps due to their loneliness, Popol treated Kupa as a listener and playmate. He even playfully threw a snow ball on its head.
+
+But at this point, Kupa was almost starving to death. Popol hesitated for a while before sharing the food he carried with the dying Kupa.
+
+However, Popol decided to feed Kupa and Kupa was eventually saved from starvation. In its mind, all humans were cold and ruthless like the hunters. It is always a life-and-death situation between them and the frost wolves. But Popol was different. Having been hunted alone in the forest since it was born, Kupa felt kindness and warmth for the first time from Popol.
+
+Days passed, and the two formed a subtle friendship. But the first visitors were not people coming to rescue them, but a group of vultures. They flocked to the trap and began to attack. Popol threw spears at the vultures, but he couldn't fend them off while Kupa could only fight aimlessly with one free paw.
+
+Under the continuous harassment of the vultures, they were becoming the birds' meal. It was at this time of danger, Popol made a remarkable decision - he threw down the spear and with all his strength, tore open the beast trap, in order to help Kupa escape. With his back exposed, he was caught by a vulture and lifted off the trap in mid air. Just as Popol's hope was lost, a thundering roar broke out. Kupa leapt out of the pit and bit the vulture, freeing Popol from its grasp.
+
+Now, with both fightingd side by side, Popol and Kupa demonstrate incredible synergy and repelled all the vultures for good. Henceforth, they became best partners in adventure.
+
+They travelled the frozen land and together, began a new chapter of adventure.
 
 **How much is a boost on Popol and Kupa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -484,7 +472,7 @@ Tier C, #111 of 133 heroes and #21 among marksmen. The tier counts how often the
 
 What is the best build for Popol and Kupa?
 
-The most popular ranked build: Sea Halberd, Windtalker and Blade of Despair as core items, the Assassin emblem with Thrill, Weapons Master and Quantum Charge, and Flicker. It wins 52.91% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Sea Halberd, Windtalker and Blade of Despair first win 52.91% of matches.
 
 When was Popol and Kupa last changed?
 

@@ -88,7 +88,7 @@ export function rateHeroes(list, key = DEFAULT_RANK) {
   return sorted;
 }
 
-export function heroGuides(data, academy = null, storyFallbacks = {}, { play = null, comboRu = {}, cases = {}, skins = null, patches = null } = {}) {
+export function heroGuides(data, academy = null, storyFallbacks = {}, { play = null, comboRu = {}, cases = {}, skins = null, patches = null, fullBuilds = null, catalogItems = null, lore = null } = {}) {
   const heroes = rateHeroes(data.heroes);
   const acad = academy?.heroes || {};
   const dict = academy || { items: {}, spells: {}, talents: {}, emblems: {} };
@@ -166,11 +166,14 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
   };
   const skillNo = (index, total, lang) => index === 0 ? (lang === 'en' ? 'Passive' : 'Пассивный') : index === total - 1 ? (lang === 'en' ? 'Ultimate' : 'Ультимейт') : (lang === 'en' ? `Skill ${index}` : `${index}-й навык`);
   // Official skill text arrives as plain lines: bold the lead-in ("Name": ...) and turn the placeholder level into words.
-  const skillText = (desc, lang) => String(desc || '').replace(/\s*\*\s*Hero Level/gi, lang === 'en' ? ' × hero level' : ' × ур. героя').replace(/Hero Level/gi, lang === 'en' ? 'hero level' : 'ур. героя')
+  // Attribute icons the game puts in skill texts (⟦1005⟧ from scripts/heroes-academy.mjs): a small label like the in-game icon.
+  const STAT_CODES = { 1005: ['ОЗ', 'HP'], 1997: ['ОЗ', 'HP'], 1998: ['макс. ОЗ', 'Max HP'], 1020: ['физ. атака', 'Physical Attack'], 1030: ['маг. сила', 'Magic Power'], 1060: ['физ. защита', 'Physical Defense'], 1070: ['маг. защита', 'Magic Defense'], 1999: ['гибр. защита', 'Hybrid Defense'] };
+  const statIcons = (html, lang) => html.replace(/⟦(\d{4})⟧/g, (_, code) => STAT_CODES[code] ? `<span class="stat-ico">${STAT_CODES[code][lang === 'en' ? 1 : 0]}</span>` : '');
+  const skillText = (desc, lang) => statIcons(String(desc || '').replace(/\s*\*\s*Hero Level/gi, lang === 'en' ? ' × hero level' : ' × ур. героя').replace(/Hero Level/gi, lang === 'en' ? 'hero level' : 'ур. героя')
     .split(/\n+/).filter(Boolean).map(line => {
       const lead = line.match(/^([^"\n:]{0,32}"[^"]{2,42}"|[^"\n:]{3,42}):\s+(.*)$/s);
       return lead ? `<p><strong>${esc(lead[1].replace(/"/g, ''))}:</strong> ${esc(lead[2])}</p>` : `<p>${esc(line)}</p>`;
-    }).join('');
+    }).join(''), lang);
   // Builds from the Academy API: most picked first; a build far below the hero's other builds is a data outlier (e.g. 32% against 55%).
   const buildsOf = ac => {
     const list = [...(ac?.builds || [])].sort((a, b) => b.pick - a.pick);
@@ -179,6 +182,99 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     return clean.length ? clean : list;
   };
 
+  // ---------- Full builds (content/hero-builds.json, scripts/hero-builds.mjs) ----------
+  // Six items in buying order, emblem, three talents and a spell; names and icons come from the in-game Academy dictionary.
+  const normKey = text => String(text || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const keyed = obj => { const map = {}; for (const [id, entry] of Object.entries(obj || {})) if (entry?.en) map[normKey(entry.en)] = { ...entry, id }; return map; };
+  const itemKey = keyed(dict.items), talentKey = keyed(dict.talents), emblemKey = keyed(dict.emblems), spellKey = keyed(dict.spells);
+  // The shop catalog (content/items.json) has boots, parts and every item page; its slugs differ slightly from the source's.
+  for (const item of catalogItems || []) { const entry = { en: item.en, ru: item.ru, slug: item.slug, kind: item.kind, icon: `/images/mlbb/items/${item.id}.webp`, id: item.id }; itemKey[normKey(item.en)] ||= entry; itemKey[normKey(item.slug)] ||= entry; }
+  // A finished item (not a part such as Dagger or Vitality Crystal); boots with a blessing count as finished.
+  const kindById = Object.fromEntries((catalogItems || []).map(item => [String(item.id), item.kind]));
+  const isFinal = item => kindById[String(item.id)] === 'final' || (/boots/i.test(item.en) && !/^boots$/i.test(item.en));
+  itemKey.haassclaws ||= itemKey.haasclaws; talentKey.weaponmaster ||= talentKey.weaponsmaster;
+  // Boots with a roam blessing or a Retribution upgrade are shown as the base boots.
+  const baseItem = slug => itemKey[normKey(slug)] || itemKey[normKey(String(slug).replace(/^(flame|ice|bloody)-hunters-/, '').replace(/-(conceal|encourage|favor|dire-hit)$/, ''))] || null;
+  const kitOf = raw => ({ ...raw, items: raw.items.map(baseItem).filter(Boolean), emblem: raw.emblem ? emblemKey[normKey(raw.emblem)] || null : null,
+    talents: (raw.talents || []).map(slug => talentKey[normKey(slug)]).filter(Boolean), spell: raw.spell ? spellKey[normKey(raw.spell)] || null : null });
+  const fullOf = hero => {
+    const record = fullBuilds?.[hero.slug];
+    if (!record) return { builds: [], pros: [] };
+    const fresh = record.builds.filter(build => !build.stale);
+    const pool = (fresh.length ? fresh : record.builds).map(kitOf).filter(build => build.items.length >= 5)
+      .sort((a, b) => (a.source === 'curated' ? 0 : 1) - (b.source === 'curated' ? 0 : 1));
+    const seen = new Set();
+    const builds = pool.filter(build => { const key = build.items.map(item => item.id).join(','); if (seen.has(key)) return false; seen.add(key); return true; }).slice(0, 4);
+    const pros = record.pros.map(kitOf).filter(pro => pro.items.filter(isFinal).length >= 5).sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 6);
+    return { builds, pros };
+  };
+  // A short Russian label from the build's English title: lane, then what the build is for.
+  const BUILD_WORDS = [
+    [/encourage/i, 'Поощрение', 'Encourage'], [/conceal/i, 'Маскировка', 'Conceal'], [/favor/i, 'Благосклонность', 'Favor'], [/dire ?hit/i, 'Острый удар', 'Dire Hit'],
+    [/anti[- ]?basic/i, 'против базовых атак', 'anti basic attacks'], [/anti[- ]?(heal|sustain)/i, 'против лечения', 'anti healing'], [/anti[- ]?(magic|mage)/i, 'против магов', 'anti magic'],
+    [/anti[- ]?(burst|assassin|dive)/i, 'против взрывного урона', 'anti burst'], [/anti[- ]?crit/i, 'против крита', 'anti crit'], [/anti[- ]?(physical|phys)/i, 'против физического урона', 'anti physical'],
+    [/burst/i, 'взрывной урон', 'burst'], [/crit/i, 'крит', 'crit'], [/attack ?speed|\bas\b/i, 'скорость атаки', 'attack speed'], [/penetrat|\bpen\b/i, 'проникновение', 'penetration'],
+    [/hybrid/i, 'гибрид', 'hybrid'], [/frontline|tank|durab|defen|bruiser/i, 'живучесть', 'durability'], [/sustain|lifesteal|spell ?vamp|drain/i, 'вампиризм', 'sustain'],
+    [/control|\bcc\b|lockdown/i, 'контроль', 'control'], [/pick-?off|gank|catch/i, 'ловля', 'pick-off'], [/teamfight/i, 'командные бои', 'teamfights'], [/split|push/i, 'пуш', 'push'],
+    [/poke|range/i, 'урон издалека', 'poke'], [/early|snowball/i, 'ранний темп', 'early game'], [/late|scal/i, 'поздняя игра', 'late game'], [/cooldown|\bcdr\b/i, 'перезарядка', 'cooldown'],
+    [/utility|aura|heal|protect|peel/i, 'помощь команде', 'utility'], [/damage|dps|offens|aggress|carry/i, 'урон', 'damage']
+  ];
+  const laneLabel = (lane, lang) => { const value = String(lane || ''); const key = /roam/i.test(value) ? 'Roam' : /jungl/i.test(value) ? 'Jungle' : /gold/i.test(value) ? 'Gold Lane' : /exp/i.test(value) ? 'EXP Lane' : /mid/i.test(value) ? 'Mid Lane' : null; return key ? (lang === 'en' ? LANE_SHORT[key][1] : LANE_SHORT[key][0]) : ''; };
+  const buildLabel = (build, lang) => {
+    const words = [];
+    for (const [pattern, ru, en] of BUILD_WORDS) if (pattern.test(build.title) && words.length < 2) { const word = lang === 'en' ? en : ru; if (!words.includes(word)) words.push(word); }
+    const lane = laneLabel(build.lane, lang);
+    const rest = words.length ? words.join(', ') : (lang === 'en' ? 'standard' : 'стандарт');
+    return lane ? `${lane} · ${rest}` : rest.charAt(0).toUpperCase() + rest.slice(1);
+  };
+  const gold = (value, lang) => new Intl.NumberFormat(lang === 'en' ? 'en-US' : 'ru-RU').format(value).replace(/\u00a0/g, ' ');
+  const kitItem = (item, lang, index) => {
+    const inner = `${index != null ? `<i aria-hidden="true">${index + 1}</i>` : ''}<img src="${item.icon}" width="72" height="72" alt="" loading="lazy" decoding="async"><span>${esc(lang === 'en' ? item.en : item.ru)}</span>`;
+    return item.slug ? `<a class="kit__item" href="/items/${item.slug}.html">${inner}</a>` : `<div class="kit__item">${inner}</div>`;
+  };
+  const kitChip = (entry, lang, round = false) => entry ? `<span class="kit__chip${round ? ' kit__chip--round' : ''}"><img src="${entry.icon}" width="40" height="40" alt="" loading="lazy" decoding="async"><span>${esc(lang === 'en' ? entry.en : entry.ru)}</span></span>` : '';
+  const kitCard = (build, lang, index) => {
+    const t = (ru, en) => lang === 'en' ? en : ru;
+    const facts = [build.cost ? `${gold(build.cost, lang)} ${t('золота', 'gold')}` : '', build.stale ? t('из прошлого патча', 'from a previous patch') : build.patch ? t(`патч ${build.patch}`, `patch ${build.patch}`) : ''].filter(Boolean).join(' · ');
+    return `<article class="kit" data-build="${index}"${index ? ' hidden' : ''}>
+      <header class="kit__head"><h3>${esc(buildLabel(build, lang))}</h3>${facts ? `<p>${facts}</p>` : ''}</header>
+      <ol class="kit__items" aria-label="${t('Предметы по порядку покупки', 'Items in buying order')}">${build.items.map((item, i) => `<li>${kitItem(item, lang, i)}</li>`).join('')}</ol>
+      <div class="kit__foot">
+        ${build.emblem ? `<section class="kit__emblem"><h4>${t('Эмблема и таланты', 'Emblem and talents')}</h4><div class="tree tree--kit">${gear(build.emblem, lang, 'round')}<svg class="tree__lines" viewBox="0 0 64 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 50H16M16 50C36 50 36 16.67 64 16.67M16 50H64M16 50C36 50 36 83.33 64 83.33"/></svg><ul class="tree__leaves">${build.talents.map(talent => `<li>${gear(talent, lang, 'leaf')}</li>`).join('')}</ul></div></section>` : ''}
+        ${build.spell ? `<section class="kit__spell"><h4>${t('Заклинание', 'Battle spell')}</h4>${gear(build.spell, lang, 'round')}</section>` : ''}
+      </div>
+    </article>`;
+  };
+  const EVENT_WORDS = [[/Grand Finals?/g, 'гранд-финал'], [/Upper Bracket Finals?/g, 'финал верхней сетки'], [/Upper Bracket Semi[- ]?Finals?/g, 'полуфинал верхней сетки'], [/Upper Bracket Quarter[- ]?Finals?/g, 'четвертьфинал верхней сетки'],
+    [/Lower Bracket Finals?/g, 'финал нижней сетки'], [/Lower Bracket Semi[- ]?Finals?/g, 'полуфинал нижней сетки'], [/Lower Bracket Quarter[- ]?Finals?/g, 'четвертьфинал нижней сетки'], [/Lower Bracket Round (\d+)/g, 'нижняя сетка, раунд $1'],
+    [/Semi[- ]?Finals?/g, 'полуфинал'], [/Quarter[- ]?Finals?/g, 'четвертьфинал'], [/Finals?/g, 'финал'], [/Playoffs?/g, 'плей-офф'], [/Regular Season/g, 'регулярный сезон'],
+    [/Round (\d+) Match (\d+)/g, 'раунд $1, матч $2'], [/Round (\d+)/g, 'раунд $1'], [/Week (\d+) Day (\d+)/g, 'неделя $1, день $2'], [/Week (\d+)/g, 'неделя $1'], [/Day (\d+)/g, 'день $1'], [/Match (\d+)/g, 'матч $1'],
+    [/ Season (\d+)/g, ', сезон $1'], [/Season (\d+)/g, 'сезон $1'], [/\bIndonesia\b/g, 'Индонезия'], [/\bPhilippines\b/g, 'Филиппины'], [/\bMalaysia\b/g, 'Малайзия'], [/\bCambodia\b/g, 'Камбоджа'], [/\bSingapore\b/g, 'Сингапур'], [/\bMyanmar\b/g, 'Мьянма']];
+  const eventRu = text => { let out = String(text || ''); for (const [pattern, ru] of EVENT_WORDS) out = out.replace(pattern, ru); return out.replace(/ · /g, ' · '); };
+  const proRow = (pro, lang) => {
+    const t = (ru, en) => lang === 'en' ? en : ru;
+    const [y, m, d] = String(pro.date || '').split('-').map(Number);
+    const when = y ? (lang === 'en' ? `${MONTHS_EN[m - 1]} ${d}, ${y}` : `${d} ${MONTHS_RU[m - 1]} ${y}`) : '';
+    const icon = (entry, cls = '') => `<img${cls ? ` class="${cls}"` : ''} src="${entry.icon}" width="40" height="40" alt="${esc(lang === 'en' ? entry.en : entry.ru)}" title="${esc(lang === 'en' ? entry.en : entry.ru)}" loading="lazy" decoding="async">`;
+    return `<li class="pro">
+      <div class="pro__who"><b>${esc(pro.player)}</b><span>${esc(pro.team)}</span></div>
+      <div class="pro__event"><span>${esc(lang === 'en' ? pro.event : eventRu(pro.event))}</span>${when ? `<time datetime="${pro.date}">${when}</time>` : ''}</div>
+      <ul class="pro__items" aria-label="${t('Предметы', 'Items')}">${pro.items.map(item => `<li>${icon(item)}</li>`).join('')}</ul>
+      <div class="pro__emblem">${pro.emblem ? icon(pro.emblem, 'pro__emblem-main') : ''}${pro.talents.length ? `<span class="pro__talents">${pro.talents.map(talent => icon(talent)).join('')}</span>` : ''}</div>
+      <div class="pro__kda">${pro.kda != null ? `<b>${fmt(pro.kda, lang, 1)}</b><small>KDA</small>` : ''}</div>
+    </li>`;
+  };
+
+  // Places: the tier list and every ranking list the hero is in, as "№1 among roamers, of 34".
+  const placesOf = (hero, lang) => {
+    const t = (ru, en) => lang === 'en' ? en : ru;
+    const lists = LIST_DEFS.map(def => ({ def, set: members(def, heroes) })).filter(({ set }) => set.some(item => item.slug === hero.slug));
+    const items = [[localizedHub(lang), hero.rank, heroes.length, t('в тир-листе', 'in the tier list')],
+      ...lists.map(({ def, set }) => [listUrl(def), set.findIndex(item => item.slug === hero.slug) + 1, set.length, lang === 'en' ? `among ${def.en.nom}` : `среди ${def.ru.gen}`])];
+    return `<ul class="sheet__ranks">${items.map(([href, place, total, text]) => `<li><a href="${href}"${place <= 3 ? ' data-top' : ''}><b>${lang === 'en' ? '#' : '№'}${place}</b><span>${text}<small>${t('из', 'of')} ${total}</small></span></a></li>`).join('')}</ul>`;
+  };
+  const localizedHub = () => '/heroes/';
+
   const pages = heroes.map(hero => {
     const strong = [...hero.strongAgainst].sort((a, b) => bySlug[b].pick - bySlug[a].pick).slice(0, 10);
     const counterNames = lang => hero.counters.map(slug => name(bySlug[slug], lang));
@@ -186,6 +282,28 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     const roleRank = role => withRole(role).findIndex(item => item.slug === hero.slug) + 1;
     const laneAt = { 'EXP Lane': ['на линии опыта', 'in the EXP Lane'], 'Gold Lane': ['на линии золота', 'in the Gold Lane'], 'Mid Lane': ['на средней линии', 'in the Mid Lane'], Jungle: ['в лесу', 'in the jungle'], Roam: ['в роуме', 'on roam'] };
     const similar = byScore(heroes.filter(other => other.slug !== hero.slug && other.roles[0] === hero.roles[0] && other.lanes.some(lane => hero.lanes.includes(lane)))).slice(0, 8);
+    // Overview summary: the build, who counters the hero, the last patch change (or the best teammates).
+    const overviewTop = (hero, lang) => {
+      const t = (ru, en) => lang === 'en' ? en : ru;
+      const build = fullOf(hero).builds[0];
+      if (!build) return '';
+      return `<div class="ov-card ov-wide"><h3>${t(`Сборка на ${acc(hero)}`, `${hero.en} build`)}<a href="#build">${t('Все сборки', 'All builds')}</a></h3>
+        <div class="ov-build"><ol class="kit__items">${build.items.map(item => `<li>${kitItem(item, lang)}</li>`).join('')}</ol>
+        <div class="ov-build__side">${kitChip(build.emblem, lang, true)}${kitChip(build.spell, lang)}</div></div></div>`;
+    };
+    const faces = (slugs, lang, values = {}) => `<ul class="ov-faces">${slugs.filter(slug => bySlug[slug]).map(slug => `<li><a href="/heroes/${slug}.html"><img src="/images/heroes/${slug}.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><span>${esc(name(bySlug[slug], lang))}</span>${values[slug] ? `<small>${values[slug]}</small>` : ''}</a></li>`).join('')}</ul>`;
+    const overviewBottom = (hero, lang) => {
+      const t = (ru, en) => lang === 'en' ? en : ru;
+      const ac = acad[hero.slug];
+      const cards = [];
+      if (hero.counters.length) cards.push(`<div class="ov-card"><h3>${t(`Кто контрит ${acc(hero)}`, `Who counters ${hero.en}`)}<a href="#draft">${t('Все контрпики', 'All counters')}</a></h3>${faces(hero.counters, lang)}</div>`);
+      const patch = patches?.heroSummary?.(hero, lang);
+      if (patch) cards.push(`<div class="ov-card"><h3>${t('Изменения в патчах', 'Patch changes')}<a href="#patches">${t('Вся история', 'Full history')}</a></h3>${patch}</div>`);
+      const allies = (ac?.allies || []).filter(ally => bySlug[ally.slug]);
+      if (cards.length < 2 && allies.length) cards.push(`<div class="ov-card"><h3>${t(`С кем ${hero.ru} выигрывает чаще`, `Best teammates for ${hero.en}`)}</h3>${faces(allies.map(ally => ally.slug), lang, Object.fromEntries(allies.map(ally => [ally.slug, `+${fmt(ally.plus, lang, 1)}%`])))}</div>`);
+      if (cards.length === 1) cards[0] = cards[0].replace('<div class="ov-card">', '<div class="ov-card ov-wide">');
+      return cards.join('');
+    };
     const body = lang => {
       const en = lang === 'en';
       const t = (ru, english) => en ? english : ru;
@@ -202,19 +320,25 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       const high = ranksOk ? Math.max(...RANK_ROWS.map(([key]) => hero.byRank[key])) : 0;
       const floor = Math.floor(Math.min(low, 48) / 2) * 2 - 2, ceil = Math.ceil(Math.max(high, 52) / 2) * 2 + 2;
       const barHeight = value => Math.round(((value - floor) / (ceil - floor)) * 100);
-      const ranksHTML = ranksOk ? `<div class="ov-card"><h3>${t('Победы по рангам, 30 дней', 'Win rate by rank, 30 days')}</h3><ol class="rank-bars" style="--mid:${barHeight(50)}%">${RANK_ROWS.map(([key, img, ru, english]) => `<li><strong>${fmt(hero.byRank[key], lang, 1)}%</strong><span class="rank-bars__col"><i style="height:${barHeight(hero.byRank[key])}%" data-above="${hero.byRank[key] >= 50}"></i></span><img src="/images/ranks/${img}.webp" width="40" height="40" alt="" loading="lazy"><span>${t(ru, english)}</span></li>`).join('')}</ol><p class="rank-bars__note">${t('Пунктир: 50% побед', 'Dashed line: 50% win rate')}</p></div>` : '';
+      const ranksHTML = ranksOk ? `<div class="ov-card"><h3>${t('Победы по рангам, 30 дней', 'Win rate by rank, 30 days')}</h3><ol class="rank-bars" style="--mid:${barHeight(50)}%">${RANK_ROWS.map(([key, img, ru, english]) => `<li><strong>${fmt(hero.byRank[key], lang, 1)}%</strong><span class="rank-bars__col"><i style="height:${barHeight(hero.byRank[key])}%" data-above="${hero.byRank[key] >= 50}"></i></span><img src="/images/ranks/${img}.webp" width="40" height="40" alt="" loading="lazy"><span>${t(ru, english)}</span></li>`).join('')}</ol></div>` : '';
       const similarHTML = similar.length ? `<div class="ov-card ov-wide"><h3>${t(`Другие ${ROLE[hero.roles[0]].plural} этой линии`, `More ${ROLE[hero.roles[0]].enPlural} on this lane`)}</h3><div class="banners">${similar.map(other => banner(other.slug, lang)).join('')}</div></div>` : '';
-      // Where the hero stands in the ranking lists (jungle, marksmen, ...): each one links to its list.
-      const places = LIST_DEFS.map(def => ({ def, set: members(def, heroes) })).filter(({ set }) => set.some(item => item.slug === hero.slug));
-      const placesHTML = places.length ? `<div class="ov-card ov-wide"><h3>${t('Места в рейтингах', 'Places in the rankings')}</h3><ul class="ov-places">${places.map(({ def, set }) => `<li><a href="${listUrl(def)}"><span>${def[lang].h1}</span><b>${set.findIndex(item => item.slug === hero.slug) + 1} ${t('из', 'of')} ${set.length}</b></a></li>`).join('')}</ul></div>` : '';
-      add('overview', t('Обзор', 'Overview'), `<div class="ov-grid">${metersHTML}${ranksHTML}${similarHTML}${placesHTML}</div>`);
+      add('overview', t('Обзор', 'Overview'), `<div class="ov-grid">${overviewTop(hero, lang)}${metersHTML}${ranksHTML}${overviewBottom(hero, lang)}${similarHTML}</div>`);
 
+      // Build tab: complete builds first, then what ranked players build most (in-game statistics), then the pros.
       const builds = buildsOf(ac);
-      if (builds.length) {
-        const buildLane = { exp: 'EXP Lane', gold: 'Gold Lane', mid: 'Mid Lane', jungle: 'Jungle', roam: 'Roam' }[ac.lane];
-        const lane = LANE[buildLane]?.[lang];
-        const switcher = builds.length > 1 ? `<div class="build-switch" role="group" aria-label="${t('Выбор сборки', 'Choose a build')}" hidden>${builds.map((build, i) => `<button type="button" data-pick-build="${i}" aria-pressed="${i === 0}">${t('Сборка', 'Build')} ${i + 1}</button>`).join('')}</div>` : '';
-        add('build', t('Сборка', 'Build'), `${switcher}<div class="builds">${builds.map((build, i) => buildCard(build, lang, i)).join('')}</div>`);
+      const full = fullOf(hero);
+      if (full.builds.length || builds.length) {
+        const parts = [];
+        if (full.builds.length) {
+          const switcher = full.builds.length > 1 ? `<div class="build-switch" role="group" aria-label="${t('Выбор сборки', 'Choose a build')}" hidden>${full.builds.map((build, i) => `<button type="button" data-pick-build="${i}" aria-pressed="${i === 0}">${t('Сборка', 'Build')} ${i + 1}<small>${esc(buildLabel(build, lang).split(' · ').pop())}</small></button>`).join('')}</div>` : '';
+          parts.push(`${switcher}<div class="builds">${full.builds.map((build, i) => kitCard(build, lang, i)).join('')}</div>`);
+        }
+        if (!full.builds.length && builds.length) {
+          const switcher = builds.length > 1 ? `<div class="build-switch" role="group" aria-label="${t('Выбор сборки', 'Choose a build')}" hidden>${builds.map((build, i) => `<button type="button" data-pick-build="${i}" aria-pressed="${i === 0}">${t('Сборка', 'Build')} ${i + 1}</button>`).join('')}</div>` : '';
+          parts.push(`${switcher}<div class="builds">${builds.map((build, i) => buildCard(build, lang, i)).join('')}</div>`);
+        }
+        if (full.pros.length) parts.push(`<section class="kit-block"><h3>${t(`Сборки профи на ${acc(hero)}`, `Pro ${hero.en} builds`)}</h3><p>${t('Что собирали игроки MPL в недавних матчах.', 'What MPL players bought in recent games.')}</p><ul class="pro-list">${full.pros.map(pro => proRow(pro, lang)).join('')}</ul></section>`);
+        add('build', t(`Сборка на ${acc(hero)}`, `${hero.en} build`), parts.join(''), t('Сборка', 'Build'));
       }
 
       const skills = ac?.skills?.[lang] || [];
@@ -238,13 +362,15 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       const lowest = when ? Math.floor((Math.min(48, ...when.rows.map(row => row[2])) - 1) / 2) * 2 : 0;
       const highest = when ? Math.ceil((Math.max(52, ...when.rows.map(row => row[2])) + 1) / 2) * 2 : 100;
       const height = value => Math.round((value - lowest) / (highest - lowest) * 100);
-      const whenHTML = when ? `<div class="ov-card howto__when"><h3>${t('Когда сильнее всего', 'When strongest')}</h3><p>${when.text}</p><ol class="time-bars" style="--mid:${height(50)}%">${when.rows.map(row => `<li><strong>${fmt(row[2], lang, 1)}</strong><span class="rank-bars__col"><i style="height:${height(row[2])}%" data-above="${row[2] >= 50}"></i></span><span>${when.span(row)}</span></li>`).join('')}</ol><p class="rank-bars__note">${t('Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%', 'Win rate % by match length in minutes, all ranks. Dashed line: 50%')}</p></div>` : '';
+      const whenHTML = when ? `<div class="ov-card howto__when"><h3>${t('Когда сильнее всего', 'When strongest')}</h3><p>${when.text}</p><ol class="time-bars" style="--mid:${height(50)}%">${when.rows.map(row => `<li><strong>${fmt(row[2], lang, 1)}</strong><span class="rank-bars__col"><i style="height:${height(row[2])}%" data-above="${row[2] >= 50}"></i></span><span>${when.span(row)} ${t('мин', 'min')}</span></li>`).join('')}</ol></div>` : '';
       const orderHTML = order.length ? `<div class="ov-card howto__order"><h3>${t('Приоритет прокачки', 'Level-up priority')}</h3><ol class="level-order">${order.map(n => `<li><img src="${skills[n].icon}" width="40" height="40" alt="" loading="lazy" decoding="async"><span>${esc(skills[n].name)}</span></li>`).join('')}</ol></div>` : '';
       if (comboHTML || whenHTML) add('howto', t(`Как играть за ${acc(hero)}`, `How to play ${hero.en}`), `<div class="howto">${comboHTML}<div class="howto__side">${whenHTML}${orderHTML}</div></div>`, t('Как играть', 'How to play'));
       const group = (title, slugs, tone) => `<section class="band band--${tone}"><h3>${title}</h3><div class="banners">${slugs.map(slug => banner(slug, lang, tone)).join('')}</div></section>`;
       const groups = [];
       if (hero.counters.length) groups.push(group(t(`Кто контрит ${acc(hero)}`, `Who counters ${hero.en}`), hero.counters, 'bad'));
       if (strong.length) groups.push(group(t(`Кого контрит ${hero.ru}`, `Who ${hero.en} counters`), strong.slice(0, 10), 'good'));
+      const mates = (ac?.allies || []).filter(ally => bySlug[ally.slug]);
+      if (mates.length) groups.push(`<section class="band band--mates"><h3>${t(`С кем ${hero.ru} выигрывает чаще`, `Best teammates for ${hero.en}`)}</h3><p>${t('Прибавка к проценту побед, когда этот герой в команде, 30 дней.', 'Win rate gain with this hero on the team, 30 days.')}</p>${faces(mates.map(ally => ally.slug), lang, Object.fromEntries(mates.map(ally => [ally.slug, `+${fmt(ally.plus, lang, 1)}%`])))}</section>`);
       if (groups.length) add('draft', t(`Контрпики ${gen(hero)}`, `${hero.en} counters`), `<div class="bands">${groups.join('')}</div>`, t('Контрпики', 'Counters'));
       // Skins: the newest ones as cards, each opens its page in the /skins/ section.
       const heroSkins = skins?.byHero?.[hero.slug] || [];
@@ -256,34 +382,43 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
 
       // Patches: this hero's balance changes on the live server and what the test server is preparing (scripts/patch-pages.mjs).
       if (patches) { const tab = patches.heroTab(hero, lang); add('patches', tab.title, tab.inner, tab.tab); }
-      const official = `https://www.mobilelegends.com/hero/detail?heroid=${ac?.id || heroes.length + 1 - hero.releaseOrder}`;
-      const fallback = storyFallbacks[hero.slug];
-      const loreSource = ac?.lore || (fallback ? `https://kazukiofficial.com/stories/${fallback}` : '');
-      const sourceName = ac?.lore ? t('Официальный сайт Mobile Legends', 'Official Mobile Legends site') : t('Kazuki Official, английский', 'Kazuki Official');
-      add('lore', t('История', 'Lore'), `<div class="arena-lore">
-        ${ac?.story?.[lang] ? `<blockquote>${esc(ac.story[lang])}</blockquote>` : ''}
-        ${loreSource ? `<a class="arena-lore-primary" href="${esc(loreSource)}" target="_blank" rel="noopener">${t('Читать полную историю', 'Read the full story')} <span aria-hidden="true">↗</span></a><small>${sourceName}</small>` : ''}
-        <a class="arena-lore-official" href="${official}" target="_blank" rel="noopener">${t('Характеристики на сайте игры', 'Hero stats on the game site')} <span aria-hidden="true">↗</span></a></div>`);
+      // Story: the short official line, then the full story (content/hero-lore: English original, Russian translation).
+      // Nothing links out: the whole story is here. Without a Russian translation the Russian page keeps the short line.
+      const short = ac?.story?.[lang] || '';
+      const story = lore?.[lang]?.[hero.slug];
+      const quote = story?.quote ? `<blockquote class="lore__quote">${esc(story.quote)}</blockquote>` : '';
+      if (short || story) add('lore', t(`История ${gen(hero)}`, `${hero.en} story`), `<article class="lore">${quote}${short ? `<p class="lore__lead">${esc(short)}</p>` : ''}${story ? story.paragraphs.map(text => `<p>${esc(text)}</p>`).join('') : ''}</article>`, t('История', 'Story'));
       const heroName = en ? hero.en : `«${hero.ru}»`;
       const wanted = ['overview', 'build', 'howto', 'skills', 'patches', 'draft', 'skins', 'lore'];
       sections.sort((a, b) => wanted.indexOf(a.id) - wanted.indexOf(b.id));
       return `<nav class="atlas-nav" aria-label="${t('Разделы профиля', 'Profile sections')}">${sections.map(({ id, tab }, i) => `<a href="#${id}"${i === 0 ? ' aria-current="location"' : ''}>${tab}</a>`).join('')}</nav>
         <div class="atlas-chapters">${sections.map(({ id, title, inner }) => section(id, title, inner)).join('')}</div>
         <aside class="hero-cta"><div><strong>${t(`Сколько стоит буст на герое ${heroName}?`, `How much is a boost on ${hero.en}?`)}</strong><span>${t('Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.', "A booster can raise the hero's rating for the server top. The calculator shows the price.")}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>
-        <script src="/js/hero-profile.js?v=5" defer></script>`;
+        <script src="/js/hero-profile.js?v=6" defer></script>`;
     };
     const buildFaq = lang => {
       const en = lang === 'en';
       const ac = acad[hero.slug];
-      const build = buildsOf(ac)[0];
-      if (!build) return [];
-      const itemNames = build.items.map(id => dict.items[id]).filter(Boolean).map(entry => en ? entry.en : entry.ru);
-      const talentNames = build.talents.map(id => dict.talents[id]).filter(Boolean).map(entry => en ? entry.en : entry.ru);
-      const emblem = dict.emblems[build.emblem], spell = dict.spells[build.spell];
+      const core = buildsOf(ac)[0];
+      const full = fullOf(hero).builds[0];
+      const nameOf = entry => en ? entry.en : entry.ru;
+      const quote = list => list.map(text => en ? text : `«${text}»`);
+      if (full) {
+        const items = quote(full.items.map(nameOf));
+        const talents = quote(full.talents.map(nameOf));
+        const tail = core ? (en ? ` Ranked players who build ${join(core.items.map(id => dict.items[id]).filter(Boolean).map(nameOf), 'en')} first win ${pct(core.win, 'en')} of matches.` : ` В рейтинге с ключевыми предметами ${join(quote(core.items.map(id => dict.items[id]).filter(Boolean).map(nameOf)), 'ru')} выигрывают ${pct(core.win, 'ru')} матчей.`) : '';
+        return [[en ? `What is the best build for ${hero.en}?` : `Какая сборка на ${acc(hero)} лучшая?`,
+          en ? `A full build: ${join(items, 'en')}${full.emblem ? `, the ${full.emblem.en} emblem${talents.length ? ` with ${join(talents, 'en')}` : ''}` : ''}${full.spell ? ` and ${full.spell.en}` : ''}.${tail}`
+             : `Полная сборка: ${join(items, 'ru')}${full.emblem ? `; ${full.emblem.ru.toLowerCase()}${talents.length ? ` с талантами ${join(talents, 'ru')}` : ''}` : ''}${full.spell ? `; заклинание «${full.spell.ru}»` : ''}.${tail}`]];
+      }
+      if (!core) return [];
+      const itemNames = core.items.map(id => dict.items[id]).filter(Boolean).map(nameOf);
+      const talentNames = core.talents.map(id => dict.talents[id]).filter(Boolean).map(nameOf);
+      const emblem = dict.emblems[core.emblem], spell = dict.spells[core.spell];
       if (!itemNames.length || !emblem || !spell) return [];
       return [[en ? `What is the best build for ${hero.en}?` : `Какая сборка на ${acc(hero)} лучшая?`,
-        en ? `The most popular ranked build: ${join(itemNames, 'en')} as core items, the ${emblem.en} emblem with ${join(talentNames, 'en')}, and ${spell.en}. It wins ${pct(build.win, 'en')} of matches.`
-           : `Самая популярная сборка в рейтинге: ключевые предметы ${join(itemNames.map(n => `«${n}»`), 'ru')}, ${emblem.ru.toLowerCase()} с талантами ${join(talentNames.map(n => `«${n}»`), 'ru')} и заклинание «${spell.ru}». С ней выигрывают ${pct(build.win, 'ru')} матчей.`]];
+        en ? `The most popular ranked build: ${join(itemNames, 'en')} as core items, the ${emblem.en} emblem with ${join(talentNames, 'en')}, and ${spell.en}. It wins ${pct(core.win, 'en')} of matches.`
+           : `Самая популярная сборка в рейтинге: ключевые предметы ${join(itemNames.map(n => `«${n}»`), 'ru')}, ${emblem.ru.toLowerCase()} с талантами ${join(talentNames.map(n => `«${n}»`), 'ru')} и заклинание «${spell.ru}». С ней выигрывают ${pct(core.win, 'ru')} матчей.`]];
     };
     const faq = lang => {
       const en = lang === 'en';
@@ -314,8 +449,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       ];
     };
     const metaTags = lang => lang === 'en'
-      ? [`${hero.en} MLBB: build, combos and counters | MLBB Boost`, `${hero.en} in Mobile Legends: ranked build, skill combos, how to play and who counters ${hero.en}. ${capital(roleList(hero, 'en'))}, ${pct(meta(hero).win, 'en')} win rate, tier ${hero.tier}.`]
-      : [`${hero.ru} MLBB: сборка, комбо и контрпики | MLBB Boost`, `${hero.ru}, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит ${acc(hero)}. ${capital(roleList(hero, 'ru'))}, ${pct(meta(hero).win, 'ru')} побед, тир ${hero.tier}.`];
+      ? [`${hero.en} MLBB guide: build, combos and counters | MLBB Boost`, `${hero.en} in Mobile Legends: ranked build, skill combos, how to play and who counters ${hero.en}. ${capital(roleList(hero, 'en'))}, ${pct(meta(hero).win, 'en')} win rate, tier ${hero.tier}.`]
+      : [`${hero.ru} MLBB: гайд, сборка, комбо и контрпики | MLBB Boost`, `${hero.ru}, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит ${acc(hero)}. ${capital(roleList(hero, 'ru'))}, ${pct(meta(hero).win, 'ru')} побед, тир ${hero.tier}.`];
     const heroHead = lang => {
       const en = lang === 'en';
       const t = (ru, english) => en ? english : ru;
@@ -330,6 +465,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
           <div class="sheet__title"><h1>${name(hero, lang)}</h1><span class="grade" data-grade="${hero.tier}" title="${t('Тир', 'Tier')} ${hero.tier}">${hero.tier}</span></div>
           <p class="sheet__tags">${roles}${lanes}</p>
           <dl class="sheet__stats">${stat(t('Победы', 'Win rate'), pct1(m.win, lang), 'lead')}${stat(t('Выбор', 'Pick rate'), pct1(m.pick, lang))}${stat(t('Баны', 'Ban rate'), pct1(m.ban, lang), 'ban')}</dl>
+          <p class="sheet__period">${period(lang)}</p>
+          ${placesOf(hero, lang)}
         </div>
       </header>`;
       return { h1: name(hero, lang), portrait: hero.slug, html };

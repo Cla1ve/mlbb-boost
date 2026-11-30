@@ -1,5 +1,5 @@
 ---
-title: "Чан'Э MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 46,08% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№120**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№30**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№27**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Чан'Э[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Чан'Э[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_◆_ИзменёнГерой изменён вслед за правкой характеристик и затрат маны у магов.](https://boostmlbb.ru/patches/2-1-61.html#change)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Чан'Э
 
--   [Лучшие маги MLBB**30 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**27 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1стандартСборка 2скорость атаки, пушСборка 3против взрывного урона, контроль
 
-## Сборка
+### Мид · стандарт
 
-Сборка 1Сборка 2Сборка 3
+12 240 золота · патч 2.2.23
 
-Победы
-
-54,3%
-
-Выбор
-
-5,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,58 @@ C
     Нечестивая ярость
 
 
-Победы
+#### Заклинание
 
-52,2%
+![](/images/mlbb/spells/20100.webp)
 
-Выбор
+Вспышка
 
-3,7%
+### Мид · скорость атаки, пуш
 
-#### Основные предметы
+11 820 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
-    ![](/images/mlbb/items/2014.webp)
+#### Эмблема и таланты
 
-    Пронзающий небеса
+![](/images/mlbb/emblems/20012.webp)
 
+Эмблема стрелка
 
+-   ![](/images/mlbb/talents/112.webp)
 
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
+    Проворность
 
-    ![](/images/mlbb/items/3105.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Пылающий жезл
+    Мастер оружий
 
+-   ![](/images/mlbb/talents/1231.webp)
 
+    Точно в цель
 
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
+### Мид · против взрывного урона, контроль
+
+11 740 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -186,66 +188,11 @@ C
     Нечестивая ярость
 
 
-Победы
-
-50,9%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
+Очищение
 
 ## Как играть за Чан'Э
 
@@ -272,14 +219,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,8**10–12
-2.  **46,5**12–14
-3.  **47,0**14–16
-4.  **49,9**16–18
-5.  **51,3**18–20
-6.  **51,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **45,8**10–12 мин
+2.  **46,5**12–14 мин
+3.  **47,0**14–16 мин
+4.  **49,9**16–18 мин
+5.  **51,3**18–20 мин
+6.  **51,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -379,17 +324,24 @@ C
 
 [![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
+### С кем Чан'Э выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harley.webp)Харли+1,8%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/jawhead.webp)Кусака+1,7%](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/franco.webp)Франко+1,7%](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
+
 ## Скины Чан'Э
 
 [![](/images/skins/cards/change/golden-osmanthus.webp)Золотой османтусОбычный · 2026](https://boostmlbb.ru/skins/change/golden-osmanthus.html)[![](/images/skins/cards/change/moonglow-troupe.webp)Труппа лунного светаИсключительный · 2025](https://boostmlbb.ru/skins/change/moonglow-troupe.html)[![](/images/skins/cards/change/tech-tensai.webp)Техни­ческий генийГрандиозный · 2024](https://boostmlbb.ru/skins/change/tech-tensai.html)[![](/images/skins/cards/change/new-moon.webp)НоволуниеДелюкс · 2023](https://boostmlbb.ru/skins/change/new-moon.html)[![](/images/skins/cards/change/moon-artist.webp)Лунная художницаГрандиозный · 2022](https://boostmlbb.ru/skins/change/moon-artist.html)[![](/images/skins/cards/change/vine-cradle.webp)Колыбель из лозДелюкс · 2021](https://boostmlbb.ru/skins/change/vine-cradle.html)[![](/images/skins/cards/change/strawberry-parfait.webp)Клубничное парфеИсключительный · 2020](https://boostmlbb.ru/skins/change/strawberry-parfait.html)[![](/images/skins/cards/change/lunar-magic.webp)Лунная магияИзысканный · 2020](https://boostmlbb.ru/skins/change/lunar-magic.html)[![](/images/skins/cards/change/floral-elfo.webp)Цветочная эльфийкаИсключительный · 2019](https://boostmlbb.ru/skins/change/floral-elfo.html)[![](/images/skins/cards/change/crimson-moon.webp)Багровая лунаОбычный · 2019](https://boostmlbb.ru/skins/change/crimson-moon.html)[![](/images/skins/cards/change/moonstruck.webp)ЛунатичкаОбычный · 2018](https://boostmlbb.ru/skins/change/moonstruck.html)
 
 [Все 11 скинов Чан'Э: цены и как получить](https://boostmlbb.ru/skins/change.html)
 
-## История
+## История Чан'Э
 
-> Озорная и милая ученица Великого дракона.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/chang-e)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=61)
+Озорная и милая ученица Великого дракона.
 
 **Сколько стоит буст на герое «Чан'Э»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -419,7 +371,7 @@ C
 
 Какая сборка на Чан'Э лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Жезл молний», «Пылающий жезл» и «Божественный меч», эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 54,27% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Жезл молний», «Пылающий жезл» и «Божественный меч» выигрывают 54,27% матчей.
 
 Когда последний раз меняли Чан'Э?
 

@@ -1,5 +1,5 @@
 ---
-title: "Ланселот MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 42,19% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,2%
 
+Мифическая слава, 7 дней
+
+-   [**№132**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№36**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№29**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ланселота[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **43,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ланселота[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▲_Баффтестовый серверЛанселот чаще делает рывки. Пассивный навык теперь усиливает урон навыков, а ультимейт отдаёт часть раннего урона за меньшую перезарядку.](https://boostmlbb.ru/patches/test/2-2-36.html#lancelot)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
-### Места в рейтингах
+## Сборка на Ланселота
 
--   [Лучшие лесники MLBB**36 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**29 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1живучестьСборка 2ловляСборка 3ранний темп
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 530 золота · патч 2.2.23
 
-Победы
-
-49,9%
-
-Выбор
-
-8,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ C
     Убийственный пир
 
 
-Победы
-
-49,2%
-
-Выбор
-
-7,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ловля
+
+12 480 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -186,57 +152,32 @@ C
     Убийственный пир
 
 
-Победы
-
-48,1%
-
-Выбор
-
-6,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ранний темп
+
+11 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема бойца
+Эмблема убийцы
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Трепет
+    Проворность
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -246,6 +187,12 @@ C
 
     Убийственный пир
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Ланселота
 
@@ -271,14 +218,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **35,2**10–12
-2.  **39,9**12–14
-3.  **42,3**14–16
-4.  **45,3**16–18
-5.  **47,6**18–20
-6.  **49,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **35,2**10–12 мин
+2.  **39,9**12–14 мин
+3.  **42,3**14–16 мин
+4.  **45,3**16–18 мин
+5.  **47,6**18–20 мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -361,17 +306,24 @@ C
 
 [![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
+### С кем Ланселот выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/angela.webp)Ангела+3,2%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Джой+2,1%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,2%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/argus.webp)Аргус+1,0%](https://boostmlbb.ru/heroes/argus.html)
+
 ## Скины Ланселота
 
 [![](/images/skins/cards/lancelot/blade-of-devotion.webp)Клинок предан­ностиИзысканный · 2026](https://boostmlbb.ru/skins/lancelot/blade-of-devotion.html)[![](/images/skins/cards/lancelot/guardian-of-the-shrine.webp)Страж святилищаГрандиозный · 2025](https://boostmlbb.ru/skins/lancelot/guardian-of-the-shrine.html)[![](/images/skins/cards/lancelot/swordmaster.webp)Мастер мечаГрандиозный · 2024](https://boostmlbb.ru/skins/lancelot/swordmaster.html)[![](/images/skins/cards/lancelot/marques-of-blades.webp)Маркиз клинковОбычный · 2024](https://boostmlbb.ru/skins/lancelot/marques-of-blades.html)[![](/images/skins/cards/lancelot/empyrean-flame.webp)Небесное пламяДелюкс · 2021](https://boostmlbb.ru/skins/lancelot/empyrean-flame.html)[![](/images/skins/cards/lancelot/bren-esports.webp)Bren EsportsДелюкс · 2020](https://boostmlbb.ru/skins/lancelot/bren-esports.html)[![](/images/skins/cards/lancelot/floral-knight.webp)Цветочный рыцарьДелюкс · 2019](https://boostmlbb.ru/skins/lancelot/floral-knight.html)[![](/images/skins/cards/lancelot/pisces.webp)РыбыДелюкс · 2019](https://boostmlbb.ru/skins/lancelot/pisces.html)[![](/images/skins/cards/lancelot/royal-matador.webp)Коро­левский матадорИзысканный · 2018](https://boostmlbb.ru/skins/lancelot/royal-matador.html)[![](/images/skins/cards/lancelot/dark-earl.webp)Тёмный графИсключительный · 2018](https://boostmlbb.ru/skins/lancelot/dark-earl.html)[![](/images/skins/cards/lancelot/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2018](https://boostmlbb.ru/skins/lancelot/christmas-carnival.html)[![](/images/skins/cards/lancelot/masked-knight.webp)Рыцарь в маскеОбычный · 2018](https://boostmlbb.ru/skins/lancelot/masked-knight.html)
 
 [Все 12 скинов Ланселота: цены и как получить](https://boostmlbb.ru/skins/lancelot.html)
 
-## История
+## История Ланселота
 
-> Блудный сын и талантливый фехтовальщик Дома Барокко.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Lancelot)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=47)
+Блудный сын и талантливый фехтовальщик Дома Барокко.
 
 **Сколько стоит буст на герое «Ланселот»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -401,7 +353,7 @@ C
 
 Какая сборка на Ланселота лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Бесконечная битва» и «Кираса грубой силы», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир» и заклинание «Возмездие». С ней выигрывают 49,90% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Крылья королевы» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Бесконечная битва» и «Кираса грубой силы» выигрывают 49,90% матчей.
 
 Когда последний раз меняли Ланселота?
 

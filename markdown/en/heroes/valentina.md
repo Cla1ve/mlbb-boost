@@ -1,5 +1,5 @@
 ---
-title: "Valentina MLBB: build, combos and counters | MLBB Boost"
+title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
 description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.56% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#56**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#11**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Valentina build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **44.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_◆_AdjustedTo align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and increased the damage of Skill 1 to enhance early laning and wave-clearing capabilities.](https://boostmlbb.ru/en/patches/2-1-61.html#valentina)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Valentina build
 
--   [Best MLBB mages**13 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**11 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1standardBuild 2control, late gameBuild 3standard
 
-## Build
+### Mid · standard
 
-Build 1Build 2Build 3
+12,090 gold · patch 2.2.23
 
-Win rate
-
-50.9%
-
-Pick rate
-
-7.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -125,108 +116,22 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-48.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-6.7%
+### Mid · control, late game
 
-#### Core items
+11,960 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-52.4%
-
-Pick rate
-
-4.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -246,6 +151,48 @@ Mage
 
     Impure Rage
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · standard
+
+11,900 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Valentina
 
@@ -275,14 +222,12 @@ Use 1st Skill to poke, then 2nd Skill to refresh its CD, and 1st Skill on the sa
 
 Even through the game, from 43.0% to 45.1%. Pick fights by your items rather than the clock.
 
-1.  **43.0**10–12
-2.  **43.8**12–14
-3.  **44.1**14–16
-4.  **44.3**16–18
-5.  **43.6**18–20
-6.  **45.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **43.0**10–12 min
+2.  **43.8**12–14 min
+3.  **44.1**14–16 min
+4.  **44.3**16–18 min
+5.  **43.6**18–20 min
+6.  **45.1**20+ min
 
 ### Level-up priority
 
@@ -332,7 +277,7 @@ Valentina slows the target enemy hero by 70% for 0.5s and gains the ability to c
 
 The stolen Ultimate's level equals Valentina's own Ultimate level, and its cooldown is 120% of the target's (but no lower than 10s).
 
-If the target is a Physical Damage hero, Valentina gains (+100% Total Magic Power) for the duration. This cannot be used on an enemy Valentina.
+If the target is a Physical Damage hero, Valentina gains (+100% Total Magic Power) Physical Attack for the duration. This cannot be used on an enemy Valentina.
 
 ## Valentina patch history
 
@@ -368,17 +313,74 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 [![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
+### Best teammates for Valentina
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+10.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Yve+8.1%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/lylia.webp)Lylia+3.4%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/granger.webp)Granger+3.0%](https://boostmlbb.ru/en/heroes/granger.html)
+
 ## Valentina skins
 
 [![](/images/skins/cards/valentina/grand-gala.webp)Grand GalaCommon · 2025](https://boostmlbb.ru/en/skins/valentina/grand-gala.html)[![](/images/skins/cards/valentina/dark-nexus.webp)Dark NexusDeluxe · 2024](https://boostmlbb.ru/en/skins/valentina/dark-nexus.html)[![](/images/skins/cards/valentina/celestial-judicator.webp)Celestial JudicatorExquisite · 2023](https://boostmlbb.ru/en/skins/valentina/celestial-judicator.html)[![](/images/skins/cards/valentina/cyber-agent.webp)Cyber AgentExceptional · 2023](https://boostmlbb.ru/en/skins/valentina/cyber-agent.html)[![](/images/skins/cards/valentina/archmagister.webp)Archma­gisterCommon · 2022](https://boostmlbb.ru/en/skins/valentina/archmagister.html)[![](/images/skins/cards/valentina/twilight-charmer.webp)Twilight CharmerCommon · 2021](https://boostmlbb.ru/en/skins/valentina/twilight-charmer.html)
 
 [All 6 Valentina skins: prices and how to get them](https://boostmlbb.ru/en/skins/valentina.html)
 
-## Lore
+## Valentina story
 
-> Former head of House Paxley who'd stop at nothing to revive her lover.
+> I didn't cure the pain, I harness it.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Valentina)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=110)
+Former head of House Paxley who'd stop at nothing to revive her lover.
+
+House Paxley ruled over the regions near the Lantis Mountains in the south of the Moniyan Empire. Generations of the house had guarded these areas for the Empire, defending against the invasion of the Abyss with magic and swords.
+
+As the house patriarch's eldest daughter, Valentina had been given high hopes since she was born. She underwent rigorous training and grew up into a proud perfectionist, the heir most qualified to lead this noble house.
+
+As she grew older, she went to the frontier and helped the house repel wave after wave of invading demons.
+
+The news of victories in Lantis Mountains became the only thing that could put the civilians' minds at ease. As a result, House Paxley rose quickly among the nobles, while Valentina became the youngest and only female member of the house council.
+
+In search of allies, Valentina went alone to Moonlit Forest despite the Empire's prolonged hostility toward the Elves. The Elf King, Estes, refused Valentina's request, saying the Elves had no interest in humans' warfare. An Elf hero named Irlan, however, was moved by Valentina's sincere words. Unlike Estes, he believed with the fall of the human empire, the demise of Moonlit Forest would also be imminent.
+
+A few heated words were exchanged, after which Irlan followed Valentina out of Moonlit Forest with his friends.
+
+Elves and humans had since fought alongside each other on the battlefields of the Lantis Mountains.
+
+After the days and nights spent with Valentina, putting their lives at risk, Irlan realized that he'd fallen desperately in love with her. But Valentina was at a loss when Irlan revealed his feelings for her: she'd always been taught that a noble lady shouldn't indulge herself in ridiculous romance, and she should marry someone of equal status for the interest of the house. Nonetheless, Irlan's passionate courtship awakened the feelings buried deep in Valentina's heart. She felt the wonderful joy of being loved for the very first time.
+
+Just when Valentina pretended to be untroubled but was actually unsure how to respond, Irlan seized the chance at the House Paxley election meeting and proposed that he was willing to fight under Valentina's command with the other Elves permanently, but on one condition: Valentina had to say yes to his marriage proposal.
+
+Irlan's suggestion perfectly solved the problem that'd been troubling Valentina. Now she could follow her heart and accept his feelings for the interest of the house. And so they shared holy vows under the bright moonlight, and Valentina became the head of their house as the house cheered with joy. But among the cheering crowd, her uncle remained silent—the position should be his according to the house rules.
+
+With the assistance of the Elves, House Paxley gained power with each day, and Valentina was conferred the title of 'Duchess' by the Moniyan Empire. And she also relied on Irlan who showered her with love. Having grown used to coming face to face with death, Valentina finally tasted the sweetness of life.
+
+But that was when a disaster suddenly struck: after biding their time and gathering strength, the Abyss once again attacked the fief of House Paxley with strong troops. Before the Emperor's reinforcements arrived, House Paxley was left to fend on their own.
+
+Fully aware the house's force was no match for the Abyss army, Valentina decided to resort to the last expedient—to assemble all the house mages and cast the "Soul Casket", a forbidden spell that, once completed, could create a deadly zone and devour all the souls of the living within. Even the demons wouldn't be spared.
+
+To cover the mages preparing the spell in the back, Valentina and Irlan led the bravest warriors to the forefront, meeting the Abyss army head-on.
+
+The battle began, and thousands of demons swarmed toward the Elves and humans like ocean waves. But the alliance stood firm like the toughest of rocks, letting waves of the Abyss troops come smashing themselves into smithereens.
+
+But these courageous soldiers still fell one after another. Seeing this, Valentina grew more anxious awaiting the signal for the completion of the magic spell. Their plan was to withdraw from the battlefield with all their troops as soon as the signal came, so that the magic zone covering the front line would destroy the demon army all at once.
+
+However, Valentina suddenly noticed the symbol of Soul Casket appearing above the engaging armies, but the rear hadn't fired any withdrawal signal! Confused, she turned back only to find her own uncle and the mages sneering at her.
+
+Knowing that she'd been shamelessly betrayed, Valentina shouted for everyone to retreat immediately. At the last moment before the casket fell, Irlan exerted his last strength to push Valentina out of the zone, before falling on the battlefield as he lost his soul.
+
+The Lantis Battle was thus put to an end, and the invincible legend of Valentina continued. But only Valentina herself knew what price she'd paid for the victory …
+
+The duchess executed all those that betrayed her and escorted her loved one's body back to Castle Aberleen.
+
+She built a sacred hall in commemoration of Irlan and the other martyrs and had since dedicated her life to searching for a way to bring back Irlan's soul. In this process, Valentina grew more and more desperate and eventually turned to black magic and awakened a trace of consciousness of the Evil God of Trickery—Kalon.
+
+Kalon told Valentina about the miraculous powers of the Heart of Anima—a broken piece from the Twilight Orb, and tricked her into signing a blood pact with him. According to the blood pact, Valentina would gain immortality and the power of shadow, but at the price that since then, all souls of House Paxley were to be tainted by Kalon. And when his power truly awoke, he would be revived through a Paxley descendant.
+
+To prevent Kalon's return, Valentina left a prophecy informing her descendants that if the Cursed One ever appeared, they must get rid of the person at all costs.
+
+Since then, Valentina had been hiding among the shadows, silently waiting for the appearance of the Heart of Anima, for the day her loved one's soul could be retrieved …
 
 **How much is a boost on Valentina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -408,7 +410,7 @@ Tier B, #56 of 133 heroes and #13 among mages. The tier counts how often the her
 
 What is the best build for Valentina?
 
-The most popular ranked build: Glowing Wand, Lightning Truncheon and Divine Glaive as core items, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 50.85% of matches.
+A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 50.85% of matches.
 
 When was Valentina last changed?
 

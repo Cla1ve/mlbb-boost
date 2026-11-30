@@ -1,5 +1,5 @@
 ---
-title: "Cecilion MLBB: build, combos and counters | MLBB Boost"
+title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
 description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.58% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#78**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#18**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Cecilion build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+2.  [![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+
+![](/images/mlbb/emblems/20001.webp)Common![](/images/mlbb/spells/20080.webp)Purify
 
 ### Attributes
 
@@ -49,190 +66,42 @@ Ban rate
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Cecilion[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-1-88.html#cecilion)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Cecilion build
 
--   [Best MLBB mages**20 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**18 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1standardBuild 2durabilityBuild 3standard
 
-## Build
+### Mid · standard
 
-Build 1Build 2Build 3
+11,060 gold · patch 2.2.23
 
-Win rate
-
-55.4%
-
-Pick rate
-
-3.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Wishing Lantern
-
-
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20001.webp)
 
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-55.8%
-
-Pick rate
-
-2.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Wishing Lantern
-
-
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-56.0%
-
-Pick rate
-
-2.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
+Common
 
 -   ![](/images/mlbb/talents/611.webp)
 
@@ -242,9 +111,107 @@ Mage
 
     Bargain Hunter
 
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · durability
+
+11,020 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Gold · standard
+
+12,100 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Cecilion builds
+
+What MPL players bought in recent games.
+
+-   **Yue**Aurora Gaming
+
+    MPL Philippines Season 18September 27, 2026
+
+    -   ![Clock of Destiny](/images/mlbb/items/3113.webp "Clock of Destiny")
+    -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **5.0**KDA
 
 
 ## How to play Cecilion
@@ -271,14 +238,12 @@ In the laning phase, use Cecilion's 2nd Skill to pull enemies together, then rep
 
 Even through the game, from 50.0% to 51.8%. Pick fights by your items rather than the clock.
 
-1.  **51.8**10–12
-2.  **50.2**12–14
-3.  **50.0**14–16
-4.  **50.6**16–18
-5.  **51.4**18–20
-6.  **50.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **51.8**10–12 min
+2.  **50.2**12–14 min
+3.  **50.0**14–16 min
+4.  **50.6**16–18 min
+5.  **51.4**18–20 min
+6.  **50.8**20+ min
 
 ### Level-up priority
 
@@ -326,7 +291,7 @@ Cecilion unleashes his Blood Demon power, gaining 60% Movement Speed (decays ove
 
 Meanwhile, he fires 36 bolts of blood energy at nearby enemies, each dealing 35 (+8% Total Magic Power) (+0.3% Total Mana) Magic Damage and slowing enemies hit by 3% for 1s (up to 30%total).
 
-Each bolt that hits restores HP equal to 10 plus 1% of Cecilion's lost .
+Each bolt that hits restores HP equal to 10 plus 1% of Cecilion's lost HP.
 
 Ultimate
 
@@ -381,17 +346,52 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
+### Best teammates for Cecilion
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.6%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.2%](https://boostmlbb.ru/en/heroes/marcel.html)
+
 ## Cecilion skins
 
 [![](/images/skins/cards/cecilion/hisoka.webp)HisokaGrand · 2025](https://boostmlbb.ru/en/skins/cecilion/hisoka.html)[![](/images/skins/cards/cecilion/crimson-wings.webp)Crimson WingsExquisite · 2022](https://boostmlbb.ru/en/skins/cecilion/crimson-wings.html)[![](/images/skins/cards/cecilion/stargazer.webp)StargazerExceptional · 2022](https://boostmlbb.ru/en/skins/cecilion/stargazer.html)[![](/images/skins/cards/cecilion/phantom-count.webp)Phantom CountExceptional · 2021](https://boostmlbb.ru/en/skins/cecilion/phantom-count.html)[![](/images/skins/cards/cecilion/the-illusionist.webp)The Illu­sionistCommon · 2020](https://boostmlbb.ru/en/skins/cecilion/the-illusionist.html)[![](/images/skins/cards/cecilion/wisteria-count.webp)Wisteria CountCommon · 2020](https://boostmlbb.ru/en/skins/cecilion/wisteria-count.html)
 
 [All 6 Cecilion skins: prices and how to get them](https://boostmlbb.ru/en/skins/cecilion.html)
 
-## Lore
+## Cecilion story
 
-> Carmilla's Blood Demon lover.
+> Only love and night are everlasting.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Cecilion)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=91)
+Carmilla's Blood Demon lover.
+
+Many years ago, enjoying the night opera performed by Cecilion was the most popular form of entertainment for the people of Castle Aberleen. It was always full house at the theatre each time this most famous opera actor performed. Everyone was attracted by his indescribable beauty and talent. However, the applause, love and cheers from human beings didn’t make Cecilion feel happy. He was one of the Blood Demons, and it was hard for him to open his mind to humans.
+
+As long as Cecilion could remember, his kind have been living in the place where human beings lived. The oppression of Lord Lava against the blood demons meant a dark future for them. As such, some demons decided to leave the Despair Place and came to live among the humans. They were eager to seek forgiveness from the King of Light, live normally and integrate into the human society. But the fact was that they not only suffered hostility from the human society, but they also hunted down by the Abyss. When Cecilion became an adult, he was the only one left amongst his kind.
+
+In order to hide his true identity, Cecilion lived in Castle Aberleen as an opera actor and tried to cover up all abilities and characteristics related to the Blood Demons, He was gorgeous and elegant on the stage, surrounded by thousands of people. But at night, Cecilion spent his nights alone, night after night.
+
+The lonely days continued until Cecilion made an unforgettable performance. When he went to the center of the stage to take his bow, he saw Carmilla. And this beautiful lady was looking at him too. At this moment, the two lonely souls instantly fell in love.
+
+Although Cecilion always warned himself against having contact with human beings, he could not resist his love for Carmilla. So he decided to follow his heart. In each performance, Cecilion would sing a song for Carmilla and they never ceased eye contact with each other. When talking about his own life, Cecilion chose to keep it as a secret. Even when Carmilla had doubts about his lifestyle, he still said nothing about it.
+
+As the flames of love grew stronger, they had met secretly more frequently. Carmilla’s father, Earl Ansaac knew everything about what they did. In his eyes, the Earl only thought of Cecilion as just humble opera actor. He felt Carmilla should get married with a powerful man. When this couple's love grew deeper, Earl Ansaac violently interrupted the relationship between the two, imprisoned Carmilla, sealed the opera house and exiled Cecilion.
+
+Soon after, there was a rumor that Earl Ansaac was about to marry off his only daughter, Carmilla, to the new Baron Tawil. At this time, Cecilion was so tempted to knock down the guards and take Carmilla away. However, he knew that he couldn’t bring happiness to her, as she would become a fugitive on the run. After careful thought, he thought it best to give up.
+
+The night was drawing to a close, and at dawn Carmilla was to marry Baron Tawil. Before the first light of dawn, Cecilion placed a rose and a letter with his name at Carmilla's window and turned away.
+
+But what Cecilion didn’t know was that his enstranged lifestyle was not important to Carmilla and she didn't care if he was a Blood Demon or a human being. She loved Cecilion for who he is. After putting on the white wedding dress, Carmilla cut her wrist with a sharp dagger, forfeiting her life for he love for Cecilion.
+
+Giving up Carmilla made Cecilion feel terribly sad, and his life seemed to return to what it had been. After two lonely nights, Cecilion went to see Carmilla, from a distance.
+
+But when Cecilion arrived, he found Carmilla's cold corpse lying still at a solemn funeral. For a moment Cecilion felt nothing but pain and regret. How could he live as a human being without Carmilla? The new moon rose, Cecilion spread his wings and swept through the city in the cold night, taking away his love.
+
+After that day, the people of Castle Aberleen never saw Cecilion or Carmilla again. Only the legend of the night, which passed from mouth to mouth over time.
+
+When the night came, Carmilla nestled in Cecilion's arms above the top tower of Castle Aberleen, as if time had stood still.
 
 **How much is a boost on Cecilion?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -421,7 +421,7 @@ Tier C, #78 of 133 heroes and #20 among mages. The tier counts how often the her
 
 What is the best build for Cecilion?
 
-The most popular ranked build: Clock of Destiny, Enchanted Talisman and Wishing Lantern as core items, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 55.40% of matches.
+A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 55.40% of matches.
 
 When was Cecilion last changed?
 

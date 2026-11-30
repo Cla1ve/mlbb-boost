@@ -1,5 +1,5 @@
 ---
-title: "Hanzo MLBB: build, combos and counters | MLBB Boost"
+title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
 description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.27% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 3.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Hanzo build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,72 @@ Ban rate
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Hanzo[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.95a**August 25, 2026_◆_AdjustedTanky Hanzo builds had excessive durability and HP Regen, deviating from our intended design.](https://boostmlbb.ru/en/patches/2-1-95a.html#hanzo)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
-### Places in the rankings
+## Hanzo build
 
--   [Best MLBB junglers**22 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**20 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1early gameBuild 2burst, pick-offBuild 3standard
 
-## Build
+### Jungle · early game
 
-Build 1Build 2Build 3
+10,510 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
-53.8%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20008.webp)
 
-5.3%
+Support
 
-#### Core items
+-   ![](/images/mlbb/talents/611.webp)
 
--   [
+    Inspire
 
-    ![](/images/mlbb/items/2212.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Thunder Belt
+    Wilderness Blessing
 
+-   ![](/images/mlbb/talents/531.webp)
 
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
+    Killing Spree
 
 
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
+#### Battle spell
 
-    ![](/images/mlbb/items/3208.webp)
+![](/images/mlbb/spells/20020.webp)
 
-    Brute Force Breastplate
+Retribution
 
+### Jungle · burst, pick-off
 
+12,250 gold · patch 2.2.23
 
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -125,47 +152,22 @@ Support
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-54.6%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-3.2%
+### Jungle · standard
 
-#### Core items
+11,060 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -181,70 +183,64 @@ Support
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    War Cry
-
-
-Win rate
-
-49.6%
-
-Pick rate
-
-2.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
+    Quantum Charge
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
+![](/images/mlbb/spells/20020.webp)
 
-    ![](/images/mlbb/items/2212.webp)
+Retribution
 
-    Thunder Belt
+### Pro Hanzo builds
 
+What MPL players bought in recent games.
 
+-   **MAYKIDSS**GEEK
 
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
+    MPL Indonesia Season 18September 5, 2026
 
-    ![](/images/mlbb/items/3208.webp)
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
 
-    Brute Force Breastplate
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
 
+    **1.5**KDA
 
+-   **Hazle**DEWA
 
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+    MPL Indonesia Season 18August 28, 2026
 
-#### Spell
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
-![](/images/mlbb/spells/20020.webp)Retribution
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
-#### Emblem and talents
+    **12.0**KDA
 
-![](/images/mlbb/emblems/20008.webp)
+-   **Alberttt**EVOS
 
-Support
+    MPL Indonesia Season 18August 23, 2026
 
--   ![](/images/mlbb/talents/611.webp)
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
 
-    Inspire
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
+    **13.0**KDA
 
 
 ## How to play Hanzo
@@ -272,14 +268,12 @@ When ganking, Hanzo can use his 2nd Skill to close the distance, then stack his 
 
 Even through the game, from 47.1% to 51.9%. Pick fights by your items rather than the clock.
 
-1.  **47.1**10–12
-2.  **51.3**12–14
-3.  **51.6**14–16
-4.  **51.9**16–18
-5.  **50.8**18–20
-6.  **49.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.1**10–12 min
+2.  **51.3**12–14 min
+3.  **51.6**14–16 min
+4.  **51.9**16–18 min
+5.  **50.8**18–20 min
+6.  **49.5**20+ min
 
 ### Level-up priority
 
@@ -400,17 +394,68 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 [![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
+### Best teammates for Hanzo
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.6%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.5%](https://boostmlbb.ru/en/heroes/aldous.html)
+
 ## Hanzo skins
 
 [![](/images/skins/cards/hanzo/fangs-of-slaughter.webp)Fangs of SlaughterExceptional · 2026](https://boostmlbb.ru/en/skins/hanzo/fangs-of-slaughter.html)[![](/images/skins/cards/hanzo/soulfire-netherlord.webp)Soulfire NetherlordExquisite · 2025](https://boostmlbb.ru/en/skins/hanzo/soulfire-netherlord.html)[![](/images/skins/cards/hanzo/undead-king.webp)Undead KingCommon · 2023](https://boostmlbb.ru/en/skins/hanzo/undead-king.html)[![](/images/skins/cards/hanzo/the-pale-phantom.webp)The Pale PhantomCommon · 2022](https://boostmlbb.ru/en/skins/hanzo/the-pale-phantom.html)[![](/images/skins/cards/hanzo/insidious-tutor.webp)Insidious TutorExceptional · 2020](https://boostmlbb.ru/en/skins/hanzo/insidious-tutor.html)
 
 [All 5 Hanzo skins: prices and how to get them](https://boostmlbb.ru/en/skins/hanzo.html)
 
-## Lore
+## Hanzo story
 
-> Genius ninja in the Shadow Sect who is at the crossroads.
+> Genius ninja in the Shadow Sect who is at the crossroads
 
-[Read the full story ↗](https://kazukiofficial.com/stories/hanzo)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=69)
+Genius ninja in the Shadow Sect who is at the crossroads.
+
+A genius ninja of the Shadow Sect in the Scarlet Shadow. In order to pursue great power, he absorbed the "Hanekage" into his body, and used the enemy's flesh and blood to provide nourishment for the "Hanekage". After gaining power, he took away the most powerful supreme ninjutsu and Ame no Habakiri in the Scarlet Shadow, and went further and further on the road of killing.
+
+"To protect the secrets of the Sacred Tools is your duty; value it more than your life."
+
+As Hanzo awoke in the middle of the night due to pain inflicted by the Ame no Habakiri, he recalled this teaching that led him down this path of no return. Before turning his back on the Scarlet Shadow, Hanzo was the Shadow Sect's sharpest blade.
+
+Adopted by the Shadow Sect at a young age, Hanzo was lucky to escape the fate of a wandering beggar. He learned the ways of Nindo, to "uphold justice and endure hardship", and lived his new life by its teachings. For the Scarlet Shadow, his cherished home, he was willing to do anything.
+
+Fierce and tenacious like the wolf, Hanzo always took on the most perilous missions. Even when he returned with grave injuries, he would make his report in full before seeking treatment. Failure was something not even Hanzo's greatest rivals would dare think of. They knew Hanzo would stop at nothing to achieve his objectives.
+
+Over the course of a decade, Hanzo accumulated so many merits that his peers saw him, a commoner by birth, as only second to Kurēn, the clan's next heir. Hanzo acknowledged Kurēn's unmatched wisdom. If Kurēn vowed to uphold Nindo after he took power, then Hanzo would become his sharpest blade.
+
+Until now, Hanzo never thought his past self was wrong, but it was his near-obsessive persistence that led him to this point.
+
+Some time ago, Hanzo, while engrossed in the Nindo scriptures, suddenly realized that his peers, other orphans adopted by the clan, had routinely disappeared with little explanation. Greatly puzzled, Hanzo began to investigate on his own. During his search, he crossed more than a few elders, resulting in him being stripped of all rank in the clan. The merits he earned at the risk of his life were erased overnight. Hanzo cared little for fame, but he knew something sinister was being covered up. Eventually, he discovered that the elders had been sending ninjas on missions to the forbidden grounds to steal a Cursed Tool that was supposed to be sealed within: the demonic blade Ame no Habakiri.
+
+Countless lives had been sacrificed to the demon blade. Hanzo couldn't bear to think how many in the Scarlet Shadow who simply sought to uphold justice ended up with this fate.
+
+A momentary lapse in concentration caused Hanzo to be discovered by another ninja in the forbidden grounds—it was Kurēn.
+
+In the dark, stone chamber, Kurēn revealed the truth of the Scarlet Shadow: The two factions within the clan had been vying for control of the Seven Sacred Tools, each trying to shift the balance of power in their favor. The elders of the Shadow Sect were sacrificing their own to the Ame no Habakiri in order to awaken its true power.
+
+Kurēn had been secretly gaining influence to abolish this vile practice once he became the clan leader, and seeing Hanzo, he was eager to have a ninja of Nindo help him change the future of the clan.
+
+"Those that were sacrificed to Ame no Habakiri... what of their futures?"
+
+Kurēn had no answer to his question, which sent Hanzo into a rage. He had seen too many hypocrites claiming to act for the greater good, and in that moment, he realized the Scarlet Shadow was no different. His Nindo did not tolerate evil deeds, thus the Scarlet Shadow should not exist. If they craved Ame no Habakiri's power so much, he would show them its true might!
+
+As Hanzo reached for the demon blade on the pedestal, he thought to himself, "Come, either devour me, or let me devour everything!"
+
+The moment he grasped the Ame no Habakiri, its unbridled demonic power invaded his body. In a trance, he saw a whirlpool swallowing ships, or was it a leviathan devouring entire islands? Quickly he realized what he was actually seeing:
+
+It was a vortex of souls; the ninjas who had been sacrificed, and countless more before them. Their wills had long been erased, leaving only an insatiable hunger and darkness churning within the blade; a madness that was neither human nor demon.
+
+The demonic power invaded Hanzo's very being, but his pride refused to be consumed. Feeding on his rage and obsession, he finally tamed the Ame no Habakiri.
+
+"Naive pretender, you will witness my reign from within this blade."
+
+And with that, Hanzo swung the blade at his former comrade Kurēn. "Gaining influence"... that's merely the cowardly compromise of the weak. Without the courage to make the first cut, there would never be change.
+
+After devouring Kurēn, Hanzo left the forbidden grounds. He knew his path as a ninja of the Shadow Sect was forever severed. But what of it? This Akuma shall carve out the rot from within the Scarlet Shadow once and for all.
 
 **How much is a boost on Hanzo?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -440,7 +485,7 @@ Tier C, #90 of 133 heroes and #20 among assassins. The tier counts how often the
 
 What is the best build for Hanzo?
 
-The most popular ranked build: Thunder Belt, Golden Staff and Brute Force Breastplate as core items, the Support emblem with Inspire, Wilderness Blessing and Concussive Blast, and Retribution. It wins 53.80% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sky Piercer and Malefic Roar, the Support emblem with Inspire, Wilderness Blessing and Killing Spree and Retribution. Ranked players who build Thunder Belt, Golden Staff and Brute Force Breastplate first win 53.80% of matches.
 
 When was Hanzo last changed?
 

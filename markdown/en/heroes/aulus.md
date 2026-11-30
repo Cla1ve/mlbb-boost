@@ -1,5 +1,5 @@
 ---
-title: "Aulus MLBB: build, combos and counters | MLBB Boost"
+title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
 description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.18% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 16.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#9**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#4**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Aulus build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16a**October 14, 2026_▼_NerfReduced Aulus's sustainability while retaining his early-to-mid game burst potential.](https://boostmlbb.ru/en/patches/2-2-16a.html#aulus)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Aulus build
 
--   [Best MLBB junglers**4 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB fighters**4 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1durabilityBuild 2durability, sustainBuild 3penetration, durability
 
-## Build
+### Jungle · durability
 
-Build 1Build 2Build 3
+11,230 gold · patch 2.2.23
 
-Win rate
-
-52.7%
-
-Pick rate
-
-2.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -112,9 +103,9 @@ Pick rate
 
 Fighter
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Rupture
+    Thrill
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -125,47 +116,58 @@ Fighter
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-53.4%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-2.4%
+### EXP · durability, sustain
 
-#### Core items
+11,080 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-    ![](/images/mlbb/items/2013.webp)
+#### Emblem and talents
 
-    War Axe
+![](/images/mlbb/emblems/20007.webp)
 
+Fighter
 
+-   ![](/images/mlbb/talents/711.webp)
 
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
+    Firmness
 
-    ![](/images/mlbb/items/3208.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Brute Force Breastplate
+    Festival of Blood
 
+-   ![](/images/mlbb/talents/731.webp)
 
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
+    Brave Smite
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
+![](/images/mlbb/spells/20100.webp)
 
-#### Spell
+Flicker
 
-![](/images/mlbb/spells/20190.webp)Vengeance
+### Jungle · penetration, durability
+
+11,330 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
 
 #### Emblem and talents
 
@@ -186,65 +188,57 @@ Assassin
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-57.6%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-2.4%
+### Pro Aulus builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Nnael**BTR
 
-    ![](/images/mlbb/items/2013.webp)
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
-    War Axe
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
 
+    **3.3**KDA
 
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
+-   **Kevinn**TLID
 
-    ![](/images/mlbb/items/3208.webp)
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
 
-    Brute Force Breastplate
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
+    ![Marksman](/images/mlbb/emblems/20012.webp "Marksman")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
 
+    **1.8**KDA
 
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
+-   **Joshuaa**NAVI
 
-    ![](/images/mlbb/items/3012.webp)
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
 
-    Rose Gold Meteor
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
 
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
+    **3.0**KDA
 
 
 ## How to play Aulus
@@ -278,14 +272,12 @@ When ganking in the early game, use Aulus's 1st Skill for Movement Speed and Con
 
 Stronger late: 50.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.1**10–12
-2.  **47.0**12–14
-3.  **48.4**14–16
-4.  **49.6**16–18
-5.  **50.4**18–20
-6.  **50.3**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **45.1**10–12 min
+2.  **47.0**12–14 min
+3.  **48.4**14–16 min
+4.  **49.6**16–18 min
+5.  **50.4**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -458,17 +450,38 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 
 [![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
+### Best teammates for Aulus
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/arlott.webp)Arlott+2.3%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.6%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.6%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
+
 ## Aulus skins
 
 [![](/images/skins/cards/aulus/ironmane-reaver.webp)Ironmane ReaverCommon · 2024](https://boostmlbb.ru/en/skins/aulus/ironmane-reaver.html)[![](/images/skins/cards/aulus/war-lion.webp)War LionExceptional · 2023](https://boostmlbb.ru/en/skins/aulus/war-lion.html)[![](/images/skins/cards/aulus/barren-pioneer.webp)Barren PioneerCommon · 2022](https://boostmlbb.ru/en/skins/aulus/barren-pioneer.html)[![](/images/skins/cards/aulus/berserker.webp)BerserkerCommon · 2021](https://boostmlbb.ru/en/skins/aulus/berserker.html)
 
 [All 4 Aulus skins: prices and how to get them](https://boostmlbb.ru/en/skins/aulus.html)
 
-## Lore
+## Aulus story
 
-> A Leonin warrior who inherited his predecessor's resolve, cleaving his own path with burning ferocity.
+> When my fury descends, red is all they'll see!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Aulus)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=108)
+A Leonin warrior who inherited his predecessor's resolve, cleaving his own path with burning ferocity.
+
+The day I became "me" was the day I almost died. I was just a cub back then, trying to survive on my own in the Lantis Mountains. When the howls of demons tore through the night, there was nowhere to run, so I curled up and awaited death. That is, until a roaring flame cut through the darkness, revealing the hero who saved me—Aulus. With the War Axe on his shoulder, and his mane burning as hot as his temper, his roar was fiercer than any demon. With one swing of his axe, he smashed those demons to pieces before they could even make a sound. No fancy tricks, no hesitation. He just fought. After it was all over, he escorted me back to the Gleaming Marsh. On the way, I kept looking at that War Axe. I even tried to lift it once, but it wouldn't budge at all. I was expecting to be laughed at, but he just glanced over and said this: You'll be able to lift this War Axe when you've become a hero. Deal. Later, I found a stone and fashioned it into my own axe. It was crude, but at least I could swing it. At first, the Leonin warriors thought I was crazy—this cub running around all day with a stone axe, growling, and trying to set his fur on fire to look like Aulus. It never worked out. All I managed to do was singe my hair off a few times. The elders told me to take it easy, but I didn't listen. I dragged them to spar with me whether they wanted to or not. One, two... ten... Eventually, the lecturing stopped because no one could beat me anymore. But winning against them felt empty. What I really wanted was to hear Aulus say was: You've become a hero. So, I left the Gleaming Marsh to prove myself to Aulus.
+
+When I saw Aulus again in the Lantis Mountains, I couldn't believe my eyes. He was retreating from the front lines with a group of villagers. When he saw me, there was no joy in his eyes. You shouldn't have come here. The village had already been overrun by demons. Instead of fighting, he was leading the people away from the battle. This was not the Aulus I knew, the one who charged into hordes of demons by himself. Are you scared?! I roared at him. Get lost. But I wasn't backing down. If you're still the Aulus I know, then fight me! If I win, the War Axe is mine, and we hack our way back to retake the village! He stared me down, then suddenly grinned. Deal. I got thrashed. When I crawled back up, all I could taste was blood. I shouted at his back: I will be back! He just waved his hand, as if shooing a fly.
+
+To hone myself into a warrior, I retraced Aulus's old path. I nearly froze to death in the biting cold of the Northern Vale, and was buried for three days and nights under the Agelta sandstorms. I have no idea how he managed to survive such conditions. On the battlefield of the Moniyan Empire, my superior officer said I was too green for the front lines, so I flipped his tent. Later, when I pulled him out of a pile of corpses, he couldn't say a word. The veterans in camp told me a Leonin had once done the exact same thing. People kept mentioning Aulus's name along the way. They talked about the countless lives he's saved, about how he transformed from a reckless, lone warrior into a "Guardian of the Border"—I never realized just how many depended on his strength. The burden he carried was heavier than I could imagine. But I can't accept it—not him, but me: I'd been chasing his shadow all along. His answer was his alone. Why should I walk someone else's path? I had to find my own way.
+
+When I returned to the Lantis Mountains, Aulus was gone. This was not the old Abyss, and demons were sweeping across the border. I learned he had stayed behind by himself to cover everyone's retreat. A villager told me he left a message: If that kid comes back, tell him I'm sorry. Sorry? What does he mean "sorry"?! I haven't kicked his butt yet! I haven't shown him that I'm strong enough to wield that axe! How dare he run off to die alone! I grabbed my stone axe and rushed toward the border. When I found him, he was covered in blood, but he had held his ground without giving even a single step. Still fighting, still yelling with that foul temper—his fiery mane burning as bright as ever. As a group of demons charged at him, I came in from the flank, sending my axe into one of their skulls. What are you doing here?! he roared. Shut up! I roared back, even louder. I'm here for our fight! Don't you dare die on me now! I fought with everything I had, but after slaying dozens of demons, my axe finally shattered. Then... I'll use my teeth, my claws... whatever it takes! There's no retreat! This is the path I chose! Catch! A familiar roar tore through the chaos—the War Axe hurdled through the air and right into my hands. The flames burst forth, fiercer than anything I've ever felt. The Leonin crystal on the blade resonated with the rage burning in my chest. Gripping the handle, I felt not just my own rage, but the fighting spirit that had always burned within Aulus. The flames pulsed down my arms. This time, it didn't burn me—my fiery mane roared in the wind, just like Aulus on that night!
+
+By the time the battle was over, it was already day. He walked up and punched me in the chest. It hurt, but I just grinned; that fist felt like it was hammering something home. This axe is too fierce for me; it doesn't suit me anymore, he said. I'm gonna find something else to swing. When I do, I'll come back and beat you. I won't lose. We'll see about that. Later, the border squad arrived to check on Aulus. He sat down against a charred rock, eyes on the burning War Axe in my hand. All that ferocity suddenly vanished, replaced by a look of relief. The road ahead," he said, "I'll leave it to the kid. He didn't give me a chance to speak. He lifted his chin at the departing squad, signaling me to go with them. What are you staring at? Get lost. His tone was fierce, just like when he chased me away back then. But I understood this time. I didn't say another word. I took the axe, turned, and left with the squad.
+
+On the road, Brody asked for my name. I thumped my chest and answered with a roar: Aulus! No, I wasn't trying to be him. That was the name I had given myself that night, when the roaring flame saved a scared cub. Aulus was a hero's name.
 
 **How much is a boost on Aulus?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -498,7 +511,7 @@ Tier S, #9 of 133 heroes and #4 among fighters. The tier counts how often the he
 
 What is the best build for Aulus?
 
-The most popular ranked build: War Axe, Brute Force Breastplate and Malefic Roar as core items, the Fighter emblem with Rupture, Seasoned Hunter and Killing Spree, and Vengeance. It wins 52.74% of matches.
+A full build: Magic Boots, War Axe, Brute Force Breastplate, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 52.74% of matches.
 
 When was Aulus last changed?
 

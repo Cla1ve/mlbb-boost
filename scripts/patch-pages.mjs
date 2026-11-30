@@ -501,5 +501,24 @@ ${items}
 `;
   })();
 
-  return { guides, heroTab, heroFaq, itemHistory, rss, hubFile: hub.file };
+  // ---------- Hero overview card: the last live change and what the test server prepares ----------
+  const heroSummary = (hero, lang) => {
+    const items = model.history[hero.slug] || [];
+    const last = items.find(item => item.patch.server === 'live');
+    const coming = items.find(item => item.patch.server === 'test' && model.cycle.includes(item.patch));
+    if (!last && !coming) return '';
+    const ctx = model.ctxFor(hero);
+    const noteOf = item => {
+      const line = item.entry.parsed.note[0];
+      if (!line) return '';
+      const text = lang === 'en' ? line : model.ruText(line, ctx.memory);
+      if (!text) return '';
+      const first = text.length > 220 ? (text.match(/^.{60,220}?[.!?](?=\s|$)/) || [text.slice(0, 200) + '…'])[0] : text;
+      return `<span class="ov-patch__note">${esc(first)}</span>`;
+    };
+    const block = item => `<a class="ov-patch" href="${item.patch.url}#${item.hero.anchor || hero.slug}"><span class="ov-patch__head"><b>${t(lang, 'Патч', 'Patch')} ${item.patch.version}</b><time datetime="${item.patch.released}">${date(item.patch.released, lang)}</time>${tag(item.type, lang)}${item.patch.server === 'test' ? `<span class="ov-patch__server">${t(lang, 'тестовый сервер', 'test server')}</span>` : ''}</span>${noteOf(item)}</a>`;
+    return `<div class="ov-patches">${[coming, last].filter(Boolean).map(block).join('')}</div>`;
+  };
+
+  return { guides, heroTab, heroFaq, heroSummary, itemHistory, rss, hubFile: hub.file };
 }

@@ -1,5 +1,5 @@
 ---
-title: "Цзэтянь MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,10% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 3,2%
 
+Мифическая слава, 7 дней
+
+-   [**№21**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№5**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Цзэтянь[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ A
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Цзэтянь[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_◆_ИзменёнГерой изменён вслед за правкой характеристик и затрат маны у магов.](https://boostmlbb.ru/patches/2-1-61.html#zetian)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
-### Места в рейтингах
+## Сборка на Цзэтянь
 
--   [Лучшие маги MLBB**7 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**5 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1контроль, перезарядкаСборка 2контроль, помощь командеСборка 3урон
 
-## Сборка
+### Мид · контроль, перезарядка
 
-Сборка 1Сборка 2Сборка 3
+12 040 золота · патч 2.2.23
 
-Победы
-
-57,0%
-
-Выбор
-
-12,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ A
     Нечестивая ярость
 
 
-Победы
-
-57,7%
-
-Выбор
-
-11,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · контроль, помощь команде
+
+10 820 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -177,56 +143,31 @@ A
 
     Вдохновение
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Благословение природы
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
 
 
-Победы
-
-56,7%
-
-Выбор
-
-6,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · урон
+
+12 240 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -238,13 +179,54 @@ A
 
     Вдохновение
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Благословение природы
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Цзэтянь
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Drichel**TLID
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **15,0**KDA
+
+-   **Sanji**Team Liquid PH
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **11,0**KDA
 
 
 ## Как играть за Цзэтянь
@@ -272,14 +254,12 @@ A
 
 Сила ровная всю игру, от 49,7% до 51,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,7**10–12
-2.  **51,0**12–14
-3.  **51,8**14–16
-4.  **51,4**16–18
-5.  **50,8**18–20
-6.  **50,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,7**10–12 мин
+2.  **51,0**12–14 мин
+3.  **51,8**14–16 мин
+4.  **51,4**16–18 мин
+5.  **50,8**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -317,7 +297,7 @@ A
 
 Перезарядка **15 Mana Cost: 80 с**
 
-Цзэтянь призывает "Дух феникса" в указанном месте, нанося 150 (+45% общей магической силы) единиц магического урона и ненадолго накладывая 50% эффекта замедления на врагов в области. "Дух феникса" парит в этом месте 3 сек., нанося 20 (+10% общей магической силы) единиц магического урона кажд. 0.5 сек., снижая врагов на 10% и раскрывая область вокруг них.
+Цзэтянь призывает "Дух феникса" в указанном месте, нанося 150 (+45% общей магической силы) единиц магического урона и ненадолго накладывая 50% эффекта замедления на врагов в области. "Дух феникса" парит в этом месте 3 сек., нанося 20 (+10% общей магической силы) единиц магического урона кажд. 0.5 сек., снижая маг. защита врагов на 10% и раскрывая область вокруг них.
 
 Пока "Дух феникса" активен, Цзэтянь может использовать этот навык снова, чтобы направить его в указанное место, нанося 150 (+45% общей магической силы) единиц магического урона и ненадолго накладывая 50% эффекта замедления.
 
@@ -367,17 +347,24 @@ A
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
+### С кем Цзэтянь выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+2,0%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,3%](https://boostmlbb.ru/heroes/zhuxin.html)
+
 ## Скины Цзэтянь
 
 [![](/images/skins/cards/zetian/elysian-luminance.webp)Элизийское сияние2026](https://boostmlbb.ru/skins/zetian/elysian-luminance.html)[![](/images/skins/cards/zetian/heavenly-splendor.webp)Небесное велико­лепиеОбычный · 2025](https://boostmlbb.ru/skins/zetian/heavenly-splendor.html)
 
 [Все 2 скина Цзэтянь: цены и как получить](https://boostmlbb.ru/skins/zetian.html)
 
-## История
+## История Цзэтянь
 
-> Признанная небесами и любимая народом, Небесная императрица Речной долины Кадиа восходит на престол, чтобы принести мир в царство смертных.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/zetian)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=129)
+Признанная небесами и любимая народом, Небесная императрица Речной долины Кадиа восходит на престол, чтобы принести мир в царство смертных.
 
 **Сколько стоит буст на герое «Цзэтянь»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -407,7 +394,7 @@ A
 
 Какая сборка на Цзэтянь лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Жезл молний» и «Божественный меч», эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 56,95% матчей.
+Полная сборка: «Магические ботинки», «Пылающий жезл», «Мимолетное время», «Жезл молний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 56,95% матчей.
 
 Когда последний раз меняли Цзэтянь?
 

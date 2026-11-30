@@ -1,5 +1,5 @@
 ---
-title: "Лолита MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,58% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
@@ -27,9 +27,26 @@ D
 
 0,2%
 
+Мифическая слава, 7 дней
+
+-   [**№122**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№30**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Лолиту[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Восстановление
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ D
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Лолиту[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.40**25 декабря 2025_▲_БаффЛолита чаще получает щит в середине и конце матча, урон и замедление ультимейта выросли.](https://boostmlbb.ru/patches/2-1-40.html#lolita)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
-### Места в рейтингах
+## Сборка на Лолиту
 
--   [Лучшие танки MLBB**22 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**30 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Благосклонность, помощь командеСборка 2против базовых атакСборка 3Маскировка, ловля
 
-## Сборка
+### Роум · Благосклонность, помощь команде
 
-Сборка 1Сборка 2Сборка 3
+11 040 золота · патч 2.2.23
 
-Победы
-
-58,4%
-
-Выбор
-
-2,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
-
-Победы
-
-60,4%
-
-Выбор
-
-2,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -173,60 +103,35 @@ D
 
 Эмблема поддержки
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Прочность
+    Вдохновение
 
--   ![](/images/mlbb/talents/321.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Стойкость
+    Второе дыхание
 
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
 
 
-Победы
-
-59,0%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · против базовых атак
+
+10 450 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -242,10 +147,52 @@ D
 
     Стойкость
 
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · Маскировка, ловля
+
+10 570 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
 -   ![](/images/mlbb/talents/831.webp)
 
     Фокус-метка
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Лолиту
 
@@ -272,14 +219,12 @@ D
 
 Сила ровная всю игру, от 52,0% до 54,3%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **53,7**10–12
-2.  **53,9**12–14
-3.  **54,3**14–16
-4.  **53,9**16–18
-5.  **53,6**18–20
-6.  **52,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,7**10–12 мин
+2.  **53,9**12–14 мин
+3.  **54,3**14–16 мин
+4.  **53,9**16–18 мин
+5.  **53,6**18–20 мин
+6.  **52,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -363,17 +308,24 @@ D
 
 [![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
+### С кем Лолита выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/saber.webp)Сабер+2,9%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,2%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,0%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+1,9%](https://boostmlbb.ru/heroes/silvanna.html)
+
 ## Скины Лолиты
 
 [![](/images/skins/cards/lolita/angelic-fan.webp)Ангельский веерИсключительный · 2025](https://boostmlbb.ru/skins/lolita/angelic-fan.html)[![](/images/skins/cards/lolita/starwatcher.webp)ЗвездочётДелюкс · 2024](https://boostmlbb.ru/skins/lolita/starwatcher.html)[![](/images/skins/cards/lolita/astro-mallet.webp)АстромолотИсключительный · 2024](https://boostmlbb.ru/skins/lolita/astro-mallet.html)[![](/images/skins/cards/lolita/genki-slam.webp)Удар генкиИсключительный · 2023](https://boostmlbb.ru/skins/lolita/genki-slam.html)[![](/images/skins/cards/lolita/special-op.webp)Спецопе­рацияОбычный · 2020](https://boostmlbb.ru/skins/lolita/special-op.html)[![](/images/skins/cards/lolita/lion-dance.webp)Танец льваИсключительный · 2019](https://boostmlbb.ru/skins/lolita/lion-dance.html)[![](/images/skins/cards/lolita/impish-trickster.webp)ПроказницаИсключительный · 2017](https://boostmlbb.ru/skins/lolita/impish-trickster.html)[![](/images/skins/cards/lolita/soldier-in-training.webp)Солдат-новобранецОбычный · 2016](https://boostmlbb.ru/skins/lolita/soldier-in-training.html)
 
 [Все 8 скинов Лолиты: цены и как получить](https://boostmlbb.ru/skins/lolita.html)
 
-## История
+## История Лолиты
 
-> Член Рейнджеров Эрудитио и защитница мастерской Левиафана.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Lolita)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=20)
+Член Рейнджеров Эрудитио и защитница мастерской Левиафана.
 
 **Сколько стоит буст на герое «Лолита»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -403,7 +355,7 @@ D
 
 Какая сборка на Лолиту лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем», эмблема танка с талантами «Прочность», «Второе дыхание» и «Фокус-метка» и заклинание «Восстановление». С ней выигрывают 58,35% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,35% матчей.
 
 Когда последний раз меняли Лолиту?
 

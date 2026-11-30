@@ -1,5 +1,5 @@
 ---
-title: "Terizla MLBB: build, combos and counters | MLBB Boost"
+title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
 description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.94% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#34**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Terizla build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Terizla[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#terizla)[**Patch 2.1.67**April 22, 2026_▲_BuffWe've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.](https://boostmlbb.ru/en/patches/2-1-67.html#terizla)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
-### Places in the rankings
+## Terizla build
 
--   [Best MLBB fighters**34 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB tanks**19 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+Build 1durabilityBuild 2anti healing, sustainBuild 3standard
 
-## Build
+### EXP · durability
 
-Build 1Build 2Build 3
+10,910 gold · patch 2.2.23
 
-Win rate
-
-57.1%
-
-Pick rate
-
-14.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,58 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-59.5%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-5.1%
+### EXP · anti healing, sustain
 
-#### Core items
+11,300 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-    ![](/images/mlbb/items/2013.webp)
+#### Emblem and talents
 
-    War Axe
+![](/images/mlbb/emblems/20007.webp)
 
+Fighter
 
+-   ![](/images/mlbb/talents/811.webp)
 
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
+    Agility
 
-    ![](/images/mlbb/items/3206.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Dominance Ice
+    Festival of Blood
 
+-   ![](/images/mlbb/talents/731.webp)
 
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
+    Brave Smite
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
+![](/images/mlbb/spells/20100.webp)
 
-#### Spell
+Flicker
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### EXP · standard
+
+11,440 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -186,66 +188,11 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-57.0%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
-
-3.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Blade Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-armor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
+Flicker
 
 ## How to play Terizla
 
@@ -270,14 +217,12 @@ In the laning phase, Terizla can use his 1st Skill to slow the enemy, then his 2
 
 Stronger early: 55.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.7**10–12
-2.  **53.7**12–14
-3.  **51.7**14–16
-4.  **48.9**16–18
-5.  **47.7**18–20
-6.  **47.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **55.7**10–12 min
+2.  **53.7**12–14 min
+3.  **51.7**14–16 min
+4.  **48.9**16–18 min
+5.  **47.7**18–20 min
+6.  **47.1**20+ min
 
 ### Level-up priority
 
@@ -295,7 +240,7 @@ Passive
 
 Terizla gains 1% extra Damage Reduction (up to 20 (+1 × hero level)%) for every 2.5% HP lost.
 
-He cannot gain extra Attack Speed and will convert every 1% extra Attack Speed into 1 .
+He cannot gain extra Attack Speed and will convert every 1% extra Attack Speed into 1 Physical Attack.
 
 Skill 1
 
@@ -305,7 +250,7 @@ Cooldown **8.5 s**
 
 Terizla strikes the ground with his hammer, sending a fissure forward that deals 300 (+80% Extra Physical Attack) Physical Damage. Upon hitting its first target, the fissure burrows into them, slowing them by 15%. Terizla also gains 15% Movement Speed for 3.5s.
 
-The fissure then explodes, dealing 300 (+80% Extra Physical Attack) (+ 20% of the target's lost ) Physical Damage.
+The fissure then explodes, dealing 300 (+80% Extra Physical Attack) (+ 20% of the target's lost HP) Physical Damage.
 
 Skill 2
 
@@ -360,17 +305,76 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 [![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
+### Best teammates for Terizla
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+
 ## Terizla skins
 
 [![](/images/skins/cards/terizla/soulblight-tyrant.webp)Soulblight TyrantExquisite · 2025](https://boostmlbb.ru/en/skins/terizla/soulblight-tyrant.html)[![](/images/skins/cards/terizla/flames-of-judgement.webp)Flames of JudgementDeluxe · 2024](https://boostmlbb.ru/en/skins/terizla/flames-of-judgement.html)[![](/images/skins/cards/terizla/rustwreck.webp)RustwreckCommon · 2023](https://boostmlbb.ru/en/skins/terizla/rustwreck.html)[![](/images/skins/cards/terizla/flare.webp)FlareCommon · 2023](https://boostmlbb.ru/en/skins/terizla/flare.html)[![](/images/skins/cards/terizla/hammer-giant.webp)Hammer GiantExceptional · 2020](https://boostmlbb.ru/en/skins/terizla/hammer-giant.html)[![](/images/skins/cards/terizla/abyss-guard.webp)Abyss GuardCommon · 2019](https://boostmlbb.ru/en/skins/terizla/abyss-guard.html)
 
 [All 6 Terizla skins: prices and how to get them](https://boostmlbb.ru/en/skins/terizla.html)
 
-## Lore
+## Terizla story
 
-> Once an eccentric master smith, but now an avenger siding with the Abyss.
+> Ten years of imprisonment...
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Terizla)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=82)
+Once an eccentric master smith, but now an avenger siding with the Abyss.
+
+As one of the most powerful institutions in the Land of Dawn, the Inquisition of the Monastery of Light evoked both extreme reverence and absolute dread from its people. The very thought of having to traverse its hallowed halls and cryptic depths would send an involuntary shudder even among the most devout followers of Light. For at the very depths of this solemn place was the Gate of Rebirth, the dungeon holding the Church's deepest secret—a past so dark it could leave even the bravest of souls petrified in fear.
+
+Ten years ago, deep in the dungeons of the Inquisition, a guard slowly unlocked an iron gate to check on the imprisoned victim, only to find it completely abandoned. The dark and desolate cell lay empty, except for a bloody message that stained its unforgiving walls. Heavy with hatred, the vile words read:
+
+Overthrow faith… Light will perish…
+
+Aghast, the guard stood in the deserted dungeons in silence and sheer horror. Soon enough, news of the breakout spread, taking the entire Monastery of Light by storm: the heretic Terizla has escaped!
+
+"Smiths must uphold freedom, maintain craftsmanship in their work, and never be subject to the Church's rule!" That was what Terizla openly shouted at a major gathering of the smiths.
+
+As head of the Free Smiths' Guild and spiritual leader of the anti-Church alliance in Lumina City, Terizla repeatedly ignored the Church's commandments while openly advocating for fellow smiths sanctioned by the Church. His blatant defiance of the Monastery's teachings earned him both the disfavor of the Church and the label of Lumina City's "known heretic".
+
+Besides his rebellious streak, the principled Terizla was also known for his exceptional craftsmanship. He was a man of great skill, respected by his peers for his unrivaled rigor and precision. His meticulous eye would not allow even for the slightest mistake in the forge. Any apprentice who tried to fool him with flawed works was severely punished. Frustrated apprentices often complained about this among themselves, but not a single one dared to speak of their grievances against Terizla out loud.
+
+Terizla's craftsmanship and standards, as severe and exacting as they were, always yielded the best creations from the forge. Because of their fine quality, works by the Free Smiths' Guild were beloved across the Moniyan Empire and quickly snapped up as soon as they went on the market. And so, seething with jealousy from the Guild's success, competitors bribed Terizla's apprentices into sending a secret message to the Church: the "Heretic" Terizla had always been crafting his creations using Black Magic!
+
+Before his son's sixth birthday, Terizla spent days in his workshop just outside the city, preparing a special gift for his son—an intricately detailed statue of their family. Terizla skillfully worked on the statue with such care and attention that it took him until the very day of his son's birthday to finally complete it. Eager to surprise his young boy with his gift, Terizla rushed back home in excitement. What awaited him, however, was the ambush of the Raven assassins sent by the Church.
+
+Realizing something was off, Terizla struggled to break away from the siege, but was just as soon pinned to the ground.
+
+"My wife! My son!"
+
+Amid Terizla's heart-wrenching cries, the knights of the Church and the Ravens stormed the fortress of the Free Smiths' Guild. Within minutes, the air filled with echoes of shouting and anguished screams.
+
+The leader of the Ravens gripped Terizla by the hair and forced him to watch the fortress burn down to the ground. "See them burn. Hear them shriek. This is what the heretics deserve!"
+
+The Ravens then brought Terizla back to the Monastery of Light. They threw him deep into the dungeons and shackled his bloodied and beaten body with enchanted chains. Alone in his cell, Terizla carefully lifted his tired head and stared at his iron cuffs, only to find the symbol of the Free Smiths' Guild engraved deep in the links.
+
+Iron forged by his own hands now imprisoned their masterful creator. Struck by the irony of his situation, Terizla felt white-hot hatred surging through his veins. In a fit of rage, Terizla lashed out, violently pulling at the chains, shouting in both anger and agony. He swore to fight the Church to the death and make them pay for everything they had done. But no matter how hard he tried, he could not break free from the strength of his own creation.
+
+When he was about to give up, Alice, the Demon Queen, sauntered into the cell. "How pathetic, getting your entire family wiped out by the Church." The Blood Demon lifted Terizla's chin with her long, sharpened nail. "Want revenge? I can help…"
+
+Terizla raised his head as Alice leaned closer and whispered. "The only thing I ask in return? Join the Abyss. Unleash the horror of your legendary craftsmanship upon all that have wronged you."
+
+As soon as he heard her cursed promise of revenge, the flickering glow of the lone dungeon lamp roared in Terizla's emotionless eyes and the master smith was no more. Alice succeeded in earning the Abyss a new craftsman with an insatiable appetite for vengeance.
+
+As he walked away from Lumina City forever, the only thing Terizla brought with him was the statue he crafted before that horrific event.
+
+In his condemned Abyssal forge, Terizla crafted enchanted weapons for the demon army in desolation, accompanied only by the faint illusion of his wife standing by his side. Time and again he would try to speak to her, telling her illusion just how much he yearned to touch her face again. And every single time, Terizla was met with nothing but the rhythmic echo of his hammer slamming against the anvil.
+
+Over time, his hatred for the Church and its followers grew even deeper. Driven by unfathomable anguish and loathing, Terizla would throw every follower of Light captured by the Abyss into his furnace, using them as raw materials for his dreadful, enchanted creations.
+
+Terrifying, talented, and tormented, the once-revered master smith had transformed into the notorious Executioner of the Abyss.
+
+Anyone unfortunate enough to find themselves in Terizla's unholy forge would find the walls stained with the blood of his victims, depicting a grisly mural: a man with arms outstretched, protecting his family.
+
+"One day, I will destroy the Church and Moniyan with my own hands…"
+
+"I will take revenge!"
 
 **How much is a boost on Terizla?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -400,7 +404,7 @@ Tier C, #108 of 133 heroes and #19 among tanks. The tier counts how often the he
 
 What is the best build for Terizla?
 
-The most popular ranked build: War Axe, Queen's Wings and Oracle as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Flicker. It wins 57.11% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Radiant Armor, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.11% of matches.
 
 When was Terizla last changed?
 

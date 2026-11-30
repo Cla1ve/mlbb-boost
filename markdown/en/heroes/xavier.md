@@ -1,5 +1,5 @@
 ---
-title: "Xavier MLBB: build, combos and counters | MLBB Boost"
+title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
 description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 53.17% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 1.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#35**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#7**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Xavier build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,184 +66,36 @@ Ban rate
 4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Xavier[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.23**November 11, 2026_▲_BuffTo help Xavier deal more substantial AOE damage in team fights, we've shifted the damage of Skill 2 (Mystic Barrier) to the activation of Mystic Field.](https://boostmlbb.ru/en/patches/2-2-23.html#xavier)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
-### Places in the rankings
+## Xavier build
 
--   [Best MLBB mages**9 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**7 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1poke, cooldownBuild 2anti burstBuild 3burst
 
-## Build
+### Mid · poke, cooldown
 
-Build 1Build 2Build 3
+12,060 gold · patch 2.2.23
 
-Win rate
-
-59.4%
-
-Pick rate
-
-10.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-55.9%
-
-Pick rate
-
-6.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-59.5%
-
-Pick rate
-
-4.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -246,6 +115,84 @@ Mage
 
     Impure Rage
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · anti burst
+
+10,820 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · burst
+
+12,060 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Xavier
 
@@ -273,14 +220,12 @@ In the laning phase, Xavier possesses great poke with his 1st Skill and can util
 
 Stronger early: 58.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.8**10–12
-2.  **54.3**12–14
-3.  **52.1**14–16
-4.  **51.1**16–18
-5.  **51.6**18–20
-6.  **50.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **58.8**10–12 min
+2.  **54.3**12–14 min
+3.  **52.1**14–16 min
+4.  **51.1**16–18 min
+5.  **51.6**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -405,17 +350,72 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 [![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
+### Best teammates for Xavier
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.7%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/masha.webp)Masha+2.0%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
+
 ## Xavier skins
 
 [![](/images/skins/cards/xavier/sunborn-monarch.webp)Sunborn Monarch2026](https://boostmlbb.ru/en/skins/xavier/sunborn-monarch.html)[![](/images/skins/cards/xavier/beyond-the-clouds-xavier.webp)Beyond the Clouds XavierExquisite · 2024](https://boostmlbb.ru/en/skins/xavier/beyond-the-clouds-xavier.html)[![](/images/skins/cards/xavier/hardlight-artificer.webp)Hardlight ArtificerExceptional · 2024](https://boostmlbb.ru/en/skins/xavier/hardlight-artificer.html)[![](/images/skins/cards/xavier/satoru-gojo.webp)Satoru GojoGrand · 2023](https://boostmlbb.ru/en/skins/xavier/satoru-gojo.html)[![](/images/skins/cards/xavier/verdict-of-light.webp)Verdict of LightCommon · 2022](https://boostmlbb.ru/en/skins/xavier/verdict-of-light.html)
 
 [All 5 Xavier skins: prices and how to get them](https://boostmlbb.ru/en/skins/xavier.html)
 
-## Lore
+## Xavier story
 
-> Former member of the Knights of Light who's determined to forge a path of his own.
+> This time … the choice is mine.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Xavier)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=115)
+Former member of the Knights of Light who's determined to forge a path of his own.
+
+"The fear and dread of you shall be upon every beast and fowl. Your verdict be accepted by every soul that walks the earth. And every path Light shines upon, by your hand shall they be drawn."—Arbiter of Light
+
+Xavier was a glorious member of the Knights of Light—a force that rivaled the Light's Order of the Moniyan Empire. Besides being the youngest Arbiter of Light, he was also known for his unusual quirks…
+
+Xavier was born into an ordinary merchant family in Lumina City. The only thing unusual, if there was any, was his mother—a Light Elf. Probably due to his Elf lineage, Xavier was born with extraordinary intelligence and eyes the color of the purest sapphire. Xavier's father once had high hopes for Xavier, thinking he could bring a fortune to his business. Xavier, however, showed zero interest in the family business and joined the Monastery of Light the moment he came of age. Before he left, his mother, who also believed in the King of Light, gave him a magic cloak crafted by the Elves.
+
+To the followers of Light, the Monastery of Light was the sacred place that they'd sacrifice everything to be a part of, but only very few of them could pass the harsh, if not impossible, entry tests. That wasn't the case for Xavier, and the reason could be traced back to when he was a child.
+
+When the night fell, Little Xavier would often sneak out of the house to play with the cats on the street. He gave these ordinary cats each a new identity, either the "hero" or the "evil dragon", while he himself the "commander" overseeing the battlefield. Xavier had been immersed in his imaginary heroic adventure, until one day the "evil dragon" disappeared. He went to look for it, only to find it surrounded by a pack of stray dogs. The latter was about to tear the "evil dragon" to pieces! Without thinking, Little Xavier rushed to the "evil dragon's" side and held it in his arms. He squeezed his eyes shut and, for the first time, sensed white-hot rage coursing through his veins. The pain didn't come as he'd expected. It was as if some mysterious substance had flowed out of Xavier's body and stopped the stray dogs in their tracks. Xavier was relieved. Still holding the "evil dragon", he didn't realize then the miracle was created by himself, and that was the first awakening of his control over Mystic magic—a rare power that few in history had ever possessed.
+
+In the Monastery's library, Xavier found the perfect spell for his Mystic magic in an ancient tome—a spell that allowed his power to increase steadily with the amount of magic around him. Under his control, the highly compressed magic particles would fission and explode, creating immense destructive energy in an instant.
+
+Xavier's talent was soon discovered by the Bishop of the Monastery of Light, Rod Sidon. The Bishop recruited Xavier into the Knights of Light, a force that was composed entirely of the faithful followers of the King of Light. The Knights of Light had been forcibly disbanded by the Emperor multiple times in history, and it was only recently, after Dyrroth's invasion, did the Church find the appropriate excuse to rebuild it.
+
+After that, Xavier earned countless merits on the missions issued by the Church and was highly praised by the Bishop. At the subsequent Light Gathering, the Bishop placed the Badge of Light on Xavier's chest and announced him as the Arbiter of Light.
+
+Xavier received the mission to suppress the heretics of the Free Smiths' Guild not long after. According to the order, he was supposed to cover the Church's secret force, "Ravens", to attack the heretics' fortress. This special force recruited by the Bishop gathered people from all sorts of backgrounds who wanted to atone for their sins. They were like the ravens hidden amongst shadows, their sole purpose to peck at all the filth that could hinder the descent of Light. By hook or by crook.
+
+With his signature attack, Xavier breached the fortress's defense with merely a snap of his fingers. The sight that came afterward, however, made him stop dead in his tracks. The fortress was full of women, children, and the elderly, and on the ground was a mother wounded by his Mystic magic, still desperately shielding her baby… Yet the "Ravens" rushed in and finished off the survivors with sick delight.
+
+Xavier stumbled into the depths of the fortress, trembling all over. From the wife of a Smith Master, he learned the truth behind the suppression. It was nothing about suppressing heretics, but to rob the Smiths' enchantment secrets! For the first time, Xavier had doubts about the mission issued by the Archbishop. But just as he was debating whether to execute the "wipeout", a "Raven" behind him had already cast his flying knife.
+
+The woman was killed in an instant, when Xavier sensed movements in the shadow behind her. There was a red-haired child hidden in the shadows, scared and distraught.
+
+Xavier roared in rage, "I vowed to punish heretics, but never to tolerate such vile massacre!" The "Ravens" were stunned. Still furious, Xavier ordered the "Ravens" to evacuate the site.
+
+The other Arbiter of Light, Alucard, witnessed the whole incident. He tried to cover the incident up for Xavier, but somehow it still reached the Bishop's ears.
+
+To the Bishop, what Xavier did was equivalent to siding with the heretics. Utterly disappointed, the Bishop sent Xavier to the border of the Empire to execute dangerous missions against the Abyss. During the following ten years, not a moment wasn't Xavier haunted by what he saw in the fortress. He no longer had that passion for the tasks assigned to him and would often mock his colleagues with sarcasm.
+
+This situation lasted until Rod Sidon became the new Archbishop, who'd then decided to give Xavier a second chance and called Xavier back to his side. To lead the guards maintaining the order of Lumina City. Xavier took on this new position with renewed enthusiasm. The signs of heresy in Lumina City almost disappeared, and the Church took the opportunity and claimed it was all because of the new Archbishop following the oracle of the King of Light.
+
+During this period, however, Xavier saw through the injustice in Lumina City and no longer believed in the Church's propaganda. He began to taunt his colleagues with sarcastic remarks yet again and did only the bare minimum to fulfill his tasks. More than once had the urge to resist or leave come to Xavier's mind. It was only the vow he'd made to serve the Archbishop and fight for Light his whole life that held him back.
+
+Beneath Xavier's facade of indifference was an endless struggle, and for every passing moment he'd to convince himself not to succumb to the gaping void in his heart. He waited for the turn of events from fate—either to die, to leave, or to change.
+
+During the Light Gathering hosted by the Archbishop, Xavier received a secret mission to patrol Lumina City and eliminate all signs of heresy.
+
+On the mission, Xavier ran into Melissa and Yin who were chased by demons. The sign of heresy was a disgrace to the prestige of the Church!
+
+Xavier eyed the two youngsters in silence. He was supposed to arrest these two suspected heretics on the spot, but looking at Yin who was injured while protecting the kid by the road, the image of the mother holding her child in the fortress a decade ago suddenly flashed across his mind.
+
+The young Xavier back then had no other choice, but now? "Should I arrest them, let them off, or…"
+
+Xavier said to himself, "This time, the choice is mine."
 
 **How much is a boost on Xavier?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -445,7 +445,7 @@ Tier B, #35 of 133 heroes and #9 among mages. The tier counts how often the hero
 
 What is the best build for Xavier?
 
-The most popular ranked build: Enchanted Talisman, Glowing Wand and Lightning Truncheon as core items, the Mage emblem with Inspire, Bargain Hunter and Impure Rage, and Flicker. It wins 59.38% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Glowing Wand and Lightning Truncheon first win 59.38% of matches.
 
 When was Xavier last changed?
 

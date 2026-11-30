@@ -1,5 +1,5 @@
 ---
-title: "Ли Сун-Син MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ли Сун-Син MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,48% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yi-sun-shin.html
 language: ru
@@ -27,9 +27,27 @@ B
 
 1,4%
 
+Мифическая слава, 7 дней
+
+-   [**№66**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№12**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ли Сун-Сина[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,185 +67,36 @@ B
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ли Сун-Сина[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_▼_НерфЛи Сун-Син был слишком мобильным, поэтому мы увеличили перезарядку 1-го навыка, чтобы он реже делал рывки.](https://boostmlbb.ru/patches/2-2-16.html#yi-sun-shin)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
-### Места в рейтингах
+## Сборка на Ли Сун-Сина
 
--   [Лучшие лесники MLBB**16 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие стрелки MLBB**12 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
--   [Лучшие убийцы MLBB**15 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1стандартСборка 2ловля, ранний темпСборка 3поздняя игра
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+12 230 золота · патч 2.2.23
 
-Победы
-
-53,6%
-
-Выбор
-
-14,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-Победы
-
-54,2%
-
-Выбор
-
-13,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-Победы
-
-53,7%
-
-Выбор
-
-7,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +115,148 @@ B
 -   ![](/images/mlbb/talents/531.webp)
 
     Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ловля, ранний темп
+
+10 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · поздняя игра
+
+11 360 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Ли Сун-Сина
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **1,3**KDA
+
+-   **K1NGKONG**ONIC PH
+
+    MPL Филиппины, сезон 188 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **12,0**KDA
+
+-   **Raizen**Smart Omega
+
+    MPL Филиппины, сезон 1827 сентября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Перчатки эксперта](/images/mlbb/items/1008.webp "Перчатки эксперта")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **12,0**KDA
+
+-   **Kairi**ONIC
+
+    MPL Индонезия, сезон 1820 сентября 2026
+
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **14,0**KDA
 
 
 ## Как играть за Ли Сун-Сина
@@ -278,14 +289,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,1**10–12
-2.  **49,0**12–14
-3.  **47,9**14–16
-4.  **47,8**16–18
-5.  **48,0**18–20
-6.  **48,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,1**10–12 мин
+2.  **49,0**12–14 мин
+3.  **47,9**14–16 мин
+4.  **47,8**16–18 мин
+5.  **48,0**18–20 мин
+6.  **48,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -381,17 +390,24 @@ B
 
 [![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
+### С кем Ли Сун-Син выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/joy.webp)Джой+2,7%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+1,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/odette.webp)Одетта+1,2%](https://boostmlbb.ru/heroes/odette.html)
+
 ## Скины Ли Сун-Сина
 
 [![](/images/skins/cards/yi-sun-shin/wavebreaker.webp)ВолнорезИсключительный · 2025](https://boostmlbb.ru/skins/yi-sun-shin/wavebreaker.html)[![](/images/skins/cards/yi-sun-shin/surging-torrent.webp)Бурный потокОбычный · 2023](https://boostmlbb.ru/skins/yi-sun-shin/surging-torrent.html)[![](/images/skins/cards/yi-sun-shin/azure-sentry.webp)Лазурный часовойИсключительный · 2021](https://boostmlbb.ru/skins/yi-sun-shin/azure-sentry.html)[![](/images/skins/cards/yi-sun-shin/astral-wanderer.webp)Астральный странникИзысканный · 2019](https://boostmlbb.ru/skins/yi-sun-shin/astral-wanderer.html)[![](/images/skins/cards/yi-sun-shin/fleet-warden.webp)Страж флотаДелюкс · 2017](https://boostmlbb.ru/skins/yi-sun-shin/fleet-warden.html)[![](/images/skins/cards/yi-sun-shin/roguish-ranger.webp)Плутоватый рейнджерОбычный · 2017](https://boostmlbb.ru/skins/yi-sun-shin/roguish-ranger.html)[![](/images/skins/cards/yi-sun-shin/apocalypse-agent.webp)Агент апока­липсисаОбычный · 2017](https://boostmlbb.ru/skins/yi-sun-shin/apocalypse-agent.html)[![](/images/skins/cards/yi-sun-shin/major-general.webp)Генерал-майорОбычный · 2017](https://boostmlbb.ru/skins/yi-sun-shin/major-general.html)
 
 [Все 8 скинов Ли Сун-Сина: цены и как получить](https://boostmlbb.ru/skins/yi-sun-shin.html)
 
-## История
+## История Ли Сун-Сина
 
-> Лидер флота Города Дракона.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Yi_Sunshin)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=30)
+Лидер флота Города Дракона.
 
 **Сколько стоит буст на герое «Ли Сун-Син»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -421,7 +437,7 @@ B
 
 Какая сборка на Ли Сун-Сина лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Топор войны» и «Бесконечная битва», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир» и заклинание «Возмездие». С ней выигрывают 53,59% матчей.
+Полная сборка: «Прочные сапоги», «Удар охотника», «Топор войны», «Бесконечная битва», «Злобный рык» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 53,59% матчей.
 
 Когда последний раз меняли Ли Сун-Сина?
 

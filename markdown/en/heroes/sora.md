@@ -1,5 +1,5 @@
 ---
-title: "Sora MLBB: build, combos and counters | MLBB Boost"
+title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
 description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.51% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 3.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#33**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Sora build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,72 @@ Ban rate
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Sora[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#sora)[**Patch 2.1.67**April 22, 2026_▼_NerfAlthough slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.](https://boostmlbb.ru/en/patches/2-1-67.html#sora)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
-### Places in the rankings
+## Sora build
 
--   [Best MLBB fighters**11 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB assassins**7 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1durabilityBuild 2standardBuild 3durability
 
-## Build
+### Jungle · durability
 
-Build 1Build 2Build 3
+11,170 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-54.2%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20007.webp)
 
-10.6%
+Fighter
 
-#### Core items
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Vitality
 
-    ![](/images/mlbb/items/2208.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Queen's Wings
+    Seasoned Hunter
 
+-   ![](/images/mlbb/talents/134.webp)
 
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
+    Temporal Reign
 
 
-    ](https://boostmlbb.ru/en/items/oracle.html)
--   [
+#### Battle spell
 
-    ![](/images/mlbb/items/3206.webp)
+![](/images/mlbb/spells/20020.webp)
 
-    Dominance Ice
+Retribution
 
+### EXP · standard
 
+10,940 gold · patch 2.2.23
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
@@ -125,53 +152,28 @@ Fighter
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-56.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.0%
+### EXP · durability
 
-#### Core items
+11,720 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Fighter
+Tank
 
 -   ![](/images/mlbb/talents/311.webp)
 
@@ -186,66 +188,11 @@ Fighter
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-53.7%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
-
-3.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
+Flicker
 
 ## How to play Sora
 
@@ -279,14 +226,12 @@ When the opponent is focused on clearing Minions, poke them with Sora's 1st Skil
 
 Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.4**10–12
-2.  **51.6**12–14
-3.  **49.7**14–16
-4.  **47.5**16–18
-5.  **46.6**18–20
-6.  **46.6**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **54.4**10–12 min
+2.  **51.6**12–14 min
+3.  **49.7**14–16 min
+4.  **47.5**16–18 min
+5.  **46.6**18–20 min
+6.  **46.6**20+ min
 
 ### Level-up priority
 
@@ -304,9 +249,9 @@ Passive
 
 Sora can ascend to Thunder or Torrent by using his Ultimate. After ascending, dealing damage to heroes or summoned units grants 1 stack of Cloudstep. Upon reaching 5 stacks, he unlocks his True Art.
 
-**Thunder:** Adopts an assassin style, converting 30% into (Equal to 10% of ).
+**Thunder:** Adopts an assassin style, converting 30% HP into Physical Attack (Equal to 10% of HP).
 
-**Torrent:** Adopts a tank style, converting 30% into (Gains 10 HP for every 1 Attack).
+**Torrent:** Adopts a tank style, converting 30% Physical Attack into HP (Gains 10 HP for every 1 Attack).
 
 Skill 1
 
@@ -414,17 +359,82 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 [![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
+### Best teammates for Sora
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/bane.webp)Bane+2.5%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.9%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/estes.webp)Estes+1.7%](https://boostmlbb.ru/en/heroes/estes.html)
+
 ## Sora skins
 
 [![](/images/skins/cards/sora/azure-cloud.webp)Azure CloudCommon · 2025](https://boostmlbb.ru/en/skins/sora/azure-cloud.html)
 
 [All 1 Sora skin: prices and how to get them](https://boostmlbb.ru/en/skins/sora.html)
 
-## Lore
+## Sora story
 
 > A pure and free-spirited boy with unshakeable resolve, drifting across the golden sands.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/sora)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=131)
+A pure and free-spirited boy with unshakeable resolve, drifting across the golden sands.
+
+Amidst the windswept sands of the Agelta Drylands, a boy named Sora drifts as freely as the flowing clouds. Pure and free-spirited, he wields fists wreathed in ever-shifting clouds—sometimes as thunderclouds crackling with fierce lightning, other times accumulating into thick cumulus clouds to shield against the desert's fury. Adventure calls to Sora like an alluring song, drawing him deep into uncharted desert ruins where he seeks out mysterious wonders. Yet the people know that when droughts loom and despair takes hold he will come riding the winds, bearing the precious rains their parched lands crave. Now Sora continues his journey along the ancient Emerald Road, carrying rain-bearing clouds to every corner of the desert, and hope to every desperate tribe.
+
+Ninety-nine oases crossed, ninety-nine sandstorms weathered.
+
+In the heart of ancient ruins, where thunder calls, the mystical clouds gather.
+
+Mystical clouds, oh mystical clouds, grant me your life giving rain, shelter me from swirling sands, and awaken the sleeping earth...
+
+—The Camel Bell Traveler, A Cloudseeker's Song
+
+Centuries ago, a struggle born of greed triggered a catastrophic explosion of a fragment of the Twilight Orb in the heart of Agelta, obliterating many ancient cities and reducing the once-magnificent Emerald Road to ruins. Since that cataclysm, Agelta became known as the Agelta Drylands, consumed by the relentless sands, its former glory fading into the endless scorching expanse. Yet there are always young souls stirred by that ancient Cloudseeker's Song, who dare to chase the clouds across the dunes with unwavering resolve. Just like Sora, who first heard the Cloudseeker's Song during a devastating drought.
+
+"Elder! I will definitely find the mystical clouds! And bring life back into this desert!"
+
+Sora declared his purpose with burning conviction, but the tribal elder merely shook his head with a weary, knowing smile—adults, after all, whould never stake their lives on empty legends. But Sora would not be swayed, his voice rang through every corner of his tribe. When the moon crested the dunes, other young hearts kindled by his determination gathered in the shadows. They shouldered their traveling packs and set forth together into the vast unknown, chasing dreams of the mystical coulds.
+
+At first, the adventure seemed filled with wonder and possibility. But when only endless seas of sand stretched ahead, their true trial began. As their waterskins ran dry beneath the merciless sun, hope withered like flowers in the scorching desert. "I can smell it in the air—the mystical clouds are resting not far from here. Just a bit further!" Sora wore an expression of content. The others closed their eyes and sniffed the air, They also began to smell that crisp sense of mist in the air. This quickly lifted their weary soulds, and they pressed onward, cresting dunes ahead until—an oasis! Was this mere chance, or had their collective hope conjured a miracle?
+
+But their quest was far from over, and after this blessed respite came another stretch of howling sandstorms. When the fiercest of the storms hit, they lost all direction, curled against the rocks, clutching their precious packs. But amid the shrieking winds, Sora gathered their cloaks piece by precious piece, and weaved them into a tent of ingenious design—as if conjuring their very own cloud against the sandstorm's fury. Outside their tent, wind and sand raged with ancient fury; within, Sora envisioned a hopeful future: they would find the mystical clouds, the elders would welcome them home with untold pride, and their tribe would bloom with life once more... As the light in Sora's eyes blazed brighter than the desert sun, his once-shaken companions found solace.
+
+After crossing ninety-nine oases and weathering ninety-nine sandstorms, the mystical clouds still eluded them. Though Sora's faith burned undiminished, his companions' resolve crumbled one by one until he could no longer hold them. At last, they reached the desert's heart, where no mystical clouds awaited—only ruins swallowed by endless sand. Worse still, a colossal sandstorm that devoured the very skin bore down upon them, threatening to bury them alongside every trace of their desperate journey.
+
+"We're finished. There are no mystical clouds."
+
+"This whole journey was a fool's errand!"
+
+"Sora, how long will you keep lying to yourself!"
+
+As his companions collapsed into despair and anguish, Sora fixed his gaze upon the approaching storm, and from it eye came a sound—the faint but unmistakable rumble of thunder. "Hey, do you remember how the song ends? 'In the heart of ancient ruins, where thunder calls, the mystical clouds gather'. We're almost there!"
+
+Sora turned to face his broken companions:
+
+"I will carry all our hopes to the end!"
+
+Without hesitation he leaped into the maw of the storm.
+
+The tempest's fury seized Sora and dragged him inward, but instead of being torn asunder, he found himself floating in a strange place. Here, he saw puffs of clouds and wisps of sand that took the shape of the young adventurers who had once journeyed here in search of the mystical clouds.
+
+Sora suddenly heard their voices echo:
+
+"I swore to my friends I would find the mystical clouds!"
+
+"I won't let Agelta be a desert of despair any longer!"
+
+"Our tribe will flourish with life once more!"
+
+Following the echoes, Sora beheld a strange radiance pulsing at the center of the space—a fragment of the very Twilight Orb whose explosion had once fractured the Agelta Drylands, its lingering energy still coursing through this hallowed space. This energy possessed the miraculous ability to transmute the abstract into reality; the unfulfilled dreams of all those could-seeking adventurers had been touched by its influence, crystallizing into the monuments that surrounded him. An overwhelming surge of purpose flooded Sora's heart as he reached toward the energy core—if it could truly give form to their hopes, then let it resonate with him... with everyone who had ever sought the clouds in this desert!
+
+In an instant, the clouds and illusions dissipated, streaming toward Sora's outstretched hands—evaporating, expanding, spiraling skyward, condensing into living clouds. Thunder cracked like the world's awakening as Sora burst forth from the eye of the storm, transformed into the mystical cloud like in the legends. His took on the form of billowing cumulus clouds to shield against the sandstorm's fury, then thunderclouds to shatter ancient debris with lightning—until at last, the chaos felt silent.
+
+As the tempest cleared, the sky opened up. Long-awaited rain poured forth in torrents, and his companions finally understood the true meaning of the Cloudseeker's Song: the one who seeks the mystical cloud must, through unshakable resolve, become the cloud itself.
+
+Now sora carries clouds that will never fade in his palms, as eternal as the determination in his heart. He wanders Agelta's vast golden sands with Belerick and Floryn, breathing new life into parched land. When new adventurers pass by, chanting that ancient song, the cloud guiding them would stop to join their chorus.
+
+"Ninety-nine oases crossed, ninety-nine sandstorms weathered..."
 
 **How much is a boost on Sora?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -454,7 +464,7 @@ Tier B, #33 of 133 heroes and #11 among fighters. The tier counts how often the 
 
 What is the best build for Sora?
 
-The most popular ranked build: Queen's Wings, Oracle and Dominance Ice as core items, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast, and Flicker. It wins 54.19% of matches.
+A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Queen's Wings and Immortality, the Fighter emblem with Vitality, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.19% of matches.
 
 When was Sora last changed?
 

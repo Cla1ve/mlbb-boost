@@ -1,5 +1,5 @@
 ---
-title: "Alice MLBB: build, combos and counters | MLBB Boost"
+title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
 description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.31% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 8.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#14**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#2**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Alice build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,63 +67,72 @@ Ban rate
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#alice)[**Patch 2.1.88**June 17, 2026_▼_NerfNew: Damage Dealt -6%](https://boostmlbb.ru/en/patches/2-1-88.html#alice)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
-### Places in the rankings
+## Alice build
 
--   [Best MLBB junglers**6 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB mages**2 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB tanks**6 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+Build 1anti burst, burstBuild 2durability, sustainBuild 3durability, sustain
 
-## Build
+### EXP · anti burst, burst
 
-Build 1Build 2Build 3
+10,780 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
-54.9%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20003.webp)
 
-2.6%
+Tank
 
-#### Core items
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Vitality
 
-    ![](/images/mlbb/items/3208.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Brute Force Breastplate
+    Tenacity
 
+-   ![](/images/mlbb/talents/731.webp)
 
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
+    Brave Smite
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/oracle.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/3103.webp)
+Flicker
 
-    Concentrated Energy
+### Jungle · durability, sustain
 
+10,800 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 #### Emblem and talents
 
@@ -126,108 +153,22 @@ Tank
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-57.5%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-2.1%
+### EXP · durability, sustain
 
-#### Core items
+10,750 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-57.8%
-
-Pick rate
-
-1.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 
 #### Emblem and talents
 
@@ -243,9 +184,49 @@ Tank
 
     Festival of Blood
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Impure Rage
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
+### Pro Alice builds
+
+What MPL players bought in recent games.
+
+-   **Karss**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **11.0**KDA
+
+-   **Aran**TLID
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **16.0**KDA
 
 
 ## How to play Alice
@@ -274,14 +255,12 @@ Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them
 
 Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **48.1**10–12
-2.  **48.7**12–14
-3.  **49.7**14–16
-4.  **49.5**16–18
-5.  **50.0**18–20
-6.  **50.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **48.1**10–12 min
+2.  **48.7**12–14 min
+3.  **49.7**14–16 min
+4.  **49.5**16–18 min
+5.  **50.0**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -299,7 +278,7 @@ Passive
 
 Alice gains 1 stack(s) of Crimson each time her skill hits an enemy, lasting 4s (up to 2 stacks). Blood Banquet activates at max stacks.
 
-**Blood Banquet:** Every 0.5s, Alice deals 25 (+30% Total Magic Power) (+ 0.5% - 2.5% target's , scaling with level) Magic Damage to nearby enemies. She also recovers 10 (+3% Extra Max HP) HP and gains 8% Movement Speed. Its duration is refreshed when her skills hit an enemy hero.
+**Blood Banquet:** Every 0.5s, Alice deals 25 (+30% Total Magic Power) (+ 0.5% - 2.5% target's HP, scaling with level) Magic Damage to nearby enemies. She also recovers 10 (+3% Extra Max HP) HP and gains 8% Movement Speed. Its duration is refreshed when her skills hit an enemy hero.
 
 Damage to creeps is capped at 70 (+10 × hero level) Magic Damage.
 
@@ -366,17 +345,66 @@ New: Damage Dealt -6%
 
 [![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
+### Best teammates for Alice
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/cici.webp)Cici+2.4%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.2%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/argus.webp)Argus+2.1%](https://boostmlbb.ru/en/heroes/argus.html)
+
 ## Alice skins
 
 [![](/images/skins/cards/alice/dreaming-monarch.webp)Dreaming Monarch2026](https://boostmlbb.ru/en/skins/alice/dreaming-monarch.html)[![](/images/skins/cards/alice/darknet-temptress.webp)Darknet TemptressDeluxe · 2024](https://boostmlbb.ru/en/skins/alice/darknet-temptress.html)[![](/images/skins/cards/alice/jade-empress.webp)Jade EmpressCommon · 2023](https://boostmlbb.ru/en/skins/alice/jade-empress.html)[![](/images/skins/cards/alice/steam-glider.webp)Steam GliderExceptional · 2019](https://boostmlbb.ru/en/skins/alice/steam-glider.html)[![](/images/skins/cards/alice/divine-owl.webp)Divine OwlExceptional · 2018](https://boostmlbb.ru/en/skins/alice/divine-owl.html)[![](/images/skins/cards/alice/wizardry-teacher.webp)Wizardry TeacherExquisite · 2017](https://boostmlbb.ru/en/skins/alice/wizardry-teacher.html)[![](/images/skins/cards/alice/spirit-woman.webp)Spirit WomanCommon · 2016](https://boostmlbb.ru/en/skins/alice/spirit-woman.html)
 
 [All 7 Alice skins: prices and how to get them](https://boostmlbb.ru/en/skins/alice.html)
 
-## Lore
+## Alice story
 
-> Queen of the Blood Demons and one of the two dominant powers in the Abyss.
+> The Queen of the Abyss who ruined lives of others.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Alice)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=4)
+Queen of the Blood Demons and one of the two dominant powers in the Abyss.
+
+Love was once everything to Alice - her maiden dreams, the measure of her worth, and the faith that drove her to protect her family even while imprisoned by the Monastery of Light. In the end, love became the very shackles that bound her to her family. When the lies were finally exposed, Alice saw with clarity that power and authority were the only truths in this world. She paved a path of bones to become the Abyss's Queen of Blood. Alice would never allow herself to be a pawn again - from her new throne, she would be the one who moved the pieces.
+
+Upon her throne in the Sanguine Lair, with blood staining the hem of her dress, Alice looked down at those who knelt before her and asked with a slight smile, "What is love?"
+
+To this question, the young Alice would have answered: Love is the protection and sense of worth bestowed by her father.
+
+Alice was the illegitimate daughter of a nobleman and a lowly dancer but born with a powerful affinity to dark magic. Her mother always told her that their beautiful lifestyle was proof that they were loved. Her father would often take young Alice to see the family's sacred treasure, the Crown of Antalus, telling her tales of the family's past glory and how she would help restore their greatness.
+
+Alice understood from an early age that being loved meant her role was to be the family's knife in the shadow. Using her gift for dark magic, Alice moved through the southern battlefields, manipulating hearts and minds to eliminate obstacles for the Antalus family. Her half-brothers' contempt for her illegitimate status was mere static in the symphony of love. Alice held her head high and ignored their petty grievances with arrogant pride. She had always loved her father and the family despite everything. Even when she was captured and tortured by the Monastery of Light during her final mission, Alice gritted her teeth and revealed none of the family's dark secrets.
+
+But does love truly exist?
+
+While imprisoned, a mysterious figure revealed a shocking truth to Alice: her whole life, she had been nothing but a pawn. Alice sneered in response, dismissing it as just another one of the enemy's ploys. The figure simply shook their head, handed a mysterious orb to Alice, and unlocked her cell door.
+
+Covered in wounds, Alice made her way home only to overhear a conversation between her father and the elders. Her failure and capture had been a calculated deal between the Antalus family and the Monastery of Light, in a bid to restore the family's former glory.
+
+And love? Alice looked at her father and saw only cold eyes.
+
+Love never existed - from the beginning, there had only been her worth, desires, and lies. Her birth was permitted because of her talent; her freedom granted because she had use to the family. Love was a sweet poison that finally showed its true nature. The family had long prepared magic to suppress Alice. They watched coldly as she was pinned to the ground, struggling like a wounded animal; they had already arranged for her to be taken back by the Monastery of Light.
+
+But at the peak of her despair, the orb in Alice's possession began to glow. She knew that mysterious figure might be another player in the Antalus family trying to use her, but what did it matter? Alice laughed as despair and hatred consumed her body. The power of the Abyss transformed her blood completely - crimson wings burst from her flesh as demonic energy engulfed the entire family.
+
+Alice crouched down and whispered the truth into her dying father's ear: Even if they handed her to the Monastery of Light, the Antalus family would never receive what was promised. In the eyes of those above, her father was a pawn himself. The Antalus family's dream of reclaiming their glory, like Alice's desperate yearning for love, was nothing but a deluded fantasy.
+
+Her father drew his last breath amid Alice's bloodcurdling laughter.
+
+Using the cruelest methods, Alice transformed her contemptuous relatives into Blood Demon thralls, forever bound to her will. She took the Crown of Antalus and wore it mockingly on her leg as decoration - shattering the family's hypocritical delusions and the so-called honor of the nobility.
+
+She was reborn from the ashes of a dead love. The Queen of Blood had arrived.
+
+Now, the queen asks: "What is love?"
+
+Love is a price, love is desire, love is lies... Love is but an ornament beneath authority, a bloodstain upon the crown, an echo when the chess player makes their move. Having witnessed so much "love," she instinctively mastered the game of power and desire. Upon her throne, Alice extends an empty hand, yet within her grasp lie the desires of countless souls. With this power, she left the Moniyan Empire, leading the Blood Demons to the Abyss, where they claimed their domain.
+
+But this is not enough - the Queen hears the voice in her heart, the whispers of the human part of her: this is not enough. She has had her fill of deception and manipulation. Rather than remain a pawn for others to control, she would become the player who controls all.
+
+She is the Queen of the Blood Demons, the Mistress of the Sanguine Lair, the wrath of the Abyss, and the one who will turn her claws against the Moniyan Empire and ascend to the pinnacle of power.
+
+Love and hatred are long dead; only power and desire can forge eternity.
 
 **How much is a boost on Alice?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -406,7 +434,7 @@ Tier A, #14 of 133 heroes and #6 among tanks. The tier counts how often the hero
 
 What is the best build for Alice?
 
-The most popular ranked build: Brute Force Breastplate, Oracle and Concentrated Energy as core items, the Tank emblem with Vitality, Seasoned Hunter and Impure Rage, and Revitalize. It wins 54.85% of matches.
+A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Brute Force Breastplate, Oracle and Concentrated Energy first win 54.85% of matches.
 
 When was Alice last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Аулус MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 53,18% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
@@ -27,9 +27,26 @@ S
 
 16,3%
 
+Мифическая слава, 7 дней
+
+-   [**№9**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Аулуса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ S
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Аулуса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16a**14 октября 2026_▼_НерфСнижена живучесть Аулуса, но сохранён его урон взрывом в начале и середине матча.](https://boostmlbb.ru/patches/2-2-16a.html#aulus)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Аулуса
 
--   [Лучшие лесники MLBB**4 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**4 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1живучестьСборка 2живучесть, вампиризмСборка 3проникновение, живучесть
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 230 золота · патч 2.2.23
 
-Победы
-
-52,7%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -112,9 +103,9 @@ S
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Разрыв
+    Трепет
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -125,47 +116,58 @@ S
     Убийственный пир
 
 
-Победы
+#### Заклинание
 
-53,4%
+![](/images/mlbb/spells/20020.webp)
 
-Выбор
+Возмездие
 
-2,4%
+### Опыт · живучесть, вампиризм
 
-#### Основные предметы
+11 080 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-    ![](/images/mlbb/items/2013.webp)
+#### Эмблема и таланты
 
-    Топор войны
+![](/images/mlbb/emblems/20007.webp)
 
+Эмблема бойца
 
+-   ![](/images/mlbb/talents/711.webp)
 
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
+    Прочность
 
-    ![](/images/mlbb/items/3208.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Кираса грубой силы
+    Кровавое пиршество
 
+-   ![](/images/mlbb/talents/731.webp)
 
+    Отвага
 
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · проникновение, живучесть
+
+11 330 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 
 #### Эмблема и таланты
 
@@ -186,65 +188,57 @@ S
     Убийственный пир
 
 
-Победы
-
-57,6%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20007.webp)
+### Сборки профи на Аулуса
 
-Эмблема бойца
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/111.webp)
+-   **Nnael**BTR
 
-    Трепет
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
--   ![](/images/mlbb/talents/721.webp)
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
 
-    Кровавое пиршество
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
 
--   ![](/images/mlbb/talents/531.webp)
+    **3,3**KDA
 
-    Убийственный пир
+-   **Kevinn**TLID
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **1,8**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **3,0**KDA
 
 
 ## Как играть за Аулуса
@@ -278,14 +272,12 @@ S
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 50,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,1**10–12
-2.  **47,0**12–14
-3.  **48,4**14–16
-4.  **49,6**16–18
-5.  **50,4**18–20
-6.  **50,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **45,1**10–12 мин
+2.  **47,0**12–14 мин
+3.  **48,4**14–16 мин
+4.  **49,6**16–18 мин
+5.  **50,4**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -458,17 +450,24 @@ S
 
 [![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
+### С кем Аулус выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/arlott.webp)Арлотт+2,3%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,6%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра+1,6%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,4%](https://boostmlbb.ru/heroes/benedetta.html)
+
 ## Скины Аулуса
 
 [![](/images/skins/cards/aulus/ironmane-reaver.webp)Разоритель Железная ГриваОбычный · 2024](https://boostmlbb.ru/skins/aulus/ironmane-reaver.html)[![](/images/skins/cards/aulus/war-lion.webp)Боевой левИсключительный · 2023](https://boostmlbb.ru/skins/aulus/war-lion.html)[![](/images/skins/cards/aulus/barren-pioneer.webp)Первоп­роходец пустошейОбычный · 2022](https://boostmlbb.ru/skins/aulus/barren-pioneer.html)[![](/images/skins/cards/aulus/berserker.webp)БерсеркОбычный · 2021](https://boostmlbb.ru/skins/aulus/berserker.html)
 
 [Все 4 скина Аулуса: цены и как получить](https://boostmlbb.ru/skins/aulus.html)
 
-## История
+## История Аулуса
 
-> Воин-леонин, унаследовавший решимость своего предшественника и прорубающий собственный путь с пылающей яростью.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Aulus)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=108)
+Воин-леонин, унаследовавший решимость своего предшественника и прорубающий собственный путь с пылающей яростью.
 
 **Сколько стоит буст на герое «Аулус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -498,7 +497,7 @@ S
 
 Какая сборка на Аулуса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Кираса грубой силы» и «Злобный рык», эмблема бойца с талантами «Разрыв», «Опытный охотник» и «Убийственный пир» и заклинание «Месть». С ней выигрывают 52,74% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Кираса грубой силы», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 52,74% матчей.
 
 Когда последний раз меняли Аулуса?
 

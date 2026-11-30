@@ -1,5 +1,5 @@
 ---
-title: "Atlas MLBB: build, combos and counters | MLBB Boost"
+title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
 description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 48.95% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 7.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#12**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#5**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Atlas build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.32**November 12, 2026_▼_Nerftest serverPartially reverted the previous increase to Atlas's durability.](https://boostmlbb.ru/en/patches/test/2-2-32.html#atlas)[**Patch 2.2.23**November 11, 2026_▼_NerfAtlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown.](https://boostmlbb.ru/en/patches/2-2-23.html#atlas)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
-### Places in the rankings
+## Atlas build
 
--   [Best MLBB tanks**4 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**5 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1Encourage, durabilityBuild 2anti physicalBuild 3Conceal, pick-off
 
-## Build
+### Roam · Encourage, durability
 
-Build 1Build 2Build 3
+11,650 gold · patch 2.2.23
 
-Win rate
-
-55.8%
-
-Pick rate
-
-9.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Antique Cuirass
-
-
-
-    ](https://boostmlbb.ru/en/items/antique-cuirass.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-52.0%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.2%
+### Roam · anti physical
 
-#### Core items
+11,460 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Radiant Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 
 #### Emblem and talents
 
@@ -186,53 +152,28 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-53.5%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-2.2%
+### Roam · Conceal, pick-off
 
-#### Core items
+11,570 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Tank
+Support
 
 -   ![](/images/mlbb/talents/811.webp)
 
@@ -245,6 +186,31 @@ Tank
 -   ![](/images/mlbb/talents/331.webp)
 
     Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Atlas builds
+
+What MPL players bought in recent games.
+
+-   **Finn**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
+
+    **17.0**KDA
 
 
 ## How to play Atlas
@@ -270,14 +236,12 @@ In the laning phase, use Atlas's 2nd Skill to eject and then get close to the en
 
 Even through the game, from 49.1% to 50.4%. Pick fights by your items rather than the clock.
 
-1.  **50.4**10–12
-2.  **50.1**12–14
-3.  **50.0**14–16
-4.  **49.5**16–18
-5.  **49.1**18–20
-6.  **49.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **50.4**10–12 min
+2.  **50.1**12–14 min
+3.  **50.0**14–16 min
+4.  **49.5**16–18 min
+5.  **49.1**18–20 min
+6.  **49.5**20+ min
 
 ### Level-up priority
 
@@ -295,7 +259,7 @@ Passive
 
 Atlas generates Frigid Breath around him for 4s each time he casts a skill. Enemies affected by Frigid Breath will have their Movement Speed gradually reduced over 2s, after which they'll be frozen for 0.5s.
 
-Atlas gains 20 (+0.5% Extra Max HP) extra when Frigid Breath is present.
+Atlas gains 20 (+0.5% Extra Max HP) extra Hybrid Defense when Frigid Breath is present.
 
 Skill 1
 
@@ -420,17 +384,44 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 [![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
+### Best teammates for Atlas
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/floryn.webp)Floryn+7.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+5.3%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+3.5%](https://boostmlbb.ru/en/heroes/mathilda.html)
+
 ## Atlas skins
 
 [![](/images/skins/cards/atlas/sunken-curse.webp)Sunken CurseDeluxe · 2026](https://boostmlbb.ru/en/skins/atlas/sunken-curse.html)[![](/images/skins/cards/atlas/mecha-infernus.webp)Mecha InfernusExquisite · 2024](https://boostmlbb.ru/en/skins/atlas/mecha-infernus.html)[![](/images/skins/cards/atlas/rune-of-sentinel.webp)Rune of SentinelDeluxe · 2023](https://boostmlbb.ru/en/skins/atlas/rune-of-sentinel.html)[![](/images/skins/cards/atlas/space-mech.webp)Space MechExceptional · 2022](https://boostmlbb.ru/en/skins/atlas/space-mech.html)[![](/images/skins/cards/atlas/fuel-turbine.webp)Fuel TurbineCommon · 2020](https://boostmlbb.ru/en/skins/atlas/fuel-turbine.html)[![](/images/skins/cards/atlas/reactor-core.webp)Reactor CoreCommon · 2020](https://boostmlbb.ru/en/skins/atlas/reactor-core.html)[![](/images/skins/cards/atlas/maelstrom-lurker.webp)Maelstrom Lurker](https://boostmlbb.ru/en/skins/atlas/maelstrom-lurker.html)
 
 [All 7 Atlas skins: prices and how to get them](https://boostmlbb.ru/en/skins/atlas.html)
 
-## Lore
+## Atlas story
 
-> Abysmal Sea creature who broke free from the seal.
+> The ocean is not just our home. It is who we are.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/atlas)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=93)
+Abysmal Sea creature who broke free from the seal.
+
+The dark, cold and mysterious deep sea is the last unexplored frontier in the Land of Dawn. All the way down from surface, the sun fades away and the temperature drops, then there is complete darkness. It is called the Abysmal Sea, where currents and the high pressure are strong enough to tear apart any advanced materials Eruditio has invented. This place is a forbidden zone of life, where no human has ever set foot in. Only the remains of those abandoned and eliminated civilizations have been sinking and piling up.
+
+Nevertheless, it is not only death here. Many unbelievable and indescribable creatures, including Atlas, have been struggling and multiplying for ages in this dangerous area. They were among the oldest living things on the Land of Dawn, devouring elemental creatures for power, which made them imprisoned in this deepest place by the Ancient Ones. The powerful Injunction blocked light, heat as well as their upward path. In order to adapt to the high-pressure environment, they removed their shells and redundant structures, and developed a variety of fluid shapes. In the endless darkness, there is no fight and strife, only the law of survival: existence, alternation and circulation.
+
+Ages after ages, however, some things have gradually changed. The changes did not originate beneath the ocean but came from above. The succession of civilizations and continuous wars affected not only the land but also the seas. Everything began to deteriorate. Creatures in the Abysmal Sea could no longer adapt to the even worse situation. Withering and death came without warning. The largest of them were the first to contend. These giant fibrous creatures wriggled their tentacles and bodies to rush upwards, but only to be torn apart due to the Injunction.
+
+The others could not understand their fate, but they knew they needed change - it's an instinct of all living things. Therefore, they started to think about workarounds. They started to try to break the Injunction. The only prisoner who eventually got rid of the Abysmal Sea, was Atlas. As the most experienced individual, he sensed the change sooner than any of his kind when the Abysmal Sea was involved. He was the first to prepare the escape.
+
+The fleshes torn apart warned the rest creatures that their bodies were vulnerable to the overwhelming power. To break the Injunction, he must regain a rigid shell. Atlas kept wandering and searching over the deep. Until one day, in a pile of those civilization remains, he found his destined shell - the Mecha Sentry, a set of giant ancient machinery armor. These big things were manufactured as war machines by the Iceland Golems who once ruled the Northern Vale. After the demise of the ancient golems, they were abandoned by the later civilizations, thrown into the ocean, and totally forgotten by the world.
+
+Atlas slowly approached the Mecha Sentry, found it decayed on the sea floor like a stiff scrap of iron due to the missing of the control core. He then entered the center of the machine, stretched his tentacles, injected them into each joint, and began to take control. Along with a rumbling noise, the Mecha Sentry who slept for thousands of years lit its eyes again. The forgotten body and the abandoned soul got perfectly combined and unified.
+
+The giant Mecha Sentry broke through the Injunction, rushed from the deep to the surface, then jumped up above the sea. It was the time the world welcomed a new player - Atlas, the Ironclad Kraken.
+
+Atlas felt strange and curious about this world. He visited everywhere seas can reach driven by the desire for learning and strengthening. He frantically drew knowledge from creatures, races and civilizations. Meanwhile, his control of the Mecha Sentry became more and more proficient. As if the machine was originally made for him. But no matter how long time passed, Atlas is always haunted by a thought - his kind are still struggling in the Abysmal Sea, the biggest jail and the remotest place in the world.
+
+Now, Atlas has not only a hard armor, but also a plan. He will break the Injunction between the Abysmal Sea and the world, save his kind from the eternal imprisonment. There is a secret treasure only the pirates believe that hidden somewhere in the sea of Northern Vale. It has the power to regenerate, powerful enough to change the ecology of an entire ocean. Atlas wants it, from the first time he learned the story.
 
 **How much is a boost on Atlas?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -460,7 +451,7 @@ Tier A, #12 of 133 heroes and #4 among tanks. The tier counts how often the hero
 
 What is the best build for Atlas?
 
-The most popular ranked build: Dominance Ice, Chastise Pauldron and Antique Cuirass as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 55.78% of matches.
+A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.78% of matches.
 
 When was Atlas last changed?
 

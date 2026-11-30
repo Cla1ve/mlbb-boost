@@ -1,5 +1,5 @@
 ---
-title: "Циклоп MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Циклоп MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,07% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cyclops.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,7%
 
+Мифическая слава, 7 дней
+
+-   [**№72**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№18**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№16**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Циклопа[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,184 +66,36 @@ C
 4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Циклопа[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_◆_ИзменёнВслед за правкой характеристик и затрат маны у магов мы сократили перезарядку и урон 1-го навыка и изменили рост урона 2-го навыка от начала к концу матча.](https://boostmlbb.ru/patches/2-1-61.html#cyclops)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Циклопа
 
--   [Лучшие маги MLBB**18 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**16 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1перезарядкаСборка 2против взрывного урона, контрольСборка 3стандарт
 
-## Сборка
+### Мид · перезарядка
 
-Сборка 1Сборка 2Сборка 3
+11 080 золота · патч 2.2.23
 
-Победы
-
-57,9%
-
-Выбор
-
-5,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-61,9%
-
-Выбор
-
-4,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-57,3%
-
-Выбор
-
-3,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +115,84 @@ C
 
     Нечестивая ярость
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона, контроль
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Лес · стандарт
+
+12 030 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Циклопа
 
@@ -270,14 +217,12 @@ C
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 54,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,5**10–12
-2.  **49,6**12–14
-3.  **52,3**14–16
-4.  **53,9**16–18
-5.  **54,8**18–20
-6.  **53,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **46,5**10–12 мин
+2.  **49,6**12–14 мин
+3.  **52,3**14–16 мин
+4.  **53,9**16–18 мин
+5.  **54,8**18–20 мин
+6.  **53,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -357,17 +302,24 @@ C
 
 [![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
+### С кем Циклоп выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/novaria.webp)Новария+2,7%](https://boostmlbb.ru/heroes/novaria.html)
+-   [![](/images/heroes/nana.webp)Нана+2,7%](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/kagura.webp)Кагура+2,5%](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/zhask.webp)Заск+2,4%](https://boostmlbb.ru/heroes/zhask.html)
+
 ## Скины Циклопа
 
 [![](/images/skins/cards/cyclops/spongebob.webp)Губка БобДелюкс · 2025](https://boostmlbb.ru/skins/cyclops/spongebob.html)[![](/images/skins/cards/cyclops/yokai-warlock.webp)Чернок­нижник-ёкайИзысканный · 2023](https://boostmlbb.ru/skins/cyclops/yokai-warlock.html)[![](/images/skins/cards/cyclops/straw-doll.webp)Соломенная куклаИсключительный · 2021](https://boostmlbb.ru/skins/cyclops/straw-doll.html)[![](/images/skins/cards/cyclops/master-yoda.webp)Мастер ЙодаГрандиозный · 2021](https://boostmlbb.ru/skins/cyclops/master-yoda.html)[![](/images/skins/cards/cyclops/deep-sea-rescuer.webp)Глубоко­водный спасательИсключительный · 2018](https://boostmlbb.ru/skins/cyclops/deep-sea-rescuer.html)[![](/images/skins/cards/cyclops/zombie-bambino.webp)Зомби-малышОбычный · 2018](https://boostmlbb.ru/skins/cyclops/zombie-bambino.html)[![](/images/skins/cards/cyclops/s-a-b-e-r-enforcer.webp)Каратель S.A.B.E.R.Делюкс · 2018](https://boostmlbb.ru/skins/cyclops/s-a-b-e-r-enforcer.html)[![](/images/skins/cards/cyclops/super-adventurer.webp)Супер-искатель приклю­ченийОбычный · 2017](https://boostmlbb.ru/skins/cyclops/super-adventurer.html)[![](/images/skins/cards/cyclops/exorcist.webp)ЭкзорцистОбычный · 2017](https://boostmlbb.ru/skins/cyclops/exorcist.html)
 
 [Все 9 скинов Циклопа: цены и как получить](https://boostmlbb.ru/skins/cyclops.html)
 
-## История
+## История Циклопа
 
-> Небесный путешественник по Вселенной.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/cyclops)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=33)
+Небесный путешественник по Вселенной.
 
 **Сколько стоит буст на герое «Циклоп»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -397,7 +349,7 @@ C
 
 Какая сборка на Циклопа лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл», эмблема мага с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 57,88% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Фонарь желаний», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Опытный охотник» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,88% матчей.
 
 Когда последний раз меняли Циклопа?
 

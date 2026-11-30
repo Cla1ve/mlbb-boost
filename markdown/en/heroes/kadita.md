@@ -1,5 +1,5 @@
 ---
-title: "Kadita MLBB: build, combos and counters | MLBB Boost"
+title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
 description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.18% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 1.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#62**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#14**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Kadita build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16**September 16, 2026_◆_AdjustedIncreased Kadita's Movement Speed when roaming to the side lane in the early-to-mid game.](https://boostmlbb.ru/en/patches/2-2-16.html#kadita)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-### Places in the rankings
+## Kadita build
 
--   [Best MLBB mages**16 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB assassins**12 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [Best MLBB mid laners**14 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1pick-offBuild 2standardBuild 3early game
 
-## Build
+### Mid · pick-off
 
-Build 1Build 2
+12,040 gold · patch 2.2.23
 
-Win rate
-
-56.6%
-
-Pick rate
-
-9.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -126,47 +117,22 @@ Mage
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-55.5%
+![](/images/mlbb/spells/20070.webp)
 
-Pick rate
+Petrify
 
-2.7%
+### Mid · standard
 
-#### Core items
+11,650 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 #### Emblem and talents
 
@@ -186,6 +152,48 @@ Mage
 
     Lethal Ignition
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### Mid · early game
+
+11,440 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
 
 ## How to play Kadita
 
@@ -211,14 +219,12 @@ In the laning phase, use Kadita's 1st Skill to constantly harass enemies, and lo
 
 Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12
-2.  **51.9**12–14
-3.  **51.3**14–16
-4.  **50.7**16–18
-5.  **50.1**18–20
-6.  **50.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **53.0**10–12 min
+2.  **51.9**12–14 min
+3.  **51.3**14–16 min
+4.  **50.7**16–18 min
+5.  **50.1**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -304,17 +310,96 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
+### Best teammates for Kadita
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+1.8%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/angela.webp)Angela+1.7%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
+
 ## Kadita skins
 
 [![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Maiden of the TideExceptional · 2025](https://boostmlbb.ru/en/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaDeluxe · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)Hydro­mancerExceptional · 2023](https://boostmlbb.ru/en/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)White RobinExceptional · 2019](https://boostmlbb.ru/en/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Atlantean PrincessCommon · 2018](https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Anthem of Tides](https://boostmlbb.ru/en/skins/kadita/anthem-of-tides.html)
 
 [All 6 Kadita skins: prices and how to get them](https://boostmlbb.ru/en/skins/kadita.html)
 
-## Lore
+## Kadita story
 
-> The Ocean Goddess who wields the Trident of the Seas to cleanse the seas.
+> Beautiful and powerful mermaid queen
 
-[Read the full story ↗](https://kazukiofficial.com/stories/kadita)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=75)
+The Ocean Goddess who wields the Trident of the Seas to cleanse the seas.
+
+The waters of the ancient Vonetis Sea are unforgiving and unpredictable, yet the islanders who navigate them do so without fear. Ask them why, and they will answer: because Kadita, the Ocean Goddess, watches over them. Despite the moments of doubt, suffering, and despair, this young protector still chose to wield the Trident of the Seas. Baptized by the tides and commanded by the waves, the legend of the "Ocean Goddess" flows with the currents, reaching every shore beneath the stars.
+
+Kadita's life was once like the gentle sea breeze—serene and beautiful.
+
+As a revered princess, she understood the language of the ocean—when the tides would rise and fall, and when the storms would come and go. She passed this knowledge to the fishermen, safeguarding them from tempests and earning her the affectionate title "Daughter of the Ocean".
+
+But one day, a sudden calamity from the sea shook her entire island. Their peaceful life came to an end as giant waves swallowed the coast and creatures corrupted by the Abyss rose and attacked the villages.
+
+Consulting the ancient texts, Kadita learned that only by sealing the corrupted Eye of the Sea could this crisis be averted.
+
+For the sake of her people, Kadita bravely stepped forward and ventured alone into the ruins beneath the tides.
+
+However, the young princess was unable to withstand the Abyss's corruption. Not only did she fail to find the Eye of the Sea, her body also began to mutate under the corruption. The once beautiful princess found herself transformed into a hideous monster!
+
+When Kadita swam back to the island with what little strength she had left, she was met with fear and rejection.
+
+At that moment, the Abyss's corruption surged from the depths, causing giant waves to batter Blue Flame once again. Seizing the opportunity, a scheming minister branded Kadita as an "incarnation of calamity", leading her people to shun her. Devastated by this betrayal, the young princess could only respond with silence.
+
+In the end, Kadita was exiled to a deserted island.
+
+The Abyss's corruption continued to torment her body, but the agony in her heart was far greater—the very people she loved, the subjects she vowed to protect, had abandoned her.
+
+Several times, she thought of throwing herself into the sea, letting the waves swallow her whole. Yet, whenever she gazed at the endless coast, she felt the ocean's power still pulling at her.
+
+The ocean had not betrayed her; the surging waves were calling to her. Her people might have abandoned her, but she could not abandon her oath to protect the sea.
+
+Kadita pulled herself together—she had to save this ocean!
+
+Kadita recalled reading about a sacred artifact in the ancient texts: the Trident of the Seas. Legend held that it could purify any corruption and sever all impure energy. Though no living soul had ever seen it, the artifact was her last hope to save the ocean.
+
+Rumors whispered that the Trident of the Seas slumbered in the deepest trenches of the Vonetis Sea. Kadita knew that to reach it, she would have to withstand the full corrupting powers of the Abyss. She would lose her elegant form forever, perhaps never to walk upon land again. Yet, the moment she plunged into the sunken ruins, her mind was fixed on only one thing—her duty as a princess to protect this ocean and all the lives within it.
+
+Down she swam, deeper and deeper! The immense pressure of the deep wrapped around her body, and bellows from the darkness flooded her ears. The crushing weight and the chill of corruption clung to every inch of Kadita's skin like invisible hands.
+
+Her legs gradually morphed into a fish tail. In bone-piercing agony, the corruption seared through her flesh, which was constantly being torn apart and remade.
+
+But she could not stop here.
+
+She was a princess. Whether her subjects who had abandoned her still recognized this mattered not. To protect this sea and these lives remained her lifelong duty.
+
+She must press on. She must descend, no matter the cost.
+
+...
+
+In the deepest darkness, she finally found it: the Trident of the Seas.
+
+But exhaustion finally set in. As Kadita sank, her trembling fingertips managed to graze the artifact—suddenly, the trident began to resonate with her! A powerful, pure force burst forth with azure light and gently lifted Kadita up. A soft pulse flowed from the trident and synced with Kadita's heartbeat.
+
+It was the rhythm of the tides, the life pulse of the sea.
+
+The tainted waters around Kadita began to purify as the turbid ripples returned to clarity. The sea then bestowed its blessing upon its guardian: Kadita not only regained her former appearance and body but also gained the ability to freely shift between her human and mermaid forms.
+
+From then on, she was no longer just the princess of Blue Flame; she had become one with this sea.
+
+—A daughter of the sea, and the Ocean Goddess.
+
+When Kadita returned, she swiftly calmed the restless waves and brought a long-awaited peace. The minister's scheme crumbled, and the people who had once misunderstood her now sought her forgiveness. Yet, none of this mattered to Kadita anymore.
+
+Or rather, a higher calling now beckoned to her.
+
+"Upon the tides, protect this sea."
+
+In the days that followed, Kadita set aside her royal title and roamed between the sea and the land. In human form, she walked the beaches, teaching children to feel the pulse of the currents; as a mermaid, she traversed the Vonetis Sea, swimming alongside the fish.
+
+The Vonetis Sea flourished under her protection. However, the story of the Ocean Goddess was far from over. Kadita cast her gaze toward the broader ocean, toward the threat of the Abyss. Though the waters before her had returned to azure, the future of this world remained fragile.
+
+She turned back to look at Kalea and Badang with a gentle smile upon her face:
+
+"The sea is still calling. Let us answer it, together."
 
 **How much is a boost on Kadita?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -344,7 +429,7 @@ Tier B, #62 of 133 heroes and #12 among assassins. The tier counts how often the
 
 What is the best build for Kadita?
 
-The most popular ranked build: Genius Wand, Lightning Truncheon and Holy Crystal as core items, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition, and Petrify. It wins 56.56% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.56% of matches.
 
 When was Kadita last changed?
 

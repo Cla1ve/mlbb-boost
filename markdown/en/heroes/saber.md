@@ -1,5 +1,5 @@
 ---
-title: "Saber MLBB: build, combos and counters | MLBB Boost"
+title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
 description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.66% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 14.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#32**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#11**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Saber build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,63 +67,102 @@ Ban rate
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Saber[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▲_BuffSaber relied too much on a single burst of damage and lacked sustained damage capabilities. Therefore, we've made adjustments to provide sustained damage options before and after casting his Ultimate.](https://boostmlbb.ru/en/patches/2-1-88.html#saber)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-### Places in the rankings
+## Saber build
 
--   [Best MLBB junglers**10 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**6 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [Best MLBB roamers**11 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1standardBuild 2Dire HitBuild 3standard
 
-## Build
+### Jungle · standard
 
-Build 1Build 2Build 3
+11,270 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
-59.8%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20005.webp)
 
-18.9%
+Assassin
 
-#### Core items
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Rupture
 
-    ![](/images/mlbb/items/3009.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Hunter Strike
+    Seasoned Hunter
 
+-   ![](/images/mlbb/talents/134.webp)
 
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
+    Temporal Reign
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
+![](/images/mlbb/spells/20020.webp)
 
-    ![](/images/mlbb/items/3004.webp)
+Retribution
 
-    Endless Battle
+### Roam · Dire Hit
+
+11,250 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
+### Jungle · standard
 
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
+11,260 gold · patch 2.2.23
 
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 
 #### Emblem and talents
 
@@ -126,126 +183,99 @@ Assassin
     Temporal Reign
 
 
-Win rate
+#### Battle spell
 
-57.3%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-4.8%
+### Pro Saber builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Kyle**Team Falcons
 
-    ![](/images/mlbb/items/3009.webp)
+    MPL Philippines Season 18October 25, 2026
 
-    Hunter Strike
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
 
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
+    **4.0**KDA
 
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
+-   **Alberttt**EVOS
 
-    ![](/images/mlbb/items/2013.webp)
+    MPL Indonesia Season 18October 17, 2026
 
-    War Axe
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
+    **4.0**KDA
 
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
+-   **Alberttt**EVOS
 
-    ![](/images/mlbb/items/3208.webp)
+    MPL Indonesia Season 18October 17, 2026
 
-    Brute Force Breastplate
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
+    **4.0**KDA
 
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+-   **Joshuaa**NAVI
 
-#### Spell
+    MPL Indonesia Season 18October 16, 2026
 
-![](/images/mlbb/spells/20020.webp)Retribution
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
 
-#### Emblem and talents
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
-![](/images/mlbb/emblems/20007.webp)
+    **5.0**KDA
 
-Fighter
+-   **Kayn**Twisted Minds PH
 
--   ![](/images/mlbb/talents/111.webp)
+    MPL Philippines Season 18October 3, 2026
 
-    Thrill
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
--   ![](/images/mlbb/talents/122.webp)
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
-    Seasoned Hunter
+    **2.7**KDA
 
--   ![](/images/mlbb/talents/134.webp)
+-   **Hazle**DEWA
 
-    Temporal Reign
+    MPL Indonesia Season 18September 20, 2026
 
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
-Win rate
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
-60.5%
-
-Pick rate
-
-2.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
+    **4.7**KDA
 
 
 ## How to play Saber
@@ -272,14 +302,12 @@ Saber can use his 1st Skill to poke and weaken the enemy, follow with his 2nd Sk
 
 Stronger early: 59.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **59.6**10–12
-2.  **55.7**12–14
-3.  **53.3**14–16
-4.  **52.1**16–18
-5.  **51.4**18–20
-6.  **50.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **59.6**10–12 min
+2.  **55.7**12–14 min
+3.  **53.3**14–16 min
+4.  **52.1**16–18 min
+5.  **51.4**18–20 min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -295,7 +323,7 @@ Passive
 
 ### Enemy's Bane
 
-Each time Saber deals damage, he reduces the target's by 3-8 for 5s (up to 5 stacks).
+Each time Saber deals damage, he reduces the target's Physical Defense by 3-8 for 5s (up to 5 stacks).
 
 Skill 1
 
@@ -373,17 +401,60 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 [![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
+### Best teammates for Saber
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/diggie.webp)Diggie+6.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Marcel+4.4%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Estes+3.6%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+3.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
+
 ## Saber skins
 
 [![](/images/skins/cards/saber/iron-hound.webp)Iron HoundExceptional · 2023](https://boostmlbb.ru/en/skins/saber/iron-hound.html)[![](/images/skins/cards/saber/silver-edge.webp)Silver EdgeCommon · 2021](https://boostmlbb.ru/en/skins/saber/silver-edge.html)[![](/images/skins/cards/saber/onimaru.webp)OnimaruExquisite · 2019](https://boostmlbb.ru/en/skins/saber/onimaru.html)[![](/images/skins/cards/saber/s-a-b-e-r-regulator.webp)S.A.B.E.R. RegulatorDeluxe · 2018](https://boostmlbb.ru/en/skins/saber/s-a-b-e-r-regulator.html)[![](/images/skins/cards/saber/fullmetal-ronin.webp)Fullmetal RoninCommon · 2018](https://boostmlbb.ru/en/skins/saber/fullmetal-ronin.html)[![](/images/skins/cards/saber/codename-storm.webp)Codename - StormSupreme · 2017](https://boostmlbb.ru/en/skins/saber/codename-storm.html)[![](/images/skins/cards/saber/force-warrior.webp)Force WarriorExceptional · 2016](https://boostmlbb.ru/en/skins/saber/force-warrior.html)[![](/images/skins/cards/saber/golden-flash.webp)Golden FlashCommon · 2016](https://boostmlbb.ru/en/skins/saber/golden-flash.html)
 
 [All 8 Saber skins: prices and how to get them](https://boostmlbb.ru/en/skins/saber.html)
 
-## Lore
+## Saber story
 
-> A swordsman in pursuit of invincibility, used by Laboratory 1718.
+> Kill! All! At! Once
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Saber)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=3)
+A swordsman in pursuit of invincibility, used by Laboratory 1718.
+
+"Deep in the northern mountains of the Cadia Riverlands lies a quiet and peaceful village. This village is home to the legendary Tianyin Swordmaster Sect, and is also the place where Duan Meng spent his childhood perfecting his technique.
+
+As soon as he was old enough to pick up a bamboo sword, Duan Meng was determined to become a great swordmaster. While everyone else was still sleeping, he would already be practicing hard, and would continue until the sun set and the moon was clear and bright.
+
+He knew that the requirements for entering the Tianyin Swordmaster Sect were high, and so, after countless days and nights of training in the wind, rain, and snow, the gates of the sacred temple finally opened to Duan Meng. Soon, his extraordinary talent and obsession with swordsmanship attracted the attention of the leader, Master Longma, who was once a disciple of the Great Dragon and the spiritual leader of the Tianyin Swordmaster Sect. Under the guidance of Master Longma, Duan Meng soon exceled among his peers and became the leader of the new generation of students.
+
+Over time, Duan Meng grew tired of the stoic life of personal cultivation in the mountains. His obsession with swordsmanship and his innate ambition made him eager to challenge stronger enemies so that he could create his own legend and spread it throughout the world like the legendary swordsmen that inspired his personal journey. However, Master Longma denied his request to descend the mountain.
+
+""It is not time yet. You have not yet become a truly invincible swordsman."" The young and vivacious Duan Meng refused to go along with his master's point of view. He was confident enough in his own ability and hoped to improve his swordsmanship through constant combat alone.
+
+In the following years, Duan Meng traveled all over the Cadia Riverlands, defeating one swordsman after another, including the adherents of the Dragon Altar. He kept climbing toward the title of ""The Best Swordsman"" without a single defeat.
+
+This was until Duan Meng ran into a man who would become his ultimate rival, Zhixu. This man came from nowhere and had no teacher. His life was like that of a sword, perfectly formed and complete within itself.
+
+In their battle, Duan Meng was defeated, utterly unable to even fight back. In order to one day defeat Zhixu, Duan Meng isolated himself in the mountains and threw himself into a painstaking training regimen for three long years.
+
+At the end of these three years, Duan Meng felt ready to fight Zhixu again, and emerged from the mountains. But as fate would have it, his opponent had made even greater progress in these three years. He was defeated again, and his sword was even slashed in half by his opponent.
+
+Duan Meng's repeated failure reminded him of his master's words: ""It is not time yet. You have not yet become a truly invincible swordsman."" However, Duan Meng knew that he had already done everything he could, and there was no way for the sword in his hand to become any faster or stronger.
+
+In order to seek out a truly invincible swordsmanship style, Duan Meng left the confines of the Cadia Riverlands and journeyed throughout the Land of Dawn. During his travels, he overheard rumors regarding Laboratory 1718 - that they could stimulate the potential of the human body through artificial transformation, granting one more power. Duan Meng could not resist inquiring further. If this rumor were true, he might still stand a chance of reaching the very peak of swordsmanship. As long as he could become stronger, he was willing to do anything.
+
+At this time, the evil scientists of Laboratory 1718 were also interested in this swordsman from the East. They were preparing a new augmentation project to create a human weapon. As soon as the two parties came to an agreement, an unprecedented transformation began.
+
+After numerous experiments and operations, the project was finally successful, and a being with mechanical strength and human sword skills and sentience was born. But after waking up, Duan Meng had forgotten everything about himself, including his own name. He was then given a new code name by his creator: Saber. The sword of Laboratory 1718, Saber became a tool used for hunting down those stood against them.
+
+Of course, this was all part of Laboratory 1718's plan. They intended on luring just the right person to help complete their human weapon plan. Once the transformation had been completed, Duan Meng, who once dreamt of reaching the very height of swordsmanship, no longer existed. Instead, the ruthless mechanical killer, Saber, was born.
+
+Though his creators were convinced they had achieved great success, as time went by, the familiar moves, the feeling of holding his sword in his hands, kill after kill, day after day—something began to stir within Saber. As a warrior, he could not accept being reduced to the status of a mere killing machine, and could feel the memories buried deep in his mind fighting to be remembered once more. He began to question his own past and the meaning of his existence.
+
+Late one night, tormented by shards of his memories, Saber severed the neural control implant in his head, destroyed the humanoid weapon project laboratory, and embarked on the long and lonely road of exile.
+
+In the years that followed, Laboratory 1718 never gave up their pursuit of what they saw as a failed product. Through the constant fighting and wandering that followed, Saber was determined to rediscover his name and origin. The fragments of his memory constantly bubbled to the surface, guiding him to slowly find his past. There was one thing he was certain of - he knew he had not yet become a truly invincible swordsman, and that he still had a destined opponent awaiting his next challenge."
 
 **How much is a boost on Saber?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -413,7 +484,7 @@ Tier B, #32 of 133 heroes and #6 among assassins. The tier counts how often the 
 
 What is the best build for Saber?
 
-The most popular ranked build: Hunter Strike, War Axe and Endless Battle as core items, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign, and Retribution. It wins 59.75% of matches.
+A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.75% of matches.
 
 When was Saber last changed?
 

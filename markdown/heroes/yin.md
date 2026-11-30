@@ -1,5 +1,5 @@
 ---
-title: "Инь MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,89% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
@@ -27,9 +27,27 @@ C
 
 0,5%
 
+Мифическая слава, 7 дней
+
+-   [**№104**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Иня[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,63 +67,36 @@ C
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Иня[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффМы улучшаем ультимейт Иня: в его домене больше взаимодействия, а стиль боя Ле больше похож на бойца.](https://boostmlbb.ru/patches/2-1-88.html#yin)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Иня
 
--   [Лучшие лесники MLBB**28 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**32 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**24 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1ловляСборка 2живучестьСборка 3взрывной урон, поздняя игра
 
-## Сборка
+### Лес · ловля
 
-Сборка 1Сборка 2Сборка 3
+11 950 золота · патч 2.2.23
 
-Победы
-
-53,3%
-
-Выбор
-
-3,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -126,108 +117,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-53,7%
-
-Выбор
-
-2,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20005.webp)
+### Лес · живучесть
 
-Эмблема убийцы
+11 170 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-Победы
-
-57,5%
-
-Выбор
-
-2,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -239,14 +144,56 @@ C
 
     Трепет
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Мастер оружий
+    Мастер-убийца
 
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · взрывной урон, поздняя игра
+
+12 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
 
 ## Как играть за Иня
 
@@ -275,14 +222,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,5**10–12
-2.  **49,2**12–14
-3.  **49,2**14–16
-4.  **50,0**16–18
-5.  **50,7**18–20
-6.  **51,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,5**10–12 мин
+2.  **49,2**12–14 мин
+3.  **49,2**14–16 мин
+4.  **50,0**16–18 мин
+5.  **50,7**18–20 мин
+6.  **51,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -330,7 +275,7 @@ C
 
 После небольшой задержки Инь захватывает в цель вражеского героя (невозможно взять в цель питомцев и клонов) и утягивает его во владения на период до 8 сек., а сам становится Лие. Во владениях на них не могут влиять навыки других героев.
 
-Лие имеет усиленные навыки и получает 50 доп. и на 8 сек.
+Лие имеет усиленные навыки и получает 50 доп. физ. защита и маг. защита на 8 сек.
 
 Владения исчезнут раньше, если кто-то из двоих погибнет. Если Лие успешно убьет врага, то восстановит 20% от своих макс. ОЗ, покинет владения, сбросив перезарядку навыков "Безбашенный удар" и "Мгновенный взрыв", и продолжит драться в форме Лие в течение 8 сек.
 
@@ -364,17 +309,24 @@ C
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
+### С кем Инь выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,7%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,2%](https://boostmlbb.ru/heroes/johnson.html)
+
 ## Скины Иня
 
 [![](/images/skins/cards/yin/eternal-guardian.webp)Вечный стражИсключительный · 2023](https://boostmlbb.ru/skins/yin/eternal-guardian.html)[![](/images/skins/cards/yin/eren.webp)ЭренГрандиозный · 2023](https://boostmlbb.ru/skins/yin/eren.html)[![](/images/skins/cards/yin/yuji-itadori.webp)Юдзи ИтадориГрандиозный · 2023](https://boostmlbb.ru/skins/yin/yuji-itadori.html)[![](/images/skins/cards/yin/m-world-yin.webp)Инь M-WorldДелюкс · 2022](https://boostmlbb.ru/skins/yin/m-world-yin.html)[![](/images/skins/cards/yin/fists-of-valor.webp)Кулаки доблестиОбычный · 2022](https://boostmlbb.ru/skins/yin/fists-of-valor.html)
 
 [Все 5 скинов Иня: цены и как получить](https://boostmlbb.ru/skins/yin.html)
 
-## История
+## История Иня
 
-> Молодой мастер боевых искусств отправляется в путешествие, чтобы победить Злобного бога, живущего внутри него.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Yin)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=113)
+Молодой мастер боевых искусств отправляется в путешествие, чтобы победить Злобного бога, живущего внутри него.
 
 **Сколько стоит буст на герое «Инь»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -404,7 +356,7 @@ C
 
 Какая сборка на Иня лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Трезубец» и «Топор войны», эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость» и заклинание «Окаменение». С ней выигрывают 53,33% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Топор войны» выигрывают 53,33% матчей.
 
 Когда последний раз меняли Иня?
 

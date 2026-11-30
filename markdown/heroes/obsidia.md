@@ -1,5 +1,5 @@
 ---
-title: "Обсидия MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,49% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
@@ -27,9 +27,25 @@ S
 
 66,1%
 
+Мифическая слава, 7 дней
+
+-   [**№7**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Обсидию[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ S
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Обсидию[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#obsidia)[**Патч 2.1.95a**25 августа 2026_▲_БаффЧтобы она не проседала в начале и середине матча, мы увеличили рост скорости атаки и разрешили запускать пассивный навык атаками по башням — заряды копятся быстрее.](https://boostmlbb.ru/patches/2-1-95a.html#obsidia)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
-### Места в рейтингах
+## Сборка на Обсидию
 
--   [Лучшие стрелки MLBB**1 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1живучестьСборка 2стандартСборка 3живучесть, вампиризм
 
-## Сборка
+### Золото · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 120 золота · патч 2.2.23
 
-Победы
-
-55,1%
-
-Выбор
-
-6,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ S
     Точно в цель
 
 
-Победы
-
-57,7%
-
-Выбор
-
-4,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20060.webp)Эгида
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · стандарт
+
+10 570 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +151,22 @@ S
     Точно в цель
 
 
-Победы
-
-57,2%
-
-Выбор
-
-2,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · живучесть, вампиризм
+
+11 040 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +185,59 @@ S
 -   ![](/images/mlbb/talents/1231.webp)
 
     Точно в цель
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
+
+### Сборки профи на Обсидию
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Zeonn**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **0,7**KDA
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **1,3**KDA
+
+-   **Zeonn**NAVI
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **4,0**KDA
 
 
 ## Как играть за Обсидию
@@ -273,14 +267,12 @@ S
 
 Сильнее в начале: на 12–14 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,6**10–12
-2.  **54,4**12–14
-3.  **54,0**14–16
-4.  **52,7**16–18
-5.  **51,5**18–20
-6.  **51,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,6**10–12 мин
+2.  **54,4**12–14 мин
+3.  **54,0**14–16 мин
+4.  **52,7**16–18 мин
+5.  **51,5**18–20 мин
+6.  **51,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -427,17 +419,24 @@ S
 
 [![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
+### С кем Обсидия выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+3,4%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/fanny.webp)Фанни+0,8%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/aurora.webp)Аврора+0,7%](https://boostmlbb.ru/heroes/aurora.html)
+
 ## Скины Обсидии
 
 [![](/images/skins/cards/obsidia/imperatrix-arashi.webp)Импе­ратрица АрасиГрандиозный · 2026](https://boostmlbb.ru/skins/obsidia/imperatrix-arashi.html)[![](/images/skins/cards/obsidia/magitech-wraith.webp)Магитех­нический призрак2026](https://boostmlbb.ru/skins/obsidia/magitech-wraith.html)[![](/images/skins/cards/obsidia/undying-remnants.webp)Неуми­рающие останкиОбычный · 2025](https://boostmlbb.ru/skins/obsidia/undying-remnants.html)
 
 [Все 3 скина Обсидии: цены и как получить](https://boostmlbb.ru/skins/obsidia.html)
 
-## История
+## История Обсидии
 
-> Древняя Владычица Бездны, возродившаяся из останков, жаждет сразить Бога тьмы и истребить его Порождения разложения.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/obsidia)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=130)
+Древняя Владычица Бездны, возродившаяся из останков, жаждет сразить Бога тьмы и истребить его Порождения разложения.
 
 **Сколько стоит буст на герое «Обсидия»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -467,7 +466,7 @@ S
 
 Какая сборка на Обсидию лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Говорящий с ветром», «Когти Хааса» и «Пронзающий небеса», эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель» и заклинание «Вспышка». С ней выигрывают 55,14% матчей.
+Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Трезубец»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Пронзающий небеса» выигрывают 55,14% матчей.
 
 Когда последний раз меняли Обсидию?
 

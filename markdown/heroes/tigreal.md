@@ -1,5 +1,5 @@
 ---
-title: "Тигрил MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Тигрил MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,16% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/tigreal.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 5,1%
 
+Мифическая слава, 7 дней
+
+-   [**№67**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№18**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Тигрила[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -48,62 +65,36 @@ B
 4.  **45,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Тигрила[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_▲_Бафф](https://boostmlbb.ru/patches/2-2-16.html#tigreal)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Тигрила
 
--   [Лучшие танки MLBB**12 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**18 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Поощрение, живучестьСборка 2против физического урона, помощь командеСборка 3Маскировка, ловля
 
-## Сборка
+### Роум · Поощрение, живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 270 золота · патч 2.2.23
 
-Победы
-
-48,4%
-
-Выбор
-
-10,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Щит валькирии
-
-
-
-    ](https://boostmlbb.ru/items/athenas-shield.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ B
     Ударная волна
 
 
-Победы
-
-49,5%
-
-Выбор
-
-6,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Щит валькирии
-
-
-
-    ](https://boostmlbb.ru/items/athenas-shield.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · против физического урона, помощь команде
+
+11 080 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +151,22 @@ B
     Ударная волна
 
 
-Победы
-
-49,4%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Маскировка, ловля
+
+11 220 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +186,12 @@ B
 
     Ударная волна
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Тигрила
 
@@ -271,14 +218,12 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 47,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,0**10–12
-2.  **44,1**12–14
-3.  **45,4**14–16
-4.  **46,3**16–18
-5.  **47,0**18–20
-6.  **47,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **43,0**10–12 мин
+2.  **44,1**12–14 мин
+3.  **45,4**14–16 мин
+4.  **46,3**16–18 мин
+5.  **47,0**18–20 мин
+6.  **47,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -371,17 +316,24 @@ B
 
 [![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
+### С кем Тигрил выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/floryn.webp)Флорин+5,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,2%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,1%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,0%](https://boostmlbb.ru/heroes/estes.html)
+
 ## Скины Тигрила
 
 [![](/images/skins/cards/tigreal/celestial-general.webp)Небесный генерал2026](https://boostmlbb.ru/skins/tigreal/celestial-general.html)[![](/images/skins/cards/tigreal/steel-guardian.webp)Стальной стражОбычный · 2025](https://boostmlbb.ru/skins/tigreal/steel-guardian.html)[![](/images/skins/cards/tigreal/pasha-of-justice.webp)Паша правосудияИсключительный · 2024](https://boostmlbb.ru/skins/tigreal/pasha-of-justice.html)[![](/images/skins/cards/tigreal/galactic-marshal.webp)Галакти­ческий маршалИсключительный · 2022](https://boostmlbb.ru/skins/tigreal/galactic-marshal.html)[![](/images/skins/cards/tigreal/gold-baron.webp)Золотой баронИсключительный · 2021](https://boostmlbb.ru/skins/tigreal/gold-baron.html)[![](/images/skins/cards/tigreal/lightborn-defender.webp)Рождённый светом: ЗащитникДелюкс · 2019](https://boostmlbb.ru/skins/tigreal/lightborn-defender.html)[![](/images/skins/cards/tigreal/wyrmslayer.webp)Убийца змиевОбычный · 2018](https://boostmlbb.ru/skins/tigreal/wyrmslayer.html)[![](/images/skins/cards/tigreal/fallen-guard.webp)Павший стражОбычный · 2017](https://boostmlbb.ru/skins/tigreal/fallen-guard.html)[![](/images/skins/cards/tigreal/dark-guardian.webp)Тёмный стражОбычный · 2016](https://boostmlbb.ru/skins/tigreal/dark-guardian.html)
 
 [Все 9 скинов Тигрила: цены и как получить](https://boostmlbb.ru/skins/tigreal.html)
 
-## История
+## История Тигрила
 
-> Лидер Ордена Света, стоящий на страже Монийской империи.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Tigreal)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=6)
+Лидер Ордена Света, стоящий на страже Монийской империи.
 
 **Сколько стоит буст на герое «Тигрил»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -411,7 +363,7 @@ B
 
 Какая сборка на Тигрила лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Мимолетное время», «Господство льда» и «Щит валькирии», эмблема танка с талантами «Ловкость», «Второе дыхание» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 48,38% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Древняя кираса», «Щит валькирии», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Щит валькирии» выигрывают 48,38% матчей.
 
 Когда последний раз меняли Тигрила?
 

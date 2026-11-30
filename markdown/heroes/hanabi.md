@@ -1,5 +1,5 @@
 ---
-title: "Ханаби MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,50% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 1,6%
 
+Мифическая слава, 7 дней
+
+-   [**№44**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ханаби[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20060.webp)Эгида
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **52,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_▼_НерфВ небольших командных драках Ханаби наносила слишком много урона одной цели серией отскоков «Лепесткового клинка».](https://boostmlbb.ru/patches/2-2-16.html#hanabi)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
-### Места в рейтингах
+## Сборка на Ханаби
 
--   [Лучшие стрелки MLBB**7 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1уронСборка 2живучестьСборка 3стандарт
 
-## Сборка
+### Золото · урон
 
-Сборка 1Сборка 2Сборка 3
+11 100 золота · патч 2.2.23
 
-Победы
-
-59,4%
-
-Выбор
-
-14,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20060.webp)Эгида
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ B
     Точно в цель
 
 
-Победы
-
-58,9%
-
-Выбор
-
-10,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20060.webp)Эгида
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
+
+### Золото · живучесть
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +151,22 @@ B
     Точно в цель
 
 
-Победы
-
-59,3%
-
-Выбор
-
-7,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20060.webp)Эгида
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
+
+### Золото · стандарт
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -237,13 +178,97 @@ B
 
     Проворность
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Охотник за скидками
+    Стойкость
 
--   ![](/images/mlbb/talents/1231.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Точно в цель
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
+
+### Сборки профи на Ханаби
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Arfy**AE
+
+    MPL Индонезия, сезон 1819 сентября 2026
+
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **11,0**KDA
+
+-   **Jowm**TNC Pro Team
+
+    MPL Филиппины, сезон 1812 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **2,0**KDA
+
+-   **Savero**ONIC PH
+
+    MPL Филиппины, сезон 184 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
+
+    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
+
+    **12,0**KDA
+
+-   **Cull**Smart Omega
+
+    MPL Филиппины, сезон 1830 августа 2026
+
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
+
+    **10,0**KDA
+
+-   **Keven**TLID
+
+    MPL Индонезия, сезон 1829 августа 2026
+
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **0,8**KDA
 
 
 ## Как играть за Ханаби
@@ -273,14 +298,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 58,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,3**10–12
-2.  **55,1**12–14
-3.  **54,0**14–16
-4.  **52,2**16–18
-5.  **50,6**18–20
-6.  **48,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **58,3**10–12 мин
+2.  **55,1**12–14 мин
+3.  **54,0**14–16 мин
+4.  **52,2**16–18 мин
+5.  **50,6**18–20 мин
+6.  **48,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -308,7 +331,7 @@ B
 
 **Пассивный:** когда Ханаби имеет щит от любого источника, она получает иммунитет к эффектам контроля.
 
-**Активный:** Ханаби получает 300 (+40% общей физической атаки) ед. щита на 5 сек. Когда щит активен, она получает 20% скорости передвижения и 25% скорости атаки, а 20% нанесенного ею урона по вражеским героям добавляется к этому щиту (урон по не-героям добавляет к щиту только 10% своей величины). Этот щит не может превышать 50% от ее .
+**Активный:** Ханаби получает 300 (+40% общей физической атаки) ед. щита на 5 сек. Когда щит активен, она получает 20% скорости передвижения и 25% скорости атаки, а 20% нанесенного ею урона по вражеским героям добавляется к этому щиту (урон по не-героям добавляет к щиту только 10% своей величины). Этот щит не может превышать 50% от ее ОЗ.
 
 2-й навык
 
@@ -364,17 +387,24 @@ B
 
 [![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
+### С кем Ханаби выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/franco.webp)Франко+2,1%](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,6%](https://boostmlbb.ru/heroes/balmond.html)
+
 ## Скины Ханаби
 
 [![](/images/skins/cards/hanabi/twin-crescent.webp)Двойной полумесяцИсключительный · 2026](https://boostmlbb.ru/skins/hanabi/twin-crescent.html)[![](/images/skins/cards/hanabi/neonscape-icon.webp)Икона неонового городаИсключительный · 2026](https://boostmlbb.ru/skins/hanabi/neonscape-icon.html)[![](/images/skins/cards/hanabi/chic-glamour.webp)Шикарный гламурИсключительный · 2025](https://boostmlbb.ru/skins/hanabi/chic-glamour.html)[![](/images/skins/cards/hanabi/vessel-of-rage.webp)Сосуд яростиГрандиозный · 2023](https://boostmlbb.ru/skins/hanabi/vessel-of-rage.html)[![](/images/skins/cards/hanabi/moonlit-ninja.webp)Лунная ниндзяГрандиозный · 2023](https://boostmlbb.ru/skins/hanabi/moonlit-ninja.html)[![](/images/skins/cards/hanabi/field-op.webp)Полевой опера­тивникИсключительный · 2022](https://boostmlbb.ru/skins/hanabi/field-op.html)[![](/images/skins/cards/hanabi/riverland-phoenix.webp)Феникс речных земельИзысканный · 2022](https://boostmlbb.ru/skins/hanabi/riverland-phoenix.html)[![](/images/skins/cards/hanabi/rakshesha.webp)РакшасаИзысканный · 2020](https://boostmlbb.ru/skins/hanabi/rakshesha.html)[![](/images/skins/cards/hanabi/v-e-n-o-m-nephila.webp)Нефила V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/hanabi/v-e-n-o-m-nephila.html)[![](/images/skins/cards/hanabi/fiery-moth.webp)Огненный мотылёкИсключительный · 2019](https://boostmlbb.ru/skins/hanabi/fiery-moth.html)[![](/images/skins/cards/hanabi/viper.webp)ГадюкаОбычный · 2018](https://boostmlbb.ru/skins/hanabi/viper.html)[![](/images/skins/cards/hanabi/resplendent-iris.webp)Блиста­тельный ирисОбычный · 2018](https://boostmlbb.ru/skins/hanabi/resplendent-iris.html)
 
 [Все 12 скинов Ханаби: цены и как получить](https://boostmlbb.ru/skins/hanabi.html)
 
-## История
+## История Ханаби
 
-> Лидер Алой фракции в Алой тени, что в Речной долине Кадиа.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Hanabi)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=60)
+Лидер Алой фракции в Алой тени, что в Речной долине Кадиа.
 
 **Сколько стоит буст на герое «Ханаби»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -404,7 +434,7 @@ B
 
 Какая сборка на Ханаби лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Коса коррозии», «Золотой посох» и «Меч охотника на демонов», эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель» и заклинание «Эгида». С ней выигрывают 59,44% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 59,44% матчей.
 
 Когда последний раз меняли Ханаби?
 

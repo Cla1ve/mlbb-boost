@@ -1,5 +1,5 @@
 ---
-title: "Кайя MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,60% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 30,3%
 
+Мифическая слава, 7 дней
+
+-   [**№30**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Кайю[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Кайю[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.23**11 ноября 2026_▲_БаффИзменено, как вражеские герои могут реагировать на ультимейт Кайи: у них больше времени, чтобы уйти из области, но навыки с иммунитетом к контролю больше не спасают от её ограничения.](https://boostmlbb.ru/patches/2-2-23.html#kaja)
 
 ### Другие герои поддержки этой линии
 
 [![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-### Места в рейтингах
+## Сборка на Кайю
 
--   [Лучшие роумеры MLBB**9 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Поощрение, живучестьСборка 2стандартСборка 3стандарт
 
-## Сборка
+### Роум · Поощрение, живучесть
 
-Сборка 1Сборка 2Сборка 3
+10 950 золота · патч 2.2.23
 
-Победы
-
-55,8%
-
-Выбор
-
-13,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ B
     Квантовый заряд
 
 
-Победы
-
-54,0%
-
-Выбор
-
-8,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · стандарт
+
+11 150 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -176,56 +142,31 @@ B
 
     Ловкость
 
--   ![](/images/mlbb/talents/821.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Второе дыхание
+    Благословение природы
 
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
 
 
-Победы
-
-54,7%
-
-Выбор
-
-3,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · стандарт
+
+10 820 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -233,9 +174,9 @@ B
 
 Эмблема поддержки
 
--   ![](/images/mlbb/talents/611.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Вдохновение
+    Ловкость
 
 -   ![](/images/mlbb/talents/121.webp)
 
@@ -244,6 +185,32 @@ B
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Кайю
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Light**Aurora Gaming
+
+    MPL Филиппины, сезон 1823 августа 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Кристалл здоровья](/images/mlbb/items/1201.webp "Кристалл здоровья")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **0,7**KDA
 
 
 ## Как играть за Кайю
@@ -270,14 +237,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 53,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,2**10–12
-2.  **51,1**12–14
-3.  **48,6**14–16
-4.  **47,9**16–18
-5.  **48,1**18–20
-6.  **48,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,2**10–12 мин
+2.  **51,1**12–14 мин
+3.  **48,6**14–16 мин
+4.  **47,9**16–18 мин
+5.  **48,1**18–20 мин
+6.  **48,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -313,7 +278,7 @@ B
 
 Кайя делает рывок в указанную область, получая иммунитет к контролю во время рывка. По прибытии он наносит 250 (+120% общей магической силы) единиц магического урона, отбрасывая и оглушая ближайших врагов на 0.5 сек., после чего входит в состояние "Парения".
 
-Состояние "Парения" длится 6.6 сек. В течение этого времени он игнорирует препятствия и получает 15% скорости передвижения, но радиус его поворота ограничен. Он может использовать базовые атаки во время движения, нанося 100 (+25% общей магической силы) (+2% от цели) единиц магического урона окружающим врагам. Каждое попадание базовой атакой продлевает состояние "Парения" на 0.2 сек.
+Состояние "Парения" длится 6.6 сек. В течение этого времени он игнорирует препятствия и получает 15% скорости передвижения, но радиус его поворота ограничен. Он может использовать базовые атаки во время движения, нанося 100 (+25% общей магической силы) (+2% от ОЗ цели) единиц магического урона окружающим врагам. Каждое попадание базовой атакой продлевает состояние "Парения" на 0.2 сек.
 
 При входе в состояние "Парения" перезарядка "Парящих крыльев" сокращается до 4 сек. (не зависит от сокращения перезарядки). Попадание по врагу навыком "Парящие крылья" продлевает состояние "Парения" на 2.6 сек.
 
@@ -393,17 +358,24 @@ B
 
 [![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
+### С кем Кайя выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/kalea.webp)Калеа+4,6%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/aurora.webp)Аврора+2,8%](https://boostmlbb.ru/heroes/aurora.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+2,5%](https://boostmlbb.ru/heroes/faramis.html)
+
 ## Скины Кайи
 
 [![](/images/skins/cards/kaja/inferno-taskmaster.webp)Адский надсмотрщикДелюкс · 2023](https://boostmlbb.ru/skins/kaja/inferno-taskmaster.html)[![](/images/skins/cards/kaja/crow-magician.webp)Ворон-магОбычный · 2020](https://boostmlbb.ru/skins/kaja/crow-magician.html)[![](/images/skins/cards/kaja/skyblocker.webp)Небесный заслонИзысканный · 2019](https://boostmlbb.ru/skins/kaja/skyblocker.html)[![](/images/skins/cards/kaja/horror-whiplash.webp)Хлыст ужасаОбычный · 2019](https://boostmlbb.ru/skins/kaja/horror-whiplash.html)[![](/images/skins/cards/kaja/kaminari.webp)КаминариИсключительный · 2019](https://boostmlbb.ru/skins/kaja/kaminari.html)[![](/images/skins/cards/kaja/commandment.webp)ЗаповедьОбычный · 2018](https://boostmlbb.ru/skins/kaja/commandment.html)
 
 [Все 6 скинов Кайи: цены и как получить](https://boostmlbb.ru/skins/kaja.html)
 
-## История
+## История Кайи
 
-> Лидер назаров, стоящий на страже Небесного дворца.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/kaja)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=62)
+Лидер назаров, стоящий на страже Небесного дворца.
 
 **Сколько стоит буст на герое «Кайя»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -433,7 +405,7 @@ B
 
 Какая сборка на Кайю лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Мимолетное время» и «Господство льда», эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 55,79% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Господство льда» выигрывают 55,79% матчей.
 
 Когда последний раз меняли Кайю?
 

@@ -1,5 +1,5 @@
 ---
-title: "Фовиус MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,53% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,5%
 
+Мифическая слава, 7 дней
+
+-   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Фовиуса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#phoveus)[**Патч 2.1.88**17 июня 2026_▼_НерфНемного ослаблен герой на линии в начале матча.](https://boostmlbb.ru/patches/2-1-88.html#phoveus)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Фовиуса
 
--   [Лучшие бойцы MLBB**19 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1вампиризмСборка 2ловля, помощь командеСборка 3против лечения, живучесть
 
-## Сборка
+### Опыт · вампиризм
 
-Сборка 1Сборка 2Сборка 3
+11 250 золота · патч 2.2.23
 
-Победы
-
-57,1%
-
-Выбор
-
-5,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ B
     Отвага
 
 
-Победы
-
-56,1%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · ловля, помощь команде
+
+10 850 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
 
 #### Эмблема и таланты
 
@@ -185,57 +151,32 @@ B
     Отвага
 
 
-Победы
-
-57,4%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · против лечения, живучесть
+
+10 850 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Эмблема бойца
+Эмблема танка
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Трепет
+    Живучесть
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -244,6 +185,46 @@ B
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Фовиуса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Shogun**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **0,7**KDA
+
+-   **Lutpi**ONIC
+
+    MPL Индонезия, сезон 1817 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Кольцо героя](/images/mlbb/items/1205.webp "Кольцо героя")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **7,5**KDA
 
 
 ## Как играть за Фовиуса
@@ -272,14 +253,12 @@ B
 
 Сила ровная всю игру, от 45,7% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **45,7**10–12
-2.  **49,2**12–14
-3.  **50,7**14–16
-4.  **49,5**16–18
-5.  **48,9**18–20
-6.  **48,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **45,7**10–12 мин
+2.  **49,2**12–14 мин
+3.  **50,7**14–16 мин
+4.  **49,5**16–18 мин
+5.  **48,9**18–20 мин
+6.  **48,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +274,7 @@ B
 
 ### Демоническая сила
 
-При следующей базовой атаке Фовиус совершает рывок к врагу, отбрасывая его, нанося дополнительный магический урон, равный 4% - 6% от врага (зависит от уровня), и получая щит в размере 8% - 12% от . Перезарядка: 26 сек. - 14 сек. (зависит от уровня "Адской погони").
+При следующей базовой атаке Фовиус совершает рывок к врагу, отбрасывая его, нанося дополнительный магический урон, равный 4% - 6% от ОЗ врага (зависит от уровня), и получая щит в размере 8% - 12% от ОЗ. Перезарядка: 26 сек. - 14 сек. (зависит от уровня "Адской погони").
 
 **Взгляд Астароса:** каждый раз, когда вражеский герой совершает рывок, перемещение или его смещают в пределах 8 ед. расстояния, сокращается перезарядка "Демонической силы" на 20%, а остальных навыков — на 0.5 сек.
 
@@ -323,7 +302,7 @@ B
 
 **Пассивный:** при попадании по вражескому герою "Демоническая сила", "Глаз Астароса" и "Темная волна" накладывают метку грешника.
 
-**Активный:** Фовиус прыгает и обрушивает свой монолит на вражеского героя с меткой грешника, нанося 250 (+100% общей физической атаки) (+ 5% от цели) единиц физического урона врагам в зоне поражения и восстанавливая 50 (+6% от его ).
+**Активный:** Фовиус прыгает и обрушивает свой монолит на вражеского героя с меткой грешника, нанося 250 (+100% общей физической атаки) (+ 5% от ОЗ цели) единиц физического урона врагам в зоне поражения и восстанавливая 50 (+6% от его макс. ОЗ).
 
 "Адскую погоню" можно использовать, только если рядом есть враги с меткой грешника. Восстановление ОЗ уменьшается на 80% при попадании по нескольким врагам.
 
@@ -380,17 +359,24 @@ B
 
 [![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
+### С кем Фовиус выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/lukas.webp)Лукас+1,7%](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,5%](https://boostmlbb.ru/heroes/saber.html)
+
 ## Скины Фовиуса
 
 [![](/images/skins/cards/phoveus/matrix-maverick.webp)Бунтарь матрицыИсключительный · 2025](https://boostmlbb.ru/skins/phoveus/matrix-maverick.html)[![](/images/skins/cards/phoveus/monolith-watcher.webp)Страж монолитаОбычный · 2021](https://boostmlbb.ru/skins/phoveus/monolith-watcher.html)
 
 [Все 2 скина Фовиуса: цены и как получить](https://boostmlbb.ru/skins/phoveus.html)
 
-## История
+## История Фовиуса
 
-> Бывший солдат с границы империи, принявший на себя греховные цепи, чтобы защитить свой народ.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/PhoveusRE)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=106)
+Бывший солдат с границы империи, принявший на себя греховные цепи, чтобы защитить свой народ.
 
 **Сколько стоит буст на герое «Фовиус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -420,7 +406,7 @@ B
 
 Какая сборка на Фовиуса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Оракул» и «Крылья королевы», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага» и заклинание «Месть». С ней выигрывают 57,12% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,12% матчей.
 
 Когда последний раз меняли Фовиуса?
 

@@ -1,5 +1,5 @@
 ---
-title: "Ixia MLBB: build, combos and counters | MLBB Boost"
+title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
 description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.54% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#75**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Ixia build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,70 +65,36 @@ Ban rate
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Ixia[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#ixia)[**Patch 2.1.67**April 22, 2026_◆_AdjustedTo balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability.](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Ixia build
 
--   [Best MLBB marksmen**14 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1standardBuild 2late gameBuild 3durability
 
-## Build
+### Gold · standard
 
-Build 1Build 2Build 3
+10,620 gold · patch 2.2.23
 
-Win rate
-
-56.1%
-
-Pick rate
-
-8.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Malefic Gun
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-gun.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 
 #### Emblem and talents
 
@@ -133,47 +115,22 @@ Marksman
     War Cry
 
 
-Win rate
+#### Battle spell
 
-54.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-6.4%
+### Gold · late game
 
-#### Core items
+11,100 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -194,47 +151,22 @@ Marksman
     War Cry
 
 
-Win rate
+#### Battle spell
 
-54.6%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-6.1%
+### Gold · durability
 
-#### Core items
+11,030 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
 
 #### Emblem and talents
 
@@ -254,6 +186,12 @@ Marksman
 
     War Cry
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Ixia
 
@@ -280,14 +218,12 @@ Ixia can pull enemies to the center line with her 2nd Skill and follow up with h
 
 Stronger early: 57.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.7**10–12
-2.  **52.2**12–14
-3.  **49.7**14–16
-4.  **47.8**16–18
-5.  **47.4**18–20
-6.  **47.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **57.7**10–12 min
+2.  **52.2**12–14 min
+3.  **49.7**14–16 min
+4.  **47.8**16–18 min
+5.  **47.4**18–20 min
+6.  **47.0**20+ min
 
 ### Level-up priority
 
@@ -418,17 +354,80 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 [![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
+### Best teammates for Ixia
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/diggie.webp)Diggie+7.3%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/harith.webp)Harith+5.6%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/baxia.webp)Baxia+3.9%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/estes.webp)Estes+2.6%](https://boostmlbb.ru/en/heroes/estes.html)
+
 ## Ixia skins
 
 [![](/images/skins/cards/ixia/dynamic-streak.webp)Dynamic StreakExceptional · 2024](https://boostmlbb.ru/en/skins/ixia/dynamic-streak.html)[![](/images/skins/cards/ixia/shifting-sand.webp)Shifting SandCommon · 2023](https://boostmlbb.ru/en/skins/ixia/shifting-sand.html)
 
 [All 2 Ixia skins: prices and how to get them](https://boostmlbb.ru/en/skins/ixia.html)
 
-## Lore
+## Ixia story
 
-> The leader of Bad Soul and self-proclaimed inventor, she wields a homemade weapon powered by a stolen Starlium reactor.
+> It's my way, or the highway!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Lxia)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=121)
+The leader of Bad Soul and self-proclaimed inventor, she wields a homemade weapon powered by a stolen Starlium reactor.
+
+This is a stick up, hands where I can see!
+
+Put away your gold, it's no use to me.
+
+But those fine books, I'll take from your hands,
+
+Now head that way, before you get lost in these sands.
+
+——Ixia, Boss of Bad Soul (7 years old)
+
+The entire place seemed like it was on the verge of coming down. Gravel blasted in through the cracks of the windows, pelting the mugs like bullets. But at this moment, the traveler would rather be braving the sandstorm outside than spend another second in Snakebone Tavern. The traveler had come from the Moniyan Empire, intending to take advantage of the Festival of Enlightenment to study in Eruditio. He couldn't believe his luck finding a place to spend the night this far out in the desert. That is, until a group of Sand Hunters sat down at the table beside him and began ranting about their last job. He wrapped himself tightly in his cloak and pretended to enjoy the gravelly soup in front of him, trying not to look like their next victim.
+
+"That's enough booze... I ain't in the mood. You know, I don't regret shooting that brat, but now it's suddenly getting to me, like a sandworm crawling in my head. The last time we had a sandstorm this fierce was when Ixia was born. That was sixteen years ago, on a night so dark you couldn't even see your own gun in your hands. Her mother, the then boss of Bad Soul, had gotten lost in the desert and was about to go into labor. But as things would have it, a shooting star flew over Eruditio and lit the way to Ixia's birth.
+
+Ixia was always a clever kid. She learned how to load a gun before she could even walk straight. Sigh... It's a pity she picked up such bad habits. She was only seven when she stole for the first time. And what was her plunder? A stack of books! Can you believe that? What kind of Sand Hunter steals books? And from then on, she would always target caravans bound for Eruditio, just to return with sacks of dusty books. She said she wanted to be an inventor... What a naive, little fool! She kept 'inventin' all these useless junk... A grill made out of a guitar, a desert swimming contraption.... Hell, my boy nearly drowned in that quicksand! And... Huh?! Who's making that noise?"
+
+The traveler pretended to choke on his soup to cover his sudden burst of laughter. An outlaw who loved to read? He had never heard of such a thing. Filled with curiosity about this Ixia person, the traveler silently moved his stool ever so closer to the rowdy table.
+
+"Anyway, it had nothing to do with her inventions. I took that shot to uphold the ways of this land. I couldn't believe it when her mother passed leadership of Bad Soul to Ixia. She was shorter than my rifle, yet dared sit so high above her predecessors. I often ran into her while out on our hunts. She was fearless and a natural shot, and as her senior, I had planned to look out for her, but she looked down on us for taking from unarmed civilians! She even went out of her way to return everything we stole! A crook with a conscience... Ain't that rich! That girl really doesn't know what's best for her until she's facing down the barrel of a gun. I would have made my move long ago... If it wasn't for old nana's sake. That breathing thingy Ixia made cured grandma's snoring problem..."
+
+The traveler was taken back, for he had a keen interest in medical devices. Perhaps he could exchange knowledge with this Ixia——
+
+THUMP! A knife came down and nearly split the table as the leader of the group angrily cleared his throat.
+
+"Idiots! You deserve to have suffered under her thumb for all these years. Who cares about her inventions, or even dishonor amongst thieves? Ixia's biggest mistake was drawing the ire of Eruditio. Just think about it! When did the winds of this desert turn against us? The Eruditio Rangers have spent years trying to keep us down, yet grit and gunfire have seen us through the worst of it. But ever since they found out Ixia was inventing things, they thought we were looking to take what was theirs! They came to our lands, installed pumps and generators, and then lured our men into taking their so-called 'stable jobs'. Depravity, complete depravity! But Eruditio doesn't care about Ixia at all. During the last Festival of Enlightenment, drawn by their nonsense about equality and openness, she took that new invention of hers to the city for some exhibition. What a laugh! She was stopped by a guard before she could even get inside. They smashed her contraption and turned her into the laughingstock of these lands. Do you know what that guard said? 'Eruditio would never accept such a crude invention. Stop daydreaming and crawl back to the desert where you belong!'——"
+
+BAM! The door of the tavern suddenly burst open, and the onslaught of wind and sand nearly threw the traveler off his stool.
+
+"Those are my stories to tell."
+
+The traveler adjusted his glasses just in time to see the figure pull out a pair of strange gadgets.
+
+"But I'll give your widows something to tell!"
+
+And that's when the bullets started flying. Arcing exquisitely around the traveler, Ixia's shots found their way to the three Sand Hunters behind him. The traveler dove under the table and held his mouth shut. He watched in terror as a pair of spiked boots approached and stopped right in front of his table.
+
+"Bullets that can arc, inspired by the very sandworms of this desert. What do you think, stranger?"
+
+With great interest, Ixia bent down halfway and lifted the cloak that was tightly wrapped around the traveler, as if admiring a new invention.
+
+"Hmm... The smell of shoe polish and leather. It hasn't dissipated even after traveling all this way, has it Mr. Moniyan shoemaker?"
+
+As Ixia keenly exposed his identity, the traveler's face flushed a bright red. The jig was up. How could a simple shoemaker ever hope to become an academic? Eruditio would definitely have mocked him the same way they mocked Ixia. He should just go home and put this terrible trip behind him.
+
+But in the spur of the moment, the traveler summoned the courage to utter a question.
+
+"D-D-Do you think I can become an academic at Eruditio?"
+
+"Heck if I know," Ixia shrugged as she grabbed the traveler's bag. "But in this desert, no one can tell you which way is right or wrong. They say Sand Hunters can't be inventors, and inventors can't be outlaws." Ixia gave a sly smile, and took out a few books from the bag for herself. "But who are they to define us?"
+
+The traveler was taken back by her words and become lost in his thoughts for a moment. Picking up her loot, Ixia was halfway out the door when she glanced back one last time.
+
+"You have to make your own way, just like the ever-shifting sands."
 
 **How much is a boost on Ixia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -458,7 +457,7 @@ Tier C, #75 of 133 heroes and #14 among marksmen. The tier counts how often the 
 
 What is the best build for Ixia?
 
-The most popular ranked build: Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun as core items, the Marksman emblem with Thrill, Weapons Master and War Cry, and Flicker. It wins 56.07% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun first win 56.07% of matches.
 
 When was Ixia last changed?
 

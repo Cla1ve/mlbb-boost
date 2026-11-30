@@ -1,5 +1,5 @@
 ---
-title: "Роджер MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Роджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,44% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/roger.html
 language: ru
@@ -27,9 +27,27 @@ D
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№125**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№35**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№22**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Роджера[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20030.webp)Вдохновение
 
 ### Характеристики
 
@@ -49,63 +67,75 @@ D
 4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Роджера[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+
+### С кем Роджер выигрывает чаще
+
+-   [![](/images/heroes/layla.webp)Лейла+2,2%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Лесли+2,1%](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+2,0%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/ixia.webp)Иксия+2,0%](https://boostmlbb.ru/heroes/ixia.html)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
-### Места в рейтингах
+## Сборка на Роджера
 
--   [Лучшие лесники MLBB**35 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие стрелки MLBB**22 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
--   [Лучшие бойцы MLBB**43 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1критСборка 2ранний темпСборка 3крит, живучесть
 
-## Сборка
+### Золото · крит
 
-Сборка 1Сборка 2Сборка 3
+11 180 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
-55,3%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20012.webp)
 
-13,9%
+Эмблема стрелка
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/1211.webp)
 
--   [
+    Фатальность
 
-    ![](/images/mlbb/items/3005.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Говорящий с ветром
+    Мастер оружий
 
+-   ![](/images/mlbb/talents/531.webp)
 
+    Убийственный пир
 
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Лес · ранний темп
+
+10 540 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
 
 #### Эмблема и таланты
 
@@ -126,47 +156,22 @@ D
     Убийственный пир
 
 
-Победы
-
-56,5%
-
-Выбор
-
-5,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · крит, живучесть
+
+11 120 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -187,66 +192,11 @@ D
     Убийственный пир
 
 
-Победы
-
-56,5%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
+Возмездие
 
 ## Как играть за Роджера
 
@@ -277,14 +227,12 @@ D
 
 Сила ровная всю игру, от 47,5% до 51,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,5**10–12
-2.  **50,6**12–14
-3.  **51,1**14–16
-4.  **50,7**16–18
-5.  **50,2**18–20
-6.  **50,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,5**10–12 мин
+2.  **50,6**12–14 мин
+3.  **51,1**14–16 мин
+4.  **50,7**16–18 мин
+5.  **50,2**18–20 мин
+6.  **50,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -302,7 +250,7 @@ D
 
 Роджер может свободно переключаться между человеческой и волчьей формами.
 
-В человеческой форме атаки Роджера наносят дополнительный урон, равный 4% от текущих цели. В волчьей форме его атаки наносят дополнительный урон, равный 4% от \[потерянных C6 цели.
+В человеческой форме атаки Роджера наносят дополнительный урон, равный 4% от текущих ОЗ цели. В волчьей форме его атаки наносят дополнительный урон, равный 4% от \[потерянных C6ОЗ цели.
 
 Дополнительный урон монстрам ограничен 60.
 
@@ -316,7 +264,7 @@ D
 
 Первый выстрел — это охотничья сеть, которая замедляет врага на 80% на 1.5 сек.
 
-Второй выстрел — пуля, которая уменьшает врага на 10 на 5 сек.
+Второй выстрел — пуля, которая уменьшает физ. защита врага на 10 на 5 сек.
 
 2-й навык
 
@@ -334,7 +282,7 @@ D
 
 Роджер прыгает в указанном направлении и превращается в волчью форму, нанося 150 (+100% дополнительной физической атаки) единиц физического урона пораженным врагам и замедляя их на 90% на 0.8 сек.
 
-**Пассивный:** в волчьей форме Роджер получает 20 и 25 скорости передвижения.
+**Пассивный:** в волчьей форме Роджер получает 20 гибр. защита и 25 скорости передвижения.
 
 ## Изменения Роджера в патчах
 
@@ -348,17 +296,24 @@ D
 
 [![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
+### С кем Роджер выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/layla.webp)Лейла+2,2%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Лесли+2,1%](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+2,0%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/ixia.webp)Иксия+2,0%](https://boostmlbb.ru/heroes/ixia.html)
+
 ## Скины Роджера
 
 [![](/images/skins/cards/roger/grimlock.webp)ГримлокГрандиозный · 2022](https://boostmlbb.ru/skins/roger/grimlock.html)[![](/images/skins/cards/roger/phantom-ranger.webp)Призрачный рейнджерДелюкс · 2021](https://boostmlbb.ru/skins/roger/phantom-ranger.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Охотник на нечистьГрандиозный · 2021](https://boostmlbb.ru/skins/roger/fiend-hunter.html)[![](/images/skins/cards/roger/cyborg-werewolf.webp)Киборг-оборотеньДелюкс · 2021](https://boostmlbb.ru/skins/roger/cyborg-werewolf.html)[![](/images/skins/cards/roger/phantom-hunter.webp)Призрачный охотникДелюкс · 2018](https://boostmlbb.ru/skins/roger/phantom-hunter.html)[![](/images/skins/cards/roger/anubis.webp)АнубисИсключительный · 2018](https://boostmlbb.ru/skins/roger/anubis.html)[![](/images/skins/cards/roger/dr-beast.webp)Доктор ЗверьИзысканный · 2017](https://boostmlbb.ru/skins/roger/dr-beast.html)[![](/images/skins/cards/roger/dark-gent.webp)Тёмный джентльменОбычный · 2017](https://boostmlbb.ru/skins/roger/dark-gent.html)
 
 [Все 8 скинов Роджера: цены и как получить](https://boostmlbb.ru/skins/roger.html)
 
-## История
+## История Роджера
 
-> Оборотень, бродящий по темному лесу и ищущий мести.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/roger)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=39)
+Оборотень, бродящий по темному лесу и ищущий мести.
 
 **Сколько стоит буст на герое «Роджер»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -388,4 +343,4 @@ D
 
 Какая сборка на Роджера лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Говорящий с ветром», «Пронзающий небеса» и «Золотой метеор», эмблема убийцы с талантами «Проворность», «Опытный охотник» и «Убийственный пир» и заклинание «Возмездие». С ней выигрывают 55,26% матчей.
+Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка», «Копье Великого дракона» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Пронзающий небеса» и «Золотой метеор» выигрывают 55,26% матчей.

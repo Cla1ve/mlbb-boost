@@ -1,5 +1,5 @@
 ---
-title: "Lesley MLBB: build, combos and counters | MLBB Boost"
+title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
 description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.72% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 5.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#37**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#8**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Lesley build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,58 +66,32 @@ Ban rate
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Lesley[All counters](https://boostmlbb.ru/#draft)
 
-### Places in the rankings
+-   [![](/images/heroes/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
--   [Best MLBB marksmen**4 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [Best MLBB assassins**8 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-## Build
+[**Patch 2.1.67**April 22, 2026_◆_AdjustedAdjusted the hero to align with Marksman attribute adjustments.](https://boostmlbb.ru/en/patches/2-1-67.html#lesley)
 
-Build 1Build 2Build 3
+## Lesley build
 
-Win rate
+Build 1burstBuild 2pokeBuild 3anti burst, durability
 
-57.0%
+### Gold · burst
 
-Pick rate
+12,620 gold · patch 2.2.23
 
-6.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Malefic Gun
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-gun.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Blade of Despair
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -121,114 +112,28 @@ Marksman
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-52.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-5.3%
+### Gold · poke
 
-#### Core items
+12,520 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Malefic Gun
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-gun.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Marksman
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-Win rate
-
-51.0%
-
-Pick rate
-
-3.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Malefic Gun
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-gun.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
+Fighter
 
 -   ![](/images/mlbb/talents/1211.webp)
 
@@ -241,6 +146,81 @@ Marksman
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Gold · anti burst, durability
+
+11,590 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Pro Lesley builds
+
+What MPL players bought in recent games.
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Swift Boots](/images/mlbb/items/2305.webp "Swift Boots")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Fatal](/images/mlbb/talents/1211.webp "Fatal")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")
+
+    **16.0**KDA
+
+-   **Erlan**EVOS
+
+    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
+
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")
+
+    **16.0**KDA
 
 
 ## How to play Lesley
@@ -270,14 +250,12 @@ In the laning phase, once Lesley reaches full energy, and her enhanced Basic Att
 
 Stronger late: 54.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.1**10–12
-2.  **45.8**12–14
-3.  **47.9**14–16
-4.  **50.2**16–18
-5.  **52.8**18–20
-6.  **54.6**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **41.1**10–12 min
+2.  **45.8**12–14 min
+3.  **47.9**14–16 min
+4.  **50.2**16–18 min
+5.  **52.8**18–20 min
+6.  **54.6**20+ min
 
 ### Level-up priority
 
@@ -305,7 +283,7 @@ Skill 1
 
 Cooldown **3.5 Energy Cost: 30 s**
 
-Lesley enters the Camouflage state, gaining double Energy Regen, 40% extra Movement Speed, and 85 extra .
+Lesley enters the Camouflage state, gaining double Energy Regen, 40% extra Movement Speed, and 85 extra Physical Attack.
 
 The state lasts 3s or until Lesley takes or deals damage. Enemies can detect Lesley's position through distortions of their surroundings.
 
@@ -327,7 +305,7 @@ Cooldown **40 s**
 
 **Passive:** Lesley's Crit Chance is increased by 10%.
 
-**Active:** Lesley locks onto an enemy hero and fires 4 Fatal Bullets in succession. Each bullet deals 250 (+80% Extra Physical Attack) (+ 5% of the target's lost ) Physical Damage and restores 10 Energy on hit. Bullets can be blocked by other enemy heroes.
+**Active:** Lesley locks onto an enemy hero and fires 4 Fatal Bullets in succession. Each bullet deals 250 (+80% Extra Physical Attack) (+ 5% of the target's lost HP) Physical Damage and restores 10 Energy on hit. Bullets can be blocked by other enemy heroes.
 
 If this skill is interrupted, each remaining bullet reduces this skill's cooldown by 10%.
 
@@ -354,17 +332,34 @@ Adjusted the hero to align with Marksman attribute adjustments.
 
 [![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
+### Best teammates for Lesley
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+3.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+2.1%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/xavier.webp)Xavier+1.3%](https://boostmlbb.ru/en/heroes/xavier.html)
+
 ## Lesley skins
 
 [![](/images/skins/cards/lesley/meowkin-hunter.webp)Meowkin HunterDeluxe · 2025](https://boostmlbb.ru/en/skins/lesley/meowkin-hunter.html)[![](/images/skins/cards/lesley/duchess-of-tides.webp)Duchess of TidesDeluxe · 2025](https://boostmlbb.ru/en/skins/lesley/duchess-of-tides.html)[![](/images/skins/cards/lesley/deadeye-spectre.webp)Deadeye SpectreGrand · 2024](https://boostmlbb.ru/en/skins/lesley/deadeye-spectre.html)[![](/images/skins/cards/lesley/hawk-eyed-sniper.webp)Hawk-eyed SniperExquisite · 2021](https://boostmlbb.ru/en/skins/lesley/hawk-eyed-sniper.html)[![](/images/skins/cards/lesley/falcon-mistress.webp)Falcon MistressExquisite · 2021](https://boostmlbb.ru/en/skins/lesley/falcon-mistress.html)[![](/images/skins/cards/lesley/lethal-lady.webp)Lethal LadyExceptional · 2020](https://boostmlbb.ru/en/skins/lesley/lethal-lady.html)[![](/images/skins/cards/lesley/angelic-agent.webp)Angelic AgentSupreme · 2019](https://boostmlbb.ru/en/skins/lesley/angelic-agent.html)[![](/images/skins/cards/lesley/dangerous-love.webp)Dangerous LoveExceptional · 2019](https://boostmlbb.ru/en/skins/lesley/dangerous-love.html)[![](/images/skins/cards/lesley/stellaris-ghost.webp)Stellaris GhostExquisite · 2018](https://boostmlbb.ru/en/skins/lesley/stellaris-ghost.html)[![](/images/skins/cards/lesley/cheergunner.webp)Cheer­gunnerExceptional · 2018](https://boostmlbb.ru/en/skins/lesley/cheergunner.html)[![](/images/skins/cards/lesley/royal-musketeer.webp)Royal MusketeerCommon · 2018](https://boostmlbb.ru/en/skins/lesley/royal-musketeer.html)[![](/images/skins/cards/lesley/general-rosa.webp)General RosaCommon · 2018](https://boostmlbb.ru/en/skins/lesley/general-rosa.html)
 
 [All 12 Lesley skins: prices and how to get them](https://boostmlbb.ru/en/skins/lesley.html)
 
-## Lore
+## Lesley story
 
 > Adopted daughter of House Vance, a clandestine sniper.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/lesley)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=53)
+Adopted daughter of House Vance, a clandestine sniper.
+
+After the death of her father, she was adopted by House Vance and became Harley's sister. Lesley regarded her younger brother as everything to her, and kept protecting Harley secretly.
+
+Lesley grew up in the Vance household, where her father presided over the noble family's security. During an unexpected attack by a rival family, Lesley's father was killed. As the assailants approached the Vance household, Lesley took up her father's black long rifle and fulfilled her late father's mission. Tears rolled down Lesley's cheeks as she fired shot after shot, surprisingly, each one taking down an assassin. The final tear came as the final shot took down the last of the rival family's men.
+
+Lesley was adopted by the Vance family, with the patriarch of the noble house even putting their sole heir, Harley under her tutelage. Harley, was a natural troublemaker, who used his talents in magic to unintentionally cause trouble for the Vance household. Only Lesley could keep Harley under control. Harley's troublemaking streak was the last part of warmth within Lesley's conscience.
+
+After hearing about how Harley had travelled to the dangerous Land of Dawn after defeating the Boss of Dark Magic, Lesley followed him, along with her trusty heirloom rifle. After she found Harley through a long arduous journey, she discovered that the once immature young boy \[has\] changed through the numerous life experiences he had gone through. She decided it would be best to have her adopted little brother train, alone, while she would silently protect him from within the shadows. From that day on, all the monsters that were inflicted with Harley's magic would also be struck with a black bullet, that would impeccably pierce through their heart. The stories of the magical youngster who was followed by a mysterious black sniper, soon spread across the Land of Dawn, like wild fire.
 
 **How much is a boost on Lesley?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -394,7 +389,7 @@ Tier B, #37 of 133 heroes and #8 among assassins. The tier counts how often the 
 
 What is the best build for Lesley?
 
-The most popular ranked build: Berserker's Fury, Malefic Gun and Blade of Despair as core items, the Marksman emblem with Fatal, Weapons Master and Quantum Charge, and Flicker. It wins 56.95% of matches.
+A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.95% of matches.
 
 When was Lesley last changed?
 

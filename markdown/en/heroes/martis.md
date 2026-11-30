@@ -1,5 +1,5 @@
 ---
-title: "Martis MLBB: build, combos and counters | MLBB Boost"
+title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
 description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.44% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#112**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Martis build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,123 +66,36 @@ Ban rate
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Martis[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.30**November 4, 2025_▲_BuffIncreased Martis's damage in the mid-to-late game.](https://boostmlbb.ru/en/patches/2-1-30.html#martis)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
-### Places in the rankings
+## Martis build
 
--   [Best MLBB junglers**32 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB fighters**37 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1standardBuild 2early gameBuild 3durability
 
-## Build
+### Jungle · standard
 
-Build 1Build 2Build 3
+10,740 gold · patch 2.2.23
 
-Win rate
-
-57.0%
-
-Pick rate
-
-8.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-Win rate
-
-48.8%
-
-Pick rate
-
-1.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -186,47 +116,22 @@ Fighter
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-51.1%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-1.8%
+### EXP · early game
 
-#### Core items
+11,500 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -234,18 +139,54 @@ Pick rate
 
 Fighter
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Agility
+    Thrill
 
 -   ![](/images/mlbb/talents/721.webp)
 
     Festival of Blood
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Impure Rage
+    Killing Spree
 
+
+### EXP · durability
+
+10,650 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Martis
 
@@ -276,14 +217,12 @@ In the laning phase, initiate with Martis' 1st Skill to gather enemies and slow 
 
 Stronger early: 49.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.1**10–12
-2.  **48.3**12–14
-3.  **48.2**14–16
-4.  **47.8**16–18
-5.  **47.3**18–20
-6.  **47.7**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **49.1**10–12 min
+2.  **48.3**12–14 min
+3.  **48.2**14–16 min
+4.  **47.8**16–18 min
+5.  **47.3**18–20 min
+6.  **47.7**20+ min
 
 ### Level-up priority
 
@@ -358,17 +297,34 @@ Increased Martis's damage in the mid-to-late game.
 
 [![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
+### Best teammates for Martis
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/angela.webp)Angela+1.8%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Joy+1.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/estes.webp)Estes+1.3%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Sun+1.2%](https://boostmlbb.ru/en/heroes/sun.html)
+
 ## Martis skins
 
 [![](/images/skins/cards/martis/warlord-king.webp)Warlord KingCommon · 2025](https://boostmlbb.ru/en/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Darkwater TerrorExceptional · 2024](https://boostmlbb.ru/en/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)LeviGrand · 2024](https://boostmlbb.ru/en/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)CapricornDeluxe · 2022](https://boostmlbb.ru/en/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)DeathrockExceptional · 2022](https://boostmlbb.ru/en/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)God of WarExquisite · 2020](https://boostmlbb.ru/en/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Searing MawExceptional · 2018](https://boostmlbb.ru/en/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)TyrantCommon · 2018](https://boostmlbb.ru/en/skins/martis/tyrant.html)[![](/images/skins/cards/martis/wild-renegade.webp)Wild Renegade](https://boostmlbb.ru/en/skins/martis/wild-renegade.html)
 
 [All 9 Martis skins: prices and how to get them](https://boostmlbb.ru/en/skins/martis.html)
 
-## Lore
+## Martis story
 
-> Persistent and victorious Asura King.
+Persistent and victorious Asura King.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/martis)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=58)
+The Shura clan have thrived in isolation for countless generations, in the Arcapada universe. Their men, renowned for being the world's bravest fighters, and their women famed for being the world's greatest beauties. At the heart of the Shura clan's beliefs lies the legend of the Three Thousand Worlds. The legends speaks of three thousand secret worlds, which upon entering, one must face various levels of psychic and physical trials and advance to world after world upon victory. The people of the Shura clan had discovered a way to enter these worlds, and only those who have conquered over three hundred worlds could be granted the title of Asura, raising them to the level of a demigod in the eyes of their people. However, in the innumerable eons of Shura history, none managed to conquer the fabled three thousand world, until Martis appeared.
+
+With ambition and determination capable of shaking the very heavens, Martis trained every day of his life to become stronger, tirelessly advancing through the secret worlds, each personal breakthrough against the legions of demons granting him a sense of unique personal satisfaction. No one knew how many years passed before Martis reached the final and most hard core secret world. However, his desire for glory drove him onward. After numerous defeats, he fell into despair, but even then, he refused to give up. He transformed his sheer thirst for victory into his twin blades of righteous fury, now known as the Asura's Teeth, and for countless days and nights, battled against the demons of the final world with strength and determination that had never been seen before on the mortal plane. He finally became the first Asura to defeat the three thousand secret worlds and has ever since been regarded as the 'Asura King', ruling, more than tens of milions of aspiring Asura.
+
+The Shura clan have thrived in isolation for countless generations, their men renowned for being the world's bravest fighters, and their women famed for being the world's greatest beauties. At the heart of the Shura clan's beliefs lies the legend of the Three Thousand Worlds. The legend speaks of three thousand secret worlds, which upon entering, one must face various levels of psychic trials and advance to world after world upon victory. The people of the Shura clan have discovered a way to enter these worlds, and only those who have conquered over three hundred worlds are granted the title of "Asura", raising them to the level of a demigod in the eyes of their people.
+
+However, in the innumerable eons of Shura history, none managed to conquer the fabled three thousand worlds, until Martis appeared. With ambition and determination capable of shaking the very heavens, Martis trained every day of his life to become stronger, tirelessly advancing through the secret worlds, each personal breakthrough against the legions of demons granting him a sense of unique personal satisfaction.
+
+No one knows how many years passed before Martis reached the final secret world, but his desire for glory drove him onwards. After numerous defeats, he fell into despair, but even then, he refused to give up. He transformed his sheer thirst for victory into twin blades of righteous fury, now known as the Asura's Teeth, and for countless days and nights, battled against the demons of the final world with strength and determination never seen before on the mortal plane. He finally became the first Asura to defeat the three thousand secret worlds and has since been regarded as 'King Asura', ruling tens of millions of aspiring Asura.
 
 **How much is a boost on Martis?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -398,7 +354,7 @@ Tier C, #112 of 133 heroes and #37 among fighters. The tier counts how often the
 
 What is the best build for Martis?
 
-The most popular ranked build: Sky Piercer, War Axe and Queen's Wings as core items, the Fighter emblem with Thrill, Festival of Blood and Killing Spree, and Flicker. It wins 56.98% of matches.
+A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 56.98% of matches.
 
 When was Martis last changed?
 

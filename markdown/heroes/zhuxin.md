@@ -1,5 +1,5 @@
 ---
-title: "Чжусинь MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,63% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 0,5%
 
+Мифическая слава, 7 дней
+
+-   [**№20**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№6**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№4**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Чжусинь[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20001.webp)Обычная эмблема![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ A
 4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.90**2 июля 2026_▼_НерфНемного уменьшена дальность применения 2-го навыка.](https://boostmlbb.ru/patches/2-1-90.html#zhuxin)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
-### Места в рейтингах
+## Сборка на Чжусинь
 
--   [Лучшие маги MLBB**6 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**4 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1контрольСборка 2против взрывного урона, помощь командеСборка 3живучесть, урон
 
-## Сборка
+### Мид · контроль
 
-Сборка 1Сборка 2Сборка 3
+11 590 золота · патч 2.2.23
 
-Победы
-
-56,5%
-
-Выбор
-
-6,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -125,108 +116,22 @@ A
     Отвага
 
 
-Победы
-
-58,5%
-
-Выбор
-
-4,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20080.webp)Очищение
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
+Очищение
 
-![](/images/mlbb/emblems/20001.webp)
+### Мид · против взрывного урона, помощь команде
 
-Обычная эмблема
+10 750 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-Победы
-
-55,2%
-
-Выбор
-
-4,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +150,68 @@ A
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · живучесть, урон
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
+### Сборки профи на Чжусинь
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Jiizee**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Часы судьбы](/images/mlbb/items/3113.webp "Часы судьбы")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **14,0**KDA
 
 
 ## Как играть за Чжусинь
@@ -272,14 +239,12 @@ A
 
 Сила ровная всю игру, от 46,7% до 49,6%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **46,7**10–12
-2.  **49,2**12–14
-3.  **49,6**14–16
-4.  **49,3**16–18
-5.  **48,0**18–20
-6.  **47,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **46,7**10–12 мин
+2.  **49,2**12–14 мин
+3.  **49,6**14–16 мин
+4.  **49,3**16–18 мин
+5.  **48,0**18–20 мин
+6.  **47,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -315,7 +280,7 @@ A
 
 **При удерживании:** удерживайте кнопку навыка для перемещения Фонаря духов. Он наносит 35 (+30% общей магической силы) единиц магического урона всем врагам в радиусе действия кажд. 0.33 сек. (магический бонус увеличивается до 60% против миньонов) и накладывает ловушку души на пораженных вражеских героев. Когда на вражеском герое накапливается 10 зар. ловушки души, алые бабочки захватывают его, подбрасывая на 1 сек.
 
-**При отпускании:** бросает всех захваченных врагов в указанное место, нанося 200 (+150% общей магической силы) (+ 10% от захваченной цели) единиц магического урона всем врагам в области. Если враг поражен несколько раз, последующий урон снижается на 80%.
+**При отпускании:** бросает всех захваченных врагов в указанное место, нанося 200 (+150% общей магической силы) (+ 10% от ОЗ захваченной цели) единиц магического урона всем врагам в области. Если враг поражен несколько раз, последующий урон снижается на 80%.
 
 После захвата цели ловушка души не может накапливаться на ней снова в течение 4 сек. В это время этот навык наносит 15% дополнительного урона по этой цели.
 
@@ -398,17 +363,24 @@ A
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
+### С кем Чжусинь выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/yve.webp)Ив+11,0%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/kagura.webp)Кагура+10,4%](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/valentina.webp)Валентина+10,2%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/odette.webp)Одетта+9,3%](https://boostmlbb.ru/heroes/odette.html)
+
 ## Скины Чжусинь
 
 [![](/images/skins/cards/zhuxin/p-ace-zhuxin.webp)Чжусинь P.ACEДелюкс · 2025](https://boostmlbb.ru/skins/zhuxin/p-ace-zhuxin.html)[![](/images/skins/cards/zhuxin/emberwisp-mystic.webp)Мистик тлеющего огонькаИсключительный · 2025](https://boostmlbb.ru/skins/zhuxin/emberwisp-mystic.html)[![](/images/skins/cards/zhuxin/ethereal-serenity.webp)Неземная безмя­тежностьОбычный · 2024](https://boostmlbb.ru/skins/zhuxin/ethereal-serenity.html)
 
 [Все 3 скина Чжусинь: цены и как получить](https://boostmlbb.ru/skins/zhuxin.html)
 
-## История
+## История Чжусинь
 
-> Таинственная девушка, управляющая тлеющими бабочками с помощью Фонаря духов.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Zhuxin)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=125)
+Таинственная девушка, управляющая тлеющими бабочками с помощью Фонаря духов.
 
 **Сколько стоит буст на герое «Чжусинь»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -438,7 +410,7 @@ A
 
 Какая сборка на Чжусинь лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы», обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага» и заклинание «Вспышка». С ней выигрывают 56,46% матчей.
+Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,46% матчей.
 
 Когда последний раз меняли Чжусинь?
 

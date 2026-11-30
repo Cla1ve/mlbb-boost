@@ -1,5 +1,5 @@
 ---
-title: "Джулиан MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,28% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
@@ -27,9 +27,27 @@ C
 
 0,3%
 
+Мифическая слава, 7 дней
+
+-   [**№95**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№30**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Джулиана[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага
 
 ### Характеристики
 
@@ -49,63 +67,105 @@ C
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Джулиана[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+
+### С кем Джулиан выигрывает чаще
+
+-   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,5%](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Джулиана
 
--   [Лучшие лесники MLBB**24 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**30 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**21 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1взрывной уронСборка 2ловляСборка 3стандарт
 
-## Сборка
+### Опыт · взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+11 780 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
-52,8%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20006.webp)
 
-5,8%
+Эмблема мага
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/2108.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Райское перо
+    Охотник за скидками
 
+-   ![](/images/mlbb/talents/631.webp)
 
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
+    Смертельное воспламенение
 
 
+### Мид · ловля
 
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
+11 070 золота · патч 2.2.23
 
-    ![](/images/mlbb/items/3005.webp)
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
-    Говорящий с ветром
+#### Эмблема и таланты
 
+![](/images/mlbb/emblems/20006.webp)
 
+Эмблема мага
 
-    ](https://boostmlbb.ru/items/windtalker.html)
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
 
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · стандарт
+
+11 620 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -126,127 +186,11 @@ C
     Смертельное воспламенение
 
 
-Победы
-
-50,8%
-
-Выбор
-
-5,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-55,6%
-
-Выбор
-
-1,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)Вдохновение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
+Возмездие
 
 ## Как играть за Джулиана
 
@@ -273,14 +217,12 @@ C
 
 Сила ровная всю игру, от 47,3% до 51,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,1**10–12
-2.  **48,7**12–14
-3.  **47,3**14–16
-4.  **48,5**16–18
-5.  **49,3**18–20
-6.  **49,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **51,1**10–12 мин
+2.  **48,7**12–14 мин
+3.  **47,3**14–16 мин
+4.  **48,5**16–18 мин
+5.  **49,3**18–20 мин
+6.  **49,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -344,17 +286,24 @@ C
 
 [![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
+### С кем Джулиан выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,5%](https://boostmlbb.ru/heroes/gloo.html)
+
 ## Скины Джулиана
 
 [![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаГрандиозный · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроГрандиозный · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Безмолвный клинокОбычный · 2022](https://boostmlbb.ru/skins/julian/silent-edge.html)[![](/images/skins/cards/julian/itachi-uchiha.webp)Итачи Учиха](https://boostmlbb.ru/skins/julian/itachi-uchiha.html)
 
 [Все 5 скинов Джулиана: цены и как получить](https://boostmlbb.ru/skins/julian.html)
 
-## История
+## История Джулиана
 
-> Ворон-убийца из Церкви света, юнец, который ищет свой дом...
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Julian)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=116)
+Ворон-убийца из Церкви света, юнец, который ищет свой дом...
 
 **Сколько стоит буст на герое «Джулиан»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -384,4 +333,4 @@ C
 
 Какая сборка на Джулиана лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Райское перо», «Концентрированная энергия» и «Говорящий с ветром», эмблема мага с талантами «Проворность», «Опытный охотник» и «Смертельное воспламенение» и заклинание «Вдохновение». С ней выигрывают 52,77% матчей.
+Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 52,77% матчей.

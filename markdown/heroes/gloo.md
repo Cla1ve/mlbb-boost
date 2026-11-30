@@ -1,5 +1,5 @@
 ---
-title: "Глу MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,09% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 34,8%
 
+Мифическая слава, 7 дней
+
+-   [**№18**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№6**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Глу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20001.webp)Обычная эмблема![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ A
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Глу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.23**11 ноября 2026_▼_НерфГлу был слишком сильным, и противникам было трудно его контрить. Мы решили его ослабить.](https://boostmlbb.ru/patches/2-2-23.html#gloo)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
-### Места в рейтингах
+## Сборка на Глу
 
--   [Лучшие танки MLBB**7 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**6 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1стандартСборка 2Поощрение, живучестьСборка 3против физического урона
 
-## Сборка
+### Опыт · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 830 золота · патч 2.2.23
 
-Победы
-
-57,2%
-
-Выбор
-
-15,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Проклятый шлем
-
-
-
-    ](https://boostmlbb.ru/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ A
     Отвага
 
 
-Победы
-
-59,7%
-
-Выбор
-
-6,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Проклятый шлем
-
-
-
-    ](https://boostmlbb.ru/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Поощрение, живучесть
+
+11 140 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +152,22 @@ A
     Отвага
 
 
-Победы
-
-60,6%
-
-Выбор
-
-3,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Проклятый шлем
-
-
-
-    ](https://boostmlbb.ru/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Опыт · против физического урона
+
+11 070 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -234,17 +175,102 @@ A
 
 Обычная эмблема
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Ловкость
+    Живучесть
 
 -   ![](/images/mlbb/talents/121.webp)
 
     Благословение природы
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Нечестивая ярость
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Глу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Finn**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **8,0**KDA
+
+-   **Aprho**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **2,5**KDA
+
+-   **Muezza**EVOS
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **4,7**KDA
+
+-   **Light**Aurora Gaming
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **3,5**KDA
+
+-   **Lyoni**TLID
+
+    MPL Индонезия, сезон 1818 октября 2026
+
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кристалл здоровья](/images/mlbb/items/1201.webp "Кристалл здоровья")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **11,0**KDA
 
 
 ## Как играть за Глу
@@ -275,14 +301,12 @@ A
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,6**10–12
-2.  **50,8**12–14
-3.  **52,1**14–16
-4.  **51,9**16–18
-5.  **51,6**18–20
-6.  **50,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,6**10–12 мин
+2.  **50,8**12–14 мин
+3.  **52,1**14–16 мин
+4.  **51,9**16–18 мин
+5.  **51,6**18–20 мин
+6.  **50,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -312,7 +336,7 @@ A
 
 В конце дистанции остается Слизь, которая взрывается через 3 сек., нанося ближайшим врагам 230 (+11% доп. макс. ОЗ) единиц магического урона и обездвиживая их на 0.6 сек.
 
-Прикосновение к Слизи мгновенно взрывает ее и сбрасывает перезарядку этого навыка. Глу также восстанавливает 2.5% , если взрыв поражает врага (удваивается при попадании по вражескому герою).
+Прикосновение к Слизи мгновенно взрывает ее и сбрасывает перезарядку этого навыка. Глу также восстанавливает 2.5% ОЗ, если взрыв поражает врага (удваивается при попадании по вражескому герою).
 
 2-й навык
 
@@ -328,7 +352,7 @@ A
 
 ### Поймал, поймал
 
-Разблокируется, когда вражеский герой накапливает максимальное количество зарядов "Липкости". Глу прикрепляется к цели на период до 9 сек., восстанавливая 20% от .
+Разблокируется, когда вражеский герой накапливает максимальное количество зарядов "Липкости". Глу прикрепляется к цели на период до 9 сек., восстанавливая 20% от ОЗ.
 
 Пока Глу прикреплен, его базовые атаки наносят 30 (+50% общей магической силы) (+6% доп. макс. ОЗ) единиц магического урона, и он передает 60% получаемого урона (кроме урона от башен) носителю. Если носитель погибает, пока Глу прикреплен, перезарядка этого навыка сокращается до 5 сек.
 
@@ -385,17 +409,24 @@ A
 
 [![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
+### С кем Глу выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zilong.webp)Зилонг+2,9%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,7%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,5%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,3%](https://boostmlbb.ru/heroes/saber.html)
+
 ## Скины Глу
 
 [![](/images/skins/cards/gloo/patrick.webp)ПатрикДелюкс · 2025](https://boostmlbb.ru/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)Желейный человекИсключительный · 2023](https://boostmlbb.ru/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Зелёный чародейОбычный · 2021](https://boostmlbb.ru/skins/gloo/verdant-enchanter.html)[![](/images/skins/cards/gloo/abominable-snowgloo.webp)Снежный Глу](https://boostmlbb.ru/skins/gloo/abominable-snowgloo.html)
 
 [Все 4 скина Глу: цены и как получить](https://boostmlbb.ru/skins/gloo.html)
 
-## История
+## История Глу
 
-> Магическое объединение милых и озорных существ, обитающих в глубинах Теневого болота.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Gloo)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=104)
+Магическое объединение милых и озорных существ, обитающих в глубинах Теневого болота.
 
 **Сколько стоит буст на герое «Глу»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -425,7 +456,7 @@ A
 
 Какая сборка на Глу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Проклятый шлем», «Пылающий жезл» и «Оракул», обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага» и заклинание «Огненный выстрел». С ней выигрывают 57,17% матчей.
+Полная сборка: «Сапоги-скороходы», «Проклятый шлем», «Пылающий жезл», «Оракул», «Древняя кираса» и «Бессмертие»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Пылающий жезл» и «Оракул» выигрывают 57,17% матчей.
 
 Когда последний раз меняли Глу?
 

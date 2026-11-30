@@ -1,5 +1,5 @@
 ---
-title: "Baxia MLBB: build, combos and counters | MLBB Boost"
+title: "Baxia MLBB guide: build, combos and counters | MLBB Boost"
 description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/baxia.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#133**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#37**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#25**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#34**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Baxia build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+4.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **44.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+-   [![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.90**July 2, 2026_▼_NerfReduced Baxia's damage output and jungling speed.](https://boostmlbb.ru/en/patches/2-1-90.html#baxia)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 
-### Places in the rankings
+## Baxia build
 
--   [Best MLBB junglers**37 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB tanks**25 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**34 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1anti healing, sustainBuild 2damageBuild 3durability
 
-## Build
+### Roam · anti healing, sustain
 
-Build 1Build 2Build 3
+11,670 gold · patch 2.2.23
 
-Win rate
-
-51.8%
-
-Pick rate
-
-4.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Antique Cuirass
-
-
-
-    ](https://boostmlbb.ru/en/items/antique-cuirass.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Radiant Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
--   [
-
-    ![](/images/mlbb/items/3207.webp)
-
-    Immortality
-
-
-
-    ](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -113,60 +104,71 @@ Pick rate
 
 Tank
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Thrill
+    Vitality
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Seasoned Hunter
+    Tenacity
 
 -   ![](/images/mlbb/talents/331.webp)
 
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-54.9%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.6%
+### Roam · damage
 
-#### Core items
+10,740 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-    ![](/images/mlbb/items/3201.webp)
+#### Emblem and talents
 
-    Cursed Helmet
+![](/images/mlbb/emblems/20003.webp)
 
+Tank
 
+-   ![](/images/mlbb/talents/311.webp)
 
-    ](https://boostmlbb.ru/en/items/cursed-helmet.html)
--   [
+    Vitality
 
-    ![](/images/mlbb/items/3212.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Chastise Pauldron
+    Tenacity
 
+-   ![](/images/mlbb/talents/331.webp)
 
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Radiant Armor
+    Concussive Blast
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
+![](/images/mlbb/spells/20050.webp)
 
-#### Spell
+Revitalize
 
-![](/images/mlbb/spells/20020.webp)Retribution
+### Jungle · durability
+
+10,690 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
 
 #### Emblem and talents
 
@@ -187,66 +189,11 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-55.1%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
-
-3.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Cursed Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Radiant Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
+Retribution
 
 ## How to play Baxia
 
@@ -273,14 +220,12 @@ In the laning phase, roll into the enemy with Baxia's 1st Skill and follow up wi
 
 Even through the game, from 46.3% to 47.8%. Pick fights by your items rather than the clock.
 
-1.  **47.2**10–12
-2.  **46.3**12–14
-3.  **47.8**14–16
-4.  **47.2**16–18
-5.  **47.7**18–20
-6.  **47.3**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.2**10–12 min
+2.  **46.3**12–14 min
+3.  **47.8**14–16 min
+4.  **47.2**16–18 min
+5.  **47.7**18–20 min
+6.  **47.3**20+ min
 
 ### Level-up priority
 
@@ -316,7 +261,7 @@ Skill 2
 
 Cooldown **7 Mana Cost: 20 s**
 
-Baxia throws out his shield, dealing 120 (+100% Total Magic Power) (+ 5% target's ) Magic Damage to enemies along the way, marking them for 5s, and slowing them by 50% for 1s. The shield disappears upon hitting the first enemy hero or creep.
+Baxia throws out his shield, dealing 120 (+100% Total Magic Power) (+ 5% target's HP) Magic Damage to enemies along the way, marking them for 5s, and slowing them by 50% for 1s. The shield disappears upon hitting the first enemy hero or creep.
 
 Baxia can cast the skill again in a short while. If an enemy hero or creep is hit by the skill, the skill's cooldown will be reduced to 15%.
 
@@ -353,17 +298,34 @@ Reduced Baxia's damage output and jungling speed.
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
+### Best teammates for Baxia
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/diggie.webp)Diggie+11.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Granger+8.7%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Ixia+3.9%](https://boostmlbb.ru/en/heroes/ixia.html)
+
 ## Baxia skins
 
 [![](/images/skins/cards/baxia/dauntless-shield.webp)Dauntless ShieldExceptional · 2024](https://boostmlbb.ru/en/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Black TortoiseCommon · 2023](https://boostmlbb.ru/en/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ba-tenderExceptional · 2021](https://boostmlbb.ru/en/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Badass RollerCommon · 2020](https://boostmlbb.ru/en/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Wild TotemCommon · 2019](https://boostmlbb.ru/en/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Aegis of Honor](https://boostmlbb.ru/en/skins/baxia/aegis-of-honor.html)
 
 [All 6 Baxia skins: prices and how to get them](https://boostmlbb.ru/en/skins/baxia.html)
 
-## Lore
+## Baxia story
 
-> The Mystic Tortoise of the Oriental Fighters, a shield-wielding, unstoppable wheel of flames.
+> Rocks need no protection from the rain.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Baxia)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=87)
+The Mystic Tortoise of the Oriental Fighters, a shield-wielding, unstoppable wheel of flames.
+
+In the east of the Land of Dawn, between the old village Stream Valley and the Scarlet Shadow, a huge totem ruin stands among the mountains and forests. Some believe that it symbolizes a kind of faith or, as an oracle claimed, is guarding the land. Not far from it, there are mysterious stone steps covered by some leaves. The winding stone steps reach to the sky. Its destination is the Land of Xuan'ao, also known as the Land of Mystic Tortoise.
+
+In a hundred-mile radius, the stone land is fringed by a cloud forest with an enormous shadow sitting in the center. It seems that he is cultivating himself. Meditation makes one keep away from disputes. However, the cloud begins to grow gloomy. There is a feeling of tension in the air. Suddenly, dozens of chains penetrate the clouds and some assassins land on the stone land. There is a word on their masks, "Cyan". They want to lock Baxia with their chains. Fortunately, with the protection of his steel shield made with black ore, Baxia can safely release his power. Those assassins are beaten down, moaning in anguish. However, when one of these assassins mentions "Cyan Finch", Baxia is astonished. He knows that it is the name of the best assassin of the Cadia Riverlands and how powerful he is. He knows that Cyan Finch is on his way to kill the Great Dragon. Baxia realizes that he must make an important decision now. This causes him to recall the unforgettable war that occurred hundreds of years ago.
+
+"Peace makes people weak, only fighting can awaken the inner courage!" He vaguely remembers that this was once the life motto of Black Dragon. Baxia and Black Dragon used to be perfect mates when they were apprentices of the Great Dragon. Black Dragon had a great talent, and no matter how hard Baxia trained himself, he couldn't become as good as him. However, the man he most admired went astray. Black Dragon dreamt of traveling out from the Hidden Land of Dragons. He wanted to adventure around the world and make people accept the Dragons. Gradually, his dream also affected Baxia. However, although they were so close, Baxia was still weaker than Black Dragon. Black Dragon often snuck away from the Hidden Land of Dragons to go explore the world. Baxia was often blamed by the Great Dragon for assisting Black Dragon. One day, Black Dragon came back to the Hidden Land with a different spirit. He changed, both internally and externally. He was no longer the same as he used to be. The thing that the Great Dragon worried came to pass. Black Dragon became possessed by evil. Baxia could feel his intention of killing. Black Dragon violated the Great Dragon's orders and launched attacks. The betrayal of Black Dragon irritated Baxia. In a critical moment in the war between Black Dragon and the Great Dragon, Baxia knocked Black Dragon out of the clouds and protected his master. Black Dragon disappeared. Baxia still remembered Black Dragon's eyes at that moment and the voice that arose in the sky - "I will come back!"
+
+Now Black Dragon has assigned his best assassins to kill the Great Dragon. Baxia doesn't want this to happen. Baxia feels conflicted with his choice, saving his master who he is indebted to by confronting someone who was once his closest brother. Baxia tries to force the assassins' leader to tell him where Black Dragon is, but these assassins refuse to say anything and commit suicide by taking poison. Baxia wants to go back to the Hidden Land of Dragons as soon as possible to assist his master and make up for the errors of his ways.
 
 **How much is a boost on Baxia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -393,7 +355,7 @@ Tier D, #133 of 133 heroes and #25 among tanks. The tier counts how often the he
 
 What is the best build for Baxia?
 
-The most popular ranked build: Antique Cuirass, Radiant Armor and Immortality as core items, the Tank emblem with Thrill, Seasoned Hunter and Concussive Blast, and Retribution. It wins 51.76% of matches.
+A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Antique Cuirass, Radiant Armor and Immortality first win 51.76% of matches.
 
 When was Baxia last changed?
 

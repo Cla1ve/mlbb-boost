@@ -1,5 +1,5 @@
 ---
-title: "Одетта MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,16% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№96**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№23**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№21**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Одетту[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+4.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Одетту[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_◆_ИзменёнЧтобы Одетта больше походила на изящную танцовщицу, во время ультимейта она может двигаться, но немного медленнее.](https://boostmlbb.ru/patches/2-2-16.html#odette)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Одетту
 
--   [Лучшие маги MLBB**23 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**21 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1вампиризм, уронСборка 2живучестьСборка 3контроль
 
-## Сборка
+### Мид · вампиризм, урон
 
-Сборка 1Сборка 2Сборка 3
+11 850 золота · патч 2.2.23
 
-Победы
-
-52,3%
-
-Выбор
-
-5,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/2107.webp)
-
-    Зимняя корона
-
-
-
-    ](https://boostmlbb.ru/items/winter-crown.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Эмблема и таланты
 
@@ -120,52 +111,27 @@ C
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Нечестивая ярость
+    Смертельное воспламенение
 
-
-Победы
-
-57,8%
-
-Выбор
-
-3,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · живучесть
+
+11 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -177,62 +143,37 @@ C
 
     Разрыв
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Охотник за скидками
+    Благословение природы
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
 
 
-Победы
-
-56,0%
-
-Выбор
-
-1,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · контроль
+
+10 980 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема мага
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -242,10 +183,16 @@ C
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Смертельное воспламенение
+    Боевой клич
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
 
 ## Как играть за Одетту
 
@@ -272,14 +219,12 @@ C
 
 Сила ровная всю игру, от 49,3% до 51,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,3**10–12
-2.  **50,0**12–14
-3.  **51,0**14–16
-4.  **50,3**16–18
-5.  **50,1**18–20
-6.  **49,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,3**10–12 мин
+2.  **50,0**12–14 мин
+3.  **51,0**14–16 мин
+4.  **50,3**16–18 мин
+5.  **50,1**18–20 мин
+6.  **49,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -374,17 +319,24 @@ C
 
 [![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
+### С кем Одетта выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+9,3%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Чип+4,7%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,6%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+2,6%](https://boostmlbb.ru/heroes/mathilda.html)
+
 ## Скины Одетты
 
 [![](/images/skins/cards/odette/song-of-devotion.webp)Песнь предан­ностиИзысканный · 2026](https://boostmlbb.ru/skins/odette/song-of-devotion.html)[![](/images/skins/cards/odette/wisdom-of-the-stars.webp)Мудрость звёздИсключительный · 2024](https://boostmlbb.ru/skins/odette/wisdom-of-the-stars.html)[![](/images/skins/cards/odette/sage-of-the-currents.webp)Мудрица теченийДелюкс · 2020](https://boostmlbb.ru/skins/odette/sage-of-the-currents.html)[![](/images/skins/cards/odette/auspicious-charm.webp)Благая удачаИсключительный · 2019](https://boostmlbb.ru/skins/odette/auspicious-charm.html)[![](/images/skins/cards/odette/virgo.webp)ДеваДелюкс · 2019](https://boostmlbb.ru/skins/odette/virgo.html)[![](/images/skins/cards/odette/mermaid-princess.webp)Принцесса-русалкаИзысканный · 2018](https://boostmlbb.ru/skins/odette/mermaid-princess.html)[![](/images/skins/cards/odette/butterfly-goddess.webp)Богиня-бабочкаИсключительный · 2018](https://boostmlbb.ru/skins/odette/butterfly-goddess.html)[![](/images/skins/cards/odette/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2018](https://boostmlbb.ru/skins/odette/christmas-carnival.html)[![](/images/skins/cards/odette/black-swan.webp)Чёрный лебедьОбычный · 2017](https://boostmlbb.ru/skins/odette/black-swan.html)
 
 [Все 9 скинов Одетты: цены и как получить](https://boostmlbb.ru/skins/odette.html)
 
-## История
+## История Одетты
 
-> Невинная принцесса, выросшая в Лебедином замке, и гениальная волшебница, превосходно владеющая мечом и скипетром.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Odette)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=46)
+Невинная принцесса, выросшая в Лебедином замке, и гениальная волшебница, превосходно владеющая мечом и скипетром.
 
 **Сколько стоит буст на герое «Одетта»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -414,7 +366,7 @@ C
 
 Какая сборка на Одетту лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Палочка гения», «Божественный меч» и «Зимняя корона», эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 52,33% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,33% матчей.
 
 Когда последний раз меняли Одетту?
 

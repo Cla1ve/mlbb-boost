@@ -1,5 +1,5 @@
 ---
-title: "Алиса MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Алиса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 50,31% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/alice.html
 language: ru
@@ -27,9 +27,27 @@ A
 
 8,2%
 
+Мифическая слава, 7 дней
+
+-   [**№14**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№2**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Алису[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,63 +67,72 @@ A
 4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Алису[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#alice)[**Патч 2.1.88**17 июня 2026_▼_НерфНовое: наносимый урон −6%](https://boostmlbb.ru/patches/2-1-88.html#alice)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Алису
 
--   [Лучшие лесники MLBB**6 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие маги MLBB**2 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие танки MLBB**6 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+Сборка 1против взрывного урона, взрывной уронСборка 2живучесть, вампиризмСборка 3живучесть, вампиризм
 
-## Сборка
+### Опыт · против взрывного урона, взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+10 780 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
-54,9%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20003.webp)
 
-2,6%
+Эмблема танка
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Живучесть
 
-    ![](/images/mlbb/items/3208.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Кираса грубой силы
+    Стойкость
 
+-   ![](/images/mlbb/talents/731.webp)
 
+    Отвага
 
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · живучесть, вампиризм
+
+10 800 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -126,108 +153,22 @@ A
     Нечестивая ярость
 
 
-Победы
-
-57,5%
-
-Выбор
-
-2,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20003.webp)
+### Опыт · живучесть, вампиризм
 
-Эмблема танка
+10 750 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-57,8%
-
-Выбор
-
-1,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Эмблема и таланты
 
@@ -243,9 +184,49 @@ A
 
     Кровавое пиршество
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Нечестивая ярость
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Алису
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Karss**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **11,0**KDA
+
+-   **Aran**TLID
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **16,0**KDA
 
 
 ## Как играть за Алису
@@ -274,14 +255,12 @@ A
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,1**10–12
-2.  **48,7**12–14
-3.  **49,7**14–16
-4.  **49,5**16–18
-5.  **50,0**18–20
-6.  **50,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,1**10–12 мин
+2.  **48,7**12–14 мин
+3.  **49,7**14–16 мин
+4.  **49,5**16–18 мин
+5.  **50,0**18–20 мин
+6.  **50,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -299,7 +278,7 @@ A
 
 Каждый раз, когда навык Алисы поражает врага, она получает 1 зар. "Багрянца" на 4 сек. (до 2 зарядов). "Кровавый банкет" активируется при максимальном количестве зарядов.
 
-**Кровавый банкет:** кажд. 0.5 сек. Алиса наносит 25 (+30% общей магической силы) (+0.5% - 2.5% от цели, увеличивается с уровнем) единиц магического урона ближайшим врагам. Она также восстанавливает 10 (+3% доп. макс. ОЗ) ОЗ и получает 8% скорости передвижения. Его длительность обновляется, когда ее навыки поражают вражеского героя.
+**Кровавый банкет:** кажд. 0.5 сек. Алиса наносит 25 (+30% общей магической силы) (+0.5% - 2.5% от ОЗ цели, увеличивается с уровнем) единиц магического урона ближайшим врагам. Она также восстанавливает 10 (+3% доп. макс. ОЗ) ОЗ и получает 8% скорости передвижения. Его длительность обновляется, когда ее навыки поражают вражеского героя.
 
 Урон по монстрам ограничен 70 (+10 × ур. героя) ед. магического урона.
 
@@ -366,17 +345,24 @@ A
 
 [![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
+### С кем Алиса выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/cici.webp)Чичи+2,4%](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,2%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,1%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/argus.webp)Аргус+2,1%](https://boostmlbb.ru/heroes/argus.html)
+
 ## Скины Алисы
 
 [![](/images/skins/cards/alice/dreaming-monarch.webp)Монархиня грёз2026](https://boostmlbb.ru/skins/alice/dreaming-monarch.html)[![](/images/skins/cards/alice/darknet-temptress.webp)Соблазни­тельница даркнетаДелюкс · 2024](https://boostmlbb.ru/skins/alice/darknet-temptress.html)[![](/images/skins/cards/alice/jade-empress.webp)Нефритовая импе­ратрицаОбычный · 2023](https://boostmlbb.ru/skins/alice/jade-empress.html)[![](/images/skins/cards/alice/steam-glider.webp)Паровой планерИсключительный · 2019](https://boostmlbb.ru/skins/alice/steam-glider.html)[![](/images/skins/cards/alice/divine-owl.webp)Божествен­ная соваИсключительный · 2018](https://boostmlbb.ru/skins/alice/divine-owl.html)[![](/images/skins/cards/alice/wizardry-teacher.webp)Учи­тельница магииИзысканный · 2017](https://boostmlbb.ru/skins/alice/wizardry-teacher.html)[![](/images/skins/cards/alice/spirit-woman.webp)Дух-покрови­тельницаОбычный · 2016](https://boostmlbb.ru/skins/alice/spirit-woman.html)
 
 [Все 7 скинов Алисы: цены и как получить](https://boostmlbb.ru/skins/alice.html)
 
-## История
+## История Алисы
 
-> Королева демонов крови и одна из двух доминирующих сил в Бездне.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Alice)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=4)
+Королева демонов крови и одна из двух доминирующих сил в Бездне.
 
 **Сколько стоит буст на герое «Алиса»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -406,7 +392,7 @@ A
 
 Какая сборка на Алису лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Кираса грубой силы», «Оракул» и «Концентрированная энергия», эмблема танка с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость» и заклинание «Восстановление». С ней выигрывают 54,85% матчей.
+Полная сборка: «Прочные сапоги», «Часы судьбы», «Оракул», «Крылья королевы», «Господство льда» и «Зимняя корона»; эмблема танка с талантами «Живучесть», «Стойкость» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Концентрированная энергия» выигрывают 54,85% матчей.
 
 Когда последний раз меняли Алису?
 

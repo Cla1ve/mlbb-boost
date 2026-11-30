@@ -1,5 +1,5 @@
 ---
-title: "Джонсон MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,11% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,7%
 
+Мифическая слава, 7 дней
+
+-   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№21**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Джонсона[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20070.webp)Окаменение
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффНемного выросла живучесть героя в начале и середине матча вслед за изменением характеристик героев роума.](https://boostmlbb.ru/patches/2-1-88.html#johnson)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
-### Места в рейтингах
+## Сборка на Джонсона
 
--   [Лучшие танки MLBB**16 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**21 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Острый удар, ловляСборка 2стандартСборка 3стандарт
 
-## Сборка
+### Роум · Острый удар, ловля
 
-Сборка 1Сборка 2Сборка 3
+11 030 золота · патч 2.2.23
 
-Победы
-
-55,9%
-
-Выбор
-
-4,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Шипованная броня
-
-
-
-    ](https://boostmlbb.ru/items/blade-armor.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20040.webp)Спринт
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -125,108 +116,22 @@ C
     Ударная волна
 
 
-Победы
-
-56,9%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Шипованная броня
-
-
-
-    ](https://boostmlbb.ru/items/blade-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20040.webp)Спринт
+![](/images/mlbb/spells/20070.webp)
 
-#### Эмблема и таланты
+Окаменение
 
-![](/images/mlbb/emblems/20003.webp)
+### Роум · стандарт
 
-Эмблема танка
+10 960 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-Победы
-
-52,3%
-
-Выбор
-
-1,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Щит валькирии
-
-
-
-    ](https://boostmlbb.ru/items/athenas-shield.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +151,48 @@ C
 
     Ударная волна
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · стандарт
+
+10 440 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Джонсона
 
@@ -271,14 +218,12 @@ C
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,8**10–12
-2.  **49,0**12–14
-3.  **51,4**14–16
-4.  **51,7**16–18
-5.  **51,4**18–20
-6.  **50,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **45,8**10–12 мин
+2.  **49,0**12–14 мин
+3.  **51,4**14–16 мин
+4.  **51,7**16–18 мин
+5.  **51,4**18–20 мин
+6.  **50,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -310,7 +255,7 @@ C
 
 Перезарядка **10 с**
 
-Джонсон поднимает щит, непрерывно нанося 120 (+60% общей магической силы) единиц магического урона врагам в веерообразной области в указанном направлении, снижая их скорость передвижения и на 10% (складывается до 3 раз) на 2 сек.
+Джонсон поднимает щит, непрерывно нанося 120 (+60% общей магической силы) единиц магического урона врагам в веерообразной области в указанном направлении, снижая их скорость передвижения и маг. защита на 10% (складывается до 3 раз) на 2 сек.
 
 Пока щит поднят, Джонсон может использовать базовые атаки и применять навыки.
 
@@ -320,7 +265,7 @@ C
 
 Перезарядка **36 с**
 
-**Пассивный:** Джонсона увеличивается на 10%.
+**Пассивный:** физ. защита Джонсона увеличивается на 10%.
 
 **Активный:** Джонсон превращается в автомобиль. Ближайшие союзные герои могут использовать "Запрыгнуть" и сесть в автомобиль (только 1 за раз). При столкновении с вражеским героем автомобиль взрывается, нанося 300 (+240% общей физической защиты)–450 (+360% общей физической защиты) единиц магического урона ближайшим врагам, оглушая их на 0.5–1 сек. (зависит от времени вождения). Он также создает наэлектризованную зону в этом месте, которая постоянно наносит 60 (+20% общей магической силы) единиц магического урона и замедляет находящихся в ней врагов.
 
@@ -358,17 +303,24 @@ C
 
 [![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
+### С кем Джонсон выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/silvanna.webp)Сильвана+2,0%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,9%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,7%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,6%](https://boostmlbb.ru/heroes/change.html)
+
 ## Скины Джонсона
 
 [![](/images/skins/cards/johnson/sovereign-of-realms.webp)Повелитель мировВысший · 2025](https://boostmlbb.ru/skins/johnson/sovereign-of-realms.html)[![](/images/skins/cards/johnson/optimus-prime.webp)Оптимус ПраймГрандиозный · 2023](https://boostmlbb.ru/skins/johnson/optimus-prime.html)[![](/images/skins/cards/johnson/starblazer.webp)Звёздный гонщикИсключительный · 2023](https://boostmlbb.ru/skins/johnson/starblazer.html)[![](/images/skins/cards/johnson/death-ride.webp)Смер­тельная поездкаИсключительный · 2021](https://boostmlbb.ru/skins/johnson/death-ride.html)[![](/images/skins/cards/johnson/wreck-king.webp)Король крушенияИзысканный · 2019](https://boostmlbb.ru/skins/johnson/wreck-king.html)[![](/images/skins/cards/johnson/jeepney-racer.webp)Гонщик на джипниОбычный · 2018](https://boostmlbb.ru/skins/johnson/jeepney-racer.html)[![](/images/skins/cards/johnson/s-a-b-e-r-automata.webp)Автомат S.A.B.E.R.Делюкс · 2018](https://boostmlbb.ru/skins/johnson/s-a-b-e-r-automata.html)[![](/images/skins/cards/johnson/fire-chief.webp)Начальник пожарныхОбычный · 2017](https://boostmlbb.ru/skins/johnson/fire-chief.html)
 
 [Все 8 скинов Джонсона: цены и как получить](https://boostmlbb.ru/skins/johnson.html)
 
-## История
+## История Джонсона
 
-> Суперкиборг, способный превращаться в автомобиль и подвозить своих союзников к месту боя.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Johnson)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=32)
+Суперкиборг, способный превращаться в автомобиль и подвозить своих союзников к месту боя.
 
 **Сколько стоит буст на герое «Джонсон»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -398,7 +350,7 @@ C
 
 Какая сборка на Джонсона лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Господство льда», «Древняя кираса» и «Шипованная броня», эмблема танка с талантами «Вдохновение», «Второе дыхание» и «Ударная волна» и заклинание «Спринт». С ней выигрывают 55,93% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Шипованная броня», «Бессмертие» и «Наплечник наказания»; эмблема танка с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 55,93% матчей.
 
 Когда последний раз меняли Джонсона?
 

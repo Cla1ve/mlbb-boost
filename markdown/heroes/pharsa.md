@@ -1,5 +1,5 @@
 ---
-title: "Фаша MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Фаша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/pharsa.html
 language: ru
@@ -27,9 +27,26 @@ D
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№123**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№31**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№28**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Фашу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ D
 4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Фашу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_▼_НерфВслед за правкой характеристик и затрат маны у магов мы увеличили перезарядку 2-го навыка и снизили её урон взрывом в начале и середине матча.](https://boostmlbb.ru/patches/2-1-61.html#pharsa)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Фашу
 
--   [Лучшие маги MLBB**31 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**28 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1взрывной уронСборка 2против взрывного уронаСборка 3вампиризм
 
-## Сборка
+### Мид · взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+12 090 золота · патч 2.2.23
 
-Победы
-
-51,8%
-
-Выбор
-
-4,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-53,1%
-
-Выбор
-
-3,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +116,22 @@ D
     Смертельное воспламенение
 
 
-Победы
-
-52,2%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона
+
+10 950 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +150,83 @@ D
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · вампиризм
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Фашу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Hadji**Team Falcons
+
+    MPL Филиппины, сезон 1825 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **5,5**KDA
+
+-   **Sanji**Team Liquid PH
+
+    MPL Филиппины, сезон 1824 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **9,0**KDA
 
 
 ## Как играть за Фашу
@@ -273,14 +255,12 @@ D
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 48,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,5**10–12
-2.  **46,3**12–14
-3.  **47,5**14–16
-4.  **47,7**16–18
-5.  **48,0**18–20
-6.  **48,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **44,5**10–12 мин
+2.  **46,3**12–14 мин
+3.  **47,5**14–16 мин
+4.  **47,7**16–18 мин
+5.  **48,0**18–20 мин
+6.  **48,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +276,7 @@ D
 
 ### Духовное единство
 
-Кажд. 5-8 сек. (в зависимости от уровня "Удара с воздуха") Верри переходит в режим охотника. При следующей атаке Фаши против вражеского героя Верри наносит дополнительный магический урон, равный 8% от цели (+1% за каждые 200 ), и замедляет ее на 60% на 1 сек.
+Кажд. 5-8 сек. (в зависимости от уровня "Удара с воздуха") Верри переходит в режим охотника. При следующей атаке Фаши против вражеского героя Верри наносит дополнительный магический урон, равный 8% от ОЗ цели (+1% за каждые 200 маг. сила), и замедляет ее на 60% на 1 сек.
 
 1-й навык
 
@@ -368,17 +348,24 @@ D
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
+### С кем Фаша выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,9%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,2%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,1%](https://boostmlbb.ru/heroes/hilda.html)
+
 ## Скины Фаши
 
 [![](/images/skins/cards/pharsa/neobeast-pharsa.webp)Фаша NeobeastГрандиозный · 2025](https://boostmlbb.ru/skins/pharsa/neobeast-pharsa.html)[![](/images/skins/cards/pharsa/neon-shingetsu.webp)Неоновое новолуниеДелюкс · 2023](https://boostmlbb.ru/skins/pharsa/neon-shingetsu.html)[![](/images/skins/cards/pharsa/hierophant.webp)ИерофантДелюкс · 2022](https://boostmlbb.ru/skins/pharsa/hierophant.html)[![](/images/skins/cards/pharsa/samba-muse.webp)Муза самбыИсключительный · 2022](https://boostmlbb.ru/skins/pharsa/samba-muse.html)[![](/images/skins/cards/pharsa/peony-bloom.webp)Цветение пионаИсключительный · 2021](https://boostmlbb.ru/skins/pharsa/peony-bloom.html)[![](/images/skins/cards/pharsa/empress-phoenix.webp)Импе­ратрица-фениксИзысканный · 2020](https://boostmlbb.ru/skins/pharsa/empress-phoenix.html)[![](/images/skins/cards/pharsa/enchanting-witch.webp)Чарующая ведьмаОбычный · 2019](https://boostmlbb.ru/skins/pharsa/enchanting-witch.html)[![](/images/skins/cards/pharsa/indigo-aviatrix.webp)Лётчица индигоОбычный · 2019](https://boostmlbb.ru/skins/pharsa/indigo-aviatrix.html)[![](/images/skins/cards/pharsa/peafowl-s-dance.webp)Танец павлинаОбычный · 2018](https://boostmlbb.ru/skins/pharsa/peafowl-s-dance.html)[![](/images/skins/cards/pharsa/wings-of-heaven.webp)Крылья небесОбычный · 2017](https://boostmlbb.ru/skins/pharsa/wings-of-heaven.html)
 
 [Все 10 скинов Фаши: цены и как получить](https://boostmlbb.ru/skins/pharsa.html)
 
-## История
+## История Фаши
 
-> Принцесса ворон из леса Аскати.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/pharsa)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=52)
+Принцесса ворон из леса Аскати.
 
 **Сколько стоит буст на герое «Фаша»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -408,7 +395,7 @@ D
 
 Какая сборка на Фашу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Божественный меч», «Жезл молний» и «Пылающий жезл», эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 51,81% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Божественный меч», «Жезл молний» и «Пылающий жезл» выигрывают 51,81% матчей.
 
 Когда последний раз меняли Фашу?
 

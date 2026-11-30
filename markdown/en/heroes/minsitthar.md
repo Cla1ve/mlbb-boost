@@ -1,5 +1,5 @@
 ---
-title: "Minsitthar MLBB: build, combos and counters | MLBB Boost"
+title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
 description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.06% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 2.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#69**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Minsitthar build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,61 +65,72 @@ Ban rate
 4.  **52.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#minsitthar)[**Patch 2.1.90**July 2, 2026_▲_BuffReduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.](https://boostmlbb.ru/en/patches/2-1-90.html#minsitthar)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Minsitthar build
 
--   [Best MLBB fighters**20 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1damageBuild 2durabilityBuild 3ConcealBuild 4crit, damage
 
-## Build
+### EXP · damage
 
-Build 1Build 2Build 3
+11,060 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
-58.9%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20012.webp)
 
-7.9%
+Marksman
 
-#### Core items
+-   ![](/images/mlbb/talents/112.webp)
 
--   [
+    Swift
 
-    ![](/images/mlbb/items/2008.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Corrosion Scythe
+    Master Assassin
 
+-   ![](/images/mlbb/talents/1231.webp)
 
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
+    Weakness Finder
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
+![](/images/mlbb/spells/20100.webp)
 
-#### Spell
+Flicker
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### EXP · durability
+
+10,750 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -115,135 +142,110 @@ Fighter
 
     Swift
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Master Assassin
+    Pull Yourself Together
 
 -   ![](/images/mlbb/talents/1231.webp)
 
     Weakness Finder
 
 
-Win rate
+#### Battle spell
 
-59.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-7.5%
+### Roam · Conceal
 
-#### Core items
+10,600 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Marksman
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### EXP · crit, damage
+
+10,880 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
 
 -   ![](/images/mlbb/talents/112.webp)
 
     Swift
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Festival of Blood
+    Weapons Master
 
--   ![](/images/mlbb/talents/1231.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Weakness Finder
-
-
-Win rate
-
-56.3%
-
-Pick rate
-
-3.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
+    War Cry
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/3005.webp)
+Flicker
 
-    Windtalker
+### Pro Minsitthar builds
 
+What MPL players bought in recent games.
 
+-   **KennzySkie**GEEK
 
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
+    MPL Indonesia Season 18September 11, 2026
 
-    ![](/images/mlbb/items/2009.webp)
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
 
-    Golden Staff
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Swift](/images/mlbb/talents/112.webp "Swift")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")
 
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Weakness Finder
+    **0.0**KDA
 
 
 ## How to play Minsitthar
@@ -271,14 +273,12 @@ In the laning phase, Minsitthar should use his 1st Skill to pull the enemy to hi
 
 Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.8**10–12
-2.  **54.4**12–14
-3.  **53.8**14–16
-4.  **53.4**16–18
-5.  **52.8**18–20
-6.  **51.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **54.8**10–12 min
+2.  **54.4**12–14 min
+3.  **53.8**14–16 min
+4.  **53.4**16–18 min
+5.  **52.8**18–20 min
+6.  **51.0**20+ min
 
 ### Level-up priority
 
@@ -359,17 +359,90 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 [![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
+### Best teammates for Minsitthar
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.4%](https://boostmlbb.ru/en/heroes/balmond.html)
+
 ## Minsitthar skins
 
 [![](/images/skins/cards/minsitthar/symbol-of-valor.webp)Symbol of ValorCommon · 2024](https://boostmlbb.ru/en/skins/minsitthar/symbol-of-valor.html)[![](/images/skins/cards/minsitthar/sol-invictus.webp)Sol InvictusExquisite · 2024](https://boostmlbb.ru/en/skins/minsitthar/sol-invictus.html)[![](/images/skins/cards/minsitthar/war-lion.webp)War LionExceptional · 2023](https://boostmlbb.ru/en/skins/minsitthar/war-lion.html)[![](/images/skins/cards/minsitthar/king-of-war.webp)King of WarCommon · 2022](https://boostmlbb.ru/en/skins/minsitthar/king-of-war.html)[![](/images/skins/cards/minsitthar/gilded-king.webp)Gilded KingCommon · 2018](https://boostmlbb.ru/en/skins/minsitthar/gilded-king.html)
 
 [All 5 Minsitthar skins: prices and how to get them](https://boostmlbb.ru/en/skins/minsitthar.html)
 
-## Lore
+## Minsitthar story
 
-> A young king that led the people of Mahar Pura to victory against invaders.
+> May the blood of my enemies flow from my spear!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Minsitthar)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=74)
+A young king that led the people of Mahar Pura to victory against invaders.
+
+I stood under the towering castle wall, it was just another day in my commonplace life as a noteless maid.
+
+A sudden baby cry shook the sun but the birth of a prince could not awaken my stranding life.
+
+I stood under the towering castle wall, praises and blessings came to my ears: Some wished him to be benevolent; some wished him to be brave; some wished him to have a great future...
+
+I have seen so many royals and nobles in my life, their authorities are like knives at my throat.
+
+Just like this moment, I am waiting for my masters to punish me as my senility made me break the dishes.
+
+A little figure stands in front of me with a short wooden sword — the praised prince is protecting me just like he swore to protect his subjects.
+
+Now I wish so much he could grow up safely and bring warmth to people like the sun over Mahar Pura.
+
+Kneeling on the cracked farmland, I prayed for the rain to save our dying crops, parched mouth, and despairing hearts.
+
+But what came before the rain was our savior in golden armor, he brought us food and relieved our suffering.
+
+When he looked down at his subjects, I could see a whole world in the depth of his eyes, a world that was as beautiful as a landscape.
+
+When he raised his eyes, he noticed the figure of a little rosewood flower, which made the world in his eyes jump with joy.
+
+Later, I was told that our savior, the crown prince of our kingdom, fell in love with a civilian girl.
+
+He shook off his royal trifles and chased free life with the girl. However, free life is not all about the starry sky and love.
+
+It also means paddy, sack clothes, and hard work within fields.
+
+This time, the prince finally got the chance to see the truth of the world and the lives of his fellow subjects.
+
+I marched to the battlefield with my comrades as the enemy warships once again broke through our naval defenses.
+
+The black waves flooded from the horizon toward us and soon turned into millions of blades.
+
+My comrades, my brothers, were pierced by the blades. They told me to bring their last smile back to our hometown.
+
+The black clouds poured out from enemy ships, covering the sun. We fought for our lives desperately but no hope could be seen.
+
+Suddenly, a golden light split across the gloomy sky, driving away all the darkness on the battlefield.
+
+I recognized the Sacred Spear in the comer's hand. That was our crown prince! The sun of Mahar Pura!
+
+He blocked all the enemy attacks with his tough body.
+
+He blew the horn to rally the desperate soldiers.
+
+Torches gathered from all over the battlefield and formed a wildfire.
+
+Under his leadership, we wrapped up all the darkness and pushed them back to where they came from.
+
+Later, we knelt before our new king and swore to be his feet and spear. May Mahar Pura shine forever.
+
+I met him again at a very old age. He returned to the palace and basked in the radiance of the crown again.
+
+I was told he once put aside his duties and lived a farmer's life with his true love. However, he couldn't turn a blind eye to the bitterness of his people.
+
+He left his rosewood flower garden, reforged his Sacred Spear, and went back to the brutal battlefield.
+
+Now I live behind the castle walls, free from the sound of battle horns. Thanks to warriors like him, I can still pour wine with care and respect.
+
+I offer him the cup of wine, he looks down, there's loneliness in his eyes.
+
+But the bright sun still shines upon the unvarying land of Mahar Pura as always.
 
 **How much is a boost on Minsitthar?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -399,7 +472,7 @@ Tier B, #69 of 133 heroes and #20 among fighters. The tier counts how often the 
 
 What is the best build for Minsitthar?
 
-The most popular ranked build: Corrosion Scythe, Demon Hunter Sword and Golden Staff as core items, the Fighter emblem with Swift, Master Assassin and Weakness Finder, and Flicker. It wins 58.92% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.92% of matches.
 
 When was Minsitthar last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Новария MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 48,33% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 1,9%
 
+Мифическая слава, 7 дней
+
+-   [**№59**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№13**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Новарию[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20140.webp)Огненный выстрел
 
 ### Характеристики
 
@@ -49,62 +66,108 @@ B
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Новарию[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+-   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.95**4 августа 2026_▲_Бафф2-й навык Новарии давал слишком большую разницу между обычной и высокой игрой. Мы сделали его проще в использовании, не снижая потолок для опытных игроков.](https://boostmlbb.ru/patches/2-1-95.html#novaria)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Новарию
 
--   [Лучшие маги MLBB**15 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**13 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1живучесть, контрольСборка 2стандартСборка 3стандарт
 
-## Сборка
+### Мид · живучесть, контроль
 
-Сборка 1Сборка 2Сборка 3
+11 990 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
-53,7%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20006.webp)
 
-3,7%
+Эмблема мага
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/2014.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Пронзающий небеса
+    Мастер оружий
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · стандарт
+
+12 240 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · стандарт
+
+11 440 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Эмблема и таланты
 
@@ -116,128 +179,6 @@ B
 
     Разрыв
 
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-56,0%
-
-Выбор
-
-3,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-53,3%
-
-Выбор
-
-2,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
@@ -245,6 +186,74 @@ B
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Сборки профи на Новарию
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Morenooo**BTR
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **6,0**KDA
+
+-   **Minguin**Smart Omega
+
+    MPL Филиппины, сезон 1820 сентября 2026
+
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **3,0**KDA
+
+-   **Sanji**Team Liquid PH
+
+    MPL Филиппины, сезон 1818 сентября 2026
+
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,0**KDA
+
+-   **Minguin**Smart Omega
+
+    MPL Филиппины, сезон 1813 сентября 2026
+
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **7,0**KDA
 
 
 ## Как играть за Новарию
@@ -272,14 +281,12 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,6**10–12
-2.  **48,0**12–14
-3.  **48,3**14–16
-4.  **49,6**16–18
-5.  **50,8**18–20
-6.  **51,7**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,6**10–12 мин
+2.  **48,0**12–14 мин
+3.  **48,3**14–16 мин
+4.  **49,6**16–18 мин
+5.  **50,8**18–20 мин
+6.  **51,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -303,7 +310,7 @@ B
 
 Перезарядка **8 Mana Cost: 60 с**
 
-Новария призывает астральную сферу в указанное место, нанося 75 (+25% общей магической силы) единиц магического урона кажд. 0.33 сек. и непрерывно замедляя врагов (до 2.5 р.). Через 2 сек. астральная сфера взрывается, нанося 260 (+50% общей магической силы) (+4% от цели) магического урона и замедляя врагов в 2.5 р.
+Новария призывает астральную сферу в указанное место, нанося 75 (+25% общей магической силы) единиц магического урона кажд. 0.33 сек. и непрерывно замедляя врагов (до 2.5 р.). Через 2 сек. астральная сфера взрывается, нанося 260 (+50% общей магической силы) (+4% от ОЗ цели) магического урона и замедляя врагов в 2.5 р.
 
 2-й навык
 
@@ -313,7 +320,7 @@ B
 
 **Первое использование:** Новария призывает астральную сферу на расстоянии и притягивает ее к себе. Она получает 80% скорости передвижения (спадает до 30%) и может проходить сквозь препятствия.
 
-**Повторное использование:** когда астральная сфера достигает Новарии, она может использовать "Звездный осколок", чтобы запустить ее в указанном направлении в течение 5 сек. При попадании во вражеского героя она наносит 260 (+95% общей магической силы) (+5% от цели) единиц магического урона ему и ближайшим героям. Урон будет увеличиваться в зависимости от расстояния полета астральной сферы (во время притягивания и запуска), до 2.2 р. от первоначального урона.
+**Повторное использование:** когда астральная сфера достигает Новарии, она может использовать "Звездный осколок", чтобы запустить ее в указанном направлении в течение 5 сек. При попадании во вражеского героя она наносит 260 (+95% общей магической силы) (+5% от ОЗ цели) единиц магического урона ему и ближайшим героям. Урон будет увеличиваться в зависимости от расстояния полета астральной сферы (во время притягивания и запуска), до 2.2 р. от первоначального урона.
 
 Ультимейт
 
@@ -369,17 +376,24 @@ B
 
 [![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
+### С кем Новария выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,7%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,3%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,2%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,1%](https://boostmlbb.ru/heroes/valentina.html)
+
 ## Скины Новарии
 
 [![](/images/skins/cards/novaria/dragonsworn.webp)Присяг­нувшая драконуИзысканный · 2025](https://boostmlbb.ru/skins/novaria/dragonsworn.html)[![](/images/skins/cards/novaria/sugar-glaze.webp)Сахарная глазурьИсключительный · 2024](https://boostmlbb.ru/skins/novaria/sugar-glaze.html)[![](/images/skins/cards/novaria/dark-star.webp)Тёмная звездаОбычный · 2023](https://boostmlbb.ru/skins/novaria/dark-star.html)
 
 [Все 3 скина Новарии: цены и как получить](https://boostmlbb.ru/skins/novaria.html)
 
-## История
+## История Новарии
 
-> Молодая девушка, которая стремится восстановить Звездный атлас, чтобы разгадать тайны звезд.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Novaria)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=119)
+Молодая девушка, которая стремится восстановить Звездный атлас, чтобы разгадать тайны звезд.
 
 **Сколько стоит буст на герое «Новария»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -409,7 +423,7 @@ B
 
 Какая сборка на Новарию лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пронзающий небеса», «Жезл молний» и «Священный кристалл», эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость» и заклинание «Огненный выстрел». С ней выигрывают 53,72% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Священный кристалл», «Пылающий жезл», «Палочка гения» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Пронзающий небеса», «Жезл молний» и «Священный кристалл» выигрывают 53,72% матчей.
 
 Когда последний раз меняли Новарию?
 

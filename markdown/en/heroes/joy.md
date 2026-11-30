@@ -1,5 +1,5 @@
 ---
-title: "Joy MLBB: build, combos and counters | MLBB Boost"
+title: "Joy MLBB guide: build, combos and counters | MLBB Boost"
 description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 49.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/joy.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#115**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#33**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Joy build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Joy[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#joy)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
-### Places in the rankings
+## Joy build
 
--   [Best MLBB junglers**33 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**26 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1anti healing, sustainBuild 2pick-offBuild 3sustain
 
-## Build
+### Jungle · anti healing, sustain
 
-Build 1Build 2Build 3
+11,670 gold · patch 2.2.23
 
-Win rate
-
-54.6%
-
-Pick rate
-
-17.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Mage
     Temporal Reign
 
 
-Win rate
+#### Battle spell
 
-56.3%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-13.3%
+### Jungle · pick-off
 
-#### Core items
+11,960 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 #### Emblem and talents
 
@@ -186,47 +152,22 @@ Mage
     Temporal Reign
 
 
-Win rate
+#### Battle spell
 
-52.6%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-3.3%
+### EXP · sustain
 
-#### Core items
+11,650 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 
 #### Emblem and talents
 
@@ -238,14 +179,20 @@ Mage
 
     Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Seasoned Hunter
+    Weapons Master
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Lethal Ignition
+    Temporal Reign
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
 
 ## How to play Joy
 
@@ -270,14 +217,12 @@ In the laning phase, Joy should place her 1st Skill on top of the enemy, then us
 
 Stronger late: 50.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.6**10–12
-2.  **47.6**12–14
-3.  **48.6**14–16
-4.  **49.1**16–18
-5.  **49.6**18–20
-6.  **50.3**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **45.6**10–12 min
+2.  **47.6**12–14 min
+3.  **48.6**14–16 min
+4.  **49.1**16–18 min
+5.  **49.6**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -319,7 +264,7 @@ Ultimate
 
 ### Ha, Electrifying Beats!
 
-Joy gains 15 (+10% Total Magic Power) and 30% Movement Speed. Over the next 3s, she pulses 8 times, dealing 120 (+40% Total Magic Power) Magic Damage each time to nearby enemies.
+Joy gains 15 (+10% Total Magic Power) Hybrid Defense and 30% Movement Speed. Over the next 3s, she pulses 8 times, dealing 120 (+40% Total Magic Power) Magic Damage each time to nearby enemies.
 
 Each Meow, Rhythm of Joy! cast on the beat increases this skill's damage by 40%. If perfect rhythm is achieved by hitting every beat with Meow, Rhythm of Joy!, Joy also gains 40% Spell Vamp while this skill is active.
 
@@ -349,17 +294,98 @@ Joy has not changed on the live server since November 4, 2025.
 
 [![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
+### Best teammates for Joy
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/leomord.webp)Leomord+4.1%](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+3.8%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/nolan.webp)Nolan+3.6%](https://boostmlbb.ru/en/heroes/nolan.html)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa+3.6%](https://boostmlbb.ru/en/heroes/hayabusa.html)
+
 ## Joy skins
 
 [![](/images/skins/cards/joy/exostar-scout.webp)Exostar ScoutExceptional · 2025](https://boostmlbb.ru/en/skins/joy/exostar-scout.html)[![](/images/skins/cards/joy/royal-protector.webp)Royal ProtectorCommon · 2023](https://boostmlbb.ru/en/skins/joy/royal-protector.html)[![](/images/skins/cards/joy/feline-ranger.webp)Feline RangerCommon · 2022](https://boostmlbb.ru/en/skins/joy/feline-ranger.html)
 
 [All 3 Joy skins: prices and how to get them](https://boostmlbb.ru/en/skins/joy.html)
 
-## Lore
+## Joy story
 
-> The "Child of Miracle" who returned to the Leonins after years of wandering.
+> Time to drop the beat of the flash!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Joy)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=118)
+The "Child of Miracle" who returned to the Leonins after years of wandering.
+
+Who am I?
+
+The moment the lightning struck her chest, the Leonin girl couldn't help but think about this question.
+
+She had been searching for an answer all this time.
+
+"You're granny's favorite lovebunny." This was the answer she received from her adoptive grandmother. For as long as she could remember, they had lived in the slums of Lumina City. Though grandma was poor, she could always find a way to keep the girl fed and put her to sleep. During that time, the magic necklace on the girl's chest would always be beating slightly to the lullaby. According to her grandmother, she was already wearing the necklace when she was discovered. One, two, three, four! It was like the beats of love.
+
+One day, grandma never woke up again... The girl stood by the frozen body for days, but couldn't find a way to wake her grandma up. The beating of the necklace on the girl's chest became slower and lighter.
+
+One... Two... Three... Four...
+
+It was as if her heart was being tightly grasped by a pair of large hands, and she could never hear the lullaby again. It was that day that the girl learned of death, learned of the impermanence of love. No matter how hard she tried, it would always disappear in the end. For no reason!
+
+As she wiped away her tears, she thought about where she would find some warm bread.
+
+The girl began to wander. Though life had always been sorrowful, it had also taught her many tricks. She learned to sneak into stores to steal food, slip away from the city guard, and even fight stray cats for nourishment. Her Leonin magic was strong enough to protect the girl, turning the bitterness of her life into a sweet cake.
+
+During those days, the answer she would most commonly hear was "a thief that brings shame to the Leonin clan".
+
+She remembered these words from Harith, an enforcer of the Imperial Army. He was upset that the girl was tarnishing the clan's reputation of honesty and kindness. Despite all attempts at reprimands and punishment, the girl never changed. Harith's anger grew greater and greater, until one day he found that the girl had never returned to the Leonin clan... never knew who she was.
+
+Lumina City was large enough that wanderers would often lose sight of themselves. The Leonin girl didn't know that she had a choice other than wandering. After several fights, Harith finally managed to bring the girl back to her homeland, the Gleaming Marsh.
+
+Located in the central Azrya Woodlands, the Gleaming Marsh has been home to generations of Leonins. Years of wandering had put the girl on her guard. Always vigilant, she was like a stray cat that had been forcibly adopted. All she wanted was to escape her new home.
+
+The patriarch of the Leonins gave the girl her third answer, "a miracle child, one that will fulfill the prophecy of the Leonin clan".
+
+Years ago, on a stormy night, a girl was born into the Marsh holding the "Leonin Crystal". In the ancient prophecies of the clan, she was known as the "miracle child" who would save their people. But when the girl was just three years old, she fell into a river by accident...
+
+The patriarch took the girl to the Leonin Temple, where the Leonin Crystal was enshrined... The shape was the same as the necklace on the girl's chest. They began to resonate.
+
+One, two, three, four!
+
+It was as if grandma's song was sung again.
+
+But even prophecy was not able to change the girl's habits. She continued to play tricks on those around her and lie to get her hands on delicious food. She even threw a BBQ party in the Leonin Temple! Even the other kids who didn't take kindly to the girl had no way to handle her. Whenever the kind and simple Leonin villagers showed concern or kindness towards her, they always reminded the girl of that moment she felt her heartbeat slow... Of the tingling feeling she never wanted to experience again.
+
+"I don't need to care about who I am here... I hope that things can remain this way forever".
+
+But the thunder in the middle of a night broke the girl's dreams.
+
+This abyssal thunderstorm seemed as if it was going to wipe everything away. The girl was terrified... She was the "miracle child", one who had been given so much drink and food for free... They were definitely going to ask her to save them!
+
+But the request that came from the patriarch was that she runs away to a safe place. The Leonins had no intention of sacrificing a child for the sake of prophecy. They cared for her not because they wanted something... but rather because they had pity for an orphan. The Leonins were returning the girl's freedom, just as if she was a child who had left home.
+
+Looking up, the girl saw that the temple was about to collapse under the pressure of the thunderstorm. The shivering Leonins had surrounded the temple, trying their best to keep it supported with magic. Closing their eyes and praying, they thought back to their families for peace of mind.
+
+The necklace on her chest began to beat once more, slowly and lightly. Was she going to lose her new home the same way she lost her grandmother?
+
+As another bright bolt of lightning stuck out from the sky, the temple began to collapse. Suddenly... that girl managed to withstand the lightning bolt! Running back and forth through the thunderstorm, she absorbed the lightning in her body, preventing it from damaging the temple any further. She continued to run and roll at high speed, until a bolt of lightning struck her in the chest.
+
+"Who am I?"
+
+It was at that moment that she found her answer.
+
+The Leonin Crystal in the temple vibrated together with the necklace. One, two, three, four!
+
+"I used to be an orphan."
+
+The Leonins and the Crystal surged with magical energy oozing from the girl, as if a blessing from home. The light spread to her ears and legs...illuminating her whole body.
+
+"I've stolen food and done many bad things..."
+
+The girl continued running, becoming faster and faster, to the point where nothing could stop her.
+
+"But at this moment, I'm a child loved by all... The miracle child of the Leonins!"
+
+She no longer feared losing love... Instead, she would use her life to protect those that she loved. The light on the girl's body grew brighter and brighter. Like a golden flash, it slashed towards the dark clouds above her head.
+
+"I! AM! JOY!"
 
 **How much is a boost on Joy?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -389,7 +415,7 @@ Tier D, #115 of 133 heroes and #26 among assassins. The tier counts how often th
 
 What is the best build for Joy?
 
-The most popular ranked build: Genius Wand, Concentrated Energy and Holy Crystal as core items, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign, and Retribution. It wins 54.63% of matches.
+A full build: Arcane Boots, Concentrated Energy, Holy Crystal, Divine Glaive, Glowing Wand and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Genius Wand, Concentrated Energy and Holy Crystal first win 54.63% of matches.
 
 When was Joy last changed?
 

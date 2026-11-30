@@ -1,5 +1,5 @@
 ---
-title: "Pharsa MLBB: build, combos and counters | MLBB Boost"
+title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
 description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#123**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#28**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Pharsa build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,123 +66,36 @@ Ban rate
 4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Pharsa[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_▼_NerfTo align with the adjustments to Mage attributes and Mana Cost, we have increased the cooldown of Skill 2 and reduced her burst potential in the early and mid game.](https://boostmlbb.ru/en/patches/2-1-61.html#pharsa)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Pharsa build
 
--   [Best MLBB mages**31 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**28 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1burstBuild 2anti burstBuild 3sustain
 
-## Build
+### Mid · burst
 
-Build 1Build 2Build 3
+12,090 gold · patch 2.2.23
 
-Win rate
-
-51.8%
-
-Pick rate
-
-4.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-Win rate
-
-53.1%
-
-Pick rate
-
-3.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -186,47 +116,22 @@ Mage
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-52.2%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.4%
+### Mid · anti burst
 
-#### Core items
+10,950 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -245,6 +150,83 @@ Mage
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · sustain
+
+12,090 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Pharsa builds
+
+What MPL players bought in recent games.
+
+-   **Hadji**Team Falcons
+
+    MPL Philippines Season 18October 25, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
+
+    **5.5**KDA
+
+-   **Sanji**Team Liquid PH
+
+    MPL Philippines Season 18October 24, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
+
+    **9.0**KDA
 
 
 ## How to play Pharsa
@@ -273,14 +255,12 @@ Pharsa should start with her 1st Skill to mark the enemy, follow up with her 2nd
 
 Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.5**10–12
-2.  **46.3**12–14
-3.  **47.5**14–16
-4.  **47.7**16–18
-5.  **48.0**18–20
-6.  **48.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **44.5**10–12 min
+2.  **46.3**12–14 min
+3.  **47.5**14–16 min
+4.  **47.7**16–18 min
+5.  **48.0**18–20 min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -296,7 +276,7 @@ Passive
 
 ### Spiritual Unity
 
-Every 5s to 8s (scales with Feathered Air Strike level), Verri enters the Hunting state. On Pharsa's next attack against an enemy hero, Verri deals extra Magic Damage equal to 8% of the target's (+ 1% per 200 ) and slows them by 60% for 1s.
+Every 5s to 8s (scales with Feathered Air Strike level), Verri enters the Hunting state. On Pharsa's next attack against an enemy hero, Verri deals extra Magic Damage equal to 8% of the target's HP (+ 1% per 200 Magic Power) and slows them by 60% for 1s.
 
 Skill 1
 
@@ -368,17 +348,34 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
+### Best teammates for Pharsa
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.1%](https://boostmlbb.ru/en/heroes/hilda.html)
+
 ## Pharsa skins
 
 [![](/images/skins/cards/pharsa/neobeast-pharsa.webp)Neobeast PharsaGrand · 2025](https://boostmlbb.ru/en/skins/pharsa/neobeast-pharsa.html)[![](/images/skins/cards/pharsa/neon-shingetsu.webp)Neon ShingetsuDeluxe · 2023](https://boostmlbb.ru/en/skins/pharsa/neon-shingetsu.html)[![](/images/skins/cards/pharsa/hierophant.webp)HierophantDeluxe · 2022](https://boostmlbb.ru/en/skins/pharsa/hierophant.html)[![](/images/skins/cards/pharsa/samba-muse.webp)Samba MuseExceptional · 2022](https://boostmlbb.ru/en/skins/pharsa/samba-muse.html)[![](/images/skins/cards/pharsa/peony-bloom.webp)Peony BloomExceptional · 2021](https://boostmlbb.ru/en/skins/pharsa/peony-bloom.html)[![](/images/skins/cards/pharsa/empress-phoenix.webp)Empress PhoenixExquisite · 2020](https://boostmlbb.ru/en/skins/pharsa/empress-phoenix.html)[![](/images/skins/cards/pharsa/enchanting-witch.webp)Enchanting WitchCommon · 2019](https://boostmlbb.ru/en/skins/pharsa/enchanting-witch.html)[![](/images/skins/cards/pharsa/indigo-aviatrix.webp)Indigo AviatrixCommon · 2019](https://boostmlbb.ru/en/skins/pharsa/indigo-aviatrix.html)[![](/images/skins/cards/pharsa/peafowl-s-dance.webp)Peafowl's DanceCommon · 2018](https://boostmlbb.ru/en/skins/pharsa/peafowl-s-dance.html)[![](/images/skins/cards/pharsa/wings-of-heaven.webp)Wings of HeavenCommon · 2017](https://boostmlbb.ru/en/skins/pharsa/wings-of-heaven.html)
 
 [All 10 Pharsa skins: prices and how to get them](https://boostmlbb.ru/en/skins/pharsa.html)
 
-## Lore
+## Pharsa story
 
-> Crow Princess of Askati Forest.
+> Crow Princess of Askati Forest
 
-[Read the full story ↗](https://kazukiofficial.com/stories/pharsa)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=52)
+Crow Princess of Askati Forest.
+
+As princess of the Crow Clan of Askati Forest, she was born with mutated blood. The mutation could gain her amazing abilities if she is awakened. When Alice invaded Askati Forest, the awakened Pharsa drove Alice away and lost her eyesight. After that, her lover turned himself into a crow to replace her eyes.
+
+The Crow people of Askati Forest are one of the oldest races to still exist in the Land of Dawn. This race was united by the Crow King, Osana, under whose venerable leadership they perfected the art of Sky Magic. This unique school of magic allows its wielder to transform into a bird, soar across the skies, and grants the ability to strike from enormous distances, however, only those who have had their blood "awakened" can use it.
+
+The noble Princess Pharsa was born with an unknown type of blood which was said to hold enormous potential if awakened, but as hard as they tried, the baffled people of her tribe failed to unleash its true power. Soon enough, Pharsa’s special blood became a burden, as ill-intentioned opportunists from across the land sought to reap it for their own benefit. On the day of Pharsa’s wedding, the tyrannical witch, Alice invaded the Askati Forest, mercilessly slaying countless Crows and leaving a smoldering trail of ruin in her wake. Numbed to the core by the carnage surrounding her, Pharsa dropped Osana's ancient crown to the floor. Her appearance began to change, as unprecedented power coursed through her veins—her blood had been awakened. Pharsa’s eyes clouded over, as one side of her hair turned pure white, and she soared into the sky to unleash a torrential assault of horrifying magical power, fierce enough to drive Alice away.
+
+Verri, the love of her life, couldn’t bear to see his betrothed suffer a life of blindness alone, and chose to accompany Pharsa wherever she went, utilizing his own magic to become permanently linked to Pharsa, and allowing her to see through his eyes. Pharsa wishes her power had never been awakened, she wishes even more that her home had not been destroyed, but that witch took everything from her, and now it was time for revenge...
 
 **How much is a boost on Pharsa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -408,7 +405,7 @@ Tier D, #123 of 133 heroes and #31 among mages. The tier counts how often the he
 
 What is the best build for Pharsa?
 
-The most popular ranked build: Divine Glaive, Lightning Truncheon and Glowing Wand as core items, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 51.81% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.81% of matches.
 
 When was Pharsa last changed?
 

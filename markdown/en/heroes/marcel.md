@@ -1,5 +1,5 @@
 ---
-title: "Marcel MLBB: build, combos and counters | MLBB Boost"
+title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
 description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.92% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 69.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#2**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Marcel build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **57.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16**September 16, 2026_◆_AdjustedImproved Marcel's skill synergy with other heroes, allowing him to work better with a wider range of heroes.](https://boostmlbb.ru/en/patches/2-2-16.html#marcel)
 
 ### More supports on this lane
 
 [![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
-### Places in the rankings
+## Marcel build
 
--   [Best MLBB roamers**1 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1anti basic attacks, durabilityBuild 2EncourageBuild 3Conceal, pick-off
 
-## Build
+### Roam · anti basic attacks, durability
 
-Build 1Build 2Build 3
+10,680 gold · patch 2.2.23
 
-Win rate
-
-64.5%
-
-Pick rate
-
-11.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,58 @@ Support
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-58.0%
+![](/images/mlbb/spells/20050.webp)
 
-Pick rate
+Revitalize
 
-11.1%
+### Roam · Encourage
 
-#### Core items
+10,380 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-    ![](/images/mlbb/items/2212.webp)
+#### Emblem and talents
 
-    Thunder Belt
+![](/images/mlbb/emblems/20008.webp)
 
+Support
 
+-   ![](/images/mlbb/talents/811.webp)
 
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
+    Agility
 
-    ![](/images/mlbb/items/3206.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Dominance Ice
+    Wilderness Blessing
 
+-   ![](/images/mlbb/talents/331.webp)
 
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
+    Concussive Blast
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+![](/images/mlbb/spells/20050.webp)
 
-#### Spell
+Revitalize
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### Roam · Conceal, pick-off
+
+10,310 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
 
 #### Emblem and talents
 
@@ -185,65 +187,60 @@ Support
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-63.9%
+![](/images/mlbb/spells/20070.webp)
 
-Pick rate
+Petrify
 
-9.9%
+### Pro Marcel builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Finn**BTR
 
-    ![](/images/mlbb/items/2212.webp)
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
 
-    Thunder Belt
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
 
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
 
+    **2.3**KDA
 
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
+-   **Lyoni**TLID
 
-    ![](/images/mlbb/items/3206.webp)
+    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
 
-    Dominance Ice
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
 
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
+    **6.0**KDA
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
+-   **Owgwen**Team Falcons
 
-    ![](/images/mlbb/items/3112.webp)
+    MPL Philippines Season 18October 25, 2026
 
-    Flask of the Oasis
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
 
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
+    **11.0**KDA
 
 
 ## How to play Marcel
@@ -274,14 +271,12 @@ During the laning phase, use Marcel's 2nd Skill to run up to the enemy and cast 
 
 Stronger early: 62.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **62.0**10–12
-2.  **59.3**12–14
-3.  **57.3**14–16
-4.  **55.8**16–18
-5.  **54.4**18–20
-6.  **52.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **62.0**10–12 min
+2.  **59.3**12–14 min
+3.  **57.3**14–16 min
+4.  **55.8**16–18 min
+5.  **54.4**18–20 min
+6.  **52.4**20+ min
 
 ### Level-up priority
 
@@ -297,9 +292,9 @@ Passive
 
 ### Platinum Snap
 
-Marcel's split soul, Clemar, enters the camera to freeze the moment. His Basic Attacks deal 50 (+40% Total Physical Attack)(+40% Total Magic Defense)(+40% Total Physical Defense) Physical Damage. His Extra is converted into 1.5% .
+Marcel's split soul, Clemar, enters the camera to freeze the moment. His Basic Attacks deal 50 (+40% Total Physical Attack)(+40% Total Magic Defense)(+40% Total Physical Defense) Physical Damage. His Extra HP is converted into 1.5% Hybrid Defense.
 
-Clemar automatically snaps photos of enemy heroes near Marcel, causing a brief Frozen Moment and dealing 20 (+ 5% of ) True Damage (triggers Attack Effects). It also grants a shield of the same value to Marcel and a nearby allied hero. Cooldown: 12s per target.
+Clemar automatically snaps photos of enemy heroes near Marcel, causing a brief Frozen Moment and dealing 20 (+ 5% of HP) True Damage (triggers Attack Effects). It also grants a shield of the same value to Marcel and a nearby allied hero. Cooldown: 12s per target.
 
 Skill 1
 
@@ -430,17 +425,104 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 [![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
+### Best teammates for Marcel
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/kalea.webp)Kalea+6.0%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+4.4%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/atlas.webp)Atlas+2.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+
 ## Marcel skins
 
 [![](/images/skins/cards/marcel/split-shadows.webp)Split ShadowsCommon · 2026](https://boostmlbb.ru/en/skins/marcel/split-shadows.html)
 
 [All 1 Marcel skin: prices and how to get them](https://boostmlbb.ru/en/skins/marcel.html)
 
-## Lore
+## Marcel story
 
 > Hailing from House Paxley, he is an elegant, mysterious, and bizarre artist whose split soul has fused with his camera.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/marcel)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=132)
+Hailing from House Paxley, he is an elegant, mysterious, and bizarre artist whose split soul has fused with his camera.
+
+Marcel Paxley, the elegant yet mysterious talent from Castle Aberleen.
+
+He himself is a masterfully composed double exposure: the first exposure captured the refined character of House Paxley—Marcel, the boy; the second exposure captured a torn soul, fragmented by dark magic—Clemar, his camera. Since then, they have gazed at the world through two viewfinders.
+
+One maintains an impeccable veneer of elegance; the other carefully documents reality. Together, they believe pain is the best chemical for development, while imperfection defines true depth of field. Yet a completed work is always stands as its own individual "self."
+
+"Across the entire Moniyan art circle, if you ask whose name is most sought-after today, the answer is undoubtedly—Marcel! This darling of the art world boasts talent and a mysterious background! Our reporters dug deep and finally found the face behind the lens!"
+
+On the coffee shop counter, a black magic camera shuddered wildly, its lens focused on the newspaper below—the front page of Lumina City Entertainment Weekly.
+
+The truth, indeed, lies behind the lens.
+
+"The greatest photographer of this century, hailing from the illustrious House Paxley, possesses superb talent and enviable favor..."
+
+Marcel was born in the gloomy halls of the House Paxley estate. He inherited his father's potent dark magic, as well as his infamy—after a spate of family infighting, his father committed suicide to escape judgment, and Marcel was branded the "son of a traitor". The latter had stained Marcel's childhood, as his peers used violence to "discipline" him, to mold him into a person qualified of the Paxley name, yet Marcel always smiled gently and stood up straight. He believed he was worthy of the name, not because of the pain he endured, but because of the deep love guiding him through it—his mother.
+
+Marcel's mother was from a removed branch of the Paxley family, enshackled to House Paxley through marriage, but with a soul that yearned for freedom. His mother loved embroidery and photography, and on one of his birthdays, she gifted Marcel a camera, teaching him to frame and freeze moments, then take these stills and develop them into memories upon film.
+
+Mother was everything to Marcel, but she did not reciprocate. After receiving "discipline" that nearly killed him, Marcel came home covered in wounds, only to find his mother's departing silhouette. After his father's suicide, Marcel's mother had endured all manner of exclusion and pressure, finally securing a chance to flee House Paxley. However, the family forced her to leave her magically gifted son behind... In the end, she was the only one who escaped.
+
+Departures in House Paxley are always silent. Through tear-blurred eyes, Marcel watched her leave, and she never looked back.
+
+"...And his soul-capturing lens, comes from his gift of dark magic. Naturally, Marcel became Duke Aamon's right-hand man. This is undoubtedly a perfect tale of 'hand and glove'!"
+
+After Marcel's mother left, the "discipline" intensified, but he no longer desired to resist, letting the torment and mockery berate him like falling rain. That is, until one near-death moment, consciousness fading, Marcel glanced at the camera hanging on the wall.
+
+His mother hadn't taken it. It had been watching him—watching his struggle, his madness, his pain beneath the surface—
+
+Marcel felt himself detach and enter its lens, looking on coldly as the little boy named Marcel Paxley stood up elegantly with a bloodied face. This objective perspective was clear and indifferent; all pain had been sealed off by the lens. When his consciousness returned to his body, his hand was already gripping the camera beside him! The camera shrieked, and dark magic poured out, freezing everything around him.
+
+Marcel's powers had fully awakened. Simultaneously, a soul named "Clemar" had been born inside the camera.
+
+Unlike the elegant Marcel, Clemar was direct and volatile, yet the two became inseparable. Relying on dark magic, Marcel became an aid to his distant cousin, Aamon, clearing a path to become head of Paxley. Those who bullied him in the past now dared not to look this terrifying "enforcer" in the eye, fearful of his camera.
+
+Alas, to be feared is better than to be loved. This is the Paxley way.
+
+"...Great art is often born of profound love. After his mother died, Marcel channeled his grief into creation. Behold, a true flourishing of talent! It is as if his camera possesses a mind..."
+
+In the years that followed, Marcel never felt that he had lost anything. Indeed, he felt neither pain nor anger. His emotions had long been sealed away within his camera, Clemar.
+
+That is, until the news of his mother's death arrived.
+
+He had learned the truth: after leaving House Paxley, his mother remarried, opened a tailor shop, and gave birth to a daughter named Melissa, before passing away from illness seven years ago.
+
+It was old news from years past, but fate hate kept it from him. Clemar roared in Marcel's ear—"She had a new life! A new child! What am I?! What was all my suffering for?!"
+
+Marcel believed himself unmoved, yet the dark magic within him spiraled further out of control. Clemar was no longer content to reside within the camera, frequently attempting to seize Marcel's body. Marcel began to suffer memory loss and blackouts. He would wake up unpredictably on street corners near Castle Aberleen, surrounded by crowds frozen in time. Even Aamon was left helpless, until Marcel, having investigated every clue, turned the lends around and aimed it at himself!
+
+The moment the shutter clicked, Marcel entered the camera. Inside was chaotic and desolate, with floating film rollls sweeping through like tidal waves, inflicting endless pain. Walking past all his memories, a scarred figure stood alone, deep within the corridor—
+
+Marcel saw himself.
+
+It had been a means of escape, but also one of self-protection. Years ago, Marcel split his soul, naming the new entity "Clemar". Two sides of the same soul were isolated inside and outside the camera, experiencing their own pain and sorrow. Marcel stripped the pain from himself time and again, storing it inside the camera, Clemar.
+
+The pain did not vanish; it was merely borne by another, in solitude.
+
+At last, the camera snapped upon the tragic news, sparking chaos inside Castle Aberleen.
+
+Years ago, step by step, his mother faded into the distance, never looking back. Now, Marcel gazed at Clemar and walked towards him, step by step.
+
+He reached out and embraced the self that was "frozen" in the past.
+
+...His reminiscing ended, and Marcel gently pushed the newspaper aside.
+
+After their episode inside the camera, Marcel and Clemar became reacquainted. Today, Clemar is no longer just Marcel's camera, but his witness, companion, and peer. He is his other half.
+
+"They don't understand our art at all!"
+
+Marcel patted Clemar: "It matters not. We know what 'we' are... and what art is."
+
+Snap—
+
+The shutter froze the moment: warm lights shining on the bleak stone streets of Castle Aberleen. This world has many flaws, but precisely because of them, it appears increadibly real.
+
+His mother chose freedom, even if it meant leaving him. He understood her limitations and learned to accept his half-sister, Melissa. They had their own lives, and how could the photographer who understood art best brood over life's incompleteness?
+
+Now, he stands with Clemar, Looking through the view finder, ready to step forward into their future.
 
 **How much is a boost on Marcel?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -470,7 +552,7 @@ Tier S, #2 of 133 heroes and #1 among supports. The tier counts how often the he
 
 What is the best build for Marcel?
 
-The most popular ranked build: Thunder Belt, Dominance Ice and Flask of the Oasis as core items, the Support emblem with Agility, Wilderness Blessing and Concussive Blast, and Revitalize. It wins 64.46% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Chastise Pauldron, Blade Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 64.46% of matches.
 
 When was Marcel last changed?
 

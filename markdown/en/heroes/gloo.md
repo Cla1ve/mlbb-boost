@@ -1,5 +1,5 @@
 ---
-title: "Gloo MLBB: build, combos and counters | MLBB Boost"
+title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
 description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.09% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 34.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#18**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#6**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Gloo build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20001.webp)Common![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.23**November 11, 2026_▼_NerfWe've noticed that Gloo was somewhat too strong, making it difficult for opponents to counter him. We've decided to reduce his strength.](https://boostmlbb.ru/en/patches/2-2-23.html#gloo)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
-### Places in the rankings
+## Gloo build
 
--   [Best MLBB tanks**7 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**6 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1standardBuild 2Encourage, durabilityBuild 3anti physical
 
-## Build
+### EXP · standard
 
-Build 1Build 2Build 3
+10,830 gold · patch 2.2.23
 
-Win rate
-
-57.2%
-
-Pick rate
-
-15.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Cursed Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Common
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-59.7%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-6.0%
+### Roam · Encourage, durability
 
-#### Core items
+11,140 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Cursed Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 #### Emblem and talents
 
@@ -186,47 +152,22 @@ Common
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-60.6%
+![](/images/mlbb/spells/20140.webp)
 
-Pick rate
+Flameshot
 
-3.2%
+### EXP · anti physical
 
-#### Core items
+11,070 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Cursed Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -234,17 +175,102 @@ Pick rate
 
 Common
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Agility
+    Vitality
 
 -   ![](/images/mlbb/talents/121.webp)
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Impure Rage
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
+### Pro Gloo builds
+
+What MPL players bought in recent games.
+
+-   **Finn**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
+
+    **8.0**KDA
+
+-   **Aprho**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **2.5**KDA
+
+-   **Muezza**EVOS
+
+    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
+
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
+
+    **4.7**KDA
+
+-   **Light**Aurora Gaming
+
+    MPL Philippines Season 18October 21, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **3.5**KDA
+
+-   **Lyoni**TLID
+
+    MPL Indonesia Season 18October 18, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Vitality Crystal](/images/mlbb/items/1201.webp "Vitality Crystal")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **11.0**KDA
 
 
 ## How to play Gloo
@@ -275,14 +301,12 @@ In the laning phase, Gloo should use his 1st Skill to attack the target enemy an
 
 Stronger late: 51.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **48.6**10–12
-2.  **50.8**12–14
-3.  **52.1**14–16
-4.  **51.9**16–18
-5.  **51.6**18–20
-6.  **50.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **48.6**10–12 min
+2.  **50.8**12–14 min
+3.  **52.1**14–16 min
+4.  **51.9**16–18 min
+5.  **51.6**18–20 min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -312,7 +336,7 @@ Gloo reaches out and slams the ground, dealing 80 (+80% Total Magic Power) Magic
 
 A Goo is left at the end location, which explodes after 3s, dealing 230 (+11% Extra Max HP) Magic Damage to nearby enemies and immobilizing them for 0.6s.
 
-Touching the Goo detonates it immediately and resets this skill's cooldown. Gloo also recovers 2.5% if the explosion hits an enemy (doubled if it hits an enemy hero).
+Touching the Goo detonates it immediately and resets this skill's cooldown. Gloo also recovers 2.5% HP if the explosion hits an enemy (doubled if it hits an enemy hero).
 
 Skill 2
 
@@ -328,7 +352,7 @@ Ultimate
 
 ### Grab, Grab
 
-Unlocked when an enemy hero reaches max Sticky stacks. Gloo attaches itself to the target for up to 9s, recovering 20% .
+Unlocked when an enemy hero reaches max Sticky stacks. Gloo attaches itself to the target for up to 9s, recovering 20% HP.
 
 While attached, Gloo's Basic Attacks deal 30 (+50% Total Magic Power) (+6% Extra Max HP) Magic Damage, and it transfers 60% of the damage it takes (excluding Turret damage) to the host. If the host dies while Gloo is attached, this skill's cooldown is reduced to 5s.
 
@@ -385,17 +409,76 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 [![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
+### Best teammates for Gloo
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zilong.webp)Zilong+2.9%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.5%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/saber.webp)Saber+2.3%](https://boostmlbb.ru/en/heroes/saber.html)
+
 ## Gloo skins
 
 [![](/images/skins/cards/gloo/patrick.webp)PatrickDeluxe · 2025](https://boostmlbb.ru/en/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)JellymanExceptional · 2023](https://boostmlbb.ru/en/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Verdant EnchanterCommon · 2021](https://boostmlbb.ru/en/skins/gloo/verdant-enchanter.html)[![](/images/skins/cards/gloo/abominable-snowgloo.webp)Abominable Snowgloo](https://boostmlbb.ru/en/skins/gloo/abominable-snowgloo.html)
 
 [All 4 Gloo skins: prices and how to get them](https://boostmlbb.ru/en/skins/gloo.html)
 
-## Lore
+## Gloo story
 
-> A magical amalgamation of cute, mischievous creatures that dwells deep in the Shadow Swamp.
+> You are facing a cluster.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Gloo)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=104)
+A magical amalgamation of cute, mischievous creatures that dwells deep in the Shadow Swamp.
+
+During a huge war waged in the Barren Lands, the Moniyan Empire's Second Regiment was almost entirely annihilated. Among the sea of corpses strewn all around, a Moniyan soldier had managed to survive; yet lost every one of his comrades, and was left to walk back to his homeland alone.
+
+Dark clouds shroud the Barren Lands year in, year out. Without the sun, moon and stars to guide his path, this solitary survivor lost his way and strayed into the Shadow Swamp.
+
+Both the earth and water found within the forests of the Shadow Swamp are corrupted by the Abyss, leaving the place moist and putrid. The man's extreme hunger and fatigue, together with the endless forest that surrounded him, plunged him into darkness and despair.
+
+Just as he was about to pass out, a most peculiar feeling wrenched him back to consciousness: a sticky sensation spread upon his back, and then he lost all control of his limbs which ran wildly of their own accord.
+
+He would describe this moment in his memoirs as feeling like he was but a wooden puppet, like those played by the Moniyan children. He was manipulated by some invisible force, nimbly darting through the forest at an unbelievable speed.
+
+The man was about to lose consciousness when the body he no longer controlled came to a halt. Coming to himself, he watched with wide eyes at what laid before him...
+
+There he saw the ruins of a great vine-entangled temple, weathered by the wind and frost yet still grand and imposing. These ancient temple ruins stuck out like a sore thumb within their Shadow Swamp surroundings.
+
+The strange sensation that ran down his back faded away as he stopped, yet it was just then that he caught sight of something small that hopped into the nearby bushes, seemingly in hiding.
+
+Could that thing be behind all of this? The soldier was determined to get to the bottom of it all, and ploughed ahead in the direction the figure had taken. From the vegetation there emanated a loud rustling, and it seemed some kind of violent struggle was taking place within.
+
+And so as the soldier crept over stealthily, reaching out to push aside a branch, there appeared before him a little critter about the size of a coal briquette; he prepared to catch it and study it more closely, yet before he could make a move, countless others had emerged from all around. They stacked together in an orderly fashion, and in a little over ten seconds the creature no bigger than a lump of coal had transformed into a mighty beast. This struck terror into the heart of the poor Moniyan soldier who fainted on the spot. But when he awakened once more he found himself no longer within the swamp, instead upon the border of the Barren Lands and the Empire.
+
+Upon returning to the empire he regaled those all around with this tale. The Moniyan citizens held much respect for this veteran, yet dismissed his story as merely the hallucinations of a man racked by fatigue while having narrowly escaped death.
+
+After all, even the most learned scholars in Moniyan had never even heard of such a creature. There was little the soldier could do but write his experiences down on paper instead, that evidence to be uncovered in later ages could perhaps prove his sanity.
+
+As luck would have it, he didn't have to wait quite so long. This dream of his was realized while he was still alive and well.
+
+When the Elven text "Azrya" reached the Academy of Magic, a student from the Moniyan Empire read records within of a faction called the Gloo--records which conformed directly with the experiences of that Moniyan soldier he'd read before.
+
+The curious student sought the dean of the Ulturia School, Eudora, who having glanced over the soldier's writings confirmed that they indeed described a Gloo encounter.
+
+Having heard it from Eudora, mankind became aware of Gloo--peculiar beings with peculiar ways of living. Through a mysterious secretion, once just one of their number had attached to any living being, they could then begin to completely enshroud it.
+
+What's more, this gel-like outer coating of theirs acted as a cognizant organ that allowed unique neural networks to function among individual “Goos” which formed the larger sensation “Gloo”. Of these beings some would hold higher roles within the network, commanding all the others when they combined into one form. Through merging in different number they were able to control their size and shape at will.
+
+Goos were found to be intelligent and pure beings, proud of their 'group wisdom' they shared which was mostly used to pull pranks on the neighboring elves. When she heard of the Moniyan soldier's bizarre adventure, she realized what had happened: a group of Goos must had wandered out too far, and so they latched on to him as a larger organism to hitch a ride back home.
+
+Since its birth, the Goos had never ventured out of Azrya, instead guarding over the forests and the mysterious old temple. They had never initiated any kind of battle, at the most taking on the form of a terrifying beast to scare away any outsiders who broke into their territory by accident. Even the Elves who lived not far from them knew little of their kind.
+
+Perhaps the greatest of Goo’s intelligence could be seen in their residing within the deep expanses of the forests, living in peaceful harmony with the rest of the world.
+
+However, the Abyss changed everything.
+
+Taking shelter in the ancient temple, Goos strove to hang on to their rationality and faith, to avoid becoming like those Dark Elves nearby who had fallen to its clutches. But a deep and dark corruption spread into them and their forest home as the Abyss exerted its power.
+
+Eudora was by no means unaware of Goo’s predicament. At the end of the Moniyan soldier's writings she left a few sentences.
+
+"The Abyss is a catastrophe. It strikes division among the factions, and breeds pure hatred. But maybe, just maybe, this is a chance for us: a chance for every soul across these lands to come together once more, to stand as one."
+
+When the fates of all the peoples become interlinked together, where will the gentle Gloo head to next?
 
 **How much is a boost on Gloo?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -425,7 +508,7 @@ Tier A, #18 of 133 heroes and #7 among tanks. The tier counts how often the hero
 
 What is the best build for Gloo?
 
-The most popular ranked build: Cursed Helmet, Glowing Wand and Oracle as core items, the Common emblem with Agility, Wilderness Blessing and Brave Smite, and Flameshot. It wins 57.17% of matches.
+A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.17% of matches.
 
 When was Gloo last changed?
 

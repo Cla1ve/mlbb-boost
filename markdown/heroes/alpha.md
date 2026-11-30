@@ -1,5 +1,5 @@
 ---
-title: "Альфа MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,02% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,2%
 
+Мифическая слава, 7 дней
+
+-   [**№87**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№21**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Альфу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Альфу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_▲_БаффАльфа был слабоват на линии в начале матча, поэтому пассивный навык теперь растёт от общей физической атаки, и он сильнее в начале и середине.](https://boostmlbb.ru/patches/2-2-16.html#alpha)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Альфу
 
--   [Лучшие лесники MLBB**21 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**26 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1живучестьСборка 2вампиризмСборка 3стандартСборка 4стандарт
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 610 золота · патч 2.2.23
 
-Победы
-
-55,0%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -120,52 +111,27 @@ C
 
     Опытный охотник
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Нечестивая ярость
+    Убийственный пир
 
-
-Победы
-
-58,4%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · вампиризм
+
+11 120 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -173,60 +139,71 @@ C
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Трепет
+    Прочность
 
 -   ![](/images/mlbb/talents/721.webp)
 
     Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · стандарт
+
+12 210 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
 
 -   ![](/images/mlbb/talents/531.webp)
 
     Убийственный пир
 
 
-Победы
-
-60,0%
-
-Выбор
-
-1,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · стандарт
+
+11 150 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +222,45 @@ C
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Альфу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 1818 октября 2026
+
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,5**KDA
+
+-   **Faviannn**RRQ
+
+    MPL Индонезия, сезон 1811 октября 2026
+
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **2,0**KDA
 
 
 ## Как играть за Альфу
@@ -272,14 +288,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,8**10–12
-2.  **46,2**12–14
-3.  **48,1**14–16
-4.  **48,8**16–18
-5.  **49,3**18–20
-6.  **49,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **43,8**10–12 мин
+2.  **46,2**12–14 мин
+3.  **48,1**14–16 мин
+4.  **48,8**16–18 мин
+5.  **49,3**18–20 мин
+6.  **49,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -362,17 +376,24 @@ C
 
 [![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
+### С кем Альфа выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/khaleed.webp)Халид+1,9%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+1,7%](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/terizla.webp)Тэризла+1,5%](https://boostmlbb.ru/heroes/terizla.html)
+-   [![](/images/heroes/uranus.webp)Уранус+1,5%](https://boostmlbb.ru/heroes/uranus.html)
+
 ## Скины Альфы
 
 [![](/images/skins/cards/alpha/revenant-of-roses.webp)Призрак розВысший · 2025](https://boostmlbb.ru/skins/alpha/revenant-of-roses.html)[![](/images/skins/cards/alpha/mecha-king-perseus.webp)Меха-король ПерсейИзысканный · 2024](https://boostmlbb.ru/skins/alpha/mecha-king-perseus.html)[![](/images/skins/cards/alpha/general-void.webp)Генерал ПустотаГрандиозный · 2023](https://boostmlbb.ru/skins/alpha/general-void.html)[![](/images/skins/cards/alpha/star-enforcer.webp)Звёздный стражИсключительный · 2023](https://boostmlbb.ru/skins/alpha/star-enforcer.html)[![](/images/skins/cards/alpha/crimson-warrior.webp)Багровый воинИсключительный · 2020](https://boostmlbb.ru/skins/alpha/crimson-warrior.html)[![](/images/skins/cards/alpha/sea-gladiator.webp)Морской гладиаторОбычный · 2018](https://boostmlbb.ru/skins/alpha/sea-gladiator.html)[![](/images/skins/cards/alpha/fierce-dragon.webp)Свирепый драконОбычный · 2017](https://boostmlbb.ru/skins/alpha/fierce-dragon.html)[![](/images/skins/cards/alpha/onimusha-commander.webp)Командир ОнимусяИзысканный · 2017](https://boostmlbb.ru/skins/alpha/onimusha-commander.html)[![](/images/skins/cards/alpha/edict-of-the-sands.webp)Эдикт песков](https://boostmlbb.ru/skins/alpha/edict-of-the-sands.html)
 
 [Все 9 скинов Альфы: цены и как получить](https://boostmlbb.ru/skins/alpha.html)
 
-## История
+## История Альфы
 
-> Настоящий киборг, созданный Лабораторией 1718.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/alpha)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=28)
+Настоящий киборг, созданный Лабораторией 1718.
 
 **Сколько стоит буст на герое «Альфа»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -402,7 +423,7 @@ C
 
 Какая сборка на Альфу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Пронзающий небеса» и «Крылья королевы», эмблема бойца с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость» и заклинание «Месть». С ней выигрывают 55,01% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 55,01% матчей.
 
 Когда последний раз меняли Альфу?
 

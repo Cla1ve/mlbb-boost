@@ -1,5 +1,5 @@
 ---
-title: "Бенедетта MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,67% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,3%
 
+Мифическая слава, 7 дней
+
+-   [**№82**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Бенедетту[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,72 @@ C
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Бенедетту[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#benedetta)[**Патч 2.1.30**4 ноября 2025_▲_БаффКогда навыки Бенедетты попадают подряд, намерение клинка быстро заполняется.](https://boostmlbb.ru/patches/2-1-30.html#benedetta)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Бенедетту
 
--   [Лучшие бойцы MLBB**24 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**18 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1стандартСборка 2стандартСборка 3против физического урона
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 090 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
-54,3%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20005.webp)
 
-6,4%
+Эмблема убийцы
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/3007.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Клинок семи морей
+    Мастер-убийца
 
+-   ![](/images/mlbb/talents/531.webp)
 
+    Убийственный пир
 
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · стандарт
+
+11 800 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -125,56 +152,22 @@ C
     Смертельное воспламенение
 
 
-Победы
-
-57,5%
-
-Выбор
-
-3,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · против физического урона
+
+11 140 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Эмблема и таланты
 
@@ -182,79 +175,24 @@ C
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Разрыв
+    Трепет
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Мастер оружий
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
 
-
-Победы
-
-53,3%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20070.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
+Окаменение
 
 ## Как играть за Бенедетту
 
@@ -282,14 +220,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 56,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,9**10–12
-2.  **53,6**12–14
-3.  **51,1**14–16
-4.  **50,6**16–18
-5.  **50,7**18–20
-6.  **51,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **56,9**10–12 мин
+2.  **53,6**12–14 мин
+3.  **51,1**14–16 мин
+4.  **50,6**16–18 мин
+5.  **50,7**18–20 мин
+6.  **51,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -375,17 +311,24 @@ C
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
+### С кем Бенедетта выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/fredrinn.webp)Фредрин+2,0%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,0%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,9%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
+
 ## Скины Бенедетты
 
 [![](/images/skins/cards/benedetta/phantom-mirage.webp)Призрачный миражДелюкс · 2025](https://boostmlbb.ru/skins/benedetta/phantom-mirage.html)[![](/images/skins/cards/benedetta/quantum-edge.webp)Квантовое лезвиеИсключительный · 2024](https://boostmlbb.ru/skins/benedetta/quantum-edge.html)[![](/images/skins/cards/benedetta/panigale-v4s-rider.webp)Гонщица на Panigale V4SГрандиозный · 2023](https://boostmlbb.ru/skins/benedetta/panigale-v4s-rider.html)[![](/images/skins/cards/benedetta/moonblade.webp)Лунный клинокИсключительный · 2022](https://boostmlbb.ru/skins/benedetta/moonblade.html)[![](/images/skins/cards/benedetta/death-oath.webp)Клятва смертиИзысканный · 2021](https://boostmlbb.ru/skins/benedetta/death-oath.html)[![](/images/skins/cards/benedetta/street-thrasher.webp)Уличная задираИсключительный · 2021](https://boostmlbb.ru/skins/benedetta/street-thrasher.html)[![](/images/skins/cards/benedetta/honor-blade.webp)Клинок честиОбычный · 2020](https://boostmlbb.ru/skins/benedetta/honor-blade.html)
 
 [Все 7 скинов Бенедетты: цены и как получить](https://boostmlbb.ru/skins/benedetta.html)
 
-## История
+## История Бенедетты
 
-> Женщина-воин, защищающая Бесплодные земли от вторжения демонов.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Benedetta)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=97)
+Женщина-воин, защищающая Бесплодные земли от вторжения демонов.
 
 **Сколько стоит буст на герое «Бенедетта»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -415,7 +358,7 @@ C
 
 Какая сборка на Бенедетту лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Злобный рык» и «Удар охотника», эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение» и заклинание «Окаменение». С ней выигрывают 54,27% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Клинок семи морей», «Злобный рык» и «Крылья королевы»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 54,27% матчей.
 
 Когда последний раз меняли Бенедетту?
 

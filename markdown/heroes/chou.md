@@ -1,5 +1,5 @@
 ---
-title: "Чу MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,64% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 1,9%
 
+Мифическая слава, 7 дней
+
+-   [**№47**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№15**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Чу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **45,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Чу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#chou)[**Патч 2.1.67a**14 мая 2026_▲_БаффМы улучшили отзывчивость базовых атак между навыками, усилили ультимейт в конце матча и немного сократили отбрасывание во второй фазе, чтобы Чу сразу добивал усиленной базовой атакой.](https://boostmlbb.ru/patches/2-1-67a.html#chou)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Чу
 
--   [Лучшие бойцы MLBB**14 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие роумеры MLBB**15 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1взрывной уронСборка 2Поощрение, живучестьСборка 3живучесть
 
-## Сборка
+### Опыт · взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+12 120 золота · патч 2.2.23
 
-Победы
-
-51,2%
-
-Выбор
-
-5,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -112,139 +103,143 @@ B
 
 Эмблема убийцы
 
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Мастер-убийца
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Поощрение, живучесть
+
+11 000 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
 
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
 
 
-Победы
-
-54,9%
-
-Выбор
-
-3,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · живучесть
+
+11 390 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема убийцы
+Эмблема бойца
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Мастер-убийца
+    Благословение природы
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Смертельное воспламенение
+    Ударная волна
 
-
-Победы
-
-53,2%
-
-Выбор
-
-3,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
+Вспышка
 
-![](/images/mlbb/emblems/20005.webp)
+### Сборки профи на Чу
 
-Эмблема убийцы
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/111.webp)
+-   **EMANN**BTR
 
-    Трепет
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
--   ![](/images/mlbb/talents/521.webp)
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
 
-    Мастер-убийца
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
 
--   ![](/images/mlbb/talents/631.webp)
+    **6,0**KDA
 
-    Смертельное воспламенение
+-   **Zeonn**NAVI
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **7,0**KDA
+
+-   **Domeng**Aurora Gaming
+
+    MPL Филиппины, сезон 1825 октября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **5,0**KDA
 
 
 ## Как играть за Чу
@@ -272,14 +267,12 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,1**10–12
-2.  **44,8**12–14
-3.  **45,3**14–16
-4.  **47,0**16–18
-5.  **48,0**18–20
-6.  **49,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **43,1**10–12 мин
+2.  **44,8**12–14 мин
+3.  **45,3**14–16 мин
+4.  **47,0**16–18 мин
+5.  **48,0**18–20 мин
+6.  **49,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +288,7 @@ B
 
 ### Быстрота и натиск!
 
-Пройдя 5 ед. расстояния, Чу наносит 180% урона своей следующей базовой атакой (не может нанести критический удар), ненадолго замедляет цель на 90% и снижает ее на 10 (+1 × ур. героя) на 3 сек. (до 2 зарядов).
+Пройдя 5 ед. расстояния, Чу наносит 180% урона своей следующей базовой атакой (не может нанести критический удар), ненадолго замедляет цель на 90% и снижает ее физ. защита на 10 (+1 × ур. героя) на 3 сек. (до 2 зарядов).
 
 1-й навык
 
@@ -373,17 +366,24 @@ B
 
 [![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
+### С кем Чу выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,7%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,5%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/belerick.webp)Белерик+1,4%](https://boostmlbb.ru/heroes/belerick.html)
+
 ## Скины Чу
 
 [![](/images/skins/cards/chou/echo.webp)ECHOДелюкс · 2023](https://boostmlbb.ru/skins/chou/echo.html)[![](/images/skins/cards/chou/dragon-shiryu.webp)Дракон СирюДелюкс · 2022](https://boostmlbb.ru/skins/chou/dragon-shiryu.html)[![](/images/skins/cards/chou/libra-shiryu.webp)Весы СирюГрандиозный · 2022](https://boostmlbb.ru/skins/chou/libra-shiryu.html)[![](/images/skins/cards/chou/s-t-u-n-chou.webp)Чу S.T.U.N.Делюкс · 2021](https://boostmlbb.ru/skins/chou/s-t-u-n-chou.html)[![](/images/skins/cards/chou/thunderfist.webp)Громовой кулакГрандиозный · 2021](https://boostmlbb.ru/skins/chou/thunderfist.html)[![](/images/skins/cards/chou/go-ballistic.webp)Вне себяИсключительный · 2019](https://boostmlbb.ru/skins/chou/go-ballistic.html)[![](/images/skins/cards/chou/iori-yagami.webp)Иори ЯгамиГрандиозный · 2019](https://boostmlbb.ru/skins/chou/iori-yagami.html)[![](/images/skins/cards/chou/furious-tiger.webp)Яростный тигрИсключительный · 2018](https://boostmlbb.ru/skins/chou/furious-tiger.html)[![](/images/skins/cards/chou/king-of-muay-thai.webp)Король муай-тайОбычный · 2017](https://boostmlbb.ru/skins/chou/king-of-muay-thai.html)[![](/images/skins/cards/chou/dragon-boy.webp)Мальчик-драконИзысканный · 2017](https://boostmlbb.ru/skins/chou/dragon-boy.html)[![](/images/skins/cards/chou/hip-hop-boy.webp)Хип-хоп пареньОбычный · 2016](https://boostmlbb.ru/skins/chou/hip-hop-boy.html)
 
 [Все 11 скинов Чу: цены и как получить](https://boostmlbb.ru/skins/chou.html)
 
-## История
+## История Чу
 
-> Талантливый боец с сердцем рыцаря.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/chou)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=26)
+Талантливый боец с сердцем рыцаря.
 
 **Сколько стоит буст на герое «Чу»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -413,7 +413,7 @@ B
 
 Какая сборка на Чу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Клинок отчаяния» и «Злобный рык», эмблема убийцы с талантами «Трепет», «Мастер-убийца» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 51,17% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Мастер-убийца», «Трепет» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Клинок отчаяния» и «Злобный рык» выигрывают 51,17% матчей.
 
 Когда последний раз меняли Чу?
 

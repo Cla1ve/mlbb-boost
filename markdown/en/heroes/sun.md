@@ -1,5 +1,5 @@
 ---
-title: "Sun MLBB: build, combos and counters | MLBB Boost"
+title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
 description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 53.03% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 59.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#17**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Sun build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,123 +66,36 @@ Ban rate
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#sun)[**Patch 2.2.16**September 16, 2026_◆_AdjustedWe've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience.](https://boostmlbb.ru/en/patches/2-2-16.html#sun)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Sun build
 
--   [Best MLBB junglers**7 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB fighters**6 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1standardBuild 2durabilityBuild 3standard
 
-## Build
+### EXP · standard
 
-Build 1Build 2Build 3
+10,880 gold · patch 2.2.23
 
-Win rate
-
-59.6%
-
-Pick rate
-
-2.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-Win rate
-
-58.3%
-
-Pick rate
-
-1.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 
 #### Emblem and talents
 
@@ -173,60 +103,71 @@ Pick rate
 
 Assassin
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Thrill
+    Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Bargain Hunter
+    Master Assassin
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Quantum Charge
-
-
-Win rate
-
-58.4%
-
-Pick rate
-
-1.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
+    Killing Spree
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/2009.webp)
+Flicker
 
-    Golden Staff
+### EXP · durability
+
+11,130 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
+![](/images/mlbb/spells/20190.webp)
 
-    ![](/images/mlbb/items/2006.webp)
+Vengeance
 
-    Demon Hunter Sword
+### Jungle · standard
 
+11,030 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
@@ -234,18 +175,24 @@ Pick rate
 
 Assassin
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Thrill
+    Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Bargain Hunter
+    Master Assassin
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Quantum Charge
+    Killing Spree
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Sun
 
@@ -273,14 +220,12 @@ Use Sun's 1st Skill to chip away at enemies, and close the distance once they're
 
 Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.7**10–12
-2.  **50.5**12–14
-3.  **51.8**14–16
-4.  **55.6**16–18
-5.  **56.8**18–20
-6.  **56.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.7**10–12 min
+2.  **50.5**12–14 min
+3.  **51.8**14–16 min
+4.  **55.6**16–18 min
+5.  **56.8**18–20 min
+6.  **56.0**20+ min
 
 ### Level-up priority
 
@@ -297,7 +242,7 @@ Passive
 
 ### Simian God
 
-Enemies hit by Sun or his Doppelgangers will have their reduced by 5% (stacks up to 6 times). Sun recovers HP equal to 75 plus 15% of the Doppelganger's Physical Attack each time a Doppelganger deals damage.
+Enemies hit by Sun or his Doppelgangers will have their Physical Defense reduced by 5% (stacks up to 6 times). Sun recovers HP equal to 75 plus 15% of the Doppelganger's Physical Attack each time a Doppelganger deals damage.
 
 Sun or his Doppelgangers' Basic Attacks deal 65 extra damage to creeps.
 
@@ -427,17 +372,98 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 [![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
+### Best teammates for Sun
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.4%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/balmond.webp)Balmond+2.3%](https://boostmlbb.ru/en/heroes/balmond.html)
+
 ## Sun skins
 
 [![](/images/skins/cards/sun/celestial-rebel.webp)Celestial RebelExquisite · 2026](https://boostmlbb.ru/en/skins/sun/celestial-rebel.html)[![](/images/skins/cards/sun/wicked-flames.webp)Wicked FlamesExquisite · 2022](https://boostmlbb.ru/en/skins/sun/wicked-flames.html)[![](/images/skins/cards/sun/spring-blessings.webp)Spring BlessingsDeluxe · 2022](https://boostmlbb.ru/en/skins/sun/spring-blessings.html)[![](/images/skins/cards/sun/simian-curse.webp)Simian CurseExceptional · 2021](https://boostmlbb.ru/en/skins/sun/simian-curse.html)[![](/images/skins/cards/sun/celestial-outlaw.webp)Celestial OutlawCommon · 2020](https://boostmlbb.ru/en/skins/sun/celestial-outlaw.html)[![](/images/skins/cards/sun/street-legend.webp)Street LegendExceptional · 2018](https://boostmlbb.ru/en/skins/sun/street-legend.html)[![](/images/skins/cards/sun/battle-buddha.webp)Battle BuddhaCommon · 2017](https://boostmlbb.ru/en/skins/sun/battle-buddha.html)[![](/images/skins/cards/sun/rock-star.webp)Rock StarExceptional · 2017](https://boostmlbb.ru/en/skins/sun/rock-star.html)
 
 [All 8 Sun skins: prices and how to get them](https://boostmlbb.ru/en/skins/sun.html)
 
-## Lore
+## Sun story
 
 > The immortal Monkey King, resolute and unyielding like the mountain that bore him.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/sun)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=27)
+The immortal Monkey King, resolute and unyielding like the mountain that bore him.
+
+Sun, the immortal mountain spirit born from a magical stone, roamed freely between heaven and earth until one day, when the cries of a group of pandas caught his attention. It was from them that he learned the existence of death. While confused by this sudden revelation, he was mistaken by the pandas for the deity of the mountain. In particular, a small panda named Li Li became infatuated with Sun and devoted his days to picking peaches for the Monkey King. But when a flash flood struck the panda village one day, Li Li was lost to the torrents while looking for peaches. Sun arrived too late, and despite the pleas of the other pandas, he did not have the ability to bring his friend back from the dead. It was then that Sun experienced loss for the first time. Unable to comprehend his grief, he fell into a deep slumber. Millennia passed, and many more would have passed by had Sun not been awakened by a battle between dragons. After slaying the Black Dragon and unknowingly saving the Cadia Riverlands, he asked the Silver Dragon about immortality and finding one's purpose. Instead of the answer he sought, the dragon gave him the name Sun and the task of being the guardian of the land. But what does that entail? Sun was once again lost in thought...
+
+Before the cataclysmic upheaval awoke him, he had been slumbering for millennia.
+
+In the depths of a long dream, he beheld majestic waterfalls in full splendor and hills adorned with blooming fauna. A small panda emerged from the verdant woods, calling out to him. Ultimately, all these visions converged into a single butterfly, soaring out of the confines of his slumbering reverie.
+
+He awoke to his true self now, a being born from the spiritual energy of the mountain, forming inside the rocks and forged over millennia. His domain stretched across the limitless expanse of creation, heaven and earth yielding to his whim, and his alone. But at the apogee of his revelry, he at last discerned a profound and unfamiliar emotion seeping into his existence. Perched upon a solitary branch, he gazed upon moonlit nights for ages, perplexed by the faintly discernible melancholy that wove its way through the very core of his heart like a delicate thread.
+
+"Great Monkey King! Look what I brought! I climbed to the highest peak and picked the most plump peaches!" He gazed down upon the bustling scene beneath the tree, and memories of that small figure, a small panda named Li Li, stirred within him. In the eternity of his existence, this moment marked a brief yet meaningful interlude.
+
+In those times, he roamed freely amid the sprawling mountains between heaven and earth. The mysteries of both his origin and ultimate destination eluded him, yet an unparalleled sense of freedom enveloped him. It was only when a mournful lament fell upon his ears that he was drawn to the black and white creatures, who were grieving because of something they called "death". What was this "death"? Intrigued by this mysterious entity, he cast a single fleeting glance, and thus unwittingly entangled himself in their story. In the narrative spun before him, the very essence of the mountain's spirit had congealed inside a stone, forming an immortal being—none other than himself, the great Monkey King.
+
+Initially, he dismissed the disturbance and moved to another mountain peak, where he continued to rise in the early dew-soaked mornings, reveling in the seclusion of the mountains. However, a small creature deep within the forest wept ceaselessly, invoking the name of the Monkey King with persistent cries that echoed through the canopy, disrupting his peaceful solitude. Annoyed, yet curious, he parted the thick veil of the forest and came upon the source of the commotion—its small limbs were marred and worn from relentless toil. At that moment, their gazes intertwined, and a radiant glimmer flickered within the creature's eyes.
+
+Rescuing the creature and its kin from the rolling torrent was enough to virtually constitute an afterthought. These creatures were marked by an intractable stubbornness. Well aware of the merciless power of rivers flooding during the rainy season, they had nevertheless clung tenaciously to their meager homeland. The Monkey King had lived through eons and developed miraculous abilities that were akin to divinity. Amongst his many skills was the complete mastery of diverting rivers and building sanctuaries upon the cradling slopes. He imparted these skills not out of charity but solely out of a yearning for peace and quiet.
+
+Yet one panda had a tenacity that peaked the Monkey King's vexation. Day after day, it would clumsily traverse the hills and dales just to present the Monkey King with what it considered to be the finest peaches. It was an unyielding devotion that the Monkey King could not avoid.
+
+Despite the Monkey King's initial irritation, as days turned into seasons, he grew accustomed to the daily ritual of eating a perfectly plain peach, as well as the presence of the panda who had introduced himself as Li Li. The Monkey King even grew to be mildly fond of their banal conversations. Mortals possessed an overriding penchant for naming everything, and Li Li was no exception. He would prattle on endlessly, insisting that the Monkey King should have a name. The pandas had even named their village Spirit Creek. Invariably, Li Li would always pose the same question to him.
+
+"Have you come up with a name today?"
+
+"No. I have no need for such things."
+
+"I know you are the great immortal Monkey King, but that's not your name, is it? Everything in this world still needs a name."
+
+It was most vexing indeed. The Monkey King moved to a higher mountain, and as expected, the mornings grew serene again. Yet, a peculiar longing began to stir within him. He found himself yearning for the once-disruptive commotion, eagerly awaiting the arrival of that little panda who would defy all odds to traverse the mountain forests. As the days passed by in silence, his longing only intensified. He was suddenly seized by the urge to seek out Li Li and ask him why was it that everything in the world must bear a name. It had become a maddening discomfiture that had taken root within him.
+
+However, upon his descent from the mountain, he once more heard those mournful wails. But this time, it was Li Li who had succumbed to what the pandas lamented as death. Three days earlier, the rain had caused another flood. The ferocious roar of the currents could not reach the far peaks, and when the river swept Li Li away, he was still clinging to a peach. In his final moments, he reassured his friends, unwavering in his conviction, that the Monkey King would surely come to his rescue, for there was nothing the Monkey King could not do.
+
+"You must be able to save Li Li, right? He believed in you! Please use your divine powers! We implore you, great Monkey King, please save him!" The Monkey King stood fear-stricken at his helplessness. What was life? What was death? How could he save Li Li when he couldn't even comprehend those concepts? Question after question swirled through his mind like a tempest.
+
+"I can't save him. I can't save anyone! I'm not a god, I'm... I'm..."
+
+Who was he? He didn't even have a name.
+
+"Leave me be!"
+
+He sprinted forward, his mind consumed by the idea of death's permanence.
+
+He fled to the north. But where was he going? Where does one go after death?
+
+Then, a revelation struck him like a bolt of lightning—the path north pointed towards the very mountain of his birth. Did death mean that he would never see Li Li venture across the hills and rivers again?
+
+One's birthplace, one's home, held the power to console even the most broken souls... Or so he once heard from the pandas.
+
+At long last, he arrived at the place of his birth, where the shattered stones he was born from still lay atop the summit. He gathered them into a tight embrace, and in that moment, those cold, lifeless stones seemed to pulse with a palpable warmth. He let sleep come over him, and there he slumbered for millennia, until the world convulsed and roared, awakening him once more.
+
+His consciousness plunged back into the upheaval that had awoken him. It turned out to be a black dragon, covered in blood and relentlessly crashing against a barrier that had inexplicably formed around him.
+
+"Where'd this bothersome fly come from?"
+
+He defeated the dragon only to see the arrival of another, identical in appearance but silver instead of black. However, this one was not here to fight. The silver dragon began to explain what had happened while the Monkey King was asleep, and how the land had changed greatly over the ages. Throngs of refugees had fled the ravages of war and sought sanctuary here. The silver dragon appeared to be a guardian entrusted with their safety. However, a schism had torn through him and his brethren. For the sake of these mortals, the silver dragon had no choice but to quell his own kin, a sorrowful duty that had inadvertently caused a cataclysmic vortex in the northern sea. In light of this calamity, the silver dragon had resolved to pacify the tempest with his own body.
+
+The Monkey King, who was now fully awake, listened half-heartedly while collecting his own thoughts. What was the meaning of existence for an immortal like himself? He still had not discovered the answer in all his slumber. But before him stood the silver dragon, seemingly sharing the same fate.
+
+Perhaps this creature could reveal the answers to the questions which had eluded him. "Since I helped you, answer this question for me. You're an immortal right? Do you ever get bored of just... existing?"
+
+The dragon laughed. It had been ages since someone had posed such a question, and never this crudely. The last to inquire... well, that's a tale for another day. The story now dwelled on the monkey from the stone.
+
+"Destiny weaves its tapestry for all living beings, guided by the hand of fate. Yet you and I, not bound by life and death, are exempt from their mortal sufferings. Thus, it is our sacred duty to protect the world, the cycle of life, and the fleeting moments in between. Keep your vigil here, and when the time is right, I shall reveal to you the truth that you seek."
+
+"Wait, who are you? How do you know all this?"
+
+The dragon had already vanished into the waves, leaving behind ripples that spiraled amongst the vortex. "Allow me to grant you a name," an echoing voice resonated, "One that embraces the cosmos of existence. As guardian of this realm, your name shall embrace it all. You shall be known as 'Sun'." As the sea began to settle after the dragon's descent, Sun's heart too found a sense of serenity. But then it dawned on him...
+
+"What kind of answer was that? It's utter nonsense! I've just been fooled into standing guard here. Well, I have a name now, but how is it written? All this about the cosmos and whatnot... it's all gibberish to me."
+
+After muttering to himself for a while, Sun settled back on the same rock. This time, he gazed up at the sky, as if he could hear a familiar voice. How he longed to see Li Li once more so he could finally tell him his name.
+
+Sometimes, Sun would still get lost in thought, not realizing whether a few moments had slipped by, or ten millennia.
 
 **How much is a boost on Sun?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -467,7 +493,7 @@ Tier B, #17 of 133 heroes and #6 among fighters. The tier counts how often the h
 
 What is the best build for Sun?
 
-The most popular ranked build: Thunder Belt, Dominance Ice and Oracle as core items, the Support emblem with Agility, Wilderness Blessing and Quantum Charge, and Revitalize. It wins 59.62% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 59.62% of matches.
 
 When was Sun last changed?
 

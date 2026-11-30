@@ -1,5 +1,5 @@
 ---
-title: "Moskov MLBB: build, combos and counters | MLBB Boost"
+title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
 description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.34% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Moskov build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Moskov[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.67**April 22, 2026_◆_AdjustedTo match the Mana Cost adjustments for Marksmen, we've enhanced his early-game durability to balance his relatively weak early-game laning capability.](https://boostmlbb.ru/en/patches/2-1-67.html#moskov)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
-### Places in the rankings
+## Moskov build
 
--   [Best MLBB marksmen**8 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1standardBuild 2durabilityBuild 3control
 
-## Build
+### Gold · standard
 
-Build 1Build 2Build 3
+11,100 gold · patch 2.2.23
 
-Win rate
-
-55.4%
-
-Pick rate
-
-8.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,58 @@ Marksman
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-56.2%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-6.6%
+### Gold · durability
 
-#### Core items
+11,060 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
-    ![](/images/mlbb/items/2008.webp)
+#### Emblem and talents
 
-    Corrosion Scythe
+![](/images/mlbb/emblems/20012.webp)
 
+Marksman
 
+-   ![](/images/mlbb/talents/112.webp)
 
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
+    Swift
 
-    ![](/images/mlbb/items/2009.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Golden Staff
+    Bargain Hunter
 
+-   ![](/images/mlbb/talents/132.webp)
 
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
+    Quantum Charge
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+![](/images/mlbb/spells/20030.webp)
 
-#### Spell
+Inspire
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### Gold · control
+
+11,190 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -185,65 +187,73 @@ Fighter
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-52.8%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-4.7%
+### Pro Moskov builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Zeonn**NAVI
 
-    ![](/images/mlbb/items/2008.webp)
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
-    Corrosion Scythe
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Fury Hammer](/images/mlbb/items/2004.webp "Fury Hammer")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
 
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
 
+    **1.0**KDA
 
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
+-   **Arfy**AE
 
-    ![](/images/mlbb/items/2009.webp)
+    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
 
-    Golden Staff
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Fury Hammer](/images/mlbb/items/2004.webp "Fury Hammer")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
 
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
 
+    **8.0**KDA
 
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
+-   **Zeonn**NAVI
 
-    ![](/images/mlbb/items/2006.webp)
+    MPL Indonesia Season 18October 9, 2026
 
-    Demon Hunter Sword
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
 
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
 
+    **11.0**KDA
 
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+-   **Arfy**AE
 
-#### Spell
+    MPL Indonesia Season 18October 4, 2026
 
-![](/images/mlbb/spells/20100.webp)Flicker
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
 
-#### Emblem and talents
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
 
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
+    **1.5**KDA
 
 
 ## How to play Moskov
@@ -271,14 +281,12 @@ In the laning phase, use Moskov's 1st Skill to blink to a position to stun the t
 
 Stronger late: 52.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.3**10–12
-2.  **50.0**12–14
-3.  **51.5**14–16
-4.  **52.8**16–18
-5.  **52.7**18–20
-6.  **52.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **46.3**10–12 min
+2.  **50.0**12–14 min
+3.  **51.5**14–16 min
+4.  **52.8**16–18 min
+5.  **52.7**18–20 min
+6.  **52.0**20+ min
 
 ### Level-up priority
 
@@ -360,17 +368,78 @@ To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game d
 
 [![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
+### Best teammates for Moskov
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/faramis.webp)Faramis+2.1%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.3%](https://boostmlbb.ru/en/heroes/marcel.html)
+
 ## Moskov skins
 
 [![](/images/skins/cards/moskov/infernal-wrymlord.webp)Infernal WrymlordGrand · 2024](https://boostmlbb.ru/en/skins/moskov/infernal-wrymlord.html)[![](/images/skins/cards/moskov/doom-incarnate.webp)Doom IncarnateGrand · 2023](https://boostmlbb.ru/en/skins/moskov/doom-incarnate.html)[![](/images/skins/cards/moskov/violet-spear.webp)Violet SpearExceptional · 2023](https://boostmlbb.ru/en/skins/moskov/violet-spear.html)[![](/images/skins/cards/moskov/twilight-dragon.webp)Twilight DragonExquisite · 2019](https://boostmlbb.ru/en/skins/moskov/twilight-dragon.html)[![](/images/skins/cards/moskov/decapitator.webp)Decapi­tatorCommon · 2018](https://boostmlbb.ru/en/skins/moskov/decapitator.html)[![](/images/skins/cards/moskov/javelin-champion.webp)Javelin ChampionExceptional · 2018](https://boostmlbb.ru/en/skins/moskov/javelin-champion.html)[![](/images/skins/cards/moskov/yasha.webp)YashaCommon · 2018](https://boostmlbb.ru/en/skins/moskov/yasha.html)[![](/images/skins/cards/moskov/blood-spear.webp)Blood SpearDeluxe · 2017](https://boostmlbb.ru/en/skins/moskov/blood-spear.html)[![](/images/skins/cards/moskov/snake-eye-commander.webp)Snake Eye CommanderExceptional · 2017](https://boostmlbb.ru/en/skins/moskov/snake-eye-commander.html)[![](/images/skins/cards/moskov/spear-of-bone-dragon.webp)Spear of Bone DragonCommon · 2017](https://boostmlbb.ru/en/skins/moskov/spear-of-bone-dragon.html)
 
 [All 10 Moskov skins: prices and how to get them](https://boostmlbb.ru/en/skins/moskov.html)
 
-## Lore
+## Moskov story
 
-> A warrior of the desert that embraced the darkness to seek his revenge.
+> I am vengeance incarnate.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Moskov)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=31)
+A warrior of the desert that embraced the darkness to seek his revenge.
+
+Are you awake, lamb?
+
+I guess you are an exception among this pitiful flock.
+
+Do you wish to know why you're here?
+
+Then remain silent and listen...
+
+When you were still among the living, your name was Moskov, though it hardly matters now.
+
+Yes, you're dead. Countless spears pierced your innards as your enemies pinned you to the sand. Your blood flowed freely, seeping into the earth and staining the sands a dark crimson. But there was defiance in your bones. Even in death, you refused to crumble; unwilling to admit failure.
+
+Yes, you failed. That battle was the end of your tribe. Your rival, Khaleed, brought a force three times your own, if not more. Yet you did not flee, for the blood feud between your two tribes had reached a point of no return. Quite the tragic hero you are.
+
+In your final moments, you must have thought that this death was befitting of a desert warrior. You fought for your tribe with your life. Surely the golden sands will carry you to the halls of glory and etch your name in the annals of history...
+
+Pathetic.
+
+Look around you. This is your so-called golden halls of glory. There is nothing here but a great vortex of darkness. It lurks under the desert's surface, voraciously corrupting every single grain of sand, turning everything profane. Beneath your feet lies a mountain of bones, the countless remains of your ancestors. Above you, their tortured spirits wail in agony, filled with pain, despair, and resentment. Yet, they can never escape this all-consuming vortex. They are doomed to be devoured by the darkness; to be sustenance for the insatiable.
+
+In the end, they become a part of me.
+
+Who am I?
+
+I am a weapon. A weapon of pure darkness.
+
+It is not difficult to explain. In this world, where there is birth, there is death; where there is light, there is darkness. I am the core of this vortex of darkness. War, death, and anguish are what I feed upon. Deep down, you have already known this for quite some time. Due to the incessant feuds between the desert tribes, you were taught from a young age to be a fearless warrior. Everything you knew pertained to battle, and you and Khaleed were destined to fight to the death — but have you ever wondered why?
+
+I can see the rage in your eyes. It's all dawning on you now, isn't it.
+
+Yes, you are all nothing but fodder to me. Mere lambs, born to be slaughtered. And I grow stronger with every offering, spreading my influence to more and more tribes, and plunging them into war and chaos. All to ensure that this cycle of violence is passed down through the generations.
+
+Save your strength. Your once hot blood has long since cooled. Your mighty body has stiffened, and your rage is now nothing more than the lament of a helpless soul. I am right here before you, yet you can do nothing.
+
+But do not be mistaken. I am not the mastermind of your fate. While you mindlessly killed each other in your pens, the shepherd remained afar, drinking your blood and harvesting your flesh. He was once the king of the desert, a ruthless tyrant, but now slumbers far, far away under the Ruins of Tivacan. Before he went into slumber, he buried me here to gather power for his return.
+
+The world should have been mine to conquer. I should be the one to plunge this world into darkness. Yet, here I am, trapped in this desert, like a caged beast being fattened up. I suppose our fates are not so different. No matter how powerful I become, I remain but a pawn. The vessel of another. And now, he is about to awaken...
+
+Curse him!
+
+You wish to seek revenge, do you not?
+
+Very well, your anger is admirable, and your blood is starting to boil once more. You are the first to desire to escape your pen after learning the truth. I see your soul searing with fury. Your pride, your pain, your hatred... they are trying to awaken your body. With such a remarkable determination, you will surely bring eternal silence to this noisy desert...
+
+Come! Come before me. Extricate me from this damned vortex. Set me free, and let me see the light once more.
+
+Hate! For being forgotten by history. For the humiliation of being someone's pawn. For your sullied honor. Let all the hatred of the desert flow into you.
+
+Burn! A vengeful soul burns the brightest. Return to the battlefield once more. With the darkness, I will reshape your body. I will grant you limitless power. I will give you your revenge!
+
+Go! Embrace the darkness and silence this desert for eternity.
 
 **How much is a boost on Moskov?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -400,7 +469,7 @@ Tier B, #49 of 133 heroes and #8 among marksmen. The tier counts how often the h
 
 What is the best build for Moskov?
 
-The most popular ranked build: Corrosion Scythe, Golden Staff and Demon Hunter Sword as core items, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge, and Flicker. It wins 55.42% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 55.42% of matches.
 
 When was Moskov last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Баксий MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,95% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
@@ -27,9 +27,27 @@ D
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№133**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№37**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№25**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№34**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Баксия[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+4.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,63 +67,36 @@ D
 4.  **44,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.90**2 июля 2026_▼_НерфСнижены урон Баксия и скорость фарма леса.](https://boostmlbb.ru/patches/2-1-90.html#baxia)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 
-### Места в рейтингах
+## Сборка на Баксия
 
--   [Лучшие лесники MLBB**37 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие танки MLBB**25 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**34 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1против лечения, вампиризмСборка 2уронСборка 3живучесть
 
-## Сборка
+### Роум · против лечения, вампиризм
 
-Сборка 1Сборка 2Сборка 3
+11 670 золота · патч 2.2.23
 
-Победы
-
-51,8%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
--   [
-
-    ![](/images/mlbb/items/3207.webp)
-
-    Бессмертие
-
-
-
-    ](https://boostmlbb.ru/items/immortality.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -113,60 +104,71 @@ D
 
 Эмблема танка
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Трепет
+    Живучесть
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Опытный охотник
+    Стойкость
 
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
 
 
-Победы
+#### Заклинание
 
-54,9%
+![](/images/mlbb/spells/20100.webp)
 
-Выбор
+Вспышка
 
-3,6%
+### Роум · урон
 
-#### Основные предметы
+10 740 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-    ![](/images/mlbb/items/3201.webp)
+#### Эмблема и таланты
 
-    Проклятый шлем
+![](/images/mlbb/emblems/20003.webp)
 
+Эмблема танка
 
+-   ![](/images/mlbb/talents/311.webp)
 
-    ](https://boostmlbb.ru/items/cursed-helmet.html)
--   [
+    Живучесть
 
-    ![](/images/mlbb/items/3212.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Наплечник наказания
+    Стойкость
 
+-   ![](/images/mlbb/talents/331.webp)
 
+    Ударная волна
 
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Лес · живучесть
+
+10 690 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 
 #### Эмблема и таланты
 
@@ -187,66 +189,11 @@ D
     Ударная волна
 
 
-Победы
-
-55,1%
-
-Выбор
-
-3,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Проклятый шлем
-
-
-
-    ](https://boostmlbb.ru/items/cursed-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
+Возмездие
 
 ## Как играть за Баксия
 
@@ -273,14 +220,12 @@ D
 
 Сила ровная всю игру, от 46,3% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,2**10–12
-2.  **46,3**12–14
-3.  **47,8**14–16
-4.  **47,2**16–18
-5.  **47,7**18–20
-6.  **47,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,2**10–12 мин
+2.  **46,3**12–14 мин
+3.  **47,8**14–16 мин
+4.  **47,2**16–18 мин
+5.  **47,7**18–20 мин
+6.  **47,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -316,7 +261,7 @@ D
 
 Перезарядка **7 Mana Cost: 20 с**
 
-Баксий кидает свой щит, нанося 120 (+100% общей магической силы) (+5% от цели) единиц магического урона врагам на пути, отмечая их на 5 сек. и замедляя на 50% на 1 сек. Щит исчезает при ударе по первому вражескому герою или монстру.
+Баксий кидает свой щит, нанося 120 (+100% общей магической силы) (+5% от ОЗ цели) единиц магического урона врагам на пути, отмечая их на 5 сек. и замедляя на 50% на 1 сек. Щит исчезает при ударе по первому вражескому герою или монстру.
 
 Баксий может снова использовать навык через короткое время. Если навык поражает вражеского героя или монстра, перезарядка навыка сокращается до 15%.
 
@@ -353,17 +298,24 @@ D
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
+### С кем Баксий выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/diggie.webp)Дигги+11,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+8,7%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Флорин+7,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Иксия+3,9%](https://boostmlbb.ru/heroes/ixia.html)
+
 ## Скины Баксия
 
 [![](/images/skins/cards/baxia/dauntless-shield.webp)Бесстрашный щитИсключительный · 2024](https://boostmlbb.ru/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Чёрная черепахаОбычный · 2023](https://boostmlbb.ru/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ба-рменИсключительный · 2021](https://boostmlbb.ru/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Крутой роллерОбычный · 2020](https://boostmlbb.ru/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Дикий тотемОбычный · 2019](https://boostmlbb.ru/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Эгида чести](https://boostmlbb.ru/skins/baxia/aegis-of-honor.html)
 
 [Все 6 скинов Баксия: цены и как получить](https://boostmlbb.ru/skins/baxia.html)
 
-## История
+## История Баксия
 
-> Мистическая черепаха из Бойцов Востока, неудержимое пламенное колесо, вооруженное щитами.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Baxia)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=87)
+Мистическая черепаха из Бойцов Востока, неудержимое пламенное колесо, вооруженное щитами.
 
 **Сколько стоит буст на герое «Баксий»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -393,7 +345,7 @@ D
 
 Какая сборка на Баксия лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Древняя кираса», «Сияющая броня» и «Бессмертие», эмблема танка с талантами «Трепет», «Опытный охотник» и «Ударная волна» и заклинание «Возмездие». С ней выигрывают 51,76% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Древняя кираса», «Сияющая броня» и «Бессмертие» выигрывают 51,76% матчей.
 
 Когда последний раз меняли Баксия?
 

@@ -1,5 +1,5 @@
 ---
-title: "Valir MLBB: build, combos and counters | MLBB Boost"
+title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
 description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.44% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 4.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#19**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#3**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Valir build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+
+![](/images/mlbb/emblems/20001.webp)Common![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **54.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Valir[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_▲_BuffTo align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1 cooldown in the mid and late game.](https://boostmlbb.ru/en/patches/2-1-61.html#valir)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
-### Places in the rankings
+## Valir build
 
--   [Best MLBB mages**5 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**3 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1controlBuild 2anti burst, utilityBuild 3durability
 
-## Build
+### Mid · control
 
-Build 1Build 2
+11,280 gold · patch 2.2.23
 
-Win rate
-
-59.4%
-
-Pick rate
-
-24.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Wishing Lantern
-
-
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Common
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-60.7%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.3%
+### Mid · anti burst, utility
 
-#### Core items
+11,090 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -184,6 +150,82 @@ Common
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · durability
+
+11,100 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Valir builds
+
+What MPL players bought in recent games.
+
+-   **Morenooo**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **3.0**KDA
+
+-   **Morenooo**BTR
+
+    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
+
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **10.0**KDA
 
 
 ## How to play Valir
@@ -212,14 +254,12 @@ In the laning phase, harass enemies with Valir's 1st Skill until their HP is low
 
 Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.5**10–12
-2.  **55.3**12–14
-3.  **53.6**14–16
-4.  **52.6**16–18
-5.  **52.3**18–20
-6.  **51.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **58.5**10–12 min
+2.  **55.3**12–14 min
+3.  **53.6**14–16 min
+4.  **52.6**16–18 min
+5.  **52.3**18–20 min
+6.  **51.9**20+ min
 
 ### Level-up priority
 
@@ -235,9 +275,9 @@ Passive
 
 ### Ashing
 
-Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.2% Total Magic Power)% of their per second for 3s.
+Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.2% Total Magic Power)% of their HP per second for 3s.
 
-At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+1% Total Magic Power)% of the target's and stunning them for 1s.
+At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+1% Total Magic Power)% of the target's HP and stunning them for 1s.
 
 A target can only be stunned by Valir's skills once every 7s.
 
@@ -307,17 +347,46 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 [![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
+### Best teammates for Valir
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+
 ## Valir skins
 
 [![](/images/skins/cards/valir/kyo-kusanagi.webp)Kyo KusanagiGrand · 2024](https://boostmlbb.ru/en/skins/valir/kyo-kusanagi.html)[![](/images/skins/cards/valir/phoenix-ikki.webp)Phoenix IkkiDeluxe · 2022](https://boostmlbb.ru/en/skins/valir/phoenix-ikki.html)[![](/images/skins/cards/valir/leo-ikki.webp)Leo IkkiGrand · 2022](https://boostmlbb.ru/en/skins/valir/leo-ikki.html)[![](/images/skins/cards/valir/shikigami-sumonner.webp)Shikigami SumonnerExceptional · 2022](https://boostmlbb.ru/en/skins/valir/shikigami-sumonner.html)[![](/images/skins/cards/valir/infernal-blaze.webp)Infernal BlazeSupreme · 2022](https://boostmlbb.ru/en/skins/valir/infernal-blaze.html)[![](/images/skins/cards/valir/demonlord.webp)DemonlordExquisite · 2021](https://boostmlbb.ru/en/skins/valir/demonlord.html)[![](/images/skins/cards/valir/dictator.webp)DictatorExceptional · 2020](https://boostmlbb.ru/en/skins/valir/dictator.html)[![](/images/skins/cards/valir/draconic-flame.webp)Draconic FlameDeluxe · 2019](https://boostmlbb.ru/en/skins/valir/draconic-flame.html)[![](/images/skins/cards/valir/arcane-seeker.webp)Arcane SeekerCommon · 2018](https://boostmlbb.ru/en/skins/valir/arcane-seeker.html)[![](/images/skins/cards/valir/pale-flame.webp)Pale FlameCommon · 2018](https://boostmlbb.ru/en/skins/valir/pale-flame.html)
 
 [All 10 Valir skins: prices and how to get them](https://boostmlbb.ru/en/skins/valir.html)
 
-## Lore
+## Valir story
 
-> Heir to Fire Throat, fire mage.
+> Heir of Fire Throat, fire mage.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/valir)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=57)
+Heir to Fire Throat, fire mage.
+
+In his hometown of Agelta, he showed an amazing talent for arcane energy manipulation when he first arrived at the Magic Academy, so he was valued by his mentor Gord. But Gord got very angry when he discovered that he had incorporated the spells of his hometown into the arcane, thinking that he had defiled the arcane. After a battle between the master and the disciple, Valir left the Magic Academy.
+
+In the southwest of the Land of Dawn lies an active volcano that brought deadly peril to all who dared approach. "Inferno of Fire", was what people called this place. It was also known as the place of trial for Mages eager to master flame spells. After leaving the magic academy, Valir dwelled himself there for five years while carrying a ten-year promise with Vale. He hoped that day would come more quickly, but at the same time, he also hoped that day would never come. One day, Valir cast his arcane flame magic towardsthe volcano but the result was not to his expectation.
+
+In the western desert, there was a man who was looking for Valir. The betrayal of years was something he could never forgive. With great anger and hate, and to maintain the reputation of the magic academy, he decided to track down the traitor. The moment he felt an unusual arcane power releasing from the volcano, he smiled.
+
+The long-term inhabitance in this "Inferno of Fire" brought changes to Valir's body. His skin was burned by the flames of the volcano, but in order to become the Son of Flames, he had to combine the power of his arcane flame magic with the volcano's inferno fire. His body and his will must withstand the trials of these scalding lava. Suddenly, a strong wind blew, bringing a familiar sense to Valir. Vale had come! They had never met each other since childhood. This encounter led to the first fight between them, between fire and wind. The Windtalker and the Son of Flames cast their all magic to attack each other. No words were exchanged, but they shared a common thought - they didn't want to kill each other. However, their fight generated great power, which was aggravated the volcano. If the volcano burst, they would surely die in an inferno.
+
+Five years left - can't you wait Vale!?
+
+Before Vale said anything, Valir heard another familiar voice, it was Gord. Gord's presence interrupted this fight between these brothers. He wanted to abolish the arcane magic of Valir, because in his mind, his pure arcane wisdom should never be tarnished. However, the arcane spell he cast to Valir was stopped by Vale. Vale turned to sympathy upon looking at Valir's tortured body. He didn't want anyone to hurt hisbrother. However, Valir didn't need such sympathy.
+
+One of them was his master who wanted to destroy his apprentice for his apparent betrayal.
+
+Another one of them had been his closest brother. However, he was also the son of the one who killed Valir's father.
+
+The sacred flame would never be quenched. Valirsuccessfully combined the power of his arcane flame magic with the inferno fire and burst out a powerful energy. With this power, the lava became unstable. Meanwhile, Valir gained a mighty body while his eyes became scarlet flames. At that time, Vale could understand his father's worries. This kind of power astonished Gord, and as his teacher, he would rather kill his student than to let him be possessed by this crazy power.
+
+Valir's flame, Vale's wind, and Gord's arcane power aggravated the volcano, which led to a great collapse. After that, Vale and Gord tried to find Valir, but they couldn't find him. Vale knew that in his heart Valir was still alive, and that their ten-year promise was not yet broken. The five-years made Valir formidable, what was to happen after another five years? Vale knew the next time they encountered each other, it would no longer be as friends and brothers. Rather, it would be about the greatest fight for their lives.
 
 **How much is a boost on Valir?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -347,7 +416,7 @@ Tier A, #19 of 133 heroes and #5 among mages. The tier counts how often the hero
 
 What is the best build for Valir?
 
-The most popular ranked build: Glowing Wand, Ice Queen Wand and Wishing Lantern as core items, the Common emblem with Inspire, Festival of Blood and Impure Rage, and Flicker. It wins 59.43% of matches.
+A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.43% of matches.
 
 When was Valir last changed?
 

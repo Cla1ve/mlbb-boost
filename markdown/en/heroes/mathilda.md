@@ -1,5 +1,5 @@
 ---
-title: "Mathilda MLBB: build, combos and counters | MLBB Boost"
+title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
 description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 43.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#128**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#31**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Mathilda build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20080.webp)Purify
 
 ### Attributes
 
@@ -49,123 +66,36 @@ Ban rate
 4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **43.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#mathilda)[**Patch 2.1.88**June 17, 2026_▲_BuffBoosted the hero's mid-to-late game damage and optimized skill mana costs.](https://boostmlbb.ru/en/patches/2-1-88.html#mathilda)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
-### Places in the rankings
+## Mathilda build
 
--   [Best MLBB assassins**28 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [Best MLBB roamers**31 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1anti healing, durabilityBuild 2Dire Hit, burstBuild 3Favor
 
-## Build
+### Roam · anti healing, durability
 
-Build 1Build 2Build 3
+10,610 gold · patch 2.2.23
 
-Win rate
-
-52.4%
-
-Pick rate
-
-8.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-53.2%
-
-Pick rate
-
-3.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -186,47 +116,52 @@ Support
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-50.0%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-2.0%
+### Roam · Dire Hit, burst
 
-#### Core items
+11,710 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-    ![](/images/mlbb/items/3112.webp)
+#### Emblem and talents
 
-    Flask of the Oasis
+![](/images/mlbb/emblems/20006.webp)
 
+Mage
 
+-   ![](/images/mlbb/talents/811.webp)
 
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
+    Agility
 
-    ![](/images/mlbb/items/2106.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Enchanted Talisman
+    Wilderness Blessing
 
+-   ![](/images/mlbb/talents/131.webp)
 
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
+    Impure Rage
 
 
+### Roam · Favor
 
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
+10,720 gold · patch 2.2.23
 
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -242,9 +177,35 @@ Support
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Impure Rage
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
+### Pro Mathilda builds
+
+What MPL players bought in recent games.
+
+-   **Owgwen**Team Falcons
+
+    MPL Philippines Season 18October 22, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
+    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
+
+    ![Support](/images/mlbb/emblems/20008.webp "Support")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Focusing Mark](/images/mlbb/talents/831.webp "Focusing Mark")
+
+    **11.0**KDA
 
 
 ## How to play Mathilda
@@ -272,14 +233,12 @@ In the laning phase, use Mathilda's 1st Skill in advance and keep moving to gath
 
 Stronger late: 49.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **38.5**10–12
-2.  **42.2**12–14
-3.  **44.5**14–16
-4.  **46.9**16–18
-5.  **48.2**18–20
-6.  **49.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **38.5**10–12 min
+2.  **42.2**12–14 min
+3.  **44.5**14–16 min
+4.  **46.9**16–18 min
+5.  **48.2**18–20 min
+6.  **49.5**20+ min
 
 ### Level-up priority
 
@@ -369,17 +328,60 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 [![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
+### Best teammates for Mathilda
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/kalea.webp)Kalea+4.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Atlas+3.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Odette+2.6%](https://boostmlbb.ru/en/heroes/odette.html)
+
 ## Mathilda skins
 
 [![](/images/skins/cards/mathilda/arcane-verdict.webp)Arcane VerdictExceptional · 2026](https://boostmlbb.ru/en/skins/mathilda/arcane-verdict.html)[![](/images/skins/cards/mathilda/dreambound-pixie.webp)Dreambound PixieDeluxe · 2025](https://boostmlbb.ru/en/skins/mathilda/dreambound-pixie.html)[![](/images/skins/cards/mathilda/dream-groove.webp)Dream GrooveExceptional · 2022](https://boostmlbb.ru/en/skins/mathilda/dream-groove.html)[![](/images/skins/cards/mathilda/floral-crown.webp)Floral CrownCommon · 2021](https://boostmlbb.ru/en/skins/mathilda/floral-crown.html)[![](/images/skins/cards/mathilda/unrestrained-delight.webp)Unrestrai­ned DelightCommon · 2020](https://boostmlbb.ru/en/skins/mathilda/unrestrained-delight.html)
 
 [All 5 Mathilda skins: prices and how to get them](https://boostmlbb.ru/en/skins/mathilda.html)
 
-## Lore
+## Mathilda story
 
-> A brave girl who stands up and doesn't fear power.
+> Always on the way!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Mathilda)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=102)
+A brave girl who stands up and doesn't fear power.
+
+In the vast Western Desert, on a barren land with its back facing the mountains, there lived an ancient and simple tribe. For generations, they had kept the traditions of their ancestors, guarded their sacred mountains, and lived hard but quiet lives. Mathilda and her family were members of this tribe.
+
+Mathilda's father, Thasgard, was the leader of the entire tribe. He was brave, upright and responsible, and bore the burden of the tribe’s survival firmly on his shoulders. Under his influence, little Mathilda had developed a similar personality to her father, and was deeply proud of him.
+
+One day, a group of sand hunters from Los Pecados broke into this closed-off tribe and disrupted the peace they had maintained for hundreds of years. The group of sand hunters lost their way in the desert chasing giant beasts. They were discovered by Mathilda's tribesmen right as they were on the cusp of death. The tribesmen brought them back to the tribe.
+
+However, the expectations of the kind and innocent aboriginal tribesmen were shattered when their kind deeds were returned in the form of unforgivable atrocities. These were not ordinary sand hunters, but those of the "iceberg sand hunters" under Waldo Kane, the most powerful boss in Los Pecados. These guys not only sought life in the desert, but also did a lot of dirty work and sinful deeds.
+
+Despite being in a state close to death, some veterans of the sand hunting group developed an idea in their minds as soon as they saw the mountains behind the tribe: under this seemingly ordinary mountain range there were countless gold mines that could bring them a steady stream of wealth.
+
+Under the care of the aboriginal tribesmen, the sand hunters quickly recovered and left the tribe under their guidance. Before leaving, they promised to repay everyone.
+
+However, Mathilda’s tribesmen did not receive the reward they deserved, but were instead subject to a sinful invasion. The sand hunters who walked out of the desert quickly reported the news to Waldo Kane. On Kane's instruction, Kane’s nephew Blandy returned to Mathilda's tribe with a large number of thugs, preparing to take the entire mountain range by force.
+
+For Mathilda’s tribesmen, this was the tribe’s sacred mountain range, and no one was allowed to tread on it. The tribe patriarch Thasgard sternly rejected Blandy's coercion and temptation, and asked him and his thugs to leave their homeland immediately.
+
+Blandy, who had always traversed Los Pecados without a care, became enraged. He drew a gun and shot Thasgard, wounding him. He then gave him an ultimatum: Either leave the tribe’s land within a month and give up the gold mine at the back of the mountain range, or be wiped out together with his tribe.
+
+Their patriarch now injured, the tribesmen, having lost their leader, fell into panic and confusion. More and more people began to advocate leaving the village to avoid further loss. Facing the retreating tribe, little Mathilda stood up, denounced their weakness, and called on everyone to take up arms and use their own strength to defend their homeland.
+
+On one side was the small, weak Mathilda, and on the other side was the powerful sand hunter group and their gang of thugs. The tribesmen chose to be silent one after another, and began to quietly pack their things and prepare to leave the tribe.
+
+Little Mathilda left the tribe in disappointment. She firmly believed that justice must exist in this world. For this reason, she began to wander the vast west, looking for people who could truly help the tribe.
+
+While marching to a small town not far from Los Pecados, Mathilda’s sense of justice got the better of her and she ended up in a dispute. Mathilda stood up and resisted the bullying perpetrators in front of her. Mathilda was outnumbered, but then, an old cowboy with a stubbled face appeared and repelled the bandits. He then teamed up with Mathilda and went with her.
+
+It was none other than Clint, an old cowboy who had come to seek Blandy for revenge. After learning about what happened to Mathilda and her people, Clint, also with a strong sense of justice, decided to help Mathilda and fought alongside her to defend their homeland.
+
+In the battle to defend her homeland, Mathilda established a deep relationship with Clint, Claude and others. After a tough ordeal, the brutal Blandy was defeated, and the bandits' covetous hopes of gaining the sacred mountain range were shattered.
+
+The tribe restored the peace it had held in the past and Mathilda was summoned by the sacred mountain range. Upon entering the sacred mountain, she inherited a mysterious power that no one had inherited for hundreds of years.
+
+For Mathilda, a great adventure had only just begun. In the setting sun, she bid farewell to her family and chose to go on the road with Clint, because she firmly believed that in this world, there were even more oppressed people out there waiting for justice to come, and she would do all she could to help them get it.
 
 **How much is a boost on Mathilda?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -409,7 +411,7 @@ Tier D, #128 of 133 heroes and #28 among assassins. The tier counts how often th
 
 What is the best build for Mathilda?
 
-The most popular ranked build: Flask of the Oasis, Enchanted Talisman and Blood Wings as core items, the Support emblem with Agility, Wilderness Blessing and Impure Rage, and Revitalize. It wins 52.44% of matches.
+A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.44% of matches.
 
 When was Mathilda last changed?
 

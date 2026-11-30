@@ -1,5 +1,5 @@
 ---
-title: "Zilong MLBB: build, combos and counters | MLBB Boost"
+title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
 description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.77% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#127**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#44**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#27**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Zilong build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20030.webp)Inspire
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Zilong[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#zilong)[**Patch 2.2.16**September 16, 2026_▼_NerfWe've noticed that Classic Zilong was a bit too strong, even proving hard to handle in Classic mode. As a result, we've reduced his damage and how often he gains Control Immunity.](https://boostmlbb.ru/en/patches/2-2-16.html#zilong-classic)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Zilong build
 
--   [Best MLBB fighters**44 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB assassins**27 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1pick-offBuild 2crit, pushBuild 3durability
 
-## Build
+### EXP · pick-off
 
-Build 1Build 2Build 3
+10,680 gold · patch 2.2.23
 
-Win rate
-
-52.8%
-
-Pick rate
-
-6.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 
 #### Emblem and talents
 
@@ -125,57 +116,32 @@ Assassin
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-53.0%
+![](/images/mlbb/spells/20030.webp)
 
-Pick rate
+Inspire
 
-3.5%
+### EXP · crit, push
 
-#### Core items
+11,210 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Rose Gold Meteor
-
-
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Fighter
+Assassin
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Swift
+    Fatal
 
 -   ![](/images/mlbb/talents/521.webp)
 
@@ -186,53 +152,28 @@ Fighter
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-52.7%
+![](/images/mlbb/spells/20030.webp)
 
-Pick rate
+Inspire
 
-2.0%
+### EXP · durability
 
-#### Core items
+11,150 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Rose Gold Meteor
-
-
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Fighter
+Assassin
 
 -   ![](/images/mlbb/talents/1211.webp)
 
@@ -242,10 +183,16 @@ Fighter
 
     Master Assassin
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    War Cry
+    Lethal Ignition
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20030.webp)
+
+Inspire
 
 ## How to play Zilong
 
@@ -272,14 +219,12 @@ In the laning phase, Zilong should use his 2nd Skill to close in on the target e
 
 Stronger late: 50.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.9**10–12
-2.  **45.8**12–14
-3.  **46.4**14–16
-4.  **48.1**16–18
-5.  **49.1**18–20
-6.  **50.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **44.9**10–12 min
+2.  **45.8**12–14 min
+3.  **46.4**14–16 min
+4.  **48.1**16–18 min
+5.  **49.1**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -315,7 +260,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 40 s**
 
-Zilong lunges at the target enemy, dealing 250 (+60% Total Physical Attack) Physical Damage and reducing their by 15 for 2s.
+Zilong lunges at the target enemy, dealing 250 (+60% Total Physical Attack) Physical Damage and reducing their Physical Defense by 15 for 2s.
 
 The cooldown of Spear Strike is reset each time Zilong kills an enemy.
 
@@ -398,17 +343,48 @@ Improved Zilong's early and mid game combat ability.
 
 [![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
+### Best teammates for Zilong
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/gloo.webp)Gloo+2.9%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.9%](https://boostmlbb.ru/en/heroes/tigreal.html)
+
 ## Zilong skins
 
 [![](/images/skins/cards/zilong/ascendant-of-flame.webp)Ascendant of FlameDeluxe · 2026](https://boostmlbb.ru/en/skins/zilong/ascendant-of-flame.html)[![](/images/skins/cards/zilong/dragon-of-prosperity.webp)Dragon of ProsperityDeluxe · 2024](https://boostmlbb.ru/en/skins/zilong/dragon-of-prosperity.html)[![](/images/skins/cards/zilong/empyrean-paladin.webp)Empyrean PaladinExquisite · 2022](https://boostmlbb.ru/en/skins/zilong/empyrean-paladin.html)[![](/images/skins/cards/zilong/storm-rider.webp)Storm RiderExceptional · 2022](https://boostmlbb.ru/en/skins/zilong/storm-rider.html)[![](/images/skins/cards/zilong/loyal-spear.webp)Loyal SpearCommon · 2021](https://boostmlbb.ru/en/skins/zilong/loyal-spear.html)[![](/images/skins/cards/zilong/summer-waves.webp)Summer WavesExceptional · 2020](https://boostmlbb.ru/en/skins/zilong/summer-waves.html)[![](/images/skins/cards/zilong/christmas-carnival.webp)Christmas CarnivalExceptional · 2018](https://boostmlbb.ru/en/skins/zilong/christmas-carnival.html)[![](/images/skins/cards/zilong/changbanpo-commander.webp)Changbanpo CommanderExquisite · 2018](https://boostmlbb.ru/en/skins/zilong/changbanpo-commander.html)[![](/images/skins/cards/zilong/blazing-lancer.webp)Blazing LancerCommon · 2018](https://boostmlbb.ru/en/skins/zilong/blazing-lancer.html)[![](/images/skins/cards/zilong/elite-warrior.webp)Elite WarriorCommon · 2017](https://boostmlbb.ru/en/skins/zilong/elite-warrior.html)[![](/images/skins/cards/zilong/eastern-warrior.webp)Eastern WarriorExceptional · 2017](https://boostmlbb.ru/en/skins/zilong/eastern-warrior.html)[![](/images/skins/cards/zilong/glorious-general.webp)Glorious GeneralDeluxe · 2017](https://boostmlbb.ru/en/skins/zilong/glorious-general.html)
 
 [All 12 Zilong skins: prices and how to get them](https://boostmlbb.ru/en/skins/zilong.html)
 
-## Lore
+## Zilong story
 
-> Guardian of the Dragon Altar and the Oriental Fighter who inherited the Cloud Dragon's power.
+> The Dragonborn is back！
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Zilong)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=16)
+Guardian of the Dragon Altar and the Oriental Fighter who inherited the Cloud Dragon's power.
+
+Zilong was born in the quiet and peaceful Cadia Riverlands. In his limited memory, he remembered his father being a craftsman who drifted around the land. Every year, as the seasons changed, he traveled back and forth between the north and south, while Zilong's mother held their young child in her arms with a smile, sitting in their carriage, watching Zilong's father yelling all the way.
+
+But that's where the memories of his parents ended. On the way to their next destination, a violent wind struck and destroyed their carriage, scaring away the horses pulling them along.
+
+After the wind subsided, the young Zilong found himself alone, his parents nowhere to be found. In his helplessness, the young Zilong wandered across the desolate wastelands for seven days. Through his despair and the countless difficulties that befell him, Zilong showed resilience and potential far beyond any ordinary person, and never gave up in his quest for survival. When Zilong was on the verge of utter exhaustion, a white-bearded old man with wide robes and gaping sleeves floated down to him and brought him to a mysterious place.
+
+After ascending a seemingly endless flight of steps, Zilong came to the magnificent temple of the Great Dragon. He was taken in by the Great Dragon and lived at the Dragon Altar for seven years.
+
+After these seven years, the Great Dragon, who had not accepted any more apprentices for many years, announced that he would choose a successor from either Zilong or Ling. However, the Great Dragon did not select the winner of the contest, the considerably more talented Ling, as his successor. Instead, he chose Zilong, who lacked the skill of his peer.
+
+Everyone was surprised and puzzled by the Great Dragon's decision. The adherents of the Dragon Altar all questioned the strength of this ordinary young man, and why the Great Dragon had chosen him as his successor. Only the Great Dragon knew of the potential that lay within the seemingly ordinary Zilong. Among his adherents, the strongest would always compete to exhibit their strength and the underdog would compete to improve their strength. The strongest would never be able to reach the same level of determination and open-mindedness as one who is eager to reach new heights of greatness.
+
+And soon, Zilong also justified this decision through his own actions. Although he was not the most outstanding student, he had a calm and resilient heart, an upright and brave personality, and a kind and selfless character. He was adopted by the Great Dragon, but often posed as an ordinary holy man, helping the people of the Cadia Riverlands through the calamities and hardships brought their way, and aiding them in times of danger and distress.
+
+These precious qualities possessed by Zilong seeped into the hearts of everyone in the Dragon Altar, and even into the hearts of the people of the Cadia Riverlands, earning him the trust and recognition of all. When Zilong was eighteen years old, the Great Dragon bestowed the Great Dragon Spear upon him, the most prized treasure of the Dragon Altar, in front of everyone. This Dragon Spear, which had witnessed thousands of years of history, not only contained unrivalled power, but also signified that the Great Dragon had formally handed over the responsibility of guarding the Cadia Riverlands to Zilong.
+
+In the following years, Zilong and his Great Dragon Spear traversed almost every inch of the Cadia Riverlands, defeating the powerful enemies who dared invade the Land of Promise one after another, and thus cementing his reputation as the savior of his people.
+
+But just when everyone thought that Zilong could truly take over the mantle of the Great Dragon and become a strong and dependable guardian of the Cadia Riverlands, his fated foe, Yu Zhong, appeared on the continent once again.
+
+Driven mad by ambition, Yu Zhong was banished by the Great Dragon. However, he unexpectedly recovered the reversed scale of the Black Dragon and returned with a vengeance. Under the guidance of the Great Dragon, Zilong, together with Baxia, Ling, and Wanwan, formed the Oriental Fighters, shouldering the heavy responsibility of protecting this peaceful and beautiful land from those who would destroy it.
 
 **How much is a boost on Zilong?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -438,7 +414,7 @@ Tier C, #127 of 133 heroes and #44 among fighters. The tier counts how often the
 
 What is the best build for Zilong?
 
-The most popular ranked build: Windtalker, Haas's Claws and Berserker's Fury as core items, the Assassin emblem with Fatal, Master Assassin and Killing Spree, and Inspire. It wins 52.83% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.83% of matches.
 
 When was Zilong last changed?
 

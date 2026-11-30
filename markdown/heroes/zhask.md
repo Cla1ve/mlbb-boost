@@ -1,5 +1,5 @@
 ---
-title: "Заск MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Заск MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,70% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/zhask.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№107**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№27**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№24**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Заска[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **52,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Заска[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_▲_БаффВслед за правкой характеристик и затрат маны у магов мы сократили перезарядку ультимейта.](https://boostmlbb.ru/patches/2-1-61.html#zhask)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Заска
 
--   [Лучшие маги MLBB**27 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**24 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1стандартСборка 2стандартСборка 3против взрывного урона, поздняя игра
 
-## Сборка
+### Мид · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 990 золота · патч 2.2.23
 
-Победы
-
-58,6%
-
-Выбор
-
-5,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-58,3%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · стандарт
+
+12 040 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +152,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-58,3%
-
-Выбор
-
-2,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона, поздняя игра
+
+10 980 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +187,12 @@ C
 
     Нечестивая ярость
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
 
 ## Как играть за Заска
 
@@ -274,14 +221,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,7**10–12
-2.  **52,7**12–14
-3.  **52,5**14–16
-4.  **52,4**16–18
-5.  **52,9**18–20
-6.  **51,7**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **54,7**10–12 мин
+2.  **52,7**12–14 мин
+3.  **52,5**14–16 мин
+4.  **52,4**16–18 мин
+5.  **52,9**18–20 мин
+6.  **51,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -306,7 +251,7 @@ C
 
 Перезарядка **13 Mana Cost: 60 с**
 
-Заск призывает кошмарное порождение, которое наследует 55% от его , и . Оно автоматически атакует ближайших врагов, запуская "Смертельный луч", который наносит 55 (+20%) (+20% дополнительной скорости атаки) единиц магического урона и замедляет их до 30%. Оно исчезнет, если Заск уйдет слишком далеко.
+Заск призывает кошмарное порождение, которое наследует 55% от его ОЗ, гибр. защита и маг. сила. Оно автоматически атакует ближайших врагов, запуская "Смертельный луч", который наносит 55 (+20%маг. сила) (+20% дополнительной скорости атаки) единиц магического урона и замедляет их до 30%. Оно исчезнет, если Заск уйдет слишком далеко.
 
 "Смертельный луч" считается базовой атакой, но не может нанести критический урон.
 
@@ -380,17 +325,24 @@ C
 
 [![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
+### С кем Заск выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harley.webp)Харли+2,6%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,4%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,9%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,8%](https://boostmlbb.ru/heroes/natalia.html)
+
 ## Скины Заска
 
 [![](/images/skins/cards/zhask/death-s-shadow.webp)Тень смертиИсключительный · 2024](https://boostmlbb.ru/skins/zhask/death-s-shadow.html)[![](/images/skins/cards/zhask/extraterrestrial.webp)ПришелецИсключительный · 2020](https://boostmlbb.ru/skins/zhask/extraterrestrial.html)[![](/images/skins/cards/zhask/cancer.webp)РакДелюкс · 2019](https://boostmlbb.ru/skins/zhask/cancer.html)[![](/images/skins/cards/zhask/bone-flamen.webp)Костяной жрецИзысканный · 2018](https://boostmlbb.ru/skins/zhask/bone-flamen.html)[![](/images/skins/cards/zhask/crystallized-predator.webp)Крис­тальный хищникОбычный · 2017](https://boostmlbb.ru/skins/zhask/crystallized-predator.html)
 
 [Все 5 скинов Заска: цены и как получить](https://boostmlbb.ru/skins/zhask.html)
 
-## История
+## История Заска
 
-> Король Роя, нарушающий баланс во Вселенной.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Zhask)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=50)
+Король Роя, нарушающий баланс во Вселенной.
 
 **Сколько стоит буст на герое «Заск»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -420,7 +372,7 @@ C
 
 Какая сборка на Заска лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Палочка гения» и «Священный кристалл», эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 58,57% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Палочка гения», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Палочка гения» и «Священный кристалл» выигрывают 58,57% матчей.
 
 Когда последний раз меняли Заска?
 

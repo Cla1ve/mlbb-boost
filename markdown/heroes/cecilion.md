@@ -1,5 +1,5 @@
 ---
-title: "Сесилион MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,58% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№78**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№18**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Сесилиона[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+2.  [![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+
+![](/images/mlbb/emblems/20001.webp)Обычная эмблема![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,190 +66,42 @@ C
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Сесилиона[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_Бафф](https://boostmlbb.ru/patches/2-1-88.html#cecilion)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Сесилиона
 
--   [Лучшие маги MLBB**20 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**18 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1стандартСборка 2живучестьСборка 3стандарт
 
-## Сборка
+### Мид · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 060 золота · патч 2.2.23
 
-Победы
-
-55,4%
-
-Выбор
-
-3,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20001.webp)
 
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-55,8%
-
-Выбор
-
-2,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-56,0%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
+Обычная эмблема
 
 -   ![](/images/mlbb/talents/611.webp)
 
@@ -242,9 +111,107 @@ C
 
     Охотник за скидками
 
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · живучесть
+
+11 020 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · стандарт
+
+12 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Сесилиона
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Yue**Aurora Gaming
+
+    MPL Филиппины, сезон 1827 сентября 2026
+
+    -   ![Часы судьбы](/images/mlbb/items/3113.webp "Часы судьбы")
+    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **5,0**KDA
 
 
 ## Как играть за Сесилиона
@@ -271,14 +238,12 @@ C
 
 Сила ровная всю игру, от 50,0% до 51,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,8**10–12
-2.  **50,2**12–14
-3.  **50,0**14–16
-4.  **50,6**16–18
-5.  **51,4**18–20
-6.  **50,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **51,8**10–12 мин
+2.  **50,2**12–14 мин
+3.  **50,0**14–16 мин
+4.  **50,6**16–18 мин
+5.  **51,4**18–20 мин
+6.  **50,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -326,7 +291,7 @@ C
 
 Тем временем он выпускает 36 вспышек энергии крови в ближайших врагов, каждая из которых наносит 35 (+8% общей магической силы) (+0.3% общей маны) единиц магического урона и замедляет пораженных врагов на 3% на 1 сек. (в сумме до 30%).
 
-Каждая попавшая вспышка восстанавливает ОЗ в размере 10 плюс 1% от потерянных Сесилиона.
+Каждая попавшая вспышка восстанавливает ОЗ в размере 10 плюс 1% от потерянных ОЗ Сесилиона.
 
 Ультимейт
 
@@ -381,17 +346,24 @@ C
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
+### С кем Сесилион выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,8%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,6%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/marcel.webp)Марсель+1,2%](https://boostmlbb.ru/heroes/marcel.html)
+
 ## Скины Сесилиона
 
 [![](/images/skins/cards/cecilion/hisoka.webp)ХисокаГрандиозный · 2025](https://boostmlbb.ru/skins/cecilion/hisoka.html)[![](/images/skins/cards/cecilion/crimson-wings.webp)Багровые крыльяИзысканный · 2022](https://boostmlbb.ru/skins/cecilion/crimson-wings.html)[![](/images/skins/cards/cecilion/stargazer.webp)ЗвездочётИсключительный · 2022](https://boostmlbb.ru/skins/cecilion/stargazer.html)[![](/images/skins/cards/cecilion/phantom-count.webp)Призрачный графИсключительный · 2021](https://boostmlbb.ru/skins/cecilion/phantom-count.html)[![](/images/skins/cards/cecilion/the-illusionist.webp)Иллю­зионистОбычный · 2020](https://boostmlbb.ru/skins/cecilion/the-illusionist.html)[![](/images/skins/cards/cecilion/wisteria-count.webp)Граф глицинииОбычный · 2020](https://boostmlbb.ru/skins/cecilion/wisteria-count.html)
 
 [Все 6 скинов Сесилиона: цены и как получить](https://boostmlbb.ru/skins/cecilion.html)
 
-## История
+## История Сесилиона
 
-> Возлюбленный Кармиллы, демон крови.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Cecilion)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=91)
+Возлюбленный Кармиллы, демон крови.
 
 **Сколько стоит буст на герое «Сесилион»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -421,7 +393,7 @@ C
 
 Какая сборка на Сесилиона лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Часы судьбы», «Зачарованный талисман» и «Фонарь желаний», эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 55,40% матчей.
+Полная сборка: «Ботинки демона», «Часы судьбы», «Зачарованный талисман», «Фонарь желаний», «Божественный меч» и «Концентрированная энергия»; обычная эмблема с талантами «Вдохновение», «Охотник за скидками» и «Временное правление»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Зачарованный талисман» и «Фонарь желаний» выигрывают 55,40% матчей.
 
 Когда последний раз меняли Сесилиона?
 

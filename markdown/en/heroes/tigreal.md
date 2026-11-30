@@ -1,5 +1,5 @@
 ---
-title: "Tigreal MLBB: build, combos and counters | MLBB Boost"
+title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
 description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.16% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 5.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#67**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#18**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Tigreal build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -48,62 +65,36 @@ Ban rate
 4.  **45.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Tigreal[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16**September 16, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-2-16.html#tigreal)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
-### Places in the rankings
+## Tigreal build
 
--   [Best MLBB tanks**12 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**18 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1Encourage, durabilityBuild 2anti physical, utilityBuild 3Conceal, pick-off
 
-## Build
+### Roam · Encourage, durability
 
-Build 1Build 2Build 3
+11,270 gold · patch 2.2.23
 
-Win rate
-
-48.4%
-
-Pick rate
-
-10.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Athena's Shield
-
-
-
-    ](https://boostmlbb.ru/en/items/athenas-shield.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,22 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-49.5%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-6.4%
+### Roam · anti physical, utility
 
-#### Core items
+11,080 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Athena's Shield
-
-
-
-    ](https://boostmlbb.ru/en/items/athenas-shield.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -185,47 +151,22 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-49.4%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.1%
+### Roam · Conceal, pick-off
 
-#### Core items
+11,220 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Radiant Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -245,6 +186,12 @@ Tank
 
     Concussive Blast
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Tigreal
 
@@ -271,14 +218,12 @@ In the laning phase, Tigreal can use his 2nd Skill to charge the enemy target an
 
 Stronger late: 47.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.0**10–12
-2.  **44.1**12–14
-3.  **45.4**14–16
-4.  **46.3**16–18
-5.  **47.0**18–20
-6.  **47.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **43.0**10–12 min
+2.  **44.1**12–14 min
+3.  **45.4**14–16 min
+4.  **46.3**16–18 min
+5.  **47.0**18–20 min
+6.  **47.9**20+ min
 
 ### Level-up priority
 
@@ -371,17 +316,44 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 [![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
+### Best teammates for Tigreal
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/floryn.webp)Floryn+5.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.2%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
+
 ## Tigreal skins
 
 [![](/images/skins/cards/tigreal/celestial-general.webp)Celestial General2026](https://boostmlbb.ru/en/skins/tigreal/celestial-general.html)[![](/images/skins/cards/tigreal/steel-guardian.webp)Steel GuardianCommon · 2025](https://boostmlbb.ru/en/skins/tigreal/steel-guardian.html)[![](/images/skins/cards/tigreal/pasha-of-justice.webp)Pasha of JusticeExceptional · 2024](https://boostmlbb.ru/en/skins/tigreal/pasha-of-justice.html)[![](/images/skins/cards/tigreal/galactic-marshal.webp)Galactic MarshalExceptional · 2022](https://boostmlbb.ru/en/skins/tigreal/galactic-marshal.html)[![](/images/skins/cards/tigreal/gold-baron.webp)Gold BaronExceptional · 2021](https://boostmlbb.ru/en/skins/tigreal/gold-baron.html)[![](/images/skins/cards/tigreal/lightborn-defender.webp)Lightborn - DefenderDeluxe · 2019](https://boostmlbb.ru/en/skins/tigreal/lightborn-defender.html)[![](/images/skins/cards/tigreal/wyrmslayer.webp)WyrmslayerCommon · 2018](https://boostmlbb.ru/en/skins/tigreal/wyrmslayer.html)[![](/images/skins/cards/tigreal/fallen-guard.webp)Fallen GuardCommon · 2017](https://boostmlbb.ru/en/skins/tigreal/fallen-guard.html)[![](/images/skins/cards/tigreal/dark-guardian.webp)Dark GuardianCommon · 2016](https://boostmlbb.ru/en/skins/tigreal/dark-guardian.html)
 
 [All 9 Tigreal skins: prices and how to get them](https://boostmlbb.ru/en/skins/tigreal.html)
 
-## Lore
+## Tigreal story
 
-> Leader of the Light's Order, guardian of the Moniyan Empire.
+> For honor！
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Tigreal)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=6)
+Leader of the Light's Order, guardian of the Moniyan Empire.
+
+"Tigreal was born into the noble Witting family. Since the establishment of the Moniyan Empire, the Witting family has continuously provided military talents for the empire, and has guarded Moniyan’s imperial power and national security for generations. Tigreal’s generation is no exception. His father Gareth is the empire’s Minister of Defense and the emperor’s right-hand man, while his uncle Eckert is in charge of the border guards stationed at the most dangerous area between the southern part of the empire and the land of despair.
+
+Although thousands of years have passed since the shocking changes that split the empire, the rumors and threats about the Abyss, heretics, and terrible creatures have never been far away. Since he was a child, Tigreal received systematic military training in the Lumina City, constantly learning various combat skills such as fighting, swordsmanship, and riding. The whole family had high hopes for him, hoping that one day he would be able to take over the banner of his father's generation and become the most steadfast and loyal guardian of Moniyan.
+
+At the age of sixteen, Tigreal joined the Imperial Army with full devotion, and was incorporated into the Garrison Army ranks. During his four years in the Garrison Army, Tigreal led his troops to almost every part of Moniyan, which further exercised Tigreal's command ability and leadership ability, earning him the favor of the Light's Order.
+
+Subsequently, Tigreal joined the Knights of Light with his outstanding military talent and leadership ability. In the Moniyan Empire, only the most loyal and brave fighters who had undergone intensive training were eligible to be elected to the Knights of Light, and Tigreal became the youngest member of the Knights in history. He was the glory of his family and a genius in the eyes of the Moniyan people. Everyone believed that he would become a hero in the history of Moniyan, just like the martyrs of previous generations in Promenade of Heroes.
+
+However, few peoples’ lives are such smooth sailing. Just when people thought that a star was about to rise, a blow soon befell Tigreal. In The Barren Lands, in a battle launched to completely drive the Abyss demons, who had been holding the area for a long time, back underground, Tigreal served as the commander of the Second Regiment in an army that was composed of the Light's Order and the Imperial Border Guard. He was deployed on the left flank of the battlefield, and launched an attack on the demon army. However, due to a mistake by the command center, the Second Regiment went in deep alone and was besieged by the demon army.
+
+Subsequently, the command center ordered the Second Regiment to leave some of the soldiers behind to bring up the rear and disperse to break through the envelopment. At this time, Tigreal was determined to live or die with his troops, but the elderly and experienced deputy Roland stopped Tigreal and made him retreat with the main force that he was commanding, while he and a small number of fighters would hold up the enemy. On the premise of retaining some effective soldiers, Tigreal reluctantly led the troops to withdraw.
+
+After the battle, the demon army, which had long been entrenched where the southern part of the empire met the Barren Lands, was completely wiped out, but only the Second Regiment had suffered heavy casualties, with the unit that remained in place to hold up the enemy having been totally annihilated. Looking at the corpses and blood all over the ground, Tigreal felt full of guilt for the decision he made.
+
+After this battle, in order to cover up their mistakes, the high-levels of the Knights refused to give the soldiers of the Second Regiment the honor they deserved, and called these soldiers ""disobedient"" because they were greedy for merit and this led to unnecessary sacrifice. Afterwards, they tried to use medals and promotions as a way of tempting Tigreal to keep silent. Feeling the stress of the unsuccessful struggle and pressure from the family, Tigreal left Moniyan and came to the cold Northern Vale. In the icy and snowy north, Tigreal established a deep friendship with the rugged Northern Vale tribes, and more importantly, by fighting side by side again and again, Tigreal realized that as a knight, the life of a companion is more important than the outcome of a battle: because we choose to fight to protect everyone around us. If fighting only means sacrifice, then victory is meaningless.
+
+After that, Tigreal returned to Moniyan, returned to the Knights of Light, and became the leader of the Knights over the years, guarding everything in Moniyan with determination and bravery day after day. In folklore, as long as there is a place where darkness invades, there will be the fearless Warrior of Dawn to lead everyone in driving away the darkness."
 
 **How much is a boost on Tigreal?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -411,7 +383,7 @@ Tier B, #67 of 133 heroes and #12 among tanks. The tier counts how often the her
 
 What is the best build for Tigreal?
 
-The most popular ranked build: Fleeting Time, Dominance Ice and Athena's Shield as core items, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast, and Flicker. It wins 48.38% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.38% of matches.
 
 When was Tigreal last changed?
 

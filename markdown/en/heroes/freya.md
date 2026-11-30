@@ -1,5 +1,5 @@
 ---
-title: "Freya MLBB: build, combos and counters | MLBB Boost"
+title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
 description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.04% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 11.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#5**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#3**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Freya build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▲_Bufftest serverFreya clears creeps faster. The developers want to strengthen her EXP Lane and jungle play.](https://boostmlbb.ru/en/patches/test/2-2-36.html#freya)[**Patch 2.2.23**November 11, 2026_▲_BuffTo help Freya shine in the Exp Lane, we've increased her strength outside of her Ultimate while reducing how frequently she can use it.](https://boostmlbb.ru/en/patches/2-2-23.html#freya)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Freya build
 
--   [Best MLBB junglers**3 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB fighters**2 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1anti burst, burstBuild 2standardBuild 3standard
 
-## Build
+### EXP · anti burst, burst
 
-Build 1Build 2Build 3
+11,050 gold · patch 2.2.23
 
-Win rate
-
-60.0%
-
-Pick rate
-
-7.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Fighter
     War Cry
 
 
-Win rate
+#### Battle spell
 
-60.3%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-5.7%
+### EXP · standard
 
-#### Core items
+11,430 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Rose Gold Meteor
-
-
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 
 #### Emblem and talents
 
@@ -186,65 +152,93 @@ Fighter
     War Cry
 
 
-Win rate
+#### Battle spell
 
-59.5%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-2.0%
+### Jungle · standard
 
-#### Core items
+12,210 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20012.webp)
 
-Fighter
+Marksman
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Festival of Blood
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Pro Freya builds
+
+What MPL players bought in recent games.
+
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **6.5**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **5.3**KDA
+
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **1.5**KDA
 
 
 ## How to play Freya
@@ -276,14 +270,12 @@ Use Freya's 1st Skill to close the gap on enemies and knock them Airborne while 
 
 Stronger early: 57.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.1**10–12
-2.  **52.0**12–14
-3.  **49.4**14–16
-4.  **48.9**16–18
-5.  **48.1**18–20
-6.  **49.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **57.1**10–12 min
+2.  **52.0**12–14 min
+3.  **49.4**14–16 min
+4.  **48.9**16–18 min
+5.  **48.1**18–20 min
+6.  **49.0**20+ min
 
 ### Level-up priority
 
@@ -433,17 +425,50 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 [![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
+### Best teammates for Freya
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Yve+2.7%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/harith.webp)Harith+2.1%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/chip.webp)Chip+2.0%](https://boostmlbb.ru/en/heroes/chip.html)
+
 ## Freya skins
 
 [![](/images/skins/cards/freya/galactic-vanquisher.webp)Galactic VanquisherSupreme · 2024](https://boostmlbb.ru/en/skins/freya/galactic-vanquisher.html)[![](/images/skins/cards/freya/s-a-b-e-r-manhunter.webp)S.A.B.E.R. ManhunterDeluxe · 2022](https://boostmlbb.ru/en/skins/freya/s-a-b-e-r-manhunter.html)[![](/images/skins/cards/freya/raven-shogun.webp)Raven ShogunDeluxe · 2020](https://boostmlbb.ru/en/skins/freya/raven-shogun.html)[![](/images/skins/cards/freya/christmas-carnival.webp)Christmas CarnivalExceptional · 2018](https://boostmlbb.ru/en/skins/freya/christmas-carnival.html)[![](/images/skins/cards/freya/gladiator.webp)GladiatorCommon · 2018](https://boostmlbb.ru/en/skins/freya/gladiator.html)[![](/images/skins/cards/freya/dragon-hunter.webp)Dragon HunterExceptional · 2017](https://boostmlbb.ru/en/skins/freya/dragon-hunter.html)[![](/images/skins/cards/freya/war-angel.webp)War AngelExquisite · 2017](https://boostmlbb.ru/en/skins/freya/war-angel.html)[![](/images/skins/cards/freya/beach-sweetheart.webp)Beach SweetheartExceptional · 2017](https://boostmlbb.ru/en/skins/freya/beach-sweetheart.html)[![](/images/skins/cards/freya/dark-rose.webp)Dark RoseCommon · 2017](https://boostmlbb.ru/en/skins/freya/dark-rose.html)
 
 [All 9 Freya skins: prices and how to get them](https://boostmlbb.ru/en/skins/freya.html)
 
-## Lore
+## Freya story
 
-> The Valkyrie who guards the Northern Vale.
+> I am a daughter of Northern Vale. I swear to protect it till my last breath.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/FreyaValkyrie?is_preview=1)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=22)
+The Valkyrie who guards the Northern Vale.
+
+Valkyries were distinguished and revered fighters among the warlike Northern Vale folks. The bravest and strongest female warriors in each tribe would be chosen to join their rank and take up the responsibility of guiding the spirits of fallen heroes into Valhalla and keeping the peace in Northern Vale. Becoming a Valkyrie would bring glory to everyone in the tribe, it was the greatest achievement one could ever dream for. But such a glory came with a price, and Valkyries had to make huge sacrifices for their privilege. “They shall never marry or bear children, they shall dedicate their entire live to the Northern Vale.”
+
+At first, such glory and burden did not belong to Freya. As far as Freya could remember, her elder sister Skuld was their tribe’s best hope. She was clever, decisive, brave and resilient. She could already defeat all the other warriors in their tribe when she was only sixteen years old. The high priest of the Martyr Shrine foresaw the future in a prophecy. “A female warrior, daughter of the Northern Vale, will one day lead this land to a new path.” Everyone believed that the kid in the prophecy was Skuld, so she kept training day and night, hoping that one day she could take up the mantle and bring a glorious future to her tribe and the Northern Vale.
+
+Unlike her sister Skuld, young Freya lived a carefree life. She was naughty, vigorous and curious. She admired her sister Skuld, believing that she could live happily ever after so long as her brilliant and lovingly sweet sister was with her. But her sister Skuld disagreed. She would always encourage Freya, saying that Freya would one day become the person who could lead their tribe and even all the Northern Vale folks.
+
+When Freya was twelve, Skuld passed the high priest’s trial, became an exalted Valkyrie of the Martyr Shrine, and left her homeland. Two years later, Freya sneaked out of the tribe by herself and headed to Martyr Shrine, the place where all Northern Vale folks were forbidden to visit. She missed her sister so much that she was dying to see Skuld.
+
+Her destiny was changed entirely that day. Outside of the Martyr Shrine, Freya was peeking at the Valkyries who were holding a transcendence ritual for the spirits of the dead. But inside this empty hall, a strange light caught Freya’s attention. Freya approached, and realized that it was a strange object floating above the altar. Its radiance encircled itself, like a giant light orb. It felt like there was a wonderful dreamland hidden in its light, calling Freya to come. Propelled by this mysterious force, Freya was unknowingly drawn to it, and reached out to touch the light orb floating above the altar.
+
+Suddenly, an immense amount of energy raged inside the orb, then broke free from the seal of the altar, rising straight toward the sky. What Freya didn’t know was that this orb, Heart of Aurora, was actually an ancient relic kept and worshiped by the Northern Vale for the past hundreds of years. But it also had another secret identity: it was the legendary Apocalypse Shard.
+
+After Freya accidentally touched it, the immense energy once contained within the Heart of Aurora got out of control and started to grow ever stronger. Should it exploded and spread, the entire Northern Vale would be swept away. This anomaly startled the priests and Valkyries outside. Facing this dire situation, the high priest told everyone that they had to jump into the energy field to be able to stop the energy from growing. Just as Freya was shocked and frozen by this terrible scene, a familiar and gentle figure appeared and hugged her from behind. Skuld emerged from the Valkyries, and gave her own sword and shield to Freya. Skuld smiled to her, then dived into the energy field.
+
+The lights became blinding, then everything stopped, and peace was restored in the hall of Valhalla. But after this accident, Skuld and the Heart of Aurora gone rogue both went missing, never to be found again. Freya was in deep sorrow, she blamed herself for this tragedy. The old high priest approached and caressed her forehead. He told Freya that Skuld had always had high hopes for her sister, she believed that Freya was the chosen one, she believed that Freya could lead Northern Vale to a different path.
+
+Devastated by the sense of guilt, Freya took up her sister's sword and shield along with her faith on her, and walked into the endless dark night. After years of training and extraordinary efforts, Freya finally became a Valkyrie at the age of twenty. She returned to the Martyr Shrine, took up her sister’s mantle, and kept watch for Northern Vale.
+
+Times flew by as Freya stood guard in coldness and snow as a Valkyrie. She had been to everywhere in Northern Vale over the years, reconciling conflicts and resolving difficulties for people. She gave everything she had to Northern Vale, like a caring elder sister.
+
+As Captain Bane and his Black Shark Pirates rose, the world of Northern Vale shifted. The merciless Captain Bane and his mortal enemy Franco fought each other fiercely along the coast shore, and the newfound traces of the “Heart of Aurora” drew lots of attentions. The news came: the endless conflict between Bane and Franco, the “Heart of Aurora” that sank into the bottom of ocean, the lurking darkness. She remembered the tragedy that happened years ago and deeply missed her sister. Everything was calling Freya, leading her toward the coast shore.
+
+There, she would find all the answers she sought, and she would protect her homeland at all cost as a Valkyrie of Northern Vale.
 
 **How much is a boost on Freya?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -473,7 +498,7 @@ Tier S, #5 of 133 heroes and #2 among fighters. The tier counts how often the he
 
 What is the best build for Freya?
 
-The most popular ranked build: Golden Staff, War Axe and Endless Battle as core items, the Fighter emblem with Thrill, Festival of Blood and War Cry, and Vengeance. It wins 60.00% of matches.
+A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immortality, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.00% of matches.
 
 When was Freya last changed?
 

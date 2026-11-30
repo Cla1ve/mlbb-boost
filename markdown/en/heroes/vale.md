@@ -1,5 +1,5 @@
 ---
-title: "Vale MLBB: build, combos and counters | MLBB Boost"
+title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
 description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 48.93% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#114**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#25**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Vale build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,123 +66,36 @@ Ban rate
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Vale[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_▲_BuffTo align with the adjustments to Mage attributes and Mana Costs, we've increased the early-game cooldown of Skill 2 and reduced the Ultimate's cooldown.](https://boostmlbb.ru/en/patches/2-1-61.html#vale)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Vale build
 
--   [Best MLBB mages**28 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**25 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1burst, pick-offBuild 2anti burstBuild 3control
 
-## Build
+### Mid · burst, pick-off
 
-Build 1Build 2Build 3
+11,990 gold · patch 2.2.23
 
-Win rate
-
-55.0%
-
-Pick rate
-
-6.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-Win rate
-
-52.0%
-
-Pick rate
-
-2.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -173,66 +103,41 @@ Pick rate
 
 Mage
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Thrill
+    Rupture
 
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Impure Rage
-
-
-Win rate
-
-55.1%
-
-Pick rate
-
-1.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
+    Lethal Ignition
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/3105.webp)
+Flicker
 
-    Glowing Wand
+### Mid · anti burst
 
+11,970 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Assassin
+Mage
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -246,6 +151,48 @@ Assassin
 
     Lethal Ignition
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · control
+
+11,990 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Vale
 
@@ -270,14 +217,12 @@ In the laning phase, use Vale's 2nd Skill to knock the opponent airborne, then f
 
 Stronger late: 52.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.1**10–12
-2.  **49.2**12–14
-3.  **50.7**14–16
-4.  **51.9**16–18
-5.  **52.3**18–20
-6.  **52.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **46.1**10–12 min
+2.  **49.2**12–14 min
+3.  **50.7**14–16 min
+4.  **51.9**16–18 min
+5.  **52.3**18–20 min
+6.  **52.0**20+ min
 
 ### Level-up priority
 
@@ -356,17 +301,34 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 
 [![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
+### Best teammates for Vale
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.5%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
+
 ## Vale skins
 
 [![](/images/skins/cards/vale/windborne-waltz.webp)Windborne WaltzExceptional · 2026](https://boostmlbb.ru/en/skins/vale/windborne-waltz.html)[![](/images/skins/cards/vale/gaara.webp)GaaraDeluxe · 2025](https://boostmlbb.ru/en/skins/vale/gaara.html)[![](/images/skins/cards/vale/keeper-of-the-winds.webp)Keeper of the WindsDeluxe · 2025](https://boostmlbb.ru/en/skins/vale/keeper-of-the-winds.html)[![](/images/skins/cards/vale/concerto-of-light.webp)Concerto of LightExquisite · 2024](https://boostmlbb.ru/en/skins/vale/concerto-of-light.html)[![](/images/skins/cards/vale/kannagi.webp)KannagiCommon · 2023](https://boostmlbb.ru/en/skins/vale/kannagi.html)[![](/images/skins/cards/vale/blizzard-storm.webp)Blizzard StormGrand · 2023](https://boostmlbb.ru/en/skins/vale/blizzard-storm.html)[![](/images/skins/cards/vale/supernal-tempest.webp)Supernal TempestExquisite · 2022](https://boostmlbb.ru/en/skins/vale/supernal-tempest.html)[![](/images/skins/cards/vale/soaring-devata.webp)Soaring DevataExceptional · 2021](https://boostmlbb.ru/en/skins/vale/soaring-devata.html)[![](/images/skins/cards/vale/cerulean-winds.webp)Cerulean WindsCommon · 2019](https://boostmlbb.ru/en/skins/vale/cerulean-winds.html)
 
 [All 9 Vale skins: prices and how to get them](https://boostmlbb.ru/en/skins/vale.html)
 
-## Lore
+## Vale story
 
-> The heir to Wind Fort, a wind mage.
+> Heir to Wind Fort, wind mage
 
-[Read the full story ↗](https://kazukiofficial.com/stories/vale)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=66)
+The heir to Wind Fort, a wind mage.
+
+A magician of Wind Fort and the only genius in the entire family who can change the form of wind magic at will. Once a close friend of Valir of Fire Throat. After the changes in the Land of Fire and Valir left his hometown, Vale has always adhered to the agreement he made with him, waiting for his return.
+
+\[“\]Valir, my beloved brother. You lost everything the day we made The pact. I'll see to it that the Fire Kingdom restores everything to the way it once was. Even if you still wish to avenge your cruel father, I do not blame you as long as you can cast away the storm within your heart. Nothing is as important as your happiness, not even my life.\[”\] Vale fell into deep contemplation as he wrote his letter to Valir. Those first few lines brought Vale back to the days of his youth, when he and Valir were the closest of friends.
+
+As Vale fell further into nostalgia, he remembered the day they met at a royal party. Ever since then, they both felt a strong affinity towards each other's magic. For a long time, Vale and Valir were inseparable. Together they left many memories in the Valley of the Winds, the Fire Kingdom and many other exotic lands. When unrest flooded the Fire Kingdom, Valir quickly made his leave. Only Vale knows exactly how much Valir sacrificed that day.
+
+As time went on, the day of The pact was coming soon. Vale's magical abilities to control winds had grown more sophisticated over the years. In fact, he was the only member of his family who could change the winds with magic. Yet, Vale had never shown his magic to anyone before. Vale waited and waited for the day of The pact to come. On that day, he would put on a spectacular display of wind magic for Valir. Vale believes that Valir will see his magic, remember the precious times they had together, and return how things were in their youth.
 
 **How much is a boost on Vale?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -396,7 +358,7 @@ Tier C, #114 of 133 heroes and #28 among mages. The tier counts how often the he
 
 What is the best build for Vale?
 
-The most popular ranked build: Genius Wand, Glowing Wand and Divine Glaive as core items, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition, and Flicker. It wins 54.96% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 54.96% of matches.
 
 When was Vale last changed?
 

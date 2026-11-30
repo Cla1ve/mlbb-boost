@@ -13,7 +13,8 @@ const OUT = path.join(root, 'content', 'heroes-academy.json');
 const LANE_API = { 'EXP Lane': 'exp', 'Gold Lane': 'gold', 'Mid Lane': 'mid', Jungle: 'jungle', Roam: 'roam' };
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const norm = text => String(text || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-const plain = html => String(html || '').replace(/<[^>]+>/g, '').replace(/\[[A-Z0-9]{2}/g, '').replace(/\]/g, '').replace(/\r/g, '').replace(/\n{3,}/g, '\n\n').trim();
+// Attribute icons in skill texts come as <1005> (HP), <1020> (Physical Attack)...: kept as ⟦1005⟧ for the pages to show.
+const plain = html => String(html || '').replace(/<(\d{4})>/g, '⟦$1⟧').replace(/<[^>]+>/g, '').replace(/\[[A-Z0-9]{2}/g, '').replace(/\]/g, '').replace(/\r/g, '').replace(/\n{3,}/g, '\n\n').trim();
 const cdn = url => { try { const u = new URL(url); return u.hostname === 'wsrv.nl' ? u.searchParams.get('url') : url; } catch { return url; } };
 
 async function get(pathname, tries = 3) {

@@ -1,5 +1,5 @@
 ---
-title: "Матильда MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 43,96% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
@@ -27,9 +27,26 @@ D
 
 0,2%
 
+Мифическая слава, 7 дней
+
+-   [**№128**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№28**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№31**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Матильду[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ D
 4.  **45,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **43,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#mathilda)[**Патч 2.1.88**17 июня 2026_▲_БаффУсилен урон в середине и конце матча, оптимизированы затраты маны на навыки.](https://boostmlbb.ru/patches/2-1-88.html#mathilda)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
-### Места в рейтингах
+## Сборка на Матильду
 
--   [Лучшие убийцы MLBB**28 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие роумеры MLBB**31 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1против лечения, живучестьСборка 2Острый удар, взрывной уронСборка 3Благосклонность
 
-## Сборка
+### Роум · против лечения, живучесть
 
-Сборка 1Сборка 2Сборка 3
+10 610 золота · патч 2.2.23
 
-Победы
-
-52,4%
-
-Выбор
-
-8,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-53,2%
-
-Выбор
-
-3,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +116,52 @@ D
     Квантовый заряд
 
 
-Победы
-
-50,0%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Роум · Острый удар, взрывной урон
+
+11 710 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+### Роум · Благосклонность
+
+10 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -242,9 +177,35 @@ D
 
     Благословение природы
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Нечестивая ярость
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Сборки профи на Матильду
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Owgwen**Team Falcons
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Кольцо героя](/images/mlbb/items/1205.webp "Кольцо героя")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Фокус-метка](/images/mlbb/talents/831.webp "Фокус-метка")
+
+    **11,0**KDA
 
 
 ## Как играть за Матильду
@@ -272,14 +233,12 @@ D
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **38,5**10–12
-2.  **42,2**12–14
-3.  **44,5**14–16
-4.  **46,9**16–18
-5.  **48,2**18–20
-6.  **49,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **38,5**10–12 мин
+2.  **42,2**12–14 мин
+3.  **44,5**14–16 мин
+4.  **46,9**16–18 мин
+5.  **48,2**18–20 мин
+6.  **49,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -369,17 +328,24 @@ D
 
 [![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
+### С кем Матильда выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/kalea.webp)Калеа+4,6%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Атлас+3,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,4%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Одетта+2,6%](https://boostmlbb.ru/heroes/odette.html)
+
 ## Скины Матильды
 
 [![](/images/skins/cards/mathilda/arcane-verdict.webp)Тайный вердиктИсключительный · 2026](https://boostmlbb.ru/skins/mathilda/arcane-verdict.html)[![](/images/skins/cards/mathilda/dreambound-pixie.webp)Пикси сновиденийДелюкс · 2025](https://boostmlbb.ru/skins/mathilda/dreambound-pixie.html)[![](/images/skins/cards/mathilda/dream-groove.webp)Ритм мечтыИсключительный · 2022](https://boostmlbb.ru/skins/mathilda/dream-groove.html)[![](/images/skins/cards/mathilda/floral-crown.webp)Цветочная коронаОбычный · 2021](https://boostmlbb.ru/skins/mathilda/floral-crown.html)[![](/images/skins/cards/mathilda/unrestrained-delight.webp)Безу­держный восторгОбычный · 2020](https://boostmlbb.ru/skins/mathilda/unrestrained-delight.html)
 
 [Все 5 скинов Матильды: цены и как получить](https://boostmlbb.ru/skins/mathilda.html)
 
-## История
+## История Матильды
 
-> Храбрая девушка, которая не боится превосходящих сил.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Mathilda)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=102)
+Храбрая девушка, которая не боится превосходящих сил.
 
 **Сколько стоит буст на герое «Матильда»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -409,7 +375,7 @@ D
 
 Какая сборка на Матильду лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья», эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Нечестивая ярость» и заклинание «Восстановление». С ней выигрывают 52,44% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Господство льда» и «Оракул»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 52,44% матчей.
 
 Когда последний раз меняли Матильду?
 

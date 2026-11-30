@@ -1,5 +1,5 @@
 ---
-title: "Тэризла MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,94% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№108**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Тэризлу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Тэризлу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#terizla)[**Патч 2.1.67**22 апреля 2026_▲_БаффМы убрали у Тэризлы ману — навыки теперь бесплатны. Больше не будет неловких ситуаций «ОЗ полные, маны нет», играть станет удобнее.](https://boostmlbb.ru/patches/2-1-67.html#terizla)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Тэризлу
 
--   [Лучшие бойцы MLBB**34 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие танки MLBB**19 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+Сборка 1живучестьСборка 2против лечения, вампиризмСборка 3стандарт
 
-## Сборка
+### Опыт · живучесть
 
-Сборка 1Сборка 2Сборка 3
+10 910 золота · патч 2.2.23
 
-Победы
-
-57,1%
-
-Выбор
-
-14,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,58 @@ C
     Отвага
 
 
-Победы
+#### Заклинание
 
-59,5%
+![](/images/mlbb/spells/20190.webp)
 
-Выбор
+Месть
 
-5,1%
+### Опыт · против лечения, вампиризм
 
-#### Основные предметы
+11 300 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-    ![](/images/mlbb/items/2013.webp)
+#### Эмблема и таланты
 
-    Топор войны
+![](/images/mlbb/emblems/20007.webp)
 
+Эмблема бойца
 
+-   ![](/images/mlbb/talents/811.webp)
 
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
+    Ловкость
 
-    ![](/images/mlbb/items/3206.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Господство льда
+    Кровавое пиршество
 
+-   ![](/images/mlbb/talents/731.webp)
 
+    Отвага
 
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · стандарт
+
+11 440 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -186,66 +188,11 @@ C
     Отвага
 
 
-Победы
-
-57,0%
-
-Выбор
-
-3,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Шипованная броня
-
-
-
-    ](https://boostmlbb.ru/items/blade-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
+Вспышка
 
 ## Как играть за Тэризлу
 
@@ -270,14 +217,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 55,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,7**10–12
-2.  **53,7**12–14
-3.  **51,7**14–16
-4.  **48,9**16–18
-5.  **47,7**18–20
-6.  **47,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **55,7**10–12 мин
+2.  **53,7**12–14 мин
+3.  **51,7**14–16 мин
+4.  **48,9**16–18 мин
+5.  **47,7**18–20 мин
+6.  **47,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +240,7 @@ C
 
 Тэризла получает 1% доп. снижения урона (до 20 (+1 × ур. героя)%) за кажд. 2.5% потерянных ОЗ.
 
-Он не может получать дополнительную скорость атаки и будет преобразовывать каждый 1% доп. скорости атаки в 1 ед. .
+Он не может получать дополнительную скорость атаки и будет преобразовывать каждый 1% доп. скорости атаки в 1 ед. физ. атака.
 
 1-й навык
 
@@ -305,7 +250,7 @@ C
 
 Тэризла бьет молотом по земле, отправляя вперед разлом, который наносит 300 (+80% дополнительной физической атаки) единиц физического урона. При попадании в первую цель разлом впивается в нее, замедляя на 15%. Тэризла также получает 15% скорости передвижения на 3.5 сек.
 
-Затем разлом взрывается, нанося 300 (+80% дополнительной физической атаки) (+20% от потерянных цели) единиц физического урона.
+Затем разлом взрывается, нанося 300 (+80% дополнительной физической атаки) (+20% от потерянных ОЗ цели) единиц физического урона.
 
 2-й навык
 
@@ -360,17 +305,24 @@ C
 
 [![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
+### С кем Тэризла выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
+
 ## Скины Тэризлы
 
 [![](/images/skins/cards/terizla/soulblight-tyrant.webp)Тиран порчи душИзысканный · 2025](https://boostmlbb.ru/skins/terizla/soulblight-tyrant.html)[![](/images/skins/cards/terizla/flames-of-judgement.webp)Пламя судаДелюкс · 2024](https://boostmlbb.ru/skins/terizla/flames-of-judgement.html)[![](/images/skins/cards/terizla/rustwreck.webp)Ржавая развалинаОбычный · 2023](https://boostmlbb.ru/skins/terizla/rustwreck.html)[![](/images/skins/cards/terizla/flare.webp)ВспышкаОбычный · 2023](https://boostmlbb.ru/skins/terizla/flare.html)[![](/images/skins/cards/terizla/hammer-giant.webp)Великан с молотомИсключительный · 2020](https://boostmlbb.ru/skins/terizla/hammer-giant.html)[![](/images/skins/cards/terizla/abyss-guard.webp)Страж бездныОбычный · 2019](https://boostmlbb.ru/skins/terizla/abyss-guard.html)
 
 [Все 6 скинов Тэризлы: цены и как получить](https://boostmlbb.ru/skins/terizla.html)
 
-## История
+## История Тэризлы
 
-> Некогда эксцентричный талантливый кузнец, ставший мстителем Бездны.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Terizla)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=82)
+Некогда эксцентричный талантливый кузнец, ставший мстителем Бездны.
 
 **Сколько стоит буст на герое «Тэризла»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -400,7 +352,7 @@ C
 
 Какая сборка на Тэризлу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Крылья королевы» и «Оракул», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага» и заклинание «Вспышка». С ней выигрывают 57,11% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Сияющая броня»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 57,11% матчей.
 
 Когда последний раз меняли Тэризлу?
 

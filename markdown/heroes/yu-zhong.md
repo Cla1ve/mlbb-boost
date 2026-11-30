@@ -1,5 +1,5 @@
 ---
-title: "Чонг MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,75% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,3%
 
+Мифическая слава, 7 дней
+
+-   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Чонга[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+6.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20070.webp)Окаменение
 
 ### Характеристики
 
@@ -49,122 +65,36 @@ B
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Чонга[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#yu-zhong)[**Патч 2.1.47**28 января 2026_▼_НерфНемного снижено его превосходство в начале и середине матча.](https://boostmlbb.ru/patches/2-1-47.html#yu-zhong)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
-### Места в рейтингах
+## Сборка на Чонга
 
--   [Лучшие бойцы MLBB**12 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3урон
 
-## Сборка
+### Опыт · вампиризм
 
-Сборка 1Сборка 2Сборка 3
+11 010 золота · патч 2.2.23
 
-Победы
-
-55,1%
-
-Выбор
-
-6,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
-
-
-Победы
-
-61,0%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +115,58 @@ B
     Боевой клич
 
 
-Победы
+#### Заклинание
 
-59,4%
+![](/images/mlbb/spells/20070.webp)
 
-Выбор
+Окаменение
 
-2,4%
+### Опыт · против лечения, живучесть
 
-#### Основные предметы
+11 040 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
-    ![](/images/mlbb/items/3009.webp)
+#### Эмблема и таланты
 
-    Удар охотника
+![](/images/mlbb/emblems/20007.webp)
 
+Эмблема бойца
 
+-   ![](/images/mlbb/talents/111.webp)
 
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
+    Трепет
 
-    ![](/images/mlbb/items/2013.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Топор войны
+    Кровавое пиршество
 
+-   ![](/images/mlbb/talents/133.webp)
 
+    Боевой клич
 
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · урон
+
+11 190 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +185,31 @@ B
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Сборки профи на Чонга
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Shogun**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **8,5**KDA
 
 
 ## Как играть за Чонга
@@ -274,14 +240,12 @@ B
 
 Сила ровная всю игру, от 48,0% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,0**10–12
-2.  **49,3**12–14
-3.  **50,0**14–16
-4.  **49,6**16–18
-5.  **49,0**18–20
-6.  **48,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,0**10–12 мин
+2.  **49,3**12–14 мин
+3.  **50,0**14–16 мин
+4.  **49,6**16–18 мин
+5.  **49,0**18–20 мин
+6.  **48,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -300,7 +264,7 @@ B
 
 Чонг применяет частицу Ша к вражеским героям каждый раз, когда наносит им урон.
 
-Частица Ша извергается, когда на цели накапливается 5 зарядов. Потом она начинает расходовать 1 заряд кажд. 0.4 сек., чтобы нанести цели физический урон, равный 20 (+20% дополнительной физической атаки) (+2.5% от ). Каждый израсходованный заряд восстанавливает 6% от Чонга. Чонг также получает 30% скорости передвижения на 3 сек.
+Частица Ша извергается, когда на цели накапливается 5 зарядов. Потом она начинает расходовать 1 заряд кажд. 0.4 сек., чтобы нанести цели физический урон, равный 20 (+20% дополнительной физической атаки) (+2.5% от макс. ОЗ). Каждый израсходованный заряд восстанавливает 6% от макс. ОЗ Чонга. Чонг также получает 30% скорости передвижения на 3 сек.
 
 1-й навык
 
@@ -336,7 +300,7 @@ B
 
 Перезарядка **85 с**
 
-После 0.6 сек. подготовки Чонг принимает форму Черного дракона. На время до 7 сек. он не может использовать другие навыки, но может свободно передвигаться и отбрасывать вражеских героев на своем пути, нанося 180 (+80% общей физической атаки) единиц физического урона. Он также получает 1000 (+200% дополнительной физической атаки) , становится невосприимчивым к эффектам контроля и игнорирует препятствия в этой форме.
+После 0.6 сек. подготовки Чонг принимает форму Черного дракона. На время до 7 сек. он не может использовать другие навыки, но может свободно передвигаться и отбрасывать вражеских героев на своем пути, нанося 180 (+80% общей физической атаки) единиц физического урона. Он также получает 1000 (+200% дополнительной физической атаки) ОЗ, становится невосприимчивым к эффектам контроля и игнорирует препятствия в этой форме.
 
 После выхода из формы Черного дракона Чонг входит в форму драгоноида, увеличивая дальность всех своих навыков на 10 сек.
 
@@ -370,17 +334,24 @@ B
 
 [![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
+### С кем Чонг выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,5%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,3%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Сан+2,2%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,5%](https://boostmlbb.ru/heroes/alice.html)
+
 ## Скины Чонга
 
 [![](/images/skins/cards/yu-zhong/cosmic-dragon.webp)Косми­ческий драконГрандиозный · 2023](https://boostmlbb.ru/skins/yu-zhong/cosmic-dragon.html)[![](/images/skins/cards/yu-zhong/dragon-s-shade.webp)Тень драконаДелюкс · 2023](https://boostmlbb.ru/skins/yu-zhong/dragon-s-shade.html)[![](/images/skins/cards/yu-zhong/exorcist-yu-zhong.webp)Экзорцист ЧонгГрандиозный · 2022](https://boostmlbb.ru/skins/yu-zhong/exorcist-yu-zhong.html)[![](/images/skins/cards/yu-zhong/blood-serpent.webp)Кровавый змейИзысканный · 2021](https://boostmlbb.ru/skins/yu-zhong/blood-serpent.html)[![](/images/skins/cards/yu-zhong/biohazard.webp)БиоугрозаИсключительный · 2020](https://boostmlbb.ru/skins/yu-zhong/biohazard.html)[![](/images/skins/cards/yu-zhong/emerald-dragon.webp)Изумрудный драконОбычный · 2020](https://boostmlbb.ru/skins/yu-zhong/emerald-dragon.html)
 
 [Все 6 скинов Чонга: цены и как получить](https://boostmlbb.ru/skins/yu-zhong.html)
 
-## История
+## История Чонга
 
-> Чонг, реинкарнация Черного дракона, намерен завоевать и объединить Речную долину Кадиа и привести ее в эпоху процветания.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Yu_Zhong)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=95)
+Чонг, реинкарнация Черного дракона, намерен завоевать и объединить Речную долину Кадиа и привести ее в эпоху процветания.
 
 **Сколько стоит буст на герое «Чонг»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -410,7 +381,7 @@ B
 
 Какая сборка на Чонга лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Удар охотника» и «Крылья королевы», эмблема бойца с талантами «Разрыв», «Кровавое пиршество» и «Боевой клич» и заклинание «Окаменение». С ней выигрывают 55,13% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Оракул», «Крылья королевы», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 55,13% матчей.
 
 Когда последний раз меняли Чонга?
 

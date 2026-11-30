@@ -1,5 +1,5 @@
 ---
-title: "Grock MLBB: build, combos and counters | MLBB Boost"
+title: "Grock MLBB guide: build, combos and counters | MLBB Boost"
 description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 45.92% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/grock.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#119**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#28**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Grock build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Grock[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_◆_AdjustedSlightly reduced the hero's early-to-mid game survivability but increased mid-to-late game survivability to adapt to the Roaming hero attribute adjustments.](https://boostmlbb.ru/en/patches/2-1-88.html#grock)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
-### Places in the rankings
+## Grock build
 
--   [Best MLBB fighters**40 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB tanks**21 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**28 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1Dire Hit, durabilityBuild 2EncourageBuild 3burst
 
-## Build
+### Roam · Dire Hit, durability
 
-Build 1Build 2Build 3
+11,030 gold · patch 2.2.23
 
-Win rate
-
-51.0%
-
-Pick rate
-
-7.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Radiant Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 #### Emblem and talents
 
@@ -126,47 +117,16 @@ Tank
     Concussive Blast
 
 
-Win rate
+### Roam · Encourage
 
-54.4%
+11,370 gold · patch 2.2.23
 
-Pick rate
-
-4.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Blade Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-armor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -187,65 +147,40 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-54.0%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.8%
+### EXP · burst
 
-#### Core items
+11,270 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Antique Cuirass
-
-
-
-    ](https://boostmlbb.ru/en/items/antique-cuirass.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Tank
+Assassin
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Agility
+    Rupture
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Wilderness Blessing
+    Master Assassin
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Concussive Blast
+    Killing Spree
 
 
 ## How to play Grock
@@ -276,14 +211,12 @@ In small skirmishes,use Grock's 2nd Skill to knock the enemy toward him,then use
 
 Stronger late: 49.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.9**10–12
-2.  **45.6**12–14
-3.  **47.0**14–16
-4.  **47.9**16–18
-5.  **48.7**18–20
-6.  **49.3**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **43.9**10–12 min
+2.  **45.6**12–14 min
+3.  **47.0**14–16 min
+4.  **47.9**16–18 min
+5.  **48.7**18–20 min
+6.  **49.3**20+ min
 
 ### Level-up priority
 
@@ -299,9 +232,9 @@ Passive
 
 ### Bastion of Stone
 
-Grock gains a shield equal to 14% and empowers the next Basic Attack to deal 4 (+2% Total Physical Defense)% target's Physical Damage (capped at 300 (+20 × hero level) against non-hero units). Cooldown: 18s - 12s (decreases with level). This cooldown is reduced by 200% when near terrain.
+Grock gains a shield equal to 14% HP and empowers the next Basic Attack to deal 4 (+2% Total Physical Defense)% target's HP Physical Damage (capped at 300 (+20 × hero level) against non-hero units). Cooldown: 18s - 12s (decreases with level). This cooldown is reduced by 200% when near terrain.
 
-Grock's skills cannot be interrupted, and he gains 30 (+6 × hero level)% extra while the shield is active.
+Grock's skills cannot be interrupted, and he gains 30 (+6 × hero level)% extra Physical Defense while the shield is active.
 
 Skill 1
 
@@ -309,7 +242,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Grock strikes forward with massive force, dealing 240 (+100% Extra Physical Attack) Physical Damage. Enemies with obstacles behind them are knocked back into the obstacle, knocked airborne, and take 4 (+2% Total Physical Defense)% extra Physical Damage (capped at 300 (+20 × hero level) against non-hero units). If there are no obstacles behind, enemies are only knocked back slightly.
+Grock strikes forward with massive force, dealing 240 (+100% Extra Physical Attack) Physical Damage. Enemies with obstacles behind them are knocked back into the obstacle, knocked airborne, and take 4 (+2% Total Physical Defense)% HP extra Physical Damage (capped at 300 (+20 × hero level) against non-hero units). If there are no obstacles behind, enemies are only knocked back slightly.
 
 Skill 2
 
@@ -365,17 +298,50 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 
 [![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
+### Best teammates for Grock
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/natalia.webp)Natalia+2.1%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Saber+2.0%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.7%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
+
 ## Grock skins
 
 [![](/images/skins/cards/grock/tremor-of-the-deep.webp)Tremor of the Deep2026](https://boostmlbb.ru/en/skins/grock/tremor-of-the-deep.html)[![](/images/skins/cards/grock/codename-rhino.webp)Codename: RhinoDeluxe · 2020](https://boostmlbb.ru/en/skins/grock/codename-rhino.html)[![](/images/skins/cards/grock/ancient-golem.webp)Ancient GolemCommon · 2019](https://boostmlbb.ru/en/skins/grock/ancient-golem.html)[![](/images/skins/cards/grock/v-e-n-o-m-monitor-lizard.webp)V.E.N.O.M. Monitor LizardDeluxe · 2019](https://boostmlbb.ru/en/skins/grock/v-e-n-o-m-monitor-lizard.html)[![](/images/skins/cards/grock/iceland-golem.webp)Iceland GolemExceptional · 2019](https://boostmlbb.ru/en/skins/grock/iceland-golem.html)[![](/images/skins/cards/grock/wasteland-psycho.webp)Wasteland PsychoExceptional · 2018](https://boostmlbb.ru/en/skins/grock/wasteland-psycho.html)[![](/images/skins/cards/grock/castle-guard.webp)Castle GuardCommon · 2018](https://boostmlbb.ru/en/skins/grock/castle-guard.html)[![](/images/skins/cards/grock/grave-guardian.webp)Grave GuardianCommon · 2017](https://boostmlbb.ru/en/skins/grock/grave-guardian.html)
 
 [All 8 Grock skins: prices and how to get them](https://boostmlbb.ru/en/skins/grock.html)
 
-## Lore
+## Grock story
 
-> Stone man awakened from sleep.
+> Stone man awakened from sleep
 
-[Read the full story ↗](https://kazukiofficial.com/stories/grock)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=44)
+Stone man awakened from sleep.
+
+Through the morning mists of the Land of Dawn strides the towering Fortress Titan, pausing to listen as migrating birds share tales from distant shores. Though it has weathered countless ages as the last creation of the Ancient Ones, it still sees the world with the wonderment of a child. Upon its shoulders rests a broken castle tower—a most unlikely weapon—while the very stones of its composition were a record of the Ancient Ones' brave defiance across these lands. It roams the Land of Dawn in an endless quest, seeking both its creators and kindred spirits who will carry on the legacy of the Ancients.
+
+When the magical veins of ore resonated for the thousandth time, Master Thoth, a mage who could read the rocks and ley lines, implanted a mysterious Thunder Core into a stone embryo. And thus, a new being, the stone golem, was born. This newly awakened life was named "Grock" by Thoth—just one of countless wonders created by him and his companions.
+
+As the war between Light and Darkness intensified, life throughout the universe became mere sacrifices in their feud. However, a handful of angels and demons, guided by the Goddess of Twilight, began working to save all living beings. They would later become known as the "Ancient Ones." Master Thoth was one of them.
+
+Grock did not forget those many years when the Ancient Ones came and went through their castle. They held long talks in the night and exchanged silent gazes in the morning mist. Those were their final years of peace.
+
+Grock did not forget his teacher's words: "You must never forget the power of life in this world, just as the trees should never forget the rain." Master Thoth told Grock that whenever it became confused, it should not hurry, but instead remember, for time stands on stone's side. Young Grock did not yet understand why the Ancient Ones' elders would always grasp their weapons in silence towards the night sky. It only knew that the stars above the castle changed with the seasons, and when winter snow bent the pine branches, the scent of rock honey from the kitchen would warm the entire ley line.
+
+Grock did not forget that lightless morning. Master Thoth surveyed the situation and said: "Stay and protect this home until you grow strong." He then turned and left the castle. The sun did not rise for many days after. The land trembled as massive clouds of dust shrouded the sky, only to be torn apart by mighty forces high above. Cracks appeared all across the castle walls, but after many days, all fell silent.
+
+Grock did not forget the peaceful years that followed. It did not witness the two gods being banished from this world during that war, nor did it know that life had once again taken center stage on this land. But it knew that many paths had been trodden through the forest, and chimney smoke would occasionally rise from distant places—it heard many stories about this land from the little birds, but these tales held no trace of its teacher or the other Ancient Ones.
+
+Grock did not forget the burning sunset that shattered the peace. The sturdy outer walls of the castle melted and burst apart. Countless twisted figures wielding obsidian blades charged into the castle shouting warcries, led by a huge monstrosity growling deeply as it searched for Grock. Their aura of fire and chaos frightened Grock, but with the castle in ruins, it had nowhere to hide. As a castle tower came crashing down, Grock instinctively caught it and swung at the invaders. After what seemed like an eternity, the creatures of lava and obsidian finally retreated. Grock watched them until they disappeared into the horizon. When Grock turned back, it saw only ruins. However, it was not aware that those ancient tales of brave defiance already had a new author.
+
+Where should it go? Grock did not forget its teacher's departing words: "Stay and protect this home until you grow strong." But the castle that was once home was gone, leaving only the tower in its hands. Grock had grown strong enough. Perhaps it was time to search for its teacher. With fragments of the castle merged into its body and the tower hoisted upon its shoulder, Grock set out to find Master Thoth.
+
+During its travels across the Land of Dawn, Grock encountered many beings with light in their eyes while the birds nestled in its tower kept Grock company. It carefully preserved all its memories within the stones.
+
+Even though Grock did not fully understand, it did not forget its teacher's saying: "Even when the tales have all been weathered away by time, the stones will not forget."
+
+"For time stands on the stones' side."
 
 **How much is a boost on Grock?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -405,7 +371,7 @@ Tier C, #119 of 133 heroes and #21 among tanks. The tier counts how often the he
 
 What is the best build for Grock?
 
-The most popular ranked build: Thunder Belt, Radiant Armor and Chastise Pauldron as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 51.00% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Radiant Armor, Guardian Helmet and Chastise Pauldron, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast. Ranked players who build Thunder Belt, Radiant Armor and Chastise Pauldron first win 51.00% of matches.
 
 When was Grock last changed?
 

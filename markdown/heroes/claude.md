@@ -1,5 +1,5 @@
 ---
-title: "Клауд MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Клауд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 48,39% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№50**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Клауда[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,183 +65,36 @@ B
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Клауда[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▼_НерфКлауд набирал пик силы раньше других стрелков. Поэтому мы изменили состав урона ультимейта: в начале и середине матча он слабее, в конце — без изменений.](https://boostmlbb.ru/patches/2-1-88.html#claude)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
-### Места в рейтингах
+## Сборка на Клауда
 
--   [Лучшие стрелки MLBB**9 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1стандартСборка 2контрольСборка 3живучесть
 
-## Сборка
+### Золото · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 980 золота · патч 2.2.23
 
-Победы
-
-53,5%
-
-Выбор
-
-3,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-Победы
-
-50,3%
-
-Выбор
-
-3,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-Победы
-
-53,7%
-
-Выбор
-
-2,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +113,147 @@ B
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Золото · контроль
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Золото · живучесть
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Клауда
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **1,5**KDA
+
+-   **Arfy**AE
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
+
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **11,0**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Филиппины, сезон 1825 октября 2026
+
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **10,0**KDA
+
+-   **Domeng**Aurora Gaming
+
+    MPL Филиппины, сезон 1824 октября 2026
+
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **14,0**KDA
 
 
 ## Как играть за Клауда
@@ -271,14 +281,12 @@ B
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 50,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,6**10–12
-2.  **49,5**12–14
-3.  **50,1**14–16
-4.  **50,5**16–18
-5.  **49,2**18–20
-6.  **49,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **45,6**10–12 мин
+2.  **49,5**12–14 мин
+3.  **50,1**14–16 мин
+4.  **50,5**16–18 мин
+5.  **49,2**18–20 мин
+6.  **49,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -378,17 +386,24 @@ B
 
 [![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
+### С кем Клауд выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+2,9%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,2%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,1%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/aamon.webp)Эймон+1,0%](https://boostmlbb.ru/heroes/aamon.html)
+
 ## Скины Клауда
 
 [![](/images/skins/cards/claude/mecha-dragon.webp)МехадраконИзысканный · 2025](https://boostmlbb.ru/skins/claude/mecha-dragon.html)[![](/images/skins/cards/claude/cosmic-blaze.webp)Косми­ческое пламяГрандиозный · 2024](https://boostmlbb.ru/skins/claude/cosmic-blaze.html)[![](/images/skins/cards/claude/challenger-s-spark.webp)Искра претен­дентаДелюкс · 2024](https://boostmlbb.ru/skins/claude/challenger-s-spark.html)[![](/images/skins/cards/claude/heart-aflame.webp)Пылающее сердцеДелюкс · 2024](https://boostmlbb.ru/skins/claude/heart-aflame.html)[![](/images/skins/cards/claude/blazing-trace.webp)Пылающий следДелюкс · 2024](https://boostmlbb.ru/skins/claude/blazing-trace.html)[![](/images/skins/cards/claude/earth-s-mightiest.webp)Сильнейший на ЗемлеИсключительный · 2024](https://boostmlbb.ru/skins/claude/earth-s-mightiest.html)[![](/images/skins/cards/claude/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2024](https://boostmlbb.ru/skins/claude/christmas-carnival.html)[![](/images/skins/cards/claude/lifeguard.webp)Спаса­тельницаИсключительный · 2024](https://boostmlbb.ru/skins/claude/lifeguard.html)[![](/images/skins/cards/claude/golden-bullet.webp)Золотая пуляОбычный · 2022](https://boostmlbb.ru/skins/claude/golden-bullet.html)[![](/images/skins/cards/claude/bad-bro.webp)Плохой броГрандиозный · 2020](https://boostmlbb.ru/skins/claude/bad-bro.html)[![](/images/skins/cards/claude/plunderous-pirate.webp)Пират-грабительИсключительный · 2018](https://boostmlbb.ru/skins/claude/plunderous-pirate.html)
 
 [Все 11 скинов Клауда: цены и как получить](https://boostmlbb.ru/skins/claude.html)
 
-## История
+## История Клауда
 
-> Превосходный вор, не оставляющий следов.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Claude)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=65)
+Превосходный вор, не оставляющий следов.
 
 **Сколько стоит буст на герое «Клауд»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -418,7 +433,7 @@ B
 
 Какая сборка на Клауда лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Коса коррозии», «Меч охотника на демонов» и «Золотой посох», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Квантовый заряд» и заклинание «Очищение». С ней выигрывают 53,49% матчей.
+Полная сборка: «Сапоги воина», «Меч охотника на демонов», «Золотой посох», «Коса коррозии», «Губительный пулемет» и «Ветер природы»; эмблема бойца с талантами «Трепет», «Охотник за скидками» и «Квантовый заряд»; заклинание «Очищение». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 53,49% матчей.
 
 Когда последний раз меняли Клауда?
 

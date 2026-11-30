@@ -1,5 +1,5 @@
 ---
-title: "Арлотт MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 48,04% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 0,9%
 
+Мифическая слава, 7 дней
+
+-   [**№63**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№18**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Арлотта[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20070.webp)Окаменение
 
 ### Характеристики
 
@@ -49,184 +66,36 @@ B
 4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#arlott)[**Патч 2.1.30**4 ноября 2025_▼_НерфС защитной сборкой Арлотт наносил слишком много урона, поэтому мы немного снизили его базовый урон.](https://boostmlbb.ru/patches/2-1-30.html#arlott)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Арлотта
 
--   [Лучшие бойцы MLBB**18 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**13 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1стандартСборка 2живучестьСборка 3взрывной урон, ловляСборка 4стандарт
 
-## Сборка
+### Опыт · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 040 золота · патч 2.2.23
 
-Победы
-
-56,0%
-
-Выбор
-
-4,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-51,9%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-56,2%
-
-Выбор
-
-1,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +114,168 @@ B
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · живучесть
+
+11 270 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · взрывной урон, ловля
+
+10 400 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · стандарт
+
+10 970 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Сборки профи на Арлотта
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Sanford**Team Liquid PH
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **2,0**KDA
+
+-   **Sanford**Team Liquid PH
+
+    MPL Филиппины, сезон 189 октября 2026
+
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **12,0**KDA
+
+-   **Karss**NAVI
+
+    MPL Индонезия, сезон 1819 сентября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Шипованная броня](/images/mlbb/items/2207.webp "Шипованная броня")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **4,3**KDA
 
 
 ## Как играть за Арлотта
@@ -273,14 +304,12 @@ B
 
 Сильнее в начале: на 12–14 минутах выигрывает 49,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **48,8**10–12
-2.  **49,3**12–14
-3.  **48,8**14–16
-4.  **48,0**16–18
-5.  **47,0**18–20
-6.  **46,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,8**10–12 мин
+2.  **49,3**12–14 мин
+3.  **48,8**14–16 мин
+4.  **48,0**16–18 мин
+5.  **47,0**18–20 мин
+6.  **46,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -363,17 +392,24 @@ B
 
 [![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
+### С кем Арлотт выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/chip.webp)Чип+5,1%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,4%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/aulus.webp)Аулус+2,3%](https://boostmlbb.ru/heroes/aulus.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,9%](https://boostmlbb.ru/heroes/alice.html)
+
 ## Скины Арлотта
 
 [![](/images/skins/cards/arlott/aeon-of-twilight.webp)Эон сумерекИзысканный · 2025](https://boostmlbb.ru/skins/arlott/aeon-of-twilight.html)[![](/images/skins/cards/arlott/fury-of-the-deep.webp)Ярость глубинИсключительный · 2023](https://boostmlbb.ru/skins/arlott/fury-of-the-deep.html)[![](/images/skins/cards/arlott/wandering-spear.webp)Странствующее копьёОбычный · 2023](https://boostmlbb.ru/skins/arlott/wandering-spear.html)
 
 [Все 3 скина Арлотта: цены и как получить](https://boostmlbb.ru/skins/arlott.html)
 
-## История
+## История Арлотта
 
-> Наполовину человек, наполовину демон, вооруженный двумя копьями. Жаждет отомстить как Церкви, так и демонам.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Arlott)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=120)
+Наполовину человек, наполовину демон, вооруженный двумя копьями. Жаждет отомстить как Церкви, так и демонам.
 
 **Сколько стоит буст на герое «Арлотт»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -403,7 +439,7 @@ B
 
 Какая сборка на Арлотта лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Трезубец», «Пронзающий небеса» и «Злобный рык», эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Смертельное воспламенение» и заклинание «Окаменение». С ней выигрывают 56,05% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 56,05% матчей.
 
 Когда последний раз меняли Арлотта?
 

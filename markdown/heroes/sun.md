@@ -1,5 +1,5 @@
 ---
-title: "Сан MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 53,03% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 59,9%
 
+Мифическая слава, 7 дней
+
+-   [**№17**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№6**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Сана[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ B
 4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#sun)[**Патч 2.2.16**16 сентября 2026_◆_ИзменёнСан в роуме забирал у союзников слишком много ресурсов и портил им игру. Поэтому мы точечно ограничили роум-сборку, почти не затронув его игру на других линиях.](https://boostmlbb.ru/patches/2-2-16.html#sun)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Сана
 
--   [Лучшие лесники MLBB**7 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**6 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1стандартСборка 2живучестьСборка 3стандарт
 
-## Сборка
+### Опыт · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 880 золота · патч 2.2.23
 
-Победы
-
-59,6%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-Победы
-
-58,3%
-
-Выбор
-
-1,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 
 #### Эмблема и таланты
 
@@ -173,60 +103,71 @@ B
 
 Эмблема убийцы
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Трепет
+    Разрыв
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Охотник за скидками
+    Мастер-убийца
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Квантовый заряд
+    Убийственный пир
 
-
-Победы
-
-58,4%
-
-Выбор
-
-1,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · живучесть
+
+11 130 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Лес · стандарт
+
+11 030 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -234,18 +175,24 @@ B
 
 Эмблема убийцы
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Трепет
+    Разрыв
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Охотник за скидками
+    Мастер-убийца
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Квантовый заряд
+    Убийственный пир
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Сана
 
@@ -273,14 +220,12 @@ B
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,7**10–12
-2.  **50,5**12–14
-3.  **51,8**14–16
-4.  **55,6**16–18
-5.  **56,8**18–20
-6.  **56,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,7**10–12 мин
+2.  **50,5**12–14 мин
+3.  **51,8**14–16 мин
+4.  **55,6**16–18 мин
+5.  **56,8**18–20 мин
+6.  **56,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +242,7 @@ B
 
 ### Бог-обезьяна
 
-У врагов, пораженных Саном или его двойниками, снижается на 5% (складывается до 6 раз). Сан восстанавливает ОЗ в размере 75 плюс 15% от физической атаки двойника каждый раз, когда тот наносит урон.
+У врагов, пораженных Саном или его двойниками, физ. защита снижается на 5% (складывается до 6 раз). Сан восстанавливает ОЗ в размере 75 плюс 15% от физической атаки двойника каждый раз, когда тот наносит урон.
 
 Базовые атаки Сана или его двойников наносят 65 единиц дополнительного урона монстрам.
 
@@ -427,17 +372,24 @@ B
 
 [![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
+### С кем Сан выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/terizla.webp)Тэризла+2,4%](https://boostmlbb.ru/heroes/terizla.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,4%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+2,4%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+2,3%](https://boostmlbb.ru/heroes/balmond.html)
+
 ## Скины Сана
 
 [![](/images/skins/cards/sun/celestial-rebel.webp)Небесный бунтарьИзысканный · 2026](https://boostmlbb.ru/skins/sun/celestial-rebel.html)[![](/images/skins/cards/sun/wicked-flames.webp)Злое пламяИзысканный · 2022](https://boostmlbb.ru/skins/sun/wicked-flames.html)[![](/images/skins/cards/sun/spring-blessings.webp)Весенние благос­ловенияДелюкс · 2022](https://boostmlbb.ru/skins/sun/spring-blessings.html)[![](/images/skins/cards/sun/simian-curse.webp)Обезьянье проклятиеИсключительный · 2021](https://boostmlbb.ru/skins/sun/simian-curse.html)[![](/images/skins/cards/sun/celestial-outlaw.webp)Небесный изгойОбычный · 2020](https://boostmlbb.ru/skins/sun/celestial-outlaw.html)[![](/images/skins/cards/sun/street-legend.webp)Уличная легендаИсключительный · 2018](https://boostmlbb.ru/skins/sun/street-legend.html)[![](/images/skins/cards/sun/battle-buddha.webp)Боевой БуддаОбычный · 2017](https://boostmlbb.ru/skins/sun/battle-buddha.html)[![](/images/skins/cards/sun/rock-star.webp)Рок-звездаИсключительный · 2017](https://boostmlbb.ru/skins/sun/rock-star.html)
 
 [Все 8 скинов Сана: цены и как получить](https://boostmlbb.ru/skins/sun.html)
 
-## История
+## История Сана
 
-> Бессмертный Король обезьян, решительный и непреклонный, словно гора.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/sun)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=27)
+Бессмертный Король обезьян, решительный и непреклонный, словно гора.
 
 **Сколько стоит буст на герое «Сан»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -467,7 +419,7 @@ B
 
 Какая сборка на Сана лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Господство льда» и «Оракул», эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд» и заклинание «Восстановление». С ней выигрывают 59,62% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Говорящий с ветром»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Оракул» выигрывают 59,62% матчей.
 
 Когда последний раз меняли Сана?
 

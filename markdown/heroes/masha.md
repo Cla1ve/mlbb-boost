@@ -1,5 +1,5 @@
 ---
-title: "Маша MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 58,91% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
@@ -27,9 +27,26 @@ S
 
 66,1%
 
+Мифическая слава, 7 дней
+
+-   [**№1**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№1**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Машу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+6.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20070.webp)Окаменение
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ S
 4.  **60,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **60,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
+-   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый серверМаша теряет мобильность и контроль. Теперь её навыки наносят «Раны» миньонам, чтобы она быстрее чистила волны.](https://boostmlbb.ru/patches/test/2-2-36.html#masha)[**Патч 2.2.23**11 ноября 2026_▼_НерфЧтобы Маша быстрее чистила линию и продавливала волны, замедление перенесено на 2-й навык: после рывка к врагу она может продолжать погоню и добивать базовыми атаками, разрывая «Раны».](https://boostmlbb.ru/patches/2-2-23.html#masha)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
-### Места в рейтингах
+## Сборка на Машу
 
--   [Лучшие бойцы MLBB**1 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие танки MLBB**1 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+Сборка 1Поощрение, живучестьСборка 2живучестьСборка 3стандарт
 
-## Сборка
+### Роум · Поощрение, живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 270 золота · патч 2.2.23
 
-Победы
-
-63,0%
-
-Выбор
-
-6,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ S
     Боевой клич
 
 
-Победы
-
-63,9%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · живучесть
+
+10 880 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -186,65 +152,139 @@ S
     Боевой клич
 
 
-Победы
-
-64,3%
-
-Выбор
-
-1,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
+### Лес · стандарт
+
+11 230 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20001.webp)
 
-Эмблема танка
+Обычная эмблема
 
 -   ![](/images/mlbb/talents/112.webp)
 
     Проворность
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Охотник за скидками
+    Опытный охотник
 
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Машу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Finn**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **11,0**KDA
+
+-   **Finn**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Нож](/images/mlbb/items/1002.webp "Нож")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **7,5**KDA
+
+-   **Lyoni**TLID
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **5,0**KDA
+
+-   **Lyoni**TLID
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **8,0**KDA
+
+-   **Karss**NAVI
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Мастер-убийца](/images/mlbb/talents/521.webp "Мастер-убийца")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **6,0**KDA
+
+-   **alekk**AE
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Расплавленная субстанция](/images/mlbb/items/2202.webp "Расплавленная субстанция")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **2,0**KDA
 
 
 ## Как играть за Машу
@@ -276,14 +316,12 @@ S
 
 Сила ровная всю игру, от 56,4% до 58,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **56,5**10–12
-2.  **57,9**12–14
-3.  **58,4**14–16
-4.  **58,8**16–18
-5.  **58,6**18–20
-6.  **56,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **56,5**10–12 мин
+2.  **57,9**12–14 мин
+3.  **58,4**14–16 мин
+4.  **58,8**16–18 мин
+5.  **58,6**18–20 мин
+6.  **56,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -303,7 +341,7 @@ S
 
 **Дикая сила:** когда навыки Маши наносят урон вражескому герою, со случайной стороны от цели появляется "Рана". Разрыв "Раны" базовой атакой переводит Машу в состояние "Дикости".
 
-**Состояние Дикости:** на 3 сек. Маша получает 15 (+1 × ур. героя)% устойчивости, скорости атаки и скорости передвижения. Ее следующие 3 базовые атаки становятся веерообразными взмахами когтями, которые наносят врагам в области дополнительный физический урон в размере 3 (+0.5% дополнительной физической атаки) (+0.2 × ур. героя)% от (дополнительный урон не действует на башни) и восстанавливают 4 (+0.4 × ур. героя)% ОЗ.
+**Состояние Дикости:** на 3 сек. Маша получает 15 (+1 × ур. героя)% устойчивости, скорости атаки и скорости передвижения. Ее следующие 3 базовые атаки становятся веерообразными взмахами когтями, которые наносят врагам в области дополнительный физический урон в размере 3 (+0.5% дополнительной физической атаки) (+0.2 × ур. героя)% от ОЗ (дополнительный урон не действует на башни) и восстанавливают 4 (+0.4 × ур. героя)% ОЗ.
 
 Повторный разрыв "Раны" в состоянии "Дикости" обновляет длительность состояния. Можно накопить до 6 взмахов когтями.
 
@@ -397,17 +435,24 @@ S
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
+### С кем Маша выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/xavier.webp)Ксавьер+2,0%](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра+1,9%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,6%](https://boostmlbb.ru/heroes/x-borg.html)
+
 ## Скины Маши
 
 [![](/images/skins/cards/masha/mai-shiranui.webp)Май ШирануиГрандиозный · 2024](https://boostmlbb.ru/skins/masha/mai-shiranui.html)[![](/images/skins/cards/masha/rogue-talon.webp)Коготь разбойницыИсключительный · 2022](https://boostmlbb.ru/skins/masha/rogue-talon.html)[![](/images/skins/cards/masha/spirited-gauntlet.webp)Бойкая перчаткаОбычный · 2020](https://boostmlbb.ru/skins/masha/spirited-gauntlet.html)[![](/images/skins/cards/masha/dragon-armor.webp)Драконья броняДелюкс · 2020](https://boostmlbb.ru/skins/masha/dragon-armor.html)[![](/images/skins/cards/masha/combat-maiden.webp)Боевая деваИсключительный · 2020](https://boostmlbb.ru/skins/masha/combat-maiden.html)[![](/images/skins/cards/masha/winter-guard.webp)Зимняя стражаОбычный · 2019](https://boostmlbb.ru/skins/masha/winter-guard.html)
 
 [Все 6 скинов Маши: цены и как получить](https://boostmlbb.ru/skins/masha.html)
 
-## История
+## История Маши
 
-> Страж диких медведей.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Masha)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=88)
+Страж диких медведей.
 
 **Сколько стоит буст на герое «Маша»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -437,7 +482,7 @@ S
 
 Какая сборка на Машу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Коса коррозии» и «Защитный шлем», эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич» и заклинание «Окаменение». С ней выигрывают 63,05% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Меч охотника на демонов» и «Золотой посох»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 63,05% матчей.
 
 Когда последний раз меняли Машу?
 

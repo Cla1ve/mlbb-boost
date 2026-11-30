@@ -1,5 +1,5 @@
 ---
-title: "Сабер MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,66% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
@@ -27,9 +27,27 @@ B
 
 14,3%
 
+Мифическая слава, 7 дней
+
+-   [**№32**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№11**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Сабера[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,63 +67,102 @@ B
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Сабера[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффСабер слишком полагался на один взрыв урона и не наносил длительного урона. Поэтому мы дали ему варианты длительного урона до и после ультимейта.](https://boostmlbb.ru/patches/2-1-88.html#saber)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
-### Места в рейтингах
+## Сборка на Сабера
 
--   [Лучшие лесники MLBB**10 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**6 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие роумеры MLBB**11 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1стандартСборка 2Острый ударСборка 3стандарт
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 270 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
-59,8%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20005.webp)
 
-18,9%
+Эмблема убийцы
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/3009.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Удар охотника
+    Опытный охотник
 
+-   ![](/images/mlbb/talents/134.webp)
 
+    Временное правление
 
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Роум · Острый удар
+
+11 250 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+### Лес · стандарт
+
+11 260 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Эмблема и таланты
 
@@ -126,126 +183,99 @@ B
     Временное правление
 
 
-Победы
-
-57,3%
-
-Выбор
-
-4,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20007.webp)
+### Сборки профи на Сабера
 
-Эмблема бойца
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/111.webp)
+-   **Kyle**Team Falcons
 
-    Трепет
+    MPL Филиппины, сезон 1825 октября 2026
 
--   ![](/images/mlbb/talents/122.webp)
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
 
-    Опытный охотник
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
--   ![](/images/mlbb/talents/134.webp)
+    **4,0**KDA
 
-    Временное правление
+-   **Alberttt**EVOS
 
+    MPL Индонезия, сезон 1817 октября 2026
 
-Победы
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
-60,5%
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
-Выбор
+    **4,0**KDA
 
-2,0%
+-   **Alberttt**EVOS
 
-#### Основные предметы
+    MPL Индонезия, сезон 1817 октября 2026
 
--   [
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
-    ![](/images/mlbb/items/3009.webp)
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
-    Удар охотника
+    **4,0**KDA
 
+-   **Joshuaa**NAVI
 
+    MPL Индонезия, сезон 1816 октября 2026
 
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
 
-    ![](/images/mlbb/items/2013.webp)
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
-    Топор войны
+    **5,0**KDA
 
+-   **Kayn**Twisted Minds PH
 
+    MPL Филиппины, сезон 183 октября 2026
 
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
-    ![](/images/mlbb/items/3004.webp)
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
-    Бесконечная битва
+    **2,7**KDA
 
+-   **Hazle**DEWA
 
+    MPL Индонезия, сезон 1820 сентября 2026
 
-    ](https://boostmlbb.ru/items/endless-battle.html)
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
-#### Заклинание
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
-![](/images/mlbb/spells/20020.webp)Возмездие
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Временное правление
+    **4,7**KDA
 
 
 ## Как играть за Сабера
@@ -272,14 +302,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 59,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **59,6**10–12
-2.  **55,7**12–14
-3.  **53,3**14–16
-4.  **52,1**16–18
-5.  **51,4**18–20
-6.  **50,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **59,6**10–12 мин
+2.  **55,7**12–14 мин
+3.  **53,3**14–16 мин
+4.  **52,1**16–18 мин
+5.  **51,4**18–20 мин
+6.  **50,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +323,7 @@ B
 
 ### Погибель врагам
 
-Каждый раз, когда Сабер наносит урон, он снижает цели на 3-8 на 5 сек. (до 5 зарядов).
+Каждый раз, когда Сабер наносит урон, он снижает физ. защита цели на 3-8 на 5 сек. (до 5 зарядов).
 
 1-й навык
 
@@ -373,17 +401,24 @@ B
 
 [![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
+### С кем Сабер выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/diggie.webp)Дигги+6,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Марсель+4,4%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Эстес+3,6%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+3,3%](https://boostmlbb.ru/heroes/minotaur.html)
+
 ## Скины Сабера
 
 [![](/images/skins/cards/saber/iron-hound.webp)Железный пёсИсключительный · 2023](https://boostmlbb.ru/skins/saber/iron-hound.html)[![](/images/skins/cards/saber/silver-edge.webp)Серебряный клинокОбычный · 2021](https://boostmlbb.ru/skins/saber/silver-edge.html)[![](/images/skins/cards/saber/onimaru.webp)ОнимаруИзысканный · 2019](https://boostmlbb.ru/skins/saber/onimaru.html)[![](/images/skins/cards/saber/s-a-b-e-r-regulator.webp)Регулятор S.A.B.E.R.Делюкс · 2018](https://boostmlbb.ru/skins/saber/s-a-b-e-r-regulator.html)[![](/images/skins/cards/saber/fullmetal-ronin.webp)Цельноме­таллический ронинОбычный · 2018](https://boostmlbb.ru/skins/saber/fullmetal-ronin.html)[![](/images/skins/cards/saber/codename-storm.webp)Кодовое имя: ШтормВысший · 2017](https://boostmlbb.ru/skins/saber/codename-storm.html)[![](/images/skins/cards/saber/force-warrior.webp)Воин силыИсключительный · 2016](https://boostmlbb.ru/skins/saber/force-warrior.html)[![](/images/skins/cards/saber/golden-flash.webp)Золотая вспышкаОбычный · 2016](https://boostmlbb.ru/skins/saber/golden-flash.html)
 
 [Все 8 скинов Сабера: цены и как получить](https://boostmlbb.ru/skins/saber.html)
 
-## История
+## История Сабера
 
-> Мечник, искавший непобедимости, подопытный Лаборатории 1718.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Saber)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=3)
+Мечник, искавший непобедимости, подопытный Лаборатории 1718.
 
 **Сколько стоит буст на герое «Сабер»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -413,7 +448,7 @@ B
 
 Какая сборка на Сабера лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Топор войны» и «Бесконечная битва», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление» и заклинание «Возмездие». С ней выигрывают 59,75% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Злобный рык», «Бесконечная битва» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,75% матчей.
 
 Когда последний раз меняли Сабера?
 

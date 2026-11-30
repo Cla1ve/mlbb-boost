@@ -1,5 +1,5 @@
 ---
-title: "Дигги MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,08% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 5,6%
 
+Мифическая слава, 7 дней
+
+-   [**№57**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№17**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Дигги[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+5.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Восстановление
 
 ### Характеристики
 
@@ -49,61 +65,72 @@ B
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_◆_ИзменёнГерой изменён вслед за правкой характеристик героев роума, изменены затраты маны на навыки.](https://boostmlbb.ru/patches/2-1-88.html#diggie)
 
 ### Другие герои поддержки этой линии
 
 [![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
-### Места в рейтингах
+## Сборка на Дигги
 
--   [Лучшие роумеры MLBB**17 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1стандартСборка 2вампиризмСборка 3против взрывного урона
 
-## Сборка
+### Роум · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 040 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
-63,2%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20008.webp)
 
-20,9%
+Эмблема поддержки
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/611.webp)
 
--   [
+    Вдохновение
 
-    ![](/images/mlbb/items/3112.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Фляга Оазиса
+    Второе дыхание
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · вампиризм
+
+11 390 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +151,22 @@ B
     Фокус-метка
 
 
-Победы
-
-60,2%
-
-Выбор
-
-14,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · против взрывного урона
+
+10 990 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -185,66 +187,11 @@ B
     Фокус-метка
 
 
-Победы
-
-58,3%
-
-Выбор
-
-3,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
+Восстановление
 
 ## Как играть за Дигги
 
@@ -269,14 +216,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 59,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **59,0**10–12
-2.  **56,2**12–14
-3.  **54,3**14–16
-4.  **52,5**16–18
-5.  **52,3**18–20
-6.  **50,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **59,0**10–12 мин
+2.  **56,2**12–14 мин
+3.  **54,3**14–16 мин
+4.  **52,5**16–18 мин
+5.  **52,3**18–20 мин
+6.  **50,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -357,17 +302,24 @@ B
 
 [![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
+### С кем Дигги выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/baxia.webp)Баксий+11,7%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/ixia.webp)Иксия+7,3%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+7,1%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Сабер+6,7%](https://boostmlbb.ru/heroes/saber.html)
+
 ## Скины Дигги
 
 [![](/images/skins/cards/diggie/underwood-steward.webp)Хранитель подлескаОбычный · 2024](https://boostmlbb.ru/skins/diggie/underwood-steward.html)[![](/images/skins/cards/diggie/fairytaler.webp)СказочникДелюкс · 2022](https://boostmlbb.ru/skins/diggie/fairytaler.html)[![](/images/skins/cards/diggie/circus-clown.webp)Цирковой клоунОбычный · 2021](https://boostmlbb.ru/skins/diggie/circus-clown.html)[![](/images/skins/cards/diggie/constellation.webp)СозвездиеИсключительный · 2019](https://boostmlbb.ru/skins/diggie/constellation.html)[![](/images/skins/cards/diggie/pigeoneer.webp)ГолубятникОбычный · 2017](https://boostmlbb.ru/skins/diggie/pigeoneer.html)
 
 [Все 5 скинов Дигги: цены и как получить](https://boostmlbb.ru/skins/diggie.html)
 
-## История
+## История Дигги
 
-> Сова-ученый, способный управлять временем.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/diggie)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=48)
+Сова-ученый, способный управлять временем.
 
 **Сколько стоит буст на герое «Дигги»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -397,7 +349,7 @@ B
 
 Какая сборка на Дигги лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фляга Оазиса», «Мимолетное время» и «Защитный шлем», эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка» и заклинание «Восстановление». С ней выигрывают 63,24% матчей.
+Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Зачарованный талисман», «Жезл молний» и «Кровавые крылья»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Нечестивая ярость»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Мимолетное время» и «Защитный шлем» выигрывают 63,24% матчей.
 
 Когда последний раз меняли Дигги?
 

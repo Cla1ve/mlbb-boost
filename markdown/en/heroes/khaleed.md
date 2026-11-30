@@ -1,5 +1,5 @@
 ---
-title: "Khaleed MLBB: build, combos and counters | MLBB Boost"
+title: "Khaleed MLBB guide: build, combos and counters | MLBB Boost"
 description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/khaleed.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#116**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#25**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Khaleed build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -49,62 +66,72 @@ Ban rate
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Khaleed[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_◆_AdjustedReduced the hero's early to mid game burst capability, and increased his durability to improve overall balance.](https://boostmlbb.ru/en/patches/2-1-88.html#khaleed)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
-### Places in the rankings
+## Khaleed build
 
--   [Best MLBB fighters**39 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB roamers**25 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1durability, sustainBuild 2EncourageBuild 3control
 
-## Build
+### EXP · durability, sustain
 
-Build 1Build 2Build 3
+10,870 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-55.7%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20007.webp)
 
-4.3%
+Fighter
 
-#### Core items
+-   ![](/images/mlbb/talents/711.webp)
 
--   [
+    Firmness
 
-    ![](/images/mlbb/items/2212.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Thunder Belt
+    Festival of Blood
 
+-   ![](/images/mlbb/talents/731.webp)
 
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
+    Brave Smite
 
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
+#### Battle spell
 
-    ![](/images/mlbb/items/3212.webp)
+![](/images/mlbb/spells/20190.webp)
 
-    Chastise Pauldron
+Vengeance
 
+### Roam · Encourage
 
+10,650 gold · patch 2.2.23
 
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -125,47 +152,22 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-54.6%
+![](/images/mlbb/spells/20050.webp)
 
-Pick rate
+Revitalize
 
-2.1%
+### Roam · control
 
-#### Core items
+10,720 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Blade Armor
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-armor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -186,65 +188,88 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-57.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.0%
+### Pro Khaleed builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **alekk**AE
 
-    ![](/images/mlbb/items/2212.webp)
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
 
-    Thunder Belt
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
 
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
 
+    **2.0**KDA
 
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
+-   **alekk**AE
 
-    ![](/images/mlbb/items/3206.webp)
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
 
-    Dominance Ice
+    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
 
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
+    **1.5**KDA
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
+-   **Light**Aurora Gaming
 
-    ![](/images/mlbb/items/3212.webp)
+    MPL Philippines Season 18October 22, 2026
 
-    Chastise Pauldron
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Dreadnaught Armor](/images/mlbb/items/2205.webp "Dreadnaught Armor")
 
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
+    **3.5**KDA
 
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+-   **Light**Aurora Gaming
 
-#### Spell
+    MPL Philippines Season 18October 2, 2026
 
-![](/images/mlbb/spells/20050.webp)Revitalize
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
 
-#### Emblem and talents
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
-![](/images/mlbb/emblems/20003.webp)
+    **10.0**KDA
 
-Tank
+-   **SUPERYOSHI**ONIC PH
 
--   ![](/images/mlbb/talents/111.webp)
+    MPL Philippines Season 18August 30, 2026
 
-    Thrill
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Fury Hammer](/images/mlbb/items/2004.webp "Fury Hammer")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
 
--   ![](/images/mlbb/talents/121.webp)
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
+    **0.6**KDA
 
 
 ## How to play Khaleed
@@ -273,14 +298,12 @@ In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his en
 
 Even through the game, from 47.7% to 49.3%. Pick fights by your items rather than the clock.
 
-1.  **47.7**10–12
-2.  **49.0**12–14
-3.  **49.3**14–16
-4.  **49.2**16–18
-5.  **47.9**18–20
-6.  **47.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.7**10–12 min
+2.  **49.0**12–14 min
+3.  **49.3**14–16 min
+4.  **49.2**16–18 min
+5.  **47.9**18–20 min
+6.  **47.9**20+ min
 
 ### Level-up priority
 
@@ -314,7 +337,7 @@ Skill 2
 
 Cooldown **18 s**
 
-Khaleed protects himself with quicksand, restoring HP equal to 60 + 5% of his and 10 Desert Power every 0.5s. He also gains 25% Damage Reduction for up to 4s.
+Khaleed protects himself with quicksand, restoring HP equal to 60 + 5% of his Max HP and 10 Desert Power every 0.5s. He also gains 25% Damage Reduction for up to 4s.
 
 While channeling, quicksand appears beneath him, slowing the enemy by 60%.
 
@@ -357,17 +380,60 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 
 [![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
+### Best teammates for Khaleed
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/saber.webp)Saber+2.5%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.9%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.9%](https://boostmlbb.ru/en/heroes/silvanna.html)
+
 ## Khaleed skins
 
 [![](/images/skins/cards/khaleed/desert-salamander.webp)Desert SalamanderCommon · 2025](https://boostmlbb.ru/en/skins/khaleed/desert-salamander.html)[![](/images/skins/cards/khaleed/wave-strider.webp)Wave StriderDeluxe · 2024](https://boostmlbb.ru/en/skins/khaleed/wave-strider.html)[![](/images/skins/cards/khaleed/crescent-scimitar.webp)Crescent ScimitarCommon · 2021](https://boostmlbb.ru/en/skins/khaleed/crescent-scimitar.html)[![](/images/skins/cards/khaleed/prince-of-sand.webp)Prince of SandCommon · 2020](https://boostmlbb.ru/en/skins/khaleed/prince-of-sand.html)
 
 [All 4 Khaleed skins: prices and how to get them](https://boostmlbb.ru/en/skins/khaleed.html)
 
-## Lore
+## Khaleed story
 
-> A sand-walking intrepid Clan leader.
+> Sand rises when I give the word!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Khaleed)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=98)
+A sand-walking intrepid Clan leader.
+
+There was an ancient tribe that lived on the desert-like Agelta Drylands. They built villages along the Emerald Road and were able to pass down their civilization and legacy.
+
+As the prince of Artha Clan, Khaleed loved adventures. He longed to experience the once glorious culture of the Emerald Road, dreaming that he could one day visit the vast Agelta Drylands and witness its prosperity. Ever since he was young, Khaleed would often take his squires with him on an adventure along the Emerald Road.
+
+During their adventure, Khaleed met prince Moskov of the Wildsand Clan. The two equally brave young men shared the same passion for adventures, and quickly bonded with each other and developed a strong friendship. Together, they explored the entire Agelta Drylands.
+
+However, the adventure of Khaleed and Moskov was a short one. It was not before long that a disaster befell their Clans. The savage Thornwolf Clan started a war and planned to conquer all Agelta Drylands like Tyrant Khufra once did. Faced with merciless enemies, Khaleed and Moskov decided to lead their people and fight against the invaders.
+
+During the war, Khaleed showed a strong leadership and a great charisma. Every Clan recognized his capability and followed his lead. As time went by, the ambitious Moskov lost his spotlight and slowly became resentful. However, Khaleed did not notice his friend's feelings.
+
+Khaleed and Moskov led the alliance of Clans and drove back their enemies. But it was at the moment when they were about to take control of this war, an accident happened. To turn the tide against their foe, the retreating Thornwolf Clan decided the would go to Ruins of Tivacan and break the seal of Khufra. They awakened the dormant Tyrant.
+
+When Khufra came back to life, sandstorms raged across all Agelta. And then, the abhorrent sand monsters followed.
+
+Faced with Khufra and the sand monsters, Khaleed was decisive. He ordered his allies to pull back and prepare for future conflicts. But the resentful Moskov took Khaleed’s decision as an act that lacked courage and responsibility. He challenged Khaleed in front of the crowd and blamed him for his cowardice. He asked the Clans to follow him and put an end to Khufra’s terror.
+
+However, the leader of each Clan would only listen to Khaleed. No one answered Moskov's call. The humiliated Moskov grew even more resentful. Khaleed tried to stop him, but Moskov wouldn’t listen. He led his people into the desert, eager to prove his capability on the battlefield.
+
+However, Moskov and his people were quickly surrounded and cornered by the formidable Khufra and the sand monsters. It was a massacre. Khaleed was faced with a dilemma. He had to choose. The friend who he had fought with for many years, or the life and future of all Clans?
+
+But he couldn't have it both ways. Khaleed was left with no choice. After a careful consideration, he decided to retreat with the alliance of Clans. After they reached a safe place, Khaleed took up his scimitar and went back to rescue Moskov alone.
+
+But he was too late. The Wildsand Clan was annihilated. Bodies scattered on the ground and Moskov was missing. Khaleed only managed to find his spear.
+
+Followed by the Khufra’s resurrection, the Land of Dawn’s western part fell into chaos once again. Most lands were devoured by quicksand, and the evil sand monsters plagued this once peaceful ancient place. Now carrying the guilt of leaving Moskov behind, the determination of vengeance, and the expectation of his people, Khaleed led his warriors to numerous battles in the next few years. They struggled against Khufra and the army of Thornwolf Clan, turning the tide step by step.
+
+In the last battle, Khaleed charged into a sandstorm, wielding Moskov’s spear, and pierced through the artifact that Khufra’s held in his hand: the Orb of Sand. The orb started to leak quicksands, most of which entered Khaleed’s body and gave him the ability to command sands.
+
+The Orb of Sand was shattered, and the sandstorms that once darkened the blue sky were no more. The sand monsters were gone, and the wounded Khufra retreated back to Ruins of Tivacan. But so long as the Tyrant and his minions still lived, Khaleed would always have to carry the heavy responsibility. He prepared himself and his warriors for future battles against the malicious Khufra. He took a solemn vow that he would eventually restore peace to the ancient Agelta.
+
+However, deep in the shadow, a familiar figure lurked and spied on Khaleed’s every move.
+
+His old friend, Moskov, had returned.
 
 **How much is a boost on Khaleed?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -397,7 +463,7 @@ Tier D, #116 of 133 heroes and #39 among fighters. The tier counts how often the
 
 What is the best build for Khaleed?
 
-The most popular ranked build: Thunder Belt, Dominance Ice and Chastise Pauldron as core items, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast, and Flicker. It wins 55.73% of matches.
+A full build: Warrior Boots, War Axe, Thunder Belt, Oracle, Queen's Wings and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 55.73% of matches.
 
 When was Khaleed last changed?
 

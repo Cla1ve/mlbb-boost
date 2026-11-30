@@ -1,5 +1,5 @@
 ---
-title: "Калеа MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 51,87% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
@@ -27,9 +27,26 @@ S
 
 14,5%
 
+Мифическая слава, 7 дней
+
+-   [**№6**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№3**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№2**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Калеа[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ S
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#kalea)[**Патч 2.2.16a**14 октября 2026_▲_БаффКалеа не могла сама угрожать вражеской задней линии и сильно зависела от союзников, поэтому мы повысили её способность убивать в одиночку.](https://boostmlbb.ru/patches/2-2-16a.html#kalea)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
-### Места в рейтингах
+## Сборка на Калеа
 
--   [Лучшие бойцы MLBB**3 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие роумеры MLBB**2 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Поощрение, вампиризмСборка 2Маскировка, ловляСборка 3живучесть
 
-## Сборка
+### Роум · Поощрение, вампиризм
 
-Сборка 1Сборка 2Сборка 3
+11 240 золота · патч 2.2.23
 
-Победы
-
-51,4%
-
-Выбор
-
-8,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-Победы
-
-55,8%
-
-Выбор
-
-5,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +116,22 @@ S
     Ударная волна
 
 
-Победы
-
-54,0%
-
-Выбор
-
-3,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Маскировка, ловля
+
+10 860 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -234,9 +139,9 @@ S
 
 Эмблема танка
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Прочность
+    Живучесть
 
 -   ![](/images/mlbb/talents/821.webp)
 
@@ -245,6 +150,83 @@ S
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · живучесть
+
+10 870 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Калеа
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Finn**BTR
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **5,0**KDA
+
+-   **Muezza**EVOS
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")
+
+    **3,2**KDA
 
 
 ## Как играть за Калеа
@@ -273,14 +255,12 @@ S
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,8**10–12
-2.  **50,0**12–14
-3.  **48,7**14–16
-4.  **48,6**16–18
-5.  **48,6**18–20
-6.  **49,2**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,8**10–12 мин
+2.  **50,0**12–14 мин
+3.  **48,7**14–16 мин
+4.  **48,6**16–18 мин
+5.  **48,6**18–20 мин
+6.  **49,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -398,17 +378,24 @@ S
 
 [![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
+### С кем Калеа выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/diggie.webp)Дигги+7,1%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,1%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/marcel.webp)Марсель+6,0%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Эстес+4,8%](https://boostmlbb.ru/heroes/estes.html)
+
 ## Скины Калеа
 
 [![](/images/skins/cards/kalea/tideborn-sailor.webp)Морячка, рождённая приливом2026](https://boostmlbb.ru/skins/kalea/tideborn-sailor.html)[![](/images/skins/cards/kalea/sakura-haruno.webp)Сакура ХаруноГрандиозный · 2025](https://boostmlbb.ru/skins/kalea/sakura-haruno.html)[![](/images/skins/cards/kalea/shimmering-waves.webp)Мерцающие волныОбычный · 2025](https://boostmlbb.ru/skins/kalea/shimmering-waves.html)
 
 [Все 3 скина Калеа: цены и как получить](https://boostmlbb.ru/skins/kalea.html)
 
-## История
+## История Калеа
 
-> Этот гордый потомок Великого змея грациозно размахивает своим змеиным хвостом по морю Вонетис, стремясь однажды обрести всю мощь своего наследия.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/kalea)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=128)
+Этот гордый потомок Великого змея грациозно размахивает своим змеиным хвостом по морю Вонетис, стремясь однажды обрести всю мощь своего наследия.
 
 **Сколько стоит буст на герое «Калеа»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -438,7 +425,7 @@ S
 
 Какая сборка на Калеа лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Мимолетное время», «Господство льда» и «Оракул», эмблема танка с талантами «Прочность», «Второе дыхание» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 51,38% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Оракул» выигрывают 51,38% матчей.
 
 Когда последний раз меняли Калеа?
 

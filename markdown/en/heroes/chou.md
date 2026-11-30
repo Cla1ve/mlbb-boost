@@ -1,5 +1,5 @@
 ---
-title: "Chou MLBB: build, combos and counters | MLBB Boost"
+title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
 description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.64% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 1.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#47**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#15**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Chou build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **45.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Chou[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#chou)[**Patch 2.1.67a**May 14, 2026_▲_BuffWe've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can…](https://boostmlbb.ru/en/patches/2-1-67a.html#chou)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
-### Places in the rankings
+## Chou build
 
--   [Best MLBB fighters**14 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB roamers**15 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1burstBuild 2Encourage, durabilityBuild 3durability
 
-## Build
+### EXP · burst
 
-Build 1Build 2Build 3
+12,120 gold · patch 2.2.23
 
-Win rate
-
-51.2%
-
-Pick rate
-
-5.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Blade of Despair
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -112,139 +103,143 @@ Pick rate
 
 Assassin
 
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Master Assassin
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Roam · Encourage, durability
+
+11,000 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
 
 -   ![](/images/mlbb/talents/331.webp)
 
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-54.9%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.8%
+### EXP · durability
 
-#### Core items
+11,390 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Blade of Despair
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Assassin
+Fighter
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Master Assassin
+    Wilderness Blessing
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Lethal Ignition
-
-
-Win rate
-
-53.2%
-
-Pick rate
-
-3.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
+    Concussive Blast
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/3008.webp)
+Flicker
 
-    Blade of Despair
+### Pro Chou builds
 
+What MPL players bought in recent games.
 
+-   **EMANN**BTR
 
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
--   [
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
-    ![](/images/mlbb/items/3001.webp)
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
 
-    Malefic Roar
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
 
+    **6.0**KDA
 
+-   **Zeonn**NAVI
 
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
 
-#### Spell
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
-![](/images/mlbb/spells/20100.webp)Flicker
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
 
-#### Emblem and talents
+    **7.0**KDA
 
-![](/images/mlbb/emblems/20005.webp)
+-   **Domeng**Aurora Gaming
 
-Assassin
+    MPL Philippines Season 18October 25, 2026
 
--   ![](/images/mlbb/talents/111.webp)
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
 
-    Thrill
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
+    **5.0**KDA
 
 
 ## How to play Chou
@@ -272,14 +267,12 @@ In the laning phase, use Chou's 2nd Skill to get close to the enemy and follow u
 
 Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.1**10–12
-2.  **44.8**12–14
-3.  **45.3**14–16
-4.  **47.0**16–18
-5.  **48.0**18–20
-6.  **49.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **43.1**10–12 min
+2.  **44.8**12–14 min
+3.  **45.3**14–16 min
+4.  **47.0**16–18 min
+5.  **48.0**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -295,7 +288,7 @@ Passive
 
 ### Only Fast
 
-After traveling 5 units, Chou deals 180% damage on his next Basic Attack (cannot Crit), briefly slows the target by 90%, and reduces their by 10 (+1 × hero level) for 3s (up to 2 stacks).
+After traveling 5 units, Chou deals 180% damage on his next Basic Attack (cannot Crit), briefly slows the target by 90%, and reduces their Physical Defense by 10 (+1 × hero level) for 3s (up to 2 stacks).
 
 Skill 1
 
@@ -373,17 +366,32 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 
 [![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
+### Best teammates for Chou
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.7%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/belerick.webp)Belerick+1.4%](https://boostmlbb.ru/en/heroes/belerick.html)
+
 ## Chou skins
 
 [![](/images/skins/cards/chou/echo.webp)ECHODeluxe · 2023](https://boostmlbb.ru/en/skins/chou/echo.html)[![](/images/skins/cards/chou/dragon-shiryu.webp)Dragon ShiryuDeluxe · 2022](https://boostmlbb.ru/en/skins/chou/dragon-shiryu.html)[![](/images/skins/cards/chou/libra-shiryu.webp)Libra ShiryuGrand · 2022](https://boostmlbb.ru/en/skins/chou/libra-shiryu.html)[![](/images/skins/cards/chou/s-t-u-n-chou.webp)S.T.U.N. ChouDeluxe · 2021](https://boostmlbb.ru/en/skins/chou/s-t-u-n-chou.html)[![](/images/skins/cards/chou/thunderfist.webp)Thun­derfistGrand · 2021](https://boostmlbb.ru/en/skins/chou/thunderfist.html)[![](/images/skins/cards/chou/go-ballistic.webp)Go BallisticExceptional · 2019](https://boostmlbb.ru/en/skins/chou/go-ballistic.html)[![](/images/skins/cards/chou/iori-yagami.webp)Iori YagamiGrand · 2019](https://boostmlbb.ru/en/skins/chou/iori-yagami.html)[![](/images/skins/cards/chou/furious-tiger.webp)Furious TigerExceptional · 2018](https://boostmlbb.ru/en/skins/chou/furious-tiger.html)[![](/images/skins/cards/chou/king-of-muay-thai.webp)King of Muay ThaiCommon · 2017](https://boostmlbb.ru/en/skins/chou/king-of-muay-thai.html)[![](/images/skins/cards/chou/dragon-boy.webp)Dragon BoyExquisite · 2017](https://boostmlbb.ru/en/skins/chou/dragon-boy.html)[![](/images/skins/cards/chou/hip-hop-boy.webp)Hip-hop BoyCommon · 2016](https://boostmlbb.ru/en/skins/chou/hip-hop-boy.html)
 
 [All 11 Chou skins: prices and how to get them](https://boostmlbb.ru/en/skins/chou.html)
 
-## Lore
+## Chou story
 
-> A talented fighter with a heart of chivalry.
+> A talented fighter with a heart of chivalry
 
-[Read the full story ↗](https://kazukiofficial.com/stories/chou)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=26)
+A talented fighter with a heart of chivalry.
+
+Chou is a gifted martial artist born in the slums. He learned the ancient oriental martial arts under the tutelage of a mysterious monk. He is agile and skilled in the use of the nunchaku.
+
+Chou was born in a secluded slum deep in the hearts of poverty, living the lowest quality of life. Despite the dreadful conditions, Chou kept his heart of kindness, as day in and day out he continued to look after the old and the young there with passion. During this time, there was great turmoil and unrest in the Land of the Dawn; mayhem spread throughout the land and eventually started to affect this small remote area.
+
+One day, Chou rescued a mystic monk under pursuit by his captors and took him back to his slum to care for him. In return, the monk imparted the ancient Asian Kung-Fu skill to Chou and told him that the world needed a real hero to stand up and end the chaos. Chou made a vow right then and there that he would start on his journey in the Land of Dawn to become a true hero without looking back. As Chou was leaving, the monk nodded and disappeared into the shadows.
 
 **How much is a boost on Chou?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -413,7 +421,7 @@ Tier B, #47 of 133 heroes and #14 among fighters. The tier counts how often the 
 
 What is the best build for Chou?
 
-The most popular ranked build: Blade of the Heptaseas, Blade of Despair and Malefic Roar as core items, the Assassin emblem with Thrill, Master Assassin and Concussive Blast, and Flicker. It wins 51.17% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Blade of Despair and Malefic Roar first win 51.17% of matches.
 
 When was Chou last changed?
 

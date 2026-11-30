@@ -1,5 +1,5 @@
 ---
-title: "Ling MLBB: build, combos and counters | MLBB Boost"
+title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
 description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.74% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#61**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Ling build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,184 +66,36 @@ Ban rate
 4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Ling[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▲_BuffSlightly improved the hero's early-to-mid game jungling clear speed and damage.](https://boostmlbb.ru/en/patches/2-1-88.html#ling)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-### Places in the rankings
+## Ling build
 
--   [Best MLBB junglers**14 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**11 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1early gameBuild 2critBuild 3standard
 
-## Build
+### Jungle · early game
 
-Build 1Build 2Build 3
+11,970 gold · patch 2.2.23
 
-Win rate
-
-57.8%
-
-Pick rate
-
-39.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
-
-
-Win rate
-
-58.9%
-
-Pick rate
-
-4.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
-
-
-Win rate
-
-59.3%
-
-Pick rate
-
-4.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -245,6 +114,104 @@ Assassin
 -   ![](/images/mlbb/talents/531.webp)
 
     Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · crit
+
+12,530 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+11,570 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Pro Ling builds
+
+What MPL players bought in recent games.
+
+-   **Nazara**GEEK
+
+    MPL Indonesia Season 18August 16, 2026
+
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Marksman](/images/mlbb/emblems/20012.webp "Marksman")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **3.0**KDA
 
 
 ## How to play Ling
@@ -274,14 +241,12 @@ In the laning phase, Ling should use his 1st Skill to leap onto the wall, and st
 
 Stronger late: 56.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.6**10–12
-2.  **50.7**12–14
-3.  **53.1**14–16
-4.  **55.3**16–18
-5.  **56.4**18–20
-6.  **56.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **44.6**10–12 min
+2.  **50.7**12–14 min
+3.  **53.1**14–16 min
+4.  **55.3**16–18 min
+5.  **56.4**18–20 min
+6.  **56.4**20+ min
 
 ### Level-up priority
 
@@ -361,17 +326,42 @@ Slightly improved the hero's early-to-mid game jungling clear speed and damage.
 
 [![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
+### Best teammates for Ling
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/pharsa.webp)Pharsa+0.8%](https://boostmlbb.ru/en/heroes/pharsa.html)
+
 ## Ling skins
 
 [![](/images/skins/cards/ling/neobeast-ling.webp)Neobeast LingGrand · 2025](https://boostmlbb.ru/en/skins/ling/neobeast-ling.html)[![](/images/skins/cards/ling/cosmo-guard.webp)Cosmo GuardExceptional · 2024](https://boostmlbb.ru/en/skins/ling/cosmo-guard.html)[![](/images/skins/cards/ling/night-shade.webp)Night ShadeDeluxe · 2024](https://boostmlbb.ru/en/skins/ling/night-shade.html)[![](/images/skins/cards/ling/lord-shen.webp)Lord ShenGrand · 2022](https://boostmlbb.ru/en/skins/ling/lord-shen.html)[![](/images/skins/cards/ling/m-world-ling.webp)M-World LingDeluxe · 2022](https://boostmlbb.ru/en/skins/ling/m-world-ling.html)[![](/images/skins/cards/ling/serene-plume.webp)Serene PlumeExquisite · 2021](https://boostmlbb.ru/en/skins/ling/serene-plume.html)[![](/images/skins/cards/ling/street-punk.webp)Street PunkExceptional · 2020](https://boostmlbb.ru/en/skins/ling/street-punk.html)[![](/images/skins/cards/ling/fiery-dance.webp)Fiery DanceCommon · 2019](https://boostmlbb.ru/en/skins/ling/fiery-dance.html)
 
 [All 8 Ling skins: prices and how to get them](https://boostmlbb.ru/en/skins/ling.html)
 
-## Lore
+## Ling story
 
-> A graceful, free-soaring Finch and the Oriental Fighter who inherited the Vermilion Bird's power.
+> Still swords run deep.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Ling)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=84)
+A graceful, free-soaring Finch and the Oriental Fighter who inherited the Vermilion Bird's power.
+
+At the top of the mountains enshrouded by clouds, lies the entrance to the Hidden Land of the Dragon – the “Sky Arch”. Beside the Sky Arch stood many assassins in black. The cyan embroidery etched on their clothes identified them to being part of the most mysterious assassin faction of the Cadia Riverlands, the “Finch”. Legends say, it’s impossible to escape from claws of the “Finch”.
+
+After a while, a man landed beside the Sky Arch. With his lithe footwork, he didn’t create any ripples on the lake of clouds. This man was the Finch’s best assassin known as the “Cyan Finch”. Without hesitation, he swung his Defiant Sword, generating great energy and opening the Sky Arch. The assassins behind him dashed across the arch and entered the Hidden Land of the Dragon. As a perfect assassin, Cyan Finch couldn’t tolerate failure. This time was the same. However, the Hidden Land had many occult traps and enchantments to resist invaders, which made the assassins to lose their wings and fall from the sky. Even so, those traps could not stop Cyan Finch at all. His light feet glided over the perils and past into the Hidden Land.
+
+Cyan Finch quickly got to the core of the Hidden Land – the Great Dragon Palace. All the guards were attracted by the turmoil on the Sky Arch, and hence left the Palace undefended. He overlooked this palace from high point, recalling the time when he was called “Ling”, when he was betrayed. At that time, Ling and Zilong dwelled in the Hidden Land, receiving the Great Dragon’s training. To become the successor of the Great Dragon was their common goal. However, though the talent Ling defeated Zilong in the final contest, the Great Dragon still chosen Zilong as his successor and his foster son.
+
+Ling left the Hidden Land in disgrace and an unsettled heart. Consumed with hatred and the need for power, he fanatically trained himself. His efforts paid off several years later and he became the best assassin and to be later known as Cyan Finch. His enemies even would tremble at hearing his name. Well-known as he was, he still was not satisfied. He needed something to fulfill the void in his heart. One day, he encountered the Black Dragon, a traitor who was banished from the Hidden Land. He proposed a scheme to take revenge on the Hidden Land and Cyan Finch accepted the offer as they both had faced a similar deceit.
+
+Ling looked at the Great Dragon sitting in the Palace ominously, and in an instant, he appeared in the center of the Palace. The Great Dragon stared at his once apprentice, shaking his head and sighing. Ling didn’t do anything as he was waiting for his true opponent to come. With a silver flicker, Zilong appeared in the way between Ling and the Great Dragon with his Dragon Spear in hand. This was the moment Ling, now as the Cyan Finch, was waiting for – the moment to settle the score and to prove the Great Dragon wrong. The time the Defiant Sword and the Dragon Spear clashed and a great wave of energy filled the Palace. They fought for hundreds of rounds, from inside to outside. However, they couldn’t best each other.
+
+Ling found that Zilong was not the weak foe he once defeated. Frustrated with this, Ling mustered all his power to cast his deadliest skill - “Tempest of Blades”. Its great energy shook the entire Hidden Land. Zilong held his ground in the center of the Sword Field without fear. Zilong wielded his Dragon Spear and pursued Ling’s sword like an unyielding dragon. Zilong, powerful as he was, was no match for Ling’s speed and finesse as he found his adversary’s sword pointing at his eye. However, Ling’s hand trembled and hesitated on seeing that Zilong withdrew his spear before it was about to hit him.
+
+The memory of training together and encouraging each other filled Ling’s heart. Also, Zilong trusted that their friendship could overcome their conflict. All this made Ling withdraw his sword. He realized that what made him confuse was not the choice made by the Great Dragon, but rather it was the reason why Zilong allowed himself to be defeated. Zilong chose to trust the one who had missing for years and dropped his guard. Just like that decisive battle, Zilong chose to be defeated by him in order to help Ling achieve his dream. Ling knew in his heart that this was the last chance to fight fairly with Zilong.
+
+Zilong knew that Ling’s confusion had been resolved and Ling could now fly through the sky like a real Cyan Finch. However, Zilong also knew that Ling’s raid indicated the coming of the true crisis - The Black Dragon was coming.
 
 **How much is a boost on Ling?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -401,7 +391,7 @@ Tier B, #61 of 133 heroes and #11 among assassins. The tier counts how often the
 
 What is the best build for Ling?
 
-The most popular ranked build: Berserker's Fury, Haas's Claws and Endless Battle as core items, the Assassin emblem with Fatal, Seasoned Hunter and War Cry, and Retribution. It wins 57.78% of matches.
+A full build: Tough Boots, Sky Piercer, Berserker's Fury, Haas's Claws, Endless Battle and Blade of Despair, the Assassin emblem with Fatal, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 57.78% of matches.
 
 When was Ling last changed?
 

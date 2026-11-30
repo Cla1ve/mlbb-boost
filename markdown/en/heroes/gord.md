@@ -1,5 +1,5 @@
 ---
-title: "Gord MLBB: build, combos and counters | MLBB Boost"
+title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
 description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.86% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#88**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#20**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Gord build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Gord[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.95**August 4, 2026_▼_NerfSlightly reduced his early-to-mid-game damage output.](https://boostmlbb.ru/en/patches/2-1-95.html#gord)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Gord build
 
--   [Best MLBB mages**22 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**20 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1durabilityBuild 2controlBuild 3anti burst
 
-## Build
+### Mid · durability
 
-Build 1Build 2Build 3
+10,490 gold · patch 2.2.23
 
-Win rate
-
-55.9%
-
-Pick rate
-
-6.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Wishing Lantern
-
-
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,58 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-57.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.9%
+### Mid · control
 
-#### Core items
+10,530 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-    ![](/images/mlbb/items/3105.webp)
+#### Emblem and talents
 
-    Glowing Wand
+![](/images/mlbb/emblems/20006.webp)
 
+Mage
 
+-   ![](/images/mlbb/talents/611.webp)
 
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
+    Inspire
 
-    ![](/images/mlbb/items/2014.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Sky Piercer
+    Wilderness Blessing
 
+-   ![](/images/mlbb/talents/131.webp)
 
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+![](/images/mlbb/spells/20100.webp)
 
-#### Spell
+Flicker
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### Mid · anti burst
+
+10,320 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -186,66 +188,11 @@ Common
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-56.6%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
-
-3.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Focusing Mark
-
+Purify
 
 ## How to play Gord
 
@@ -271,14 +218,12 @@ Gord should look to stun the enemy heroes with his 1st Skill, then follow up wit
 
 Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.0**10–12
-2.  **53.7**12–14
-3.  **52.7**14–16
-4.  **52.5**16–18
-5.  **51.8**18–20
-6.  **50.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **55.0**10–12 min
+2.  **53.7**12–14 min
+3.  **52.7**14–16 min
+4.  **52.5**16–18 min
+5.  **51.8**18–20 min
+6.  **50.5**20+ min
 
 ### Level-up priority
 
@@ -373,17 +318,32 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 [![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
+### Best teammates for Gord
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.1%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/harley.webp)Harley+1.1%](https://boostmlbb.ru/en/heroes/harley.html)
+
 ## Gord skins
 
 [![](/images/skins/cards/gord/imperator-vitalis.webp)Imperator VitalisExceptional · 2025](https://boostmlbb.ru/en/skins/gord/imperator-vitalis.html)[![](/images/skins/cards/gord/cyber-hacker.webp)Cyber HackerDeluxe · 2024](https://boostmlbb.ru/en/skins/gord/cyber-hacker.html)[![](/images/skins/cards/gord/new-baron.webp)New BaronCommon · 2021](https://boostmlbb.ru/en/skins/gord/new-baron.html)[![](/images/skins/cards/gord/no-1-controller.webp)No.1 ControllerExquisite · 2019](https://boostmlbb.ru/en/skins/gord/no-1-controller.html)[![](/images/skins/cards/gord/conqueror.webp)ConquerorSupreme · 2018](https://boostmlbb.ru/en/skins/gord/conqueror.html)[![](/images/skins/cards/gord/christmas-carnival.webp)Christmas CarnivalExceptional · 2016](https://boostmlbb.ru/en/skins/gord/christmas-carnival.html)[![](/images/skins/cards/gord/professor-of-hell.webp)Professor of HellCommon · 2016](https://boostmlbb.ru/en/skins/gord/professor-of-hell.html)
 
 [All 7 Gord skins: prices and how to get them](https://boostmlbb.ru/en/skins/gord.html)
 
-## Lore
+## Gord story
 
-> Dean of the Icarus School of the Magic Academy.
+> Dean of the Icarus School of the Magic Academy
 
-[Read the full story ↗](https://kazukiofficial.com/stories/gord)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=23)
+Dean of the Icarus School of the Magic Academy.
+
+Gord has always been the living proof of excellence in the magic academy. He was born with the gift to manipulate the mystic powers which allowed him to master several sophisticated spells at an early age. But this is clearly a double-edged sword as Gord became increasingly arrogant over time. Once he stumbled across a forbidden book in the academy which recorded the method to forge the pure mystic existence out of human body using mystic powers.
+
+The young wizard buried himself in the book and launched his study without respecting the opinions from the outside. It worked out successfully in the beginning, the pure mystic energy started to flow in Gord's veins, thus he was able to cast even more powerful spells. Unfortunately, Gord was not able to control this power and he became overwhelmed with mystic energy. Gord then tried to seek a solution from ancient magic sources. With the combination of the two different energies, Gord's body was almost devastated. Thanks to the help from Elward, the chief wizard, the turbulence in his body was finally able to be controlled. The incident took a huge toll on Gord, leaving his body half red and half blue. While he was saved, Gord can never again control the magic contained in pure mystic energy.
+
+Elward encouraged Gord until he finally got back on his feet. Elward then invited Gord to continue his career as a wizard and invited him to teach at the academy. After careful consideration, Gord accepted the offer. He wished to find a student who will carry on his studies without making the same mistakes. From that day, Gord started a new life as the strictest professor in the magic academy.
 
 **How much is a boost on Gord?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -413,7 +373,7 @@ Tier C, #88 of 133 heroes and #22 among mages. The tier counts how often the her
 
 What is the best build for Gord?
 
-The most popular ranked build: Glowing Wand, Sky Piercer and Wishing Lantern as core items, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage, and Flicker. It wins 55.85% of matches.
+A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Sky Piercer and Wishing Lantern first win 55.85% of matches.
 
 When was Gord last changed?
 

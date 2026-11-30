@@ -1,5 +1,5 @@
 ---
-title: "Bane MLBB: build, combos and counters | MLBB Boost"
+title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
 description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.56% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#97**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#24**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#31**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Bane build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Bane[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.67**April 22, 2026_◆_AdjustedWe have revamped the art concept for the skill Ale so its new visual effects better fit Bane's background story. The skill has also been renamed to Sea Ink.](https://boostmlbb.ru/en/patches/2-1-67.html#bane)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
-### Places in the rankings
+## Bane build
 
--   [Best MLBB junglers**25 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB mages**24 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB fighters**31 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1standardBuild 2sustainBuild 3standard
 
-## Build
+### Jungle · standard
 
-Build 1Build 2Build 3
+12,270 gold · patch 2.2.23
 
-Win rate
-
-50.5%
-
-Pick rate
-
-2.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -126,47 +117,58 @@ Assassin
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-52.8%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-1.9%
+### EXP · sustain
 
-#### Core items
+11,720 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
-    ![](/images/mlbb/items/3013.webp)
+#### Emblem and talents
 
-    Sea Halberd
+![](/images/mlbb/emblems/20006.webp)
 
+Mage
 
+-   ![](/images/mlbb/talents/611.webp)
 
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
+    Inspire
 
-    ![](/images/mlbb/items/3009.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Hunter Strike
+    Bargain Hunter
 
+-   ![](/images/mlbb/talents/631.webp)
 
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
+    Lethal Ignition
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/war-axe.html)
+![](/images/mlbb/spells/20100.webp)
 
-#### Spell
+Flicker
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### EXP · standard
+
+11,340 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -182,71 +184,16 @@ Assassin
 
     Master Assassin
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Lethal Ignition
-
-
-Win rate
-
-51.6%
-
-Pick rate
-
-1.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
+    Killing Spree
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
+Flicker
 
 ## How to play Bane
 
@@ -279,14 +226,12 @@ In the laning phase, use Bane's 2nd Skill to get close to the enemy and hit them
 
 Even through the game, from 47.4% to 51.6%. Pick fights by your items rather than the clock.
 
-1.  **51.6**10–12
-2.  **49.2**12–14
-3.  **47.4**14–16
-4.  **48.1**16–18
-5.  **49.6**18–20
-6.  **49.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **51.6**10–12 min
+2.  **49.2**12–14 min
+3.  **47.4**14–16 min
+4.  **48.1**16–18 min
+5.  **49.6**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -302,7 +247,7 @@ Passive
 
 ### Shark Bite
 
-Bane infuses his weapon with a stack of Power of Tide each time he uses a skill (up to 2 stacks). Each of his subsequent Basic Attacks consumes a stack to deal (+95% Total Physical Attack) (+ 4 (+0.4 × hero level)% target's ) Physical Damage to nearby enemies.
+Bane infuses his weapon with a stack of Power of Tide each time he uses a skill (up to 2 stacks). Each of his subsequent Basic Attacks consumes a stack to deal (+95% Total Physical Attack) (+ 4 (+0.4 × hero level)% target's HP) Physical Damage to nearby enemies.
 
 Skill 1
 
@@ -312,7 +257,7 @@ Cooldown **8 Mana Cost: 30 s**
 
 Bane fires his Crab Claw Cannon in the target direction, dealing 150 (+160% Total Physical Attack) Physical Damage to the first enemy hit and then 150% damage to a random enemy behind them (prioritizes enemy heroes). Enemies hit are slowed by 10 (+10% Total Magic Power)% for 1s.
 
-Every 100 Bane possesses reduces this skill's cooldown by an additional 8%.
+Every 100 Physical Attack Bane possesses reduces this skill's cooldown by an additional 8%.
 
 Skill 2
 
@@ -320,11 +265,11 @@ Skill 2
 
 Cooldown **7.5 Mana Cost: 50 s**
 
-Bane swallows a cup of sea ink, recovering HP equal to 200 (+150% Total Magic Power) + 5 (+1.5% Total Magic Power)% of his , and gaining 50% Movement Speed that decays over 2.5s.
+Bane swallows a cup of sea ink, recovering HP equal to 200 (+150% Total Magic Power) + 5 (+1.5% Total Magic Power)% of his Max HP, and gaining 50% Movement Speed that decays over 2.5s.
 
 **Use Again:** Bane spits corrosive ink in a fan-shaped area, dealing 140 (+130% Total Magic Power) Magic Damage (up to 200% with charging time).
 
-Every 100 Bane possesses reduces this skill's cooldown by an additional 7%.
+Every 100 Magic Power Bane possesses reduces this skill's cooldown by an additional 7%.
 
 Ultimate
 
@@ -362,17 +307,54 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 [![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
+### Best teammates for Bane
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/sora.webp)Sora+2.5%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/arlott.webp)Arlott+2.4%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.3%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+2.0%](https://boostmlbb.ru/en/heroes/khaleed.html)
+
 ## Bane skins
 
 [![](/images/skins/cards/bane/lord-of-scalding-seas.webp)Lord of Scalding SeasExceptional · 2025](https://boostmlbb.ru/en/skins/bane/lord-of-scalding-seas.html)[![](/images/skins/cards/bane/soul-defiler.webp)Soul DefilerDeluxe · 2023](https://boostmlbb.ru/en/skins/bane/soul-defiler.html)[![](/images/skins/cards/bane/underworld-outlaw.webp)Underworld OutlawCommon · 2022](https://boostmlbb.ru/en/skins/bane/underworld-outlaw.html)[![](/images/skins/cards/bane/warlord.webp)WarlordCommon · 2019](https://boostmlbb.ru/en/skins/bane/warlord.html)[![](/images/skins/cards/bane/deep-sea-monster.webp)Deep Sea MonsterCommon · 2018](https://boostmlbb.ru/en/skins/bane/deep-sea-monster.html)[![](/images/skins/cards/bane/castle-master.webp)Castle MasterDeluxe · 2016](https://boostmlbb.ru/en/skins/bane/castle-master.html)
 
 [All 6 Bane skins: prices and how to get them](https://boostmlbb.ru/en/skins/bane.html)
 
-## Lore
+## Bane story
 
-> Cruel pirate leader, Franco's sworn enemy.
+> Target locked
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Bane)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=11)
+Cruel pirate leader, Franco's sworn enemy.
+
+The excellent jewelry and fur products of the people of the Northern Vale not only gave rise to their booming maritime trade economy, but also brought about many illegal dealings, such as with the notorious pirates of the Northern Vale. For a long time, the pirates of the Frozen Sea and other sea regions existed as bands. They divided territory between themselves, and held to a principle of non-interference, plundering only merchant ships that passed through their own territories to enrich themselves. This became the de facto rule of the pirate community.
+
+This widely respected order lasted until the arrival of Bane and his men. Cruel, cunning, violent, and tyrannical... No list of adjectives commonly given to pirates would be enough to describe Bane's terrible reputation. Born into a family of pirates, Bane was raised and trained in the strictest manner from childhood. By the time he became an adult, Bane was already the most feared pirate of his time.
+
+But young Bane's ambition was far greater than this. Not long after, Bane murdered his uncle, and assumed control of the Behemoth, a seaborne fortress with an enormous battering ram and dozens of cannons, hence truly becoming Captain Bane. Bane then broke the ancient rule of the pirates, and started to encroach upon other pirates' territories.
+
+Facing Bane's incredible firepower and terrible cruelty, the other pirates had only two options: submit, or be annihilated. More and more fugitives and opportunists gathered under Bane's flag, earning him enough funds to establish a huge pirate fleet he called the Black Sharks. Bane dominated all of the Frozen Sea's sea routes, ruling the people on the Northern Vale’s coast with an iron fist, and naming himself the Lord of the Frozen Sea. Some people of the Northern Vale who could no longer bear Bane's despotic rule armed themselves and gathered under the banner of his nemesis Franco to wage a war of resistance against Bane.
+
+The desperate Bane ordered his men to risk everything to sink Franco's fleet, but after several battles, he was still unable to gain an advantage. At this time, Bane learned of a secret: the Ionic Heart, one of the fragments of the mysterious and powerful Twilight Orb, lay somewhere in the depths the Frozen Sea, and it contained a powerful regenerative power that could help him to conquer the world.
+
+Bane came up with a cunning plan to kill two birds with one stone. First, he would let the information out, to attract the attention of the Moniyan Empire's navy. Then, he would pretend to sue for peace with Franco, revealing the location of the Ionic Heart to him, and falsely expressing an intention for them to jointly rule the Frozen Sea. The goal was to use Franco's forces and the Moniyan Empire to help him locate the Ionic Heart, while provoking a battle between them, so the Empire would destroy his hated nemesis. He would then swoop in amidst the chaos to seize the Ionic Heart for himself.
+
+Everything went just as Bane had planned. The Moniyan Empire's massive navy departed from Castle Grandrock's harbor. Meanwhile, Franco seemed to believe him, and led his fleet to search for the Ionic Heart. Both parties finally ran into each other in a narrow region on the eastern edge of the Frozen Sea. As each had been unaware of the other's existence, the Moniyan fleet and Franco's fleet were caught in a tense face-off. Bane's opportunity had arrived. He ordered his men to sneak into both fleets with fast and stealthy boats and suddenly open fire, thus igniting a massive naval battle.
+
+After both sides had been heavily decimated in the ensuing battle, the mastermind Bane arrived aboard the enormous Behemoth. He looked upon the terrible aftermath of his plan with glee, while commanding his men to destroy the surviving ships and seize the Ionic Heart. Bain smiled contemptuously as he appreciated the "beautiful" scene before him, and savored the hateful curses of the Moniyans. With almost no effort at all, he had manipulated the Moniyans, and eradicated Franco. All he needed now was to find the Ionic Heart, and he would have power enough to conquer the world. Then, neither the Moniyan Empire nor the demons of the Abyss would be able to stand against him...
+
+Just as Bane was exalting in his victory, a huge cannon fired from the fleet behind the Behemoth, making a direct hit on the flagship. The battle-hardened Behemoth and its owner were blown up to pieces that sank to the bottom of the sea and were never seen again.
+
+Bane was dead, or so those who witnessed the explosion and sinking of the Behemoth believed. His enormous pirate fleet disintegrated and scattered, and peace was restored to the Frozen Sea. The man who had fired the cannon was none other than Bane's nemesis, Franco. Franco had never trusted Bane, and was suspicious of his sudden peaceful overtures. Hence, he ordered his men to pretend to take the bait and search the seas, while he led a small contingent of sailors to infiltrate and seize one of Bane's ships during the night. When Bane was at his most complacent, Franco gave the order to fire upon his flagship, dealing Bane a fatal blow.
+
+Bane's age of piracy was over, and would gradually be forgotten, while Franco would become the new ruler of the Northern Vale's coastline. But in the depths of the ocean, the shattered Captain Bane suddenly opened his eyes amidst an ancient and abandoned ruin, awakened by a bright light. The strange object before him radiated a mesmerizing power. As if possessed, his broken body regained consciousness. It was the Ionic Heart that Bane had spent so much effort searching for. Having been in despair at his complete defeat, Bane smiled grimly as he approached the Ionic Heart. Upon touching it, a tremendous power surged through him, repairing his shattered body.
+
+What Bane could not imagine was that a giant octopus had just then picked him out as its prey, reaching out and touching him as he laid hands on the Ionic Heart. As he fought the octopus, Bane was forced to release his grip on the Ionic Heart, letting it fly from his hands and sink into the sea. However, its residual energy enveloped Bane and the octopus, and started fusing them into one.
+
+On the Northern Vale's shores, the coming and going merchant ships were busily loading and unloading cargo. In the distant waters, the resurrected Captain Bane was no longer bemoaned his repeated failures. Looking at his new body and the familiar seas, he smiled once again.
+
+The game was only just beginning.
 
 **How much is a boost on Bane?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -402,7 +384,7 @@ Tier C, #97 of 133 heroes and #31 among fighters. The tier counts how often the 
 
 What is the best build for Bane?
 
-The most popular ranked build: Hunter Strike, War Axe and Sea Halberd as core items, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition, and Flicker. It wins 50.46% of matches.
+A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, War Axe and Sea Halberd first win 50.46% of matches.
 
 When was Bane last changed?
 

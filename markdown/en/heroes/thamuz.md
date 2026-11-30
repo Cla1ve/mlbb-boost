@@ -1,5 +1,5 @@
 ---
-title: "Thamuz MLBB: build, combos and counters | MLBB Boost"
+title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
 description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.33% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#94**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Thamuz build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Thamuz[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#thamuz)[**Patch 2.1.30**November 4, 2025_▲_BuffThamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability.](https://boostmlbb.ru/en/patches/2-1-30.html#thamuz)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
-### Places in the rankings
+## Thamuz build
 
--   [Best MLBB junglers**23 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB fighters**29 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1durabilityBuild 2standardBuild 3standardBuild 4sustain
 
-## Build
+### Jungle · durability
 
-Build 1Build 2
+11,480 gold · patch 2.2.23
 
-Win rate
-
-55.7%
-
-Pick rate
-
-15.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Fighter
     Temporal Reign
 
 
-Win rate
+#### Battle spell
 
-57.1%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-2.4%
+### EXP · standard
 
-#### Core items
+11,100 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -184,6 +150,104 @@ Fighter
 -   ![](/images/mlbb/talents/134.webp)
 
     Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
+### EXP · standard
+
+11,050 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### EXP · sustain
+
+11,480 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
+### Pro Thamuz builds
+
+What MPL players bought in recent games.
+
+-   **Domeng**Aurora Gaming
+
+    MPL Philippines Season 18October 24, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **3.7**KDA
 
 
 ## How to play Thamuz
@@ -215,14 +279,12 @@ In the laning phase, use Thamuz's 1st Skill, then leap to enemy using his 2nd Sk
 
 Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12
-2.  **48.3**12–14
-3.  **49.0**14–16
-4.  **49.7**16–18
-5.  **49.9**18–20
-6.  **50.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.6**10–12 min
+2.  **48.3**12–14 min
+3.  **49.0**14–16 min
+4.  **49.7**16–18 min
+5.  **49.9**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -268,7 +330,7 @@ Cooldown **38 s**
 
 Thamuz spouts the lava within, dealing 300 (+80% Total Physical Attack) Physical Damage to nearby enemies and creating a Cauterant Zone around himself. The Cauterant Zone lasts 9s and deals 30 (+10% Extra Physical Attack) Physical Damage every 0.5s to enemies in the area.
 
-Meanwhile, Thamuz gains 800 (+50% Extra Max HP) , immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
+Meanwhile, Thamuz gains 800 (+50% Extra Max HP) HP, immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
 
 ## Thamuz patch history
 
@@ -313,17 +375,54 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 [![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
+### Best teammates for Thamuz
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.7%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.5%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.9%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.7%](https://boostmlbb.ru/en/heroes/guinevere.html)
+
 ## Thamuz skins
 
 [![](/images/skins/cards/thamuz/the-annihilator.webp)The Annihi­latorGrand · 2025](https://boostmlbb.ru/en/skins/thamuz/the-annihilator.html)[![](/images/skins/cards/thamuz/abyssal-reaper.webp)Abyssal ReaperExceptional · 2025](https://boostmlbb.ru/en/skins/thamuz/abyssal-reaper.html)[![](/images/skins/cards/thamuz/sanctified-flame.webp)Sanctified FlameExceptional · 2023](https://boostmlbb.ru/en/skins/thamuz/sanctified-flame.html)[![](/images/skins/cards/thamuz/general-kai.webp)General KaiGrand · 2023](https://boostmlbb.ru/en/skins/thamuz/general-kai.html)[![](/images/skins/cards/thamuz/lord-of-wraith.webp)Lord of WraithCommon · 2022](https://boostmlbb.ru/en/skins/thamuz/lord-of-wraith.html)[![](/images/skins/cards/thamuz/liquid-fire.webp)Liquid FireCommon · 2019](https://boostmlbb.ru/en/skins/thamuz/liquid-fire.html)
 
 [All 6 Thamuz skins: prices and how to get them](https://boostmlbb.ru/en/skins/thamuz.html)
 
-## Lore
+## Thamuz story
 
 > The lord of the Fire Demons who seeks to reignite the flames of the Abyss through war and violence.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Thamuz)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=72)
+The lord of the Fire Demons who seeks to reignite the flames of the Abyss through war and violence.
+
+In the deepest depths of the Abyss, molten magma churns at the birthplace of the formidable Fire Demons. Among them was Thamuz, who rose to become the mightiest Fire Demon and their leader. With his overwhelming strength and blazing temper, he controls the depths of the Abyss with an iron first. Now, as the corruption seeping through the Abyss threatens to wipe out his race, Thamuz seeks to ascend to godhood and crush fate with his own hands. To this end, he and his Fire Demons will burn everything to ash, until nothing is left.
+
+Thamuz still remembered the words of the former Lord of Lava. Thamuz was just a general back then — when the Sovereign of the Abyss ordered them to go to war, he forged his scythes from obsidian and lava, and reaped the battlefield with his blazing flames. However, the former lord saw in him not just strength that surpassed all others, but also wisdom rare among their kind. After the sovereign issued another call to arms, the former lord summoned Thamuz once more to the birthplace of the Fire Demons.
+
+This time, however, it wasn't to send him off to battle — it was to keep him from it.
+
+The Heart of Lava is the essence of the Fire Demons. As the wars raged on, more and more Fire Demons perished on the battlefield, littering them with grim statues. And with each loss, the Heart of Lava grew colder, spelling the downfall of the Fire Demons.
+
+The call of war could not be refused, but the Fire Demons desperately needed a new future — one that only the new generation like Thamuz could forge.
+
+After his succession, Thamuz begun the revival of the Fire Demons. During the brief respites from the fighting, the Fire Demons would see a resurgence in influence. But Thamuz was not fooled by these illusions. Looking at the races of the Abyss and the above races driven by the God of Light, he saw how race after race had disappeared from history in the Endless War. The obsidian and granite structure his ancestors once erected as the builders off the Abyss civilization now lay in ruins. The so-called gods sought only victory, treating all life as mere pawns in their petty game. The suffering of the Abyss must end.
+
+With this conviction, Thamuz led the Fire Demons to join the rebels, and in the final battle, commanded his forces deep into the Night Palace in the lowest depths of the Abyss. As he confronted the creator of the Abyss civilization, the power stirring in his blood confirmed the sovereign's words about the Abyss's nurturing nature. But the power once nourished the Abyss like a sun had become its enemy, discarding the lives of its subjects at will — and for that, she had to perish!
+
+After an earth shattering battle, Thamuz ended the sovereign's life with his own hands, while the rebels succeeded in their plan to defeat both the God of Light and the God of Darkness. Standing upon the ravaged pits of the Abyss, Thamuz resolved to forge a new Abyss, one that could stand equal to the surface world. Using the sovereign's blood as fuel, Thamuz brought the Abyss into a new era.
+
+But fate is a cruel mistress. The sovereign's blood curse began to spread through the Abyss, corrupting the very essence of many Abyssal beings, driving their minds mad and twisting their bodies. Even the Heart of Lava, nourished by the sovereign's blood, was not spared. Watching his brethren fall to madness one by one, Thamuz ideals crumbled.
+
+Amidst this chaos, Thamuz also had to fight against the mad Abyssal beings who sought to claim the sovereign's remains slumbering within the Night Palace — should they succeed, the outcome would make the current dark corruption seem gentle in comparison. The endless battles and fruitless labor let pain and rage devour Thamuz's heart. He gradually realized that only overwhelming power could subdue these lesser beings, and only transcendent power could overcome the curse.
+
+He must become a god, and then surpass even godhood.
+
+This shift disappointed many of his former allies and even made them fearful of Thamuz. But against the unstoppable dark corruption, their counsel rang hollow. Someone had to shoulder the fate of the Abyss, and Thamuz was convinced it had to be him. Thousands of years passed, and as madness and mutation grew ever worse, the Abyss became unrecognizable. The Lord of Lava, constantly reforging himself in the flames of war, continued his conquest and ascension toward godhood.
+
+His pride would not allow him to forget that promise—
+
+I will become the new sun of the Abyss, and my blood will ensure that the lava burns eternal!
 
 **How much is a boost on Thamuz?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -353,7 +452,7 @@ Tier C, #94 of 133 heroes and #29 among fighters. The tier counts how often the 
 
 What is the best build for Thamuz?
 
-The most popular ranked build: Corrosion Scythe, War Axe and Oracle as core items, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign, and Vengeance. It wins 55.67% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.67% of matches.
 
 When was Thamuz last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Дариус MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,35% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 1,0%
 
+Мифическая слава, 7 дней
+
+-   [**№51**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№13**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Дариуса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Дариуса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#dyrroth)[**Патч 2.1.88**17 июня 2026_▲_Бафф](https://boostmlbb.ru/patches/2-1-88.html#dyrroth)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Дариуса
 
--   [Лучшие лесники MLBB**13 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**15 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1стандартСборка 2живучесть, вампиризмСборка 3ловля
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 360 золота · патч 2.2.23
 
-Победы
-
-55,9%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -115,128 +106,6 @@ B
 -   ![](/images/mlbb/talents/511.webp)
 
     Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-61,0%
-
-Выбор
-
-1,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-54,1%
-
-Выбор
-
-1,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -245,6 +114,104 @@ B
 -   ![](/images/mlbb/talents/531.webp)
 
     Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · живучесть, вампиризм
+
+11 320 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · ловля
+
+11 020 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Сборки профи на Дариуса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Kirk**ONIC PH
+
+    MPL Филиппины, сезон 1820 сентября 2026
+
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **4,3**KDA
 
 
 ## Как играть за Дариуса
@@ -274,14 +241,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 54,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,0**10–12
-2.  **51,4**12–14
-3.  **50,4**14–16
-4.  **49,2**16–18
-5.  **48,4**18–20
-6.  **48,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **54,0**10–12 мин
+2.  **51,4**12–14 мин
+3.  **50,4**14–16 мин
+4.  **49,2**16–18 мин
+5.  **48,4**18–20 мин
+6.  **48,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -299,7 +264,7 @@ B
 
 Когда ярость Дариуса достигает 50%, он усиливает "Взрывной удар" и "Призрачный шаг".
 
-После каждых 2 базовых атак Дариус применяет круговой удар, нанося (+150% общей физической атаки)- (+180% общей физической атаки) единиц (зависит от уровня) физического урона врагам в круге (усиленный урон не действует на башни) и восстанавливая 7%-10% (зависит от уровня, вдвое меньше против миньонов и башен). Этот удар не активирует эффекты атаки.
+После каждых 2 базовых атак Дариус применяет круговой удар, нанося (+150% общей физической атаки)- (+180% общей физической атаки) единиц (зависит от уровня) физического урона врагам в круге (усиленный урон не действует на башни) и восстанавливая 7%-10% ОЗ (зависит от уровня, вдвое меньше против миньонов и башен). Этот удар не активирует эффекты атаки.
 
 Каждый раз, когда он наносит урон врагу, перезарядка "Взрывного удара" и "Призрачного шага" сокращается на 1 сек.
 
@@ -323,9 +288,9 @@ B
 
 Дариус бросается в указанном направлении. Он останавливается, достигнув максимальной дистанции или попав во вражеского героя или монстра, нанося 230 (+60% дополнительной физической атаки) единиц физического урона и слегка отбрасывая их.
 
-**Повторное использование:** Дариус фиксируется на цели и совершает "Фатальный удар", нанося 345 (+120% дополнительной физической атаки) единиц физического урона и снижая ее на 40% на 4 сек.
+**Повторное использование:** Дариус фиксируется на цели и совершает "Фатальный удар", нанося 345 (+120% дополнительной физической атаки) единиц физического урона и снижая ее физ. защита на 40% на 4 сек.
 
-**Усиление Бездны:** "Фатальный удар" бьет дальше и наносит 150% от начального урона, дополнительно замедляет цель на 90% и снижает ее на 60% на 4 сек.
+**Усиление Бездны:** "Фатальный удар" бьет дальше и наносит 150% от начального урона, дополнительно замедляет цель на 90% и снижает ее физ. защита на 60% на 4 сек.
 
 Ультимейт
 
@@ -333,7 +298,7 @@ B
 
 Перезарядка **36 с**
 
-После небольшой задержки Дариус совершает разрушительный удар в указанном направлении, нанося врагам на пути 650 (+250% дополнительной физической атаки) (+25% от потерянных цели) в виде физического урона и замедляя их на 55% на 0.8 сек.
+После небольшой задержки Дариус совершает разрушительный удар в указанном направлении, нанося врагам на пути 650 (+250% дополнительной физической атаки) (+25% от потерянных ОЗ цели) в виде физического урона и замедляя их на 55% на 0.8 сек.
 
 Этот навык можно прервать только подавлением.
 
@@ -402,17 +367,24 @@ B
 
 [![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
+### С кем Дариус выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/ling.webp)Линг+1,9%](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,9%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,9%](https://boostmlbb.ru/heroes/lolita.html)
+
 ## Скины Дариуса
 
 [![](/images/skins/cards/dyrroth/gon.webp)ГонГрандиозный · 2025](https://boostmlbb.ru/skins/dyrroth/gon.html)[![](/images/skins/cards/dyrroth/naraka-flame.webp)Пламя НаракиИзысканный · 2023](https://boostmlbb.ru/skins/dyrroth/naraka-flame.html)[![](/images/skins/cards/dyrroth/v-e-n-o-m-cobra.webp)Кобра V.E.N.O.M.Делюкс · 2022](https://boostmlbb.ru/skins/dyrroth/v-e-n-o-m-cobra.html)[![](/images/skins/cards/dyrroth/orochi-chris.webp)Орочи КрисГрандиозный · 2020](https://boostmlbb.ru/skins/dyrroth/orochi-chris.html)[![](/images/skins/cards/dyrroth/ruins-scavenger.webp)Мародёр руинИсключительный · 2019](https://boostmlbb.ru/skins/dyrroth/ruins-scavenger.html)[![](/images/skins/cards/dyrroth/scalebore.webp)Чешуйчатый бурОбычный · 2019](https://boostmlbb.ru/skins/dyrroth/scalebore.html)
 
 [Все 6 скинов Дариуса: цены и как получить](https://boostmlbb.ru/skins/dyrroth.html)
 
-## История
+## История Дариуса
 
-> Когда-то он был благородным принцем Монийской империи, но его похитила Алиса, королева демонов крови, и превратила в Принца Бездны.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/dyrroth)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=85)
+Когда-то он был благородным принцем Монийской империи, но его похитила Алиса, королева демонов крови, и превратила в Принца Бездны.
 
 **Сколько стоит буст на герое «Дариус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -442,7 +414,7 @@ B
 
 Какая сборка на Дариуса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Удар охотника» и «Кираса грубой силы», эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Смертельное воспламенение» и заклинание «Окаменение». С ней выигрывают 55,90% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Пронзающий небеса», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Кираса грубой силы» выигрывают 55,90% матчей.
 
 Когда последний раз меняли Дариуса?
 

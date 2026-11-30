@@ -1,5 +1,5 @@
 ---
-title: "Лейла MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,30% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,6%
 
+Мифическая слава, 7 дней
+
+-   [**№80**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Лейлу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20030.webp)Вдохновение
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ C
 4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Лейлу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_◆_ИзменёнЧтобы уравновесить слабую игру Лейлы на линии в начале матча, мы повысили её раннюю живучесть.](https://boostmlbb.ru/patches/2-1-67.html#layla)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
-### Места в рейтингах
+## Сборка на Лейлу
 
--   [Лучшие стрелки MLBB**16 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1живучестьСборка 2крит, урон издалекаСборка 3против взрывного урона
 
-## Сборка
+### Золото · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 120 золота · патч 2.2.23
 
-Победы
-
-54,9%
-
-Выбор
-
-22,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ C
     Квантовый заряд
 
 
-Победы
-
-55,6%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Золото · крит, урон издалека
+
+11 180 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -185,53 +151,28 @@ C
     Квантовый заряд
 
 
-Победы
-
-55,5%
-
-Выбор
-
-1,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · против взрывного урона
+
+11 040 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема стрелка
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/1211.webp)
 
@@ -245,6 +186,12 @@ C
 
     Квантовый заряд
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
 
 ## Как играть за Лейлу
 
@@ -271,14 +218,12 @@ C
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 51,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,5**10–12
-2.  **49,6**12–14
-3.  **51,7**14–16
-4.  **51,8**16–18
-5.  **51,7**18–20
-6.  **50,2**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **44,5**10–12 мин
+2.  **49,6**12–14 мин
+3.  **51,7**14–16 мин
+4.  **51,8**16–18 мин
+5.  **51,7**18–20 мин
+6.  **50,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -368,17 +313,24 @@ C
 
 [![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
+### С кем Лейла выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,2%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Харит+1,6%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/franco.webp)Франко+1,5%](https://boostmlbb.ru/heroes/franco.html)
+
 ## Скины Лейлы
 
 [![](/images/skins/cards/layla/prismatic-rhythm.webp)Призмати­ческий ритмИзысканный · 2026](https://boostmlbb.ru/skins/layla/prismatic-rhythm.html)[![](/images/skins/cards/layla/the-beacon.webp)МаякВысший · 2025](https://boostmlbb.ru/skins/layla/the-beacon.html)[![](/images/skins/cards/layla/paranormal-operative.webp)Агент паранор­мальногоИзысканный · 2024](https://boostmlbb.ru/skins/layla/paranormal-operative.html)[![](/images/skins/cards/layla/twilight-waltz.webp)Сумеречный вальсИсключительный · 2023](https://boostmlbb.ru/skins/layla/twilight-waltz.html)[![](/images/skins/cards/layla/miss-hikari.webp)Мисс ХикариГрандиозный · 2022](https://boostmlbb.ru/skins/layla/miss-hikari.html)[![](/images/skins/cards/layla/blazing-gun.webp)Пылающее орудиеДелюкс · 2020](https://boostmlbb.ru/skins/layla/blazing-gun.html)[![](/images/skins/cards/layla/s-a-b-e-r-breacher.webp)Штурмовик S.A.B.E.R.Делюкс · 2018](https://boostmlbb.ru/skins/layla/s-a-b-e-r-breacher.html)[![](/images/skins/cards/layla/bunny-babe.webp)ЗайкаИсключительный · 2017](https://boostmlbb.ru/skins/layla/bunny-babe.html)[![](/images/skins/cards/layla/classic-malefic-gunner.webp)Класси­ческая стрелок МалефикОбычный · 2017](https://boostmlbb.ru/skins/layla/classic-malefic-gunner.html)[![](/images/skins/cards/layla/blue-spectre.webp)Синий призракОбычный · 2017](https://boostmlbb.ru/skins/layla/blue-spectre.html)[![](/images/skins/cards/layla/cannon-and-roses.webp)Пушка и розыИсключительный · 2017](https://boostmlbb.ru/skins/layla/cannon-and-roses.html)[![](/images/skins/cards/layla/green-flash.webp)Зелёная вспышкаОбычный · 2016](https://boostmlbb.ru/skins/layla/green-flash.html)
 
 [Все 12 скинов Лейлы: цены и как получить](https://boostmlbb.ru/skins/layla.html)
 
-## История
+## История Лейлы
 
-> Опора и надежда Рейнджеров Эрудитио, также известная как "Сияющая звезда".
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Layla)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=18)
+Опора и надежда Рейнджеров Эрудитио, также известная как "Сияющая звезда".
 
 **Сколько стоит буст на герое «Лейла»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -408,7 +360,7 @@ C
 
 Какая сборка на Лейлу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса», эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 54,85% матчей.
+Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,85% матчей.
 
 Когда последний раз меняли Лейлу?
 

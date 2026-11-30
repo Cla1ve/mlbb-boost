@@ -1,5 +1,5 @@
 ---
-title: "Diggie MLBB: build, combos and counters | MLBB Boost"
+title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
 description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.08% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 5.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#57**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Diggie build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+5.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+6.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -49,61 +65,72 @@ Ban rate
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_◆_AdjustedAdjusted the hero to align with Roaming hero attribute changes, and adjusted skill Mana costs.](https://boostmlbb.ru/en/patches/2-1-88.html#diggie)
 
 ### More supports on this lane
 
 [![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
-### Places in the rankings
+## Diggie build
 
--   [Best MLBB roamers**17 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1standardBuild 2sustainBuild 3anti burst
 
-## Build
+### Roam · standard
 
-Build 1Build 2Build 3
+11,040 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
-63.2%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20008.webp)
 
-20.9%
+Support
 
-#### Core items
+-   ![](/images/mlbb/talents/611.webp)
 
--   [
+    Inspire
 
-    ![](/images/mlbb/items/3112.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Flask of the Oasis
+    Pull Yourself Together
 
+-   ![](/images/mlbb/talents/131.webp)
 
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Guardian Helmet
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/guardian-helmet.html)
+![](/images/mlbb/spells/20050.webp)
 
-#### Spell
+Revitalize
 
-![](/images/mlbb/spells/20050.webp)Revitalize
+### Roam · sustain
+
+11,390 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -124,47 +151,22 @@ Support
     Focusing Mark
 
 
-Win rate
+#### Battle spell
 
-60.2%
+![](/images/mlbb/spells/20050.webp)
 
-Pick rate
+Revitalize
 
-14.7%
+### Roam · anti burst
 
-#### Core items
+10,990 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -185,66 +187,11 @@ Support
     Focusing Mark
 
 
-Win rate
+#### Battle spell
 
-58.3%
+![](/images/mlbb/spells/20050.webp)
 
-Pick rate
-
-3.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Antique Cuirass
-
-
-
-    ](https://boostmlbb.ru/en/items/antique-cuirass.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Focusing Mark
-
+Revitalize
 
 ## How to play Diggie
 
@@ -269,14 +216,12 @@ In the laning phase, use Diggie's 2nd Skill to confine the enemy to their locati
 
 Stronger early: 59.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **59.0**10–12
-2.  **56.2**12–14
-3.  **54.3**14–16
-4.  **52.5**16–18
-5.  **52.3**18–20
-6.  **50.6**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **59.0**10–12 min
+2.  **56.2**12–14 min
+3.  **54.3**14–16 min
+4.  **52.5**16–18 min
+5.  **52.3**18–20 min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -357,17 +302,32 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 [![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
+### Best teammates for Diggie
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/baxia.webp)Baxia+11.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/ixia.webp)Ixia+7.3%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+7.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+6.7%](https://boostmlbb.ru/en/heroes/saber.html)
+
 ## Diggie skins
 
 [![](/images/skins/cards/diggie/underwood-steward.webp)Underwood StewardCommon · 2024](https://boostmlbb.ru/en/skins/diggie/underwood-steward.html)[![](/images/skins/cards/diggie/fairytaler.webp)FairytalerDeluxe · 2022](https://boostmlbb.ru/en/skins/diggie/fairytaler.html)[![](/images/skins/cards/diggie/circus-clown.webp)Circus ClownCommon · 2021](https://boostmlbb.ru/en/skins/diggie/circus-clown.html)[![](/images/skins/cards/diggie/constellation.webp)Constel­lationExceptional · 2019](https://boostmlbb.ru/en/skins/diggie/constellation.html)[![](/images/skins/cards/diggie/pigeoneer.webp)PigeoneerCommon · 2017](https://boostmlbb.ru/en/skins/diggie/pigeoneer.html)
 
 [All 5 Diggie skins: prices and how to get them](https://boostmlbb.ru/en/skins/diggie.html)
 
-## Lore
+## Diggie story
 
-> The owl scholar who can control time.
+> The owl scholar who can control time
 
-[Read the full story ↗](https://kazukiofficial.com/stories/diggie)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=48)
+The owl scholar who can control time.
+
+Diggie is a scholar from Eruditio. With his "Time Nest" Diggie can turn back time and even take others to a time travel with him unhindered by any outside forces.
+
+Scholars and thinkers from all over the world are known to finally gather at the city of Antoinerei. It is here where the commonly overlooked Diggie lives. Many don't take five seconds to look to Diggie due to his small frame, until they come upon his research in chronoscience. Diggie loves clocks, he believes that within these little mechanical toys lies many more yet to be discovered secrets.
+
+Through, the use of his "Time Nest," Diggie can control the flow of time. He is also able to release his friends from the physical shackles of time, taking them along with him. Beware though, for if you anger him, be prepared for the taste of a Hoot Hoot "Time Bomb!"
 
 **How much is a boost on Diggie?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -397,7 +357,7 @@ Tier B, #57 of 133 heroes and #10 among supports. The tier counts how often the 
 
 What is the best build for Diggie?
 
-The most popular ranked build: Flask of the Oasis, Fleeting Time and Guardian Helmet as core items, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark, and Revitalize. It wins 63.24% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.24% of matches.
 
 When was Diggie last changed?
 

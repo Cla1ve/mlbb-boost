@@ -1,5 +1,5 @@
 ---
-title: "Аврора MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 48,58% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№23**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Аврору[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,62 +66,72 @@ C
 4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Аврору[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффНемного сокращена перезарядка навыков в начале и середине матча.](https://boostmlbb.ru/patches/2-1-88.html#aurora)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Аврору
 
--   [Лучшие маги MLBB**26 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**23 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1против взрывного уронаСборка 2взрывной уронСборка 3контроль
 
-## Сборка
+### Мид · против взрывного урона
 
-Сборка 1Сборка 2
+11 750 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
-54,0%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20006.webp)
 
-8,3%
+Эмблема мага
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/3105.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Пылающий жезл
+    Второе дыхание
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · взрывной урон
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +152,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-54,8%
-
-Выбор
-
-3,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · контроль
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -173,9 +175,9 @@ C
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Ловкость
+    Вдохновение
 
 -   ![](/images/mlbb/talents/121.webp)
 
@@ -184,6 +186,32 @@ C
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Аврору
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Sanji**Team Liquid PH
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **10,0**KDA
 
 
 ## Как играть за Аврору
@@ -209,14 +237,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 50,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **50,1**10–12
-2.  **49,4**12–14
-3.  **48,9**14–16
-4.  **48,4**16–18
-5.  **48,2**18–20
-6.  **48,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **50,1**10–12 мин
+2.  **49,4**12–14 мин
+3.  **48,9**14–16 мин
+4.  **48,4**16–18 мин
+5.  **48,2**18–20 мин
+6.  **48,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -232,7 +258,7 @@ C
 
 ### Кодекс льда
 
-При получении смертельного урона Аврора замораживает себя на 1.5 сек., становясь неуязвимой и постепенно восстанавливая 30% от . Перезарядка эффекта: 150 сек.
+При получении смертельного урона Аврора замораживает себя на 1.5 сек., становясь неуязвимой и постепенно восстанавливая 30% от ОЗ. Перезарядка эффекта: 150 сек.
 
 Эффекты заморозки Авроры могут также воздействовать на башни.
 
@@ -252,7 +278,7 @@ C
 
 Аврора выдыхает морозный ветер в веерообразной области в указанном направлении, нанося пораженным врагам 225 (+75% общей магической силы) единиц магического урона и создавая ледяную зону на дальнем конце атаки.
 
-Зона наносит врагам в ней в сумме 225 (+75% общей магической силы) единиц магического урона и замораживает их на 1 сек. (увеличивается на 0.06 сек. за кажд. 100 ).
+Зона наносит врагам в ней в сумме 225 (+75% общей магической силы) единиц магического урона и замораживает их на 1 сек. (увеличивается на 0.06 сек. за кажд. 100 маг. сила).
 
 Ультимейт
 
@@ -262,7 +288,7 @@ C
 
 Аврора создает морозную тропу в указанном направлении, нанося 100 (+40% общей магической силы) единиц магического урона врагам на пути и замедляя их на 80% на 1.2 сек.
 
-Морозная тропа постепенно расширяется, образуя ледник, который разбивается при максимальном размере, нанося 600 (+150% общей магической силы) единиц магического урона всем врагам в области и замораживая их на 1 сек. (увеличивается на 0.2 сек. за кажд. 100 ).
+Морозная тропа постепенно расширяется, образуя ледник, который разбивается при максимальном размере, нанося 600 (+150% общей магической силы) единиц магического урона всем врагам в области и замораживая их на 1 сек. (увеличивается на 0.2 сек. за кажд. 100 маг. сила).
 
 ## Изменения Авроры в патчах
 
@@ -314,17 +340,24 @@ C
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
+### С кем Аврора выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/kaja.webp)Кайя+2,8%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,8%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,2%](https://boostmlbb.ru/heroes/roger.html)
+
 ## Скины Авроры
 
 [![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Вуаль небожи­телейИзысканный · 2025](https://boostmlbb.ru/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Кула ДаймондГрандиозный · 2019](https://boostmlbb.ru/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)ВодолейДелюкс · 2019](https://boostmlbb.ru/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Лисья ледиИсключительный · 2018](https://boostmlbb.ru/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Импе­ратрица разбитых сердецИсключительный · 2017](https://boostmlbb.ru/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Трон природыОбычный · 2017](https://boostmlbb.ru/skins/aurora/nature-s-throne.html)[![](/images/skins/cards/aurora/candle-s-vigil.webp)Бдение свечи](https://boostmlbb.ru/skins/aurora/candle-s-vigil.html)
 
 [Все 7 скинов Авроры: цены и как получить](https://boostmlbb.ru/skins/aurora.html)
 
-## История
+## История Авроры
 
-> Ледяная дева, дарующая вечные воспоминания в легендах севера.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/reAurora)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=36)
+Ледяная дева, дарующая вечные воспоминания в легендах севера.
 
 **Сколько стоит буст на герое «Аврора»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -354,7 +387,7 @@ C
 
 Какая сборка на Аврору лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Жезл молний» и «Фонарь желаний», эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 53,99% матчей.
+Полная сборка: «Прочные сапоги», «Пылающий жезл», «Зимняя корона», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Второе дыхание» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Фонарь желаний» выигрывают 53,99% матчей.
 
 Когда последний раз меняли Аврору?
 

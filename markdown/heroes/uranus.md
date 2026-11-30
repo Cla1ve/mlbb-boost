@@ -1,5 +1,5 @@
 ---
-title: "Уранус MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 48,67% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№40**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Урануса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20001.webp)Обычная эмблема![](/images/mlbb/spells/20050.webp)Восстановление
 
 ### Характеристики
 
@@ -48,61 +64,36 @@ B
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#uranus)[**Патч 2.2.23**11 ноября 2026_◆_ИзменёнУрон по площади от базовой атаки стал магическим.](https://boostmlbb.ru/patches/2-2-23.html#uranus)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
-### Места в рейтингах
+## Сборка на Урануса
 
--   [Лучшие танки MLBB**10 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+Сборка 1стандартСборка 2вампиризмСборка 3против физического урона, живучесть
 
-## Сборка
+### Опыт · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 140 золота · патч 2.2.23
 
-Победы
-
-58,6%
-
-Выбор
-
-5,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -123,47 +114,22 @@ B
     Ударная волна
 
 
-Победы
-
-60,0%
-
-Выбор
-
-2,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Опыт · вампиризм
+
+10 390 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Эмблема и таланты
 
@@ -184,47 +150,22 @@ B
     Ударная волна
 
 
-Победы
-
-57,1%
-
-Выбор
-
-2,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Опыт · против физического урона, живучесть
+
+10 490 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 
 #### Эмблема и таланты
 
@@ -240,9 +181,49 @@ B
 
     Стойкость
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Отвага
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Урануса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Karss**NAVI
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **18,0**KDA
+
+-   **Shogun**BTR
+
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
+
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")
+
+    **2,0**KDA
 
 
 ## Как играть за Урануса
@@ -269,14 +250,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,0**10–12
-2.  **51,7**12–14
-3.  **50,2**14–16
-4.  **48,5**16–18
-5.  **47,5**18–20
-6.  **46,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,0**10–12 мин
+2.  **51,7**12–14 мин
+3.  **50,2**14–16 мин
+4.  **48,5**16–18 мин
+5.  **47,5**18–20 мин
+6.  **46,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -357,17 +336,24 @@ B
 
 [![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
+### С кем Уранус выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/angela.webp)Ангела+3,7%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+1,5%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
+
 ## Скины Урануса
 
 [![](/images/skins/cards/uranus/earthen-relic.webp)Земная реликвияОбычный · 2023](https://boostmlbb.ru/skins/uranus/earthen-relic.html)[![](/images/skins/cards/uranus/pinball-machine.webp)ПинболИсключительный · 2022](https://boostmlbb.ru/skins/uranus/pinball-machine.html)[![](/images/skins/cards/uranus/celestial-bastion.webp)Небесный бастионДелюкс · 2022](https://boostmlbb.ru/skins/uranus/celestial-bastion.html)[![](/images/skins/cards/uranus/video-game-dominator.webp)Повелитель видеоигрИзысканный · 2020](https://boostmlbb.ru/skins/uranus/video-game-dominator.html)[![](/images/skins/cards/uranus/mech-protector.webp)Механи­ческий защитникИсключительный · 2019](https://boostmlbb.ru/skins/uranus/mech-protector.html)[![](/images/skins/cards/uranus/ancient-soul.webp)Древняя душаОбычный · 2018](https://boostmlbb.ru/skins/uranus/ancient-soul.html)
 
 [Все 6 скинов Урануса: цены и как получить](https://boostmlbb.ru/skins/uranus.html)
 
-## История
+## История Урануса
 
-> Страж, созданный из воздуха и молний, охраняющий Небесный дворец.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/uranus)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=59)
+Страж, созданный из воздуха и молний, охраняющий Небесный дворец.
 
 **Сколько стоит буст на герое «Уранус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -397,7 +383,7 @@ B
 
 Какая сборка на Урануса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Оракул» и «Господство льда», обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна» и заклинание «Восстановление». С ней выигрывают 58,63% матчей.
+Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Штормовой пояс», «Оракул» и «Господство льда» выигрывают 58,63% матчей.
 
 Когда последний раз меняли Урануса?
 

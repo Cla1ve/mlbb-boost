@@ -1,5 +1,5 @@
 ---
-title: "Грейнджер MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 43,99% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 1,0%
 
+Мифическая слава, 7 дней
+
+-   [**№91**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Грейнджера[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,122 +65,36 @@ C
 4.  **41,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_Бафф](https://boostmlbb.ru/patches/2-1-88.html#granger)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
-### Места в рейтингах
+## Сборка на Грейнджера
 
--   [Лучшие стрелки MLBB**18 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1взрывной уронСборка 2живучесть
 
-## Сборка
+### Золото · взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+11 250 золота · патч 2.2.23
 
-Победы
-
-46,3%
-
-Выбор
-
-27,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-45,6%
-
-Выбор
-
-13,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +115,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-39,6%
-
-Выбор
-
-3,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · живучесть
+
+11 350 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +149,32 @@ C
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Сборки профи на Грейнджера
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Domeng**Aurora Gaming
+
+    MPL Филиппины, сезон 1823 августа 2026
+
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **3,5**KDA
 
 
 ## Как играть за Грейнджера
@@ -272,14 +203,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 47,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **47,3**10–12
-2.  **43,4**12–14
-3.  **40,8**14–16
-4.  **40,5**16–18
-5.  **40,7**18–20
-6.  **43,7**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,3**10–12 мин
+2.  **43,4**12–14 мин
+3.  **40,8**14–16 мин
+4.  **40,5**16–18 мин
+5.  **40,7**18–20 мин
+6.  **43,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +226,7 @@ C
 
 Уникальные пистолет и пушка для охоты на демонов наделены демонической энергией. Оба оружия начинают с 800 макс. энергии. Пистолет восстанавливает 8% энергии в сек., а пушка восстанавливает 2% энергии в сек. Убийство миньона / монстра навсегда увеличивает их макс. энергию на 6 / 6 и мгновенно восстанавливает энергию на 5% / 5%. Каждое убийство или ассист, полученный за вражеского героя, навсегда увеличивает макс. энергию обоих оружий на 12 и мгновенно восстанавливает 10% энергии.
 
-Кажд. 1% сокращения перезарядки преобраз. в 2 . На затраты демонической энергии не влияет сокращение затрат энергии.
+Кажд. 1% сокращения перезарядки преобраз. в 2 физ. атака. На затраты демонической энергии не влияет сокращение затрат энергии.
 
 1-й навык
 
@@ -356,17 +285,24 @@ C
 
 [![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
+### С кем Грейнджер выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/baxia.webp)Баксий+8,7%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Флорин+5,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+3,4%](https://boostmlbb.ru/heroes/fredrinn.html)
+
 ## Скины Грейнджера
 
 [![](/images/skins/cards/granger/lightborn-overrider.webp)Рождённый светом: ПодавительДелюкс · 2024](https://boostmlbb.ru/skins/granger/lightborn-overrider.html)[![](/images/skins/cards/granger/alluring-enigma.webp)Манящая загадкаДелюкс · 2024](https://boostmlbb.ru/skins/granger/alluring-enigma.html)[![](/images/skins/cards/granger/exorcist-granger.webp)Экзорцист ГрейнджерГрандиозный · 2023](https://boostmlbb.ru/skins/granger/exorcist-granger.html)[![](/images/skins/cards/granger/hellbringer.webp)Вестник адаИсключительный · 2023](https://boostmlbb.ru/skins/granger/hellbringer.html)[![](/images/skins/cards/granger/megatron.webp)МегатронГрандиозный · 2023](https://boostmlbb.ru/skins/granger/megatron.html)[![](/images/skins/cards/granger/starfall-knight.webp)Рыцарь звездопадаВысший · 2021](https://boostmlbb.ru/skins/granger/starfall-knight.html)[![](/images/skins/cards/granger/agent-z.webp)Агент ZИзысканный · 2020](https://boostmlbb.ru/skins/granger/agent-z.html)[![](/images/skins/cards/granger/biosoldier.webp)БиосолдатИсключительный · 2020](https://boostmlbb.ru/skins/granger/biosoldier.html)[![](/images/skins/cards/granger/doomsday-terminator.webp)Терминатор судного дняОбычный · 2019](https://boostmlbb.ru/skins/granger/doomsday-terminator.html)[![](/images/skins/cards/granger/bardic-whisper.webp)Шёпот бардаОбычный · 2019](https://boostmlbb.ru/skins/granger/bardic-whisper.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Косми­ческий финал](https://boostmlbb.ru/skins/granger/cosmic-finality.html)[![](/images/skins/cards/granger/thunder-ascendant.webp)Восходящий гром](https://boostmlbb.ru/skins/granger/thunder-ascendant.html)
 
 [Все 12 скинов Грейнджера: цены и как получить](https://boostmlbb.ru/skins/granger.html)
 
-## История
+## История Грейнджера
 
-> Загадочный охотник на демонов, сражающийся вне условностей Церкви Света. В его футляре для скрипки скрыты два оружия, способные поглощать души.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/granger)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=79)
+Загадочный охотник на демонов, сражающийся вне условностей Церкви Света. В его футляре для скрипки скрыты два оружия, способные поглощать души.
 
 **Сколько стоит буст на герое «Грейнджер»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -396,7 +332,7 @@ C
 
 Какая сборка на Грейнджера лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Пронзающий небеса» и «Злобный рык», эмблема убийцы с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 46,25% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 46,25% матчей.
 
 Когда последний раз меняли Грейнджера?
 

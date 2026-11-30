@@ -1,5 +1,5 @@
 ---
-title: "Мартис MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,44% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,2%
 
+Мифическая слава, 7 дней
+
+-   [**№112**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Мартиса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ C
 4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Мартиса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.30**4 ноября 2025_▲_БаффУвеличен урон Мартиса в середине и конце матча.](https://boostmlbb.ru/patches/2-1-30.html#martis)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Мартиса
 
--   [Лучшие лесники MLBB**32 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**37 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1стандартСборка 2ранний темпСборка 3живучесть
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 740 золота · патч 2.2.23
 
-Победы
-
-57,0%
-
-Выбор
-
-8,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-Победы
-
-48,8%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +116,22 @@ C
     Убийственный пир
 
 
-Победы
-
-51,1%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · ранний темп
+
+11 500 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -234,18 +139,54 @@ C
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Ловкость
+    Трепет
 
 -   ![](/images/mlbb/talents/721.webp)
 
     Кровавое пиршество
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Нечестивая ярость
+    Убийственный пир
 
+
+### Опыт · живучесть
+
+10 650 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Мартиса
 
@@ -276,14 +217,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 49,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **49,1**10–12
-2.  **48,3**12–14
-3.  **48,2**14–16
-4.  **47,8**16–18
-5.  **47,3**18–20
-6.  **47,7**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,1**10–12 мин
+2.  **48,3**12–14 мин
+3.  **48,2**14–16 мин
+4.  **47,8**16–18 мин
+5.  **47,3**18–20 мин
+6.  **47,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -358,17 +297,24 @@ C
 
 [![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
+### С кем Мартис выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/angela.webp)Ангела+1,8%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Джой+1,3%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,3%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Сан+1,2%](https://boostmlbb.ru/heroes/sun.html)
+
 ## Скины Мартиса
 
 [![](/images/skins/cards/martis/warlord-king.webp)Король-воена­чальникОбычный · 2025](https://boostmlbb.ru/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Ужас тёмных водИсключительный · 2024](https://boostmlbb.ru/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)ЛевиГрандиозный · 2024](https://boostmlbb.ru/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)КозерогДелюкс · 2022](https://boostmlbb.ru/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)ДэтрокИсключительный · 2022](https://boostmlbb.ru/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)Бог войныИзысканный · 2020](https://boostmlbb.ru/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Обжигающая пастьИсключительный · 2018](https://boostmlbb.ru/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)ТиранОбычный · 2018](https://boostmlbb.ru/skins/martis/tyrant.html)[![](/images/skins/cards/martis/wild-renegade.webp)Дикий отступник](https://boostmlbb.ru/skins/martis/wild-renegade.html)
 
 [Все 9 скинов Мартиса: цены и как получить](https://boostmlbb.ru/skins/martis.html)
 
-## История
+## История Мартиса
 
-> Настойчивый и победоносный король Асура.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/martis)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=58)
+Настойчивый и победоносный король Асура.
 
 **Сколько стоит буст на герое «Мартис»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -398,7 +344,7 @@ C
 
 Какая сборка на Мартиса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пронзающий небеса», «Топор войны» и «Крылья королевы», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Убийственный пир» и заклинание «Вспышка». С ней выигрывают 56,98% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 56,98% матчей.
 
 Когда последний раз меняли Мартиса?
 

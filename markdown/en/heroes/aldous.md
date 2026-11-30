@@ -1,5 +1,5 @@
 ---
-title: "Aldous MLBB: build, combos and counters | MLBB Boost"
+title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
 description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.28% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#84**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Aldous build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,61 +65,72 @@ Ban rate
 4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#aldous)[**Patch 2.2.23**November 11, 2026_▲_BuffReduced Aldous's downtime between trades during the laning phase and increased his late-game Damage Reduction.](https://boostmlbb.ru/en/patches/2-2-23.html#aldous)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Aldous build
 
--   [Best MLBB fighters**25 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1standardBuild 2burst, pick-offBuild 3standard
 
-## Build
+### EXP · standard
 
-Build 1Build 2Build 3
+10,970 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
-59.2%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20007.webp)
 
-15.9%
+Fighter
 
-#### Core items
+-   ![](/images/mlbb/talents/811.webp)
 
--   [
+    Agility
 
-    ![](/images/mlbb/items/3007.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Blade of the Heptaseas
+    Wilderness Blessing
 
+-   ![](/images/mlbb/talents/132.webp)
 
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
+    Quantum Charge
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
+![](/images/mlbb/spells/20100.webp)
 
-#### Spell
+Flicker
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### EXP · burst, pick-off
+
+12,250 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -124,127 +151,47 @@ Assassin
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-62.2%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.3%
+### Jungle · standard
 
-#### Core items
+11,150 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20001.webp)
 
-Assassin
+Common
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Agility
+    Thrill
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Wilderness Blessing
+    Seasoned Hunter
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Quantum Charge
-
-
-Win rate
-
-62.4%
-
-Pick rate
-
-2.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
+    War Cry
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
+![](/images/mlbb/spells/20020.webp)
 
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Rose Gold Meteor
-
-
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
+Retribution
 
 ## How to play Aldous
 
@@ -274,14 +221,12 @@ In the laning phase, Use Aldous' 1st Skill to enhance his next Basic Attack, the
 
 Stronger late: 59.7% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.7**10–12
-2.  **50.7**12–14
-3.  **54.3**14–16
-4.  **58.2**16–18
-5.  **59.7**18–20
-6.  **59.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **44.7**10–12 min
+2.  **50.7**12–14 min
+3.  **54.3**14–16 min
+4.  **58.2**16–18 min
+5.  **59.7**18–20 min
+6.  **59.5**20+ min
 
 ### Level-up priority
 
@@ -331,7 +276,7 @@ Cooldown **60 Mana Cost: 150 s**
 
 Aldous gains vision of all enemy heroes for 5s.
 
-**Use Again:** During this time, he dashes toward an enemy hero, dealing 250 (+ 8% target's ) Physical Damage and knocking the target back for 1s.
+**Use Again:** During this time, he dashes toward an enemy hero, dealing 250 (+ 8% target's HP) Physical Damage and knocking the target back for 1s.
 
 Aldous can interrupt the target's Recall while dashing.
 
@@ -392,17 +337,34 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
+### Best teammates for Aldous
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.8%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.5%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+2.2%](https://boostmlbb.ru/en/heroes/tigreal.html)
+
 ## Aldous skins
 
 [![](/images/skins/cards/aldous/fathom-terror.webp)Fathom TerrorExceptional · 2025](https://boostmlbb.ru/en/skins/aldous/fathom-terror.html)[![](/images/skins/cards/aldous/mistbender-aldous.webp)Mistbender AldousGrand · 2023](https://boostmlbb.ru/en/skins/aldous/mistbender-aldous.html)[![](/images/skins/cards/aldous/starscream.webp)StarscreamGrand · 2022](https://boostmlbb.ru/en/skins/aldous/starscream.html)[![](/images/skins/cards/aldous/realm-watcher.webp)Realm WatcherExquisite · 2021](https://boostmlbb.ru/en/skins/aldous/realm-watcher.html)[![](/images/skins/cards/aldous/blazing-force.webp)Blazing ForceDeluxe · 2020](https://boostmlbb.ru/en/skins/aldous/blazing-force.html)[![](/images/skins/cards/aldous/king-of-supremacy.webp)King of SupremacyDeluxe · 2019](https://boostmlbb.ru/en/skins/aldous/king-of-supremacy.html)[![](/images/skins/cards/aldous/the-insentient.webp)The InsentientExceptional · 2019](https://boostmlbb.ru/en/skins/aldous/the-insentient.html)[![](/images/skins/cards/aldous/death.webp)DeathCommon · 2019](https://boostmlbb.ru/en/skins/aldous/death.html)[![](/images/skins/cards/aldous/red-mantle.webp)Red MantleCommon · 2018](https://boostmlbb.ru/en/skins/aldous/red-mantle.html)[![](/images/skins/cards/aldous/contractor.webp)Contractor2018](https://boostmlbb.ru/en/skins/aldous/contractor.html)
 
 [All 10 Aldous skins: prices and how to get them](https://boostmlbb.ru/en/skins/aldous.html)
 
-## Lore
+## Aldous story
 
-> The guardian of the Minoan Labyrinth.
+> Guardian of the Minoan Maze
 
-[Read the full story ↗](https://kazukiofficial.com/stories/aldous)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=64)
+The guardian of the Minoan Labyrinth.
+
+A guard of the Minos Labyrinth, who kept his pledge even after the kingdoms fall. He has blocked off intruders who covered the kingdoms heritage for a century with an unusually huge arm.
+
+Legends from the Land of Dawn say that the Western Desert's Minoan Kingdom possesses a mysterious labyrinth. In the maze is a statue of giant minotaur, which the people consider to be the mecca of the Minoan Kingdom. Some say that there is a group of mercenaries who guard the entire maze. The Kingdom produced a lot of precious jade, which brought the Minoan people great wealth. Very quickly, the entire kingdom was lost in the intoxicating allure of gems. Even many mercenaries, tasked with guarding the sacred maze become corrupted, abandoning their duty. Only one stayed―Aldous, who had never forgotten his duty and guard the Minoan Labyrinth.
+
+Until one day, a god came from the heavens to punish these lands. The powers of light and dark decimated the entire Minoan Kingdom, which even Aldous could not escape. The two streams dark and light energy surged into his body. Aldous thought he was about to die. However, the two streams of energy collided, causing great changes to his body. His skin grew long-black scales that could resist most attacks and monstrously large arms that could easily strike fear into people's hearts.
+
+When Aldous awoke from his daze, he found his people's kingdom all gone and the mysterious maze was now sealed by some unknown force. The remaining minotaurs decided that Aldous would stay to defend the maze, while the others travel across the Land of Dawn to find answers. News of a mysterious force sealing the Minoan Maze spread quickly to the Abyssal Kingdom. To gather this strange energy, Selena decided to bring her Abyssal Demons with her to the entrance of the Minoan Maze―A huge battle was about to begin.
 
 **How much is a boost on Aldous?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -432,7 +394,7 @@ Tier C, #84 of 133 heroes and #25 among fighters. The tier counts how often the 
 
 What is the best build for Aldous?
 
-The most popular ranked build: Blade of the Heptaseas, Endless Battle and Malefic Roar as core items, the Assassin emblem with Agility, Wilderness Blessing and Quantum Charge, and Flicker. It wins 59.24% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 59.24% of matches.
 
 When was Aldous last changed?
 

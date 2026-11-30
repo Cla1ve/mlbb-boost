@@ -1,5 +1,5 @@
 ---
-title: "Natalia MLBB: build, combos and counters | MLBB Boost"
+title: "Natalia MLBB guide: build, combos and counters | MLBB Boost"
 description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 50.31% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natalia.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 1.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#103**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#23**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Natalia build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Natalia[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#natalia)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
-### Places in the rankings
+## Natalia build
 
--   [Best MLBB junglers**27 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**23 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [Best MLBB roamers**23 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1pick-offBuild 2anti healing, sustainBuild 3Dire Hit
 
-## Build
+### Jungle · pick-off
 
-Build 1Build 2Build 3
+12,270 gold · patch 2.2.23
 
-Win rate
-
-60.6%
-
-Pick rate
-
-7.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -126,47 +117,22 @@ Assassin
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-60.7%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-6.5%
+### Jungle · anti healing, sustain
 
-#### Core items
+12,180 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3014.webp)
-
-    Great Dragon Spear
-
-
-
-    ](https://boostmlbb.ru/en/items/great-dragon-spear.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -178,56 +144,31 @@ Assassin
 
     Fatal
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Master Assassin
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-55.9%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-5.1%
+### Roam · Dire Hit
 
-#### Core items
+11,250 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -277,14 +218,12 @@ When ganking, hide in a bush to activate Natalia's Passive, then approach the en
 
 Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.9**10–12
-2.  **51.7**12–14
-3.  **54.4**14–16
-4.  **56.3**16–18
-5.  **56.8**18–20
-6.  **56.3**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **46.9**10–12 min
+2.  **51.7**12–14 min
+3.  **54.4**14–16 min
+4.  **56.3**16–18 min
+5.  **56.8**18–20 min
+6.  **56.3**20+ min
 
 ### Level-up priority
 
@@ -407,17 +346,30 @@ Natalia has not changed on the live server since November 4, 2025.
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
 
+### Best teammates for Natalia
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/floryn.webp)Floryn+3.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/khufra.webp)Khufra+3.1%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.0%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Akai+3.0%](https://boostmlbb.ru/en/heroes/akai.html)
+
 ## Natalia skins
 
 [![](/images/skins/cards/natalia/soul-huntress.webp)Soul HuntressDeluxe · 2025](https://boostmlbb.ru/en/skins/natalia/soul-huntress.html)[![](/images/skins/cards/natalia/warrioress-paragon.webp)Warrioress ParagonExquisite · 2024](https://boostmlbb.ru/en/skins/natalia/warrioress-paragon.html)[![](/images/skins/cards/natalia/cyber-spectre.webp)Cyber SpectreExceptional · 2020](https://boostmlbb.ru/en/skins/natalia/cyber-spectre.html)[![](/images/skins/cards/natalia/grim-strangler.webp)Grim StranglerExceptional · 2020](https://boostmlbb.ru/en/skins/natalia/grim-strangler.html)[![](/images/skins/cards/natalia/midnight-raven.webp)Midnight RavenExceptional · 2018](https://boostmlbb.ru/en/skins/natalia/midnight-raven.html)[![](/images/skins/cards/natalia/deadly-mamba.webp)Deadly MambaCommon · 2018](https://boostmlbb.ru/en/skins/natalia/deadly-mamba.html)[![](/images/skins/cards/natalia/phantom-dancer.webp)Phantom DancerExceptional · 2017](https://boostmlbb.ru/en/skins/natalia/phantom-dancer.html)[![](/images/skins/cards/natalia/glass-blade.webp)Glass BladeCommon · 2016](https://boostmlbb.ru/en/skins/natalia/glass-blade.html)
 
 [All 8 Natalia skins: prices and how to get them](https://boostmlbb.ru/en/skins/natalia.html)
 
-## Lore
+## Natalia story
 
-> An assassin exiled by the Empire.
+> Assassin exiled by the Moniyan Empire.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/natalia)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=24)
+An assassin exiled by the Empire.
+
+The chief assassin of the Church of Light. She once made a mistake during an assassination mission, making companion encounter unprecedented disaster. Although she was able to escape with the assistance of Tigreal, she was later exiled to the border to the Empire to perform more dangerous tasks.
+
+Natalia was orphaned from the war and she was raised as a little girl by the Monastery of Light. Natalia was trained into becoming one of the Light assassins. This young phenom had risen to become the top assassin for the Monastery, via her outstanding talents. However, on one assassination mission, she failed in her execution, causing her companions to meet with unprecedented disaster and death. Although she managed to escape danger, with Tigreal's help, this was undoubtedly a severe blow to Natalia's pride. To prove herself again, she exiled herself to the outskirts of the land, far from the Moniyan Empire and the Monastery of Light, to carry out more dangerous missions. It is never known who her target is or where she might strike next. All that people know is that Natalia intends to win back all that she once possessed.
 
 **How much is a boost on Natalia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -447,7 +399,7 @@ Tier D, #103 of 133 heroes and #23 among assassins. The tier counts how often th
 
 What is the best build for Natalia?
 
-The most popular ranked build: Blade of the Heptaseas, Berserker's Fury and Malefic Roar as core items, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition, and Retribution. It wins 60.65% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Malefic Roar first win 60.65% of matches.
 
 When was Natalia last changed?
 

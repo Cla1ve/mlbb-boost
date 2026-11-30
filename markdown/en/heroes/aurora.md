@@ -1,5 +1,5 @@
 ---
-title: "Aurora MLBB: build, combos and counters | MLBB Boost"
+title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
 description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.58% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#23**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Aurora build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20080.webp)Purify
 
 ### Attributes
 
@@ -49,62 +66,72 @@ Ban rate
 4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Aurora[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▲_BuffSlightly reduced the skill cooldowns in the early-to-mid game.](https://boostmlbb.ru/en/patches/2-1-88.html#aurora)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Aurora build
 
--   [Best MLBB mages**26 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**23 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1anti burstBuild 2burstBuild 3control
 
-## Build
+### Mid · anti burst
 
-Build 1Build 2
+11,750 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
-54.0%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20006.webp)
 
-8.3%
+Mage
 
-#### Core items
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Rupture
 
-    ![](/images/mlbb/items/3105.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Glowing Wand
+    Pull Yourself Together
 
+-   ![](/images/mlbb/talents/131.webp)
 
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
+    Impure Rage
 
 
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
+#### Battle spell
 
-    ![](/images/mlbb/items/2112.webp)
+![](/images/mlbb/spells/20080.webp)
 
-    Wishing Lantern
+Purify
 
+### Mid · burst
 
+12,090 gold · patch 2.2.23
 
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -125,47 +152,22 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-54.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.7%
+### Mid · control
 
-#### Core items
+12,090 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Wishing Lantern
-
-
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -173,9 +175,9 @@ Pick rate
 
 Mage
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Agility
+    Inspire
 
 -   ![](/images/mlbb/talents/121.webp)
 
@@ -184,6 +186,32 @@ Mage
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Aurora builds
+
+What MPL players bought in recent games.
+
+-   **Sanji**Team Liquid PH
+
+    MPL Philippines Season 18October 22, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **10.0**KDA
 
 
 ## How to play Aurora
@@ -209,14 +237,12 @@ In the laning phase, use Aurora's 2nd Skill to freeze the enemy, then follow up 
 
 Stronger early: 50.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **50.1**10–12
-2.  **49.4**12–14
-3.  **48.9**14–16
-4.  **48.4**16–18
-5.  **48.2**18–20
-6.  **48.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **50.1**10–12 min
+2.  **49.4**12–14 min
+3.  **48.9**14–16 min
+4.  **48.4**16–18 min
+5.  **48.2**18–20 min
+6.  **48.8**20+ min
 
 ### Level-up priority
 
@@ -232,7 +258,7 @@ Passive
 
 ### Pride of Ice
 
-Upon taking fatal damage, Aurora freezes herself for 1.5s, becoming invincible during this time and gradually recovering 30% . This effect has a 150s cooldown.
+Upon taking fatal damage, Aurora freezes herself for 1.5s, becoming invincible during this time and gradually recovering 30% HP. This effect has a 150s cooldown.
 
 Aurora's freeze effects can also affect Turrets.
 
@@ -252,7 +278,7 @@ Cooldown **10 Mana Cost: 75 s**
 
 Aurora blows Frosty Breeze in a fan-shaped area in the target direction, dealing 225 (+75% Total Magic Power) Magic Damage to enemies hit and creating a frozen area at the far end.
 
-The area deals a total of 225 (+75% Total Magic Power) Magic Damage to enemies within and freezes them for 1s (increases by 0.06s for every 100 ).
+The area deals a total of 225 (+75% Total Magic Power) Magic Damage to enemies within and freezes them for 1s (increases by 0.06s for every 100 Magic Power).
 
 Ultimate
 
@@ -262,7 +288,7 @@ Cooldown **50 Mana Cost: 140 s**
 
 Aurora creates a frost path in the target direction, dealing 100 (+40% Total Magic Power) Magic Damage to enemies in the path and slowing them by 80% for 1.2s.
 
-The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+150% Total Magic Power) Magic Damage to all enemies in the area and freezing them for 1s (increases by 0.2s for every 100 ).
+The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+150% Total Magic Power) Magic Damage to all enemies in the area and freezing them for 1s (increases by 0.2s for every 100 Magic Power).
 
 ## Aurora patch history
 
@@ -314,17 +340,152 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
+### Best teammates for Aurora
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/kaja.webp)Kaja+2.8%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/roger.webp)Roger+1.2%](https://boostmlbb.ru/en/heroes/roger.html)
+
 ## Aurora skins
 
 [![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Veil of the CelestialsExquisite · 2025](https://boostmlbb.ru/en/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Kula DiamondGrand · 2019](https://boostmlbb.ru/en/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)AquariusDeluxe · 2019](https://boostmlbb.ru/en/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Foxy LadyExceptional · 2018](https://boostmlbb.ru/en/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Heartbreak EmpressExceptional · 2017](https://boostmlbb.ru/en/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Nature's ThroneCommon · 2017](https://boostmlbb.ru/en/skins/aurora/nature-s-throne.html)[![](/images/skins/cards/aurora/candle-s-vigil.webp)Candle's Vigil](https://boostmlbb.ru/en/skins/aurora/candle-s-vigil.html)
 
 [All 7 Aurora skins: prices and how to get them](https://boostmlbb.ru/en/skins/aurora.html)
 
-## Lore
+## Aurora story
 
-> The Maiden of the Glacier who grants eternal remembrance in the legends of the North.
+> As fleeting as a snowflake's breath, as timeless as a glacier's heart.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/reAurora)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=36)
+The Maiden of the Glacier who grants eternal remembrance in the legends of the North.
+
+As the embers of the campfire wane, and the incessant snowy night begins to unfold, the lore of Northern Vale once again assumes its form in immortal anthems.
+
+Raise your voices, children, and let the echoes resound. For we sing of icy realms, of eternity unbound, of the Queen's Peak's majestic birth, all in a single day's embrace.
+
+The saga takes root in the wake of a distant war when, with our dreams held close to our bosoms, in slumber did we partake.
+
+The Iceland Golem's fiery blaze defied the divine, and the deity of light summoned the glaciers might, all emblazoned with sublime design.
+
+The passage of four millennia, time's colossal hand, swept deities and rebels alike from the land.
+
+Glaciers lay silent, the icy expanse so still, till a maiden awoke, breaking free of her bonds.
+
+Her fingertips governed the snow's frigid reign, her veil was the frost, where the light would sustain.
+
+Aurora, the Maiden of the Glacier, undying and grand.
+
+Her memory a void, awash with the frigid night's call, yet the deity's command, resounded with echoes of avalanches' roar.
+
+"Bestow eternity upon the world and descend, goddess fair, from Queen's Peak's icy lair."
+
+In the Northern Vale's vast snowfields, the Maiden of the Glacier's path unfolds.
+
+Mortals sang praises, prayers fervent and bold, tales etched in snowflakes, history to behold.
+
+"Send forth eternity, O goddess on high!"
+
+"Let the winds and snow purify our fates evermore!"
+
+A divine decree, a mission veiled in mist, yet Aurora found the words to be cryptic and unkissed.
+
+Fleeting snowflakes, in pursuit of eternity's grace.
+
+Yet what is "eternity"? In frozen lands, the answer lurks within its hiding place.
+
+In the heart's labyrinth, like snowflakes dancing in disarray, prayers to the goddess linger, but her hands should not in despair sway.
+
+Unwilling to bear the sorrowful weeping, Aurora sets forth on a quest for eternity, through realms untamed, she will tread till her ending day.
+
+As glaciers reflect the purest frigid gleam, the goddess presses forward, where destinies flow.
+
+In the icy trail, she wanders, seeking, though, Aurora returns to her primordial abode below.
+
+Worldly burdens, shattered by the blizzard's might, once thriving villages, now ruins in the night. No hearth's fire, their former warm delight.
+
+Snowflakes on her cheek sing, memories take flight in a fling.
+
+Northern glaciers, with purity aglow, a divine miracle, a radiant show.
+
+A millennium has passed, devout souls did convene, to this hallowed ground, with reverence unseen.
+
+They chose a gifted child, in the sacred light serene, to forge celestial wings.
+
+Glory, the greatest lure, in temptation's stride, mother entrusted Aurora, in faithful confide, to the glacier's summit, secrets yet unseen.
+
+A tender daughter forsaken, love's ephemeral sheen.
+
+Here memories careen as the goddess unveiled eternity's cryptic screen, cold yet keen.
+
+If eternity be unfeeling in its frigid pride, what she grants mortals is endless farewells for far and wide.
+
+Why not seal eternity within thyself, O goddess divine, and return to the mountains, in destiny's design.
+
+Aurora treads towards the glacier's claim, through snow and storm, as tears intertwine.
+
+The Northern Vale, in empathy's vibrant flame, reveals a riddle, a truth assigned.
+
+As frigid winds unveil an ancient snowy path, a thousand years past, the mother's fate malignant, one icy prison, a sorrowful claim.
+
+Frozen tendrils gleam with a radiant flame, Aurora beholds her mother's last memory.
+
+A thousand years ago in a village so frail, snow and tempests threatened roofs, a woeful tale.
+
+A fragile frame, frost's gift, her strength would ail, Aurora, in sickness, would become a spectral trail.
+
+"Heavens, have mercy, let not my snowflake be frail," helpless mother prayed to glaciers, but to no avail.
+
+Faithful disciples, as angels, would set sail. To Queen's Peak, they carried Aurora without fail.
+
+Biting cold winds could not deter her, nor curtail. Resolute mother braved the frost, her heart's travail.
+
+Beneath a hundred pleas, a poignant, tearful unveil, mother met her beloved daughter, in ice's fair detail.
+
+From ice and snow, a gown ethereal, beyond the pale, a radiant veil of light, in destiny's grand design. No more pain, no more affliction, in the eternal trail, Aurora, pure and beautiful, beyond life's frailty.
+
+The faithful of light, their voices divine, declared to the mother, in solemn line:
+
+"Beside you, her life, a fleeting design, within the glacier's embrace, Aurora shall shine!"
+
+A parting, brief, left love's kiss behind, tears in her eyes, mother's heart entwined.
+
+She would not rob her daughter of her light, so kind, alone on her journey, against the snow's grind.
+
+A thousand years of snow, an epic grating, mother and glacier, in eternity, combined. In the frozen tomb, their souls aligned.
+
+Snowflakes fall like glaciers' whispered rhyme.
+
+"O Aurora, O Aurora," through the eons chime, a daughter's legacy, a mother's prayer in its prime.
+
+Within eternal ice, a fleeting farewell frozen in time.
+
+Queen's Peak holds the truth, a tale of hope and grime, a mother, torn 'twixt despair and hope, in her prime.
+
+In the glacial grip, where lights of aurora shine, her gown, a shimmering dance, her tresses, frosty tendrils in an icy clime.
+
+Aurora's Frost Magic, in its resplendent bloom, the glacier's goddess, dispelling icy gloom.
+
+She has grasped eternity's profound costume to heed humanity's prayers, and their heart's own tune.
+
+No puzzle, this riddle, in ancient heirloom, her mother's gift, beyond the earthly tomb.
+
+"What grants the glacier eternal, are myriad fleeting snowflakes, and emotions' sweet perfume."
+
+As the bonfire's ember dims, through the endless snow-filled night, the faith in the Maiden of the Glacier spreads far and wide.
+
+Mortal lives, a fleeting tide, like sparks in flight, only Her presence endures, in eternal might.
+
+With fingertips, She guides the snow's frigid bite, Her veil, a shimmering cloak of light, might implied.
+
+Though glaciers fade, and ice fields begin to slide, the Queen's Peak's goddess stands tall, with unwavering pride.
+
+Ascend the glacier, O souls about to soar, bear your memories, thoughts, laughter, and more.
+
+In Her presence, O souls, your wishes implore, for your spirits' safe haven, forever to explore.
+
+She shall grant you snow, ice and warmth, in Her embrace, your essence shall restore, a home in eternity, forever to adore...
 
 **How much is a boost on Aurora?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -354,7 +515,7 @@ Tier C, #102 of 133 heroes and #26 among mages. The tier counts how often the he
 
 What is the best build for Aurora?
 
-The most popular ranked build: Glowing Wand, Lightning Truncheon and Wishing Lantern as core items, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage, and Flicker. It wins 53.99% of matches.
+A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.99% of matches.
 
 When was Aurora last changed?
 

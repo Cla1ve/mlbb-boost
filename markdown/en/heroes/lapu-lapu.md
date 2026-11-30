@@ -1,5 +1,5 @@
 ---
-title: "Lapu-Lapu MLBB: build, combos and counters | MLBB Boost"
+title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
 description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.08% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#113**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Lapu-Lapu build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,61 +65,72 @@ Ban rate
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Lapu-Lapu[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#lapu-lapu)[**Patch 2.1.88**June 17, 2026_▼_NerfNew: Damage Dealt -6%](https://boostmlbb.ru/en/patches/2-1-88.html#lapu-lapu)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Lapu-Lapu build
 
--   [Best MLBB fighters**38 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1durabilityBuild 2durabilityBuild 3sustain
 
-## Build
+### Jungle · durability
 
-Build 1Build 2Build 3
+11,260 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-54.6%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20007.webp)
 
-8.3%
+Fighter
 
-#### Core items
+-   ![](/images/mlbb/talents/711.webp)
 
--   [
+    Firmness
 
-    ![](/images/mlbb/items/2013.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    War Axe
+    Seasoned Hunter
 
+-   ![](/images/mlbb/talents/731.webp)
 
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
+    Brave Smite
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
+![](/images/mlbb/spells/20020.webp)
 
-#### Spell
+Retribution
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### EXP · durability
+
+11,060 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -124,47 +151,22 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-56.1%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-5.1%
+### EXP · sustain
 
-#### Core items
+10,950 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -185,65 +187,45 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-57.9%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.0%
+### Pro Lapu-Lapu builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Sanford**Team Liquid PH
 
-    ![](/images/mlbb/items/3009.webp)
+    MPL Philippines Season 18October 11, 2026
 
-    Hunter Strike
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
 
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
 
+    **5.0**KDA
 
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
+-   **Flap**Team Falcons
 
-    ![](/images/mlbb/items/2013.webp)
+    MPL Philippines Season 18August 22, 2026
 
-    War Axe
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
 
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
 
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
+    **2.0**KDA
 
 
 ## How to play Lapu-Lapu
@@ -273,14 +255,12 @@ In the laning phase, use Lapu-Lapu's 1st Skill to poke enemies. When Bravery Ble
 
 Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.3**10–12
-2.  **49.6**12–14
-3.  **47.6**14–16
-4.  **46.1**16–18
-5.  **45.4**18–20
-6.  **45.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **52.3**10–12 min
+2.  **49.6**12–14 min
+3.  **47.6**14–16 min
+4.  **46.1**16–18 min
+5.  **45.4**18–20 min
+6.  **45.9**20+ min
 
 ### Level-up priority
 
@@ -328,7 +308,7 @@ Lapu-Lapu leaps to the target location while combining his twin blades into one,
 
 Lapu-Lapu gains 3 times the normal amount of Bravery Blessing from this skill and skills cast in the transformed state.
 
-Lapu-Lapu then enters the Great Sword stance for 10s, gaining 30 , enhancing all his skills, and increasing his Basic Attack damage to 120%.
+Lapu-Lapu then enters the Great Sword stance for 10s, gaining 30 Hybrid Defense, enhancing all his skills, and increasing his Basic Attack damage to 120%.
 
 This skill cannot be interrupted.
 
@@ -365,17 +345,60 @@ New: Damage Dealt -6%
 
 [![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
+### Best teammates for Lapu-Lapu
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Bane+1.4%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/alucard.webp)Alucard+1.3%](https://boostmlbb.ru/en/heroes/alucard.html)
+
 ## Lapu-Lapu skins
 
 [![](/images/skins/cards/lapu-lapu/adlaw-s-chosen.webp)Adlaw's ChosenExquisite · 2024](https://boostmlbb.ru/en/skins/lapu-lapu/adlaw-s-chosen.html)[![](/images/skins/cards/lapu-lapu/son-of-the-wild.webp)Son of the WildCommon · 2022](https://boostmlbb.ru/en/skins/lapu-lapu/son-of-the-wild.html)[![](/images/skins/cards/lapu-lapu/special-force.webp)Special ForceExceptional · 2021](https://boostmlbb.ru/en/skins/lapu-lapu/special-force.html)[![](/images/skins/cards/lapu-lapu/vulcan.webp)VulcanExceptional · 2019](https://boostmlbb.ru/en/skins/lapu-lapu/vulcan.html)[![](/images/skins/cards/lapu-lapu/ancestral-blade.webp)Ancestral BladeCommon · 2017](https://boostmlbb.ru/en/skins/lapu-lapu/ancestral-blade.html)[![](/images/skins/cards/lapu-lapu/imperial-champion.webp)Imperial ChampionCommon · 2017](https://boostmlbb.ru/en/skins/lapu-lapu/imperial-champion.html)
 
 [All 6 Lapu-Lapu skins: prices and how to get them](https://boostmlbb.ru/en/skins/lapu-lapu.html)
 
-## Lore
+## Lapu-Lapu story
 
-> Hero who defends the Vonetis Islands from outsiders
+> This land is our homeland. And it will soon be your burial ground.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Lapu_Lapu)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=37)
+Hero who defends the Vonetis Islands from outsiders
+
+From up on the peak, Lapu-Lapu looked down at the flames of the Moniyan camp at the foot of the mountain. He never thought he would once again step on to a battlefield, the kind of place he hated the most. But he knew that in order to protect that which was most important, he could no longer run away.
+
+As early as the middle of the Era of Strife, the Dorik people came to the Vonetis Islands to the southeast of the mainland where they thrived.
+
+Just as turbulent waves are the normal state of the sea, this lonely archipelago was by no means peaceful. The protection of the sea and the isolated lifestyle made the Dorik forget the vows made by the various tribes hundreds of years prior to join forces and resist the powerful Moniyan navy and there was constant conflict between tribes large and small.
+
+Lapu-Lapu was the most famous warrior of the Vonetis Islands. He was employed by various tribes over a long period of time, passing between the islands. The endless battles brought him weariness, dignity, honor, and money... On the battlefield, human lives were worthless. So what was the value in it all? Having fought countless wars, he returned to his hometown with his scarred body and mind.
+
+Lapu-Lapu lived a quiet life in his hometown like an ordinary hunter, working at sunrise and resting at sunset.
+
+But the peaceful life he was looking forward to did not last. Some warlords who had defected from the Moniyan Empire set their sights on this free land. Well-trained troops landed on the Vonetis Islands like tidal waves. The scattered Dorik peoples were powerless to resist, and vast swathes of land fell into enemy hands.
+
+Various tribes sent invitations to Lapu-Lapu, hoping that he could join their camp. He was no longer willing to work for the interests of the tribal leaders, but there was no way he could become a despicable capitulator, so he rejected the persuasions of the leaders and the Moniyans, and just wanted to remain a simple hunter aloof from any worldly strife.
+
+Lapu-Lapu and the Moniyans made a non-aggression agreement. However, in the eyes of the greedy Moniyans, there was no such thing as neutrality and everything in the Vonetis Islands was theirs for the taking. Soon, the Moniyans broke the agreement and ransacked Lapu-Lapu's tribe while he was out.
+
+The humiliating loss brought only tears from his wife and children and a devastated home. Lapu-Lapu was incensed. He wanted no more than to protect everything around him. If the Moniyans were going to repay his compromises with perfidy, he would make them see his inviolable dignity in the form of their own blood.
+
+Lapu-Lapu assembled the young people of the tribe together into a unit and began his campaign of resistance. He was more familiar with the hometown under his feet than anyone, and knew how to attack, fight and retreat in the mountains and forests. The unit kept attacking Moniyan bases and supply lines, coming and going without leaving a trace, leaving the Moniyans with constant confusion and panic.
+
+When a Moniyan warlord found out that this was all Lapu-Lapu's doing, the despicable invaders began to deliberately loot the villages with which Lapu-Lapu had allied. They strengthened their defenses and hid provisions to force Lapu-Lapu to appear. The villages that once welcomed Lapu-Lapu cordially had become totally unrecognizable under the iron boot of the Moniyans.
+
+The heartbroken Lapu-Lapu understood that guerrilla warfare would not be enough to win the final victory. The Dorik were destined to face the mighty Moniyan Empire head on; without doubt an impossible task for him and his unit.
+
+Therefore, he had to unite all the forces that could be united.
+
+Lapu-Lapu recruited all the Dorik who had a will to resist, and trained them into reliable warriors, regardless of whether they were men or women. This was not a group of thugs thirsting for power, but a rebel army born to protect and fight for themselves. Everyone possessed the courage and conscience to dedicate themselves to their land. They gathered around Lapu-Lapu and fought alongside him.
+
+After many arduous battles, the decisive showdown finally arrived. Lapu-Lapu lured the enemy to the foot of a mountain where countless Dorik warriors were hidden, and withdrew his unit into the mountain. The enemy knew that Lapu-Lapu was good at jungle warfare, and the other side of the mountain was a cliff, so they decided to guard the only way out of the mountain at the bottom. The Moniyans believed that the “trapped and desperate” rebels would either have to come out of the mountain and fight the army head-on, or simply starve to death inside.
+
+But in the middle of the night while the Moniyans were sleeping sweetly waiting for victory, Lapu-Lapu commanded his soldiers to climb down the cliff using ropes made of mountain vines, and launched a surprise attack on the Moniyans. All the built-up humiliation and hatred took on the form of the swift swords of the Dorik warriors, which poured down on the unsuspecting Moniyans. Before the pitiful Moniyan warlord could react, he was beheaded by Lapu-Lapu.
+
+After this battle, the Moniyan invaders, who had lost their leader, were unable to recover, and the surging resistance forces under the leadership of Lapu-Lapu drove them back to the mainland. The Vonetis Islands had once again become a bright and free paradise.
 
 **How much is a boost on Lapu-Lapu?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -405,7 +428,7 @@ Tier C, #113 of 133 heroes and #38 among fighters. The tier counts how often the
 
 What is the best build for Lapu-Lapu?
 
-The most popular ranked build: War Axe, Hunter Strike and Queen's Wings as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Flicker. It wins 54.65% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.65% of matches.
 
 When was Lapu-Lapu last changed?
 

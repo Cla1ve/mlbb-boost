@@ -1,5 +1,5 @@
 ---
-title: "Кусака MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,58% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№121**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№41**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№29**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Кусаку[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Кусаку[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#jawhead)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Кусаку
 
--   [Лучшие бойцы MLBB**41 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие роумеры MLBB**29 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1ловляСборка 2взрывной урон, живучестьСборка 3Поощрение, ловля
 
-## Сборка
+### Лес · ловля
 
-Сборка 1Сборка 2Сборка 3
+11 870 золота · патч 2.2.23
 
-Победы
-
-57,1%
-
-Выбор
-
-3,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -112,131 +103,9 @@ C
 
 Эмблема убийцы
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Ловкость
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-55,5%
-
-Выбор
-
-3,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-50,4%
-
-Выбор
-
-3,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
+    Разрыв
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -246,6 +115,84 @@ C
 
     Убийственный пир
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · взрывной урон, живучесть
+
+11 780 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Поощрение, ловля
+
+11 620 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Кусаку
 
@@ -273,14 +220,12 @@ C
 
 Сила ровная всю игру, от 48,6% до 50,2%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,7**10–12
-2.  **49,4**12–14
-3.  **50,2**14–16
-4.  **49,6**16–18
-5.  **48,8**18–20
-6.  **48,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,7**10–12 мин
+2.  **49,4**12–14 мин
+3.  **50,2**14–16 мин
+4.  **49,6**16–18 мин
+5.  **48,8**18–20 мин
+6.  **48,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -358,17 +303,24 @@ C
 
 [![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
+### С кем Кусака выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/belerick.webp)Белерик+1,9%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,8%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,7%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,7%](https://boostmlbb.ru/heroes/lolita.html)
+
 ## Скины Кусаки
 
 [![](/images/skins/cards/jawhead/proto-guardian.webp)ПротостражДелюкс · 2025](https://boostmlbb.ru/skins/jawhead/proto-guardian.html)[![](/images/skins/cards/jawhead/victory-loader.webp)Погрузчик победыОбычный · 2024](https://boostmlbb.ru/skins/jawhead/victory-loader.html)[![](/images/skins/cards/jawhead/cyber-ranger.webp)Кибер-рейнджерИсключительный · 2023](https://boostmlbb.ru/skins/jawhead/cyber-ranger.html)[![](/images/skins/cards/jawhead/candy-bear.webp)Конфетный мишкаИсключительный · 2021](https://boostmlbb.ru/skins/jawhead/candy-bear.html)[![](/images/skins/cards/jawhead/samurai-mech.webp)Саму­райский мехИзысканный · 2020](https://boostmlbb.ru/skins/jawhead/samurai-mech.html)[![](/images/skins/cards/jawhead/foo-quarterback.webp)Квотербек ФуОбычный · 2019](https://boostmlbb.ru/skins/jawhead/foo-quarterback.html)[![](/images/skins/cards/jawhead/the-nutcracker.webp)ЩелкунчикИсключительный · 2019](https://boostmlbb.ru/skins/jawhead/the-nutcracker.html)[![](/images/skins/cards/jawhead/space-explorer.webp)Косми­ческий исследо­вательИсключительный · 2018](https://boostmlbb.ru/skins/jawhead/space-explorer.html)[![](/images/skins/cards/jawhead/girl-scout.webp)Девочка-скаутОбычный · 2018](https://boostmlbb.ru/skins/jawhead/girl-scout.html)
 
 [Все 9 скинов Кусаки: цены и как получить](https://boostmlbb.ru/skins/jawhead.html)
 
-## История
+## История Кусаки
 
-> Разумный робот, защищающий маленькую Эйли.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/jawhead)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=54)
+Разумный робот, защищающий маленькую Эйли.
 
 **Сколько стоит буст на герое «Кусака»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -398,7 +350,7 @@ C
 
 Какая сборка на Кусаку лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Удар охотника» и «Злобный рык», эмблема убийцы с талантами «Ловкость», «Мастер-убийца» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 57,15% матчей.
+Полная сборка: «Сапоги-скороходы», «Удар охотника», «Клинок семи морей», «Злобный рык», «Клинок отчаяния» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 57,15% матчей.
 
 Когда последний раз меняли Кусаку?
 

@@ -1,5 +1,5 @@
 ---
-title: "Roger MLBB: build, combos and counters | MLBB Boost"
+title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
 description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#35**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#43**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Roger build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20030.webp)Inspire
 
 ### Attributes
 
@@ -49,63 +67,75 @@ Ban rate
 4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Roger[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+### Best teammates for Roger
+
+-   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.0%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
-### Places in the rankings
+## Roger build
 
--   [Best MLBB junglers**35 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB marksmen**22 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [Best MLBB fighters**43 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1critBuild 2early gameBuild 3crit, durability
 
-## Build
+### Gold · crit
 
-Build 1Build 2Build 3
+11,180 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
-55.3%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20012.webp)
 
-13.9%
+Marksman
 
-#### Core items
+-   ![](/images/mlbb/talents/1211.webp)
 
--   [
+    Fatal
 
-    ![](/images/mlbb/items/3005.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Windtalker
+    Weapons Master
 
+-   ![](/images/mlbb/talents/531.webp)
 
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
+    Killing Spree
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
+![](/images/mlbb/spells/20030.webp)
 
-    ![](/images/mlbb/items/3012.webp)
+Inspire
 
-    Rose Gold Meteor
+### Jungle · early game
 
+10,540 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
 
 #### Emblem and talents
 
@@ -126,47 +156,22 @@ Assassin
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-56.5%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-5.7%
+### Jungle · crit, durability
 
-#### Core items
+11,120 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -187,66 +192,11 @@ Assassin
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-56.5%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
-
-4.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
+Retribution
 
 ## How to play Roger
 
@@ -277,14 +227,12 @@ In the laning phase, Roger should poke the enemy while in his Human form. Use hi
 
 Even through the game, from 47.5% to 51.1%. Pick fights by your items rather than the clock.
 
-1.  **47.5**10–12
-2.  **50.6**12–14
-3.  **51.1**14–16
-4.  **50.7**16–18
-5.  **50.2**18–20
-6.  **50.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.5**10–12 min
+2.  **50.6**12–14 min
+3.  **51.1**14–16 min
+4.  **50.7**16–18 min
+5.  **50.2**18–20 min
+6.  **50.0**20+ min
 
 ### Level-up priority
 
@@ -302,7 +250,7 @@ Passive
 
 Roger can freely switch between human and wolf forms.
 
-In human form, Roger's attack deals extra damage equal to 4% of the target's current . In wolf form, his attack deals extra damage equal to 4% of the target's \[lost C6.
+In human form, Roger's attack deals extra damage equal to 4% of the target's current HP. In wolf form, his attack deals extra damage equal to 4% of the target's \[lost C6HP.
 
 Extra damage against creeps is capped at 60.
 
@@ -316,7 +264,7 @@ Roger fires two quick shots in the target direction, dealing a total of 250 (+12
 
 The first shot is a hunter net that slows the enemy by 80% for 1.5s.
 
-The second is a bullet that reduces the enemy's by 10 for 5s.
+The second is a bullet that reduces the enemy's Physical Defense by 10 for 5s.
 
 Skill 2
 
@@ -334,7 +282,7 @@ Cooldown **7.5 s**
 
 Roger lunges in the target direction and turns into wolf form, dealing 150 (+100% Extra Physical Attack) Physical Damage to enemies hit and slowing them by 90% for 0.8s.
 
-**Passive:** In wolf form, Roger gains 20 and 25 Movement Speed.
+**Passive:** In wolf form, Roger gains 20 Hybrid Defense and 25 Movement Speed.
 
 ## Roger patch history
 
@@ -348,17 +296,48 @@ Roger has not changed on the live server since November 4, 2025.
 
 [![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
+### Best teammates for Roger
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.0%](https://boostmlbb.ru/en/heroes/ixia.html)
+
 ## Roger skins
 
 [![](/images/skins/cards/roger/grimlock.webp)GrimlockGrand · 2022](https://boostmlbb.ru/en/skins/roger/grimlock.html)[![](/images/skins/cards/roger/phantom-ranger.webp)Phantom RangerDeluxe · 2021](https://boostmlbb.ru/en/skins/roger/phantom-ranger.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Fiend HunterGrand · 2021](https://boostmlbb.ru/en/skins/roger/fiend-hunter.html)[![](/images/skins/cards/roger/cyborg-werewolf.webp)Cyborg WerewolfDeluxe · 2021](https://boostmlbb.ru/en/skins/roger/cyborg-werewolf.html)[![](/images/skins/cards/roger/phantom-hunter.webp)Phantom HunterDeluxe · 2018](https://boostmlbb.ru/en/skins/roger/phantom-hunter.html)[![](/images/skins/cards/roger/anubis.webp)AnubisExceptional · 2018](https://boostmlbb.ru/en/skins/roger/anubis.html)[![](/images/skins/cards/roger/dr-beast.webp)Dr. BeastExquisite · 2017](https://boostmlbb.ru/en/skins/roger/dr-beast.html)[![](/images/skins/cards/roger/dark-gent.webp)Dark GentCommon · 2017](https://boostmlbb.ru/en/skins/roger/dark-gent.html)
 
 [All 8 Roger skins: prices and how to get them](https://boostmlbb.ru/en/skins/roger.html)
 
-## Lore
+## Roger story
 
-> A werewolf wandering in the dark forest longing for revenge.
+> A werewolf wandering in the dark forests longing for revenge
 
-[Read the full story ↗](https://kazukiofficial.com/stories/roger)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=39)
+A werewolf wandering in the dark forest longing for revenge.
+
+Roger was once a human being. During a battle with the werewolf White Fang, he was killed by White Fang's sharp teeth and resurrected as a werewolf. Roger, who had been reborn, vowed to take revenge and eradicate the threat of the werewolves from this world.
+
+Ignoring the villagers' warnings, Roger decided to settle right by the edge of the Black Forest, a mere few miles east of the Megalith Wastelands. His countless years in the imperial army had made him a man of strong resolve... and perhaps too stubborn for his own good. Regardless, now that his days as a soldier had passed, he was determined to hunt in the dark woodlands and live off of its bounty.
+
+The Black Forest was home to all manners of unsavory vermin. But none was more terrifying than the hundreds of wolves prowling in the shadows. With their new Wolf King, Whitefang, having awakened ancient magic abilities within him, they became even more ferocious. And with the forest running out of prey, the wolves gradually expanded their hunting ranges and began to appear outside the woodlands. Always hunting in packs, they started attacking unwary travelers who dared to pass by.
+
+Hell-bent on keeping this threat at bay. Roger tracked Whitefang's pack. ultimately finding them huddled around a small village. No sooner had he arrived than a guttural howl broke the quiet of the night. sending the pack of wolves in and ravaging everyone in their path.
+
+The village erupted into chaos, with Whitefang himself standing in the middle, about to feast on an injured little girl. With no time to waste, Roger lunged straight at the beast and snatched the girl right out of his clutch. Whitefang snapped back, digging his claws into the hunter's chest as he attempted to deliver the girl to safety.
+
+Undeterred by his wounds, Roger managed to push the vicious horde back, warning Whitefang never to return to the village with the same ferocity as the wolves'. The Wolf King did retreat with his pack, but when he looked back, Roger felt his blood turning ice-cold by the hatred in the wolf's eyes.
+
+Haunted by the dread he felt that day, Roger couldn't stop worrying that Whitefang would come back for revenge. He began to train the surviving villagers in how to fight the wolves, particularly the little girl he rescued, whose name he later learned, was Ruby.
+
+Before long, however, Roger noticed bizarre changes happening to his body. He suspected they were somehow related to the wounds Whitefang gave him. Worried about the safety of the others, the hunter fled the village in secret.
+
+Returning to his home, Roger's suspicions were soon confirmed, as the ancient magic Whitefang carried had begun to infect his own body.
+
+"Even one of a pure heart, one who misses not once his nightly prayers, is helpless to resist the lupine curse when the full moon looms in the night's sky."
+
+The time soon arrived. When the gleam of the full moon illuminated the vast meadows around the Black Forest, Roger could do nothing but look on in horror as his body slowly shifted in shape, turning into a spitting image of Whitefang himself. Fearing that he would hurt those he swore to protect, he had no choice but to leave his home, embarking on a lone journey of his own.
 
 **How much is a boost on Roger?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -388,4 +367,4 @@ Tier D, #125 of 133 heroes and #43 among fighters. The tier counts how often the
 
 What is the best build for Roger?
 
-The most popular ranked build: Windtalker, Sky Piercer and Rose Gold Meteor as core items, the Assassin emblem with Swift, Seasoned Hunter and Killing Spree, and Retribution. It wins 55.26% of matches.
+A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.26% of matches.

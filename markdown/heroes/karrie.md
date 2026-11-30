@@ -1,5 +1,5 @@
 ---
-title: "Кэрри MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,31% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,6%
 
+Мифическая слава, 7 дней
+
+-   [**№86**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Кэрри[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ C
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.23**11 ноября 2026_◆_ИзменёнКэрри сильнее в бою во время ультимейта, а 1-й навык в конце матча больше замедляет врагов и заставляет их менять позицию. Также понятнее работают и срабатывают некоторые её навыки.](https://boostmlbb.ru/patches/2-2-23.html#karrie)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
-### Места в рейтингах
+## Сборка на Кэрри
 
--   [Лучшие стрелки MLBB**17 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1стандартСборка 2поздняя играСборка 3живучесть
 
-## Сборка
+### Золото · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 100 золота · патч 2.2.23
 
-Победы
-
-55,9%
-
-Выбор
-
-12,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ C
     Квантовый заряд
 
 
-Победы
-
-54,3%
-
-Выбор
-
-10,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · поздняя игра
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -172,9 +138,9 @@ C
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Трепет
+    Проворность
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -185,47 +151,22 @@ C
     Квантовый заряд
 
 
-Победы
-
-54,3%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20080.webp)Очищение
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Золото · живучесть
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -233,9 +174,9 @@ C
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Трепет
+    Проворность
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -244,6 +185,91 @@ C
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Кэрри
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Teddy**Team Liquid PH
+
+    MPL Филиппины, сезон 1820 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **4,0**KDA
+
+-   **Teddy**Team Liquid PH
+
+    MPL Филиппины, сезон 1818 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **7,0**KDA
+
+-   **Bennyqt**Twisted Minds PH
+
+    MPL Филиппины, сезон 1812 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **4,0**KDA
+
+-   **Arthur**RRQ
+
+    MPL Индонезия, сезон 184 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **0,3**KDA
+
+-   **Bennyqt**Twisted Minds PH
+
+    MPL Филиппины, сезон 1822 августа 2026
+
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **8,0**KDA
 
 
 ## Как играть за Кэрри
@@ -273,14 +299,12 @@ C
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 52,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,2**10–12
-2.  **47,3**12–14
-3.  **50,5**14–16
-4.  **52,2**16–18
-5.  **52,1**18–20
-6.  **51,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **43,2**10–12 мин
+2.  **47,3**12–14 мин
+3.  **50,5**14–16 мин
+4.  **52,2**16–18 мин
+5.  **52,1**18–20 мин
+6.  **51,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -298,7 +322,7 @@ C
 
 Базовые атаки и навыки Кэрри при попадании отмечают цель зарядом светового клейма.
 
-Как только количество световых клейм на ней достигнет 5, они превратятся в световой диск, который нанесет чистый урон, равный 5 от цели (максимум 5 урона против монстров).
+Как только количество световых клейм на ней достигнет 5, они превратятся в световой диск, который нанесет чистый урон, равный 5 от ОЗ цели (максимум 5 урона против монстров).
 
 1-й навык
 
@@ -376,17 +400,24 @@ C
 
 [![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
+### С кем Кэрри выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+2,6%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,5%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,1%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/gord.webp)Горд+0,9%](https://boostmlbb.ru/heroes/gord.html)
+
 ## Скины Кэрри
 
 [![](/images/skins/cards/karrie/breath-of-naraka.webp)Дыхание НаракиГрандиозный · 2025](https://boostmlbb.ru/skins/karrie/breath-of-naraka.html)[![](/images/skins/cards/karrie/ice-talon.webp)Ледяной коготьДелюкс · 2023](https://boostmlbb.ru/skins/karrie/ice-talon.html)[![](/images/skins/cards/karrie/wheel-of-justice.webp)Колесо правосудияОбычный · 2021](https://boostmlbb.ru/skins/karrie/wheel-of-justice.html)[![](/images/skins/cards/karrie/neon-lightwheel.webp)Неоновое колесоИзысканный · 2020](https://boostmlbb.ru/skins/karrie/neon-lightwheel.html)[![](/images/skins/cards/karrie/gill-girl.webp)Девушка-амфибияДелюкс · 2020](https://boostmlbb.ru/skins/karrie/gill-girl.html)[![](/images/skins/cards/karrie/hawkwatch.webp)Ястребиный дозорИзысканный · 2019](https://boostmlbb.ru/skins/karrie/hawkwatch.html)[![](/images/skins/cards/karrie/jester.webp)ШутихаИсключительный · 2018](https://boostmlbb.ru/skins/karrie/jester.html)[![](/images/skins/cards/karrie/dragon-queen.webp)Королева драконовИсключительный · 2018](https://boostmlbb.ru/skins/karrie/dragon-queen.html)[![](/images/skins/cards/karrie/rising-star.webp)Восходящая звездаОбычный · 2017](https://boostmlbb.ru/skins/karrie/rising-star.html)[![](/images/skins/cards/karrie/bladed-mantis.webp)Богомол с клинкамиОбычный · 2017](https://boostmlbb.ru/skins/karrie/bladed-mantis.html)
 
 [Все 10 скинов Кэрри: цены и как получить](https://boostmlbb.ru/skins/karrie.html)
 
-## История
+## История Кэрри
 
-> Безразличный и могущественный Яссон.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/karrie)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=40)
+Безразличный и могущественный Яссон.
 
 **Сколько стоит буст на герое «Кэрри»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -416,7 +447,7 @@ C
 
 Какая сборка на Кэрри лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Коса коррозии», «Золотой посох» и «Меч охотника на демонов», эмблема бойца с талантами «Проворность», «Кровавое пиршество» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 55,90% матчей.
+Полная сборка: «Прочные сапоги», «Меч охотника на демонов», «Коса коррозии», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Кровавое пиршество» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 55,90% матчей.
 
 Когда последний раз меняли Кэрри?
 

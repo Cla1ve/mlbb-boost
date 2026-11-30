@@ -1,5 +1,5 @@
 ---
-title: "Кагура MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,48% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 1,5%
 
+Мифическая слава, 7 дней
+
+-   [**№58**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№14**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№12**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Кагуру[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20140.webp)Огненный выстрел
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Кагуру[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.23**11 ноября 2026_◆_ИзменёнИндикатор максимального расстояния между зонтом Сэймэй и Кагурой стал понятнее.](https://boostmlbb.ru/patches/2-2-23.html#kagura)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Кагуру
 
--   [Лучшие маги MLBB**14 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**12 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного урона
 
-## Сборка
+### Мид · взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+12 190 золота · патч 2.2.23
 
-Победы
-
-54,7%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -116,56 +107,31 @@ B
 
     Разрыв
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Охотник за скидками
+    Мастер оружий
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
-
-Победы
-
-53,9%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · против лечения, вампиризм
+
+11 990 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +152,22 @@ B
     Нечестивая ярость
 
 
-Победы
-
-57,9%
-
-Выбор
-
-1,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · против взрывного урона
+
+10 980 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -238,14 +179,20 @@ B
 
     Разрыв
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Мастер оружий
+    Охотник за скидками
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
 
 ## Как играть за Кагуру
 
@@ -274,14 +221,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,2**10–12
-2.  **50,7**12–14
-3.  **49,6**14–16
-4.  **49,6**16–18
-5.  **49,8**18–20
-6.  **50,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,2**10–12 мин
+2.  **50,7**12–14 мин
+3.  **49,6**14–16 мин
+4.  **49,6**16–18 мин
+5.  **49,8**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -380,17 +325,24 @@ B
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
+### С кем Кагура выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+10,4%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,5%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,7%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Харли+1,7%](https://boostmlbb.ru/heroes/harley.html)
+
 ## Скины Кагуры
 
 [![](/images/skins/cards/kagura/lady-parasol.webp)Леди с зонтикомИсключительный · 2025](https://boostmlbb.ru/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Нефритовый цветокДелюкс · 2024](https://boostmlbb.ru/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Кагура «За облаками»Изысканный · 2023](https://boostmlbb.ru/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Экзор­цистка КагураГрандиозный · 2022](https://boostmlbb.ru/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)КувшинкаИзысканный · 2021](https://boostmlbb.ru/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Прогулка под дождёмИсключительный · 2021](https://boostmlbb.ru/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Летний фестивальИсключительный · 2019](https://boostmlbb.ru/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Дева драконаИзысканный · 2018](https://boostmlbb.ru/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Вишнёвая ведьмаИсключительный · 2017](https://boostmlbb.ru/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Сезон цветовОбычный · 2016](https://boostmlbb.ru/skins/kagura/flower-season.html)[![](/images/skins/cards/kagura/feast-of-eternity.webp)Пир вечности](https://boostmlbb.ru/skins/kagura/feast-of-eternity.html)
 
 [Все 11 скинов Кагуры: цены и как получить](https://boostmlbb.ru/skins/kagura.html)
 
-## История
+## История Кагуры
 
-> Молодая душа, рожденная из глубоких желаний, хранящихся в зонтике Сэймэй. Наконец она пробудилась ото сна, подобно сияющему цветку вопреки ночной темноте.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/kagura)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=25)
+Молодая душа, рожденная из глубоких желаний, хранящихся в зонтике Сэймэй. Наконец она пробудилась ото сна, подобно сияющему цветку вопреки ночной темноте.
 
 **Сколько стоит буст на герое «Кагура»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -420,7 +372,7 @@ B
 
 Какая сборка на Кагуру лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Палочка гения», «Божественный меч» и «Жезл молний», эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение» и заклинание «Огненный выстрел». С ней выигрывают 54,71% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 54,71% матчей.
 
 Когда последний раз меняли Кагуру?
 

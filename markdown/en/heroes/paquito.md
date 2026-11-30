@@ -1,5 +1,5 @@
 ---
-title: "Paquito MLBB: build, combos and counters | MLBB Boost"
+title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
 description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.16% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 10.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#11**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Paquito build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Paquito[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#paquito)[**Patch 2.2.16**September 16, 2026_▼_NerfTo prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage.](https://boostmlbb.ru/en/patches/2-2-16.html#paquito)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Paquito build
 
--   [Best MLBB junglers**5 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB fighters**5 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB assassins**3 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1standardBuild 2sustainBuild 3burst, pick-off
 
-## Build
+### Jungle · standard
 
-Build 1Build 2Build 3
+10,590 gold · patch 2.2.23
 
-Win rate
-
-53.5%
-
-Pick rate
-
-5.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -117,123 +108,37 @@ Assassin
 
     Rupture
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Master Assassin
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-Win rate
-
-56.2%
-
-Pick rate
-
-5.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-58.2%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-2.6%
+### EXP · sustain
 
-#### Core items
+11,260 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Assassin
+Fighter
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -246,6 +151,67 @@ Assassin
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### EXP · burst, pick-off
+
+11,250 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Paquito builds
+
+What MPL players bought in recent games.
+
+-   **Joshuaa**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **4.5**KDA
 
 
 ## How to play Paquito
@@ -274,14 +240,12 @@ In the laning phase, Paquito can use his 1st Skill to gain a stack for the Champ
 
 Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.3**10–12
-2.  **50.2**12–14
-3.  **49.4**14–16
-4.  **49.4**16–18
-5.  **49.0**18–20
-6.  **49.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **51.3**10–12 min
+2.  **50.2**12–14 min
+3.  **49.4**14–16 min
+4.  **49.4**16–18 min
+5.  **49.0**18–20 min
+6.  **49.4**20+ min
 
 ### Level-up priority
 
@@ -407,17 +371,56 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 [![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
+### Best teammates for Paquito
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/alice.webp)Alice+1.2%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Bane+1.2%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+1.0%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/yve.webp)Yve+0.9%](https://boostmlbb.ru/en/heroes/yve.html)
+
 ## Paquito skins
 
 [![](/images/skins/cards/paquito/fist-of-glory.webp)Fist of GloryDeluxe · 2024](https://boostmlbb.ru/en/skins/paquito/fist-of-glory.html)[![](/images/skins/cards/paquito/terry-bogard.webp)Terry BogardGrand · 2024](https://boostmlbb.ru/en/skins/paquito/terry-bogard.html)[![](/images/skins/cards/paquito/blazing-tiger.webp)Blazing TigerExquisite · 2023](https://boostmlbb.ru/en/skins/paquito/blazing-tiger.html)[![](/images/skins/cards/paquito/fist-of-light.webp)Fist of LightExceptional · 2022](https://boostmlbb.ru/en/skins/paquito/fist-of-light.html)[![](/images/skins/cards/paquito/fulgent-punch.webp)Fulgent PunchExceptional · 2022](https://boostmlbb.ru/en/skins/paquito/fulgent-punch.html)[![](/images/skins/cards/paquito/underground-boxer.webp)Underground BoxerExceptional · 2021](https://boostmlbb.ru/en/skins/paquito/underground-boxer.html)[![](/images/skins/cards/paquito/manny-pacquiao.webp)Manny PacquiaoDeluxe · 2021](https://boostmlbb.ru/en/skins/paquito/manny-pacquiao.html)[![](/images/skins/cards/paquito/death-blow.webp)Death BlowCommon · 2021](https://boostmlbb.ru/en/skins/paquito/death-blow.html)
 
 [All 8 Paquito skins: prices and how to get them](https://boostmlbb.ru/en/skins/paquito.html)
 
-## Lore
+## Paquito story
 
-> A mortal hero who fights demons with nothing but his fists—and the iron will to protect his tribe.
+> A punch for a punch！
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Paquito)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=103)
+A mortal hero who fights demons with nothing but his fists—and the iron will to protect his tribe.
+
+"The Abyss grew in power, thrusting the Land of Dawn once more into the thick mists of eternal war. It was a true calamity that spread suffering throughout the Land of Dawn. Especially the Moniyan Empire's southern frontier. The creeping threat and corruption of the Abyss plunged this place into ruins and it stands now as a barren wilderness.
+
+The Empire had long since ceased even trying to reclaim these lands, and the numbers of those fleeing to the Moniyan heartlands for a new life grew by the day. Those unwilling to leave their homeland remained behind and strived to make ends meet, yet they failed to unite and provide a resistance to the advancing Abyss. Instead, they embraced brute force and violence in their toils to stake their claim to the land's dwindling resources. Conflict ruled over all.
+
+Like the distant Land of Despair, this frontier fell into a deep decay, a pit without the faintest ray of hope. Until that day came. A man with a peculiar scar across his back and fists of iron wandered these chaotic lands purging the injustice and cruelty that dominated it. A long-lost warmth returned to the people's hearts as one malicious force after another fell before him.
+
+Nobody knew from whence this man had came. And so, those he had saved would simply refer to him as the 'Heavenly Fist'. Yet his name was Paquito.
+
+Paquito was born in a small village in southwestern Moniyan. To survive and prosper in a land like this so far from the royal capital, you had to be strong. And so he'd had but one dream since he was a little boy: To become the world's strongest fighter. Paquito tempered his mind, his body and spirit through any and every means possible in his quest for this power.
+
+A reticent man passed through his village, witnessing the incredible effort Paquito was dedicating to his training. Hence he decided to stay and trained Paquito, taking him as a student.
+
+In the months that followed, Paquito's abilities improved at an exponential rate as he trained under his master. Yet his departure drew near. Before he left, he told Paquito this: the peak, the true essence of fighting lies not in destruction. It's not about attacking.
+
+Paquito continued to perfect his technique relentlessly in the years following his master's departure. Yet he still struggled to embody this essence his master spoke of.
+
+This left him with an uncertainty deep in his heart, so he too departed his village, still determined to become the world's strongest. And so he sought out strong opponents as he traveled the lands. As he navigated the Lantis Mountains he found the land plagued by injustice and evil. Hence he would enter the fray, fighting for justice and wiping out evil, becoming renowned as the 'Heavenly Fist'.
+
+As Paquito forged on tirelessly, a mysterious figure known as the 'Domineer' gained great power in the Moniyan Empire. He commanded his subordinates and launched a grand plan to claw control over the land. To fuel his schemes the Domineer plundered these lands already on the brink of collapse, leaving cruelty and massacre in his wake.
+
+Paquito caught wind of this series of tragedies, and it made his blood boil. He swore to stop this Domineer, and eradicate every last trace of his control. In his mission to unmask this dark figure and his true identity, Paquito discovered that he was none other than his master from long ago. He had sought the true essence of what it means to fight, yet instead, he'd been eaten up and spat back out by the harsh realities of this world. He'd lost all that he once stood for, becoming cruel and ruthless.
+
+Paquito's loyalty and friendship for his old master clashed with the justice and morality he had always held so dear. He made his decision. The student and the master began a battle of the ages. Paquito stood firm, and took the first of his master's crushing strikes—repayment for the teaching he'd received. Then, they began trading blows; a collision of two colossal forces. The master's technique had only grown stronger in the years that'd passed, with dominating advances battering Paquito until he was on the very brink of death. Strength began to leave his body, and Paquito thought back to those he'd strived to save from oppression; their baleful gazes, how they wished for nothing more than peace. It was then that he had his epiphany—the true essence of fighting was not about attacking nor destroying, but instead, defending hope wherever it may be.
+
+Paquito forced the Domineer into defeat, and the master stared up at his former student, filled with regret. His forces of evil were subdued, and peace flourished in the land.
+
+It was then that Paquito shouldered his pack and prepared to hit the road once more, telling his master: this world of ours is bigger than we know, with mighty opponents that await our arrival, not to mention the powers of evil...
+
+He'd rely on his two fists. With them, he'd fight for the hopes and dreams of all who needed him."
 
 **How much is a boost on Paquito?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -447,7 +450,7 @@ Tier A, #11 of 133 heroes and #5 among fighters. The tier counts how often the h
 
 What is the best build for Paquito?
 
-The most popular ranked build: Hunter Strike, Sea Halberd and Malefic Roar as core items, the Assassin emblem with Rupture, Master Assassin and Lethal Ignition, and Flicker. It wins 53.54% of matches.
+A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.54% of matches.
 
 When was Paquito last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Masha MLBB: build, combos and counters | MLBB Boost"
+title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
 description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 58.91% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 66.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#1**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Masha build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **60.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **60.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
+-   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▼_Nerftest serverMasha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.](https://boostmlbb.ru/en/patches/test/2-2-36.html#masha)[**Patch 2.2.23**November 11, 2026_▼_NerfTo improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2.](https://boostmlbb.ru/en/patches/2-2-23.html#masha)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
-### Places in the rankings
+## Masha build
 
--   [Best MLBB fighters**1 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB tanks**1 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
+Build 1Encourage, durabilityBuild 2durabilityBuild 3standard
 
-## Build
+### Roam · Encourage, durability
 
-Build 1Build 2Build 3
+11,270 gold · patch 2.2.23
 
-Win rate
-
-63.0%
-
-Pick rate
-
-6.9%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Guardian Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Tank
     War Cry
 
 
-Win rate
+#### Battle spell
 
-63.9%
+![](/images/mlbb/spells/20070.webp)
 
-Pick rate
+Petrify
 
-2.0%
+### EXP · durability
 
-#### Core items
+10,880 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Guardian Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -186,65 +152,139 @@ Tank
     War Cry
 
 
-Win rate
+#### Battle spell
 
-64.3%
+![](/images/mlbb/spells/20040.webp)
 
-Pick rate
+Sprint
 
-1.3%
+### Jungle · standard
 
-#### Core items
+11,230 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Guardian Helmet
-
-
-
-    ](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20001.webp)
 
-Tank
+Common
 
 -   ![](/images/mlbb/talents/112.webp)
 
     Swift
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Bargain Hunter
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Pro Masha builds
+
+What MPL players bought in recent games.
+
+-   **Finn**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
+
+    **11.0**KDA
+
+-   **Finn**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Knife](/images/mlbb/items/1002.webp "Knife")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
+
+    **7.5**KDA
+
+-   **Lyoni**TLID
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **5.0**KDA
+
+-   **Lyoni**TLID
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **8.0**KDA
+
+-   **Karss**NAVI
+
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
+
+    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Great Dragon Spear](/images/mlbb/items/3014.webp "Great Dragon Spear")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Swift](/images/mlbb/talents/112.webp "Swift")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
+
+    **6.0**KDA
+
+-   **alekk**AE
+
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
+
+    -   ![Molten Essence](/images/mlbb/items/2202.webp "Molten Essence")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **2.0**KDA
 
 
 ## How to play Masha
@@ -276,14 +316,12 @@ In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enh
 
 Even through the game, from 56.4% to 58.8%. Pick fights by your items rather than the clock.
 
-1.  **56.5**10–12
-2.  **57.9**12–14
-3.  **58.4**14–16
-4.  **58.8**16–18
-5.  **58.6**18–20
-6.  **56.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **56.5**10–12 min
+2.  **57.9**12–14 min
+3.  **58.4**14–16 min
+4.  **58.8**16–18 min
+5.  **58.6**18–20 min
+6.  **56.4**20+ min
 
 ### Level-up priority
 
@@ -303,7 +341,7 @@ Passive
 
 **Power of Wildness:** When Masha's skills damage an enemy hero, a Wound appears on a random side of the target. Breaking a Wound with a Basic Attack puts her into the Feral state.
 
-**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.5% Extra Physical Attack) (+0.2 × hero level)% to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
+**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.5% Extra Physical Attack) (+0.2 × hero level)% HP to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
 
 Breaking another Wound during the Feral state refreshes the state's duration. Up to 6 claw strikes can be stored.
 
@@ -397,17 +435,34 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
+### Best teammates for Masha
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/xavier.webp)Xavier+2.0%](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
+
 ## Masha skins
 
 [![](/images/skins/cards/masha/mai-shiranui.webp)Mai ShiranuiGrand · 2024](https://boostmlbb.ru/en/skins/masha/mai-shiranui.html)[![](/images/skins/cards/masha/rogue-talon.webp)Rogue TalonExceptional · 2022](https://boostmlbb.ru/en/skins/masha/rogue-talon.html)[![](/images/skins/cards/masha/spirited-gauntlet.webp)Spirited GauntletCommon · 2020](https://boostmlbb.ru/en/skins/masha/spirited-gauntlet.html)[![](/images/skins/cards/masha/dragon-armor.webp)Dragon ArmorDeluxe · 2020](https://boostmlbb.ru/en/skins/masha/dragon-armor.html)[![](/images/skins/cards/masha/combat-maiden.webp)Combat MaidenExceptional · 2020](https://boostmlbb.ru/en/skins/masha/combat-maiden.html)[![](/images/skins/cards/masha/winter-guard.webp)Winter GuardCommon · 2019](https://boostmlbb.ru/en/skins/masha/winter-guard.html)
 
 [All 6 Masha skins: prices and how to get them](https://boostmlbb.ru/en/skins/masha.html)
 
-## Lore
+## Masha story
 
-> Guardian of the Direbears.
+> The fire of battle never extinguishes.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Masha)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=88)
+Guardian of the Direbears.
+
+There was a land in the far north called Northern Vale, which was covered by winter snow all year round. It was also known as the land closest to the Frozen Sea. In their long history, the Sarmi Tribe and the Bears shared their land. Having a common ancestor, they never attacked each other and lived in harmony. As time passed, they developed a spiritual bond. Such peace was maintained for a long time.
+
+Nobody would have thought that the perilous natural environment of the Northern Vale would still invite invaders to this land. Large numbers of pirates from the Frozen Sea came to the Northern Vale. They brought not only endless plunder but also bitter wars. Formidable as they were, the pirates pillaged and occupied this land. As if that was not enough, the invaders started to hunt the Bears. Every tribe of Northern Vale was threatened by those invaders - some of them were conquered, some of them were expelled from their homes, having to struggle homeless in the cold. As the leader of Sarmi Tribe, Masha protected her tribal from waves of attacks. As a tribal hunter, she had a great talent in battle, and this was the reason why she could defend the dignity of the Northern Vale.
+
+She never forgot the vow of Sarmi - to "Protect the Bears!" She endeavored to find the Bears. But when she found the habitat of the Bears, she found only death and signs of violence everywhere. Suddenly, Marsha heard a loud roar. It was a familiar roar. As expected, there was a group of invaders trying to hunt down the Bear King, who was constantly saying "Beast Power". They launched attacks with their advanced weapons and unique hunting skills. The Bear King tried to protect the injured little bears by shielding them with his body, though he had been badly hurt by those iron spears. Masha dashed into the battlefield to assist the Bear King, but was in vain. The Bear King perceiving Masha's intentions, decided to divert the attention of those hunters by moving away. Masha understood the purpose of the Bear King and rescued the little bears and ran into the mountains.
+
+She used her own cloth to bind the wounds sustained by the bears and placed them safely in a secret cave. She went back to assist the Bear King who was gravely injured. Those hunters beat him down and tried to capture him. This irritated Masha who descended upon them and tore them up while attempting to save the Bear King. The Bear King then mustered all his remaining strength and unleashed his final "Beast Power". Masha and the Bear King fought together and let the hunters pay in blood for their invasion. It was the first time the Sarmi and the Bears fought together, and the victory belonged to all of Northern Vale. What Masha didn't expect was that the Bear King was down to his final moments. Masha could feel the grateful trust from the Bear King's eyes. It seemed that the King was showing his deepest respect for what she had done. Finally, the King closed his eyes and endowed Masha with powerful energy. Masha felt this energy coursing through her body and she realized that this was the "Beast Power". Her body became extremely powerful. It seemed that she could withstand any kind of attack with this body and could beat any opponent with her superb attack speed. Masha successfully saved the little bears, in hopes that the bears would rise again in future. From that day onwards, Marsha vowed to guard the Northern Vale with her "Beast Power" and no invaders would escape the wrath of her wild fists.
 
 **How much is a boost on Masha?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -437,7 +492,7 @@ Tier S, #1 of 133 heroes and #1 among tanks. The tier counts how often the hero 
 
 What is the best build for Masha?
 
-The most popular ranked build: Thunder Belt, Corrosion Scythe and Guardian Helmet as core items, the Tank emblem with Swift, Wilderness Blessing and War Cry, and Petrify. It wins 63.05% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 63.05% of matches.
 
 When was Masha last changed?
 

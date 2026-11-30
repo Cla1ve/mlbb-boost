@@ -1,5 +1,5 @@
 ---
-title: "Harith MLBB: build, combos and counters | MLBB Boost"
+title: "Harith MLBB guide: build, combos and counters | MLBB Boost"
 description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.70% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/harith.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#71**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Harith build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.67**April 22, 2026_▲_BuffWe have slightly adjusted Harith's power curve while maintaining his strong early-to-mid game performance, enabling him to take on the Jungler role.](https://boostmlbb.ru/en/patches/2-1-67.html#harith)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
-### Places in the rankings
+## Harith build
 
--   [Best MLBB mages**17 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
+Build 1standardBuild 2sustain, controlBuild 3standard
 
-## Build
+### Gold · standard
 
-Build 1Build 2Build 3
+11,910 gold · patch 2.2.23
 
-Win rate
-
-55.4%
-
-Pick rate
-
-27.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Starlium Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Feather of Heaven
-
-
-
-    ](https://boostmlbb.ru/en/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,22 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-54.3%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-10.2%
+### Gold · sustain, control
 
-#### Core items
+11,940 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Starlium Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Feather of Heaven
-
-
-
-    ](https://boostmlbb.ru/en/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -185,47 +151,22 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-50.3%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-3.2%
+### Jungle · standard
 
-#### Core items
+11,940 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Starlium Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Feather of Heaven
-
-
-
-    ](https://boostmlbb.ru/en/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -244,6 +185,107 @@ Mage
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Pro Harith builds
+
+What MPL players bought in recent games.
+
+-   **Arfy**AE
+
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Mystic Container](/images/mlbb/items/1105.webp "Mystic Container")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **1.0**KDA
+
+-   **Keven**TLID
+
+    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
+
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Mystic Container](/images/mlbb/items/1105.webp "Mystic Container")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **6.0**KDA
+
+-   **Keven**TLID
+
+    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
+
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **6.0**KDA
+
+-   **Teddy**Team Liquid PH
+
+    MPL Philippines Season 18October 24, 2026
+
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **12.0**KDA
+
+-   **Teddy**Team Liquid PH
+
+    MPL Philippines Season 18October 24, 2026
+
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **8.0**KDA
+
+-   **Domeng**Aurora Gaming
+
+    MPL Philippines Season 18October 22, 2026
+
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **6.0**KDA
 
 
 ## How to play Harith
@@ -272,14 +314,12 @@ In the laning phase, approach the enemy with Harith's 2nd Skill, hit them with a
 
 Stronger early: 49.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.2**10–12
-2.  **47.8**12–14
-3.  **46.2**14–16
-4.  **46.2**16–18
-5.  **46.4**18–20
-6.  **47.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **49.2**10–12 min
+2.  **47.8**12–14 min
+3.  **46.2**14–16 min
+4.  **46.2**16–18 min
+5.  **46.4**18–20 min
+6.  **47.4**20+ min
 
 ### Level-up priority
 
@@ -382,17 +422,32 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 [![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
+### Best teammates for Harith
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/beatrix.webp)Beatrix+5.8%](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/ixia.webp)Ixia+5.6%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/clint.webp)Clint+5.2%](https://boostmlbb.ru/en/heroes/clint.html)
+-   [![](/images/heroes/brody.webp)Brody+5.1%](https://boostmlbb.ru/en/heroes/brody.html)
+
 ## Harith skins
 
 [![](/images/skins/cards/harith/evos-legends.webp)EVOS LegendsDeluxe · 2025](https://boostmlbb.ru/en/skins/harith/evos-legends.html)[![](/images/skins/cards/harith/christmas-carnival.webp)Christmas CarnivalExceptional · 2025](https://boostmlbb.ru/en/skins/harith/christmas-carnival.html)[![](/images/skins/cards/harith/killua.webp)KilluaGrand · 2025](https://boostmlbb.ru/en/skins/harith/killua.html)[![](/images/skins/cards/harith/psychic.webp)PsychicExquisite · 2024](https://boostmlbb.ru/en/skins/harith/psychic.html)[![](/images/skins/cards/harith/fashion-expert.webp)Fashion ExpertExceptional · 2021](https://boostmlbb.ru/en/skins/harith/fashion-expert.html)[![](/images/skins/cards/harith/lightborn-inspirer.webp)Lightborn - InspirerDeluxe · 2018](https://boostmlbb.ru/en/skins/harith/lightborn-inspirer.html)[![](/images/skins/cards/harith/savannah-cat.webp)Savannah CatCommon · 2018](https://boostmlbb.ru/en/skins/harith/savannah-cat.html)[![](/images/skins/cards/harith/stardust.webp)StardustCommon · 2018](https://boostmlbb.ru/en/skins/harith/stardust.html)
 
 [All 8 Harith skins: prices and how to get them](https://boostmlbb.ru/en/skins/harith.html)
 
-## Lore
+## Harith story
 
-> Leonin boy who came to the Moniyan Empire from Azrya.
+Leonin boy who came to the Moniyan Empire from Azrya.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/harith)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=73)
+Legends say that an ancient race of elves reside in the Land of Dawn's Enchanted Forest. The stories often depict this cat-like race as small in stature, agile, playful, independent, and highly intelligent. However, few are aware of the longstanding alliance between the Leonin Elves and the Moon Elves.
+
+From a young age, Harith surpassed his peers in talent and wisdom. He quickly became the strongest mage among the Leonins, perhaps as strong as other in the Land of Dawn. Although, the Leonins never step foot outside of the Enchanted Forest, living a peaceful and safe life on their own. The Leonins became so complacent with their blissful existence that they no longer pursed the magic arts, a hallmark of their people. Harith became very discontent with this trend and confidently set out of the Enchanted Forest to see the outside world at the young age of 15. Harith was driven by his and passion for the magic arts, aspiring to become his people's leader in magic.
+
+Harith arrived at the Moniyan Empire, where he joined armies to fight off the invading orc tribes. Proving himself in battle, Harith gained the recognition of Tigreal, who came to appreciate Harith's lovely spirit and strong abilities. People say, Harith was given the rank of lieutenant and will soon be appointed as an Imperial Master of Magic of the Moniyan Empire. With that said, Harith has imperial authorization to use magic to control space and time to unlock the Secrets of Dawn to seal away evil and protect justice.
+
+Full of excitement and fervor, Harith also knew that once he is appointed the title of Master of Magic that he will become a target of public criticism. Committed to his dream of becoming his people's leader in magic, Harith fearlessly marched forward alone. Over time, Harith discovered that his life was consumed by his mission and by the empire. Harith slowly grew lonely and reclusive. Even when he met his fellow Leonin, Nana, he was unable to maintain a normal conversation. Despite Nana showing signs of affection towards him, he could not express his feelings, believing that the best way to protect her from criticism was for him be alone. After all, whenever the empire needed magical assistance, the Master of Magic was on the job to seal away the dangers of evil.
 
 **How much is a boost on Harith?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -422,7 +477,7 @@ Tier C, #71 of 133 heroes and #17 among mages. The tier counts how often the her
 
 What is the best build for Harith?
 
-The most popular ranked build: Starlium Scythe, Feather of Heaven and Holy Crystal as core items, the Mage emblem with Inspire, Bargain Hunter and Impure Rage, and Purify. It wins 55.39% of matches.
+A full build: Magic Boots, Starlium Scythe, Feather of Heaven, Holy Crystal, Divine Glaive and Enchanted Talisman, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Vengeance. Ranked players who build Starlium Scythe, Feather of Heaven and Holy Crystal first win 55.39% of matches.
 
 When was Harith last changed?
 

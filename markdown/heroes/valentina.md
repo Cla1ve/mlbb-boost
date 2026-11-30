@@ -1,5 +1,5 @@
 ---
-title: "Валентина MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,56% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№56**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№13**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№11**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Валентину[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **44,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_◆_ИзменёнВслед за правкой характеристик и затрат маны у магов мы перераспределили урон и усилили 1-й навык, чтобы ей было проще на линии и с волнами в начале матча.](https://boostmlbb.ru/patches/2-1-61.html#valentina)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Валентину
 
--   [Лучшие маги MLBB**13 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**11 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1стандартСборка 2контроль, поздняя играСборка 3стандарт
 
-## Сборка
+### Мид · стандарт
 
-Сборка 1Сборка 2Сборка 3
+12 090 золота · патч 2.2.23
 
-Победы
-
-50,9%
-
-Выбор
-
-7,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -125,108 +116,22 @@ B
     Нечестивая ярость
 
 
-Победы
-
-48,8%
-
-Выбор
-
-6,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
+Вспышка
 
-![](/images/mlbb/emblems/20006.webp)
+### Мид · контроль, поздняя игра
 
-Эмблема мага
+11 960 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-52,4%
-
-Выбор
-
-4,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +151,48 @@ B
 
     Нечестивая ярость
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · стандарт
+
+11 900 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Валентину
 
@@ -275,14 +222,12 @@ B
 
 Сила ровная всю игру, от 43,0% до 45,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **43,0**10–12
-2.  **43,8**12–14
-3.  **44,1**14–16
-4.  **44,3**16–18
-5.  **43,6**18–20
-6.  **45,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **43,0**10–12 мин
+2.  **43,8**12–14 мин
+3.  **44,1**14–16 мин
+4.  **44,3**16–18 мин
+5.  **43,6**18–20 мин
+6.  **45,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -332,7 +277,7 @@ B
 
 Уровень украденного ультимейта равен уровню собственного ультимейта Валентины, а его перезарядка составляет 120% от перезарядки цели (но не менее 10 сек.).
 
-Если цель является героем с физическим уроном, Валентина получает (+100% общей магической силы) на время действия. Это нельзя использовать на вражеской Валентине.
+Если цель является героем с физическим уроном, Валентина получает (+100% общей магической силы) физ. атака на время действия. Это нельзя использовать на вражеской Валентине.
 
 ## Изменения Валентины в патчах
 
@@ -368,17 +313,24 @@ B
 
 [![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
+### С кем Валентина выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+10,2%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив+8,1%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/lylia.webp)Лилия+3,4%](https://boostmlbb.ru/heroes/lylia.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+3,0%](https://boostmlbb.ru/heroes/granger.html)
+
 ## Скины Валентины
 
 [![](/images/skins/cards/valentina/grand-gala.webp)Большой гала-вечерОбычный · 2025](https://boostmlbb.ru/skins/valentina/grand-gala.html)[![](/images/skins/cards/valentina/dark-nexus.webp)Тёмный нексусДелюкс · 2024](https://boostmlbb.ru/skins/valentina/dark-nexus.html)[![](/images/skins/cards/valentina/celestial-judicator.webp)Небесная судьяИзысканный · 2023](https://boostmlbb.ru/skins/valentina/celestial-judicator.html)[![](/images/skins/cards/valentina/cyber-agent.webp)Кибер-агентИсключительный · 2023](https://boostmlbb.ru/skins/valentina/cyber-agent.html)[![](/images/skins/cards/valentina/archmagister.webp)Архима­гистрОбычный · 2022](https://boostmlbb.ru/skins/valentina/archmagister.html)[![](/images/skins/cards/valentina/twilight-charmer.webp)Сумеречная чаровницаОбычный · 2021](https://boostmlbb.ru/skins/valentina/twilight-charmer.html)
 
 [Все 6 скинов Валентины: цены и как получить](https://boostmlbb.ru/skins/valentina.html)
 
-## История
+## История Валентины
 
-> Прежняя глава Дома Пэксли, которая не остановится ни перед чем, чтобы вернуть своего возлюбленного.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Valentina)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=110)
+Прежняя глава Дома Пэксли, которая не остановится ни перед чем, чтобы вернуть своего возлюбленного.
 
 **Сколько стоит буст на герое «Валентина»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -408,7 +360,7 @@ B
 
 Какая сборка на Валентину лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Жезл молний» и «Божественный меч», эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 50,85% матчей.
+Полная сборка: «Магические ботинки», «Жезл молний», «Пылающий жезл», «Божественный меч», «Кровавые крылья» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 50,85% матчей.
 
 Когда последний раз меняли Валентину?
 

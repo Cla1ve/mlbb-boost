@@ -1,5 +1,5 @@
 ---
-title: "Karrie MLBB: build, combos and counters | MLBB Boost"
+title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
 description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.31% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.6%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#86**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Karrie build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Karrie[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.23**November 11, 2026_◆_AdjustedImproved Karrie's combat ability during her Ultimate, and adjusted Skill 1 to focus more on slowing enemies and forcing them to reposition in the late game.](https://boostmlbb.ru/en/patches/2-2-23.html#karrie)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Karrie build
 
--   [Best MLBB marksmen**17 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1standardBuild 2late gameBuild 3durability
 
-## Build
+### Gold · standard
 
-Build 1Build 2Build 3
+11,100 gold · patch 2.2.23
 
-Win rate
-
-55.9%
-
-Pick rate
-
-12.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,22 @@ Fighter
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-54.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-10.3%
+### Gold · late game
 
-#### Core items
+11,100 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -172,9 +138,9 @@ Pick rate
 
 Fighter
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Thrill
+    Swift
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -185,47 +151,22 @@ Fighter
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-54.3%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-4.0%
+### Gold · durability
 
-#### Core items
+11,060 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -233,9 +174,9 @@ Pick rate
 
 Fighter
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Thrill
+    Swift
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -244,6 +185,91 @@ Fighter
 -   ![](/images/mlbb/talents/132.webp)
 
     Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Karrie builds
+
+What MPL players bought in recent games.
+
+-   **Teddy**Team Liquid PH
+
+    MPL Philippines Season 18September 20, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **4.0**KDA
+
+-   **Teddy**Team Liquid PH
+
+    MPL Philippines Season 18September 18, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **7.0**KDA
+
+-   **Bennyqt**Twisted Minds PH
+
+    MPL Philippines Season 18September 12, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **4.0**KDA
+
+-   **Arthur**RRQ
+
+    MPL Indonesia Season 18September 4, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **0.3**KDA
+
+-   **Bennyqt**Twisted Minds PH
+
+    MPL Philippines Season 18August 22, 2026
+
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **8.0**KDA
 
 
 ## How to play Karrie
@@ -273,14 +299,12 @@ Use her 1st Skill to poke enemies and slow them, then follow up with Basic Attac
 
 Stronger late: 52.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **43.2**10–12
-2.  **47.3**12–14
-3.  **50.5**14–16
-4.  **52.2**16–18
-5.  **52.1**18–20
-6.  **51.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **43.2**10–12 min
+2.  **47.3**12–14 min
+3.  **50.5**14–16 min
+4.  **52.2**16–18 min
+5.  **52.1**18–20 min
+6.  **51.8**20+ min
 
 ### Level-up priority
 
@@ -298,7 +322,7 @@ Passive
 
 Karrie's Basic Attacks and skills apply a stack of Lightwheel Mark on hit.
 
-Once a target has 5 stacks of Lightwheel Marks, the marks will turn into a lightwheel, dealing True Damage equal to 5 of the target's to them (only up to 5 damage against creeps).
+Once a target has 5 stacks of Lightwheel Marks, the marks will turn into a lightwheel, dealing True Damage equal to 5 of the target's HP to them (only up to 5 damage against creeps).
 
 Skill 1
 
@@ -376,17 +400,30 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 [![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
+### Best teammates for Karrie
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Alice+1.1%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/gord.webp)Gord+0.9%](https://boostmlbb.ru/en/heroes/gord.html)
+
 ## Karrie skins
 
 [![](/images/skins/cards/karrie/breath-of-naraka.webp)Breath of NarakaGrand · 2025](https://boostmlbb.ru/en/skins/karrie/breath-of-naraka.html)[![](/images/skins/cards/karrie/ice-talon.webp)Ice TalonDeluxe · 2023](https://boostmlbb.ru/en/skins/karrie/ice-talon.html)[![](/images/skins/cards/karrie/wheel-of-justice.webp)Wheel of JusticeCommon · 2021](https://boostmlbb.ru/en/skins/karrie/wheel-of-justice.html)[![](/images/skins/cards/karrie/neon-lightwheel.webp)Neon LightwheelExquisite · 2020](https://boostmlbb.ru/en/skins/karrie/neon-lightwheel.html)[![](/images/skins/cards/karrie/gill-girl.webp)Gill-GirlDeluxe · 2020](https://boostmlbb.ru/en/skins/karrie/gill-girl.html)[![](/images/skins/cards/karrie/hawkwatch.webp)HawkwatchExquisite · 2019](https://boostmlbb.ru/en/skins/karrie/hawkwatch.html)[![](/images/skins/cards/karrie/jester.webp)JesterExceptional · 2018](https://boostmlbb.ru/en/skins/karrie/jester.html)[![](/images/skins/cards/karrie/dragon-queen.webp)Dragon QueenExceptional · 2018](https://boostmlbb.ru/en/skins/karrie/dragon-queen.html)[![](/images/skins/cards/karrie/rising-star.webp)Rising StarCommon · 2017](https://boostmlbb.ru/en/skins/karrie/rising-star.html)[![](/images/skins/cards/karrie/bladed-mantis.webp)Bladed MantisCommon · 2017](https://boostmlbb.ru/en/skins/karrie/bladed-mantis.html)
 
 [All 10 Karrie skins: prices and how to get them](https://boostmlbb.ru/en/skins/karrie.html)
 
-## Lore
+## Karrie story
 
-> Indifferent and powerful Yasson.
+> A Yasson marksman who came from another dimension. Summoned by the prophet, she is determined to break the prophecy.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/karrie)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=40)
+Indifferent and powerful Yasson.
+
+Karrie was trained by the Empire to become a war machine from when she was a child because of her incredible talent. After one battle, the seriously wounded Karrie fused with the consciousness of an alien prophet, so she knew the fate of the demise of her hometown, and to find a way to break the prophecy, she left Alaghat.
+
+Alaghat is a mysterious technique empire. There lives a strange humanoid race - Yasson. They are in human form while having a pair of deformed feet. They are agile and born to fight. They are also good at techniques that allow them to create a significant civilization and to invade others. Since Karrie was a child, she was very talented and trained into an excellent and arrogant warrior leader. But at the same time, she lost her feelings and became a machine. During one battle, she was overconfident and got seriously injured. But a prophet from another race saved her and injected his consciousness into her brain. Since then there has been a voice in her head; the prophet told her that the ruin of her empire is about to come and there will be no Yasson anymore. After her escape from death, Karrie didn't believe the voice in her head. But she started to suspect it was right after returning to her empire. In order to save her empire, and for her own redemption, Karrie chose to believe and came to the Land of Dawn. What kind of destiny is waiting for her?
 
 **How much is a boost on Karrie?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -416,7 +453,7 @@ Tier C, #86 of 133 heroes and #17 among marksmen. The tier counts how often the 
 
 What is the best build for Karrie?
 
-The most popular ranked build: Corrosion Scythe, Golden Staff and Demon Hunter Sword as core items, the Fighter emblem with Swift, Festival of Blood and Quantum Charge, and Flicker. It wins 55.90% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 55.90% of matches.
 
 When was Karrie last changed?
 

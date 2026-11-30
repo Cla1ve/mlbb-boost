@@ -1,5 +1,5 @@
 ---
-title: "Чичи MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,38% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,7%
 
+Мифическая слава, 7 дней
+
+-   [**№29**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Чичи[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Чичи[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#cici)[**Патч 2.2.16**16 сентября 2026_▲_БаффНемного вырос урон героя по целям с большим запасом ОЗ в начале и середине матча, скорость убийства краба опыта в начале и живучесть в командных боях.](https://boostmlbb.ru/patches/2-2-16.html#cici)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
-### Места в рейтингах
+## Сборка на Чичи
 
--   [Лучшие бойцы MLBB**10 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1живучестьСборка 2стандартСборка 3против лечения, вампиризм
 
-## Сборка
+### Опыт · живучесть
 
-Сборка 1Сборка 2Сборка 3
+10 820 золота · патч 2.2.23
 
-Победы
-
-58,3%
-
-Выбор
-
-14,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -124,108 +115,22 @@ B
     Отвага
 
 
-Победы
-
-58,9%
-
-Выбор
-
-7,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20190.webp)
 
-#### Эмблема и таланты
+Месть
 
-![](/images/mlbb/emblems/20007.webp)
+### Опыт · стандарт
 
-Эмблема бойца
+11 270 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-Победы
-
-56,5%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +149,124 @@ B
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
+### Опыт · против лечения, вампиризм
+
+11 170 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Чичи
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **2,7**KDA
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **8,0**KDA
+
+-   **Keven**TLID
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **14,0**KDA
+
+-   **Nino**AE
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **0,6**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Филиппины, сезон 1825 октября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **14,0**KDA
 
 
 ## Как играть за Чичи
@@ -270,14 +293,12 @@ B
 
 Сила ровная всю игру, от 48,6% до 50,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,6**10–12
-2.  **49,3**12–14
-3.  **49,7**14–16
-4.  **49,7**16–18
-5.  **50,1**18–20
-6.  **50,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,6**10–12 мин
+2.  **49,3**12–14 мин
+3.  **49,7**14–16 мин
+4.  **49,7**16–18 мин
+5.  **50,1**18–20 мин
+6.  **50,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -301,7 +322,7 @@ B
 
 Перезарядка **6.5 с**
 
-Чичи использует Йо-йо, чтобы продолжительно атаковать ближайшего врага в пределах дальности (в приоритете герои) в течение 3.5 сек., ударяя его до 10 раз и каждым ударом нанося физический урон, равный 65 плюс 3.5 (+1.2% дополнительной физической атаки)% от цели. Во время этой атаки Чичи может двигаться и использовать другие навыки.
+Чичи использует Йо-йо, чтобы продолжительно атаковать ближайшего врага в пределах дальности (в приоритете герои) в течение 3.5 сек., ударяя его до 10 раз и каждым ударом нанося физический урон, равный 65 плюс 3.5 (+1.2% дополнительной физической атаки)% от ОЗ цели. Во время этой атаки Чичи может двигаться и использовать другие навыки.
 
 Если в пределах дальности атаки нет врагов, Йо-йо атакует башни или базу.
 
@@ -390,17 +411,24 @@ B
 
 [![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
+### С кем Чичи выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/alice.webp)Алиса+2,4%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/sun.webp)Сан+2,1%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
+
 ## Скины Чичи
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)Чичи P.ACEДелюкс · 2025](https://boostmlbb.ru/skins/cici/p-ace-cici.html)[![](/images/skins/cards/cici/circus-reverie.webp)Цирковая грезаИсключительный · 2025](https://boostmlbb.ru/skins/cici/circus-reverie.html)[![](/images/skins/cards/cici/whimsical-carnival.webp)Причуд­ливый карнавалОбычный · 2023](https://boostmlbb.ru/skins/cici/whimsical-carnival.html)
 
 [Все 3 скина Чичи: цены и как получить](https://boostmlbb.ru/skins/cici.html)
 
-## История
+## История Чичи
 
-> Веселая артистка, которая излучает радость и творит чудеса везде, где появляется.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Cici)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=123)
+Веселая артистка, которая излучает радость и творит чудеса везде, где появляется.
 
 **Сколько стоит буст на герое «Чичи»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -430,7 +458,7 @@ B
 
 Какая сборка на Чичи лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Кираса грубой силы» и «Удар охотника», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага» и заклинание «Месть». С ней выигрывают 58,31% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Кираса грубой силы», «Удар охотника», «Оракул» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Удар охотника» выигрывают 58,31% матчей.
 
 Когда последний раз меняли Чичи?
 

@@ -1,5 +1,5 @@
 ---
-title: "Cici MLBB: build, combos and counters | MLBB Boost"
+title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
 description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.38% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#29**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Cici build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Cici[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#cici)[**Patch 2.2.16**September 16, 2026_▲_BuffSlightly increased the hero's early-to-mid-game damage against high-HP units, the speed of killing the EXP Crab in the early game, and sustainability in team fights.](https://boostmlbb.ru/en/patches/2-2-16.html#cici)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
-### Places in the rankings
+## Cici build
 
--   [Best MLBB fighters**10 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1durabilityBuild 2standardBuild 3anti healing, sustain
 
-## Build
+### EXP · durability
 
-Build 1Build 2Build 3
+10,820 gold · patch 2.2.23
 
-Win rate
-
-58.3%
-
-Pick rate
-
-14.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -124,108 +115,22 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-58.9%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-7.3%
+### EXP · standard
 
-#### Core items
+11,270 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-Win rate
-
-56.5%
-
-Pick rate
-
-2.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -244,6 +149,124 @@ Fighter
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20040.webp)
+
+Sprint
+
+### EXP · anti healing, sustain
+
+11,170 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
+### Pro Cici builds
+
+What MPL players bought in recent games.
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **2.7**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **8.0**KDA
+
+-   **Keven**TLID
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **14.0**KDA
+
+-   **Nino**AE
+
+    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **0.6**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Philippines Season 18October 25, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **14.0**KDA
 
 
 ## How to play Cici
@@ -270,14 +293,12 @@ In the laning phase, use Cici's Basic Attacks to stack some Delight before using
 
 Even through the game, from 48.6% to 50.1%. Pick fights by your items rather than the clock.
 
-1.  **48.6**10–12
-2.  **49.3**12–14
-3.  **49.7**14–16
-4.  **49.7**16–18
-5.  **50.1**18–20
-6.  **50.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **48.6**10–12 min
+2.  **49.3**12–14 min
+3.  **49.7**14–16 min
+4.  **49.7**16–18 min
+5.  **50.1**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -301,7 +322,7 @@ Skill 1
 
 Cooldown **6.5 s**
 
-Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+1.2% Extra Physical Attack)% of the target's per hit. Cici can move and use other skills during this attack.
+Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+1.2% Extra Physical Attack)% of the target's HP per hit. Cici can move and use other skills during this attack.
 
 If there is no enemy within range, Yoyo will attack Turrets or the Base instead.
 
@@ -390,17 +411,126 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 
 [![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
+### Best teammates for Cici
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/sun.webp)Sun+2.1%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
+
 ## Cici skins
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)P.ACE CiciDeluxe · 2025](https://boostmlbb.ru/en/skins/cici/p-ace-cici.html)[![](/images/skins/cards/cici/circus-reverie.webp)Circus ReverieExceptional · 2025](https://boostmlbb.ru/en/skins/cici/circus-reverie.html)[![](/images/skins/cards/cici/whimsical-carnival.webp)Whimsical CarnivalCommon · 2023](https://boostmlbb.ru/en/skins/cici/whimsical-carnival.html)
 
 [All 3 Cici skins: prices and how to get them](https://boostmlbb.ru/en/skins/cici.html)
 
-## Lore
+## Cici story
 
-> A cheerful performer who spreads fun and wonderment wherever she goes.
+> Cici and Yoyo，ready to set stage on fire！
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Cici)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=123)
+A cheerful performer who spreads fun and wonderment wherever she goes.
+
+Behold, the dazzling star of the show! Oh, how I am mesmerized yet again! Let us welcome the girl who frolics in the clouds, across rooftops, and amidst the meadows. From her hands, Yoyo, her spinning companion, is launched high into the sky, igniting a celestial fireworks display that showers the heavens and paints every eye with wonder.
+
+"Now, let us give a thunderous round of applause to bid farewell to Miss Cici from the Whimsical Wonders Troupe!"
+
+Our cherished performer is about to set forth on her annual show tour, destined to illuminate another city with her dazzling light!
+
+As for me, her most loyal devotee, I am duty-bound to stalk... uh... I mean, to record her on this journey. Do not pine for me, for I will send live performance highlights to you all.
+
+I must admit, her choice is bold indeed; to march straight into the cold heart of Castle Aberleen. It is the birthplace of the Whimsical Wonders Troupe, yet it now stands as a stark contrast to the once lively city. Legend has it that the troupe's founder, Madam Mimi, who is also Miss Cici's aunt, made her fame here, and departed with no small degree of grandeur while leaving behind a radiance that lingered as long as it could. Castle Aberleen has since plunged into silence, a memorial to her brilliance, with no soul daring to profane its glory with folk performances.
+
+"Didn't you promise your aunt not to go to Castle Aberleen? It has already had its Queen of Revelry."
+
+Yoyo, her magical companion, and in many ways the brains of the operation, brought her steps to a halt.
+
+"My aunt's era has come and gone. The future now belongs to you and I!"
+
+Yoyo followed behind, leaving a trail of stardust.
+
+Oh, Cici, my Cici. This year's tour shall undoubtedly be the grandest of them all. Now follow me, camera! Let us step into Castle Aberleen!
+
+Castle Aberleen, a place most ominous and chilling. This did not, however, deter Miss Cici in the slightest. After a few rambunctious calls from her, curious children emerged from every nook and cranny and followed. Shortly after, her renowned performance began to unfold. She tossed Yoyo soaring into the sky for what seemed like an eternity before it came rolling back on the string to her hand. She leapt from spot to spot, as if walking on clouds, while twirling Yoyo. On this night, the stars were a humble witness to their majestic presence.
+
+Applause thundered through the streets of Castle Aberleen. The show was a smashing success by any measurement, but why do I have this unsettling feeling? Ever since I followed Miss Cici into the city, a red-eyed raven has been circling overhead...
+
+Not only that, but unless my eyes deceive me, the statues in the walls are now slowly coming to life, transforming into armored soldiers, and advancing toward... Miss Cici!
+
+The crowd scattered like roaches. I followed Miss Cici into a dim and eerie street. A decrepit hand pulled Cici beyond some curtains – it was an old man, who swiftly made a shushing gesture.
+
+Following Miss Cici's gaze, I spun around and saw the strange shop. Everything looked so familiar, yet out of place. The big curtain was definitely an old theater backdrop. Ornate opera masks had been turned into plant pots, and various costumes were cut up and hung above the windows to offer a minor respite from Castle Aberleen's perpetual rainfall.
+
+"What happened here? Are you a performer?"
+
+The old man reached for the sunflower pendant hanging around Cici's neck, the symbol of the Whimsical Wonders Troupe that every member possessed.
+
+"Cici..."
+
+He knows her name? Could he be another one of her devoted fans?
+
+"I held you once when you were little."
+
+Seriously? That's his opening line? Now I'm as bewildered as you are.
+
+"You remind me so much of your aunt. In her prime, she feared nothing and no one, and stood vehemently against the aristocracy. Then she found you. To keep you safe, she had no choice but to leave Castle Aberleen. I never thought I'd see you again. Has Mimi returned as well?"
+
+"No, she hasn't. But did you just say Castle Aberleen has banned performances? Was my aunt exiled?"
+
+"Exiled? I suppose you could say that, but she did not go without a fight."
+
+Cici's expression darkened. So this was the truth the troupe had been hiding. A not-so-glorious past of a failed uprising. Yet, there is no shame in their endeavors. They had the courage to stand up for what they believed in. Cici, you must be strong and believe too! But alas, I cannot reveal myself, I can't let her know that I am here, I...
+
+"Then I must carry on what she couldn't finish! Sir, please tell everyone you know that the performance begins tomorrow at midnight!" She could barely contain her excitement. Of course Miss Cici's radiance could never be snuffed out!
+
+With Yoyo's help, they worked through the night to finish the promotional flyers. By dawn, a colorful sea of posters adorned the entire city.
+
+"Where did this madness come from?"
+
+The elders of Castle Aberleen had never faced such a vexing, yet undeniably vibrant, morning. Mixed within the crowd, there was a man wearing a hood... could that be Aamon, the Lord of Castle Aberleen? What a scoop! Ah, the young lord of Castle Aberleen must be anticipating a splendid performance like everyone else. Well, Miss Cici definitely won't disappoint us!
+
+The red-eyed ravens circled in the sky, emitting piercing cries. The soldiers that came to life from building facades were mobilized en masse, their rigid joints rattling with purpose. Yes, yes! Now they are part of the performance!
+
+An enduring chase unfolded in Castle Aberleen. The flow of dark magic and the effervescence of Yoyo streamed through the streets and spilled into the sky.
+
+"You idiots couldn't even catch one girl?!"
+
+Oh angry elders, I am all too familiar with those red-eyed ravens of yours – they are just like the cameras that feed our fans. Disrupting them is but a bagatelle for me. Furthermore, the lord of your own city gave the wrong command, causing your soldiers to search the empty riverbank.
+
+But with the ever-increasing number of pursuers, Cici was finally cornered in an alley in the late hours of the night.
+
+"My dear girl, who sent you to Castle Aberleen alone?"
+
+That beguiling voice! It could only belong to one of equal resplendence, Madam Mimi!
+
+Doves flew out as Mr. Anton led a group of dancers towards the soldiers. Dancing in unison with the doves, they wrapped around the leader of the soldiers.
+
+Bubbles gently descended from the sky, entrapping soldiers within – it was the boy from the sea, Binny.
+
+And the once dim alley suddenly lit up, revealing an elderly man in an exquisite costume and opera mask. Behind him were a troupe of performers marching in step. Like him, they were old in age yet possessed clear and melodious voices. Their singing brilliantly shattered the decades-long silence of Castle Aberleen.
+
+The real show was about to begin!
+
+"Go on, my girl. We'll take care of things here!"
+
+With a boost from Yoyo, Cici gracefully scaled the mountain of soldiers before reaching the rooftops and making her escape.
+
+Wherever she went, the night sky lit up, and the tumbling Yoyo spread her exuberant energy to every window she passed.
+
+"Don't be afraid to have fun!"
+
+Windows that had once been shaded in darkness now glowed with lambent candlelight. Beneath the candlelight, people smiled and began to dance and embrace their loved ones.
+
+Cici pressed on towards the horizon.
+
+From the highest point of Castle Aberleen, fireworks blossomed, and the entire city was ablaze with a radiant display.
+
+From this night onward, Castle Aberleen would no longer be afraid to have fun!
+
+What a most splendid night it was for Cici!
+
+And so the curtain falls.
 
 **How much is a boost on Cici?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -430,7 +560,7 @@ Tier B, #29 of 133 heroes and #10 among fighters. The tier counts how often the 
 
 What is the best build for Cici?
 
-The most popular ranked build: War Axe, Brute Force Breastplate and Hunter Strike as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Vengeance. It wins 58.31% of matches.
+A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 58.31% of matches.
 
 When was Cici last changed?
 

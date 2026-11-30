@@ -1,5 +1,5 @@
 ---
-title: "Guinevere MLBB: build, combos and counters | MLBB Boost"
+title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
 description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.24% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 1.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Guinevere build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,122 +65,36 @@ Ban rate
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Guinevere[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+-   [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#guinevere)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Guinevere build
 
--   [Best MLBB fighters**16 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1pick-offBuild 2burst, durabilityBuild 3durability, pick-off
 
-## Build
+### Jungle · pick-off
 
-Build 1Build 2Build 3
+10,940 gold · patch 2.2.23
 
-Win rate
-
-57.3%
-
-Pick rate
-
-1.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
-
-
-Win rate
-
-54.0%
-
-Pick rate
-
-1.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -180,52 +110,27 @@ Mage
 
     Seasoned Hunter
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Concussive Blast
-
-
-Win rate
-
-53.8%
-
-Pick rate
-
-1.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
--   [
+![](/images/mlbb/spells/20020.webp)
 
-    ![](/images/mlbb/items/3208.webp)
+Retribution
 
-    Brute Force Breastplate
+### EXP · burst, durability
 
+10,940 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -237,13 +142,75 @@ Mage
 
     Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Seasoned Hunter
+    Pull Yourself Together
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Temporal Reign
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Roam · durability, pick-off
+
+11,240 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+4.  [_4_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Guinevere builds
+
+What MPL players bought in recent games.
+
+-   **Rendyyy**EVOS
+
+    MPL Indonesia Season 18September 18, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **4.7**KDA
 
 
 ## How to play Guinevere
@@ -271,14 +238,12 @@ In the laning phase, Guinevere should use her 1st Skill and her enhanced Basic A
 
 Stronger early: 53.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.8**10–12
-2.  **52.2**12–14
-3.  **50.9**14–16
-4.  **50.3**16–18
-5.  **49.8**18–20
-6.  **49.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **53.8**10–12 min
+2.  **52.2**12–14 min
+3.  **50.9**14–16 min
+4.  **50.3**16–18 min
+5.  **49.8**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -296,7 +261,7 @@ Passive
 
 Guinevere deals 25% extra damage to airborne enemies. Her Basic Attacks also deal (+80% Total Physical Attack) (+60% Total Magic Power) Magic Damage.
 
-Guinevere gains Super Magic stacks each time she deals damage. At max stacks, her next Basic Attack becomes a guided attack, dealing 80 (+100% Total Physical Attack) (+90% Total Magic Power) Magic Damage and recovering 80 (+ 8% of her ).
+Guinevere gains Super Magic stacks each time she deals damage. At max stacks, her next Basic Attack becomes a guided attack, dealing 80 (+100% Total Physical Attack) (+90% Total Magic Power) Magic Damage and recovering 80 (+ 8% of her Max HP).
 
 Enemies hit by Guinevere's skills or enhanced Basic Attack are marked for 5s. Enemies with 3 marks are knocked airborne when hit by Violet Requiem.
 
@@ -358,17 +323,34 @@ Guinevere has not changed on the live server since November 4, 2025.
 
 [![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
+### Best teammates for Guinevere
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/masha.webp)Masha+1.9%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/aulus.webp)Aulus+1.6%](https://boostmlbb.ru/en/heroes/aulus.html)
+
 ## Guinevere skins
 
 [![](/images/skins/cards/guinevere/daybreak-halo.webp)Daybreak HaloGrand · 2025](https://boostmlbb.ru/en/skins/guinevere/daybreak-halo.html)[![](/images/skins/cards/guinevere/lady-crane.webp)Lady CraneExquisite · 2025](https://boostmlbb.ru/en/skins/guinevere/lady-crane.html)[![](/images/skins/cards/guinevere/elegant-butterfly.webp)Elegant ButterflyCommon · 2024](https://boostmlbb.ru/en/skins/guinevere/elegant-butterfly.html)[![](/images/skins/cards/guinevere/summer-breeze.webp)Summer BreezeExceptional · 2024](https://boostmlbb.ru/en/skins/guinevere/summer-breeze.html)[![](/images/skins/cards/guinevere/psion-of-tomorrow.webp)Psion of TomorrowSupreme · 2022](https://boostmlbb.ru/en/skins/guinevere/psion-of-tomorrow.html)[![](/images/skins/cards/guinevere/sakura-wishes.webp)Sakura WishesExceptional · 2020](https://boostmlbb.ru/en/skins/guinevere/sakura-wishes.html)[![](/images/skins/cards/guinevere/amethyst-dance.webp)Amethyst DanceExceptional · 2020](https://boostmlbb.ru/en/skins/guinevere/amethyst-dance.html)[![](/images/skins/cards/guinevere/lotus.webp)LotusExceptional · 2019](https://boostmlbb.ru/en/skins/guinevere/lotus.html)[![](/images/skins/cards/guinevere/athena-asamiya.webp)Athena AsamiyaGrand · 2019](https://boostmlbb.ru/en/skins/guinevere/athena-asamiya.html)[![](/images/skins/cards/guinevere/fleur-de-bleau.webp)Fleur de BleauCommon · 2019](https://boostmlbb.ru/en/skins/guinevere/fleur-de-bleau.html)
 
 [All 10 Guinevere skins: prices and how to get them](https://boostmlbb.ru/en/skins/guinevere.html)
 
-## Lore
+## Guinevere story
 
 > Aristocratic girl with a strange temperament, loved by her elder brother Lancelot.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/guinevere)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=80)
+Aristocratic girl with a strange temperament, loved by her elder brother Lancelot.
+
+As the youngest daughter of one of the few noble households in the Land of Dawn, House Baroque, she studied at the Magic Academy since she was a child, and is extremely talented in magic. The household wanted her to marry into another household with a higher status. Unwilling to be used as a political bargaining chip, Guinevere decided to seek help from her elder brother Lancelot.
+
+The Baroque family is one of the few nobles on the Land of Dawn. The most prestigious skill of theirs, fencing, the family's forte, discourages countless opponents from even thinking about attacking. In addition, beauty and wisdom are also the most perfect genetic signs of the Baroque family, just like the eternal beauty and love of Violet.
+
+World-famous as Baroque family's fencing is, young Guinevere doesn't like it at all. Just like other girls, she is naturally fond of gorgeous things. From youth, she was sent to the Magic Academy. Relying on her own sensitive spiritual perception and anti-gravity magic, when Guinevere was 10 years old, she successfully combined mental perception with super energy and invented multiple magic effects — magic superpower. Such a breakthrough made Guinevere more passionate about magic, and she often experimented with her new magic on her brother, Lancelot. No matter how Lancelot hides, he will be found by his sister. Therefore, Lancelot is often caught in an unknown thrill. In his childhood, his sister was always causing him a headache. But anyhow, Lancelot still loves Guinevere. He always shows a smile to his beloved sister. But every time when Lancelot thinks of his little sister's magic experiment, he would wear a bitter smile.
+
+Recently, something has been plaguing Guinevere, making her uneasy. It is said that the Paxley nobles who have a very high magical status have proposed marriage to the Baroque family. Guinevere is undoubtedly the most suitable choice and Guinevere's father seems to be very willing with the marriage. But the reluctant Guinevere suddenly thinks of an idea—she hopes to find her brother Lancelot…
 
 **How much is a boost on Guinevere?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -398,7 +380,7 @@ Tier B, #53 of 133 heroes and #16 among fighters. The tier counts how often the 
 
 What is the best build for Guinevere?
 
-The most popular ranked build: Concentrated Energy, Brute Force Breastplate and Queen's Wings as core items, the Mage emblem with Thrill, Bargain Hunter and Temporal Reign, and Flicker. It wins 57.26% of matches.
+A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Brute Force Breastplate and Queen's Wings first win 57.26% of matches.
 
 When was Guinevere last changed?
 

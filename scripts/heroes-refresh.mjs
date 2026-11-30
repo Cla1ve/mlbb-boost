@@ -100,6 +100,29 @@ try {
 await browser.close();
 
 const all = tables.all;
+// New heroes found by scripts/heroes-discover.mjs join as soon as the rank page lists their portrait: from then on every
+// part of the site (profile, tier list, lists, builds, skins, patches, story) includes them.
+const pendingFile = 'content/heroes-pending.json';
+const pendingData = existsSync(pendingFile) ? JSON.parse(await readFile(pendingFile, 'utf8')) : { heroes: [] };
+const listed = new Set(all.rows.map(row => row.hash));
+const joining = (pendingData.heroes || []).filter(hero => hero.hash && listed.has(hero.hash) && !data.heroes.some(known => known.slug === hero.slug)).sort((a, b) => b.heroid - a.heroid);
+if (joining.length) {
+  // The official list goes from the newest hero: the new ones take the first places.
+  for (const hero of data.heroes) hero.releaseOrder += joining.length;
+  joining.forEach((hero, index) => {
+    data.heroes.push({ slug: hero.slug, en: hero.en, ru: hero.ru, rank: data.heroes.length + 1, pick: 0, win: 50, ban: 0, tier: 'C', lowPick: true, counters: [], strongAgainst: [], patch: null, orders: null, roles: hero.roles, lanes: hero.lanes, releaseOrder: index + 1 });
+    iconFile.icons[hero.en] = hero.hash;
+    heroByHash[hero.hash] = hero.en;
+    slugByEn[hero.en] = hero.slug;
+  });
+  await writeFile('content/news/research/heroes/icons-2026-11-22.json', JSON.stringify(iconFile, null, 1) + '\n');
+  const art = JSON.parse(await readFile('content/hero-art.json', 'utf8'));
+  for (const hero of joining) if (hero.art) art[hero.slug] = hero.art;
+  await writeFile('content/hero-art.json', JSON.stringify(art));
+  pendingData.heroes = pendingData.heroes.filter(hero => !joining.some(joined => joined.slug === hero.slug));
+  await writeFile(pendingFile, JSON.stringify(pendingData, null, 1) + '\n');
+  console.log(`heroes-refresh: new heroes joined the site: ${joining.map(hero => hero.en).join(', ')}`);
+}
 const unknown = all.rows.filter(row => !heroByHash[row.hash]).length;
 const known = all.rows.filter(row => slugByEn[heroByHash[row.hash]]);
 if (known.length < data.heroes.length - 3) await fail(`only ${known.length} of ${data.heroes.length} heroes read`);

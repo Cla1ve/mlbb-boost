@@ -1,5 +1,5 @@
 ---
-title: "Сильвана MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Сильвана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 50,34% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/silvanna.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,7%
 
+Мифическая слава, 7 дней
+
+-   [**№81**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Сильвану[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20070.webp)Окаменение
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ C
 4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Сильвану[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#silvanna)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Сильвану
 
--   [Лучшие бойцы MLBB**23 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1живучесть, ловляСборка 2вампиризмСборка 3стандарт
 
-## Сборка
+### Опыт · живучесть, ловля
 
-Сборка 1Сборка 2Сборка 3
+11 680 золота · патч 2.2.23
 
-Победы
-
-56,9%
-
-Выбор
-
-4,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -114,128 +105,6 @@ C
 -   ![](/images/mlbb/talents/511.webp)
 
     Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-56,6%
-
-Выбор
-
-3,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/2107.webp)
-
-    Зимняя корона
-
-
-
-    ](https://boostmlbb.ru/items/winter-crown.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-57,2%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -245,6 +114,84 @@ C
 
     Смертельное воспламенение
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · вампиризм
+
+10 730 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Лес · стандарт
+
+11 890 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Сильвану
 
@@ -273,14 +220,12 @@ C
 
 Сильнее в начале: на 12–14 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,5**10–12
-2.  **54,1**12–14
-3.  **53,6**14–16
-4.  **51,7**16–18
-5.  **51,0**18–20
-6.  **50,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,5**10–12 мин
+2.  **54,1**12–14 мин
+3.  **53,6**14–16 мин
+4.  **51,7**16–18 мин
+5.  **51,0**18–20 мин
+6.  **50,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -298,7 +243,7 @@ C
 
 Базовые атаки Сильваны наносят 25 (+45% общей физической атаки) (+75% общей магической силы) единиц магического урона.
 
-Атаки Сильваны накладывают метку на вражеских героев на 5 сек. при попадании. Каждая метка снижает их на 3-6 (до 5 зарядов).
+Атаки Сильваны накладывают метку на вражеских героев на 5 сек. при попадании. Каждая метка снижает их гибр. защита на 3-6 (до 5 зарядов).
 
 Навыки и базовые атаки Сильваны наносят 30% дополнительного урона вражеским героям с максимальным количеством меток.
 
@@ -360,17 +305,24 @@ C
 
 [![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
+### С кем Сильвана выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/hilda.webp)Хильда+2,7%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,1%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Хилос+2,1%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+2,0%](https://boostmlbb.ru/heroes/johnson.html)
+
 ## Скины Сильваны
 
 [![](/images/skins/cards/silvanna/meowkin-warden.webp)Стражница МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/silvanna/meowkin-warden.html)[![](/images/skins/cards/silvanna/classroom-charm.webp)Очарование классаИсключительный · 2024](https://boostmlbb.ru/skins/silvanna/classroom-charm.html)[![](/images/skins/cards/silvanna/verdant-lancer.webp)Зелёная копейщицаОбычный · 2024](https://boostmlbb.ru/skins/silvanna/verdant-lancer.html)[![](/images/skins/cards/silvanna/alluring-mystique.webp)Манящая мистикаДелюкс · 2024](https://boostmlbb.ru/skins/silvanna/alluring-mystique.html)[![](/images/skins/cards/silvanna/queen-frost.webp)Королева морозаИзысканный · 2022](https://boostmlbb.ru/skins/silvanna/queen-frost.html)[![](/images/skins/cards/silvanna/future-cop.webp)Поли­цейская будущегоОбычный · 2021](https://boostmlbb.ru/skins/silvanna/future-cop.html)[![](/images/skins/cards/silvanna/pure-heroine.webp)Чистая героиняИсключительный · 2020](https://boostmlbb.ru/skins/silvanna/pure-heroine.html)[![](/images/skins/cards/silvanna/midnight-justice.webp)Полуночное правосудиеОбычный · 2020](https://boostmlbb.ru/skins/silvanna/midnight-justice.html)[![](/images/skins/cards/silvanna/hallowed-lance.webp)Освящённое копьёОбычный · 2019](https://boostmlbb.ru/skins/silvanna/hallowed-lance.html)
 
 [Все 9 скинов Сильваны: цены и как получить](https://boostmlbb.ru/skins/silvanna.html)
 
-## История
+## История Сильваны
 
-> Принцесса Монийской империи.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/silvanna)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=90)
+Принцесса Монийской империи.
 
 **Сколько стоит буст на герое «Сильвана»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -400,7 +352,7 @@ C
 
 Какая сборка на Сильвану лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Палочка гения», «Райское перо» и «Концентрированная энергия», эмблема мага с талантами «Разрыв», «Мастер-убийца» и «Смертельное воспламенение» и заклинание «Окаменение». С ней выигрывают 56,85% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Палочка гения», «Райское перо» и «Концентрированная энергия» выигрывают 56,85% матчей.
 
 Когда последний раз меняли Сильвану?
 

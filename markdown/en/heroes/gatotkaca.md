@@ -1,5 +1,5 @@
 ---
-title: "Gatotkaca MLBB: build, combos and counters | MLBB Boost"
+title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
 description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.30% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#89**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#20**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Gatotkaca build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -49,63 +67,72 @@ Ban rate
 4.  **44.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Gatotkaca[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.32**November 12, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-32.html#gatotkaca)[**Patch 2.1.88**June 17, 2026_▲_BuffSlightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.](https://boostmlbb.ru/en/patches/2-1-88.html#gatotkaca)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
-### Places in the rankings
+## Gatotkaca build
 
--   [Best MLBB fighters**27 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB tanks**15 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**20 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1durabilityBuild 2hybrid
 
-## Build
+### Roam · durability
 
-Build 1Build 2Build 3
+11,000 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-55.0%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20003.webp)
 
-3.1%
+Tank
 
-#### Core items
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Vitality
 
-    ![](/images/mlbb/items/3103.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Concentrated Energy
+    Tenacity
 
+-   ![](/images/mlbb/talents/331.webp)
 
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
+    Concussive Blast
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
+![](/images/mlbb/spells/20050.webp)
 
-    ![](/images/mlbb/items/2014.webp)
+Revitalize
 
-    Sky Piercer
+### EXP · hybrid
 
+10,800 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20190.webp)Vengeance
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -113,139 +140,71 @@ Pick rate
 
 Mage
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Thrill
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-57.3%
-
-Pick rate
-
-1.9%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
+    Rupture
 
 -   ![](/images/mlbb/talents/321.webp)
 
     Tenacity
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Concussive Blast
-
-
-Win rate
-
-50.8%
-
-Pick rate
-
-1.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
+    Lethal Ignition
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/3203.webp)
+Flicker
 
-    Antique Cuirass
+### Pro Gatotkaca builds
 
+What MPL players bought in recent games.
 
+-   **Aprho**NAVI
 
-    ](https://boostmlbb.ru/en/items/antique-cuirass.html)
--   [
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
-    ![](/images/mlbb/items/3210.webp)
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
 
-    Radiant Armor
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
 
+    **2.3**KDA
 
+-   **Aprho**NAVI
 
-    ](https://boostmlbb.ru/en/items/radiant-armor.html)
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
 
-#### Spell
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
 
-![](/images/mlbb/spells/20050.webp)Revitalize
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
 
-#### Emblem and talents
+    **8.5**KDA
 
-![](/images/mlbb/emblems/20003.webp)
+-   **Light**Aurora Gaming
 
-Tank
+    MPL Philippines Season 18October 23, 2026
 
--   ![](/images/mlbb/talents/311.webp)
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
 
-    Vitality
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Firmness](/images/mlbb/talents/711.webp "Firmness")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
+    **2.6**KDA
 
 
 ## How to play Gatotkaca
@@ -273,14 +232,12 @@ In the laning phase, use Gatotkaca's 2nd Skill to CC the enemy by charging up to
 
 Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.5**10–12
-2.  **45.0**12–14
-3.  **47.2**14–16
-4.  **47.8**16–18
-5.  **47.9**18–20
-6.  **48.0**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **41.5**10–12 min
+2.  **45.0**12–14 min
+3.  **47.2**14–16 min
+4.  **47.8**16–18 min
+5.  **47.9**18–20 min
+6.  **48.0**20+ min
 
 ### Level-up priority
 
@@ -296,7 +253,7 @@ Passive
 
 ### Steel Bones
 
-Gatotkaca gains equal to 2% of his lost HP (up to 200). He gains 5 Rage (up to 100) for every 300 damage taken (calculated before reduction).
+Gatotkaca gains Physical Defense equal to 2% of his lost HP (up to 200). He gains 5 Rage (up to 100) for every 300 damage taken (calculated before reduction).
 
 Upon reaching 25 Rage, Gatotkaca's next Basic Attack is enhanced, consuming all Rage to deal (+100% Total Physical Attack) (+200% Total Magic Power) (+ 8.2-11 \* Consumed Rage) Magic Damage (scales with hero level) and recover (8 \* Consumed Rage) HP.
 
@@ -364,17 +321,34 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 [![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
+### Best teammates for Gatotkaca
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.1%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/estes.webp)Estes+1.9%](https://boostmlbb.ru/en/heroes/estes.html)
+
 ## Gatotkaca skins
 
 [![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Nutcracker MonarchExceptional · 2024](https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Tide PreserverDeluxe · 2024](https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)SparkCommon · 2019](https://boostmlbb.ru/en/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)SentinelExquisite · 2018](https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Arhat KingCommon · 2018](https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Mighty GuardianCommon · 2017](https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Solar Spark](https://boostmlbb.ru/en/skins/gatotkaca/solar-spark.html)
 
 [All 7 Gatotkaca skins: prices and how to get them](https://boostmlbb.ru/en/skins/gatotkaca.html)
 
-## Lore
+## Gatotkaca story
 
-> Warrior from the Arcadhem universe.
+> Warrior from the Arcadhem universe
 
-[Read the full story ↗](https://kazukiofficial.com/stories/gatotkaca)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=41)
+Warrior from the Arcadhem universe.
+
+The son of Bima and Arimbi from the Arcadhem Universe. When he was a child, he became a champion of the gods, fighting against enemies in his hometown.
+
+Gatotkaca the "Mighty Legend" was the son of Bima and Arimbi from the Arcapada universe. Since his childhood, he's been a champion of Gods and fought against the wicked enemies of his homeland.
+
+Gatotkaca once lost in battle and was beaten near death, but he rose again as a mighty warrior of the Pandava clan, and obtained supernatural power after training within Candradimuka, the cauldron of heaven. With his Antakusuma armor and Braiamusti-Braiadenta gauntlets, he can fly across the skies like lightning and hunt down his sworn enemies, the wrathful Asuras.
+
+Gatotkaca, the Knight of Pringgadani, is a symbol of bravery and devotion. Based on 'Garudayana' comic series created by Is Yuniarto and inspired from Indonesian traditional shadow puppets.
 
 **How much is a boost on Gatotkaca?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -404,7 +378,7 @@ Tier C, #89 of 133 heroes and #15 among tanks. The tier counts how often the her
 
 What is the best build for Gatotkaca?
 
-The most popular ranked build: Concentrated Energy, Queen's Wings and Sky Piercer as core items, the Mage emblem with Thrill, Bargain Hunter and Impure Rage, and Vengeance. It wins 55.05% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 55.05% of matches.
 
 When was Gatotkaca last changed?
 

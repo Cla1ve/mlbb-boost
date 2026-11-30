@@ -1,5 +1,5 @@
 ---
-title: "Лесли MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Лесли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,72% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lesley.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 5,7%
 
+Мифическая слава, 7 дней
+
+-   [**№37**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№4**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Лесли[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,58 +66,32 @@ B
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Лесли[Все контрпики](https://boostmlbb.ru/#draft)
 
-### Места в рейтингах
+-   [![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
--   [Лучшие стрелки MLBB**4 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
--   [Лучшие убийцы MLBB**8 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-## Сборка
+[**Патч 2.1.67**22 апреля 2026_◆_ИзменёнГерой изменён вслед за правкой характеристик стрелков.](https://boostmlbb.ru/patches/2-1-67.html#lesley)
 
-Сборка 1Сборка 2Сборка 3
+## Сборка на Лесли
 
-Победы
+Сборка 1взрывной уронСборка 2урон издалекаСборка 3против взрывного урона, живучесть
 
-57,0%
+### Золото · взрывной урон
 
-Выбор
+12 620 золота · патч 2.2.23
 
-6,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -121,114 +112,28 @@ B
     Квантовый заряд
 
 
-Победы
-
-52,8%
-
-Выбор
-
-5,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · урон издалека
+
+12 520 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-Победы
-
-51,0%
-
-Выбор
-
-3,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
+Эмблема бойца
 
 -   ![](/images/mlbb/talents/1211.webp)
 
@@ -241,6 +146,81 @@ B
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · против взрывного урона, живучесть
+
+11 590 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Сборки профи на Лесли
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Сапоги спешки](/images/mlbb/items/2305.webp "Сапоги спешки")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")
+
+    **16,0**KDA
+
+-   **Erlan**EVOS
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")
+
+    **16,0**KDA
 
 
 ## Как играть за Лесли
@@ -270,14 +250,12 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 54,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **41,1**10–12
-2.  **45,8**12–14
-3.  **47,9**14–16
-4.  **50,2**16–18
-5.  **52,8**18–20
-6.  **54,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **41,1**10–12 мин
+2.  **45,8**12–14 мин
+3.  **47,9**14–16 мин
+4.  **50,2**16–18 мин
+5.  **52,8**18–20 мин
+6.  **54,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -305,7 +283,7 @@ B
 
 Перезарядка **3.5 Energy Cost: 30 с**
 
-Лесли переходит в состояние камуфляжа, получая удвоенную регенерацию энергии, 40% доп. скорости передвижения и 85 доп. .
+Лесли переходит в состояние камуфляжа, получая удвоенную регенерацию энергии, 40% доп. скорости передвижения и 85 доп. физ. атака.
 
 Состояние длится 3 сек. или до момента, когда Лесли получит или нанесет урон. Враги могут обнаружить Лесли по искажению пространства вокруг нее.
 
@@ -327,7 +305,7 @@ B
 
 **Пассивный:** шанс крита Лесли увеличен на 10%.
 
-**Активный:** Лесли целится во вражеского героя и стреляет 4 смертоносными пулями подряд. Каждая пуля наносит 250 (+80% дополнительной физической атаки) (+5% от потерянных цели) единиц физического урона и восстанавливает 10 энергии при попадании. Пули могут быть заблокированы другими вражескими героями.
+**Активный:** Лесли целится во вражеского героя и стреляет 4 смертоносными пулями подряд. Каждая пуля наносит 250 (+80% дополнительной физической атаки) (+5% от потерянных ОЗ цели) единиц физического урона и восстанавливает 10 энергии при попадании. Пули могут быть заблокированы другими вражескими героями.
 
 Если применение этого навыка прервано, каждая оставшаяся пуля сокращает перезарядку этого навыка на 10%.
 
@@ -354,17 +332,24 @@ B
 
 [![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
+### С кем Лесли выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+3,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,1%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер+1,3%](https://boostmlbb.ru/heroes/xavier.html)
+
 ## Скины Лесли
 
 [![](/images/skins/cards/lesley/meowkin-hunter.webp)Охотница из МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/lesley/meowkin-hunter.html)[![](/images/skins/cards/lesley/duchess-of-tides.webp)Герцогиня приливовДелюкс · 2025](https://boostmlbb.ru/skins/lesley/duchess-of-tides.html)[![](/images/skins/cards/lesley/deadeye-spectre.webp)Меткий призракГрандиозный · 2024](https://boostmlbb.ru/skins/lesley/deadeye-spectre.html)[![](/images/skins/cards/lesley/hawk-eyed-sniper.webp)Зоркий снайперИзысканный · 2021](https://boostmlbb.ru/skins/lesley/hawk-eyed-sniper.html)[![](/images/skins/cards/lesley/falcon-mistress.webp)Повели­тельница соколовИзысканный · 2021](https://boostmlbb.ru/skins/lesley/falcon-mistress.html)[![](/images/skins/cards/lesley/lethal-lady.webp)Смерто­носная ледиИсключительный · 2020](https://boostmlbb.ru/skins/lesley/lethal-lady.html)[![](/images/skins/cards/lesley/angelic-agent.webp)Ангельский агентВысший · 2019](https://boostmlbb.ru/skins/lesley/angelic-agent.html)[![](/images/skins/cards/lesley/dangerous-love.webp)Опасная любовьИсключительный · 2019](https://boostmlbb.ru/skins/lesley/dangerous-love.html)[![](/images/skins/cards/lesley/stellaris-ghost.webp)Призрак СтелларисИзысканный · 2018](https://boostmlbb.ru/skins/lesley/stellaris-ghost.html)[![](/images/skins/cards/lesley/cheergunner.webp)Стрелок-чирлидерИсключительный · 2018](https://boostmlbb.ru/skins/lesley/cheergunner.html)[![](/images/skins/cards/lesley/royal-musketeer.webp)Коро­левский мушкетёрОбычный · 2018](https://boostmlbb.ru/skins/lesley/royal-musketeer.html)[![](/images/skins/cards/lesley/general-rosa.webp)Генерал РозаОбычный · 2018](https://boostmlbb.ru/skins/lesley/general-rosa.html)
 
 [Все 12 скинов Лесли: цены и как получить](https://boostmlbb.ru/skins/lesley.html)
 
-## История
+## История Лесли
 
-> Приемная дочь дома Вэнс, скрытный снайпер.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/lesley)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=53)
+Приемная дочь дома Вэнс, скрытный снайпер.
 
 **Сколько стоит буст на герое «Лесли»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -394,7 +379,7 @@ B
 
 Какая сборка на Лесли лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Ярость берсерка», «Губительный пулемет» и «Клинок отчаяния», эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 56,95% матчей.
+Полная сборка: «Сапоги-скороходы», «Ярость берсерка», «Бесконечная битва», «Клинок отчаяния», «Губительный пулемет» и «Трезубец»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Ярость берсерка», «Губительный пулемет» и «Клинок отчаяния» выигрывают 56,95% матчей.
 
 Когда последний раз меняли Лесли?
 

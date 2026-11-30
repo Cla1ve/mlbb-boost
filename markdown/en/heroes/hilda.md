@@ -1,5 +1,5 @@
 ---
-title: "Hilda MLBB: build, combos and counters | MLBB Boost"
+title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
 description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 48.59% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 4.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#74**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#14**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#19**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Hilda build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -49,63 +67,36 @@ Ban rate
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▼_NerfReduced the hero's early-to-mid game burst capability, and increased her mid-to-late game durability to improve overall balance.](https://boostmlbb.ru/en/patches/2-1-88.html#hilda)
 
 ### More tanks on this lane
 
 [![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
-### Places in the rankings
+## Hilda build
 
--   [Best MLBB fighters**22 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB tanks**14 of 25**](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [Best MLBB roamers**19 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1Dire HitBuild 2durabilityBuild 3Conceal, pick-off
 
-## Build
+### Roam · Dire Hit
 
-Build 1Build 2Build 3
+11,010 gold · patch 2.2.23
 
-Win rate
-
-58.4%
-
-Pick rate
-
-7.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -113,9 +104,9 @@ Pick rate
 
 Tank
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Agility
+    Thrill
 
 -   ![](/images/mlbb/talents/121.webp)
 
@@ -126,47 +117,52 @@ Tank
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-58.4%
+![](/images/mlbb/spells/20050.webp)
 
-Pick rate
+Revitalize
 
-2.6%
+### EXP · durability
 
-#### Core items
+10,870 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-    ![](/images/mlbb/items/2212.webp)
+#### Emblem and talents
 
-    Thunder Belt
+![](/images/mlbb/emblems/20007.webp)
 
+Fighter
 
+-   ![](/images/mlbb/talents/711.webp)
 
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
+    Firmness
 
-    ![](/images/mlbb/items/3206.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Dominance Ice
+    Festival of Blood
 
+-   ![](/images/mlbb/talents/731.webp)
 
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
+    Brave Smite
 
 
+### Roam · Conceal, pick-off
 
-    ](https://boostmlbb.ru/en/items/oracle.html)
+10,460 gold · patch 2.2.23
 
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
 
 #### Emblem and talents
 
@@ -187,65 +183,44 @@ Support
     Concussive Blast
 
 
-Win rate
+#### Battle spell
 
-58.8%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.4%
+### Pro Hilda builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **JMPINKMAN**AP BREN
 
-    ![](/images/mlbb/items/2212.webp)
+    MPL Philippines Season 18September 25, 2026
 
-    Thunder Belt
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Fury Hammer](/images/mlbb/items/2004.webp "Fury Hammer")
 
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
+    **5.0**KDA
 
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
+-   **Nino**AE
 
-    ![](/images/mlbb/items/3206.webp)
+    MPL Indonesia Season 18September 13, 2026
 
-    Dominance Ice
+    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
 
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
+    **4.0**KDA
 
 
 ## How to play Hilda
@@ -274,14 +249,12 @@ In the laning phase, Hilda can use her 1st Skill to close in on a target enemy, 
 
 Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.2**10–12
-2.  **49.1**12–14
-3.  **51.6**14–16
-4.  **51.5**16–18
-5.  **51.3**18–20
-6.  **51.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **45.2**10–12 min
+2.  **49.1**12–14 min
+3.  **51.6**14–16 min
+4.  **51.5**16–18 min
+5.  **51.3**18–20 min
+6.  **51.1**20+ min
 
 ### Level-up priority
 
@@ -299,7 +272,7 @@ Passive
 
 Hilda recovers 2% HP per second while in the bush. Entering a bush enhances her next Basic Attack, which deals 110 (+130% Total Physical Attack)(+12 × hero level) Physical Damage to the target, reduces the target's Movement Speed by 40%, and deals 40 (+100% Total Physical Attack)(+10 × hero level) Physical Damage to enemies behind the target. After using the enhanced Basic Attack, this effect enters a 6s cooldown.
 
-Hilda's Basic Attack and skills apply a Wilderness Mark on hit, which lasts up to 4s and stacks up to 6 times. Each stack reduces the enemy hero's by 3%.
+Hilda's Basic Attack and skills apply a Wilderness Mark on hit, which lasts up to 4s and stacks up to 6 times. Each stack reduces the enemy hero's Hybrid Defense by 3%.
 
 Skill 1
 
@@ -307,7 +280,7 @@ Skill 1
 
 Cooldown **10 s**
 
-Hilda gains 60% Movement Speed for 3s and receives a shield that absorbs damage equal to 10% , lasting 3s.
+Hilda gains 60% Movement Speed for 3s and receives a shield that absorbs damage equal to 10% HP, lasting 3s.
 
 Skill 2
 
@@ -325,7 +298,7 @@ Cooldown **32 s**
 
 Hilda launches a powerful slash at the target enemy, dealing 600 (+250% Extra Physical Attack) Physical Damage and stunning them for 0.2s. Nearby enemies take 60% of the damage.
 
-Each stack of Wilderness Mark increases Power of Wildness's damage by 2.5% of the target's . At max stacks, the extra damage increases to 20% of the target's .
+Each stack of Wilderness Mark increases Power of Wildness's damage by 2.5% of the target's HP. At max stacks, the extra damage increases to 20% of the target's HP.
 
 ## Hilda patch history
 
@@ -387,17 +360,58 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 [![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
+### Best teammates for Hilda
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/silvanna.webp)Silvanna+2.7%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zilong.webp)Zilong+2.2%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.9%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/vale.webp)Vale+1.9%](https://boostmlbb.ru/en/heroes/vale.html)
+
 ## Hilda skins
 
 [![](/images/skins/cards/hilda/guardian-battalion.webp)Guardian Battalion2026](https://boostmlbb.ru/en/skins/hilda/guardian-battalion.html)[![](/images/skins/cards/hilda/bass-craze.webp)Bass CrazeExceptional · 2021](https://boostmlbb.ru/en/skins/hilda/bass-craze.html)[![](/images/skins/cards/hilda/aries.webp)AriesDeluxe · 2019](https://boostmlbb.ru/en/skins/hilda/aries.html)[![](/images/skins/cards/hilda/sacred-guard.webp)Sacred GuardCommon · 2018](https://boostmlbb.ru/en/skins/hilda/sacred-guard.html)[![](/images/skins/cards/hilda/flower-of-the-wastes.webp)Flower of the WastesCommon · 2017](https://boostmlbb.ru/en/skins/hilda/flower-of-the-wastes.html)[![](/images/skins/cards/hilda/power-of-wildness.webp)Power of WildnessCommon · 2017](https://boostmlbb.ru/en/skins/hilda/power-of-wildness.html)
 
 [All 6 Hilda skins: prices and how to get them](https://boostmlbb.ru/en/skins/hilda.html)
 
-## Lore
+## Hilda story
 
-> Inheritor of the Power of the Megalith.
+> The real warrior is here.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Hilda)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=35)
+Inheritor of the Power of the Megalith.
+
+Nestled between the tundras of the Northern Vale and the Moniyan Plain is a unique land with a massive and ancient stone formation for which it is named the Megalith Wasteland. The Megalith Wasteland must be passed if one is to reach the Northern Vale. It is also Hilda's homeland.
+
+In the resource-scarce Northern Vale, tribal conflict is as constant as the year-long ice and snow. The strongest tribes can possess the largest and easiest hunting grounds. This is even more true for the Garland tribe of the Megalith Wasteland. The perilous geography and barren soil of the Wasteland have makes it incredibly inhospitable to human habitation. Yet, with the protection of the Power of Megalith, this tribe has tenaciously survived there year after year.
+
+The ancient Megalith has stood here for many centuries. Its creators hoped to use its magical powers to confine the Iceland Golems to the north of the continent, preventing them from coming south. As the Golems faded into extinction, the Megalith's magic also lost its original purpose. All that remains of it are ancient ruins, flowing with the power of the Megalith that has been passed down through the centuries.
+
+Legend says that only one in whom runs the purest bloodline of the Garland clan can lift the plate of stone disc at the center of the Megalith, and inherit its power. Thus, when every successor to the tribe's leadership turns 20, she would travel to the Megalith, and receive its incredible power, becoming the Power of Megalith. She would then be ready to lead her tribe against foreign incursions.
+
+Ever since she was a child, Hilda had been the subject of great expectations, as her mother, the previous Power of Megalith, was killed in battle while defending the tribe ten years before. Having lost the protection of the Megalith, the tribe had fallen into a deep crisis, enduring constant plundering and harassment. Hence, the tribespeople placed all their hope in Hilda, praying that she would grow strong, and take up the important duty of protecting the tribe.
+
+Hilda did not disappoint them. From a young age, she demonstrated an exceptional talent for combat, and strength far beyond her years. Within time, she became the tribe's strongest warrior.
+
+Finally, Hilda was to turn 20 years of age, and the languishing Garland tribe held a grand ceremony for the event. They prayed day and night for the Power of Megalith to be reborn, and that she would return the tribe to its former glory.
+
+Yet, as many watched expectantly, Hilda was unable to lift the stone disc, even with all her strength. There was a stunned silence until an elder of the tribe stepped forward to tell the truth: Hilda was not the birth daughter of the previous Power of Megalith, but was adopted after being found as an abandoned baby in the wilderness.
+
+The tribespeople, so full of hope and anticipation before, now fell into despair. The faith that had sustained them throughout the years had collapsed in an instant. Their huge and simmering disappointment soon led to rage and prejudice, and they started jostling and cursing Hilda, so that she could not even stand steady.
+
+As disappointed as the rest, Hilda suddenly remembered her mother's last words to her: "The Power of Megalith isn't simply inherited. One must truly understand its inner meaning. Each generation's Power of Megalith has its own unique meaning. To me, the Power of Megalith is a heart as resilient and indomitable as a giant boulder."
+
+Hilda, filled with frustration, left her home of many years, and began a long period of vagrant living. During these years, she became a wandering mercenary, and traveled through the Moniyan Empire and almost all the Land of Dawn.
+
+Her mother's words never left her during this time. She never backed down, no matter what great danger she faced. The constant trials and tribulations she endured strengthened her greatly, turning her into a warrior as formidable as stone.
+
+And although she had left the Megalith Wasteland behind, Hilda knew that it was where her heart belonged. Years later, Hilda rescued a slave from torture, and recognized her as being from the Garland tribe. From her, Hilda learned of the tribe's current condition: after Hilda left, the Garland tribe chose a new Power of Megalith who was truly of the chieftains' bloodline. However, this new Power of Megalith was no leadership material. Her foolish and childish ways had caused the Garland tribe to decline even further, until one day it was wholly subjugated by another tribe, and all its people enslaved.
+
+Despite her tribe's former treatment of her, Hilda returned without hesitation to the Megalith Wasteland, liberating her people from brutal enemies with her fists, and leading them to rebuild their home. Only then did the tribespeople finally understand that true leadership has nothing to do with one's ancestry. Having come to their senses, they accepted Hilda, and hoped she would stay with them, to continue to pass on the glorious Power of Megalith.
+
+This time, however, Hilda refused their invitation, deciding to set forth once more for a foreign land. Her mother's words weighed constantly on her mind: Each generation's Power of Megalith has its own unique meaning. She had received an indomitable heart from her mother, but she still had not found her own unique meaning.
+
+One day, however, she would.
 
 **How much is a boost on Hilda?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -427,7 +441,7 @@ Tier C, #74 of 133 heroes and #14 among tanks. The tier counts how often the her
 
 What is the best build for Hilda?
 
-The most popular ranked build: Thunder Belt, Dominance Ice and Oracle as core items, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast, and Revitalize. It wins 58.39% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 58.39% of matches.
 
 When was Hilda last changed?
 

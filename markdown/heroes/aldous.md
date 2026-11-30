@@ -1,5 +1,5 @@
 ---
-title: "Алдос MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 53,28% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,3%
 
+Мифическая слава, 7 дней
+
+-   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Алдоса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,72 @@ C
 4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#aldous)[**Патч 2.2.23**11 ноября 2026_▲_БаффАлдос меньше простаивает между разменами на линии, а в конце матча получает больше снижения урона.](https://boostmlbb.ru/patches/2-2-23.html#aldous)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Алдоса
 
--   [Лучшие бойцы MLBB**25 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1стандартСборка 2взрывной урон, ловляСборка 3стандарт
 
-## Сборка
+### Опыт · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 970 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
-59,2%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20007.webp)
 
-15,9%
+Эмблема бойца
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/811.webp)
 
--   [
+    Ловкость
 
-    ![](/images/mlbb/items/3007.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Клинок семи морей
+    Благословение природы
 
+-   ![](/images/mlbb/talents/132.webp)
 
+    Квантовый заряд
 
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · взрывной урон, ловля
+
+12 250 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,127 +151,47 @@ C
     Квантовый заряд
 
 
-Победы
-
-62,2%
-
-Выбор
-
-3,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · стандарт
+
+11 150 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20001.webp)
 
-Эмблема убийцы
+Обычная эмблема
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Ловкость
+    Трепет
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Благословение природы
+    Опытный охотник
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Квантовый заряд
+    Боевой клич
 
-
-Победы
-
-62,4%
-
-Выбор
-
-2,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
+Возмездие
 
 ## Как играть за Алдоса
 
@@ -274,14 +221,12 @@ C
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 59,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,7**10–12
-2.  **50,7**12–14
-3.  **54,3**14–16
-4.  **58,2**16–18
-5.  **59,7**18–20
-6.  **59,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **44,7**10–12 мин
+2.  **50,7**12–14 мин
+3.  **54,3**14–16 мин
+4.  **58,2**16–18 мин
+5.  **59,7**18–20 мин
+6.  **59,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -331,7 +276,7 @@ C
 
 Алдос получает обзор всех вражеских героев на 5 сек.
 
-**Повторное использование:** в течение этого времени он совершает рывок к вражескому герою, нанося 250 (+8% от цели) единиц физического урона и отбрасывая цель на 1 сек.
+**Повторное использование:** в течение этого времени он совершает рывок к вражескому герою, нанося 250 (+8% от ОЗ цели) единиц физического урона и отбрасывая цель на 1 сек.
 
 Во время рывка Алдос может прервать "Возвращение" цели.
 
@@ -392,17 +337,24 @@ C
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
+### С кем Алдос выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+2,8%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,5%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,2%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+2,2%](https://boostmlbb.ru/heroes/tigreal.html)
+
 ## Скины Алдоса
 
 [![](/images/skins/cards/aldous/fathom-terror.webp)Ужас пучиныИсключительный · 2025](https://boostmlbb.ru/skins/aldous/fathom-terror.html)[![](/images/skins/cards/aldous/mistbender-aldous.webp)Алдос, закли­натель туманаГрандиозный · 2023](https://boostmlbb.ru/skins/aldous/mistbender-aldous.html)[![](/images/skins/cards/aldous/starscream.webp)СтарскримГрандиозный · 2022](https://boostmlbb.ru/skins/aldous/starscream.html)[![](/images/skins/cards/aldous/realm-watcher.webp)Страж мировИзысканный · 2021](https://boostmlbb.ru/skins/aldous/realm-watcher.html)[![](/images/skins/cards/aldous/blazing-force.webp)Пылающая силаДелюкс · 2020](https://boostmlbb.ru/skins/aldous/blazing-force.html)[![](/images/skins/cards/aldous/king-of-supremacy.webp)Король превос­ходстваДелюкс · 2019](https://boostmlbb.ru/skins/aldous/king-of-supremacy.html)[![](/images/skins/cards/aldous/the-insentient.webp)Бесчувствен­ныйИсключительный · 2019](https://boostmlbb.ru/skins/aldous/the-insentient.html)[![](/images/skins/cards/aldous/death.webp)СмертьОбычный · 2019](https://boostmlbb.ru/skins/aldous/death.html)[![](/images/skins/cards/aldous/red-mantle.webp)Красная мантияОбычный · 2018](https://boostmlbb.ru/skins/aldous/red-mantle.html)[![](/images/skins/cards/aldous/contractor.webp)Наёмник2018](https://boostmlbb.ru/skins/aldous/contractor.html)
 
 [Все 10 скинов Алдоса: цены и как получить](https://boostmlbb.ru/skins/aldous.html)
 
-## История
+## История Алдоса
 
-> Хранитель Минойского лабиринта.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/aldous)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=64)
+Хранитель Минойского лабиринта.
 
 **Сколько стоит буст на герое «Алдос»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -432,7 +384,7 @@ C
 
 Какая сборка на Алдоса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Бесконечная битва» и «Злобный рык», эмблема убийцы с талантами «Ловкость», «Благословение природы» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 59,24% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Бесконечная битва», «Золотой метеор» и «Злобный рык»; эмблема бойца с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Бесконечная битва» и «Злобный рык» выигрывают 59,24% матчей.
 
 Когда последний раз меняли Алдоса?
 

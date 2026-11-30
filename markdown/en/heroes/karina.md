@@ -1,5 +1,5 @@
 ---
-title: "Karina MLBB: build, combos and counters | MLBB Boost"
+title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
 description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 48.98% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 5.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#64**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Karina build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Karina[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16**September 16, 2026_▲_BuffWe aim to increase Karina's Skill 1 usage frequency and improve the effectiveness of her Enhanced Basic Attack.](https://boostmlbb.ru/en/patches/2-2-16.html#karina)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-### Places in the rankings
+## Karina build
 
--   [Best MLBB junglers**15 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**14 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1durabilityBuild 2sustain, early gameBuild 3burst
 
-## Build
+### Jungle · durability
 
-Build 1Build 2Build 3
+12,020 gold · patch 2.2.23
 
-Win rate
-
-56.5%
-
-Pick rate
-
-4.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Starlium Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Mage
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-58.0%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-3.6%
+### Jungle · sustain, early game
 
-#### Core items
+11,610 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Starlium Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 
 #### Emblem and talents
 
@@ -177,56 +143,31 @@ Mage
 
     Thrill
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Weapons Master
+    Seasoned Hunter
 
--   ![](/images/mlbb/talents/531.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Killing Spree
-
-
-Win rate
-
-56.6%
-
-Pick rate
-
-3.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
+    Lethal Ignition
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
+![](/images/mlbb/spells/20020.webp)
 
-    ![](/images/mlbb/items/3106.webp)
+Retribution
 
-    Starlium Scythe
+### Jungle · burst
 
+12,080 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 
 #### Emblem and talents
 
@@ -238,14 +179,20 @@ Mage
 
     Thrill
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Weapons Master
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/531.webp)
 
     Killing Spree
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Karina
 
@@ -274,14 +221,12 @@ In the laning phase, use Karina's 1st Skill first to enter the Dance of Blades s
 
 Stronger late: 54.1% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **40.2**10–12
-2.  **47.2**12–14
-3.  **50.8**14–16
-4.  **53.2**16–18
-5.  **54.1**18–20
-6.  **53.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **40.2**10–12 min
+2.  **47.2**12–14 min
+3.  **50.8**14–16 min
+4.  **53.2**16–18 min
+5.  **54.1**18–20 min
+6.  **53.5**20+ min
 
 ### Level-up priority
 
@@ -297,7 +242,7 @@ Passive
 
 ### Shadow Combo
 
-Karina's third consecutive attack against the same enemy deals 100 (+ 5 (+2.5% Total Magic Power)% target's Lost ) extra True Damage.
+Karina's third consecutive attack against the same enemy deals 100 (+ 5 (+2.5% Total Magic Power)% target's Lost HP) extra True Damage.
 
 If the target is an enemy hero, this attack also reduces the cooldowns of her non-Ultimate skills by 1.5s.
 
@@ -358,17 +303,66 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 [![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
+### Best teammates for Karina
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/chip.webp)Chip+1.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/zetian.webp)Zetian+1.1%](https://boostmlbb.ru/en/heroes/zetian.html)
+
 ## Karina skins
 
 [![](/images/skins/cards/karina/keyforged-champion.webp)Keyforged ChampionCommon · 2025](https://boostmlbb.ru/en/skins/karina/keyforged-champion.html)[![](/images/skins/cards/karina/blood-moon.webp)Blood MoonCommon · 2020](https://boostmlbb.ru/en/skins/karina/blood-moon.html)[![](/images/skins/cards/karina/gemini-halo.webp)Gemini - HaloDeluxe · 2019](https://boostmlbb.ru/en/skins/karina/gemini-halo.html)[![](/images/skins/cards/karina/leona.webp)LeonaGrand · 2019](https://boostmlbb.ru/en/skins/karina/leona.html)[![](/images/skins/cards/karina/doom-duelist.webp)Doom DuelistExquisite · 2018](https://boostmlbb.ru/en/skins/karina/doom-duelist.html)[![](/images/skins/cards/karina/spider-lily.webp)Spider LilyCommon · 2018](https://boostmlbb.ru/en/skins/karina/spider-lily.html)[![](/images/skins/cards/karina/black-pearl.webp)Black PearlExceptional · 2017](https://boostmlbb.ru/en/skins/karina/black-pearl.html)[![](/images/skins/cards/karina/christmas-carnival.webp)Christmas CarnivalExceptional · 2016](https://boostmlbb.ru/en/skins/karina/christmas-carnival.html)[![](/images/skins/cards/karina/phantom-blade.webp)Phantom BladeCommon · 2016](https://boostmlbb.ru/en/skins/karina/phantom-blade.html)
 
 [All 9 Karina skins: prices and how to get them](https://boostmlbb.ru/en/skins/karina.html)
 
-## Lore
+## Karina story
 
-> Killer from the Dark Elf tribe who is fighting to rescue her sister Selena.
+> My pleasure.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Karina)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=8)
+Killer from the Dark Elf tribe who is fighting to rescue her sister Selena.
+
+"Karina could barely stop herself from shaking as she stared at Selena before her, a woman now almost unrecognizable. Rage, regret, desperation... A thousand different emotions flooded within her. Yet she knew that what mattered is that, right now, her little sister was standing against her like this. She'd never even imagined this could happen.
+
+Karina had once staunchly believed herself capable of protecting her sister, Selena. They had always been inseparable, depending on each other for as long as she could remember: elegant and mild young Elves that bounded throughout the lush forests. Yet with the spread of the Abyss' corruption, the Shadow Swamp they called home was tainted and fell to its evil; all Elves who remained were similarly corrupted as they became Dark Elves in servitude of the Abyss.
+
+Dark elves are of special significance to the demons, owing to the fact that they retain their ancient Elven powers despite having been forced into submission by the Abyss. The Lord of the Abyss seeks them out with great avarice, determined to use the Dark Elves as the stepping stones that pave his way to devour this world whole. From this, nobody can escape.
+
+Karina was trained to become a cold-hearted assassin from a very young age. As such she has no qualms in using all means necessary to achieve her goals, unfazed even if her target is a woman or a child.
+
+But Karina, this coldblooded killer, always treated her Selena with the greatest warmth and love.
+
+In order to keep Selena safe, Karina requested of their clan's leader that she be kept in the dark about her profession so as to never get involved in the slaughter and killing. While Selena knew nothing of her older sister's affairs, Karina considered her the only comfort in her life otherwise full of murder and violence. Selena was a symbol to her that she could always return home, to be with her sister.
+
+Karina knew very well that, were they to descend into the battles of light versus darkness in the Endless War, chaos could be right around the corner. Their lives would be hanging by a thread. She was left with no choice, but at least she could still protect her little sister.
+
+Under Karina's protection, Selena was distanced from all the killing and conspiracy. What Karina could never have expected, however, was for the barriers she'd erected around her sister to steadily erode as she grew older. And the reason that her defenses were failing came not from the outside world, but from Karina herself.
+
+As Selena grew older she became attuned to the fact that something was not quite right about her sister. Sometimes Karina would leave home suddenly, not to return for a long time—and when she did, more often than not she'd be injured from head to toe. Selena never knew how her sister would gain such wounds, and it plagued her with a deep uneasiness.
+
+This time, Karina had returned home battered and beaten once more. Even in the face of her anxious sister, she wouldn't speak a word on it. Not long after her wounds had healed, Karina was already making preparations to leave again, but now Selena stood in her way. She didn't know what it was her sister was heading out to do, but Selena knew that if she let her go again, she could lose her beloved sister forever.
+
+Karina disregarded her and left anyway, however. She knew that this was a burden she must bear alone. Watching as her sister disappeared into the distance, Selena swore to herself: no more would she just wait at home like a naive child.
+
+Selena cautiously tailed Karina, who soon caught on that she was being followed and sought to shake her off her trail. Yet as they left the Shadow Swamp, Selena was suddenly attacked by a dark figure; Karina had to make a move and save her sister from her predicament.
+
+It was the first time Selena had ever seen her older sister in battle. Watching as Karina crushed the enemy, Selena felt relieved but also came to a realization: she and her sister lived in two very different worlds. Worlds that were far, far apart.
+
+Selena sought to become powerful, and so went looking for their clan's leader. This was to be the start of Karina's nightmare. The leader had long ago fallen into the clutches of the Abyss' corruption, and instead of giving Selena guidance, he led her to be a sacrifice to the Abyss, setting the young girl hungry for power on a tragic path.
+
+By the time Karina had rushed over, Selena had changed beyond all recognition. The young girl was suspended aloft, a thick malice pervading the air all around.
+
+Selena's naivety had led her to sacrifice herself to the Abyss. The Lord of the Abyss stole away all her sense of self, warped her wishes to protect Karina, and transformed her into a tool of world destruction.
+
+Selena could no longer hear the desperate cries of her sister. Karina had no choice but to cross swords with her, to return her sister snatched by the Abyss. Never had Karina imagined that the combat skills she'd slaved to perfect would have to be used against her younger sister, nor that Selena would unleash such an explosive power against her.
+
+Karina failed. Facing defeat at the hands of the sister so familiar, yet now so strange to her, she was left with no choice but to leave as her heart panged with regret.
+
+With that, Karina left the Shadow Swamp to roam the Land of Despair. She was reborn from darkness, laying the full fury of her vengeance upon the Abyss and demons that had taken her dear sister. She swore that she would make them pay.
+
+All the while, she held on to that belief: that, one day, she would finally be able to take Selena home again."
 
 **How much is a boost on Karina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -398,7 +392,7 @@ Tier B, #64 of 133 heroes and #14 among assassins. The tier counts how often the
 
 What is the best build for Karina?
 
-The most popular ranked build: Sky Piercer, Starlium Scythe and Holy Crystal as core items, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 56.50% of matches.
+A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.50% of matches.
 
 When was Karina last changed?
 

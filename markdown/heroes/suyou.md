@@ -1,5 +1,5 @@
 ---
-title: "Су Ё MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Су Ё MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,37% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/suyou.html
 language: ru
@@ -27,9 +27,27 @@ B
 
 2,0%
 
+Мифическая слава, 7 дней
+
+-   [**№27**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№5**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Су Ё[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,185 +67,36 @@ B
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Су Ё[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▼_НерфСнижен урон героя в начале и середине матча.](https://boostmlbb.ru/patches/2-1-88.html#suyou)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
-### Места в рейтингах
+## Сборка на Су Ё
 
--   [Лучшие лесники MLBB**8 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**8 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**5 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1ранний темпСборка 2живучесть, вампиризмСборка 3живучесть
 
-## Сборка
+### Лес · ранний темп
 
-Сборка 1Сборка 2Сборка 3
+11 170 золота · патч 2.2.23
 
-Победы
-
-53,5%
-
-Выбор
-
-22,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-55,5%
-
-Выбор
-
-13,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-55,1%
-
-Выбор
-
-7,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +115,117 @@ B
 -   ![](/images/mlbb/talents/531.webp)
 
     Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · живучесть, вампиризм
+
+11 270 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Лес · живучесть
+
+12 150 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Су Ё
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Yazukee**AE
+
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **4,0**KDA
+
+-   **Alberttt**EVOS
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **7,5**KDA
 
 
 ## Как играть за Су Ё
@@ -276,14 +256,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,0**10–12
-2.  **50,5**12–14
-3.  **49,4**14–16
-4.  **48,9**16–18
-5.  **48,8**18–20
-6.  **49,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,0**10–12 мин
+2.  **50,5**12–14 мин
+3.  **49,4**14–16 мин
+4.  **48,9**16–18 мин
+5.  **48,8**18–20 мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -303,7 +281,7 @@ B
 
 Применение удерживанием любого навыка переводит Су Ё в форму Бессмертного, увеличивая урон его базовых атак до 125% и давая ему 20% снижения физического урона.
 
-В этой форме Су Ё получает 1% снижения физического урона за кажд. 20 ед. дополнительной , вплоть до 40%.
+В этой форме Су Ё получает 1% снижения физического урона за кажд. 20 ед. дополнительной физ. атака, вплоть до 40%.
 
 1-й навык
 
@@ -319,7 +297,7 @@ B
 
 ### Рассечение души
 
-**Касание:** Су Ё размахивает своим оружием, нанося врагам в веерообразной области физический урон, равный 280 (+200% дополнительной физической атаки) (+15% от потерянных цели).
+**Касание:** Су Ё размахивает своим оружием, нанося врагам в веерообразной области физический урон, равный 280 (+200% дополнительной физической атаки) (+15% от потерянных ОЗ цели).
 
 **Удерживание:** Су Ё накапливает силу Бессмертного и наносит 3 удара в веерообразной области. Первые два удара наносят по 225 (+80% дополнительной физической атаки) единиц физического урона, а третий наносит 360 (+128% дополнительной физической атаки) единиц физического урона и восстанавливает Су Ё 150 (+50% дополнительной физической атаки) ОЗ.
 
@@ -373,17 +351,24 @@ B
 
 [![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
+### С кем Су Ё выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/freya.webp)Фрейя+1,2%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/harith.webp)Харит+1,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+1,1%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,1%](https://boostmlbb.ru/heroes/dyrroth.html)
+
 ## Скины Су Ё
 
 [![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
 
 [Все 2 скина Су Ё: цены и как получить](https://boostmlbb.ru/skins/suyou.html)
 
-## История
+## История Су Ё
 
-> Экзорцист из Чжуаня, унаследовавший силу Бессмертного Но.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/suyou)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=126)
+Экзорцист из Чжуаня, унаследовавший силу Бессмертного Но.
 
 **Сколько стоит буст на герое «Су Ё»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -413,7 +398,7 @@ B
 
 Какая сборка на Су Ё лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Топор войны» и «Крылья королевы», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость» и заклинание «Возмездие». С ней выигрывают 53,46% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Крылья королевы», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 53,46% матчей.
 
 Когда последний раз меняли Су Ё?
 

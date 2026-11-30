@@ -1,5 +1,5 @@
 ---
-title: "Obsidia MLBB: build, combos and counters | MLBB Boost"
+title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
 description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.49% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 66.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#7**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Obsidia build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Obsidia[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)[**Patch 2.1.95a**August 25, 2026_▲_BuffTo improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking.](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
-### Places in the rankings
+## Obsidia build
 
--   [Best MLBB marksmen**1 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1durabilityBuild 2standardBuild 3durability, sustain
 
-## Build
+### Gold · durability
 
-Build 1Build 2Build 3
+11,120 gold · patch 2.2.23
 
-Win rate
-
-55.1%
-
-Pick rate
-
-6.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,22 @@ Fighter
     Weakness Finder
 
 
-Win rate
+#### Battle spell
 
-57.7%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.5%
+### Gold · standard
 
-#### Core items
+10,570 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20060.webp)Aegis
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 
 #### Emblem and talents
 
@@ -185,47 +151,22 @@ Fighter
     Weakness Finder
 
 
-Win rate
+#### Battle spell
 
-57.2%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.9%
+### Gold · durability, sustain
 
-#### Core items
+11,040 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
 
 #### Emblem and talents
 
@@ -244,6 +185,59 @@ Fighter
 -   ![](/images/mlbb/talents/1231.webp)
 
     Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20060.webp)
+
+Aegis
+
+### Pro Obsidia builds
+
+What MPL players bought in recent games.
+
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **0.7**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **1.3**KDA
+
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **4.0**KDA
 
 
 ## How to play Obsidia
@@ -273,14 +267,12 @@ During the laning phase, use Obsidia's 1st Skill often on enemy Minions and hero
 
 Stronger early: 54.4% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.6**10–12
-2.  **54.4**12–14
-3.  **54.0**14–16
-4.  **52.7**16–18
-5.  **51.5**18–20
-6.  **51.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **53.6**10–12 min
+2.  **54.4**12–14 min
+3.  **54.0**14–16 min
+4.  **52.7**16–18 min
+5.  **51.5**18–20 min
+6.  **51.5**20+ min
 
 ### Level-up priority
 
@@ -427,17 +419,78 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 [![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
+### Best teammates for Obsidia
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+3.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/fanny.webp)Fanny+0.8%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/aurora.webp)Aurora+0.7%](https://boostmlbb.ru/en/heroes/aurora.html)
+
 ## Obsidia skins
 
 [![](/images/skins/cards/obsidia/imperatrix-arashi.webp)Imperatrix ArashiGrand · 2026](https://boostmlbb.ru/en/skins/obsidia/imperatrix-arashi.html)[![](/images/skins/cards/obsidia/magitech-wraith.webp)Magitech Wraith2026](https://boostmlbb.ru/en/skins/obsidia/magitech-wraith.html)[![](/images/skins/cards/obsidia/undying-remnants.webp)Undying RemnantsCommon · 2025](https://boostmlbb.ru/en/skins/obsidia/undying-remnants.html)
 
 [All 3 Obsidia skins: prices and how to get them](https://boostmlbb.ru/en/skins/obsidia.html)
 
-## Lore
+## Obsidia story
 
 > The ancient Sovereign of the Abyss, risen from ruin, now seeks to slay the God of Darkness and hunt down its Spawns of Decay.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/obsidia)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=130)
+The ancient Sovereign of the Abyss, risen from ruin, now seeks to slay the God of Darkness and hunt down its Spawns of Decay.
+
+Obsidia once ruled the Abyss as its great sovereign, a figure of such terrible majesty that her subjects trembled in her presence, earning her the title of the Goddess of Death. In an ancient battle, she grievously wounded the God of Darkness, but was struck down by its vengeful power. Her remains have been sealed away by the subjects of the Abyss ever since. Now she has awakened from her remnants to find the God of Darkness's corrupting influence once again threatening her domain. Wielding weapons forged from her very bones, Obsidia hunts the Spawns of Decay, reclaiming her power with each kill, as she prepares to slay the God of Darkness once and for all.
+
+Deep in the vast, dark depths of the Abyss, Obsidia hunts. The stench of rot emanates from ancient blood, like beacons flickering in the darkness, marking the path of her prey—the Spawns of Decay. As her power grows, the bones of her weapon multiply, swaying in her wake.
+
+She descends the rocky cliffs with ethereal grace, yet swifter still are the bone shards that follow her deadly strikes.
+
+When she tracks down a Spawn of Decay, the hunt is already over. Another demon corrupted by dark power, another weakling who succumbed to the God of Darkness's temptation—having lost their reason, will, and self, their flesh and form completely warped into empty puppets.
+
+Obsidia had felt that power before... before her revival, before her death.
+
+In ancient times, the Elves occupied the vast central plains while the Orcs roamed the lush grasslands to the west. The weak, strange, less intelligent, and scattered races were pushed to the underground realm in the far south, fighting for their very survival in this resource-scarce world. Obsidia was among them. When her race faced extinction, the power of the God of Darkness came to her.
+
+A voice spoke to her: "Obsidia, I shall grant you the power you desperately seek, to build your kingdom."
+
+Immense dark power descended, washing over her form. She felt as though she was floating in an endless void. Every inch of her flesh transformed as a new world opened before her. The God of Darkness's chisel carved a void in her mind, forcefully filling it with power, wisdom, and vitality—painful, yet intoxicating.
+
+Those who had oppressed her tribe were easily crushed, their once-contemptuous gazes turning to terror. Obsidia used this power to unify the world underground. To those who submitted, she granted power; for those who rebelled, their bones piled high. She named her kingdom the Abyss, and she became its one true sovereign.
+
+But she had forgotten that above rulers, there were gods, and power always carried a price.
+
+When Obsidia awakened from her dream, the Abyss had become a tool of the God of Darkness. Her subjects were thrown into the forefront of an endless conflict between light and darkness. Barely one in ten survived, and those who did came to view her as a merciless goddess of death.
+
+Those demons granted power lost their reason and will, and like entranced puppets, marched to their deaths in an eternal battle. Perhaps they were already dead from the moment their individuality was stripped away, Obsidia thought coldly. The God of Darkness had finally revealed its fangs—this was no longer her kingdom, but a spawning pool to fuel the gods' cosmic game of war. Her subjects were summoned at will and discarded just as easily. Even Obsidia's own mind was corrupted by the dark god's influence, like a thick sludge of chaotic noise seeping in despite her resistance.
+
+She felt no fear, no regret, no remorse—only endless killing intent. But this was her realm, and life and death here was hers to decide. If the God of Darkness would break its promise—then let this place become its grave!
+
+Obsidia struck a devastating blow to the God of Darkness during its war against the God of Light, but she was mortally wounded in the process. And soon, she heard the howls of demons outside her palace. Seizing her moment of weakness, the creatures of the Abyss rose in rebellion. Despite this betrayal, Obsidia's lips curled into a chilling smile.
+
+This was how the Abyss should be—a ruthless land with no place for rules and order. Strength and never-ending conflict were the purest ideals of the Abyss.
+
+There were no gods to pray for blessings, everything must be taken by one's own hands—conquest was its true nature!
+
+She allowed the creatures of the Abyss to seize her blood and power as she entered death's long slumber. The first sovereign's blood merged with the demons, and from then on, she became the Abyss itself—the source of its power.
+
+Obsidia never expected to awaken again. But the power of the God of Darkness that lingered around the palace where her remains were sealed eventually brought her back from her long slumber.
+
+She had seen that Dark Elf girl, Selena—the dark god's next sacrificial pawn. In her, Obsidia saw her past self—proud, foolish, ignorant of the future, and lost in momentary pleasure.
+
+Then there were the Spawns of Decay. The blood once plundered from her had become the God of Darkness's perfect medium. The god's insidious power expanded from within, enhancing their strength, warping their minds and forms, and destroying their self-will until they became worthless trash.
+
+While some demons were able to harness this power without becoming mindless husks, these powerful descendants were confined to their narrow circumstances; fighting for power, yearning to ascend the Abyss's throne. One day, they would no doubt also submit to the God of Darkness.
+
+With her hunt temporarily over, Obsidia stepped into the chasm's darkest depths. She felt the Abyss's familiar pulse, and those bearers of her blood, as conspicuous as stars in the night sky.
+
+"Then I shall do it," she thought.
+
+"I shall herald the return of the Abyss. I shall hunt down every last Spawn of Decay. I shall lay the trap to slay a god."
+
+"This is my land, my kingdom, my domain."
+
+"I, am the Abyss."
 
 **How much is a boost on Obsidia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -467,7 +520,7 @@ Tier S, #7 of 133 heroes and #1 among marksmen. The tier counts how often the he
 
 What is the best build for Obsidia?
 
-The most popular ranked build: Windtalker, Haas's Claws and Sky Piercer as core items, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder, and Flicker. It wins 55.14% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sea Halberd, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Windtalker, Haas's Claws and Sky Piercer first win 55.14% of matches.
 
 When was Obsidia last changed?
 

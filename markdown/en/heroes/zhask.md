@@ -1,5 +1,5 @@
 ---
-title: "Zhask MLBB: build, combos and counters | MLBB Boost"
+title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
 description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.70% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#107**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#24**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Zhask build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Zhask[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_▲_BuffTo align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of the Ultimate.](https://boostmlbb.ru/en/patches/2-1-61.html#zhask)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Zhask build
 
--   [Best MLBB mages**27 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**24 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1standardBuild 2standardBuild 3anti burst, late game
 
-## Build
+### Mid · standard
 
-Build 1Build 2Build 3
+11,990 gold · patch 2.2.23
 
-Win rate
-
-58.6%
-
-Pick rate
-
-5.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-58.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.0%
+### Mid · standard
 
-#### Core items
+12,040 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 
 #### Emblem and talents
 
@@ -186,47 +152,22 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-58.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.6%
+### Mid · anti burst, late game
 
-#### Core items
+10,980 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -246,6 +187,12 @@ Mage
 
     Impure Rage
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
 
 ## How to play Zhask
 
@@ -274,14 +221,12 @@ In the laning phase, Zhask should start with his 1st Skill to summon a Nightmari
 
 Stronger early: 54.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.7**10–12
-2.  **52.7**12–14
-3.  **52.5**14–16
-4.  **52.4**16–18
-5.  **52.9**18–20
-6.  **51.7**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **54.7**10–12 min
+2.  **52.7**12–14 min
+3.  **52.5**14–16 min
+4.  **52.4**16–18 min
+5.  **52.9**18–20 min
+6.  **51.7**20+ min
 
 ### Level-up priority
 
@@ -306,7 +251,7 @@ Skill 1
 
 Cooldown **13 Mana Cost: 60 s**
 
-Zhask summons a Nightmaric Spawn that inherits 55% of his , , and . It automatically fires Death Ray at nearby enemies, dealing 55 (+ 20%) (+ 20% Extra Attack Speed) Magic Damage and slowing them by up to 30%. It disappears when Zhask moves too far away.
+Zhask summons a Nightmaric Spawn that inherits 55% of his HP, Hybrid Defense, and Magic Power. It automatically fires Death Ray at nearby enemies, dealing 55 (+ 20%Magic Power) (+ 20% Extra Attack Speed) Magic Damage and slowing them by up to 30%. It disappears when Zhask moves too far away.
 
 Death Ray is considered a Basic Attack but cannot Crit.
 
@@ -380,17 +325,60 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 [![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
+### Best teammates for Zhask
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harley.webp)Harley+2.6%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.9%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+
 ## Zhask skins
 
 [![](/images/skins/cards/zhask/death-s-shadow.webp)Death's ShadowExceptional · 2024](https://boostmlbb.ru/en/skins/zhask/death-s-shadow.html)[![](/images/skins/cards/zhask/extraterrestrial.webp)Extrater­restrialExceptional · 2020](https://boostmlbb.ru/en/skins/zhask/extraterrestrial.html)[![](/images/skins/cards/zhask/cancer.webp)CancerDeluxe · 2019](https://boostmlbb.ru/en/skins/zhask/cancer.html)[![](/images/skins/cards/zhask/bone-flamen.webp)Bone FlamenExquisite · 2018](https://boostmlbb.ru/en/skins/zhask/bone-flamen.html)[![](/images/skins/cards/zhask/crystallized-predator.webp)Crystal­lized PredatorCommon · 2017](https://boostmlbb.ru/en/skins/zhask/crystallized-predator.html)
 
 [All 5 Zhask skins: prices and how to get them](https://boostmlbb.ru/en/skins/zhask.html)
 
-## Lore
+## Zhask story
 
-> King of the Swarm who disrupts the balance of the universe.
+> Grovel before your King, human!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Zhask)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=50)
+King of the Swarm who disrupts the balance of the universe.
+
+In the vast universe, there are countless unknown planets and mysterious regions.
+
+Some planets have been annihilated and forgotten, but some endure – like the planet of Kastiya.
+
+Many great civilizations were built over a long history of discovery and enlightenment. This was however, not the case for the Kastiyans – whose bloody history was etched in struggles and brutality. For countless eons, the Swarm of Kastiya plundered and devoured to maintain the prosperity of their own race. The vicious nature of the Swarm made them keen on endless encroachment and reproduction.
+
+As the king of Kastiya, Zhask knew exactly what he and his race needed. The terrifying Swarm was able to follow Zhask's lead, appearing anywhere in the universe, and then devouring all in its path. The scourge of the Swarm was more prolific than any other race. No planet in known history has ever been completely safe from the Swarm – and the most terrifying thing was that the Swarm could never be completely wiped out.
+
+Of course, the Swarm of Kastiya also had their arch-enemy – Mithlora.
+
+Mithlora was a mysterious region among the stars. The race living there was few in number, but naturally powerful. As one of the most advanced hunters in the universe imbued with tremendous power, Mithlora was burdened with the purpose to maintain the balance of the universe. Therefore, the ever-present Swarm had the ever-watchful Mithlora to deal with.
+
+A veteran hunter from Mithlora had once destroyed Zhask's home Kastiya, but the Swarm could not be completely wiped out. In fact, the destruction of their hometown sparked a raging crusade to expand wildly and ravage other planets. Led by King Zhask, they took absolute pleasure in plundering and replicating their own species. In the midst of their savagery, Mithlora had dispatched a formidable new hunter – Yve.
+
+Zhask was not afraid of this new threat. On the contrary, he enjoyed the thrill of the chase. Even though Kastiya had already been reduced to dust, Zhask and his Swarm believed that any area in the starry sky may become the the new Kastiya II – so long as they never stop breeding.
+
+With great strength and cunning, Zhask caused Yve’s efforts to hunt down the scourge to fail countless times. Because of the Swarm’s potency to reproduce, the planets that had been invaded had almost no power to fight back. The creatures on those planets were quickly rendered extinct from Zhask's desolation.
+
+Although those from Mithlora never needed help from others, the weakness of those planets isolated Yve to a certain extent. Zhask was always 2 steps ahead of his Mithloran pursuer. Yve would always find herself a completely plundered and ruined planet with Zhask already absconded towards his next foray into the known universe.
+
+Zhask was immersed in the pleasure of plundering. He enjoyed the thrill of the hunt and the endless slaughter. Even with the best of Yve’s attempt to stop him, Zhask would always manage to escape under the cover of his swarm.
+
+The scars on his body did not deter Zhask from his plundering journey. Without pause, Zhask once again passed through the spacetime continuum and came to a new area.
+
+This time, he came to the Land of Dawn.
+
+The arrival of Zhask and the Swarm brought serious disaster to The Northern Vale in the Land of Dawn. Numerous villages and tribes were destroyed by the Swarm and the people were displaced. But in a place where heroes gathered, and unlike his previous encounters, Zhask found unprecedented resistance in the Land of Dawn.
+
+The young knight Tobias led his knights to fight Zhask and sacrificed his life for his land. It was in this battle that Tobias’ lover Aurora, dealt Zhask a devastating blow.
+
+This was the first time that Zhask had been badly hurt by anyone other than Yve. Injured, he could not escape from the Land of Dawn through the Chrono Rift, so he could only find a piece of land on this continent as a temporary stronghold to give him and his Swarm some respite. He never imagined that these seemingly fragile creatures would be so powerful.
+
+Zhask went to ground, waiting for the right opportunity. But the situation was a bit tricky: Aurora, who in order to avenge her lover, guarded the Frozen Ocean and never left sight. Meanwhile, the unusual yet familiar time and space fluctuations in the universe only meant to Zhask of Yve’s imminent arrival. A battle of astronomic proportions was soon to happen in the Land of Dawn that could decide the fates of countless many in the universe…
 
 **How much is a boost on Zhask?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -420,7 +408,7 @@ Tier C, #107 of 133 heroes and #27 among mages. The tier counts how often the he
 
 What is the best build for Zhask?
 
-The most popular ranked build: Glowing Wand, Genius Wand and Holy Crystal as core items, the Mage emblem with Rupture, Bargain Hunter and Impure Rage, and Flicker. It wins 58.57% of matches.
+A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Genius Wand and Holy Crystal first win 58.57% of matches.
 
 When was Zhask last changed?
 

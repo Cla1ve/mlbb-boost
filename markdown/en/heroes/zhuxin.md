@@ -1,5 +1,5 @@
 ---
-title: "Zhuxin MLBB: build, combos and counters | MLBB Boost"
+title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
 description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.63% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#20**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#4**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Zhuxin build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20001.webp)Common![](/images/mlbb/spells/20080.webp)Purify
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.90**July 2, 2026_▼_NerfSlightly reduced Skill 2's cast range.](https://boostmlbb.ru/en/patches/2-1-90.html#zhuxin)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
-### Places in the rankings
+## Zhuxin build
 
--   [Best MLBB mages**6 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**4 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1controlBuild 2anti burst, utilityBuild 3durability, damage
 
-## Build
+### Mid · control
 
-Build 1Build 2Build 3
+11,590 gold · patch 2.2.23
 
-Win rate
-
-56.5%
-
-Pick rate
-
-6.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
 
@@ -125,108 +116,22 @@ Common
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-58.5%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-4.7%
+### Mid · anti burst, utility
 
-#### Core items
+10,750 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-Win rate
-
-55.2%
-
-Pick rate
-
-4.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Clock of Destiny
-
-
-
-    ](https://boostmlbb.ru/en/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Ice Queen Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -245,6 +150,68 @@ Common
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · durability, damage
+
+12,090 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20040.webp)
+
+Sprint
+
+### Pro Zhuxin builds
+
+What MPL players bought in recent games.
+
+-   **Jiizee**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Clock of Destiny](/images/mlbb/items/3113.webp "Clock of Destiny")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **14.0**KDA
 
 
 ## How to play Zhuxin
@@ -272,14 +239,12 @@ In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow 
 
 Even through the game, from 46.7% to 49.6%. Pick fights by your items rather than the clock.
 
-1.  **46.7**10–12
-2.  **49.2**12–14
-3.  **49.6**14–16
-4.  **49.3**16–18
-5.  **48.0**18–20
-6.  **47.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **46.7**10–12 min
+2.  **49.2**12–14 min
+3.  **49.6**14–16 min
+4.  **49.3**16–18 min
+5.  **48.0**18–20 min
+6.  **47.8**20+ min
 
 ### Level-up priority
 
@@ -315,7 +280,7 @@ Cooldown **0.5 s**
 
 **Hold:** Hold the skill button to move the Spirit Lantern. It deals 35 (+30% Total Magic Power) Magic Damage to all enemies in range every 0.33s (Magic Bonus increases to 60% against minions) and applies Soul Snare to enemy heroes hit. When an enemy hero reaches 10 stacks of Soul Snare, the Crimson Butterflies capture them, pulling them airborne for 1s.
 
-**Release:** Throw all captured enemies to the target location, dealing 200 (+150% Total Magic Power) (+ 10% captured target's ) Magic Damage to all enemies in the area. If an enemy is hit multiple times, subsequent damage decays by 80%.
+**Release:** Throw all captured enemies to the target location, dealing 200 (+150% Total Magic Power) (+ 10% captured target's HP) Magic Damage to all enemies in the area. If an enemy is hit multiple times, subsequent damage decays by 80%.
 
 After a target is captured, Soul Snare cannot stack on them again for 4s. During this time, this skill deals 15% extra damage to that target.
 
@@ -398,17 +363,84 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
+### Best teammates for Zhuxin
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/yve.webp)Yve+11.0%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/kagura.webp)Kagura+10.4%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/valentina.webp)Valentina+10.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/odette.webp)Odette+9.3%](https://boostmlbb.ru/en/heroes/odette.html)
+
 ## Zhuxin skins
 
 [![](/images/skins/cards/zhuxin/p-ace-zhuxin.webp)P.ACE ZhuxinDeluxe · 2025](https://boostmlbb.ru/en/skins/zhuxin/p-ace-zhuxin.html)[![](/images/skins/cards/zhuxin/emberwisp-mystic.webp)Emberwisp MysticExceptional · 2025](https://boostmlbb.ru/en/skins/zhuxin/emberwisp-mystic.html)[![](/images/skins/cards/zhuxin/ethereal-serenity.webp)Ethereal SerenityCommon · 2024](https://boostmlbb.ru/en/skins/zhuxin/ethereal-serenity.html)
 
 [All 3 Zhuxin skins: prices and how to get them](https://boostmlbb.ru/en/skins/zhuxin.html)
 
-## Lore
+## Zhuxin story
 
-> A mysterious young woman who guides the ember butterflies using her Lantern of Spirits.
+> A mysterious young woman who guides the amber butterflies using her Lantern of Spirits.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Zhuxin)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=125)
+A mysterious young woman who guides the ember butterflies using her Lantern of Spirits.
+
+Zhuxin is an enigmatic young woman from the city of Zhu'an, nestled in the mountains of the Cadia Riverlands. Using her Lantern of Spirits, she guides the Ember butterflies and walks between life and death. She's able to hear the desires of mortal hearts, and those who can pass her trials will have their wishes granted. For nearly a thousand years, she has wandered in search of the purest wishes to fulfill, hoping to one day find her own.
+
+The city of Zhu'an, a dreamlike place where the supernatural can be found in every nook and cranny.
+
+Divination rituals, dancing paper dolls, dream-inducing incense... there's no shortage of strange wonders, and no end to the tall tales that originate from this enchanted city. Among them, the most enigmatic is perhaps "her" story.
+
+Legend has it that a mysterious young woman named Zhuxin can often be seen wandering the night in Zhu'an with a lantern in hand. She possesses the ability to summon ember butterflies, which she uses as a medium to fulfill the deepest desires of mortals.
+
+Zhuxin cared neither for wealth nor power, only the purest wishes held any value to her. It is said that anyone who accepts her help will be subject to her trials, which can range from wagering entire fortunes to walking the line between life and death. Some attempt to get in her good graces, while others curse her as a malevolent witch, but she has never minded what others think. When people say she is capricious, she's the first to nod in agreement. However, once a pact has been made and the butterflies begin to dance, neither heaven nor earth, life nor death can stop her from fulfilling a wish.
+
+No one knew where she came from or what her purpose was, only that she was always searching for something. Her existence was as enigmatic as the night itself.
+
+But Zhuxin did not always like the night.
+
+A thousand years ago, Zhuxin was just an orphan wandering the streets of Zhu'an. For her, the night only represented danger. In the darkness, the wickedness of human nature emerged to dance with the devil.
+
+But Little Zhuxin loved the bright flames. Every year during the midsummer festivals, the townsfolk would light countless braziers all over the city. Their warm glow made the smiles of every passerby seem more radiant and welcoming, but Zhuxin always kept her distance. The elders say Zhuxin was born an orphan. According to the stories, she was found crawling out of the coffin after her parents had passed. She possessed such extreme Yin energy that the people regarded her as an ill omen. Little Zhuxin could only approach the warmth of the lingering embers after the crowds had gone home. On lucky nights, she could even find a flower pastry in the discarded leftovers.
+
+And on those nights, under the glowing embers, Zhuxin held her pastry tightly in her little soot-covered hands and felt warmth in her heart.
+
+But even these small comforts would not last. When the balance between Yin and Yang was shattered, war broke out across the Cadia Riverlands. Monsters emerged from the shadows and terrorized the continent. The entire city was engulfed by fear. People hid in their homes and no one dared go out to light the braziers. Little Zhuxin endured many freezing nights until she finally exhausted the last bit of her warmth.
+
+Surrounded by darkness, she breathed her last breath.
+
+But Zhuxin's Yin energy prevented her soul from dissipating. Was she still alive or had she become an apparition? What should she do? Where should she go? She tried to find answers, but couldn't escape the night no matter how much her little legs tried. It was a strange feeling; she no longer had to breathe, yet had never felt so suffocated. Whether in life or death, light or darkness, was there anyone who had an answer? Was there anyone who could light a flicker of hope?
+
+A light pierced through the darkness.
+
+Little Zhuxin opened her eyes as a pure light descended from the heavens—it was the Great Dragon, the guardian deity of the Cadia Riverlands and one of the twin dragons.
+
+"Are you here to drive me away?"
+
+The Great Dragon did not answer. Instead he manifested a flowerlike lantern which gently fell towards Zhuxin.
+
+Just as it touched her hand, butterflies of ember flew out of the lantern and illuminated the night. Little Zhuxin suddenly found herself floating among the cosmos with the Great Dragon. In the sea of tranquil clouds, the lantern's candle lit up the sky, and they conversed in the clouds. The Great Dragon explained that Zhuxin could not pass into the afterlife because she had no wish. If one lives and dies without a wish, what meaning is there to life? But if one can pass on without regrets, then there would be naught to fear. Only by finding her wish could she embark on the next journey.
+
+"My wish? What could it be?"
+
+"Child, I have given you this lantern to light the way, but your wish is something you must seek on your own."
+
+"Will I... be able to have something to wish for?"
+
+"Naturally. Your existence is proof of that."
+
+Zhuxin bid farewell to the dragon and departed with the lantern.
+
+In the beginning, she wandered aimlessly, unsure of what she was even searching for. Eventually, she thought that if she still could not find her wish, perhaps she should fulfill the wishes of others first. Thus, she summoned her ember butterflies as her messengers, seeking, listening, and fulfilling countless wishes.
+
+Night after night, Zhuxin listened to the hearts of strangers. Sometimes she fell for their schemes; other times she exposed their true intentions with schemes of her own. Until one day, by chance, she fulfilled a wish so sincere that it made her lantern bright enough to warm her heart; it was the same feeling from her childhood.
+
+Zhuxin realized then that only these genuine wishes were worth seeking. However, mortals are complicated creatures, and their hearts are too easily led astray by wealth and power. So, she began to set various trials to test the worth of people's wishes. Even when her trials caused people to misunderstand her, fear her, and curse her, she never defended herself, for none of that was important.
+
+What truly mattered was finding those forgotten wishes, buried in the ashes, and giving them a gentle blow to ignite their flames anew. When she helped a young man bring a flower to his blind sister, Zhuxin was able to experience the sweet fragrance of flowers for the first time. When Zhuxin helped a weeping soul who perished in a foreign land to deliver a letter to his wife, she understood that death could not separate true love. Each precious wish made her lantern burn brighter, and the world in her eyes became more vivid.
+
+Although Zhuxin has yet to find her own wish, she understood now that it must be something bright enough to bring warmth to the long night; enough to make this journey worthwhile.
+
+Her existence was undoubtedly worthy of such a wish.
 
 **How much is a boost on Zhuxin?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -438,7 +470,7 @@ Tier A, #20 of 133 heroes and #6 among mages. The tier counts how often the hero
 
 What is the best build for Zhuxin?
 
-The most popular ranked build: Clock of Destiny, Glowing Wand and Ice Queen Wand as core items, the Common emblem with Agility, Wilderness Blessing and Brave Smite, and Flicker. It wins 56.46% of matches.
+A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.46% of matches.
 
 When was Zhuxin last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Вексана MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Вексана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 48,49% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/vexana.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,4%
 
+Мифическая слава, 7 дней
+
+-   [**№77**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№19**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№17**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Вексану[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Вексану[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_◆_ИзменёнГерой изменён вслед за правкой характеристик и затрат маны у магов.](https://boostmlbb.ru/patches/2-1-61.html#vexana)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Вексану
 
--   [Лучшие маги MLBB**19 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**17 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1контрольСборка 2против взрывного уронаСборка 3живучесть, контроль
 
-## Сборка
+### Мид · контроль
 
-Сборка 1Сборка 2Сборка 3
+12 240 золота · патч 2.2.23
 
-Победы
-
-55,0%
-
-Выбор
-
-10,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-55,8%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона
+
+10 870 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -177,56 +143,31 @@ C
 
     Разрыв
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Мастер оружий
+    Благословение природы
 
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
 
 
-Победы
-
-54,3%
-
-Выбор
-
-2,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · живучесть, контроль
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -234,17 +175,73 @@ C
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Разрыв
+    Вдохновение
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Мастер оружий
+    Благословение природы
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Вексану
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Sionnn**Twisted Minds PH
+
+    MPL Филиппины, сезон 188 октября 2026
+
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Кольцо героя](/images/mlbb/items/1205.webp "Кольцо героя")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **0,8**KDA
+
+-   **Minguin**Smart Omega
+
+    MPL Филиппины, сезон 183 октября 2026
+
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,0**KDA
+
+-   **Hadji**Team Falcons
+
+    MPL Филиппины, сезон 183 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **4,0**KDA
 
 
 ## Как играть за Вексану
@@ -270,14 +267,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 54,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,5**10–12
-2.  **51,1**12–14
-3.  **49,2**14–16
-4.  **47,7**16–18
-5.  **47,3**18–20
-6.  **47,2**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **54,5**10–12 мин
+2.  **51,1**12–14 мин
+3.  **49,2**14–16 мин
+4.  **47,7**16–18 мин
+5.  **47,3**18–20 мин
+6.  **47,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -319,7 +314,7 @@ C
 
 Перезарядка **60 Mana Cost: 120 с**
 
-Вексана призывает Вечного стража в указанном месте, нанося 480 (+60% общей магической силы) единиц магического урона пораженным врагам и подбрасывая их на 0.8 сек. Затем Вечный страж присоединяется к Вексане в битве на 15 сек. Его атаки наносят 200 (+40% общей магической силы) (+5% от цели) единиц магического урона и распространяющийся урон в большой области.
+Вексана призывает Вечного стража в указанном месте, нанося 480 (+60% общей магической силы) единиц магического урона пораженным врагам и подбрасывая их на 0.8 сек. Затем Вечный страж присоединяется к Вексане в битве на 15 сек. Его атаки наносят 200 (+40% общей магической силы) (+5% от ОЗ цели) единиц магического урона и распространяющийся урон в большой области.
 
 ## Изменения Вексаны в патчах
 
@@ -346,17 +341,24 @@ C
 
 [![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
+### С кем Вексана выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,3%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/aldous.webp)Алдос+1,2%](https://boostmlbb.ru/heroes/aldous.html)
+
 ## Скины Вексаны
 
 [![](/images/skins/cards/vexana/eternal-vow.webp)Вечная клятваДелюкс · 2026](https://boostmlbb.ru/skins/vexana/eternal-vow.html)[![](/images/skins/cards/vexana/twilight-star.webp)Сумеречная звездаГрандиозный · 2025](https://boostmlbb.ru/skins/vexana/twilight-star.html)[![](/images/skins/cards/vexana/twisted-fairytale.webp)Искажённая сказкаГрандиозный · 2024](https://boostmlbb.ru/skins/vexana/twisted-fairytale.html)[![](/images/skins/cards/vexana/the-sun-empress.webp)Солнечная импе­ратрицаИзысканный · 2023](https://boostmlbb.ru/skins/vexana/the-sun-empress.html)[![](/images/skins/cards/vexana/circus-magician.webp)Цирковая волшебницаИсключительный · 2022](https://boostmlbb.ru/skins/vexana/circus-magician.html)[![](/images/skins/cards/vexana/cursed-shackle.webp)Проклятые оковыОбычный · 2019](https://boostmlbb.ru/skins/vexana/cursed-shackle.html)[![](/images/skins/cards/vexana/sanguine-rose.webp)Кровавая розаДелюкс · 2018](https://boostmlbb.ru/skins/vexana/sanguine-rose.html)[![](/images/skins/cards/vexana/lucent-beacon.webp)Светлый маякОбычный · 2017](https://boostmlbb.ru/skins/vexana/lucent-beacon.html)
 
 [Все 8 скинов Вексаны: цены и как получить](https://boostmlbb.ru/skins/vexana.html)
 
-## История
+## История Вексаны
 
-> Юная герцогиня, охраняющая Некрокип.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Vexana)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=38)
+Юная герцогиня, охраняющая Некрокип.
 
 **Сколько стоит буст на герое «Вексана»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -386,7 +388,7 @@ C
 
 Какая сборка на Вексану лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Жезл молний» и «Божественный меч», эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 55,04% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 55,04% матчей.
 
 Когда последний раз меняли Вексану?
 

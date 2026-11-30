@@ -1,5 +1,5 @@
 ---
-title: "Benedetta MLBB: build, combos and counters | MLBB Boost"
+title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
 description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.67% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#82**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Benedetta build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,72 @@ Ban rate
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#benedetta)[**Patch 2.1.30**November 4, 2025_▲_BuffWhen Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full.](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Benedetta build
 
--   [Best MLBB fighters**24 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB assassins**18 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1standardBuild 2standardBuild 3anti physical
 
-## Build
+### Jungle · standard
 
-Build 1Build 2Build 3
+11,090 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 
-54.3%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20005.webp)
 
-6.4%
+Assassin
 
-#### Core items
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Rupture
 
-    ![](/images/mlbb/items/3007.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Blade of the Heptaseas
+    Master Assassin
 
+-   ![](/images/mlbb/talents/531.webp)
 
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
+    Killing Spree
 
 
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
--   [
+#### Battle spell
 
-    ![](/images/mlbb/items/3009.webp)
+![](/images/mlbb/spells/20020.webp)
 
-    Hunter Strike
+Retribution
 
+### EXP · standard
 
+11,800 gold · patch 2.2.23
 
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -125,56 +152,22 @@ Fighter
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-57.5%
+![](/images/mlbb/spells/20070.webp)
 
-Pick rate
+Petrify
 
-3.6%
+### EXP · anti physical
 
-#### Core items
+11,140 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Blade of Despair
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 
 #### Emblem and talents
 
@@ -182,79 +175,24 @@ Pick rate
 
 Fighter
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Rupture
+    Thrill
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Weapons Master
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-Win rate
-
-53.3%
-
-Pick rate
-
-2.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Blade of the Heptaseas
-
-
-
-    ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
+    Festival of Blood
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
 
 ## How to play Benedetta
 
@@ -282,14 +220,12 @@ In the laning phase, gather Sword Intent by holding Benedetta's Basic Attack but
 
 Stronger early: 56.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.9**10–12
-2.  **53.6**12–14
-3.  **51.1**14–16
-4.  **50.6**16–18
-5.  **50.7**18–20
-6.  **51.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **56.9**10–12 min
+2.  **53.6**12–14 min
+3.  **51.1**14–16 min
+4.  **50.6**16–18 min
+5.  **50.7**18–20 min
+6.  **51.4**20+ min
 
 ### Level-up priority
 
@@ -375,17 +311,60 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
+### Best teammates for Benedetta
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+2.0%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/alice.webp)Alice+2.0%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.9%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
+
 ## Benedetta skins
 
 [![](/images/skins/cards/benedetta/phantom-mirage.webp)Phantom MirageDeluxe · 2025](https://boostmlbb.ru/en/skins/benedetta/phantom-mirage.html)[![](/images/skins/cards/benedetta/quantum-edge.webp)Quantum EdgeExceptional · 2024](https://boostmlbb.ru/en/skins/benedetta/quantum-edge.html)[![](/images/skins/cards/benedetta/panigale-v4s-rider.webp)Panigale V4S RiderGrand · 2023](https://boostmlbb.ru/en/skins/benedetta/panigale-v4s-rider.html)[![](/images/skins/cards/benedetta/moonblade.webp)MoonbladeExceptional · 2022](https://boostmlbb.ru/en/skins/benedetta/moonblade.html)[![](/images/skins/cards/benedetta/death-oath.webp)Death OathExquisite · 2021](https://boostmlbb.ru/en/skins/benedetta/death-oath.html)[![](/images/skins/cards/benedetta/street-thrasher.webp)Street ThrasherExceptional · 2021](https://boostmlbb.ru/en/skins/benedetta/street-thrasher.html)[![](/images/skins/cards/benedetta/honor-blade.webp)Honor BladeCommon · 2020](https://boostmlbb.ru/en/skins/benedetta/honor-blade.html)
 
 [All 7 Benedetta skins: prices and how to get them](https://boostmlbb.ru/en/skins/benedetta.html)
 
-## Lore
+## Benedetta story
 
-> Female warrior defending the Barren Lands against demon invasion.
+> When the body suffers, the spirit blooms.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Benedetta)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=97)
+Female warrior defending the Barren Lands against demon invasion.
+
+After the Abyss returned, our land becomes plagued and the entire southern part of the Land of Dawn turns into a barren place. Though the high Rantha Mountains blocks the corruption of the Abyss, Mother Nature in the southern realm continues to wither away. This once prosperous land is now nothing but a silent place filled with death, and people call it the “Despair Place”. The only passage that connects the Moniyan Empire is broken, separating the trapped refugees and the exiled wanderers from the rest of the world. They now live in fear and despair, haunted by monsters, yet still struggling to survive.
+
+For these people, the name of Benedetta brings hope and a sense of security. This courageous, persevering female ranger leads a team and fights in the land south to the Rantha Mountains, protecting the scattered settlement set up by the last survivors in the Despair Place.
+
+This is the fourth year ever since Benedetta and her team started their campaign in the Rantha region. Whenever she draws “Alecto”, the rampaging monsters will scatter in fear of this long sharpened sword infused with unstoppable power. People call her the Ranger Leader who walks in the shadow, Protector of the Despair Place. She has earned everyone’s admiration of respect in this desolate wasteland.
+
+However, the distant Moniyan Empire leaves a deep scar in Benedetta’s heart, and the wound may never heal. Alucard isn’t the only person whose life is changed by the war that happened years ago, Benedetta is also one of the victims. But Benedetta’s family is unlike that of Alucard. Her father wasn't an officer, he was just an ordinary soldier.
+
+Unfortunately, the second division was convicted of “rebellion” after they were defeated in a battle, and so no honor or glory was given to the soldiers who gave their lives for the country. As an officer's child, Alucard was sent to the Monastery of Light along with several other children and grew up with the blessing of Light. But Benedetta, who didn’t receive such privilege as she was the child of a low-rank soldier, had to struggle to make a living without her parents by her side.
+
+Ever since Benedetta was little, she had always wished that she could one day become a Warrior of Light, take back the glory that rightfully belonged to her father, and avenge her father's death by killing those monsters. To this end, she kept training and treating herself as a warrior, constantly sharpening her fighting skills, and inherited the long sword left by her father, preparing for the battles that were to come.
+
+However, the passionate Benedetta was rejected when she signed up for the trial of the Empire Army because the powerful men who ran the Knight's Order were furious because of the betrayal of Alucard and ordered that no descendants of a “rebel” could ever join the Empire Army, so that they would never seek the truth like Alucard did.
+
+Disappointed and enraged by the empire, Benedetta took up her long sword and left the Moniyan Empire, heading for the Barren Lands and preparing to annihilate the monsters and have her vengeance by herself.
+
+Even though she was mentally prepared, Benedetta was shocked by the corruption and desolation the first time she saw the Barren Lands. But what surprised Benedetta even more was that there are people who lived near the foothills of the Rantha Mountains in a harsh environment. Life there was hard, but those people were optimistic and hard-working, they fought for everything they needed to survive. And they did: they improved the soil, raised the next generation, and defeated the monsters.
+
+At first, Benedetta was not interested in these people at all. She aimlessly wandered the Barren Lands and gave her long sword a new name, Alecto. She then unleashed her anger on the monsters and slaughtered them all. But as time went by, Benedetta slowly realized that this land is truly a vast area, and the power of the Abyss and the monsters were more formidable than she had expected. She could have never saved the Despair Place or changed anything on her own.
+
+One day, Benedetta ran across a ranger squad who was in the middle of a fight against the monsters. The odds were against them, but they fought bravely together and drove back the monsters that attempted to raid the human camp several times.
+
+During the campaign, Benedetta and the rangers established friendship and trust through their joint effort. And these people who lived in a godforsaken place demonstrated the fortitude and the strong will to survive, which eventually touched Benedetta’s soul and made her believe that it was not the weapon in their hands that would one day triumph over the Abyss, it was the everlasting hope in their hearts.
+
+Afterward, Benedetta chose to stay and built a ranger squad where each member shared the same vision but had different skills. They helped those people defend their homeland.
+
+One by one, the monsters across the entire region of the Rantha Mountains’ southern foothills were defeated by Benedetta and her comrades. Benedetta would always leave a mark on the battlefield after she stroke down the enemies, reminding the monsters that Benedetta had never forgotten what they did to her. More and more settlements sprang up around the Rantha Mountains and the human civilization was able to develop thanks to their protection.
+
+They’ve been through hell, they’ve made sacrifices. But nothing could shake their will and stopped this ranger squad from walking in the shadow. Under Benedetta’s command, they believed that so long as hope still existed, they would see flowers bloomed in the Barren Lands one day.
+
+Meanwhile, Benedetta had another greater ambition: she would eliminate the monsters and recover her father’s glory to prove a simple fact to the foolish rulers of the Moniyan Empire, letting them know that honor was never given by anyone, it was hard-earned.
+
+This is not just a battle between her and the Abyss, it is also a war between her and the Empire.
 
 **How much is a boost on Benedetta?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -415,7 +394,7 @@ Tier C, #82 of 133 heroes and #24 among fighters. The tier counts how often the 
 
 What is the best build for Benedetta?
 
-The most popular ranked build: Blade of the Heptaseas, Malefic Roar and Hunter Strike as core items, the Fighter emblem with Rupture, Weapons Master and Lethal Ignition, and Petrify. It wins 54.27% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Blade of the Heptaseas, Malefic Roar and Queen's Wings, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 54.27% of matches.
 
 When was Benedetta last changed?
 

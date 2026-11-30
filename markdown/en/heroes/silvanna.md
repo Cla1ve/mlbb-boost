@@ -1,5 +1,5 @@
 ---
-title: "Silvanna MLBB: build, combos and counters | MLBB Boost"
+title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
 description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.34% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.7%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#81**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Silvanna build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Silvanna[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#silvanna)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Silvanna build
 
--   [Best MLBB fighters**23 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1durability, pick-offBuild 2sustainBuild 3standard
 
-## Build
+### EXP · durability, pick-off
 
-Build 1Build 2Build 3
+11,680 gold · patch 2.2.23
 
-Win rate
-
-56.9%
-
-Pick rate
-
-4.9%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Feather of Heaven
-
-
-
-    ](https://boostmlbb.ru/en/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -114,128 +105,6 @@ Mage
 -   ![](/images/mlbb/talents/511.webp)
 
     Rupture
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-Win rate
-
-56.6%
-
-Pick rate
-
-3.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Feather of Heaven
-
-
-
-    ](https://boostmlbb.ru/en/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/2107.webp)
-
-    Winter Crown
-
-
-
-    ](https://boostmlbb.ru/en/items/winter-crown.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-Win rate
-
-57.2%
-
-Pick rate
-
-2.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Feather of Heaven
-
-
-
-    ](https://boostmlbb.ru/en/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Concentrated Energy
-
-
-
-    ](https://boostmlbb.ru/en/items/concentrated-energy.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -245,6 +114,84 @@ Mage
 
     Lethal Ignition
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### EXP · sustain
+
+10,730 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### Jungle · standard
+
+11,890 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Silvanna
 
@@ -273,14 +220,12 @@ Silvanna can poke enemies with her \[2nd Skill\] and use her 1st Skill to close 
 
 Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.5**10–12
-2.  **54.1**12–14
-3.  **53.6**14–16
-4.  **51.7**16–18
-5.  **51.0**18–20
-6.  **50.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **53.5**10–12 min
+2.  **54.1**12–14 min
+3.  **53.6**14–16 min
+4.  **51.7**16–18 min
+5.  **51.0**18–20 min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -298,7 +243,7 @@ Passive
 
 Silvanna's Basic Attacks deal 25 (+45% Total Physical Attack) (+75% Total Magic Power) Magic Damage.
 
-Silvanna's attacks apply a mark on enemy heroes for 5s on hit, each mark reducing their by 3-6 (up to 5 stacks).
+Silvanna's attacks apply a mark on enemy heroes for 5s on hit, each mark reducing their Hybrid Defense by 3-6 (up to 5 stacks).
 
 Silvanna's skills and Basic Attacks deal 30% extra damage to enemy heroes with the max number of marks.
 
@@ -360,17 +305,42 @@ Silvanna has not changed on the live server since November 4, 2025.
 
 [![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
+### Best teammates for Silvanna
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/hilda.webp)Hilda+2.7%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.1%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.1%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/johnson.webp)Johnson+2.0%](https://boostmlbb.ru/en/heroes/johnson.html)
+
 ## Silvanna skins
 
 [![](/images/skins/cards/silvanna/meowkin-warden.webp)Meowkin WardenDeluxe · 2025](https://boostmlbb.ru/en/skins/silvanna/meowkin-warden.html)[![](/images/skins/cards/silvanna/classroom-charm.webp)Classroom CharmExceptional · 2024](https://boostmlbb.ru/en/skins/silvanna/classroom-charm.html)[![](/images/skins/cards/silvanna/verdant-lancer.webp)Verdant LancerCommon · 2024](https://boostmlbb.ru/en/skins/silvanna/verdant-lancer.html)[![](/images/skins/cards/silvanna/alluring-mystique.webp)Alluring MystiqueDeluxe · 2024](https://boostmlbb.ru/en/skins/silvanna/alluring-mystique.html)[![](/images/skins/cards/silvanna/queen-frost.webp)Queen FrostExquisite · 2022](https://boostmlbb.ru/en/skins/silvanna/queen-frost.html)[![](/images/skins/cards/silvanna/future-cop.webp)Future CopCommon · 2021](https://boostmlbb.ru/en/skins/silvanna/future-cop.html)[![](/images/skins/cards/silvanna/pure-heroine.webp)Pure HeroineExceptional · 2020](https://boostmlbb.ru/en/skins/silvanna/pure-heroine.html)[![](/images/skins/cards/silvanna/midnight-justice.webp)Midnight JusticeCommon · 2020](https://boostmlbb.ru/en/skins/silvanna/midnight-justice.html)[![](/images/skins/cards/silvanna/hallowed-lance.webp)Hallowed LanceCommon · 2019](https://boostmlbb.ru/en/skins/silvanna/hallowed-lance.html)
 
 [All 9 Silvanna skins: prices and how to get them](https://boostmlbb.ru/en/skins/silvanna.html)
 
-## Lore
+## Silvanna story
 
 > Princess of the Moniyan Empire and queen regent.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/silvanna)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=90)
+Princess of the Moniyan Empire and queen regent.
+
+The princess of the Moniyan Empire. After her younger brother disappeared, she took up the burden of the country and joined the Empire Chevaliers, becoming the best female knight of the Empire Chevaliers.
+
+The prince had gone missing and no one knew if he were dead or alive! For the sake of the country and the safety of its people, King Aurelius II had decreed to expand the Imperial Knight's Order and set up fortresses within the outskirts of Moniyan, to reinforce the empire's defense. In the meantime, the Imperial Knights continued their search for any clues or whereabouts of the prince. The Imperial Knight's searched day after night. They had almost crossed the entire Land of Dawn, but all they could find was endless waiting. The Aurelius royal family was drowning in sorrow. To young Silvanna, the tragic memory of that time was too heavy. As a princess, Silvanna had always had a heart of justice and compassion since she was little. After her brother's disappearance, she had been keeping the queen's company almost every day. For years, the two of them had been waiting for a miracle to happen in the Imperial castle. However, waiting, day after day, and year after year later the queen eventually became ill and bedridden from physical and mental exhaustion.
+
+Ten years had passed after the tragic event. As the queen and the king got old, Princess Silvanna, who had grown into a fine adult, had always wanted to do something for her empire. She wanted to let go of the sorrow, but whenever she thought of her brother, the sadness and frustration always came back to her. Every night in her dream, Silvanna felt like her brother was within reach, but she just couldn't seem to hold him. Shortly afterward, on the day of Silvanna's coming-of-age ceremony, she decided to disregard her status as a princess and join the Imperial Knights. Perhaps this was the only way for her to bear the pain! In the Knight’s Order, Silvanna would have to go through tough training. She would no longer be treated like a royal. Silvanna possessed strong faith and worked harder than the others. Her faith had made her more and more powerful. All the scars on her body were the best proof on her path to training. Before long, she had become the most powerful female knight among the Imperial Knights. But even then, Silvanna still couldn’t get Tigreal special approval. Tigreal knew the cruelty of the real battlefield and how there' was no room for any mistake. Deep down, Tigreal saw that Silvanna had already acquired all the skills of a knight. He could also see Silvanna's determination. But she was a royal of the empire after all. Tigreal didn't want another successor of the empire to be at any risk again.
+
+But one day, all of a sudden, the Demon army had arrived on the outskirts of the empire… Moniyan was in the face of disaster and war. Tigreal ordered Silvanna to stay in the empire while he leads the whole Knight’s Order to battle.
+
+Halfway through, Tigreal received a report from the Knight’s Order that in order to prove herself, Silvanna had broken the forbidden area, the Imperial Sanctuary, where countless unknown creatures lurk. Even Tigreal himself didn't have the confidence to go through it unharmed. At this moment, a sharp cry came from a distance, making Tigreal shudder. He immediately leads the elites of the Knight’s Order back to the Imperial Sanctuary while the rest of the knights marched to the outskirts of the empire to fight the Demons. On his way, he prayed that he could make it in time. He prayed that his fear should not come true.
+
+In front of the gods of the Imperial Sanctuary, a giant figure was slowly approaching the wounded knightess. The Seed of Light was glowing in the distance and her powerful opponent was approaching. In the imperial records, Silvanna once read about a legend about the Seed of Light in the Imperial Sanctuary. But the powerful creature that guards the Seed of Light in front of her has become an obstacle she couldn't overcome. But Silvanna knew that only when she was shielded by the Lord of Light could she truly become the Holy Knightess and lead the empire to victory in the battle. And for that reason, she was willing to sacrifice her life…
+
+But that wasn't necessary, Silvanna's determination impressed the God of Light and he passed down some of his magical powers to Silvanna. With this power in hand, she broke past the Guard and brought the chaotic army to an end. With the battle won and peace returned, Silvanna's courage brought her great fame.
+
+With power, courage, and royalty in her blood, she took over as the Princess of the Moniyan Empire and perhaps… also as its protector.
 
 **How much is a boost on Silvanna?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -400,7 +370,7 @@ Tier C, #81 of 133 heroes and #23 among fighters. The tier counts how often the 
 
 What is the best build for Silvanna?
 
-The most popular ranked build: Genius Wand, Feather of Heaven and Concentrated Energy as core items, the Mage emblem with Rupture, Master Assassin and Lethal Ignition, and Petrify. It wins 56.85% of matches.
+A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Feather of Heaven and Concentrated Energy first win 56.85% of matches.
 
 When was Silvanna last changed?
 

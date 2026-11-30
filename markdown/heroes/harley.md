@@ -1,5 +1,5 @@
 ---
-title: "Харли MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,77% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
@@ -27,9 +27,28 @@ B
 
 0,8%
 
+Мифическая слава, 7 дней
+
+-   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№11**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№9**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Харли[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20140.webp)Огненный выстрел
 
 ### Характеристики
 
@@ -49,131 +68,42 @@ B
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▼_НерфНемного снижена мобильность 2-го навыка.](https://boostmlbb.ru/patches/2-1-88.html#harley)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
-### Места в рейтингах
+## Сборка на Харли
 
--   [Лучшие лесники MLBB**11 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие маги MLBB**11 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие убийцы MLBB**9 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие мидеры MLBB**9 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1ловляСборка 2ранний темпСборка 3ловля
 
-## Сборка
+### Мид · ловля
 
-Сборка 1Сборка 2Сборка 3
+12 040 золота · патч 2.2.23
 
-Победы
-
-48,9%
-
-Выбор
-
-1,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-48,6%
-
-Выбор
-
-1,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
+Эмблема мага
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -183,58 +113,33 @@ B
 
     Охотник за скидками
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
-
-Победы
-
-47,8%
-
-Выбор
-
-1,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Лес · ранний темп
+
+11 740 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Эмблема убийцы
+Эмблема мага
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -247,6 +152,142 @@ B
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ловля
+
+11 030 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Харли
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **14,0**KDA
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **13,0**KDA
+
+-   **KarlTzy**Team Liquid PH
+
+    MPL Филиппины, сезон 1824 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **0,8**KDA
+
+-   **KarlTzy**Team Liquid PH
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,5**KDA
+
+-   **Raizen**Smart Omega
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **7,0**KDA
+
+-   **Kyle**Team Falcons
+
+    MPL Филиппины, сезон 189 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **4,5**KDA
 
 
 ## Как играть за Харли
@@ -275,14 +316,12 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **31,9**10–12
-2.  **39,0**12–14
-3.  **43,5**14–16
-4.  **46,3**16–18
-5.  **47,5**18–20
-6.  **49,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **31,9**10–12 мин
+2.  **39,0**12–14 мин
+3.  **43,5**14–16 мин
+4.  **46,3**16–18 мин
+5.  **47,5**18–20 мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -298,7 +337,7 @@ B
 
 ### Мастер магии
 
-Магическое мастерство Харли позволяет его базовым атакам и навыкам снижать врага на 2 и увеличивать его скорость атаки на 5% - 10% (зависит от уровня героя) на 3 сек. при попадании. Этот эффект суммируется до 10 р.
+Магическое мастерство Харли позволяет его базовым атакам и навыкам снижать маг. защита врага на 2 и увеличивать его скорость атаки на 5% - 10% (зависит от уровня героя) на 3 сек. при попадании. Этот эффект суммируется до 10 р.
 
 Базовые атаки Харли наносят 60 (+50% общей физической атаки)(+60% общей магической силы) единиц магического урона.
 
@@ -376,17 +415,24 @@ B
 
 [![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
+### С кем Харли выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhask.webp)Заск+2,6%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/lylia.webp)Лилия+2,5%](https://boostmlbb.ru/heroes/lylia.html)
+-   [![](/images/heroes/zetian.webp)Цзэтянь+2,0%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/yve.webp)Ив+1,9%](https://boostmlbb.ru/heroes/yve.html)
+
 ## Скины Харли
 
 [![](/images/skins/cards/harley/dreaming-koi.webp)Мечта­тельный коиИсключительный · 2026](https://boostmlbb.ru/skins/harley/dreaming-koi.html)[![](/images/skins/cards/harley/star-magician.webp)Звёздный фокусникОбычный · 2024](https://boostmlbb.ru/skins/harley/star-magician.html)[![](/images/skins/cards/harley/pulsar-prodigy.webp)Вундеркинд-пульсарИсключительный · 2023](https://boostmlbb.ru/skins/harley/pulsar-prodigy.html)[![](/images/skins/cards/harley/dream-caster.webp)Закли­натель сновИзысканный · 2021](https://boostmlbb.ru/skins/harley/dream-caster.html)[![](/images/skins/cards/harley/v-e-n-o-m-octopus.webp)Осьминог V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/harley/v-e-n-o-m-octopus.html)[![](/images/skins/cards/harley/great-inventor.webp)Великий изобре­тательДелюкс · 2018](https://boostmlbb.ru/skins/harley/great-inventor.html)[![](/images/skins/cards/harley/referee.webp)СудьяИсключительный · 2018](https://boostmlbb.ru/skins/harley/referee.html)[![](/images/skins/cards/harley/royal-magister.webp)Коро­левский магистрИсключительный · 2018](https://boostmlbb.ru/skins/harley/royal-magister.html)[![](/images/skins/cards/harley/naughty-joker.webp)Озорной шутникОбычный · 2017](https://boostmlbb.ru/skins/harley/naughty-joker.html)
 
 [Все 9 скинов Харли: цены и как получить](https://boostmlbb.ru/skins/harley.html)
 
-## История
+## История Харли
 
-> Молодой маг, чьи силы однажды пробудились в опасности, прибывший на обучение в Магическую академию.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Harley)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=42)
+Молодой маг, чьи силы однажды пробудились в опасности, прибывший на обучение в Магическую академию.
 
 **Сколько стоит буст на герое «Харли»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -416,7 +462,7 @@ B
 
 Какая сборка на Харли лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Концентрированная энергия», «Палочка гения» и «Пылающий жезл», эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость» и заклинание «Огненный выстрел». С ней выигрывают 48,89% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Концентрированная энергия», «Палочка гения» и «Пылающий жезл» выигрывают 48,89% матчей.
 
 Когда последний раз меняли Харли?
 

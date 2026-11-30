@@ -1,5 +1,5 @@
 ---
-title: "Yi Sun-shin MLBB: build, combos and counters | MLBB Boost"
+title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
 description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.48% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
@@ -27,9 +27,27 @@ Ban rate
 
 1.4%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#15**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Yi Sun-shin build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,185 +67,36 @@ Ban rate
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+-   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16**September 16, 2026_▼_NerfYi Sun-shin's overall mobility was too high, so we've increased Skill 1's cooldown to limit his dash frequency.](https://boostmlbb.ru/en/patches/2-2-16.html#yi-sun-shin)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-### Places in the rankings
+## Yi Sun-shin build
 
--   [Best MLBB junglers**16 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB marksmen**12 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [Best MLBB assassins**15 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1standardBuild 2pick-off, early gameBuild 3late game
 
-## Build
+### Jungle · standard
 
-Build 1Build 2Build 3
+12,230 gold · patch 2.2.23
 
-Win rate
-
-53.6%
-
-Pick rate
-
-14.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-Win rate
-
-54.2%
-
-Pick rate
-
-13.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-Win rate
-
-53.7%
-
-Pick rate
-
-7.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -246,6 +115,148 @@ Assassin
 -   ![](/images/mlbb/talents/531.webp)
 
     Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · pick-off, early game
+
+10,720 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · late game
+
+11,360 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Pro Yi Sun-shin builds
+
+What MPL players bought in recent games.
+
+-   **Nnael**BTR
+
+    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **1.3**KDA
+
+-   **K1NGKONG**ONIC PH
+
+    MPL Philippines Season 18October 8, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **12.0**KDA
+
+-   **Raizen**Smart Omega
+
+    MPL Philippines Season 18September 27, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Expert Gloves](/images/mlbb/items/1008.webp "Expert Gloves")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **12.0**KDA
+
+-   **Kairi**ONIC
+
+    MPL Indonesia Season 18September 20, 2026
+
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **14.0**KDA
 
 
 ## How to play Yi Sun-shin
@@ -278,14 +289,12 @@ In the laning phase, Yi Sun-shin should use his enhanced Basic Attacks from a di
 
 Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.1**10–12
-2.  **49.0**12–14
-3.  **47.9**14–16
-4.  **47.8**16–18
-5.  **48.0**18–20
-6.  **48.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **52.1**10–12 min
+2.  **49.0**12–14 min
+3.  **47.9**14–16 min
+4.  **47.8**16–18 min
+5.  **48.0**18–20 min
+6.  **48.8**20+ min
 
 ### Level-up priority
 
@@ -381,17 +390,54 @@ Yi Sun-shin can trigger his Control Immunity too often and for too long, making 
 
 [![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
+### Best teammates for Yi Sun-shin
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/joy.webp)Joy+2.7%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+1.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/odette.webp)Odette+1.2%](https://boostmlbb.ru/en/heroes/odette.html)
+
 ## Yi Sun-shin skins
 
 [![](/images/skins/cards/yi-sun-shin/wavebreaker.webp)Waveb­reakerExceptional · 2025](https://boostmlbb.ru/en/skins/yi-sun-shin/wavebreaker.html)[![](/images/skins/cards/yi-sun-shin/surging-torrent.webp)Surging TorrentCommon · 2023](https://boostmlbb.ru/en/skins/yi-sun-shin/surging-torrent.html)[![](/images/skins/cards/yi-sun-shin/azure-sentry.webp)Azure SentryExceptional · 2021](https://boostmlbb.ru/en/skins/yi-sun-shin/azure-sentry.html)[![](/images/skins/cards/yi-sun-shin/astral-wanderer.webp)Astral WandererExquisite · 2019](https://boostmlbb.ru/en/skins/yi-sun-shin/astral-wanderer.html)[![](/images/skins/cards/yi-sun-shin/fleet-warden.webp)Fleet WardenDeluxe · 2017](https://boostmlbb.ru/en/skins/yi-sun-shin/fleet-warden.html)[![](/images/skins/cards/yi-sun-shin/roguish-ranger.webp)Roguish RangerCommon · 2017](https://boostmlbb.ru/en/skins/yi-sun-shin/roguish-ranger.html)[![](/images/skins/cards/yi-sun-shin/apocalypse-agent.webp)Apocalypse AgentCommon · 2017](https://boostmlbb.ru/en/skins/yi-sun-shin/apocalypse-agent.html)[![](/images/skins/cards/yi-sun-shin/major-general.webp)Major GeneralCommon · 2017](https://boostmlbb.ru/en/skins/yi-sun-shin/major-general.html)
 
 [All 8 Yi Sun-shin skins: prices and how to get them](https://boostmlbb.ru/en/skins/yi-sun-shin.html)
 
-## Lore
+## Yi Sun-shin story
 
-> Leader of the City of the Dragon Fleet.
+> They call me a hero,because I saved my nation from falling apart.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Yi_Sunshin)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=30)
+Leader of the City of the Dragon Fleet.
+
+The City of the Dragon is located in the northeast Cadia Riverlands, connecting the Frozen Sea and the Sea of Hope. It is the only passage for all ships sailing from the Northern Vale to Cadia Riverlands and further south. The geological advantage allowed the city to develop foreign trade business, making it a prosperous harbor and a booming city.
+
+But this bustling city never had one day of peace ever since its establishment. Pirates from the Frozen Sea and the Sea of Hope had been invading this city, raiding the harbor and plundering the merchant ships. After years of battle against the pirates, the people of the city built a mighty navy, the Paenlong Fleet, to fight back the pirates and protect their homeland and trading routes.
+
+From this naval fleet, came the legendary hero - Yi Sun-shin. Born and raised in the City of the Dragon, Yi Sun-shin grew up witnessing countless tragedies happening around him, ships raided and fishers murdered in cold blood by the pirates. And so, the young Yi Sun-shin made up his mind to become an admiral and protect his homeland.
+
+Yi Sun-shin spent his entire childhood training and preparing himself for the future. He learned the techniques of sailing and fighting. He even ventured to the Dragons Altar and acquired knowledge from the elders there.
+
+At the age of 18, Yi Sun-shin finally joined the naval fleet, though he was just a sailor at the time. In the next decade, Yi Sun-shin followed the fleet to numerous battles, traveling between the Frozen Sea and the Sea of Hope and fighting the notorious pirates. He showed unprecedented wisdom and leadership in the fights, and gradually became the head of the entire Paenlong Fleet after years of battles.
+
+Under the command of Yi Sun-shin, the legendary fleet defeated the pirates time and time again, driving almost all the pirates back into the Sea of Hope and restoring peace to this once devastated place.
+
+As Yi Sun-shin kept launching assaults, the pirate started to feel desperate. The desperation that they couldn't win against Yi Sun-shin had also made one thing more clear, if they still wanted to get back to the City of the Dragon, they had to take Yi Sun-shin down. Knowing that they couldn’t take Yi Sun-shin and his fleet head-on and defeat him on the sea, they resorted to trickery. Dressed in disguise, the buccaneers infiltrated the City of the Dragon and spread rumors, claiming that Yi Sun-shin wasn’t content with leading just the naval fleet but wanted to rule the entire City of the Dragon and the Sea of Hope instead after achieving something this extraordinary.
+
+Exactly as expected by the pirate, the rulers of the city took the gossips as accusations, and rumors as truths. In no time, they then dismissed Yi Sun-shin from his duty and made him a commoner. Seeing this, the treacherous pirates moved on to their next part of the plan. They spread another rumor saying that pirates were assembling at the Frozen Sea, which was a chance to hunt them down once and for all.
+
+Despite how strongly Yi Sun-shin was advising against it, the rulers took the bait and sent most of the Paenlong Fleet to this mission, leaving only a few vessels behind to protect the harbor. But what they did not know was that the pirates of the Frozen Sea and the Sea of Hope had joined forces and set up a trap at the northern part of Frozen Sea, waiting for the fleet to fall right into it.
+
+The battle was a massacre. Without Yi Sun-shin to lead, the rudderless navy was no match for the pirates, many veterans died and most of the battleships sank. Flanked by the coalition of pirates, the once legendary navy was nearly wiped out.
+
+Soon after this event, the victorious coalition of pirates sailed to the City of the Dragon, threatening to leave this place in ruins. Without a navy to protect them, the people of the city were frightened. Many civilians considered abandoning the homeland they built, some even suggested that the city gave all their properties to the pirates in exchange for their lives.
+
+It was at this desperate moment that Yi Sun-shin stood up for his people once again. He made a speech, restoring hope and morale to those who tried to run away or surrender. He mobilized the civilians and armed them just in time, and formed another fleet consisting of fishing boats and a few battleships.
+
+When the coalition of pirates was at their doorstep, Yi Sun-shin led this new fleet to confront them, making a stand in this final fight, knowing he would sacrifice for the greater good. Yi Sun-shin commanded his own ship to charge ahead and lead the way despite heavy artillery fire from the pirate ships. Encouraged by Yi Sun-shin’s heroic action, the brave men of Paenlong sailed forward and miraculously won the battle in an extremely outnumbered situation. The coalition of pirates consisting of more than two hundred battleships was defeated by twelve vessels.
+
+The pirates of the two sea areas were devastated in this battle and were incapable of invading the City of the Dragon for the next couple of years. As for Yi Sun-shin, he rebuilt the Paenlong Fleet for the City of the Dragon and kept watching over the sea.
 
 **How much is a boost on Yi Sun-shin?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -421,7 +467,7 @@ Tier B, #66 of 133 heroes and #15 among assassins. The tier counts how often the
 
 What is the best build for Yi Sun-shin?
 
-The most popular ranked build: Hunter Strike, War Axe and Endless Battle as core items, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree, and Retribution. It wins 53.59% of matches.
+A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 53.59% of matches.
 
 When was Yi Sun-shin last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Ив MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,34% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,0%
 
+Мифическая слава, 7 дней
+
+-   [**№85**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№21**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№19**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ив[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,68 +66,42 @@ C
 4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_▼_НерфВслед за правкой характеристик магов мы снизили замедление и сделали применение ультимейта удобнее.](https://boostmlbb.ru/patches/2-1-61.html#yve)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Ив
 
--   [Лучшие маги MLBB**21 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**19 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1контрольСборка 2против взрывного урона, контрольСборка 3живучесть
 
-## Сборка
+### Мид · контроль
 
-Сборка 1Сборка 2Сборка 3
+12 030 золота · патч 2.2.23
 
-Победы
-
-57,7%
-
-Выбор
-
-5,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20001.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Обычная эмблема
+Эмблема мага
 
 -   ![](/images/mlbb/talents/611.webp)
 
@@ -125,114 +116,64 @@ C
     Нечестивая ярость
 
 
-Победы
-
-52,5%
-
-Выбор
-
-3,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона, контроль
+
+10 810 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20001.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Обычная эмблема
+Эмблема мага
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Ловкость
+    Вдохновение
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Охотник за скидками
+    Второе дыхание
 
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
 
 
-Победы
-
-57,4%
-
-Выбор
-
-2,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · живучесть
+
+11 990 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20001.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Обычная эмблема
+Эмблема мага
 
 -   ![](/images/mlbb/talents/611.webp)
 
@@ -245,6 +186,75 @@ C
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Ив
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Morenooo**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **4,0**KDA
+
+-   **SuperFrince**ONIC PH
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **3,0**KDA
+
+-   **Minguin**Smart Omega
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **10,0**KDA
+
+-   **Minguin**Smart Omega
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **5,0**KDA
 
 
 ## Как играть за Ив
@@ -270,14 +280,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,2**10–12
-2.  **52,7**12–14
-3.  **50,1**14–16
-4.  **49,5**16–18
-5.  **49,3**18–20
-6.  **49,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **57,2**10–12 мин
+2.  **52,7**12–14 мин
+3.  **50,1**14–16 мин
+4.  **49,5**16–18 мин
+5.  **49,3**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -370,17 +378,24 @@ C
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
+### С кем Ив выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+11,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+8,1%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/diggie.webp)Дигги+3,5%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/kalea.webp)Калеа+3,4%](https://boostmlbb.ru/heroes/kalea.html)
+
 ## Скины Ив
 
 [![](/images/skins/cards/yve/flame-lotus.webp)Огненный лотосИсключительный · 2025](https://boostmlbb.ru/skins/yve/flame-lotus.html)[![](/images/skins/cards/yve/ruin-protectress.webp)Защитница руинОбычный · 2022](https://boostmlbb.ru/skins/yve/ruin-protectress.html)[![](/images/skins/cards/yve/forest-hymn.webp)Лесной гимнОбычный · 2021](https://boostmlbb.ru/skins/yve/forest-hymn.html)
 
 [Все 3 скина Ив: цены и как получить](https://boostmlbb.ru/skins/yve.html)
 
-## История
+## История Ив
 
-> Хранительница равновесия Вселенной.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Yve)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=101)
+Хранительница равновесия Вселенной.
 
 **Сколько стоит буст на герое «Ив»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -410,7 +425,7 @@ C
 
 Какая сборка на Ив лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Жезл снежной королевы» и «Жезл молний», обычная эмблема с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 57,73% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл снежной королевы», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл снежной королевы» и «Жезл молний» выигрывают 57,73% матчей.
 
 Когда последний раз меняли Ив?
 

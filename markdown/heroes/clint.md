@@ -1,5 +1,5 @@
 ---
-title: "Клинт MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,08% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,4%
 
+Мифическая слава, 7 дней
+
+-   [**№41**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Клинта[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,108 @@ B
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Клинта[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_◆_ИзменёнГерой изменён вслед за правкой характеристик и затрат маны у стрелков.](https://boostmlbb.ru/patches/2-1-67.html#clint)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
-### Места в рейтингах
+## Сборка на Клинта
 
--   [Лучшие стрелки MLBB**5 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1критСборка 2против взрывного уронаСборка 3взрывной урон, проникновениеСборка 4крит
 
-## Сборка
+### Золото · крит
 
-Сборка 1Сборка 2Сборка 3
+12 710 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
-51,8%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20005.webp)
 
-6,7%
+Эмблема убийцы
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/3009.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Удар охотника
+    Мастер оружий
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · против взрывного урона
+
+11 440 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Точно в цель
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Золото · взрывной урон, проникновение
+
+11 630 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +187,22 @@ B
     Квантовый заряд
 
 
-Победы
-
-56,1%
-
-Выбор
-
-3,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · крит
+
+11 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+2.  [_2_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+6.  [_6_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
 
 #### Эмблема и таланты
 
@@ -172,78 +210,116 @@ B
 
 Эмблема убийцы
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Разрыв
+    Фатальность
 
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Квантовый заряд
+    Нечестивая ярость
 
-
-Победы
-
-55,2%
-
-Выбор
-
-2,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
+Очищение
 
-![](/images/mlbb/emblems/20007.webp)
+### Сборки профи на Клинта
 
-Эмблема бойца
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/111.webp)
+-   **EMANN**BTR
 
-    Трепет
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
 
--   ![](/images/mlbb/talents/1221.webp)
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
 
-    Мастер оружий
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
--   ![](/images/mlbb/talents/132.webp)
+    **11,0**KDA
 
-    Квантовый заряд
+-   **Arfy**AE
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **0,7**KDA
+
+-   **Domeng**Aurora Gaming
+
+    MPL Филиппины, сезон 1825 октября 2026
+
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **12,0**KDA
+
+-   **Domeng**Aurora Gaming
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **5,0**KDA
+
+-   **Savero**ONIC PH
+
+    MPL Филиппины, сезон 1826 сентября 2026
+
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **3,0**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Филиппины, сезон 1819 сентября 2026
+
+    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Перчатки эксперта](/images/mlbb/items/1008.webp "Перчатки эксперта")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **4,0**KDA
 
 
 ## Как играть за Клинта
@@ -274,14 +350,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 59,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **59,2**10–12
-2.  **52,9**12–14
-3.  **48,3**14–16
-4.  **46,3**16–18
-5.  **46,3**18–20
-6.  **47,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **59,2**10–12 мин
+2.  **52,9**12–14 мин
+3.  **48,3**14–16 мин
+4.  **46,3**16–18 мин
+5.  **46,3**18–20 мин
+6.  **47,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +371,7 @@ B
 
 ### Двойной выстрел
 
-После каждого применения навыка следующая базовая атака Клинта в течение 4 сек. пробивает линию врагов, нанося 150 (+100% общей физической атаки) единиц физического урона. Этот урон может активировать эффекты атаки, а часть, которая зависит от , может нанести критический удар.
+После каждого применения навыка следующая базовая атака Клинта в течение 4 сек. пробивает линию врагов, нанося 150 (+100% общей физической атаки) единиц физического урона. Этот урон может активировать эффекты атаки, а часть, которая зависит от физ. атака, может нанести критический удар.
 
 1-й навык
 
@@ -362,17 +436,24 @@ B
 
 [![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
+### С кем Клинт выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+5,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,3%](https://boostmlbb.ru/heroes/khufra.html)
+
 ## Скины Клинта
 
 [![](/images/skins/cards/clint/scarlet-musketeer.webp)Алый мушкетёрОбычный · 2026](https://boostmlbb.ru/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Пасть драконаДелюкс · 2024](https://boostmlbb.ru/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Капитан рифовДелюкс · 2024](https://boostmlbb.ru/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Багровый залпИзысканный · 2023](https://boostmlbb.ru/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Оператор CLИсключительный · 2022](https://boostmlbb.ru/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Теневое знамениеДелюкс · 2020](https://boostmlbb.ru/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Охотник на ведьмОбычный · 2020](https://boostmlbb.ru/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Чемпион по бадминтонуИсключительный · 2019](https://boostmlbb.ru/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Рок-н-роллИсключительный · 2017](https://boostmlbb.ru/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Пушки и розыИсключительный · 2017](https://boostmlbb.ru/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Солнце и песокИсключительный · 2016](https://boostmlbb.ru/skins/clint/sun-n-sand.html)[![](/images/skins/cards/clint/vessel-of-ruin.webp)Сосуд разрушения](https://boostmlbb.ru/skins/clint/vessel-of-ruin.html)
 
 [Все 12 скинов Клинта: цены и как получить](https://boostmlbb.ru/skins/clint.html)
 
-## История
+## История Клинта
 
-> Бесстрашный стрелок и шериф, твердо и непоколебимо вершащий правосудие среди песков.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Clint)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=13)
+Бесстрашный стрелок и шериф, твердо и непоколебимо вершащий правосудие среди песков.
 
 **Сколько стоит буст на герое «Клинт»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -402,7 +483,7 @@ B
 
 Какая сборка на Клинта лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Бесконечная битва» и «Губительный пулемет», эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 51,77% матчей.
+Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Бесконечная битва» и «Губительный пулемет» выигрывают 51,77% матчей.
 
 Когда последний раз меняли Клинта?
 

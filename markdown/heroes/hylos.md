@@ -1,5 +1,5 @@
 ---
-title: "Хилос MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 46,97% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№117**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№26**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Хилоса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+4.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,72 @@ C
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Хилоса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_◆_ИзменёнПрежние пассивные эффекты Хилоса были слабыми, поэтому мы изменили их, чтобы его характеристики росли ровнее.](https://boostmlbb.ru/patches/2-2-16.html#hylos)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
-### Места в рейтингах
+## Сборка на Хилоса
 
--   [Лучшие танки MLBB**20 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**26 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1стандартСборка 2стандартСборка 3Маскировка
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 990 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
-54,9%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20003.webp)
 
-7,5%
+Эмблема танка
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Живучесть
 
-    ![](/images/mlbb/items/2212.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Штормовой пояс
+    Опытный охотник
 
+-   ![](/images/mlbb/talents/331.webp)
 
+    Ударная волна
 
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Роум · стандарт
+
+10 830 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +152,22 @@ C
     Ударная волна
 
 
-Победы
-
-55,1%
-
-Выбор
-
-4,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · Маскировка
+
+10 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -173,70 +175,9 @@ C
 
 Эмблема танка
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Прочность
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-Победы
-
-53,6%
-
-Выбор
-
-1,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3113.webp)
-
-    Часы судьбы
-
-
-
-    ](https://boostmlbb.ru/items/clock-of-destiny.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
+    Ловкость
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -245,6 +186,32 @@ C
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Сборки профи на Хилоса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Louis**Smart Omega
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Элегантный самоцвет](/images/mlbb/items/2105.webp "Элегантный самоцвет")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **0,8**KDA
 
 
 ## Как играть за Хилоса
@@ -272,14 +239,12 @@ C
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 51,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,0**10–12
-2.  **46,8**12–14
-3.  **49,4**14–16
-4.  **50,9**16–18
-5.  **51,2**18–20
-6.  **51,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **43,0**10–12 мин
+2.  **46,8**12–14 мин
+3.  **49,4**14–16 мин
+4.  **50,9**16–18 мин
+5.  **51,2**18–20 мин
+6.  **51,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +260,7 @@ C
 
 ### Пробуждение крови
 
-Хилос получает 1 ед. дополнительной максимальной маны за кажд. 2.5 ед. дополнительных .
+Хилос получает 1 ед. дополнительной максимальной маны за кажд. 2.5 ед. дополнительных ОЗ.
 
 При нехватке маны он может расходовать ОЗ для применения навыков.
 
@@ -327,7 +292,7 @@ C
 
 Хилос создает широкий путь в указанном направлении, снижая скорость передвижения врагов на 75% на 1 сек. Путь существует 6 сек.
 
-Находясь на пути, Хилос получает иммунитет к замедлению и восстанавливает 3% в секунду. Союзные герои, движущиеся по пути, получают 60% дополнительной скорости передвижения, а вражеские герои на пути замедляются на 25%.
+Находясь на пути, Хилос получает иммунитет к замедлению и восстанавливает 3% ОЗ в секунду. Союзные герои, движущиеся по пути, получают 60% дополнительной скорости передвижения, а вражеские герои на пути замедляются на 25%.
 
 ## Изменения Хилоса в патчах
 
@@ -363,17 +328,24 @@ C
 
 [![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
+### С кем Хилос выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/natalia.webp)Наталья+3,0%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,6%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,1%](https://boostmlbb.ru/heroes/saber.html)
+
 ## Скины Хилоса
 
 [![](/images/skins/cards/hylos/lord-of-the-tundra.webp)Владыка тундрыДелюкс · 2025](https://boostmlbb.ru/skins/hylos/lord-of-the-tundra.html)[![](/images/skins/cards/hylos/bloodhoof-marauder.webp)Мародёр Кровавое КопытоОбычный · 2024](https://boostmlbb.ru/skins/hylos/bloodhoof-marauder.html)[![](/images/skins/cards/hylos/iron-steed.webp)Железный скакунДелюкс · 2021](https://boostmlbb.ru/skins/hylos/iron-steed.html)[![](/images/skins/cards/hylos/jungle-watcher.webp)Хранитель джунглейОбычный · 2019](https://boostmlbb.ru/skins/hylos/jungle-watcher.html)[![](/images/skins/cards/hylos/phantom-seer.webp)Призрачный провидецИсключительный · 2018](https://boostmlbb.ru/skins/hylos/phantom-seer.html)[![](/images/skins/cards/hylos/abyssal-shaman.webp)Шаман бездныОбычный · 2018](https://boostmlbb.ru/skins/hylos/abyssal-shaman.html)
 
 [Все 6 скинов Хилоса: цены и как получить](https://boostmlbb.ru/skins/hylos.html)
 
-## История
+## История Хилоса
 
-> Кентавр, охраняющий Туманные горы.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/hylos)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=49)
+Кентавр, охраняющий Туманные горы.
 
 **Сколько стоит буст на герое «Хилос»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -403,7 +375,7 @@ C
 
 Какая сборка на Хилоса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Часы судьбы» и «Господство льда», эмблема танка с талантами «Прочность», «Стойкость» и «Ударная волна» и заклинание «Восстановление». С ней выигрывают 54,90% матчей.
+Полная сборка: «Прочные сапоги», «Проклятый шлем», «Часы судьбы», «Штормовой пояс», «Господство льда» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Штормовой пояс», «Часы судьбы» и «Господство льда» выигрывают 54,90% матчей.
 
 Когда последний раз меняли Хилоса?
 

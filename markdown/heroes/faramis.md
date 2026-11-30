@@ -1,5 +1,5 @@
 ---
-title: "Фарамис MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,50% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
@@ -27,9 +27,27 @@ D
 
 0,4%
 
+Мифическая слава, 7 дней
+
+-   [**№118**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№29**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№27**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№26**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Фарамиса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,63 +67,36 @@ D
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_◆_ИзменёнВслед за правкой характеристик и затрат маны у магов мы изменили перезарядку ультимейта в начале и конце матча.](https://boostmlbb.ru/patches/2-1-61.html#faramis)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Фарамиса
 
--   [Лучшие маги MLBB**29 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие роумеры MLBB**27 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
--   [Лучшие мидеры MLBB**26 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1живучестьСборка 2Поощрение, взрывной уронСборка 3взрывной урон
 
-## Сборка
+### Мид · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 990 золота · патч 2.2.23
 
-Победы
-
-57,8%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -116,128 +107,6 @@ D
 -   ![](/images/mlbb/talents/511.webp)
 
     Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-54,1%
-
-Выбор
-
-1,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-57,3%
-
-Выбор
-
-1,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -246,6 +115,104 @@ D
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Роум · Поощрение, взрывной урон
+
+12 010 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · взрывной урон
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Сборки профи на Фарамиса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Aboyy**GEEK
+
+    MPL Индонезия, сезон 182 октября 2026
+
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **6,5**KDA
 
 
 ## Как играть за Фарамиса
@@ -273,14 +240,12 @@ D
 
 Сила ровная всю игру, от 50,9% до 52,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **50,9**10–12
-2.  **51,7**12–14
-3.  **51,6**14–16
-4.  **51,5**16–18
-5.  **51,9**18–20
-6.  **52,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **50,9**10–12 мин
+2.  **51,7**12–14 мин
+3.  **51,6**14–16 мин
+4.  **51,5**16–18 мин
+5.  **51,9**18–20 мин
+6.  **52,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +261,7 @@ D
 
 ### Порочное воскрешение
 
-Когда навыки Фарамиса наносят урон вражеским героям и призванным существам, они оставляют после себя части души. Поглощение части души восстанавливает 100 (+50% общей магической силы) ОЗ и дает 2 ед. (до 40 зарядов).
+Когда навыки Фарамиса наносят урон вражеским героям и призванным существам, они оставляют после себя части души. Поглощение части души восстанавливает 100 (+50% общей магической силы) ОЗ и дает 2 ед. маг. сила (до 40 зарядов).
 
 После смерти он расходует поглощенные части души для сокращения таймера возрождения, где каждая часть сокращает таймер на 3% (до 90%).
 
@@ -308,7 +273,7 @@ D
 
 Перезарядка **15 Mana Cost: 85 с**
 
-Фарамис входит в состояние тени на 3 сек., получая 70% скорости передвижения, 25 и 20% сокращения перезарядки этого навыка. Он также получает возможность передвигаться сквозь препятствия. Вражеские герои, которых он касается, получают 250 (+60% общей магической силы) единиц магического урона и отмечаются загробной меткой. После выхода из состояния тени Фарамис притягивает всех отмеченных вражеских героев, нанося 250 (+60% общей магической силы) единиц магического урона.
+Фарамис входит в состояние тени на 3 сек., получая 70% скорости передвижения, 25 гибр. защита и 20% сокращения перезарядки этого навыка. Он также получает возможность передвигаться сквозь препятствия. Вражеские герои, которых он касается, получают 250 (+60% общей магической силы) единиц магического урона и отмечаются загробной меткой. После выхода из состояния тени Фарамис притягивает всех отмеченных вражеских героев, нанося 250 (+60% общей магической силы) единиц магического урона.
 
 **Повторное использование:** завершает состояние тени раньше, чтобы притянуть отмеченных вражеских героев.
 
@@ -379,17 +344,24 @@ D
 
 [![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
+### С кем Фарамис выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/kaja.webp)Кайя+2,5%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,5%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Чип+2,3%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/moskov.webp)Москов+2,1%](https://boostmlbb.ru/heroes/moskov.html)
+
 ## Скины Фарамиса
 
 [![](/images/skins/cards/faramis/enigmatic-wayfarer.webp)Загадочный путникОбычный · 2025](https://boostmlbb.ru/skins/faramis/enigmatic-wayfarer.html)[![](/images/skins/cards/faramis/dark-necro.webp)Тёмный некромантОбычный · 2019](https://boostmlbb.ru/skins/faramis/dark-necro.html)[![](/images/skins/cards/faramis/infernal-magister.webp)Адский магистрДелюкс · 2018](https://boostmlbb.ru/skins/faramis/infernal-magister.html)[![](/images/skins/cards/faramis/summer-sparks.webp)Летние искрыИсключительный · 2018](https://boostmlbb.ru/skins/faramis/summer-sparks.html)[![](/images/skins/cards/faramis/royal-magus.webp)Коро­левский магОбычный · 2018](https://boostmlbb.ru/skins/faramis/royal-magus.html)
 
 [Все 5 скинов Фарамиса: цены и как получить](https://boostmlbb.ru/skins/faramis.html)
 
-## История
+## История Фарамиса
 
-> Некромант из Некрокипа, решивший найти лекарство от эрозии тумана.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Faramis)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=76)
+Некромант из Некрокипа, решивший найти лекарство от эрозии тумана.
 
 **Сколько стоит буст на герое «Фарамис»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -419,7 +391,7 @@ D
 
 Какая сборка на Фарамиса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Жезл молний» и «Божественный меч», эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 57,79% матчей.
+Полная сборка: «Сапоги заклинателя», «Фонарь желаний», «Пылающий жезл», «Палочка гения», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 57,79% матчей.
 
 Когда последний раз меняли Фарамиса?
 

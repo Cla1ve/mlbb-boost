@@ -1,5 +1,5 @@
 ---
-title: "Люнокс MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 51,91% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 2,0%
 
+Мифическая слава, 7 дней
+
+-   [**№52**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№10**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Люнокс[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.23**11 ноября 2026_▲_БаффПассивный навык Люнокс почти не работал до конца матча, а с её преобразованием характеристик сочетались немногие предметы. Мы это поправили.](https://boostmlbb.ru/patches/2-2-23.html#lunox)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
-### Места в рейтингах
+## Сборка на Люнокс
 
--   [Лучшие маги MLBB**12 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**10 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1проникновениеСборка 2вампиризм, перезарядкаСборка 3живучесть, вампиризм
 
-## Сборка
+### Мид · проникновение
 
-Сборка 1Сборка 2Сборка 3
+11 440 золота · патч 2.2.23
 
-Победы
-
-53,9%
-
-Выбор
-
-6,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,58 @@ B
     Нечестивая ярость
 
 
-Победы
+#### Заклинание
 
-55,7%
+![](/images/mlbb/spells/20100.webp)
 
-Выбор
+Вспышка
 
-3,6%
+### Лес · вампиризм, перезарядка
 
-#### Основные предметы
+11 780 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
-    ![](/images/mlbb/items/2014.webp)
+#### Эмблема и таланты
 
-    Пронзающий небеса
+![](/images/mlbb/emblems/20001.webp)
 
+Обычная эмблема
 
+-   ![](/images/mlbb/talents/111.webp)
 
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
+    Трепет
 
-    ![](/images/mlbb/items/3105.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Пылающий жезл
+    Опытный охотник
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Мид · живучесть, вампиризм
+
+10 350 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -186,65 +188,59 @@ B
     Нечестивая ярость
 
 
-Победы
-
-55,5%
-
-Выбор
-
-3,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
+Очищение
 
-![](/images/mlbb/emblems/20005.webp)
+### Сборки профи на Люнокс
 
-Эмблема убийцы
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/511.webp)
+-   **Octa**DEWA
 
-    Разрыв
+    MPL Индонезия, сезон 1817 октября 2026
 
--   ![](/images/mlbb/talents/621.webp)
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
 
-    Охотник за скидками
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
 
--   ![](/images/mlbb/talents/131.webp)
+    **13,0**KDA
 
-    Нечестивая ярость
+-   **Hajirin**RRQ
+
+    MPL Индонезия, сезон 183 октября 2026
+
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **2,8**KDA
+
+-   **SuperFrince**ONIC PH
+
+    MPL Филиппины, сезон 1828 августа 2026
+
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Магическое ожерелье](/images/mlbb/items/1103.webp "Магическое ожерелье")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **7,0**KDA
 
 
 ## Как играть за Люнокс
@@ -274,14 +270,12 @@ B
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 53,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,9**10–12
-2.  **51,3**12–14
-3.  **52,3**14–16
-4.  **53,1**16–18
-5.  **53,1**18–20
-6.  **52,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,9**10–12 мин
+2.  **51,3**12–14 мин
+3.  **52,3**14–16 мин
+4.  **53,1**16–18 мин
+5.  **53,1**18–20 мин
+6.  **52,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -318,7 +312,7 @@ B
 
 Перезарядка **2 Mana Cost: 30 с**
 
-Люнокс обрушивает энергию хаоса на указанного врага, нанося 250 (+120% общей магической силы) (+3.5% от цели) единиц магического урона (+2.1% по монстрам).
+Люнокс обрушивает энергию хаоса на указанного врага, нанося 250 (+120% общей магической силы) (+3.5% от ОЗ цели) единиц магического урона (+2.1% по монстрам).
 
 У этого навыка общая перезарядка со "Звездным пульсом". Его применение дает силу хаоса и завершает состояние силы порядка.
 
@@ -388,17 +382,24 @@ B
 
 [![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
+### С кем Люнокс выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/chip.webp)Чип+4,5%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+3,8%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,7%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+2,0%](https://boostmlbb.ru/heroes/granger.html)
+
 ## Скины Люнокс
 
 [![](/images/skins/cards/lunox/quantum-polarity.webp)Квантовая полярностьИсключительный · 2025](https://boostmlbb.ru/skins/lunox/quantum-polarity.html)[![](/images/skins/cards/lunox/butterfly-seraphim.webp)Серафим-бабочкаИзысканный · 2025](https://boostmlbb.ru/skins/lunox/butterfly-seraphim.html)[![](/images/skins/cards/lunox/nature-s-harmony.webp)Гармония природыОбычный · 2023](https://boostmlbb.ru/skins/lunox/nature-s-harmony.html)[![](/images/skins/cards/lunox/divine-goddess.webp)Божествен­ная богиняВысший · 2023](https://boostmlbb.ru/skins/lunox/divine-goddess.html)[![](/images/skins/cards/lunox/bloody-mary.webp)Кровавая МэриОбычный · 2022](https://boostmlbb.ru/skins/lunox/bloody-mary.html)[![](/images/skins/cards/lunox/libra.webp)ВесыДелюкс · 2019](https://boostmlbb.ru/skins/lunox/libra.html)[![](/images/skins/cards/lunox/dawn-revelation.webp)Откровение зариДелюкс · 2019](https://boostmlbb.ru/skins/lunox/dawn-revelation.html)[![](/images/skins/cards/lunox/eyes-of-eternity.webp)Глаза вечностиДелюкс · 2019](https://boostmlbb.ru/skins/lunox/eyes-of-eternity.html)[![](/images/skins/cards/lunox/ash-blossom.webp)Пепельный цветИсключительный · 2019](https://boostmlbb.ru/skins/lunox/ash-blossom.html)[![](/images/skins/cards/lunox/cosmic-harmony.webp)Косми­ческая гармонияОбычный · 2019](https://boostmlbb.ru/skins/lunox/cosmic-harmony.html)
 
 [Все 10 скинов Люнокс: цены и как получить](https://boostmlbb.ru/skins/lunox.html)
 
-## История
+## История Люнокс
 
-> Чудесное создание, рожденное в сумеречной сфере.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/lunox)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=68)
+Чудесное создание, рожденное в сумеречной сфере.
 
 **Сколько стоит буст на герое «Люнокс»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -428,7 +429,7 @@ B
 
 Какая сборка на Люнокс лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пронзающий небеса», «Божественный меч» и «Палочка гения», эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 53,94% матчей.
+Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Божественный меч» и «Палочка гения» выигрывают 53,94% матчей.
 
 Когда последний раз меняли Люнокс?
 

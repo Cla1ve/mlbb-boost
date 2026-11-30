@@ -1,5 +1,5 @@
 ---
-title: "Бэйн MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,56% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
@@ -27,9 +27,27 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№97**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№25**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№24**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Бэйна[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,63 +67,36 @@ C
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Бэйна[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_◆_ИзменёнМы переделали образ навыка «Эль», чтобы его эффекты лучше подходили истории Бэйна. Навык переименован в «Морские чернила».](https://boostmlbb.ru/patches/2-1-67.html#bane)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Бэйна
 
--   [Лучшие лесники MLBB**25 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие маги MLBB**24 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие бойцы MLBB**31 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1стандартСборка 2вампиризмСборка 3стандарт
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+12 270 золота · патч 2.2.23
 
-Победы
-
-50,5%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -126,47 +117,58 @@ C
     Смертельное воспламенение
 
 
-Победы
+#### Заклинание
 
-52,8%
+![](/images/mlbb/spells/20020.webp)
 
-Выбор
+Возмездие
 
-1,9%
+### Опыт · вампиризм
 
-#### Основные предметы
+11 720 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
-    ![](/images/mlbb/items/3013.webp)
+#### Эмблема и таланты
 
-    Трезубец
+![](/images/mlbb/emblems/20006.webp)
 
+Эмблема мага
 
+-   ![](/images/mlbb/talents/611.webp)
 
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
+    Вдохновение
 
-    ![](/images/mlbb/items/3009.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Удар охотника
+    Охотник за скидками
 
+-   ![](/images/mlbb/talents/631.webp)
 
+    Смертельное воспламенение
 
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · стандарт
+
+11 340 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -182,71 +184,16 @@ C
 
     Мастер-убийца
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Смертельное воспламенение
+    Убийственный пир
 
-
-Победы
-
-51,6%
-
-Выбор
-
-1,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
+Вспышка
 
 ## Как играть за Бэйна
 
@@ -279,14 +226,12 @@ C
 
 Сила ровная всю игру, от 47,4% до 51,6%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,6**10–12
-2.  **49,2**12–14
-3.  **47,4**14–16
-4.  **48,1**16–18
-5.  **49,6**18–20
-6.  **49,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **51,6**10–12 мин
+2.  **49,2**12–14 мин
+3.  **47,4**14–16 мин
+4.  **48,1**16–18 мин
+5.  **49,6**18–20 мин
+6.  **49,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -302,7 +247,7 @@ C
 
 ### Укус акулы
 
-При каждом использовании навыка Бэйн наполняет оружие зарядом "Мощи прилива" (до 2 зарядов). Каждая из его последующих базовых атак расходует заряд, чтобы нанести (+95% общей физической атаки) (+4 (+0.4 × ур. героя)% от цели) единиц физического урона ближайшим врагам.
+При каждом использовании навыка Бэйн наполняет оружие зарядом "Мощи прилива" (до 2 зарядов). Каждая из его последующих базовых атак расходует заряд, чтобы нанести (+95% общей физической атаки) (+4 (+0.4 × ур. героя)% от ОЗ цели) единиц физического урона ближайшим врагам.
 
 1-й навык
 
@@ -312,7 +257,7 @@ C
 
 Бэйн стреляет из "Крабовой пушки" в указанном направлении, нанося 150 (+160% общей физической атаки) единиц физического урона первому пораженному врагу, а затем 150% урона случайному врагу позади него (приоритет отдается вражеским героям). Пораженные враги замедляются на 10 (+10% общей магической силы)% на 1 сек.
 
-Кажд. 100 ед. Бэйна дополнительно сокращают перезарядку этого навыка на 8%.
+Кажд. 100 ед. физ. атака Бэйна дополнительно сокращают перезарядку этого навыка на 8%.
 
 2-й навык
 
@@ -320,11 +265,11 @@ C
 
 Перезарядка **7.5 Mana Cost: 50 с**
 
-Бэйн глотает кружку морских чернил, восстанавливая ОЗ в размере 200 (+150% общей магической силы) + 5 (+1.5% общей магической силы)% от своих и получая 50% скорости передвижения, которая спадает в течение 2.5 сек.
+Бэйн глотает кружку морских чернил, восстанавливая ОЗ в размере 200 (+150% общей магической силы) + 5 (+1.5% общей магической силы)% от своих макс. ОЗ и получая 50% скорости передвижения, которая спадает в течение 2.5 сек.
 
 **Повторное использование:** Бэйн выплевывает едкие чернила в веерообразной области, нанося 140 (+130% общей магической силы) единиц магического урона (увеличивается до 200% в зависимости от времени заряда).
 
-Кажд. 100 ед. Бэйна дополнительно сокращают перезарядку этого навыка на 7%.
+Кажд. 100 ед. маг. сила Бэйна дополнительно сокращают перезарядку этого навыка на 7%.
 
 Ультимейт
 
@@ -362,17 +307,24 @@ C
 
 [![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
+### С кем Бэйн выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/sora.webp)Сора+2,5%](https://boostmlbb.ru/heroes/sora.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+2,4%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/yu-zhong.webp)Чонг+2,3%](https://boostmlbb.ru/heroes/yu-zhong.html)
+-   [![](/images/heroes/khaleed.webp)Халид+2,0%](https://boostmlbb.ru/heroes/khaleed.html)
+
 ## Скины Бэйна
 
 [![](/images/skins/cards/bane/lord-of-scalding-seas.webp)Владыка кипящих морейИсключительный · 2025](https://boostmlbb.ru/skins/bane/lord-of-scalding-seas.html)[![](/images/skins/cards/bane/soul-defiler.webp)Осквер­нитель душДелюкс · 2023](https://boostmlbb.ru/skins/bane/soul-defiler.html)[![](/images/skins/cards/bane/underworld-outlaw.webp)Изгой подземного мираОбычный · 2022](https://boostmlbb.ru/skins/bane/underworld-outlaw.html)[![](/images/skins/cards/bane/warlord.webp)Воена­чальникОбычный · 2019](https://boostmlbb.ru/skins/bane/warlord.html)[![](/images/skins/cards/bane/deep-sea-monster.webp)Чудовище глубинОбычный · 2018](https://boostmlbb.ru/skins/bane/deep-sea-monster.html)[![](/images/skins/cards/bane/castle-master.webp)Хозяин замкаДелюкс · 2016](https://boostmlbb.ru/skins/bane/castle-master.html)
 
 [Все 6 скинов Бэйна: цены и как получить](https://boostmlbb.ru/skins/bane.html)
 
-## История
+## История Бэйна
 
-> Жестокий капитан пиратов, заклятый враг Франко.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Bane)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=11)
+Жестокий капитан пиратов, заклятый враг Франко.
 
 **Сколько стоит буст на герое «Бэйн»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -402,7 +354,7 @@ C
 
 Какая сборка на Бэйна лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Топор войны» и «Трезубец», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 50,46% матчей.
+Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Трезубец» выигрывают 50,46% матчей.
 
 Когда последний раз меняли Бэйна?
 

@@ -1,5 +1,5 @@
 ---
-title: "Харит MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,70% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,0%
 
+Мифическая слава, 7 дней
+
+-   [**№71**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№17**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Харита[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ C
 4.  **46,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_▲_БаффМы немного изменили кривую силы Харита, сохранив его силу в начале и середине матча, чтобы он мог играть в лесу.](https://boostmlbb.ru/patches/2-1-67.html#harith)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
-### Места в рейтингах
+## Сборка на Харита
 
--   [Лучшие маги MLBB**17 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
+Сборка 1стандартСборка 2вампиризм, контрольСборка 3стандарт
 
-## Сборка
+### Золото · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 910 золота · патч 2.2.23
 
-Победы
-
-55,4%
-
-Выбор
-
-27,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-54,3%
-
-Выбор
-
-10,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Золото · вампиризм, контроль
+
+11 940 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +151,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-50,3%
-
-Выбор
-
-3,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20080.webp)Очищение
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Лес · стандарт
+
+11 940 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +185,107 @@ C
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Харита
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Arfy**AE
+
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Загадочный сосуд](/images/mlbb/items/1105.webp "Загадочный сосуд")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **1,0**KDA
+
+-   **Keven**TLID
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
+
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Загадочный сосуд](/images/mlbb/items/1105.webp "Загадочный сосуд")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,0**KDA
+
+-   **Keven**TLID
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
+
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,0**KDA
+
+-   **Teddy**Team Liquid PH
+
+    MPL Филиппины, сезон 1824 октября 2026
+
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **12,0**KDA
+
+-   **Teddy**Team Liquid PH
+
+    MPL Филиппины, сезон 1824 октября 2026
+
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **8,0**KDA
+
+-   **Domeng**Aurora Gaming
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **6,0**KDA
 
 
 ## Как играть за Харита
@@ -272,14 +314,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 49,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **49,2**10–12
-2.  **47,8**12–14
-3.  **46,2**14–16
-4.  **46,2**16–18
-5.  **46,4**18–20
-6.  **47,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,2**10–12 мин
+2.  **47,8**12–14 мин
+3.  **46,2**14–16 мин
+4.  **46,2**16–18 мин
+5.  **46,4**18–20 мин
+6.  **47,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -382,17 +422,24 @@ C
 
 [![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
+### С кем Харит выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/beatrix.webp)Беатрис+5,8%](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/ixia.webp)Иксия+5,6%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/clint.webp)Клинт+5,2%](https://boostmlbb.ru/heroes/clint.html)
+-   [![](/images/heroes/brody.webp)Броуди+5,1%](https://boostmlbb.ru/heroes/brody.html)
+
 ## Скины Харита
 
 [![](/images/skins/cards/harith/evos-legends.webp)EVOS LegendsДелюкс · 2025](https://boostmlbb.ru/skins/harith/evos-legends.html)[![](/images/skins/cards/harith/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2025](https://boostmlbb.ru/skins/harith/christmas-carnival.html)[![](/images/skins/cards/harith/killua.webp)КиллуаГрандиозный · 2025](https://boostmlbb.ru/skins/harith/killua.html)[![](/images/skins/cards/harith/psychic.webp)ЭкстрасенсИзысканный · 2024](https://boostmlbb.ru/skins/harith/psychic.html)[![](/images/skins/cards/harith/fashion-expert.webp)Знаток модыИсключительный · 2021](https://boostmlbb.ru/skins/harith/fashion-expert.html)[![](/images/skins/cards/harith/lightborn-inspirer.webp)Рождённый светом: Вдохно­вительДелюкс · 2018](https://boostmlbb.ru/skins/harith/lightborn-inspirer.html)[![](/images/skins/cards/harith/savannah-cat.webp)Кот саванныОбычный · 2018](https://boostmlbb.ru/skins/harith/savannah-cat.html)[![](/images/skins/cards/harith/stardust.webp)Звёздная пыльОбычный · 2018](https://boostmlbb.ru/skins/harith/stardust.html)
 
 [Все 8 скинов Харита: цены и как получить](https://boostmlbb.ru/skins/harith.html)
 
-## История
+## История Харита
 
-> Леонин, пришедший в Монийскую империю из Азрии.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/harith)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=73)
+Леонин, пришедший в Монийскую империю из Азрии.
 
 **Сколько стоит буст на герое «Харит»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -422,7 +469,7 @@ C
 
 Какая сборка на Харита лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Старлиумовая коса», «Райское перо» и «Священный кристалл», эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость» и заклинание «Очищение». С ней выигрывают 55,39% матчей.
+Полная сборка: «Магические ботинки», «Старлиумовая коса», «Райское перо», «Священный кристалл», «Божественный меч» и «Зачарованный талисман»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Месть». В рейтинге с ключевыми предметами «Старлиумовая коса», «Райское перо» и «Священный кристалл» выигрывают 55,39% матчей.
 
 Когда последний раз меняли Харита?
 

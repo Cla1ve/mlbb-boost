@@ -1,5 +1,5 @@
 ---
-title: "Минотавр MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,62% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 10,4%
 
+Мифическая слава, 7 дней
+
+-   [**№26**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№8**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Минотавра[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Восстановление
 
 ### Характеристики
 
@@ -48,62 +65,36 @@ A
 4.  **54,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффУвеличен урон Минотавра.](https://boostmlbb.ru/patches/2-1-88.html#minotaur)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Минотавра
 
--   [Лучшие танки MLBB**9 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**8 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Благосклонность, вампиризмСборка 2Поощрение, против физического уронаСборка 3Маскировка, ловля
 
-## Сборка
+### Роум · Благосклонность, вампиризм
 
-Сборка 1Сборка 2Сборка 3
+10 710 золота · патч 2.2.23
 
-Победы
-
-60,5%
-
-Выбор
-
-4,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Щит валькирии
-
-
-
-    ](https://boostmlbb.ru/items/athenas-shield.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 
 #### Эмблема и таланты
 
@@ -111,70 +102,9 @@ A
 
 Эмблема поддержки
 
--   ![](/images/mlbb/talents/311.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Живучесть
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-Победы
-
-63,4%
-
-Выбор
-
-3,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
+    Прочность
 
 -   ![](/images/mlbb/talents/821.webp)
 
@@ -185,47 +115,58 @@ A
     Ударная волна
 
 
-Победы
+#### Заклинание
 
-58,3%
+![](/images/mlbb/spells/20050.webp)
 
-Выбор
+Восстановление
 
-1,8%
+### Роум · Поощрение, против физического урона
 
-#### Основные предметы
+10 770 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
-    ![](/images/mlbb/items/3112.webp)
+#### Эмблема и таланты
 
-    Фляга Оазиса
+![](/images/mlbb/emblems/20003.webp)
 
+Эмблема танка
 
+-   ![](/images/mlbb/talents/311.webp)
 
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
+    Живучесть
 
-    ![](/images/mlbb/items/3206.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Господство льда
+    Стойкость
 
+-   ![](/images/mlbb/talents/331.webp)
 
+    Ударная волна
 
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3205.webp)
-
-    Щит валькирии
-
-
-
-    ](https://boostmlbb.ru/items/athenas-shield.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · Маскировка, ловля
+
+11 200 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 
 #### Эмблема и таланты
 
@@ -233,17 +174,73 @@ A
 
 Эмблема поддержки
 
--   ![](/images/mlbb/talents/311.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Живучесть
+    Прочность
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Благословение природы
+    Второе дыхание
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/831.webp)
 
-    Ударная волна
+    Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Минотавра
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Jaypee**Team Liquid PH
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Броня неустрашимости](/images/mlbb/items/2205.webp "Броня неустрашимости")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Прочность](/images/mlbb/talents/711.webp "Прочность")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **5,0**KDA
+
+-   **Nathzz**Aurora Gaming
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Кожаная броня](/images/mlbb/items/1202.webp "Кожаная броня")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **2,0**KDA
+
+-   **Lansu**Twisted Minds PH
+
+    MPL Филиппины, сезон 1811 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **1,8**KDA
 
 
 ## Как играть за Минотавра
@@ -272,14 +269,12 @@ A
 
 Сильнее в начале: на 10–12 минутах выигрывает 55,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,6**10–12
-2.  **54,5**12–14
-3.  **54,6**14–16
-4.  **53,6**16–18
-5.  **52,9**18–20
-6.  **51,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **55,6**10–12 мин
+2.  **54,5**12–14 мин
+3.  **54,6**14–16 мин
+4.  **53,6**16–18 мин
+5.  **52,9**18–20 мин
+6.  **51,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -315,7 +310,7 @@ A
 
 Перезарядка **10 с**
 
-Минотавр лечит себя и ближайшего союзника с наименьшим количеством ОЗ, восстанавливая 220 (+60% общей магической силы) ОЗ обоим. Он также восстанавливает дополнительно 8% от своих потерянных .
+Минотавр лечит себя и ближайшего союзника с наименьшим количеством ОЗ, восстанавливая 220 (+60% общей магической силы) ОЗ обоим. Он также восстанавливает дополнительно 8% от своих потерянных ОЗ.
 
 **Ярость:** Минотавр лечит себя и всех ближайших союзных героев.
 
@@ -373,17 +368,24 @@ A
 
 [![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
+### С кем Минотавр выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/saber.webp)Сабер+3,3%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,8%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,1%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
+
 ## Скины Минотавра
 
 [![](/images/skins/cards/minotaur/nether-overseer.webp)Надзи­ратель преис­поднейДелюкс · 2026](https://boostmlbb.ru/skins/minotaur/nether-overseer.html)[![](/images/skins/cards/minotaur/dreadnought.webp)ДредноутИсключительный · 2023](https://boostmlbb.ru/skins/minotaur/dreadnought.html)[![](/images/skins/cards/minotaur/taurus.webp)ТелецДелюкс · 2019](https://boostmlbb.ru/skins/minotaur/taurus.html)[![](/images/skins/cards/minotaur/sacred-hammer.webp)Священный молотОбычный · 2018](https://boostmlbb.ru/skins/minotaur/sacred-hammer.html)[![](/images/skins/cards/minotaur/orbiter.webp)ОрбитерОбычный · 2018](https://boostmlbb.ru/skins/minotaur/orbiter.html)[![](/images/skins/cards/minotaur/bursting-yama.webp)Неистовый ЯмаОбычный · 2016](https://boostmlbb.ru/skins/minotaur/bursting-yama.html)
 
 [Все 6 скинов Минотавра: цены и как получить](https://boostmlbb.ru/skins/minotaur.html)
 
-## История
+## История Минотавра
 
-> Минойский принц, решивший возродить свои родные земли.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/minotaur)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=19)
+Минойский принц, решивший возродить свои родные земли.
 
 **Сколько стоит буст на герое «Минотавр»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -413,7 +415,7 @@ A
 
 Какая сборка на Минотавра лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фляга Оазиса», «Господство льда» и «Щит валькирии», эмблема поддержки с талантами «Живучесть», «Благословение природы» и «Ударная волна» и заклинание «Восстановление». С ней выигрывают 60,54% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Прочность», «Второе дыхание» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,54% матчей.
 
 Когда последний раз меняли Минотавра?
 

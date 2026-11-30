@@ -1,5 +1,5 @@
 ---
-title: "Акай MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,39% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,7%
 
+Мифическая слава, 7 дней
+
+-   [**№106**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№24**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Акая[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+4.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Акая[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_▲_БаффМы немного увеличили урон классического Акая и сделали отбрасывание ультимейта таким же частым, как у нынешнего Акая.](https://boostmlbb.ru/patches/2-2-16.html#akai-classic)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
-### Места в рейтингах
+## Сборка на Акая
 
--   [Лучшие танки MLBB**18 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**24 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1живучесть, контрольСборка 2Поощрение, живучестьСборка 3Маскировка, ловля
 
-## Сборка
+### Лес · живучесть, контроль
 
-Сборка 1Сборка 2Сборка 3
+11 430 золота · патч 2.2.23
 
-Победы
-
-55,3%
-
-Выбор
-
-7,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -112,60 +103,35 @@ C
 
 Эмблема танка
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Ловкость
+    Прочность
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Благословение природы
+    Опытный охотник
 
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
 
 
-Победы
-
-56,3%
-
-Выбор
-
-3,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Роум · Поощрение, живучесть
+
+11 600 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -186,66 +152,47 @@ C
     Ударная волна
 
 
-Победы
-
-55,4%
-
-Выбор
-
-2,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3202.webp)
-
-    Защитный шлем
-
-
-
-    ](https://boostmlbb.ru/items/guardian-helmet.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Маскировка, ловля
+
+11 220 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Эмблема танка
+Эмблема поддержки
 
 -   ![](/images/mlbb/talents/811.webp)
 
     Ловкость
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Благословение природы
+    Второе дыхание
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/831.webp)
 
-    Ударная волна
+    Фокус-метка
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Акая
 
@@ -271,14 +218,12 @@ C
 
 Сила ровная всю игру, от 49,4% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,5**10–12
-2.  **49,4**12–14
-3.  **50,0**14–16
-4.  **50,0**16–18
-5.  **49,9**18–20
-6.  **50,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,5**10–12 мин
+2.  **49,4**12–14 мин
+3.  **50,0**14–16 мин
+4.  **50,0**16–18 мин
+5.  **49,9**18–20 мин
+6.  **50,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -378,17 +323,24 @@ C
 
 [![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
+### С кем Акай выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/angela.webp)Ангела+3,4%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,0%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,9%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,2%](https://boostmlbb.ru/heroes/rafaela.html)
+
 ## Скины Акая
 
 [![](/images/skins/cards/akai/marvelous-maestro.webp)Чудесный маэстроДелюкс · 2024](https://boostmlbb.ru/skins/akai/marvelous-maestro.html)[![](/images/skins/cards/akai/pumpkin-brawler.webp)Тыквенный драчунИсключительный · 2023](https://boostmlbb.ru/skins/akai/pumpkin-brawler.html)[![](/images/skins/cards/akai/kung-fu-panda.webp)Кунг-фу ПандаГрандиозный · 2022](https://boostmlbb.ru/skins/akai/kung-fu-panda.html)[![](/images/skins/cards/akai/street-enforcer.webp)Уличный блюстительОбычный · 2021](https://boostmlbb.ru/skins/akai/street-enforcer.html)[![](/images/skins/cards/akai/stream-recluse.webp)Отшельник потокаОбычный · 2020](https://boostmlbb.ru/skins/akai/stream-recluse.html)[![](/images/skins/cards/akai/akazonae-samurai.webp)Самурай акадзонаэИсключительный · 2018](https://boostmlbb.ru/skins/akai/akazonae-samurai.html)[![](/images/skins/cards/akai/imperial-assassin.webp)Имперский убийцаИзысканный · 2018](https://boostmlbb.ru/skins/akai/imperial-assassin.html)[![](/images/skins/cards/akai/monk.webp)МонахОбычный · 2017](https://boostmlbb.ru/skins/akai/monk.html)[![](/images/skins/cards/akai/summer-party.webp)Летняя вечеринкаИсключительный · 2016](https://boostmlbb.ru/skins/akai/summer-party.html)
 
 [Все 9 скинов Акая: цены и как получить](https://boostmlbb.ru/skins/akai.html)
 
-## История
+## История Акая
 
-> Всемогущий панда-герой долины Потока.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Akai)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=9)
+Всемогущий панда-герой долины Потока.
 
 **Сколько стоит буст на герое «Акай»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -418,7 +370,7 @@ C
 
 Какая сборка на Акая лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Мимолетное время», «Защитный шлем» и «Господство льда», эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна» и заклинание «Окаменение». С ней выигрывают 55,34% матчей.
+Полная сборка: «Прочные сапоги», «Проклятый шлем», «Защитный шлем», «Господство льда», «Древняя кираса» и «Бессмертие»; эмблема танка с талантами «Прочность», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,34% матчей.
 
 Когда последний раз меняли Акая?
 

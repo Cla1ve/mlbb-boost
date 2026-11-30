@@ -1,5 +1,5 @@
 ---
-title: "Melissa MLBB: build, combos and counters | MLBB Boost"
+title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
 description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.41% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#60**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Melissa build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20030.webp)Inspire
 
 ### Attributes
 
@@ -49,70 +65,36 @@ Ban rate
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.23**November 11, 2026_▲_BuffLast patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.](https://boostmlbb.ru/en/patches/2-2-23.html#melissa)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Melissa build
 
--   [Best MLBB marksmen**11 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1crit, pokeBuild 2damageBuild 3anti burst
 
-## Build
+### Gold · crit, poke
 
-Build 1Build 2Build 3
+11,180 gold · patch 2.2.23
 
-Win rate
-
-61.6%
-
-Pick rate
-
-9.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 
 #### Emblem and talents
 
@@ -120,60 +102,35 @@ Pick rate
 
 Marksman
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Swift
+    Fatal
 
 -   ![](/images/mlbb/talents/621.webp)
 
     Bargain Hunter
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/1231.webp)
 
-    War Cry
-
-
-Win rate
-
-54.4%
-
-Pick rate
-
-4.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
+    Weakness Finder
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
+![](/images/mlbb/spells/20030.webp)
 
-    ![](/images/mlbb/items/2006.webp)
+Inspire
 
-    Demon Hunter Sword
+### Gold · damage
 
+11,100 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
@@ -194,56 +151,22 @@ Marksman
     Weakness Finder
 
 
-Win rate
+#### Battle spell
 
-60.3%
+![](/images/mlbb/spells/20030.webp)
 
-Pick rate
+Inspire
 
-2.5%
+### Gold · anti burst
 
-#### Core items
+11,400 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Golden Staff
-
-
-
-    ](https://boostmlbb.ru/en/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Malefic Gun
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-gun.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -251,9 +174,9 @@ Pick rate
 
 Marksman
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Swift
+    Fatal
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -262,6 +185,92 @@ Marksman
 -   ![](/images/mlbb/talents/1231.webp)
 
     Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Pro Melissa builds
+
+What MPL players bought in recent games.
+
+-   **Jowm**TNC Pro Team
+
+    MPL Philippines Season 18October 2, 2026
+
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **5.5**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Philippines Season 18September 13, 2026
+
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **17.0**KDA
+
+-   **Kelra**ONIC
+
+    MPL Indonesia Season 18September 13, 2026
+
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **9.5**KDA
+
+-   **Kelra**ONIC
+
+    MPL Indonesia Season 18September 13, 2026
+
+    -   ![Silence Robe](/images/mlbb/items/2203.webp "Silence Robe")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **5.0**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Philippines Season 18September 12, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **14.0**KDA
 
 
 ## How to play Melissa
@@ -290,14 +299,12 @@ Link the enemy with her 2nd Skill and use Basic Attacks to deal extra damage. Ch
 
 Stronger late: 54.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **48.2**10–12
-2.  **50.7**12–14
-3.  **53.0**14–16
-4.  **54.2**16–18
-5.  **54.6**18–20
-6.  **53.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **48.2**10–12 min
+2.  **50.7**12–14 min
+3.  **53.0**14–16 min
+4.  **54.2**16–18 min
+5.  **54.6**18–20 min
+6.  **53.1**20+ min
 
 ### Level-up priority
 
@@ -432,17 +439,82 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 [![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
+### Best teammates for Melissa
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+3.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.6%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/fanny.webp)Fanny+1.5%](https://boostmlbb.ru/en/heroes/fanny.html)
+
 ## Melissa skins
 
 [![](/images/skins/cards/melissa/umbra-bloom.webp)Umbra BloomExquisite · 2025](https://boostmlbb.ru/en/skins/melissa/umbra-bloom.html)[![](/images/skins/cards/melissa/sparkle-melissa.webp)SPARKLE MelissaDeluxe · 2024](https://boostmlbb.ru/en/skins/melissa/sparkle-melissa.html)[![](/images/skins/cards/melissa/nightwalker.webp)NightwalkerExceptional · 2023](https://boostmlbb.ru/en/skins/melissa/nightwalker.html)[![](/images/skins/cards/melissa/nobara-kugisaki.webp)Nobara KugisakiGrand · 2023](https://boostmlbb.ru/en/skins/melissa/nobara-kugisaki.html)[![](/images/skins/cards/melissa/twinge-weaver.webp)Twinge WeaverCommon · 2022](https://boostmlbb.ru/en/skins/melissa/twinge-weaver.html)
 
 [All 5 Melissa skins: prices and how to get them](https://boostmlbb.ru/en/skins/melissa.html)
 
-## Lore
+## Melissa story
 
-> A girl with cursed needles who runs a tailor shop and solves problems for clients.
+> NEED SOME STITCHES? I CAN HELP! \*GIGGLES\*
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Melissa)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=114)
+A girl with cursed needles who runs a tailor shop and solves problems for clients.
+
+There used to be an inconspicuous little tailor shop on the busy streets of the Lumina City, capital of the Moniyan Empire. Its owner was an elegant woman always with a weary smile on her face, who had a clever, quirky daughter named Melissa.
+
+They lived a hard life, but Melissa always wore a clean, pretty dress and shoes, the worn-out parts carefully patched up in adorable patterns. She was naughty, but she was also thoughtful and sensible. When she was in the shop, she'd help her mother with the needlework and put aside the shredded cloths. When she was old enough and already had enough worldly experience, she never asked again about where her dad was.
+
+Melissa always wished for a beautiful rag doll, but she never once mentioned it to her mother, because she knew that her mother couldn't even afford to go to the doctor's despite her illness.
+
+Every time she passed by the doll shop, she'd pop her head up to stare inside, and the aggravated shop owner had tried to scare her off a few times with empty threats. Then the young girl would make a face instead of panicking, so the shop owner that pretended to lose temper would give up first.
+
+One day, after their shop closed, her mother magically produced a rag doll sewn together with shredded cloths from a pile of cloths. Melissa was beyond happy, smiling and jumping up and down holding the doll and her mom.
+
+Her happy childhood fleeted away, and the little Melissa who used to run around the streets became a pretty young woman and was able to assist her mother. Watching the girl growing up, her mother always expected to see Melissa getting married in a gorgeous wedding dress she made for her, but, unfortunately, she left Melissa forever before she could fulfill her wish.
+
+The little tailor shop was closed down, and the father Melissa had never met before suddenly showed up and took her away with him.
+
+They went back to her father's house, and it was then she found out that her mother was a Paxley. Giving up the connection to the noble family, she eloped with her father for love, which abandoned her and left her an illegitimate daughter.
+
+Later on, even though her father tried to make up for abandoning Melissa, he couldn't give her all the rights entitled to a legitimate child. When Melissa was introduced to her half-sister, a cultured and graceful young lady, she became filled with hatred toward Melissa. She thought Melissa had barged into her family, so she always bullied Melissa when their father wasn't home, and Melissa pretended not to care but remembered it all.
+
+Every night, only the rug doll would accompany Melissa in her sleep, which gave her a feeling that her mother was still there with her inside the doll, so when she felt the urge to cry, she would hold the tears and hug the doll.
+
+But her sister was also hostile toward the rug doll. One time, she deliberately tore it apart and falsely suggested Melissa throw away the broken doll that didn't please her eyes and accept one of her old dolls.
+
+Though Melissa pretended that she agreed, there was no way that she would throw away her "mom doll". Afterward, every time she was bullied, she would often poke the doll, which had her sister's favorite bowknot sewn on it, as if it had been her sister herself.
+
+One time, when she was taking her anger out on the doll, she accidentally found out that her actions seemed to have actually affected her sister! Her suspicion was confirmed after a few attempts, and an idea started to form in this little girl's mind...
+
+It was soon her sister's coming-of-age ceremony, and important guests were gathered in their house, but as the illegitimate daughter who couldn't be seen by others, Melissa stayed in her room while her sister was showing her piano skills to everyone in the room. When her sister gracefully sat down on the stool as people clapped, Melissa was also prepared with a full grin on her face—she followed the rhythm of the piano song with one hand, and the other hand was ready to poke the "sister doll".
+
+A melodious piano sound filled the room, and it soon reached the highlight of the song. It was when her sister confidently pressed the keys that Melissa poked the doll—she had rehearsed it to perfection when her sister was practicing the piano.
+
+At that moment, the song started to go awry.
+
+Her sister kept hitting the wrong notes, once, twice, and the guests began to whisper to each other as they listened to the off-key melody. Her sister's pale face gradually turned crimson, until she finally broke and smashed the piano while cussing at it, and the entire audience was dead silent...
+
+When her sister and the maid who snitched rushed into Melissa's room, she had already changed into her old attire and sneaked out of the house with her little baggage and dolls.
+
+Melissa escaped from her father's house and returned to wander on the familiar streets.
+
+One night, she dreamt of Cuddles speaking to her in her mom's voice, telling her not to be afraid because she would always protect her. Overwhelmed and ecstatic, Melissa threw herself at her mom, only to wake up alone on a rainy night the moment she raised her hands. Suddenly, inexplicit magic energy burst out from her heart—her dark magic ability inherited from her mother had awakened, and a girl endowed with curse magic from nature was thus born.
+
+After that night, Melissa decided to settle down and started a small tailor shop in the Lumina City, inside of which she recreated the layout of her mother's old shop, with various dolls hanging here and there. Sitting behind the counter, Melissa would always have her feet on the table and coldly stare at the bustling world outside with a sneer.
+
+Despite having the appearance of a normal tailor shop, Melissa's Tailor guarantees that all client's problems would be taken care of—on condition that the picky shop owner wouldn't refuse to take requests from you.
+
+At the mere age of 16, Melissa really manages to solve every problem of her clients. She always produces some unexpected ideas to deal with the targets: it is either swapping an overdue contract with a loan shark, or telling a homeless child to hold a groom who abandoned his old love and call him daddy at his wedding.
+
+When those targets come to seek revenge on Melissa, she would grin and make them remember how it feels to be regretful with her cursed needles.
+
+Not long after she opened the shop, even the nobles begin to talk about it—"Have you heard of Melissa's Tailor?"
+
+"I have. Is the owner really as good as they say?"
+
+"Yeah, I've got a tough job that needs some help with..."
+
+If you also find yourself in trouble in the Lumina City, just go to Melissa's Tailor and find its owner, Melissa...
 
 **How much is a boost on Melissa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -472,7 +544,7 @@ Tier B, #60 of 133 heroes and #11 among marksmen. The tier counts how often the 
 
 What is the best build for Melissa?
 
-The most popular ranked build: Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury as core items, the Marksman emblem with Swift, Bargain Hunter and War Cry, and Inspire. It wins 61.59% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.59% of matches.
 
 When was Melissa last changed?
 

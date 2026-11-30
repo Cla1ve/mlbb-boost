@@ -1,5 +1,5 @@
 ---
-title: "Ruby MLBB: build, combos and counters | MLBB Boost"
+title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
 description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.00% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#109**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#35**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Ruby build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Ruby[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#ruby)[**Patch 2.1.88**June 17, 2026_▲_BuffAs a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it.](https://boostmlbb.ru/en/patches/2-1-88.html#ruby)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## Ruby build
 
--   [Best MLBB fighters**35 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1sustain, controlBuild 2standardBuild 3durability, pick-off
 
-## Build
+### EXP · sustain, control
 
-Build 1Build 2Build 3
+11,330 gold · patch 2.2.23
 
-Win rate
-
-56.7%
-
-Pick rate
-
-8.9%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Oracle
-
-
-
-    ](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,22 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-58.9%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-6.2%
+### EXP · standard
 
-#### Core items
+11,430 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -185,65 +151,81 @@ Fighter
     Brave Smite
 
 
-Win rate
+#### Battle spell
 
-58.3%
+![](/images/mlbb/spells/20190.webp)
 
-Pick rate
+Vengeance
 
-3.9%
+### Roam · durability, pick-off
 
-#### Core items
+10,700 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Endless Battle
-
-
-
-    ](https://boostmlbb.ru/en/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Fighter
+Tank
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Thrill
+    Vitality
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Festival of Blood
+    Tenacity
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Brave Smite
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Pro Ruby builds
+
+What MPL players bought in recent games.
+
+-   **Jowm**TNC Pro Team
+
+    MPL Philippines Season 18October 21, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **1.3**KDA
+
+-   **Sanford**Team Liquid PH
+
+    MPL Philippines Season 18September 18, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
+    -   ![Vitality Crystal](/images/mlbb/items/1201.webp "Vitality Crystal")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **1.8**KDA
 
 
 ## How to play Ruby
@@ -271,14 +253,12 @@ In the laning phase, Use Ruby's 1st Skill to slow down the enemy, and the dash f
 
 Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.7**10–12
-2.  **50.7**12–14
-3.  **49.2**14–16
-4.  **47.6**16–18
-5.  **47.9**18–20
-6.  **47.6**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **52.7**10–12 min
+2.  **50.7**12–14 min
+3.  **49.2**14–16 min
+4.  **47.6**16–18 min
+5.  **47.9**18–20 min
+6.  **47.6**20+ min
 
 ### Level-up priority
 
@@ -296,7 +276,7 @@ Passive
 
 Ruby's skills have a 75% Spell Vamp Ratio (her Basic Attacks cannot trigger Lifesteal). For every 1% HP lost, her Spell Vamp Ratio increases by 1%, up to 150%.
 
-After each skill cast, Ruby can dash to another location and gain 8-25 (scales with level) for 4s (stacks up to 3 times).
+After each skill cast, Ruby can dash to another location and gain 8-25 Hybrid Defense (scales with level) for 4s (stacks up to 3 times).
 
 Skill 1
 
@@ -384,17 +364,40 @@ As a Fighter, Ruby's damage threat to enemies is too low. We want to increase he
 
 [![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
+### Best teammates for Ruby
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/faramis.webp)Faramis+2.0%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/estes.webp)Estes+1.4%](https://boostmlbb.ru/en/heroes/estes.html)
+
 ## Ruby skins
 
 [![](/images/skins/cards/ruby/neon-edge.webp)Neon EdgeExceptional · 2025](https://boostmlbb.ru/en/skins/ruby/neon-edge.html)[![](/images/skins/cards/ruby/crescent-dervish.webp)Crescent DervishExceptional · 2025](https://boostmlbb.ru/en/skins/ruby/crescent-dervish.html)[![](/images/skins/cards/ruby/soul-reaper.webp)Soul ReaperExceptional · 2024](https://boostmlbb.ru/en/skins/ruby/soul-reaper.html)[![](/images/skins/cards/ruby/mecha-maiden.webp)Mecha MaidenGrand · 2023](https://boostmlbb.ru/en/skins/ruby/mecha-maiden.html)[![](/images/skins/cards/ruby/prismatic-plume.webp)Prismatic PlumeExquisite · 2023](https://boostmlbb.ru/en/skins/ruby/prismatic-plume.html)[![](/images/skins/cards/ruby/pirate-parrot.webp)Pirate ParrotExceptional · 2021](https://boostmlbb.ru/en/skins/ruby/pirate-parrot.html)[![](/images/skins/cards/ruby/lady-zombie.webp)Lady ZombieExquisite · 2019](https://boostmlbb.ru/en/skins/ruby/lady-zombie.html)[![](/images/skins/cards/ruby/edelweiss.webp)EdelweissCommon · 2018](https://boostmlbb.ru/en/skins/ruby/edelweiss.html)[![](/images/skins/cards/ruby/cat-girl.webp)Cat GirlCommon · 2017](https://boostmlbb.ru/en/skins/ruby/cat-girl.html)[![](/images/skins/cards/ruby/hidden-orchid-butterfly.webp)Hidden Orchid ButterflyCommon · 2017](https://boostmlbb.ru/en/skins/ruby/hidden-orchid-butterfly.html)
 
 [All 10 Ruby skins: prices and how to get them](https://boostmlbb.ru/en/skins/ruby.html)
 
-## Lore
+## Ruby story
 
-> A girl who grew up with Roger's help.
+> A girl who grew up with Roger's help
 
-[Read the full story ↗](https://kazukiofficial.com/stories/ruby)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=29)
+A girl who grew up with Roger's help.
+
+The village where Ruby lived was attacked by werewolves. At the time of crisis, Roger appeared to help them repel the werewolves. Roger taught Ruby how to fight and gave her a sickle so that she could protect herself and the village.
+
+It could have been just another peaceful night in a remote village, near the outskirts of the Dark Forest, but they were interrupted by the vicious howling of the wolves from afar. In a small cabin, a little girl was kneeling beside her bed, praying. Next to her stood a disproportionately giant scythes. Indeed, she was praying for the return of the legendary Hunter - Roger. Only he could save the village from being vandalized by the wolves.
+
+Years earlier, Roger had saved her family from a pack of wild wolves, whom they had accidentally encountered when wandering on the Land of Dawn. His bravery took a huge toll on the wolves. Under the request from the elders in the village, Roger finally stayed to train the villagers. One day, he left the village without any notice, and no trace was to be found.
+
+What happened in the fairy tales can seldom be the same in reality. On a silent, moonless night, Pale Tusk, the new Wolf King, caught the village off guard and sneaked in with his kind. In the end, Ruby's grandfather and grandmother, both died, protecting Ruby, who in turn made a narrow escape by hiding under the corpse of her grandparents.
+
+No one could imagine, that from the moment she witnessed her grandparent's death, her character would change completely. Outraged, she got back on her feet, picked up the scythes, and to everyone's utter shock, rushed into the pack of wolves and slaughtered almost all of them. Under the seemingly weak appearance now lay an unsettling, irritable soul. Pale Tusk was the only survivor among the wolves. Staring at the skyline, Ruby was determined to put an end to everyone, responsible for the death of all those innocent and good people, including her grandparents.
+
+Pale Tusk was never defeated before, but this time it came in the severest way. But during an instance between of fight, Ruby hesitated to strike down the wolf, who seized the chance, knocked down Ruby by clawing her on the left eye. Surprisingly, Pale Tusk didn't go for the kill, but instead turned and fled.
+
+Ruby gradually regained consciousness after Pale Tusk left, but unfortunately, she lost one of her eye, in the battle. Now, whenever she hears the wolves howl, her eye becomes engulfed with rage and pain.
 
 **How much is a boost on Ruby?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -424,7 +427,7 @@ Tier C, #109 of 133 heroes and #35 among fighters. The tier counts how often the
 
 What is the best build for Ruby?
 
-The most popular ranked build: War Axe, Queen's Wings and Oracle as core items, the Fighter emblem with Thrill, Festival of Blood and Brave Smite, and Flicker. It wins 56.69% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.69% of matches.
 
 When was Ruby last changed?
 

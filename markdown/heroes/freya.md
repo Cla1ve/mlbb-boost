@@ -1,5 +1,5 @@
 ---
-title: "Фрейя MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Фрейя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,04% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/freya.html
 language: ru
@@ -27,9 +27,26 @@ S
 
 11,9%
 
+Мифическая слава, 7 дней
+
+-   [**№5**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№3**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№2**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Фрейю[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ S
 4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▲_Баффтестовый серверФрейя быстрее чистит лес: разработчики хотят усилить её на линии опыта и в лесу.](https://boostmlbb.ru/patches/test/2-2-36.html#freya)[**Патч 2.2.23**11 ноября 2026_▲_БаффЧтобы Фрейя заиграла на линии опыта, мы усилили её вне ультимейта, но сделали ультимейт реже.](https://boostmlbb.ru/patches/2-2-23.html#freya)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Фрейю
 
--   [Лучшие лесники MLBB**3 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**2 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1против взрывного урона, взрывной уронСборка 2стандартСборка 3стандарт
 
-## Сборка
+### Опыт · против взрывного урона, взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+11 050 золота · патч 2.2.23
 
-Победы
-
-60,0%
-
-Выбор
-
-7,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ S
     Боевой клич
 
 
-Победы
-
-60,3%
-
-Выбор
-
-5,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · стандарт
+
+11 430 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -186,65 +152,93 @@ S
     Боевой клич
 
 
-Победы
-
-59,5%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Лес · стандарт
+
+12 210 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20012.webp)
 
-Эмблема бойца
+Эмблема стрелка
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Кровавое пиршество
+    Опытный охотник
 
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Фрейю
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Zeonn**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **6,5**KDA
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **5,3**KDA
+
+-   **Zeonn**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **1,5**KDA
 
 
 ## Как играть за Фрейю
@@ -276,14 +270,12 @@ S
 
 Сильнее в начале: на 10–12 минутах выигрывает 57,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,1**10–12
-2.  **52,0**12–14
-3.  **49,4**14–16
-4.  **48,9**16–18
-5.  **48,1**18–20
-6.  **49,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **57,1**10–12 мин
+2.  **52,0**12–14 мин
+3.  **49,4**14–16 мин
+4.  **48,9**16–18 мин
+5.  **48,1**18–20 мин
+6.  **49,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -433,17 +425,24 @@ S
 
 [![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
+### С кем Фрейя выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+3,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив+2,7%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/harith.webp)Харит+2,1%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/chip.webp)Чип+2,0%](https://boostmlbb.ru/heroes/chip.html)
+
 ## Скины Фрейи
 
 [![](/images/skins/cards/freya/galactic-vanquisher.webp)Галакти­ческая победи­тельницаВысший · 2024](https://boostmlbb.ru/skins/freya/galactic-vanquisher.html)[![](/images/skins/cards/freya/s-a-b-e-r-manhunter.webp)Ловчая S.A.B.E.R.Делюкс · 2022](https://boostmlbb.ru/skins/freya/s-a-b-e-r-manhunter.html)[![](/images/skins/cards/freya/raven-shogun.webp)Сёгун-воронДелюкс · 2020](https://boostmlbb.ru/skins/freya/raven-shogun.html)[![](/images/skins/cards/freya/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2018](https://boostmlbb.ru/skins/freya/christmas-carnival.html)[![](/images/skins/cards/freya/gladiator.webp)ГладиаторОбычный · 2018](https://boostmlbb.ru/skins/freya/gladiator.html)[![](/images/skins/cards/freya/dragon-hunter.webp)Охотница на драконовИсключительный · 2017](https://boostmlbb.ru/skins/freya/dragon-hunter.html)[![](/images/skins/cards/freya/war-angel.webp)Ангел войныИзысканный · 2017](https://boostmlbb.ru/skins/freya/war-angel.html)[![](/images/skins/cards/freya/beach-sweetheart.webp)Пляжная красоткаИсключительный · 2017](https://boostmlbb.ru/skins/freya/beach-sweetheart.html)[![](/images/skins/cards/freya/dark-rose.webp)Тёмная розаОбычный · 2017](https://boostmlbb.ru/skins/freya/dark-rose.html)
 
 [Все 9 скинов Фрейи: цены и как получить](https://boostmlbb.ru/skins/freya.html)
 
-## История
+## История Фрейи
 
-> Валькирия, стоящая на страже Северной долины.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/FreyaValkyrie?is_preview=1)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=22)
+Валькирия, стоящая на страже Северной долины.
 
 **Сколько стоит буст на герое «Фрейя»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -473,7 +472,7 @@ S
 
 Какая сборка на Фрейю лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Золотой посох», «Топор войны» и «Бесконечная битва», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич» и заклинание «Месть». С ней выигрывают 60,00% матчей.
+Полная сборка: «Прочные сапоги», «Золотой посох», «Топор войны», «Крылья королевы», «Оракул» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Месть». В рейтинге с ключевыми предметами «Золотой посох», «Топор войны» и «Бесконечная битва» выигрывают 60,00% матчей.
 
 Когда последний раз меняли Фрейю?
 

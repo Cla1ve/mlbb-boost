@@ -1,5 +1,5 @@
 ---
-title: "Kagura MLBB: build, combos and counters | MLBB Boost"
+title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
 description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.48% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 1.5%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#58**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#12**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Kagura build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20140.webp)Flameshot
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Kagura[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.23**November 11, 2026_◆_AdjustedOptimized the visual indicator for the maximum separation distance between the Seimei Umbrella and Kagura.](https://boostmlbb.ru/en/patches/2-2-23.html#kagura)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Kagura build
 
--   [Best MLBB mages**14 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**12 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1burstBuild 2anti healing, sustainBuild 3anti burst
 
-## Build
+### Mid · burst
 
-Build 1Build 2Build 3
+12,190 gold · patch 2.2.23
 
-Win rate
-
-54.7%
-
-Pick rate
-
-4.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -116,56 +107,31 @@ Assassin
 
     Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Bargain Hunter
+    Weapons Master
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Lethal Ignition
-
-
-Win rate
-
-53.9%
-
-Pick rate
-
-2.0%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
+![](/images/mlbb/spells/20140.webp)
 
-    ![](/images/mlbb/items/3101.webp)
+Flameshot
 
-    Divine Glaive
+### Mid · anti healing, sustain
 
+11,990 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -186,47 +152,22 @@ Assassin
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-57.9%
+![](/images/mlbb/spells/20140.webp)
 
-Pick rate
+Flameshot
 
-1.3%
+### Mid · anti burst
 
-#### Core items
+10,980 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -238,14 +179,20 @@ Assassin
 
     Rupture
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Weapons Master
+    Bargain Hunter
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Lethal Ignition
+    Impure Rage
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20140.webp)
+
+Flameshot
 
 ## How to play Kagura
 
@@ -274,14 +221,12 @@ Kagura can use her 1st Skill to poke the enemy with her Umbrella, then her 2nd S
 
 Stronger early: 52.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.2**10–12
-2.  **50.7**12–14
-3.  **49.6**14–16
-4.  **49.6**16–18
-5.  **49.8**18–20
-6.  **50.3**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **52.2**10–12 min
+2.  **50.7**12–14 min
+3.  **49.6**14–16 min
+4.  **49.6**16–18 min
+5.  **49.8**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -380,17 +325,64 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
+### Best teammates for Kagura
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+10.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.7%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Harley+1.7%](https://boostmlbb.ru/en/heroes/harley.html)
+
 ## Kagura skins
 
 [![](/images/skins/cards/kagura/lady-parasol.webp)Lady ParasolExceptional · 2025](https://boostmlbb.ru/en/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Jade BlossomDeluxe · 2024](https://boostmlbb.ru/en/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Beyond the Clouds KaguraExquisite · 2023](https://boostmlbb.ru/en/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraGrand · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)Water LilyExquisite · 2021](https://boostmlbb.ru/en/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Rainy WalkExceptional · 2021](https://boostmlbb.ru/en/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Summer FestivalExceptional · 2019](https://boostmlbb.ru/en/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Dragon MaidenExquisite · 2018](https://boostmlbb.ru/en/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Cherry WitchExceptional · 2017](https://boostmlbb.ru/en/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Flower SeasonCommon · 2016](https://boostmlbb.ru/en/skins/kagura/flower-season.html)[![](/images/skins/cards/kagura/feast-of-eternity.webp)Feast of Eternity](https://boostmlbb.ru/en/skins/kagura/feast-of-eternity.html)
 
 [All 11 Kagura skins: prices and how to get them](https://boostmlbb.ru/en/skins/kagura.html)
 
-## Lore
+## Kagura story
 
-> A young spirit born of the deep longings stored within the Seimei Umbrella, she has finally stepped out of her dream, like a radiant bloom, in defiance of the dark night.
+> Urana tte age you ka!
 
-[Read the full story ↗](https://kazukiofficial.com/stories/kagura)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=25)
+A young spirit born of the deep longings stored within the Seimei Umbrella, she has finally stepped out of her dream, like a radiant bloom, in defiance of the dark night.
+
+Upon the Cadia Riverlands, there exists a mysterious profession called Onmyouji Master that uses the yin yang arts to control spirits and see into the future. The Great Dragon bestowed this special power to channel yin and yang on people of the Cadia Riverlands, and one of his own disciples became the first-ever Onmyouji Master.
+
+There was once an Onmyouji Master named Seimei, so powerful that he could control spirits and even bring the dead back to life. Many legends were told about him: some said he followed the Great Dragon to the Dragon Altar and learned the greatest yin yang arts, some said he once assisted the first Akakage in sealing the demonic Hanekage, and some even said he'd lived to this day with secret yin yang arts...
+
+To Seimei's descendants, the most precious legacy from their great ancestor is the Seimei Umbrella that can transform into different shapes. The umbrella was refined by the great Seimei himself using power from a hundred ghosts. It is believed that it now possesses life and wisdom of its own, allowing it to choose its own rightful owner.
+
+For years, the Seimei Umbrella lay quietly inside the shrine. Every year at the memorial for Seimei, people would sincerely pray to it on their knees, wishing for better mastery of the yin yang arts. But centuries passed, and the Seimei Umbrella never once showed any miracle.
+
+Everything was changed when Kagura, the descendant of Seimei, stepped into the shrine to pray for the first time.
+
+Before the ceremony started, the naughty orphan girl secretly climbed up a tree outside the shrine to sneak a peek at the altar inside.
+
+When half way up on the tree, she was spotted by a boy a little older than her. The boy named Hayabusa was the son of the Shadow Supreme Grandmaster from the Scarlet Shadow, here on an invitation with his family. He had no interest in the complicated ritual either and happened to see Kagura climbing up the tree when looking around out of boredom. Before Kagura could cheer for finally climbing up to the top, the grown-ups on the ground had spotted her and each began scolding her for possibly angering the great ancestor. But the little girl refused to admit her fault and argued that she only climbed the tree because she heard somebody calling out for her over at the altar.
+
+As their arguments got heated, filled with indignation, Kagura slipped and fell head down first off the tree! Hayabusa immediately rushed to the tree trunk with his ninjutsu and leapt up to hold her by her waist. At the very moment, a large umbrella bloomed above Kagura and Hayabusa, and the two kids reached out to the handle at once, safely landing like a floating dandelion tuft.
+
+"I-It's the Seimei Umbrella!"
+
+"A miracle from the Seimei Umbrella!"
+
+The crowd exclaimed in surprise, while Kagura stared at the big umbrella in her hand and smiled: "So, it was you who were calling for me..."
+
+The Seimei Umbrella kept Kagura's company from then on. It witnessed every trouble she'd ever caused, experienced all her joy, sadness and anger as she gradually grew up, and understood her feelings for Hayabusa which changed from friendship to secret affection...
+
+When Kagura dressed up to attend Hayabusa's coming-of-age ceremony, she accidentally heard their seniors talking and realized why Hayabusa became distant recently—"Is he going to leave the Cadia Riverlands, and also to leave me?"
+
+"So, what should I do?"
+
+Holding back her tears, Kagura stared at the evening rain outside her window, when the Seimei Umbrella had already flown out and opened on its own. "Right, the Seimei Umbrella is right—I'll find him and follow him to the ends of the world!"
+
+Kagura sneaked out of her house and ran toward Hayabusa in the pouring rain. It could be the biggest trouble she'd ever caused, but it'd also be the biggest bet she'd ever placed.
+
+Thunder roared and lightning flashed along the long road. But Kagura didn't care, because she could go on an adventure with Hayabusa, and with the Seimei Umbrella!
+
+On the street of the Scarlet Shadow, Kagura stopped Hayabusa just after he left home and said: "Hayabusa, I'll go with you!"
+
+As Hayabusa's name left her mouth, the young girl that needed the big brother's help was no more. Whether the oblivious Hayabusa had realized it or not, Kagura had become an all-new person to travel the world with him...
 
 **How much is a boost on Kagura?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -420,7 +412,7 @@ Tier B, #58 of 133 heroes and #14 among mages. The tier counts how often the her
 
 What is the best build for Kagura?
 
-The most popular ranked build: Genius Wand, Divine Glaive and Lightning Truncheon as core items, the Assassin emblem with Rupture, Bargain Hunter and Lethal Ignition, and Flameshot. It wins 54.71% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 54.71% of matches.
 
 When was Kagura last changed?
 

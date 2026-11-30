@@ -1,5 +1,5 @@
 ---
-title: "Фанни MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 43,00% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 1,6%
 
+Мифическая слава, 7 дней
+
+-   [**№46**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Фанни[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,39 @@ B
 4.  **42,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Фанни[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+
+### С кем Фанни выигрывает чаще
+
+-   [![](/images/heroes/joy.webp)Джой+2,9%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/natan.webp)Натан+2,0%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/bruno.webp)Бруно+1,8%](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
-### Места в рейтингах
+## Сборка на Фанни
 
--   [Лучшие лесники MLBB**12 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**10 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1ранний темпСборка 2ловляСборка 3живучесть, вампиризм
 
-## Сборка
+### Лес · ранний темп
 
-Сборка 1Сборка 2Сборка 3
+11 270 золота · патч 2.2.23
 
-Победы
-
-47,9%
-
-Выбор
-
-2,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
@@ -125,108 +119,22 @@ B
     Смертельное воспламенение
 
 
-Победы
-
-44,8%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20005.webp)
+### Лес · ловля
 
-Эмблема убийцы
+11 820 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-45,4%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
@@ -242,9 +150,144 @@ B
 
     Кровавое пиршество
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Нечестивая ярость
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · живучесть, вампиризм
+
+11 320 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Фанни
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **10,0**KDA
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **8,0**KDA
+
+-   **Raizen**Smart Omega
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **2,5**KDA
+
+-   **Kairi**ONIC
+
+    MPL Индонезия, сезон 1817 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **7,5**KDA
+
+-   **Maykidss**GEEK
+
+    MPL Индонезия, сезон 1811 октября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **12,0**KDA
+
+-   **Kayn**Twisted Minds PH
+
+    MPL Филиппины, сезон 1811 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **5,5**KDA
 
 
 ## Как играть за Фанни
@@ -271,14 +314,12 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 47,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **34,5**10–12
-2.  **40,4**12–14
-3.  **42,6**14–16
-4.  **45,9**16–18
-5.  **46,4**18–20
-6.  **47,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **34,5**10–12 мин
+2.  **40,4**12–14 мин
+3.  **42,6**14–16 мин
+4.  **45,9**16–18 мин
+5.  **46,4**18–20 мин
+6.  **47,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -340,17 +381,24 @@ B
 
 [![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
+### С кем Фанни выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/joy.webp)Джой+2,9%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/natan.webp)Натан+2,0%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/bruno.webp)Бруно+1,8%](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
+
 ## Скины Фанни
 
 [![](/images/skins/cards/fanny/p-ace-fanny.webp)Фанни P.ACEДелюкс · 2025](https://boostmlbb.ru/skins/fanny/p-ace-fanny.html)[![](/images/skins/cards/fanny/mikasa.webp)МикасаГрандиозный · 2023](https://boostmlbb.ru/skins/fanny/mikasa.html)[![](/images/skins/cards/fanny/heart-afloat.webp)Парящее сердцеДелюкс · 2022](https://boostmlbb.ru/skins/fanny/heart-afloat.html)[![](/images/skins/cards/fanny/blade-of-kibou.webp)Клинок надеждыГрандиозный · 2022](https://boostmlbb.ru/skins/fanny/blade-of-kibou.html)[![](/images/skins/cards/fanny/imperial-warrior.webp)Имперская вои­тельницаОбычный · 2021](https://boostmlbb.ru/skins/fanny/imperial-warrior.html)[![](/images/skins/cards/fanny/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2020](https://boostmlbb.ru/skins/fanny/christmas-carnival.html)[![](/images/skins/cards/fanny/lightborn-ranger.webp)Рождённая светом: РейнджерДелюкс · 2019](https://boostmlbb.ru/skins/fanny/lightborn-ranger.html)[![](/images/skins/cards/fanny/lifeguard.webp)Спаса­тельницаИсключительный · 2019](https://boostmlbb.ru/skins/fanny/lifeguard.html)[![](/images/skins/cards/fanny/royal-cavalry.webp)Коро­левская кавалерияИсключительный · 2018](https://boostmlbb.ru/skins/fanny/royal-cavalry.html)[![](/images/skins/cards/fanny/skylark.webp)ЖаворонокИзысканный · 2018](https://boostmlbb.ru/skins/fanny/skylark.html)[![](/images/skins/cards/fanny/punk-princess.webp)Принцесса-панкОбычный · 2017](https://boostmlbb.ru/skins/fanny/punk-princess.html)[![](/images/skins/cards/fanny/campus-youth.webp)СтуденткаОбычный · 2016](https://boostmlbb.ru/skins/fanny/campus-youth.html)
 
 [Все 13 скинов Фанни: цены и как получить](https://boostmlbb.ru/skins/fanny.html)
 
-## История
+## История Фанни
 
-> Танцующая с клинками на поле боя.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Fanny)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=17)
+Танцующая с клинками на поле боя.
 
 **Сколько стоит буст на герое «Фанни»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -380,4 +428,4 @@ B
 
 Какая сборка на Фанни лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Злобный рык» и «Золотой метеор», эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение» и заклинание «Возмездие». С ней выигрывают 47,94% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Злобный рык», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Золотой метеор» выигрывают 47,94% матчей.

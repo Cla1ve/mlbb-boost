@@ -1,5 +1,5 @@
 ---
-title: "Бруно MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 54,59% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
@@ -27,9 +27,25 @@ A
 
 0,6%
 
+Мифическая слава, 7 дней
+
+-   [**№23**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№3**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Бруно[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+3.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,108 @@ A
 4.  **53,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **54,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_▲_БаффГерой изменён вслед за правкой характеристик и затрат маны у стрелков.](https://boostmlbb.ru/patches/2-1-67.html#bruno)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
-### Места в рейтингах
+## Сборка на Бруно
 
--   [Лучшие стрелки MLBB**3 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1стандартСборка 2живучесть, вампиризмСборка 3против взрывного урона
 
-## Сборка
+### Золото · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 160 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
-61,6%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20012.webp)
 
-5,1%
+Эмблема стрелка
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/1211.webp)
 
--   [
+    Фатальность
 
-    ![](/images/mlbb/items/3002.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Когти Хааса
+    Мастер-убийца
 
+-   ![](/images/mlbb/talents/132.webp)
 
+    Квантовый заряд
 
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · живучесть, вампиризм
+
+11 310 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Золото · против взрывного урона
+
+11 040 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
 
 #### Эмблема и таланты
 
@@ -115,135 +178,112 @@ A
 
     Фатальность
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Охотник за скидками
+    Стойкость
 
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
 
-
-Победы
-
-59,6%
-
-Выбор
-
-4,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20060.webp)Эгида
+![](/images/mlbb/spells/20060.webp)
 
-#### Эмблема и таланты
+Эгида
 
-![](/images/mlbb/emblems/20012.webp)
+### Сборки профи на Бруно
 
-Эмблема стрелка
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/1211.webp)
+-   **Zeonn**NAVI
 
-    Фатальность
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
--   ![](/images/mlbb/talents/521.webp)
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
 
-    Мастер-убийца
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
 
--   ![](/images/mlbb/talents/132.webp)
+    **7,0**KDA
 
-    Квантовый заряд
+-   **Zeonn**NAVI
 
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
 
-Победы
+    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
 
-59,1%
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
 
-Выбор
+    **7,0**KDA
 
-4,2%
+-   **Savero**ONIC PH
 
-#### Основные предметы
+    MPL Филиппины, сезон 1823 октября 2026
 
--   [
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
 
-    ![](/images/mlbb/items/3002.webp)
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
-    Когти Хааса
+    **1,0**KDA
 
+-   **Cull**Smart Omega
 
+    MPL Филиппины, сезон 1821 октября 2026
 
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
 
-    ![](/images/mlbb/items/3003.webp)
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
-    Ярость берсерка
+    **11,0**KDA
 
+-   **Cull**Smart Omega
 
+    MPL Филиппины, сезон 1821 октября 2026
 
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
 
-    ![](/images/mlbb/items/3015.webp)
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
-    Губительный пулемет
+    **5,0**KDA
 
+-   **Teddy**Team Liquid PH
 
+    MPL Филиппины, сезон 1820 сентября 2026
 
-    ](https://boostmlbb.ru/items/malefic-gun.html)
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
 
-#### Заклинание
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Мастер-убийца](/images/mlbb/talents/521.webp "Мастер-убийца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
+    **7,0**KDA
 
 
 ## Как играть за Бруно
@@ -274,14 +314,12 @@ A
 
 Сила ровная всю игру, от 52,9% до 55,4%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **52,9**10–12
-2.  **53,8**12–14
-3.  **55,1**14–16
-4.  **55,4**16–18
-5.  **55,1**18–20
-6.  **53,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,9**10–12 мин
+2.  **53,8**12–14 мин
+3.  **55,1**14–16 мин
+4.  **55,4**16–18 мин
+5.  **55,1**18–20 мин
+6.  **53,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -361,17 +399,24 @@ A
 
 [![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
+### С кем Бруно выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+3,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,0%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/fanny.webp)Фанни+1,8%](https://boostmlbb.ru/heroes/fanny.html)
+
 ## Скины Бруно
 
 [![](/images/skins/cards/bruno/the-purifier.webp)ОчистительИзысканный · 2026](https://boostmlbb.ru/skins/bruno/the-purifier.html)[![](/images/skins/cards/bruno/street-hype.webp)Уличный хайпИсключительный · 2024](https://boostmlbb.ru/skins/bruno/street-hype.html)[![](/images/skins/cards/bruno/neymar-jr.webp)Неймар-младшийИсключительный · 2022](https://boostmlbb.ru/skins/bruno/neymar-jr.html)[![](/images/skins/cards/bruno/halo-striker.webp)Нападающий HaloДелюкс · 2022](https://boostmlbb.ru/skins/bruno/halo-striker.html)[![](/images/skins/cards/bruno/firebolt.webp)Огненный разрядГрандиозный · 2020](https://boostmlbb.ru/skins/bruno/firebolt.html)[![](/images/skins/cards/bruno/the-falcon.webp)СоколИсключительный · 2020](https://boostmlbb.ru/skins/bruno/the-falcon.html)[![](/images/skins/cards/bruno/street-football.webp)Уличный футболОбычный · 2018](https://boostmlbb.ru/skins/bruno/street-football.html)[![](/images/skins/cards/bruno/best-dj.webp)Лучший диджейИсключительный · 2016](https://boostmlbb.ru/skins/bruno/best-dj.html)[![](/images/skins/cards/bruno/vanguard-elite.webp)Элита авангардаОбычный · 2016](https://boostmlbb.ru/skins/bruno/vanguard-elite.html)
 
 [Все 9 скинов Бруно: цены и как получить](https://boostmlbb.ru/skins/bruno.html)
 
-## История
+## История Бруно
 
-> Капитан Рейнджеров Эрудитио, вернувшийся на "поле" благодаря передовым протезам.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Bruno)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=12)
+Капитан Рейнджеров Эрудитио, вернувшийся на "поле" благодаря передовым протезам.
 
 **Сколько стоит буст на герое «Бруно»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -401,7 +446,7 @@ A
 
 Какая сборка на Бруно лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Когти Хааса», «Ярость берсерка» и «Губительный пулемет», эмблема бойца с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 61,61% матчей.
+Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 61,61% матчей.
 
 Когда последний раз меняли Бруно?
 

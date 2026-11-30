@@ -1,5 +1,5 @@
 ---
-title: "Eudora MLBB: build, combos and counters | MLBB Boost"
+title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
 description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.15% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 32.8%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#16**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#2**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Eudora build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16a**October 14, 2026_▼_NerfEudora was too oppressive in the early to mid game, so we've slightly reduced her Ultimate's damage at all levels.](https://boostmlbb.ru/en/patches/2-2-16a.html#eudora)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
-### Places in the rankings
+## Eudora build
 
--   [Best MLBB mages**4 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**2 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1burst, pick-offBuild 2control, teamfightsBuild 3anti burst
 
-## Build
+### Mid · burst, pick-off
 
-Build 1Build 2Build 3
+11,840 gold · patch 2.2.23
 
-Win rate
-
-54.1%
-
-Pick rate
-
-6.2%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Blood Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 
 #### Emblem and talents
 
@@ -125,53 +116,64 @@ Assassin
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-56.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-4.2%
+### Mid · control, teamfights
 
-#### Core items
+12,090 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Assassin
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · anti burst
+
+11,720 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -186,65 +188,104 @@ Assassin
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-55.3%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
+Purify
 
-3.8%
+### Pro Eudora builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Hijumee**AE
 
-    ![](/images/mlbb/items/3111.webp)
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
 
-    Genius Wand
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
 
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
+    **3.8**KDA
 
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
+-   **Hijumee**AE
 
-    ![](/images/mlbb/items/3105.webp)
+    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
 
-    Glowing Wand
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
 
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
+    **4.0**KDA
 
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
+-   **Hadji**Team Falcons
 
-    ![](/images/mlbb/items/3110.webp)
+    MPL Philippines Season 18October 23, 2026
 
-    Lightning Truncheon
+    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
 
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
+    **3.7**KDA
 
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   **Yue**Aurora Gaming
 
-#### Spell
+    MPL Philippines Season 18October 23, 2026
 
-![](/images/mlbb/spells/20100.webp)Flicker
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
 
-#### Emblem and talents
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
-![](/images/mlbb/emblems/20005.webp)
+    **3.5**KDA
 
-Assassin
+-   **Yue**Aurora Gaming
 
--   ![](/images/mlbb/talents/511.webp)
+    MPL Philippines Season 18October 22, 2026
 
-    Rupture
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
 
--   ![](/images/mlbb/talents/121.webp)
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
-    Wilderness Blessing
+    **3.8**KDA
 
--   ![](/images/mlbb/talents/631.webp)
+-   **Octa**DEWA
 
-    Lethal Ignition
+    MPL Indonesia Season 18October 17, 2026
+
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
+    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
+
+    **3.2**KDA
 
 
 ## How to play Eudora
@@ -272,14 +313,12 @@ During the laning phase, start with Eudora's 2nd Skill to stun the enemy hero an
 
 Stronger early: 50.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **50.7**10–12
-2.  **50.7**12–14
-3.  **50.6**14–16
-4.  **49.9**16–18
-5.  **49.2**18–20
-6.  **49.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **50.7**10–12 min
+2.  **50.7**12–14 min
+3.  **50.6**14–16 min
+4.  **49.9**16–18 min
+5.  **49.2**18–20 min
+6.  **49.4**20+ min
 
 ### Level-up priority
 
@@ -315,9 +354,9 @@ Skill 2
 
 Cooldown **11 Mana Cost: 80 s**
 
-Eudora hurls an orb of lightning at the target enemy, reducing their by 10 for 1.8s, dealing 300 (+50% Total Magic Power) Magic Damage, and stunning them for 1s.
+Eudora hurls an orb of lightning at the target enemy, reducing their Magic Defense by 10 for 1.8s, dealing 300 (+50% Total Magic Power) Magic Damage, and stunning them for 1s.
 
-If the target is affected by Superconductor, the lightning orb reduces nearby enemies' , deals AOE damage centered on the target, and stuns all nearby enemies.
+If the target is affected by Superconductor, the lightning orb reduces nearby enemies' Magic Defense, deals AOE damage centered on the target, and stuns all nearby enemies.
 
 Ultimate
 
@@ -413,17 +452,58 @@ A mentor of the Magic Academy who excels at mastering thunder power. For the Eud
 
 [![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
+### Best teammates for Eudora
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harley.webp)Harley+1.7%](https://boostmlbb.ru/en/heroes/harley.html)
+
 ## Eudora skins
 
 [![](/images/skins/cards/eudora/midnight-s-allure.webp)Midnight's AllureDeluxe · 2026](https://boostmlbb.ru/en/skins/eudora/midnight-s-allure.html)[![](/images/skins/cards/eudora/atomic-pop-eudora.webp)Atomic Pop EudoraDeluxe · 2023](https://boostmlbb.ru/en/skins/eudora/atomic-pop-eudora.html)[![](/images/skins/cards/eudora/cosmic-voyage.webp)Cosmic VoyageExceptional · 2022](https://boostmlbb.ru/en/skins/eudora/cosmic-voyage.html)[![](/images/skins/cards/eudora/countess-scarlet.webp)Countess ScarletCommon · 2020](https://boostmlbb.ru/en/skins/eudora/countess-scarlet.html)[![](/images/skins/cards/eudora/vivo-selfie-goddess.webp)Vivo Selfie GoddessExceptional · 2017](https://boostmlbb.ru/en/skins/eudora/vivo-selfie-goddess.html)[![](/images/skins/cards/eudora/emerald-enchantress.webp)Emerald EnchantressExquisite · 2017](https://boostmlbb.ru/en/skins/eudora/emerald-enchantress.html)[![](/images/skins/cards/eudora/christmas-carnival.webp)Christmas CarnivalExceptional · 2016](https://boostmlbb.ru/en/skins/eudora/christmas-carnival.html)[![](/images/skins/cards/eudora/flame-red-lips.webp)Flame Red LipsCommon · 2016](https://boostmlbb.ru/en/skins/eudora/flame-red-lips.html)
 
 [All 8 Eudora skins: prices and how to get them](https://boostmlbb.ru/en/skins/eudora.html)
 
-## Lore
+## Eudora story
 
-> The elven mage who commands lightning at her fingertips to pierce prejudice and illuminate the path forward.
+> You should be ashamed for not trusting yourself.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Eudora)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=15)
+The elven mage who commands lightning at her fingertips to pierce prejudice and illuminate the path forward.
+
+Although they have been integrating into human civilization for many years, and their appearance and habits are becoming closer to those of humans, many Moniyans still hold hostility and wariness toward the Light Elves. It was in a village of such racial tension that Eudora grew up.
+
+Due to its proximity to the Monastery of Light, most of the people in this village followed the outdated teachings of the monastery, and were unfriendly toward the Light Elves. The prejudices of the older generation also affected the children of the village, and Eudora was bullied and reviled by her peers for her unusual eyes and sharp ears for as long as she could remember, which led to her developing into a sensitive and withdrawn young Elf. She had no friends, and her only companion was a humble Silver Song flower.
+
+Lonely little Eudora would sit beside this flower for hours on end, sharing all her woes and joys with it.
+
+However, her only friend was eventually destroyed by the cruel children of the village. A group of boys, who often teased Eudora, spied Eudora talking to her floral friend one day and uprooted it on a cloudy afternoon, then bragged about it to anyone who would listen. When Eudora saw what they had done, she could no longer hold back her emotions. All the years of indignation and abuse gushed from her body in the form of pure rage, condensed into the power of lightning, and she almost flattened the surrounding houses.
+
+This was the awakening of Eudora's latent magic power, but because of this incident, her family had to leave the village and find a new home.
+
+Eudora carried the burden of this painful memory with her as she grew up, and this emotional imbalance eventually became a huge obstacle in her struggle to control her magical power. Whenever anyone tried to insult her on the basis of her appearance, the magic power in Eudora's body spiraled out of control, leaving her family with no choice but to move on to find another home.
+
+This nomadic lifestyle of theirs finally came to an end when they arrived in Northern Moniyan. A tutor from the Academy of Magic, named Theresa, discovered Eudora's magical talent and decided to bring her to the school to commence her formal education in the arcane arts. Although she did not want to be separated from her family, Eudora gladly accepted Theresa's invitation and enrolled at the Academy of Magic, becoming an apprentice of the Ulturia School.
+
+Under Theresa's guidance, Eudora absorbed all manner of magical knowledge, and soon mastered the most powerful magic Theresa had to teach her. As time passed, she gradually grew from a young apprentice to one of the most outstanding magic instructors of the Ulturia School. She grew her hair long in an attempt to hide her Elven ears. Even though she was respected by all who knew her, the scars of her youth still lurked in her heart.
+
+When Eudora's mentor Theresa, head of the Ulturia School, was about to retire, she announced to the public that Eudora would be taking over. But unexpectedly, this decision aroused great controversy. Never in the history of the Academy of Magic had an Elf ever served as the head of a magic school and entered the academic committee. Many even believed that this was a betrayal of the great prophet.
+
+All this time, Eudora had believed that she would never be subject to prejudice at the hands of the Academy of Magic, but the doubts that surfaced upon the announcement of this news threw her heart into turmoil. The shadow of her childhood was cast over her again. Huge lightning balls, bearing her heavy memories, crashed onto the floor, putting an abrupt end to the handover ceremony and all the confidence Eudora had tried to build over the years.
+
+She decided to relinquish her appointed role as the head of the Ulturia School and was prepared to leave the Academy of Magic and seek a new home where she could live free from prejudice. But Theresa stopped Eudora in her tracks and gave her a Truesight Mirror that allowed her to see her true self.
+
+"Only that which you care about can truly hurt you."
+
+"You care about your race, you care about your appearance... and so you care about what the others say."
+
+Eudora stood before the mirror for a day and a night. Those nightmarish childhood experiences and all the doubts surrounding the handover ceremony emerged from her one by one. The light in her eyes shone brightly, the electricity within her surging with no end in sight. Just as she was on the verge of exploding, it slowly dissipated, and all that remained when she looked in the mirror once more was the calm, pointy-eared Elf she had been running from.
+
+She now knew herself, and had finally learned to face herself with peace in her heart.
+
+Eudora cut her long hair, which she had been growing for many years, and raised her Elven ears high and proud. She vowed to return to Ulturia School and tell all those who could not accept her: I know who I am, and you will one day find out who I am going to become.
 
 **How much is a boost on Eudora?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -453,7 +533,7 @@ Tier A, #16 of 133 heroes and #4 among mages. The tier counts how often the hero
 
 What is the best build for Eudora?
 
-The most popular ranked build: Sky Piercer, Genius Wand and Blood Wings as core items, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition, and Flicker. It wins 54.12% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Sky Piercer, Genius Wand and Blood Wings first win 54.12% of matches.
 
 When was Eudora last changed?
 

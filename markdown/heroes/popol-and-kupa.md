@@ -1,5 +1,5 @@
 ---
-title: "Пополь и Купа MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 49,02% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,6%
 
+Мифическая слава, 7 дней
+
+-   [**№111**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Пополя и Купу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+4.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ C
 4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#popol-and-kupa)[**Патч 2.2.23**11 ноября 2026_✦_РевампОсобенность героя: стрелок, который сражается вместе с Купой и контролирует поле боя ловушками. Ревамп решает такие проблемы и улучшает игру за Пополя и Купу:](https://boostmlbb.ru/patches/2-2-23.html#popol-and-kupa)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
-### Места в рейтингах
+## Сборка на Пополя и Купу
 
--   [Лучшие лесники MLBB**31 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие стрелки MLBB**21 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1ловляСборка 2ловляСборка 3живучесть
 
-## Сборка
+### Лес · ловля
 
-Сборка 1Сборка 2Сборка 3
+11 830 золота · патч 2.2.23
 
-Победы
-
-52,9%
-
-Выбор
-
-5,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-Победы
-
-54,8%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3008.webp)
-
-    Клинок отчаяния
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-despair.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +116,22 @@ C
     Квантовый заряд
 
 
-Победы
-
-54,2%
-
-Выбор
-
-2,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Трезубец
-
-
-
-    ](https://boostmlbb.ru/items/sea-halberd.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Золото · ловля
+
+11 780 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +151,48 @@ C
 
     Квантовый заряд
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · живучесть
+
+11 900 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Пополя и Купу
 
@@ -274,14 +221,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 51,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,1**10–12
-2.  **46,3**12–14
-3.  **45,6**14–16
-4.  **48,1**16–18
-5.  **49,7**18–20
-6.  **51,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **49,1**10–12 мин
+2.  **46,3**12–14 мин
+3.  **45,6**14–16 мин
+4.  **48,1**16–18 мин
+5.  **49,7**18–20 мин
+6.  **51,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -346,7 +291,7 @@ C
 
 Пополь и Купа переходят в состояние "Ярости" на 9 сек.
 
-В это время Купа принимает форму альфа-волка. макс. ОЗ, а также усиливая другие свои навыки.
+В это время Купа принимает форму альфа-волка, сразу полностью восстанавливая ОЗ и получая доп. макс. ОЗ, а также усиливая другие свои навыки.
 
 ## Изменения Пополя и Купы в патчах
 
@@ -444,17 +389,24 @@ C
 
 [![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
+### С кем Пополь и Купа выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/layla.webp)Лейла+2,7%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Лесли+2,5%](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/wanwan.webp)Ванван+2,3%](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+2,3%](https://boostmlbb.ru/heroes/granger.html)
+
 ## Скины Пополя и Купы
 
 [![](/images/skins/cards/popol-and-kupa/proto-hunter.webp)Протоо­хотникИсключительный · 2025](https://boostmlbb.ru/skins/popol-and-kupa/proto-hunter.html)[![](/images/skins/cards/popol-and-kupa/spirit-of-the-brush.webp)Дух кистиИзысканный · 2023](https://boostmlbb.ru/skins/popol-and-kupa/spirit-of-the-brush.html)[![](/images/skins/cards/popol-and-kupa/trouble-makers.webp)Возму­тители спо­койствияИсключительный · 2022](https://boostmlbb.ru/skins/popol-and-kupa/trouble-makers.html)[![](/images/skins/cards/popol-and-kupa/soundwave-ravage.webp)Саундвейв и РэвиджГрандиозный · 2022](https://boostmlbb.ru/skins/popol-and-kupa/soundwave-ravage.html)[![](/images/skins/cards/popol-and-kupa/tribal-howl.webp)Вой племениОбычный · 2020](https://boostmlbb.ru/skins/popol-and-kupa/tribal-howl.html)[![](/images/skins/cards/popol-and-kupa/hunting-pals.webp)Друзья-охотникиОбычный · 2020](https://boostmlbb.ru/skins/popol-and-kupa/hunting-pals.html)
 
 [Все 6 скинов Пополя и Купы: цены и как получить](https://boostmlbb.ru/skins/popol-and-kupa.html)
 
-## История
+## История Пополя и Купы
 
-> Мальчик и ледяной волк — компаньоны, которые отлично понимают друг друга.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Popol-and-Kupa)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=94)
+Мальчик и ледяной волк — компаньоны, которые отлично понимают друг друга.
 
 **Сколько стоит буст на герое «Пополь и Купа»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -484,7 +436,7 @@ C
 
 Какая сборка на Пополя и Купу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Трезубец», «Говорящий с ветром» и «Клинок отчаяния», эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 52,91% матчей.
+Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Трезубец», «Золотой метеор», «Клинок отчаяния» и «Копье Великого дракона»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Трезубец», «Говорящий с ветром» и «Клинок отчаяния» выигрывают 52,91% матчей.
 
 Когда последний раз меняли Пополя и Купу?
 

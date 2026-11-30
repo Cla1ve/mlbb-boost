@@ -1,5 +1,5 @@
 ---
-title: "Селена MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Селена MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 48,35% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/selena.html
 language: ru
@@ -27,9 +27,27 @@ A
 
 3,4%
 
+Мифическая слава, 7 дней
+
+-   [**№25**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№8**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№6**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Селену[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,63 +67,36 @@ A
 4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Селену[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_▼_НерфГерой изменён вслед за правкой затрат маны у магов.](https://boostmlbb.ru/patches/2-1-61.html#selena)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
-### Места в рейтингах
+## Сборка на Селену
 
--   [Лучшие маги MLBB**8 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие убийцы MLBB**4 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие мидеры MLBB**6 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1взрывной урон, ловляСборка 2живучесть, контрольСборка 3Поощрение, ловля
 
-## Сборка
+### Мид · взрывной урон, ловля
 
-Сборка 1Сборка 2Сборка 3
+12 240 золота · патч 2.2.23
 
-Победы
-
-53,2%
-
-Выбор
-
-4,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -126,47 +117,58 @@ A
     Смертельное воспламенение
 
 
-Победы
+#### Заклинание
 
-57,3%
+![](/images/mlbb/spells/20100.webp)
 
-Выбор
+Вспышка
 
-4,1%
+### Мид · живучесть, контроль
 
-#### Основные предметы
+10 970 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
-    ![](/images/mlbb/items/3106.webp)
+#### Эмблема и таланты
 
-    Старлиумовая коса
+![](/images/mlbb/emblems/20006.webp)
 
+Эмблема мага
 
+-   ![](/images/mlbb/talents/611.webp)
 
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
+    Вдохновение
 
-    ![](/images/mlbb/items/3110.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Жезл молний
+    Благословение природы
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Поощрение, ловля
+
+11 970 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -187,65 +189,44 @@ A
     Смертельное воспламенение
 
 
-Победы
-
-54,4%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
+Вспышка
 
-![](/images/mlbb/emblems/20006.webp)
+### Сборки профи на Селену
 
-Эмблема мага
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/611.webp)
+-   **Sionnn**Twisted Minds PH
 
-    Вдохновение
+    MPL Филиппины, сезон 1811 октября 2026
 
--   ![](/images/mlbb/talents/621.webp)
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
 
-    Охотник за скидками
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
 
--   ![](/images/mlbb/talents/132.webp)
+    **10,0**KDA
 
-    Квантовый заряд
+-   **Sionnn**Twisted Minds PH
+
+    MPL Филиппины, сезон 1811 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **4,0**KDA
 
 
 ## Как играть за Селену
@@ -274,14 +255,12 @@ A
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,2**10–12
-2.  **48,9**12–14
-3.  **49,4**14–16
-4.  **49,4**16–18
-5.  **48,8**18–20
-6.  **49,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **46,2**10–12 мин
+2.  **48,9**12–14 мин
+3.  **49,4**14–16 мин
+4.  **49,4**16–18 мин
+5.  **48,8**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -333,7 +312,7 @@ A
 
 Перезарядка **5.5 с**
 
-**Пассивный:** Селена получает 5 .
+**Пассивный:** Селена получает 5 маг. сила.
 
 **Активный:** Селена переходит в форму Бездны и получает 20% скорости передвижения на 0.8 сек. Это также немедленно сбрасывает перезарядку навыков "Пожиратель душ" и "Гаррота".
 
@@ -363,17 +342,24 @@ A
 
 [![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
+### С кем Селена выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,7%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,4%](https://boostmlbb.ru/heroes/zhask.html)
+
 ## Скины Селены
 
 [![](/images/skins/cards/selena/silverbolt-raiko.webp)Райко Серебряная МолнияГрандиозный · 2026](https://boostmlbb.ru/skins/selena/silverbolt-raiko.html)[![](/images/skins/cards/selena/curse-of-cinder.webp)Пепельное проклятиеГрандиозный · 2025](https://boostmlbb.ru/skins/selena/curse-of-cinder.html)[![](/images/skins/cards/selena/lady-vengeance.webp)Леди МестьГрандиозный · 2021](https://boostmlbb.ru/skins/selena/lady-vengeance.html)[![](/images/skins/cards/selena/gothic-curse.webp)Готическое проклятиеОбычный · 2021](https://boostmlbb.ru/skins/selena/gothic-curse.html)[![](/images/skins/cards/selena/s-t-u-n-selena.webp)Селена S.T.U.N.Делюкс · 2021](https://boostmlbb.ru/skins/selena/s-t-u-n-selena.html)[![](/images/skins/cards/selena/thunder-flash.webp)Громовая вспышкаИзысканный · 2020](https://boostmlbb.ru/skins/selena/thunder-flash.html)[![](/images/skins/cards/selena/double-identity.webp)Двойная личностьИсключительный · 2019](https://boostmlbb.ru/skins/selena/double-identity.html)[![](/images/skins/cards/selena/gemini-shadow.webp)Близнецы: ТеньДелюкс · 2019](https://boostmlbb.ru/skins/selena/gemini-shadow.html)[![](/images/skins/cards/selena/virus.webp)ВирусДелюкс · 2019](https://boostmlbb.ru/skins/selena/virus.html)[![](/images/skins/cards/selena/wasp-queen.webp)Королева осОбычный · 2018](https://boostmlbb.ru/skins/selena/wasp-queen.html)
 
 [Все 10 скинов Селены: цены и как получить](https://boostmlbb.ru/skins/selena.html)
 
-## История
+## История Селены
 
-> Темная эльфийка, покоренная Бездной.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/selena)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=63)
+Темная эльфийка, покоренная Бездной.
 
 **Сколько стоит буст на герое «Селена»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -403,7 +389,7 @@ A
 
 Какая сборка на Селену лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Старлиумовая коса», «Пылающий жезл» и «Фонарь желаний», эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 53,21% матчей.
+Полная сборка: «Магические ботинки», «Жезл молний», «Фонарь желаний», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Старлиумовая коса», «Пылающий жезл» и «Фонарь желаний» выигрывают 53,21% матчей.
 
 Когда последний раз меняли Селену?
 

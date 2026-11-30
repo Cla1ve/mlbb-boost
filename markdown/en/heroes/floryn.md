@@ -1,5 +1,5 @@
 ---
-title: "Floryn MLBB: build, combos and counters | MLBB Boost"
+title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
 description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 53.95% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 14.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#31**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Floryn build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
+2.  [![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+3.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,122 +65,36 @@ Ban rate
 4.  **54.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Floryn[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▲_BuffOptimized the Mana Cost of her skills.](https://boostmlbb.ru/en/patches/2-1-88.html#floryn)
 
 ### More supports on this lane
 
 [![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
-### Places in the rankings
+## Floryn build
 
--   [Best MLBB roamers**10 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1FavorBuild 2anti healing, durabilityBuild 3late game, utility
 
-## Build
+### Roam · Favor
 
-Build 1Build 2Build 3
+9,740 gold · patch 2.2.23
 
-Win rate
-
-53.9%
-
-Pick rate
-
-24.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/10001.webp)
-
-    Lantern of Hope
-
-
-
-    ](https://boostmlbb.ru/en/items/lantern-of-hope.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Focusing Mark
-
-
-Win rate
-
-55.0%
-
-Pick rate
-
-9.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/10001.webp)
-
-    Lantern of Hope
-
-
-
-    ](https://boostmlbb.ru/en/items/lantern-of-hope.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
+2.  [_2_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -185,47 +115,22 @@ Support
     Focusing Mark
 
 
-Win rate
+#### Battle spell
 
-55.4%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-9.0%
+### Roam · anti healing, durability
 
-#### Core items
+8,490 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/10001.webp)
-
-    Lantern of Hope
-
-
-
-    ](https://boostmlbb.ru/en/items/lantern-of-hope.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Flask of the Oasis
-
-
-
-    ](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Fleeting Time
-
-
-
-    ](https://boostmlbb.ru/en/items/fleeting-time.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20050.webp)Revitalize
+1.  [_1_![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
 
 #### Emblem and talents
 
@@ -237,14 +142,56 @@ Support
 
     Inspire
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Wilderness Blessing
+    Pull Yourself Together
 
 -   ![](/images/mlbb/talents/831.webp)
 
     Focusing Mark
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Roam · late game, utility
+
+9,720 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
+2.  [_2_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ## How to play Floryn
 
@@ -269,14 +216,12 @@ In the laning phase, use Floryn's 2nd Skill to stun enemies, then follow up with
 
 Stronger early: 58.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.0**10–12
-2.  **56.1**12–14
-3.  **54.1**14–16
-4.  **51.7**16–18
-5.  **49.9**18–20
-6.  **47.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **58.0**10–12 min
+2.  **56.1**12–14 min
+3.  **54.1**14–16 min
+4.  **51.7**16–18 min
+5.  **49.9**18–20 min
+6.  **47.1**20+ min
 
 ### Level-up priority
 
@@ -357,17 +302,74 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 [![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
+### Best teammates for Floryn
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/baxia.webp)Baxia+7.5%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/atlas.webp)Atlas+7.0%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+6.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/kalea.webp)Kalea+6.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+
 ## Floryn skins
 
 [![](/images/skins/cards/floryn/herald-of-autumn.webp)Herald of AutumnGrand · 2026](https://boostmlbb.ru/en/skins/floryn/herald-of-autumn.html)[![](/images/skins/cards/floryn/melody-of-light.webp)Melody of LightExquisite · 2025](https://boostmlbb.ru/en/skins/floryn/melody-of-light.html)[![](/images/skins/cards/floryn/yatai-waitress.webp)Yatai WaitressExceptional · 2024](https://boostmlbb.ru/en/skins/floryn/yatai-waitress.html)[![](/images/skins/cards/floryn/paw-power.webp)Paw PowerCommon · 2023](https://boostmlbb.ru/en/skins/floryn/paw-power.html)[![](/images/skins/cards/floryn/fluffy-dream.webp)Fluffy DreamGrand · 2022](https://boostmlbb.ru/en/skins/floryn/fluffy-dream.html)[![](/images/skins/cards/floryn/springtide.webp)SpringtideCommon · 2021](https://boostmlbb.ru/en/skins/floryn/springtide.html)
 
 [All 6 Floryn skins: prices and how to get them](https://boostmlbb.ru/en/skins/floryn.html)
 
-## Lore
+## Floryn story
 
-> A kind-hearted girl who is determined to spread greenery throughout the world.
+> Let's make the whole world green and lively!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Floryn)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=112)
+A kind-hearted girl who is determined to spread greenery throughout the world.
+
+Belerick stumbled upon the decline of Agelta Drylands during a meander of his many moons ago.
+
+The despair and sorrow almost consumed him, when a blooming little flower suddenly broke into his sight. "There's still life!" Moved by such tenacious vitality, the treant decided to create what was later known as the Oasis at the place.
+
+While creating the Oasis, Belerick unintentionally poured more power into the little flower, and the overflowing energy condensed into a glowing seed. The little flower, however, underwent an even more peculiar transition. It turned into a life form that had never appeared on the Land of Dawn—Floryn.
+
+Since the day she was born, Floryn had never stepped out of the Oasis. The latter isolated her from the harsh environment of the desert, allowing her to live a life carefree. To Floryn, that glowing seed was the only mystery in her peaceful life. She spent the days contemplating the secret of the seed and the nights sleeping in the shade of the leaves. Only explorers and caravans would occasionally visit this undisturbed little world.
+
+Among the caravans that frequented the Oasis, Floryn met a young man with a dazzling smile. He'd tell Floryn fun stories he'd seen or heard on his journey whenever he came to lodge at the Oasis. As their friendship gradually deepened, Floryn's trust in the young man also grew. She showed the young man the glowing seed, hoping the latter could help her solve the puzzle.
+
+At first, the young man helped Floryn look for info about the seed wholeheartedly. As time went by, however, Floryn found the young man was always avoiding her eyes, and he'd change the subject whenever the seed was brought up. Floryn began to worry about the young man's state.
+
+One night, Floryn woke up with a start. She was shocked to find the seed she'd always carried with her had disappeared!
+
+Floryn searched everywhere in the Oasis but to no avail. Torn with anxiety, Floryn went to ask the young man for help, only to discover he'd already left the Oasis with his camel.
+
+A thought that Floryn dreaded to believe came to her mind—could it be him?
+
+Floryn followed the young man's trail out of the Oasis. She wanted to find out the truth.
+
+However, what awaited her was a silent answer from what she saw and heard along the way. It was the first time Floryn had stepped into the desert, and also the first time she'd seen the howling sandstorms and the look of despair on people's faces. Before that, she'd never understood what kind of suffering people outside the Oasis were going through.
+
+When Floryn caught up with the young man in his village, what came into view were cracked farmland, dried wells, famished kids…and those desperate ones who'd stop at nothing to survive.
+
+The young man was slumped in a corner. He'd wanted to sell the seed to feed his family, but he'd never expected that the seed would wither the moment it left Floryn. As a result, those who'd been willing to bid would pay not a single penny.
+
+The young man returned the withered seed to Floryn, ready to take the blame for betraying their friendship.
+
+Floryn, however, didn't say a word.
+
+The experience along the way had given Floryn a glimpse of the young man's predicament. Compared to the sadness of being betrayed by her friend, another even stronger and more complicated emotion was churning in her heart. Driven by this emotion, Floryn wanted badly to do something for the land, to save the people who lived in extreme misery as the young man did.
+
+A surge of magic power swelled from the bottom of Floryn's heart. It flowed through her arm and poured into the seed in her hand. Feeling the power, the once withered seed shone again, and from the light that was a hundred times more dazzling than before popped out a cute and lively little creature!
+
+The little creature leaped into the air and eagerly showed off its miraculous powers: it summoned rain with just a wave of its tail, and new shoots gradually sprouted from where the rain fell. The once lifeless village was surrounded by greenery in mere minutes.
+
+Floryn was stunned by the sight in front of her. She'd never imagined the seed could give birth to such a magical creature, just as she'd never thought she'd ever leave the Oasis. It was only when Floryn's resolve to change the desert resonated with Belerick's will inside the seed did the latter awakened its true power.
+
+Although the little creature born from the seed was still very young, from its limited power Floryn saw infinite possibilities of changing the desert.
+
+"You look like a round drop of dew. I should just call you Dew!"
+
+Dew circled Floryn excitedly, as if it also liked the name.
+
+The changes in the environment brought light back to the villagers' eyes. The young man also promised Floryn he'd never again err from the right path. Biding the young man farewell, Floryn and Dew moved on to their next stop.
+
+Now, thanks to Floryn and Dew's unremitting efforts, the Oasis is expanding at a considerable speed. And this greenery will eventually spread across the entire desert, dispersing all desolation and despair.
 
 **How much is a boost on Floryn?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -397,7 +399,7 @@ Tier B, #31 of 133 heroes and #7 among supports. The tier counts how often the h
 
 What is the best build for Floryn?
 
-The most popular ranked build: Lantern of Hope, Flask of the Oasis and Fleeting Time as core items, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark, and Flicker. It wins 53.86% of matches.
+A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.86% of matches.
 
 When was Floryn last changed?
 

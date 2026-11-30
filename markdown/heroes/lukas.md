@@ -1,5 +1,5 @@
 ---
-title: "Лукас MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,84% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 27,5%
 
+Мифическая слава, 7 дней
+
+-   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Лукаса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Лукаса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#lukas)[**Патч 2.2.23**11 ноября 2026_◆_ИзменёнЛукас — боец, но слишком полагался на сборки в урон и играл скорее как убийца. Мы подняли базовый урон и снизили рост от физической атаки, чтобы защитные сборки стали жизнеспособнее, а стиль — ближе к бойцу.](https://boostmlbb.ru/patches/2-2-23.html#lukas)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Лукаса
 
--   [Лучшие лесники MLBB**9 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие бойцы MLBB**9 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1стандартСборка 2против лечения, живучестьСборка 3вампиризм
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 170 золота · патч 2.2.23
 
-Победы
-
-54,9%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -125,108 +116,22 @@ B
     Временное правление
 
 
-Победы
-
-54,0%
-
-Выбор
-
-2,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20005.webp)
+### Опыт · против лечения, живучесть
 
-Эмблема убийцы
+11 210 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Временное правление
-
-
-Победы
-
-61,9%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)Месть
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -242,9 +147,115 @@ B
 
     Кровавое пиршество
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Временное правление
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · вампиризм
+
+11 150 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Сборки профи на Лукаса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Sanford**Team Liquid PH
+
+    MPL Филиппины, сезон 1824 октября 2026
+
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **0,8**KDA
+
+-   **Sanford**Team Liquid PH
+
+    MPL Филиппины, сезон 1823 октября 2026
+
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **5,0**KDA
+
+-   **Kevinn**TLID
+
+    MPL Индонезия, сезон 189 октября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **8,5**KDA
+
+-   **Jowm**TNC Pro Team
+
+    MPL Филиппины, сезон 189 октября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Перчатки эксперта](/images/mlbb/items/1008.webp "Перчатки эксперта")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **3,0**KDA
 
 
 ## Как играть за Лукаса
@@ -276,14 +287,12 @@ B
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 52,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,8**10–12
-2.  **48,9**12–14
-3.  **50,9**14–16
-4.  **52,0**16–18
-5.  **51,9**18–20
-6.  **51,2**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **44,8**10–12 мин
+2.  **48,9**12–14 мин
+3.  **50,9**14–16 мин
+4.  **52,0**16–18 мин
+5.  **51,9**18–20 мин
+6.  **51,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -313,7 +322,7 @@ B
 
 **Пассивный:** базовые атаки дают "Мощь" (до 2 зарядов), каждый заряд длится 4 сек. "Мощь" усиливает "Комбовспышку".
 
-Лукас расходует всю "Мощь" и высвобождает "Сокрушение", нанося 400 (+60% общей физической атаки) единиц физического урона и восстанавливая 8% от своих при попадании в героя или миньона.
+Лукас расходует всю "Мощь" и высвобождает "Сокрушение", нанося 400 (+60% общей физической атаки) единиц физического урона и восстанавливая 8% от своих ОЗ при попадании в героя или миньона.
 
 **1 заряд:** Лукас ненадолго оглушает цель и вращает свои тонфы, нанося 95 (+25% общей физической атаки) единиц физического урона 3 раза и притягивая врага к себе.
 
@@ -337,7 +346,7 @@ B
 
 **Повторное использование:** выпускает "Взрывную волну" в указанном направлении, которая взрывается при попадании по вражескому герою или по достижении максимальной дальности, нанося 450 (+155% общей физической атаки) единиц физического урона.
 
-**Все показатели:** , , , , скорость атаки и дальность атаки.
+**Все показатели:** ОЗ, физ. атака, физ. защита, маг. защита, скорость атаки и дальность атаки.
 
 ## Изменения Лукаса в патчах
 
@@ -417,17 +426,24 @@ B
 
 [![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
+### С кем Лукас выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/floryn.webp)Флорин+1,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус+1,7%](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра+1,5%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,5%](https://boostmlbb.ru/heroes/dyrroth.html)
+
 ## Скины Лукаса
 
 [![](/images/skins/cards/lukas/naruto-uzumaki.webp)Наруто УзумакиГрандиозный · 2025](https://boostmlbb.ru/skins/lukas/naruto-uzumaki.html)[![](/images/skins/cards/lukas/ardent-roar.webp)Пылкий рёвОбычный · 2024](https://boostmlbb.ru/skins/lukas/ardent-roar.html)
 
 [Все 2 скина Лукаса: цены и как получить](https://boostmlbb.ru/skins/lukas.html)
 
-## История
+## История Лукаса
 
-> Легендарный священный зверь, способный принимать облик непокорного юноши.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/lukas)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=127)
+Легендарный священный зверь, способный принимать облик непокорного юноши.
 
 **Сколько стоит буст на герое «Лукас»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -457,7 +473,7 @@ B
 
 Какая сборка на Лукаса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Топор войны» и «Крылья королевы», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление» и заклинание «Месть». С ней выигрывают 54,85% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Золотой метеор» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 54,85% матчей.
 
 Когда последний раз меняли Лукаса?
 

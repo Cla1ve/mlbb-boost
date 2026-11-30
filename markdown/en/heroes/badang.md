@@ -1,5 +1,5 @@
 ---
-title: "Badang MLBB: build, combos and counters | MLBB Boost"
+title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
 description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.96% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 5.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#43**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#14**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Badang build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,72 @@ Ban rate
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Badang[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.67**April 22, 2026_◆_Adjusted](https://boostmlbb.ru/en/patches/2-1-67.html#badang)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
-### Places in the rankings
+## Badang build
 
--   [Best MLBB fighters**13 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [Best MLBB roamers**14 of 34**](https://boostmlbb.ru/en/heroes/best-roam.html)
+Build 1anti healing, sustainBuild 2durability, control
 
-## Build
+### EXP · anti healing, sustain
 
-Build 1Build 2Build 3
+11,180 gold · patch 2.2.23
 
-Win rate
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-57.5%
+#### Emblem and talents
 
-Pick rate
+![](/images/mlbb/emblems/20007.webp)
 
-1.8%
+Fighter
 
-#### Core items
+-   ![](/images/mlbb/talents/711.webp)
 
--   [
+    Firmness
 
-    ![](/images/mlbb/items/2212.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Thunder Belt
+    Weapons Master
 
+-   ![](/images/mlbb/talents/133.webp)
 
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
+    War Cry
 
 
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
+#### Battle spell
 
-    ![](/images/mlbb/items/3212.webp)
+![](/images/mlbb/spells/20100.webp)
 
-    Chastise Pauldron
+Flicker
 
+### EXP · durability, control
 
+11,160 gold · patch 2.2.23
 
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -116,135 +143,38 @@ Support
 
     Agility
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Wilderness Blessing
+    Pull Yourself Together
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/831.webp)
 
-    Concussive Blast
+    Focusing Mark
 
 
-Win rate
+#### Battle spell
 
-57.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-1.5%
+### Pro Badang builds
 
-#### Core items
+What MPL players bought in recent games.
 
--   [
+-   **Light**Aurora Gaming
 
-    ![](/images/mlbb/items/2212.webp)
+    MPL Philippines Season 18October 11, 2026
 
-    Thunder Belt
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
+    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
 
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
 
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Antique Cuirass
-
-
-
-    ](https://boostmlbb.ru/en/items/antique-cuirass.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-Win rate
-
-57.5%
-
-Pick rate
-
-1.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Thunder Belt
-
-
-
-    ](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Chastise Pauldron
-
-
-
-    ](https://boostmlbb.ru/en/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Demon Hunter Sword
-
-
-
-    ](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
+    **1.8**KDA
 
 
 ## How to play Badang
@@ -273,14 +203,12 @@ In the laning phase, use Badang's 1st Skill to whittle down the enemy's HP. Use 
 
 Even through the game, from 48.2% to 50.2%. Pick fights by your items rather than the clock.
 
-1.  **48.2**10–12
-2.  **49.7**12–14
-3.  **50.2**14–16
-4.  **50.1**16–18
-5.  **49.9**18–20
-6.  **49.7**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **48.2**10–12 min
+2.  **49.7**12–14 min
+3.  **50.2**14–16 min
+4.  **50.1**16–18 min
+5.  **49.9**18–20 min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -346,17 +274,64 @@ Badang is immune to control effects for the duration.
 
 [![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
+### Best teammates for Badang
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/saber.webp)Saber+1.6%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+1.4%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.3%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
+
 ## Badang skins
 
 [![](/images/skins/cards/badang/quantum-commando.webp)Quantum CommandoExceptional · 2026](https://boostmlbb.ru/en/skins/badang/quantum-commando.html)[![](/images/skins/cards/badang/steel-arms.webp)Steel ArmsExceptional · 2025](https://boostmlbb.ru/en/skins/badang/steel-arms.html)[![](/images/skins/cards/badang/sagittarius-seiya.webp)Sagit­tarius SeiyaGrand · 2022](https://boostmlbb.ru/en/skins/badang/sagittarius-seiya.html)[![](/images/skins/cards/badang/pegasus-seiya.webp)Pegasus SeiyaDeluxe · 2022](https://boostmlbb.ru/en/skins/badang/pegasus-seiya.html)[![](/images/skins/cards/badang/ironfists.webp)IronfistsCommon · 2022](https://boostmlbb.ru/en/skins/badang/ironfists.html)[![](/images/skins/cards/badang/fist-of-zen.webp)Fist of ZenExquisite · 2020](https://boostmlbb.ru/en/skins/badang/fist-of-zen.html)[![](/images/skins/cards/badang/leo.webp)LeoDeluxe · 2019](https://boostmlbb.ru/en/skins/badang/leo.html)[![](/images/skins/cards/badang/susanoo.webp)SusanooExceptional · 2018](https://boostmlbb.ru/en/skins/badang/susanoo.html)
 
 [All 8 Badang skins: prices and how to get them](https://boostmlbb.ru/en/skins/badang.html)
 
-## Lore
+## Badang story
 
 > The guardian of Solari Isle who wields the immense power of a sea beast.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/badang)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=77)
+The guardian of Solari Isle who wields the immense power of a sea beast.
+
+Badang, Guardian of Solari Isle, was raised by its tides and storms. When the Tidecaller, a sea beast, fell to the Abyss and was driven mad, Badang rallied the islanders and fought to free it from corruption. In return, he earned the sea beast's recognition and a Gem of Power imbued with its strength. With it, Badang cleansed other corrupted sea creatures and guided Kalea, the proud descendant of the Great Serpent, to claim her own power. The people place their faith in him—not only for the surging might of his fists, but also the unshakable courage in his heart.
+
+Summer lingers on Solari Isle.
+
+Warm, humid winds drift in from the Vonetis Sea. Along the shore, people mend their nets, humming songs as old as the tides. Weathered totems of the Great Serpent stand in quiet watch, while the Tidecaller rises now and then in the distance, its back breaking the surface like a living reef. At harvest time, offerings of fruit and grain are cast into the waters it roams. In return, it calms the waves for the fishing boats and leads the fish to shore.
+
+This is where Badang was raised.
+
+One day, the Tidecaller stopped appearing. In its place, a vast and distorted shape rose from the sea. It struck at every passing boat and lashed out at any soul it saw. The fishermen had no choice but to haul in their nets and abandon the sea. As their stores of grain and fish ran low, the people gathered before the ancient totem at the village gate, offering prayers into the silence. No answer came.
+
+Badang knelt among them. He looked up at the Great Serpent carved upon the totem. Something within him sank, then slowly rose again. He clenched his fists. The truth settled in his heart. The divine would not return. Then they would have to stand on their own.
+
+After days of watching from behind the reefs, he noticed something strange. The creature never came close to the shallow waters, as if held back by an unseen force. Its power was strongest in the deep sea. If there was any chance to bring it down, they would have to bring it ashore.
+
+When he spoke of his plan, silence fell over the people. Only a handful stepped forward to stand with him.
+
+The day that followed would be told in tales for years to come. As the nets tightened in the deep waters, the monster's thrashing shook the sea itself. With each pull, the ropes bit into their hands until blood ran into the water. Badang stood at the front, feet buried in wet sand, pulling with all his might. They could not fail. If they let go, the island will eventually wither and die. Badang's resolve spread through the crowd. One by one, more villagers rushed in from the shore, until at last the creature was dragged onto the beach.
+
+Once on the sand, it was clear that its power was draining away. Twisted horns and fractured limbs began to shed from its body. As the corruption fell away, Badang recognized it—the long-lost Tidecaller. It was no evil monster, but a creature of the sea, bound by a force it could not resist. Only on land, weakened and stripped of the Abyss' influence, did its true form begin to return. Badang felt both shock and clarity: so the strength and courage of humans can do things that even the mighty Tidecaller could not.
+
+The Tidecaller created a gemstone and offered it to Badang. When he held it in his hands, the lacerations on his arms from the rope turned burning hot. Then, a warmth spread from his palms to his shoulders, and a newfound power surged through his fists, vast and relentless like the sea. He bowed toward the creature as it returned to the sea. The gift was not just power, but recognition. Acknowledgment of the courage of humans.
+
+With this strength, he purified the corrupted sea creatures from the surrounding waters. He cracked the earth to release hidden springs during the dry season. He lifted stranded boats back into the sea. People began to trust in him... Ships once again set sail with hope. Children returned to the shore to play. Families waited for boats to come home heavy with fish and free of fear.
+
+During harvest seasons, people still cast fruit and grain into the waters where the Tidecaller roamed. But no longer as offerings for protection. Now they were gestures of respect. A shared understanding between the sea and land, earned through courage.
+
+But the strange corruption did not stop. Mutated sea creatures continued to surge up from the deep. Badang purified them again and again, but the source remained hidden. Only later did he learn the truth from Kadita: this was an ancient evil—the Abyss. She also spoke of a descendant of the Great Serpent, raised under her care, who would arrive at Solari Isle—and who would need Badang's guidance to awaken her power.
+
+Badang hesitated. He was only human. Could he truly guide the power of the Great Serpent?
+
+The Great Serpent, who had once given its life to protect the Vonetis Sea a thousand years ago, was both legend and totem. With sincere respect, Badang received Kalea, its living descendant. Yet she was nothing like what he had imagined. Her strength surpassed that of sea monsters, while her mind was as simple as the tide itself. She was prideful of her lineage, yet quick to help the islanders, fighting alongside Badang without ever stepping back. Over time, Kalea became part of Solari Isle in his eyes—not a descendant of the Great Serpent, but a stubborn girl who never gave up.
+
+Badang did not teach her through words. He simply showed her the way. And in time, under his guidance, Kalea found her own strength. When she understood what it meant to protect others, the power of the Great Serpent finally awakened.
+
+Sails dot the sea. Children chase crabs along the shore. A totem stands at the village entrance. This peace was once protected by the Great Serpent. Now it is guarded by Badang and Kalea, standing side by side. They were the strength and will to protect that had been passed down for thousands of years.
+
+Badang clenched his fist. The power had always been there, within his hands—waiting for the courage in his heart to awaken it.
 
 **How much is a boost on Badang?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -386,7 +361,7 @@ Tier B, #43 of 133 heroes and #13 among fighters. The tier counts how often the 
 
 What is the best build for Badang?
 
-The most popular ranked build: Thunder Belt, Dominance Ice and Chastise Pauldron as core items, the Support emblem with Agility, Wilderness Blessing and Concussive Blast, and Flicker. It wins 57.45% of matches.
+A full build: Warrior Boots, Sea Halberd, Demon Hunter Sword, Corrosion Scythe, Malefic Roar and Immortality, the Fighter emblem with Firmness, Weapons Master and War Cry and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 57.45% of matches.
 
 When was Badang last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Горд MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,86% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№88**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№20**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Горда[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **52,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Горда[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.95**4 августа 2026_▼_НерфНемного снижен его урон в начале и середине матча.](https://boostmlbb.ru/patches/2-1-95.html#gord)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Горда
 
--   [Лучшие маги MLBB**22 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**20 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1живучестьСборка 2контрольСборка 3против взрывного урона
 
-## Сборка
+### Мид · живучесть
 
-Сборка 1Сборка 2Сборка 3
+10 490 золота · патч 2.2.23
 
-Победы
-
-55,9%
-
-Выбор
-
-6,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,58 @@ C
     Нечестивая ярость
 
 
-Победы
+#### Заклинание
 
-57,8%
+![](/images/mlbb/spells/20100.webp)
 
-Выбор
+Вспышка
 
-3,9%
+### Мид · контроль
 
-#### Основные предметы
+10 530 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
-    ![](/images/mlbb/items/3105.webp)
+#### Эмблема и таланты
 
-    Пылающий жезл
+![](/images/mlbb/emblems/20006.webp)
 
+Эмблема мага
 
+-   ![](/images/mlbb/talents/611.webp)
 
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
+    Вдохновение
 
-    ![](/images/mlbb/items/2014.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Пронзающий небеса
+    Благословение природы
 
+-   ![](/images/mlbb/talents/131.webp)
 
+    Нечестивая ярость
 
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона
+
+10 320 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -186,66 +188,11 @@ C
     Нечестивая ярость
 
 
-Победы
-
-56,6%
-
-Выбор
-
-3,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
+Очищение
 
 ## Как играть за Горда
 
@@ -271,14 +218,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 55,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,0**10–12
-2.  **53,7**12–14
-3.  **52,7**14–16
-4.  **52,5**16–18
-5.  **51,8**18–20
-6.  **50,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **55,0**10–12 мин
+2.  **53,7**12–14 мин
+3.  **52,7**14–16 мин
+4.  **52,5**16–18 мин
+5.  **51,8**18–20 мин
+6.  **50,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -373,17 +318,24 @@ C
 
 [![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
+### С кем Горд выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,3%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,1%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/harley.webp)Харли+1,1%](https://boostmlbb.ru/heroes/harley.html)
+
 ## Скины Горда
 
 [![](/images/skins/cards/gord/imperator-vitalis.webp)Император ВиталисИсключительный · 2025](https://boostmlbb.ru/skins/gord/imperator-vitalis.html)[![](/images/skins/cards/gord/cyber-hacker.webp)Кибер-хакерДелюкс · 2024](https://boostmlbb.ru/skins/gord/cyber-hacker.html)[![](/images/skins/cards/gord/new-baron.webp)Новый баронОбычный · 2021](https://boostmlbb.ru/skins/gord/new-baron.html)[![](/images/skins/cards/gord/no-1-controller.webp)Контролёр №1Изысканный · 2019](https://boostmlbb.ru/skins/gord/no-1-controller.html)[![](/images/skins/cards/gord/conqueror.webp)Завое­вательВысший · 2018](https://boostmlbb.ru/skins/gord/conqueror.html)[![](/images/skins/cards/gord/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2016](https://boostmlbb.ru/skins/gord/christmas-carnival.html)[![](/images/skins/cards/gord/professor-of-hell.webp)Профессор адаОбычный · 2016](https://boostmlbb.ru/skins/gord/professor-of-hell.html)
 
 [Все 7 скинов Горда: цены и как получить](https://boostmlbb.ru/skins/gord.html)
 
-## История
+## История Горда
 
-> Декан школы Икарус в Магической академии.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/gord)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=23)
+Декан школы Икарус в Магической академии.
 
 **Сколько стоит буст на герое «Горд»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -413,7 +365,7 @@ C
 
 Какая сборка на Горда лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пылающий жезл», «Пронзающий небеса» и «Фонарь желаний», эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 55,85% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Фонарь желаний», «Пронзающий небеса», «Палочка гения» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Пронзающий небеса» и «Фонарь желаний» выигрывают 55,85% матчей.
 
 Когда последний раз меняли Горда?
 

@@ -1,5 +1,5 @@
 ---
-title: "Ханзо MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,27% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 3,1%
 
+Мифическая слава, 7 дней
+
+-   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ханзо[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,72 @@ C
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.95a**25 августа 2026_◆_ИзменёнСборки Ханзо в танка давали слишком много живучести и восстановления ОЗ, что расходилось с задумкой.](https://boostmlbb.ru/patches/2-1-95a.html#hanzo)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
-### Места в рейтингах
+## Сборка на Ханзо
 
--   [Лучшие лесники MLBB**22 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**20 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1ранний темпСборка 2взрывной урон, ловляСборка 3стандарт
 
-## Сборка
+### Лес · ранний темп
 
-Сборка 1Сборка 2Сборка 3
+10 510 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
-53,8%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20008.webp)
 
-5,3%
+Эмблема поддержки
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/611.webp)
 
--   [
+    Вдохновение
 
-    ![](/images/mlbb/items/2212.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Штормовой пояс
+    Благословение природы
 
+-   ![](/images/mlbb/talents/531.webp)
 
+    Убийственный пир
 
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · взрывной урон, ловля
+
+12 250 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +152,22 @@ C
     Ударная волна
 
 
-Победы
-
-54,6%
-
-Выбор
-
-3,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -181,70 +183,64 @@ C
 
     Благословение природы
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Боевой клич
+    Квантовый заряд
 
-
-Победы
-
-49,6%
-
-Выбор
-
-2,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
 
-#### Эмблема и таланты
+Возмездие
 
-![](/images/mlbb/emblems/20008.webp)
+### Сборки профи на Ханзо
 
-Эмблема поддержки
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/611.webp)
+-   **MAYKIDSS**GEEK
 
-    Вдохновение
+    MPL Индонезия, сезон 185 сентября 2026
 
--   ![](/images/mlbb/talents/121.webp)
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
 
-    Благословение природы
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
 
--   ![](/images/mlbb/talents/331.webp)
+    **1,5**KDA
 
-    Ударная волна
+-   **Hazle**DEWA
+
+    MPL Индонезия, сезон 1828 августа 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **12,0**KDA
+
+-   **Alberttt**EVOS
+
+    MPL Индонезия, сезон 1823 августа 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **13,0**KDA
 
 
 ## Как играть за Ханзо
@@ -272,14 +268,12 @@ C
 
 Сила ровная всю игру, от 47,1% до 51,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,1**10–12
-2.  **51,3**12–14
-3.  **51,6**14–16
-4.  **51,9**16–18
-5.  **50,8**18–20
-6.  **49,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,1**10–12 мин
+2.  **51,3**12–14 мин
+3.  **51,6**14–16 мин
+4.  **51,9**16–18 мин
+5.  **50,8**18–20 мин
+6.  **49,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -400,17 +394,24 @@ C
 
 [![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
+### С кем Ханзо выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/angela.webp)Ангела+2,2%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,7%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,6%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/aldous.webp)Алдос+1,5%](https://boostmlbb.ru/heroes/aldous.html)
+
 ## Скины Ханзо
 
 [![](/images/skins/cards/hanzo/fangs-of-slaughter.webp)Клыки резниИсключительный · 2026](https://boostmlbb.ru/skins/hanzo/fangs-of-slaughter.html)[![](/images/skins/cards/hanzo/soulfire-netherlord.webp)Владыка преис­подней с огнём душиИзысканный · 2025](https://boostmlbb.ru/skins/hanzo/soulfire-netherlord.html)[![](/images/skins/cards/hanzo/undead-king.webp)Король нежитиОбычный · 2023](https://boostmlbb.ru/skins/hanzo/undead-king.html)[![](/images/skins/cards/hanzo/the-pale-phantom.webp)Бледный фантомОбычный · 2022](https://boostmlbb.ru/skins/hanzo/the-pale-phantom.html)[![](/images/skins/cards/hanzo/insidious-tutor.webp)Коварный наставникИсключительный · 2020](https://boostmlbb.ru/skins/hanzo/insidious-tutor.html)
 
 [Все 5 скинов Ханзо: цены и как получить](https://boostmlbb.ru/skins/hanzo.html)
 
-## История
+## История Ханзо
 
-> Гениальный ниндзя из фракции Тени, который находится на распутье.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/hanzo)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=69)
+Гениальный ниндзя из фракции Тени, который находится на распутье.
 
 **Сколько стоит буст на герое «Ханзо»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -440,7 +441,7 @@ C
 
 Какая сборка на Ханзо лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Золотой посох» и «Кираса грубой силы», эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна» и заклинание «Возмездие». С ней выигрывают 53,80% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Пронзающий небеса» и «Злобный рык»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Штормовой пояс», «Золотой посох» и «Кираса грубой силы» выигрывают 53,80% матчей.
 
 Когда последний раз меняли Ханзо?
 

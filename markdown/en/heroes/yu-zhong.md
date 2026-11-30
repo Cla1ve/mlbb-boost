@@ -1,5 +1,5 @@
 ---
-title: "Yu Zhong MLBB: build, combos and counters | MLBB Boost"
+title: "Yu Zhong MLBB guide: build, combos and counters | MLBB Boost"
 description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.75% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yu-zhong.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#39**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Yu Zhong build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+6.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -49,122 +65,36 @@ Ban rate
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Yu Zhong[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#yu-zhong)[**Patch 2.1.47**January 28, 2026_▼_NerfSlightly reduced his dominance in the early to mid game.](https://boostmlbb.ru/en/patches/2-1-47.html#yu-zhong)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
-### Places in the rankings
+## Yu Zhong build
 
--   [Best MLBB fighters**12 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1sustainBuild 2anti healing, durabilityBuild 3damage
 
-## Build
+### EXP · sustain
 
-Build 1Build 2Build 3
+11,010 gold · patch 2.2.23
 
-Win rate
-
-55.1%
-
-Pick rate
-
-6.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
-
-
-Win rate
-
-61.0%
-
-Pick rate
-
-4.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20070.webp)Petrify
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 
 #### Emblem and talents
 
@@ -185,47 +115,58 @@ Fighter
     War Cry
 
 
-Win rate
+#### Battle spell
 
-59.4%
+![](/images/mlbb/spells/20070.webp)
 
-Pick rate
+Petrify
 
-2.4%
+### EXP · anti healing, durability
 
-#### Core items
+11,040 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
-    ![](/images/mlbb/items/3009.webp)
+#### Emblem and talents
 
-    Hunter Strike
+![](/images/mlbb/emblems/20007.webp)
 
+Fighter
 
+-   ![](/images/mlbb/talents/111.webp)
 
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
+    Thrill
 
-    ![](/images/mlbb/items/2013.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    War Axe
+    Festival of Blood
 
+-   ![](/images/mlbb/talents/133.webp)
 
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
+    War Cry
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
+![](/images/mlbb/spells/20070.webp)
 
-#### Spell
+Petrify
 
-![](/images/mlbb/spells/20070.webp)Petrify
+### EXP · damage
+
+11,190 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -244,6 +185,31 @@ Fighter
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### Pro Yu Zhong builds
+
+What MPL players bought in recent games.
+
+-   **Shogun**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **8.5**KDA
 
 
 ## How to play Yu Zhong
@@ -274,14 +240,12 @@ In the laning phase, use Yu Zhong's 2nd Skill to slow the enemy and leap on them
 
 Even through the game, from 48.0% to 50.0%. Pick fights by your items rather than the clock.
 
-1.  **48.0**10–12
-2.  **49.3**12–14
-3.  **50.0**14–16
-4.  **49.6**16–18
-5.  **49.0**18–20
-6.  **48.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **48.0**10–12 min
+2.  **49.3**12–14 min
+3.  **50.0**14–16 min
+4.  **49.6**16–18 min
+5.  **49.0**18–20 min
+6.  **48.8**20+ min
 
 ### Level-up priority
 
@@ -300,7 +264,7 @@ Passive
 
 Yu Zhong applies Sha Residue to enemy heroes each time he damages them.
 
-Sha Residue erupts upon reaching 5 stacks on a target. Then it begins consuming 1 stack every 0.4s to deal Physical Damage equal to 20 (+20% Extra Physical Attack) (+ 2.5% of target's ) to the target. Each stack consumed recovers 6% of Yu Zhong's . Yu Zhong also gains 30% Movement Speed for 3s.
+Sha Residue erupts upon reaching 5 stacks on a target. Then it begins consuming 1 stack every 0.4s to deal Physical Damage equal to 20 (+20% Extra Physical Attack) (+ 2.5% of target's Max HP) to the target. Each stack consumed recovers 6% of Yu Zhong's Max HP. Yu Zhong also gains 30% Movement Speed for 3s.
 
 Skill 1
 
@@ -336,7 +300,7 @@ Ultimate
 
 Cooldown **85 s**
 
-After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For up to 7s, he cannot use other skills but can move freely and will knock back enemy heroes in his path while dealing 180 (+80% Total Physical Attack) Physical Damage. He also gains 1000 (+200% Extra Physical Attack) , becomes immune to control effects, and ignores obstacles in this form.
+After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For up to 7s, he cannot use other skills but can move freely and will knock back enemy heroes in his path while dealing 180 (+80% Total Physical Attack) Physical Damage. He also gains 1000 (+200% Extra Physical Attack) HP, becomes immune to control effects, and ignores obstacles in this form.
 
 Upon exiting the Black Dragon Form, Yu Zhong enters Dragonoid Form, gaining increased range on all of his skills for 10s.
 
@@ -370,17 +334,58 @@ Slightly reduced his dominance in the early to mid game.
 
 [![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
+### Best teammates for Yu Zhong
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/bane.webp)Bane+2.3%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+2.2%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/alice.webp)Alice+1.5%](https://boostmlbb.ru/en/heroes/alice.html)
+
 ## Yu Zhong skins
 
 [![](/images/skins/cards/yu-zhong/cosmic-dragon.webp)Cosmic DragonGrand · 2023](https://boostmlbb.ru/en/skins/yu-zhong/cosmic-dragon.html)[![](/images/skins/cards/yu-zhong/dragon-s-shade.webp)Dragon's ShadeDeluxe · 2023](https://boostmlbb.ru/en/skins/yu-zhong/dragon-s-shade.html)[![](/images/skins/cards/yu-zhong/exorcist-yu-zhong.webp)Exorcist Yu ZhongGrand · 2022](https://boostmlbb.ru/en/skins/yu-zhong/exorcist-yu-zhong.html)[![](/images/skins/cards/yu-zhong/blood-serpent.webp)Blood SerpentExquisite · 2021](https://boostmlbb.ru/en/skins/yu-zhong/blood-serpent.html)[![](/images/skins/cards/yu-zhong/biohazard.webp)BiohazardExceptional · 2020](https://boostmlbb.ru/en/skins/yu-zhong/biohazard.html)[![](/images/skins/cards/yu-zhong/emerald-dragon.webp)Emerald DragonCommon · 2020](https://boostmlbb.ru/en/skins/yu-zhong/emerald-dragon.html)
 
 [All 6 Yu Zhong skins: prices and how to get them](https://boostmlbb.ru/en/skins/yu-zhong.html)
 
-## Lore
+## Yu Zhong story
 
-> Yu Zhong, the reincarnation of the Black Dragon, intends to unify the Cadia Riverlands through conquest and usher in an era of prosperity.
+> I would rather betray the world, than let the world betray me.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Yu_Zhong)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=95)
+Yu Zhong, the reincarnation of the Black Dragon, intends to unify the Cadia Riverlands through conquest and usher in an era of prosperity.
+
+In the Oriental world, full of life, the ancient and powerful Great Dragon shelters the whole continent so that his people can make a good living in this paradise of liberty.
+
+In the starry night, a meteorite streaks across the sky, and the Great Dragon in the Dragons Altar suddenly feels uneasy.
+
+“The Black Dragon wanted to destroy the Dragon Altar and dominate the Cadia Riverlands” The alternation of years has brought the avenger in the prophecy, and Cadia Riverlands will face an unprecedented disaster.
+
+In the remote Forbidden Area of Dragon Soul, the reverse scale sealed for thousands of years has finally attracted the Lord of Reincarnation. The memory of the past life and the fate of this life is just like a dream, which keeps running through Yu Zhong’s mind, and an awesome amount of power starts flowing through his body. Then, Yu Zhong opened his eyes slowly. He has already recalled his previous life and begins to take back his own strength gradually.
+
+The strength coming from the reverse scale keeps gushing. While absorbing this coveted strength, Yu Zhong falls into memories: the pedantry and conservatism of his master; the stupidity and cowardice of his younger apprentice; and then the hidden threat behind this seemingly peaceful era. He can’t help laughing. More than ten years on, Cadia Riverlands didn’t grow stronger under the leadership of the Great Dragon. What the rise of the Southern Abyss and the recovery of the evil forces has brought is the coming fire of the war. In the light and dark fight that may break out at any moment, Cadia Riverlands, always resting on its laurels, is so small and full of danger.
+
+Yu Zhong walks up the stairs of the altar step by step, and with each step, his strength gets stronger. The reverse scale gradually devours Yu Zhong’s body, but he doesn’t show any fear. Instead, he enjoys the pain and torment, even though he knows clearly that the ancient Black Dragon in the reverse scale will control his consciousness. With the retuning of the reverse scale, Yu Zhong’s body becomes mutating. The scales have pierced his flesh and grown wildly.
+
+Yu Zhong feels that his appearance is changing slowly, but the two forces in his body still can’t be combined smoothly. The increasing pain is almost tearing Yu Zhong’s body apart, and his consciousness has been corroded by the reverse scale, and faded. But Yu Zhong still insists. He knows what he lacks will come soon.
+
+In the continuous tearing, Yu Zhong begins to lose his consciousness, and the gushing power turns the Forbidden Area of Dragon Soul into a ruin. At this moment, in the name of the Great Dragon, the oriental fighters coming for stopping Yu Zhong have also arrived at the Forbidden Area of Dragon Soul.
+
+Now, everyone knows that if the Black Dragon is not stopped from resurrection, Cadia Riverlands will face an inevitable catastrophe. However, Luo Yi, who is lying in ambush, uses Yin Yang Circle to trap Zilong and others. Only Tang Wanwan escapes from that due to her dexterous body movements.
+
+Yu Zhong is about to be fully controlled by the consciousness of the Black Dragon in the reverse scale and fall into madness. At this critical moment, Tang Wanwan takes out the keepsake once belonging to Yu Zhong, which is the primordial spirit with dim luster.
+
+Wanwan has never doubted Yu Zhong’s true nature. She firmly believes that Yu Zhong is not as heinous as everyone thinks and his mind has been devoured by the reverse scale. As long as the primordial spirit returns, Yu Zhong can change back to what he used to be. She rushes to Yu Zhong, who is out of control and insane, with the primordial spirit, and puts it into Yu Zhong’s body. After a strong light, Yu Zhong has stopped the crazy destruction. He starts recovering his sanity and has also recognized the grown-up Tang Wanwan.
+
+Yu Zhong turns to Wanwan, who is looking at himself expectantly. A complex look comes into his eyes. To everyone’s surprise, Yu Zhong doesn’t expel the reverse scale from his body after recovering sanity, but completely combines the primordial spirit and it. After recovering sanity, Yu Zhong not only has prevented the ancient Black Dragon from devouring his own consciousness and mastered all reverse scale’s power, but also can transform between the two forms of the dragon and the human, and become a real Fierce Dragon.
+
+All of these are actually part of his plan. He took advantage of Wanwan’s kindness and simplicity to let her keep the primordial spirit which could decide his destiny, and at this moment completed all his plans by making use of her unconditional trust.
+
+The reverse scale returns, and the Black Dragon appears. He no longer has any weakness, and founding hegemonies is the only goal for him. Yu Zhong soars up into the sky in black dragon form. Looking down on this ancient land, he wants to overturn all the obsolete orders and make Cadia Riverlands strong and rich in his way.
+
+Luo Yi stares madly at the black dragon flying in the sky. She knows that her long-cherished wish has finally come true and a new era is coming.
+
+\[The world will only remember the name of whoever is strong, and won’t query his original intention\] He will conquer every land of Cadia Riverlands and wait for the ultimate duel with the Great Dragon.
 
 **How much is a boost on Yu Zhong?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -410,7 +415,7 @@ Tier B, #39 of 133 heroes and #12 among fighters. The tier counts how often the 
 
 What is the best build for Yu Zhong?
 
-The most popular ranked build: War Axe, Hunter Strike and Queen's Wings as core items, the Fighter emblem with Rupture, Festival of Blood and War Cry, and Petrify. It wins 55.13% of matches.
+A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 55.13% of matches.
 
 When was Yu Zhong last changed?
 

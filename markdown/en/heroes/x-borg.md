@@ -1,5 +1,5 @@
 ---
-title: "X.Borg MLBB: build, combos and counters | MLBB Boost"
+title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
 description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.95% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.9%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#92**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### X.Borg build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,71 +65,46 @@ Ban rate
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters X.Borg[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#x-borg)[**Patch 2.1.88**June 17, 2026_▲_BuffNew: Damage Dealt +4%](https://boostmlbb.ru/en/patches/2-1-88.html#x-borg)
 
 ### More fighters on this lane
 
 [![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
-### Places in the rankings
+## X.Borg build
 
--   [Best MLBB fighters**28 of 44**](https://boostmlbb.ru/en/heroes/best-fighter.html)
+Build 1controlBuild 2durabilityBuild 3standard
 
-## Build
+### EXP · control
 
-Build 1Build 2Build 3
+10,800 gold · patch 2.2.23
 
-Win rate
-
-55.0%
-
-Pick rate
-
-6.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Tank
+Fighter
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Agility
+    Thrill
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -124,47 +115,22 @@ Tank
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-55.3%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.1%
+### EXP · durability
 
-#### Core items
+11,220 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Dominance Ice
-
-
-
-    ](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Brute Force Breastplate
-
-
-
-    ](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -185,47 +151,22 @@ Tank
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-52.0%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-1.6%
+### Jungle · standard
 
-#### Core items
+10,550 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3207.webp)
-
-    Immortality
-
-
-
-    ](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -245,6 +186,12 @@ Tank
 
     Impure Rage
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play X.Borg
 
@@ -269,14 +216,12 @@ In the laning phase, cast X.Borg's 1st Skill then use his 2nd Skill to pull enem
 
 Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.7**10–12
-2.  **50.7**12–14
-3.  **49.9**14–16
-4.  **48.7**16–18
-5.  **48.8**18–20
-6.  **48.7**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **52.7**10–12 min
+2.  **50.7**12–14 min
+3.  **49.9**14–16 min
+4.  **48.7**16–18 min
+5.  **48.8**18–20 min
+6.  **48.7**20+ min
 
 ### Level-up priority
 
@@ -292,7 +237,7 @@ Passive
 
 ### Firaga Armor
 
-Firaga Armor inherits 160% of X.Borg's and absorbs all incoming damage when it's active. When destroyed, X.Borg rolls in the direction of the Joystick (he is invincible during this process). The Armor's energy will gradually regenerate while X.Borg is in the Armorless State. At full energy, X.Borg re-equips the Armor and restores it to 30% HP.
+Firaga Armor inherits 160% of X.Borg's HP and absorbs all incoming damage when it's active. When destroyed, X.Borg rolls in the direction of the Joystick (he is invincible during this process). The Armor's energy will gradually regenerate while X.Borg is in the Armorless State. At full energy, X.Borg re-equips the Armor and restores it to 30% HP.
 
 X.Borg's attacks cause enemies to enter the Overheated state. Enemies in the Overheated state will drop Firaga Supplies when they take damage from X.Borg. Picking up supplies restores 10% of the Armor's HP (or 10 Energy while in the Armorless State).
 
@@ -326,7 +271,7 @@ Cooldown **30 s**
 
 X.Borg charges in the target direction while spinning and spraying fire (cannot pick up Firaga Supplies during this time), dealing 90 (+60% Extra Physical Attack) (+45% Total Magic Power) Physical Damage 12 times and slowing enemies hit by 25%. He stops upon touching an enemy hero and will slow them by an additional 40%.
 
-After 3s, his mecha suit detonates, dealing 300 (+ 15% target's ) True Damage. If his armor is destroyed, it will immediately explode, but damage drops to 50%. The detonation destroys his armor, removes all control effects, and collects all nearby Firaga Supplies. Cannot be used in Armorless State.
+After 3s, his mecha suit detonates, dealing 300 (+ 15% target's HP) True Damage. If his armor is destroyed, it will immediately explode, but damage drops to 50%. The detonation destroys his armor, removes all control effects, and collects all nearby Firaga Supplies. Cannot be used in Armorless State.
 
 **Use Again:** Immediately stop spraying fire and detonate early.
 
@@ -368,17 +313,72 @@ New: Damage Dealt +4%
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
+### Best teammates for X.Borg
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/aldous.webp)Aldous+2.8%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.7%](https://boostmlbb.ru/en/heroes/khaleed.html)
+
 ## X.Borg skins
 
 [![](/images/skins/cards/x-borg/bumblebee.webp)BumblebeeGrand · 2025](https://boostmlbb.ru/en/skins/x-borg/bumblebee.html)[![](/images/skins/cards/x-borg/pecados-rioter.webp)Pecados RioterCommon · 2025](https://boostmlbb.ru/en/skins/x-borg/pecados-rioter.html)[![](/images/skins/cards/x-borg/moto-drifter.webp)Moto DrifterCommon · 2023](https://boostmlbb.ru/en/skins/x-borg/moto-drifter.html)[![](/images/skins/cards/x-borg/tesla-maniac.webp)Tesla ManiacGrand · 2020](https://boostmlbb.ru/en/skins/x-borg/tesla-maniac.html)[![](/images/skins/cards/x-borg/graffiti-fashion.webp)Graffiti FashionExceptional · 2020](https://boostmlbb.ru/en/skins/x-borg/graffiti-fashion.html)[![](/images/skins/cards/x-borg/blue-storm.webp)Blue StormCommon · 2019](https://boostmlbb.ru/en/skins/x-borg/blue-storm.html)
 
 [All 6 X.Borg skins: prices and how to get them](https://boostmlbb.ru/en/skins/x-borg.html)
 
-## Lore
+## X.Borg story
 
-> An uncontrollable flame that's determined to take revenge against Eruditio.
+> Light me up and watch the world burn!
 
-[Read the full story ↗](https://kazukiofficial.com/stories/x-borg)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=83)
+An uncontrollable flame that's determined to take revenge against Eruditio.
+
+So you finally came out of hiding, Rooney. It's a shame that I had to burn down your precious lab to get you here.
+
+Oh right, you're tied up and can't talk. It doesn't matter, you don't need to talk. I've heard enough of your lies. Today, you listen.
+
+Don't give me that look. You know damn well who I am! It's X.Borg! How could you forget that name? Oh, nowadays they also call me the Nightmare of Eruditio, a monster that's neither man nor ghost. A being cursed by fire. Some even call me the Child of Disaster...
+
+Why do you still have that look of disbelief? Getting forgetful in your old age? Let me refresh your memory then.
+
+The story begins with this scar on my forehead. When my brother and I were working in the mine, a rock came loose and nearly hit my brother. I got this scar when I used my head to shield him. Why my head? Well, if another part of our body was hit and disabled, we wouldn't be able to work!
+
+I'm sure you're wondering what all that had to do with you, right? What a stupid question. That energy tower used to mine the mountain was built on your orders, wasn't it?
+
+Your great Eruditio built that tower in our town, yet none of us knew what it was mining. We were just happy to have work, after all.
+
+You could say that my fate was my own doing, that I should have known the risks of the job when I signed up. But if you were from a poor town like me, maybe you'd see how precious the things you take for granted are to us. Maybe, just maybe, working in that mine could help move my family to Eruditio. For a poor kid like me, it was a once-in-a-lifetime opportunity.
+
+But who would have thought that you, who gave us so much hope, cared so little for the lives of so many, including children like me. You great scholars saw us as tools and looked the other way when it came to your research. You knew what you were mining, but you didn't care.
+
+First, the people who came into contact with the ore began to fall sick one by one. I tried to ignore it, but then I fainted and fell into that liquid agent we were mining with. The pain... It felt like every inch of my skin was burning from underneath. Can you imagine what I went through? Of course you can, you're the prodigy of Eruditio!
+
+Funny enough, I finally managed to get to Eruditio, but as a lab rat. They operated on me and transformed me into what I am now. At that time, I recall your voice yelling frantically, like a little bug buzzing in my ear. You must have been afraid that they would ruin your precious science experiment, right? After the pain finally subsided, you personally came and told me that I was the first successful case, that I was the "chosen one." I had fused with the power of the ore and survived. Boy, you sure had a way with words. You convinced me that as the chosen one, I should stay in Eruditio and continue to help your research. And in exchange, you would take care of my family and town.
+
+And I believed it... I really believed it. The scar on my head, the searing pain, the operation, and being separated from my family... all of that was worth it to be the chosen one. I really thought I was going to make a name for myself, that I would be a part of some magnificent future. After all, a few months ago I was just a poor brat worrying about food and clothes, but now I had a mission! I was the chosen one!
+
+You have no right to judge me. You were born with a silver spoon, a citizen of Eruditio with the riches of the world laid before you. Do you even know what hunger feels like?
+
+Later, when I finally went back to my hometown, can you guess what I found? That damn ore, poisoning the land and tormenting my people. The ones who could leave, were already gone. The ones who couldn't, simply accepted their fate. They asked me where I've been all these years, and I told them. I was with the monsters who did this to them.
+
+All those... eyes filled with anguish... staring at me... their hatred... consuming me... GO AWAY! Ugh, my head. No wait, those were all illusions... just illusions...
+
+There was no one to even stare at me, Rooney. Every one of them were already buried to pave the way for your research.
+
+So I set it all ablaze. The fire burned for three days and three nights. This was the only thing I could give them. I burned away your sins, and I purified my home.
+
+Afterwards, I came to the Eruditio with a gift for all of you. Don't get me wrong, I don't hate Eruditio. I don't even hate you. After all, it's thanks to you that I finally understood this so-called magnificent future had no place for me. But I found my own purpose.
+
+You see, the world is a cruel place. And fire is my gift back to this cruel world. Is there anything more fitting?
+
+Huh? What's that? Let me guess, you want to tell me that the people of the Eruditio are innocent? You should know in this world, bad things happen to good people, and worse things happen to worse people.
+
+As your lab was going up in flames, I was born again. The place where you planned to change the world is now a pile of ash. HAHAHAHA!
+
+Shut up, Rooney! Stop buzzing my ear! It's too late for your lies. Look, it's already dawn.
+
+Ah, a crimson morning.
 
 **How much is a boost on X.Borg?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -408,7 +408,7 @@ Tier C, #92 of 133 heroes and #28 among fighters. The tier counts how often the 
 
 What is the best build for X.Borg?
 
-The most popular ranked build: War Axe, Dominance Ice and Brute Force Breastplate as core items, the Tank emblem with Agility, Festival of Blood and Impure Rage, and Flicker. It wins 55.02% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 55.02% of matches.
 
 When was X.Borg last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Эймон MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,31% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 1,0%
 
+Мифическая слава, 7 дней
+
+-   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Эймона[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+-   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.47**28 января 2026_▼_НерфИсправлены ошибки, снижен урон по целям с большим запасом ОЗ.](https://boostmlbb.ru/patches/2-1-47.html#aamon)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
-### Места в рейтингах
+## Сборка на Эймона
 
--   [Лучшие лесники MLBB**20 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**19 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1взрывной уронСборка 2ранний темпСборка 3урон
 
-## Сборка
+### Лес · взрывной урон
 
-Сборка 1Сборка 2Сборка 3
+11 820 золота · патч 2.2.23
 
-Победы
-
-54,6%
-
-Выбор
-
-7,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Божественный меч
-
-
-
-    ](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ C
     Убийственный пир
 
 
-Победы
-
-54,0%
-
-Выбор
-
-6,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ранний темп
+
+11 220 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +152,22 @@ C
     Убийственный пир
 
 
-Победы
-
-57,1%
-
-Выбор
-
-2,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · урон
+
+11 840 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -246,6 +187,12 @@ C
 
     Убийственный пир
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Эймона
 
@@ -274,14 +221,12 @@ C
 
 Сила ровная всю игру, от 49,5% до 51,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,1**10–12
-2.  **50,0**12–14
-3.  **49,5**14–16
-4.  **49,9**16–18
-5.  **50,3**18–20
-6.  **50,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **51,1**10–12 мин
+2.  **50,0**12–14 мин
+3.  **49,5**14–16 мин
+4.  **49,9**16–18 мин
+5.  **50,3**18–20 мин
+6.  **50,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +242,7 @@ C
 
 ### Невидимая броня
 
-Эймон переходит в состояние камуфляжа каждый раз при попадании по врагу навыком, становясь неуловимым для прицела, восстанавливая ОЗ в размере 25 (+15% общей магической силы) (+3% от его ) кажд. 0.5 сек. и получая 80% скорости передвижения, которая быстро спадает в течение 3 сек.
+Эймон переходит в состояние камуфляжа каждый раз при попадании по врагу навыком, становясь неуловимым для прицела, восстанавливая ОЗ в размере 25 (+15% общей магической силы) (+3% от его макс. ОЗ) кажд. 0.5 сек. и получая 80% скорости передвижения, которая быстро спадает в течение 3 сек.
 
 При выходе из состояния камуфляжа Эймон немедленно сбрасывает перезарядку базовой атаки и усиливает базовые атаки в течение 3 сек. Каждая усиленная базовая атака наносит 70 (+100% общей физической атаки) (+115% общей магической силы) единиц магического урона. При активном выходе из камуфляжа первая атака наносит 84 (+120% общей физической атаки) (+138% общей магической силы) единиц урона и снижает перезарядку всех навыков на 1 сек.
 
@@ -331,7 +276,7 @@ C
 
 Количество осколков увеличивается с зарядами брони Эймона и осколками на земле (8-25).
 
-Наносимый урон увеличивается с потерянными цели, и он максимален, когда ОЗ цели ниже 30%.
+Наносимый урон увеличивается с потерянными ОЗ цели, и он максимален, когда ОЗ цели ниже 30%.
 
 ## Изменения Эймона в патчах
 
@@ -357,17 +302,24 @@ C
 
 [![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
+### С кем Эймон выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/gloo.webp)Глу+1,2%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,1%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис+1,1%](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/belerick.webp)Белерик+1,1%](https://boostmlbb.ru/heroes/belerick.html)
+
 ## Скины Эймона
 
 [![](/images/skins/cards/aamon/soul-reaver.webp)Похититель душИзысканный · 2025](https://boostmlbb.ru/skins/aamon/soul-reaver.html)[![](/images/skins/cards/aamon/vessel-of-deceit.webp)Сосуд обманаГрандиозный · 2023](https://boostmlbb.ru/skins/aamon/vessel-of-deceit.html)[![](/images/skins/cards/aamon/cyber-assassin.webp)Кибер-убийцаИсключительный · 2023](https://boostmlbb.ru/skins/aamon/cyber-assassin.html)[![](/images/skins/cards/aamon/noble-crest.webp)Благо­родный гербОбычный · 2022](https://boostmlbb.ru/skins/aamon/noble-crest.html)[![](/images/skins/cards/aamon/night-s-edge.webp)Лезвие ночиОбычный · 2021](https://boostmlbb.ru/skins/aamon/night-s-edge.html)
 
 [Все 5 скинов Эймона: цены и как получить](https://boostmlbb.ru/skins/aamon.html)
 
-## История
+## История Эймона
 
-> Отчужденный герцог замка Аберлин.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Aamon)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=109)
+Отчужденный герцог замка Аберлин.
 
 **Сколько стоит буст на герое «Эймон»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -397,7 +349,7 @@ C
 
 Какая сборка на Эймона лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Палочка гения», «Священный кристалл» и «Божественный меч», эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир» и заклинание «Возмездие». С ней выигрывают 54,56% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Священный кристалл» и «Божественный меч» выигрывают 54,56% матчей.
 
 Когда последний раз меняли Эймона?
 

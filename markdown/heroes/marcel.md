@@ -1,5 +1,5 @@
 ---
-title: "Марсель MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,92% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
@@ -27,9 +27,25 @@ S
 
 69,8%
 
+Мифическая слава, 7 дней
+
+-   [**№2**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№1**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Марселя[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Восстановление
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ S
 4.  **57,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_◆_ИзменёнНавыки Марселя лучше сочетаются с другими героями. Для баланса немного снижены его ранний урон и частота применения навыков.](https://boostmlbb.ru/patches/2-2-16.html#marcel)
 
 ### Другие герои поддержки этой линии
 
 [![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-### Места в рейтингах
+## Сборка на Марселя
 
--   [Лучшие роумеры MLBB**1 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1против базовых атак, живучестьСборка 2ПоощрениеСборка 3Маскировка, ловля
 
-## Сборка
+### Роум · против базовых атак, живучесть
 
-Сборка 1Сборка 2Сборка 3
+10 680 золота · патч 2.2.23
 
-Победы
-
-64,5%
-
-Выбор
-
-11,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,58 @@ S
     Ударная волна
 
 
-Победы
+#### Заклинание
 
-58,0%
+![](/images/mlbb/spells/20050.webp)
 
-Выбор
+Восстановление
 
-11,1%
+### Роум · Поощрение
 
-#### Основные предметы
+10 380 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-    ![](/images/mlbb/items/2212.webp)
+#### Эмблема и таланты
 
-    Штормовой пояс
+![](/images/mlbb/emblems/20008.webp)
 
+Эмблема поддержки
 
+-   ![](/images/mlbb/talents/811.webp)
 
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
+    Ловкость
 
-    ![](/images/mlbb/items/3206.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Господство льда
+    Благословение природы
 
+-   ![](/images/mlbb/talents/331.webp)
 
+    Ударная волна
 
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · Маскировка, ловля
+
+10 310 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 
 #### Эмблема и таланты
 
@@ -185,65 +187,60 @@ S
     Квантовый заряд
 
 
-Победы
-
-63,9%
-
-Выбор
-
-9,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20070.webp)
 
-#### Эмблема и таланты
+Окаменение
 
-![](/images/mlbb/emblems/20008.webp)
+### Сборки профи на Марселя
 
-Эмблема поддержки
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/811.webp)
+-   **Finn**BTR
 
-    Ловкость
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
 
--   ![](/images/mlbb/talents/121.webp)
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
 
-    Благословение природы
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
 
--   ![](/images/mlbb/talents/132.webp)
+    **2,3**KDA
 
-    Квантовый заряд
+-   **Lyoni**TLID
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
+
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **6,0**KDA
+
+-   **Owgwen**Team Falcons
+
+    MPL Филиппины, сезон 1825 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **11,0**KDA
 
 
 ## Как играть за Марселя
@@ -274,14 +271,12 @@ S
 
 Сильнее в начале: на 10–12 минутах выигрывает 62,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **62,0**10–12
-2.  **59,3**12–14
-3.  **57,3**14–16
-4.  **55,8**16–18
-5.  **54,4**18–20
-6.  **52,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **62,0**10–12 мин
+2.  **59,3**12–14 мин
+3.  **57,3**14–16 мин
+4.  **55,8**16–18 мин
+5.  **54,4**18–20 мин
+6.  **52,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,9 +292,9 @@ S
 
 ### Редкий снимок
 
-Отделившаяся душа Марселя, Клемар, входит в камеру, чтобы запечатлеть момент. Его базовые атаки наносят 50 (+40% общей физической атаки)(+40% общей магической защиты)(+40% общей физической защиты) единиц физического урона. Его дополнительные преобразуются в 1.5% .
+Отделившаяся душа Марселя, Клемар, входит в камеру, чтобы запечатлеть момент. Его базовые атаки наносят 50 (+40% общей физической атаки)(+40% общей магической защиты)(+40% общей физической защиты) единиц физического урона. Его дополнительные ОЗ преобразуются в 1.5% гибр. защита.
 
-Клемар автоматически делает снимки вражеских героев рядом с Марселем, вызывая краткую заморозку и нанося 20 (+5% от ) ед. чистого урона (активирует эффекты атаки). Он также дает щит той же величины Марселю и ближайшему союзному герою. Перезарядка: 12 сек. для каждой цели.
+Клемар автоматически делает снимки вражеских героев рядом с Марселем, вызывая краткую заморозку и нанося 20 (+5% от ОЗ) ед. чистого урона (активирует эффекты атаки). Он также дает щит той же величины Марселю и ближайшему союзному герою. Перезарядка: 12 сек. для каждой цели.
 
 1-й навык
 
@@ -430,17 +425,24 @@ S
 
 [![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
+### С кем Марсель выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/kalea.webp)Калеа+6,0%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Сабер+4,4%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,0%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/atlas.webp)Атлас+2,5%](https://boostmlbb.ru/heroes/atlas.html)
+
 ## Скины Марселя
 
 [![](/images/skins/cards/marcel/split-shadows.webp)Расколотые тениОбычный · 2026](https://boostmlbb.ru/skins/marcel/split-shadows.html)
 
 [Все 1 скин Марселя: цены и как получить](https://boostmlbb.ru/skins/marcel.html)
 
-## История
+## История Марселя
 
-> Родом из дома Пэксли, он — элегантный, таинственный и причудливый художник, чья расколотая душа слилась с камерой.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/marcel)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=132)
+Родом из дома Пэксли, он — элегантный, таинственный и причудливый художник, чья расколотая душа слилась с камерой.
 
 **Сколько стоит буст на герое «Марсель»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -470,7 +472,7 @@ S
 
 Какая сборка на Марселя лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Господство льда» и «Фляга Оазиса», эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна» и заклинание «Восстановление». С ней выигрывают 64,46% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Наплечник наказания», «Шипованная броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 64,46% матчей.
 
 Когда последний раз меняли Марселя?
 

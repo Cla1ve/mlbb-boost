@@ -1,5 +1,5 @@
 ---
-title: "Hirara MLBB: build, combos and counters | MLBB Boost"
+title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
 description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.52% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 84.3%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#4**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#2**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Hirara build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Hirara[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16a**October 14, 2026_▼_NerfHirara could use her invincibility skill too frequently, making her difficult to deal with.](https://boostmlbb.ru/en/patches/2-2-16a.html#hirara)
 
 ### More assassins on this lane
 
 [![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
-### Places in the rankings
+## Hirara build
 
--   [Best MLBB junglers**2 of 37**](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [Best MLBB assassins**2 of 29**](https://boostmlbb.ru/en/heroes/best-assassin.html)
+Build 1early gameBuild 2sustainBuild 3burst
 
-## Build
+### Jungle · early game
 
-Build 1Build 2Build 3
+11,400 gold · patch 2.2.23
 
-Win rate
-
-56.1%
-
-Pick rate
-
-16.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,22 @@ Assassin
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-57.0%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-9.3%
+### Jungle · sustain
 
-#### Core items
+11,210 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -186,47 +152,22 @@ Assassin
     Killing Spree
 
 
-Win rate
+#### Battle spell
 
-52.6%
+![](/images/mlbb/spells/20020.webp)
 
-Pick rate
+Retribution
 
-6.8%
+### Jungle · burst
 
-#### Core items
+12,150 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    War Axe
-
-
-
-    ](https://boostmlbb.ru/en/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Queen's Wings
-
-
-
-    ](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20020.webp)Retribution
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
@@ -242,9 +183,104 @@ Assassin
 
     Seasoned Hunter
 
--   ![](/images/mlbb/talents/531.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Killing Spree
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Pro Hirara builds
+
+What MPL players bought in recent games.
+
+-   **Nnael**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **9.0**KDA
+
+-   **Nnael**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **3.0**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **1.2**KDA
+
+-   **Kevinn**TLID
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **19.0**KDA
+
+-   **Kevinn**TLID
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **14.0**KDA
+
+-   **Yazukee**AE
+
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **1.0**KDA
 
 
 ## How to play Hirara
@@ -272,14 +308,12 @@ In teamfights, wait for the enemy backline to become isolated and use Hirara's 1
 
 Stronger early: 51.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.8**10–12
-2.  **50.8**12–14
-3.  **49.7**14–16
-4.  **49.1**16–18
-5.  **48.9**18–20
-6.  **49.1**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **51.8**10–12 min
+2.  **50.8**12–14 min
+3.  **49.7**14–16 min
+4.  **49.1**16–18 min
+5.  **48.9**18–20 min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -340,17 +374,66 @@ Hirara could use her invincibility skill too frequently, making her difficult to
 
 [![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
+### Best teammates for Hirara
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/angela.webp)Angela+2.8%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Joy+1.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.4%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.1%](https://boostmlbb.ru/en/heroes/floryn.html)
+
 ## Hirara skins
 
 [![](/images/skins/cards/hirara/gilded-embers.webp)Gilded EmbersCommon · 2026](https://boostmlbb.ru/en/skins/hirara/gilded-embers.html)
 
 [All 1 Hirara skin: prices and how to get them](https://boostmlbb.ru/en/skins/hirara.html)
 
-## Lore
+## Hirara story
 
 > A geisha ninja from the Scarlet Shadow, armed with dual fans and adorned in crimson maple and the meisen. In her twisted mind, death is the ultimate salvation.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/hirara)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=133)
+A geisha ninja from the Scarlet Shadow, armed with dual fans and adorned in crimson maple and the meisen. In her twisted mind, death is the ultimate salvation.
+
+Hirara, a tragic streak of crimson in the Scarlet Shadow, walks the path to hell in the guise of a geisha. Seeking the ultimate power to "save" her master, she willingly sacrificed herself to wield the forbidden Great Armament, "Ukifune." In her twisted mind, death is the ultimate salvation. She loathes the rot that the fleeting world has inflicted upon Hanabi and is resolved to perform a grand ritual of death to carve her master's beauty into eternity.
+
+I am but a dancer beneath the Meisen. Life is as fleeting as the morning dew, and death, serene as the autumn leaves. I only wish to burn away the crimson leaves, to carve your peerless beauty into eternity.
+
+Hirara knew that "sky" all too well. Within the illusion created by the Great Armament "Ukifune", there were no stars, only a river, the "Meisen," hanging upside down in the sky. She walked barefoot across the scorched land, the searing pain sending tremors of ecstasy through her body—the same feeling as when crimson stained her gaze as she beheld the Higanbana.
+
+In the hellscape within the fans, the world's most magnificent Noh play was performed without end. "Come, it's tonight's opening act." Hirara snapped open her fans, and the evil spirits descended upon her. Enthralled by Hirara's dance, they sought to tear her apart and claim that unfading beauty. Hirara, smiling amidst her twirls, gently shredded them before absorbing their essence. Upon this scorched ground, cruelty was the pinnacle of elegance.
+
+The madness of this scene always reminded Hirara of her teacher—once the most renowned geisha of the Flower District. Her teacher lived in terror of aging, until one night when she set the teahouse ablaze. "Never forget, 'erosion' is the most vile curse in this world," the teacher said, holding the young Hirara. "Only by becoming ash can fleeting beauty be saved." As silk turned to ash in the fire, Hirara did not scream; instead, she greedily inhaled the charred scent—she seemed to understand the lesson in this destruction.
+
+Suddenly, a crimson figure cleaved through the sea of fire. It was Hanabi, covered in soot. Though they had never met, she grabbed Hirara's wrist without hesitation. The warmth of her hand burned hotter than any flame in that inferno blaze.
+
+Afterward, Hirara was brought to the Scarlet Sect where she volunteered to become Hanabi's personal guard. When Hirara asked about that night again, Hanabi said she was simply saving her. To repay this grace, Hirara wished to save Hanabi in the most profound sense of the word. Shielding her from blades was not enough; she must save her from "erosion," the inevitability of decay.
+
+One moonlit night, an unexplainable obsession drove Hirara to push open the forbidden gate and reach for the "Ukifune" fans—the hellish armament forged from "Kaerazu" and "Meisen-e". If she could control them, she could save Hanabi, she reasoned.
+
+Power surged through her the moment she touched them. Hirara got her wish, but her physical body fell into an illusion—a hell beneath the Meisen, born of the Great Armaments. Here, amidst the endless slaughter, she found herself in ecstasy. The connection between the Great Armaments gave her, the master of "Ukifune," the privilege to freely spy on the "Higanbana" blooming above the Meisen.
+
+At first, her gaze held only awe. As the heir to the Scarlet Sect, Hanabi was as dazzling as the sun. But as time passed, she saw Hanabi stumbling through rain and snow for the "honor" of the Scarlet Sect, chasing the phantom called "victory" while being knocked down again and again, only to struggle back up... The cruelty of this fleeting world was like a dull blade, chipping away at her. This was "erosion," the vile curse that her teacher spoke of. It had entangled Hanabi after all.
+
+How could this be permitted? The Higanbana should never be allowed to wither. Hirara was devastated. She must return to the living world. And to do so, she used "Kaerazu" and "Meisen-e" to slaughter countless evil spirits and assimilate their power. It was during this carnage that her teacher's twisted words became her delusion—beauty will erode; only death can stop it.
+
+When Hanzo betrayed the Shadow Sect, Hanabi was severely wounded in their clash. Desperately seeking the power to protect her clan, she submitted to the armament in her hand—the Higanbana. As her consciousness sank into that pitch-black river, Hanabi thought it was the dead pulling her down. No. It was, in truth, Hirara's most "gentle" embrace.
+
+"Let me save you from this crude, fleeting world," Hirara called softly from the bottom of the Meisen. But Hanabi did not hear her. A streak of moonlight suddenly awakened her, and she broke through the armament's illusion to return to the living world.
+
+Watching the Meisen return to deathly silence, a smile flickered across Hirara's face. This was the Hanabi she adored—the girl whose soul was fiercer than fire, who would do anything to protect others. Since her embrace could not hold someone of such determination, she would sail against the current, break the shackles of the fleeting world, and ferry Hanabi to a place free of erosion: "hell."
+
+Hirara gave herself wholly to the armament, letting her soul sink into its hell. She was no longer herself, but a spirit walking the living world, a calamity existing solely to "save" Hanabi.
+
+At last, the seal on the armament shattered. Hirara stepped over the corpses of her Scarlet Sect kin and stood before Hanabi, just as she had wished. The childhood companion thought dead had returned. The shock and sorrow in Hanabi's eyes eventually congealed into cold, killing intent. For the sake of the Scarlet Sect, Hanabi hurled her Higanbana without hesitation.
+
+Ah, it was everything Hirara had dreamed of. She unfurled her fans, adorned herself in crimson maple and the Meisen, and rushed toward a reunion she dared not disappoint.
+
+"Please, embrace me!" Hirara opened her arms to the cold gleam. Since her gentle call had been spurned, she would fill that void with the clash of flesh and blood. This pain piercing my body was the embrace you denied me at the bottom of the Meisen.
+
+"Please, save me!" Facing the imminent blade, Hirara's tears trembled with emotion. I understand now—just as I sought to seal your beauty through death, you also could not bear to watch me erode. This fatal blow is your deepest, most merciful protection.
+
+"Please, kill me!" Hirara screamed in bliss, offering her frantically beating heart to the blade's edge. Her fans merged in embrace and thrusted toward Hanabi— Now that I've received your kindness, please... accept my devotion, Hanabi-sama!
 
 **How much is a boost on Hirara?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -380,7 +463,7 @@ Tier S, #4 of 133 heroes and #2 among assassins. The tier counts how often the h
 
 What is the best build for Hirara?
 
-The most popular ranked build: Hunter Strike, Sky Piercer and War Axe as core items, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage, and Retribution. It wins 56.09% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.09% of matches.
 
 When was Hirara last changed?
 

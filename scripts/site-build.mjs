@@ -50,7 +50,12 @@ const skins = skinsData ? skinGuides(skinsData, JSON.parse(await read('content/s
 // Patch notes of both servers (content/patches from scripts/patches-data.mjs, Russian in content/patches/ru.json): the /patches/
 // section and the "Patches" tab of every hero profile.
 const patches = academyData ? patchGuides(patchModel(root, { heroes: heroesData.heroes, academy: academyData.heroes, items: itemsData.items, names: JSON.parse(await read('content/mlbb-names-ru.json')) }), { root, academyData, skinsData, cases: heroCases }) : null;
-config.guides.push(...heroGuides(heroesData, academyData, JSON.parse(await read('content/hero-story-fallbacks.json')), { play: playData, comboRu, cases: heroCases, skins, patches }));
+// Full builds and pro builds (scripts/hero-builds.mjs); the build tab falls back to the ranked core items without them.
+const fullBuilds = await read('content/hero-builds.json').then(text => JSON.parse(text).heroes).catch(() => null);
+// Full hero stories (scripts/hero-lore.mjs): English original and the Russian translation, by hero.
+const loreOf = file => read(file).then(text => JSON.parse(text).stories).catch(() => ({}));
+const heroLore = { en: await loreOf('content/hero-lore/en.json'), ru: await loreOf('content/hero-lore/ru.json') };
+config.guides.push(...heroGuides(heroesData, academyData, JSON.parse(await read('content/hero-story-fallbacks.json')), { play: playData, comboRu, cases: heroCases, skins, patches, fullBuilds, catalogItems: itemsData.items, lore: heroLore }));
 config.guides.push(...itemGuides(itemsData, heroesData, academyData, { patches }));
 if (skins) config.guides.push(...skins.guides);
 if (patches) { config.guides.push(...patches.guides); await save('patches/rss.xml', patches.rss); }
@@ -538,7 +543,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     if (['hero', 'item', 'skin', 'patch'].includes(guideOf(file)?.kind)) {
       const arenaStyle = document.createElement('link'); arenaStyle.rel = 'stylesheet'; arenaStyle.href = '/styles/arena.css?v=9';
       document.head.append(arenaStyle);
-      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=16';
+      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=17';
       document.head.append(heroStyle);
       document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
       if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }

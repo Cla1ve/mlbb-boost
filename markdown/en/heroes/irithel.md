@@ -1,5 +1,5 @@
 ---
-title: "Irithel MLBB: build, combos and counters | MLBB Boost"
+title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
 description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.29% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#76**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Irithel build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+3.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20040.webp)Sprint
 
 ### Attributes
 
@@ -49,61 +65,36 @@ Ban rate
 4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Irithel[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.67**April 22, 2026_◆_AdjustedWe have reduced Irithel's mid-to-late-game durability due to her high mobility as a late-game Marksman. To balance this change, we have increased her mid-to-late-game damage.](https://boostmlbb.ru/en/patches/2-1-67.html#irithel)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Irithel build
 
--   [Best MLBB marksmen**15 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1critBuild 2anti burstBuild 3control
 
-## Build
+### Gold · crit
 
-Build 1Build 2Build 3
+11,270 gold · patch 2.2.23
 
-Win rate
-
-58.9%
-
-Pick rate
-
-21.1%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20040.webp)Sprint
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
 
 #### Emblem and talents
 
@@ -124,47 +115,22 @@ Assassin
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-58.4%
+![](/images/mlbb/spells/20040.webp)
 
-Pick rate
+Sprint
 
-6.8%
+### Gold · anti burst
 
-#### Core items
+11,040 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 
 #### Emblem and talents
 
@@ -185,47 +151,22 @@ Assassin
     Quantum Charge
 
 
-Win rate
+#### Battle spell
 
-58.2%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-2.2%
+### Gold · control
 
-#### Core items
+11,160 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20040.webp)Sprint
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 
 #### Emblem and talents
 
@@ -245,6 +186,12 @@ Assassin
 
     Quantum Charge
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
 
 ## How to play Irithel
 
@@ -274,14 +221,12 @@ In the laning phase, Irithel should maintain distance from the enemy and use her
 
 Stronger early: 54.6% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.5**10–12
-2.  **54.6**12–14
-3.  **54.5**14–16
-4.  **53.5**16–18
-5.  **52.4**18–20
-6.  **50.9**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **54.5**10–12 min
+2.  **54.6**12–14 min
+3.  **54.5**14–16 min
+4.  **53.5**16–18 min
+5.  **52.4**18–20 min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -307,7 +252,7 @@ Skill 1
 
 Cooldown **10 s**
 
-Irithel launches a volley of arrows on the target area, dealing 330 (+60% Total Physical Attack) Physical Damage to enemies within and reducing their by 15 for 3s.
+Irithel launches a volley of arrows on the target area, dealing 330 (+60% Total Physical Attack) Physical Damage to enemies within and reducing their Physical Defense by 15 for 3s.
 
 Skill 2
 
@@ -364,17 +309,86 @@ Decreased Irithel's mid-to-late game damage potential.
 
 [![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
 
+### Best teammates for Irithel
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/angela.webp)Angela+1.3%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/roger.webp)Roger+1.0%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+0.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+
 ## Irithel skins
 
 [![](/images/skins/cards/irithel/checkered-knight.webp)Checkered KnightExceptional · 2025](https://boostmlbb.ru/en/skins/irithel/checkered-knight.html)[![](/images/skins/cards/irithel/monster-sp-rider.webp)Monster SP RiderGrand · 2023](https://boostmlbb.ru/en/skins/irithel/monster-sp-rider.html)[![](/images/skins/cards/irithel/astral-wanderer.webp)Astral WandererExquisite · 2019](https://boostmlbb.ru/en/skins/irithel/astral-wanderer.html)[![](/images/skins/cards/irithel/sagittarius.webp)Sagit­tariusDeluxe · 2018](https://boostmlbb.ru/en/skins/irithel/sagittarius.html)[![](/images/skins/cards/irithel/nightarrow.webp)NightarrowExceptional · 2018](https://boostmlbb.ru/en/skins/irithel/nightarrow.html)[![](/images/skins/cards/irithel/hellfire.webp)HellfireDeluxe · 2017](https://boostmlbb.ru/en/skins/irithel/hellfire.html)[![](/images/skins/cards/irithel/silver-cyclone.webp)Silver CycloneCommon · 2017](https://boostmlbb.ru/en/skins/irithel/silver-cyclone.html)
 
 [All 7 Irithel skins: prices and how to get them](https://boostmlbb.ru/en/skins/irithel.html)
 
-## Lore
+## Irithel story
 
 > A red-haired elf who lives and fights alongside her companion Leo.
 
-[Read the full story ↗](https://kazukiofficial.com/stories/irithel)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=43)
+A red-haired elf who lives and fights alongside her companion Leo.
+
+Irithel is the swift and nimble guardian of the Moonlit Forest. With her special crossbow in hand, no human who dared threaten the forest has ever escaped her aim. But she does not walk this path alone. Always by her side is her family and closest companion, Leo. And whenever she took up her crossbow, she could feel her mother, the Primal Matriarch, there as well.
+
+A strange scent appeared once more in the Moonlit Forest, and the wind carried the intruder's trail to Irithel.
+
+"Let's go, Leo." The red-haired elf patted the mane of the smilodon beneath her, and they sped toward the threat.
+
+The magic that lies within the spirit bones of the smilodons had long tempted the greed of man. No matter how many dangers lurked within the Moonlit Forest, they still came, driven by their hunger for power. However, Irithel always made sure they left empty-handed... if they left at all.
+
+The guardian of the forest raised her crossbow. Few knew that the deadly weapon in her grasp had been forged from those very bones.
+
+The smilodons had never known where their misfortune began.
+
+Their strength came from the magic in their bones—and so did their misfortune.
+
+Humans coveted that power, and before long, they discovered the creature's fatal weakness.
+
+Elusive as they were, the smilodons would always be drawn out by the cries of an infant because it sounded so much like the cries of their own cubs. The hunters were quick to exploit that weakness. They kidnapped the infants of other races to use as bait and laid ambushes for the unsuspecting smilodons.
+
+Irithel had once been one of those infants. Born beneath an ominous red moon, the abandoned elf entered the world with strange crimson markings across her skin and was feared from her very first breath. Those around saw her existence as an ill omen and cast her aside without hesitation. Greed and malice had nearly swallowed her whole. Yet in the end, she clawed out a sliver of survival.
+
+The smilodon that followed her cries happened to be the Primal Matriarch who had recently lost her cub. That cub had fallen to hunters not long before. The sight of such a cruel trap sent the matriarch baring her fangs and into a frenzy.
+
+But the scent of milk on the matriarch drew the starving infant to the smilodon. Little Irithel crawled unsteadily toward her. At that moment, the smilodon's rage faltered. Looking down at the tiny elf, a mother's instinct began to take over. The hunters, however, had already lost patience. They closed in from all sides, determined to make the smilodon's bones theirs.
+
+They understood the power of a smilodon, but knew nothing of a mother's ferocity. Keeping little Irithel at her side, the matriarch lunged and roared at every hunter who dared approach. The hunters fell into complete disarray from her attacks, and when failure looked imminent, they fled the forest in panic.
+
+Irithel gained a mother that day. She was not a graceful elf. The matriarch gave her all that any mother could: milk to nourish her, shelter beneath the wild canopy, the skills to hunt and survive... and a dearest companion, her only surviving cub.
+
+Irithel returned that love in kind. As the matriarch had hoped, Irithel grew up beside the cub and learned to drive intruders from the forest. Bow in hand and barely able to stay upright, she rode on the cub's back and sent arrows into every corner of the forest.
+
+With time, Irithel came to understand the truth of her own origins. Having endured such cruelty herself, she could not quiet her distrust of outsiders, especially humans.
+
+That began to change only after she met Nana, a kind-hearted Leonin girl. Irithel did not understand her words, but she could feel the warmth in Nana's smile. Although Irithel could respond only with growls, the little Leonin happily took both her hands in her own.
+
+Only warmth could melt ice that deep, and little by little, Nana's persistence began to change her. Proudly calling herself Irithel's "little teacher," she set out to teach her the language of humans. Unable to refuse such kindness, Irithel followed Nana's patient guidance and, for the first time, managed to awkwardly piece together her first word: "F-rien-d."
+
+Together, they named Irithel's companion Leo, and they wandered the forest paths in laughter and song. But that simple happiness ended all too soon with Nana's departure.
+
+Irithel had to learn and grow on her own.
+
+Before Irithel realized it, her mother had grown old. More and more, the matriarch watched her daughter with quiet expectation in her eyes. When her fangs could no longer protect what she loved, she led Irithel to one final place. They arrived in the deepest part of the forest, where countless white bones lay in silence. It was the graveyard of the smilodons, the place those hunters had long sought. Before Irithel understood what was happening, her mother gently lay down upon the bed of bones.
+
+Like any mother, she wished to leave behind a gift for her child when Irithel came of age.
+
+But the matriarch had no treasures to pass down. The only gift she could leave her child was... her own bones.
+
+Under Irithel's gaze, the matriarch slowly closed her eyes. The proud head that had never bowed in life came to rest upon her daughter's lap, and in that final stillness, Irithel understood the secret of the smilodons: when they died, their spirit bones released their immense magic back into the forest, nourishing the land and continuing the never-ending cycle of life.
+
+The matriarch's breathing gradually weakened, and Irithel's vision blurred with tears. When those tears spilled out at last, a glimmer flashed across her mother's weathered, translucent bones—as though urging her not to stop here.
+
+So, Irithel sought out the Tree of Life in the Moonlit Forest. With the gentle blessing from Estes and Miya, she forged her weapon from one of its resilient silver branches and her mother's bones, shaping them into the crossbow she now carried.
+
+This was the proof that her mother would be with them always.
+
+From that day onward, every hunter who dared set foot in the forest would learn to fear the roar of Leo and the fierce elf on his back with the magic crossbow. Together, they would drive every last intruder out of the forest.
+
+Irithel watched the hunters flee in panic as she gently put her hand on her crossbow.
+
+Leo leaned against her, the feeling warm and familiar. Beneath her fingers, her crossbow gave the same warmth—as though the years between had never passed, and her mother was still there beside them.
 
 **How much is a boost on Irithel?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -404,7 +418,7 @@ Tier C, #76 of 133 heroes and #15 among marksmen. The tier counts how often the 
 
 What is the best build for Irithel?
 
-The most popular ranked build: Windtalker, Haas's Claws and Berserker's Fury as core items, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge, and Sprint. It wins 58.86% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Windtalker, Malefic Gun and Great Dragon Spear, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Sprint. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 58.86% of matches.
 
 When was Irithel last changed?
 

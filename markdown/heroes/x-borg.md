@@ -1,5 +1,5 @@
 ---
-title: "Икс.Борг MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,95% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,9%
 
+Мифическая слава, 7 дней
+
+-   [**№92**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Икс.Борга[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,71 +65,46 @@ C
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Икс.Борга[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#x-borg)[**Патч 2.1.88**17 июня 2026_▲_БаффНовое: наносимый урон +4%](https://boostmlbb.ru/patches/2-1-88.html#x-borg)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Икс.Борга
 
--   [Лучшие бойцы MLBB**28 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1контрольСборка 2живучестьСборка 3стандарт
 
-## Сборка
+### Опыт · контроль
 
-Сборка 1Сборка 2Сборка 3
+10 800 золота · патч 2.2.23
 
-Победы
-
-55,0%
-
-Выбор
-
-6,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема танка
+Эмблема бойца
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Ловкость
+    Трепет
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -124,47 +115,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-55,3%
-
-Выбор
-
-2,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · живучесть
+
+11 220 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +151,22 @@ C
     Нечестивая ярость
 
 
-Победы
-
-52,0%
-
-Выбор
-
-1,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3207.webp)
-
-    Бессмертие
-
-
-
-    ](https://boostmlbb.ru/items/immortality.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · стандарт
+
+10 550 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +186,12 @@ C
 
     Нечестивая ярость
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Икс.Борга
 
@@ -269,14 +216,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,7**10–12
-2.  **50,7**12–14
-3.  **49,9**14–16
-4.  **48,7**16–18
-5.  **48,8**18–20
-6.  **48,7**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,7**10–12 мин
+2.  **50,7**12–14 мин
+3.  **49,9**14–16 мин
+4.  **48,7**16–18 мин
+5.  **48,8**18–20 мин
+6.  **48,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -292,7 +237,7 @@ C
 
 ### Доспехи Фирага
 
-Доспехи Фирага наследуют 160% от Икс.Борга и поглощают весь получаемый урон, пока активны. Когда доспехи разрушаются, Икс.Борг совершает перекат в направлении джойстика (он неуязвим во время этого процесса). Энергия доспехов постепенно восстанавливается, пока Икс.Борг находится в состоянии без доспехов. При полной энергии Икс.Борг вновь надевает доспехи и восстанавливает их до 30% ОЗ.
+Доспехи Фирага наследуют 160% от ОЗ Икс.Борга и поглощают весь получаемый урон, пока активны. Когда доспехи разрушаются, Икс.Борг совершает перекат в направлении джойстика (он неуязвим во время этого процесса). Энергия доспехов постепенно восстанавливается, пока Икс.Борг находится в состоянии без доспехов. При полной энергии Икс.Борг вновь надевает доспехи и восстанавливает их до 30% ОЗ.
 
 Атаки Икс.Борга заставляют врагов войти в состояние "Перегрева". Враги в состоянии "Перегрева" роняют припасы Фирага при получении урона от Икс.Борга. Подбор припасов восстанавливает 10% ОЗ доспехов (или 10 ед. энергии, пока он находится в состоянии без доспехов).
 
@@ -326,7 +271,7 @@ C
 
 Икс.Борг совершает рывок в указанном направлении, вращается и распыляет огонь (в это время он не может подбирать припасы Фирага), нанося 90 (+60% дополнительной физической атаки) (+45% общей магической силы) единиц физического урона 12 р. и замедляя пораженных врагов на 25%. При столкновении с вражеским героем он останавливается и дополнительно замедляет его на 40%.
 
-Через 3 сек. его меха-костюм взрывается, нанося 300 (+15% от цели) единиц чистого урона. Если его доспехи будут уничтожены, они немедленно взорвутся, но урон снизится до 50%. Взрыв уничтожает его доспехи, снимает все эффекты контроля и собирает все припасы Фирага поблизости. Нельзя использовать в состоянии без доспехов.
+Через 3 сек. его меха-костюм взрывается, нанося 300 (+15% от ОЗ цели) единиц чистого урона. Если его доспехи будут уничтожены, они немедленно взорвутся, но урон снизится до 50%. Взрыв уничтожает его доспехи, снимает все эффекты контроля и собирает все припасы Фирага поблизости. Нельзя использовать в состоянии без доспехов.
 
 **Повторное использование:** немедленно прекращает распылять огонь и взрывается раньше.
 
@@ -368,17 +313,24 @@ C
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
+### С кем Икс.Борг выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/aldous.webp)Алдос+2,8%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,7%](https://boostmlbb.ru/heroes/khaleed.html)
+
 ## Скины Икс.Борга
 
 [![](/images/skins/cards/x-borg/bumblebee.webp)БамблбиГрандиозный · 2025](https://boostmlbb.ru/skins/x-borg/bumblebee.html)[![](/images/skins/cards/x-borg/pecados-rioter.webp)Бунтарь ПекадосОбычный · 2025](https://boostmlbb.ru/skins/x-borg/pecados-rioter.html)[![](/images/skins/cards/x-borg/moto-drifter.webp)Мотод­рифтерОбычный · 2023](https://boostmlbb.ru/skins/x-borg/moto-drifter.html)[![](/images/skins/cards/x-borg/tesla-maniac.webp)Маньяк ТеслыГрандиозный · 2020](https://boostmlbb.ru/skins/x-borg/tesla-maniac.html)[![](/images/skins/cards/x-borg/graffiti-fashion.webp)Граффити-модаИсключительный · 2020](https://boostmlbb.ru/skins/x-borg/graffiti-fashion.html)[![](/images/skins/cards/x-borg/blue-storm.webp)Синяя буряОбычный · 2019](https://boostmlbb.ru/skins/x-borg/blue-storm.html)
 
 [Все 6 скинов Икс.Борга: цены и как получить](https://boostmlbb.ru/skins/x-borg.html)
 
-## История
+## История Икс.Борга
 
-> Неконтролируемое пламя, что намеревается отомстить Эрудитио.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/x-borg)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=83)
+Неконтролируемое пламя, что намеревается отомстить Эрудитио.
 
 **Сколько стоит буст на герое «Икс.Борг»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -408,7 +360,7 @@ C
 
 Какая сборка на Икс.Борга лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Господство льда» и «Кираса грубой силы», эмблема танка с талантами «Ловкость», «Кровавое пиршество» и «Нечестивая ярость» и заклинание «Вспышка». С ней выигрывают 55,02% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 55,02% матчей.
 
 Когда последний раз меняли Икс.Борга?
 

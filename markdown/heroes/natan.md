@@ -1,5 +1,5 @@
 ---
-title: "Натан MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,38% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Натана[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20060.webp)Эгида
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ C
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Натана[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_▼_НерфГерой изменён вслед за правкой характеристик и затрат маны у стрелков.](https://boostmlbb.ru/patches/2-1-67.html#natan)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
-### Места в рейтингах
+## Сборка на Натана
 
--   [Лучшие стрелки MLBB**19 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1уронСборка 2взрывной урон, помощь командеСборка 3контроль
 
-## Сборка
+### Золото · урон
 
-Сборка 1Сборка 2Сборка 3
+11 620 золота · патч 2.2.23
 
-Победы
-
-54,2%
-
-Выбор
-
-24,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20060.webp)Эгида
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,58 @@ C
     Точно в цель
 
 
-Победы
+#### Заклинание
 
-55,3%
+![](/images/mlbb/spells/20060.webp)
 
-Выбор
+Эгида
 
-6,9%
+### Золото · взрывной урон, помощь команде
 
-#### Основные предметы
+11 720 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
-    ![](/images/mlbb/items/2108.webp)
+#### Эмблема и таланты
 
-    Райское перо
+![](/images/mlbb/emblems/20006.webp)
 
+Эмблема мага
 
+-   ![](/images/mlbb/talents/112.webp)
 
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
+    Проворность
 
-    ![](/images/mlbb/items/3103.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Концентрированная энергия
+    Охотник за скидками
 
+-   ![](/images/mlbb/talents/1231.webp)
 
+    Точно в цель
 
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20080.webp)Очищение
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Золото · контроль
+
+10 530 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -185,66 +187,11 @@ C
     Точно в цель
 
 
-Победы
-
-53,4%
-
-Выбор
-
-4,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Точно в цель
-
+Очищение
 
 ## Как играть за Натана
 
@@ -273,14 +220,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 60,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **60,3**10–12
-2.  **52,7**12–14
-3.  **48,8**14–16
-4.  **47,4**16–18
-5.  **47,0**18–20
-6.  **48,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **60,3**10–12 мин
+2.  **52,7**12–14 мин
+3.  **48,8**14–16 мин
+4.  **47,4**16–18 мин
+5.  **47,0**18–20 мин
+6.  **48,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -377,17 +322,24 @@ C
 
 [![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
+### С кем Натан выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/diggie.webp)Дигги+4,6%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Баксий+2,6%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/fanny.webp)Фанни+2,0%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+1,8%](https://boostmlbb.ru/heroes/faramis.html)
+
 ## Скины Натана
 
 [![](/images/skins/cards/natan/sanguine-steward.webp)Кровавый распоря­дительДелюкс · 2026](https://boostmlbb.ru/skins/natan/sanguine-steward.html)[![](/images/skins/cards/natan/archon-of-knowledge.webp)Архонт знанияДелюкс · 2025](https://boostmlbb.ru/skins/natan/archon-of-knowledge.html)[![](/images/skins/cards/natan/temporal-vortex.webp)Временной вихрьИсключительный · 2024](https://boostmlbb.ru/skins/natan/temporal-vortex.html)[![](/images/skins/cards/natan/tidal-lord.webp)Владыка приливовИзысканный · 2023](https://boostmlbb.ru/skins/natan/tidal-lord.html)[![](/images/skins/cards/natan/captain-chrono.webp)Капитан ХроноИсключительный · 2022](https://boostmlbb.ru/skins/natan/captain-chrono.html)[![](/images/skins/cards/natan/chaos-hunter.webp)Охотник хаосаОбычный · 2022](https://boostmlbb.ru/skins/natan/chaos-hunter.html)[![](/images/skins/cards/natan/time-wielder.webp)Повелитель времениОбычный · 2021](https://boostmlbb.ru/skins/natan/time-wielder.html)
 
 [Все 7 скинов Натана: цены и как получить](https://boostmlbb.ru/skins/natan.html)
 
-## История
+## История Натана
 
-> Спаситель, который путешествует сквозь время и пространство.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Natan)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=107)
+Спаситель, который путешествует сквозь время и пространство.
 
 **Сколько стоит буст на герое «Натан»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -417,7 +369,7 @@ C
 
 Какая сборка на Натана лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Райское перо», «Концентрированная энергия» и «Говорящий с ветром», эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель» и заклинание «Эгида». С ней выигрывают 54,18% матчей.
+Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,18% матчей.
 
 Когда последний раз меняли Натана?
 

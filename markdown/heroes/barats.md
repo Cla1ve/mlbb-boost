@@ -1,5 +1,5 @@
 ---
-title: "Бартс MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Бартс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 51,64% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/barats.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 2,9%
 
+Мифическая слава, 7 дней
+
+-   [**№24**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№8**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Бартса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20001.webp)Обычная эмблема![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,123 +66,36 @@ A
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Бартса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#barats)[**Патч 2.1.40**25 декабря 2025_▲_БаффПопадание ультимейтом Бартса давало мало, а промах наказывал слишком сильно. Мы это поправили.](https://boostmlbb.ru/patches/2-1-40.html#barats)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
-### Места в рейтингах
+## Сборка на Бартса
 
--   [Лучшие бойцы MLBB**7 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие танки MLBB**8 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+Сборка 1живучестьСборка 2МаскировкаСборка 3против лечения, живучесть
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 330 золота · патч 2.2.23
 
-Победы
-
-59,4%
-
-Выбор
-
-6,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-Победы
-
-60,6%
-
-Выбор
-
-3,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -177,56 +107,31 @@ A
 
     Трепет
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Кровавое пиршество
+    Опытный охотник
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Отвага
+    Боевой клич
 
-
-Победы
-
-55,6%
-
-Выбор
-
-2,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Роум · Маскировка
+
+11 080 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -238,13 +143,75 @@ A
 
     Живучесть
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Опытный охотник
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · против лечения, живучесть
+
+11 320 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Бартса
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Nino**AE
+
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Топор великана](/images/mlbb/items/2002.webp "Топор великана")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **0,7**KDA
 
 
 ## Как играть за Бартса
@@ -272,14 +239,12 @@ A
 
 Сильнее в начале: на 10–12 минутах выигрывает 60,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **60,2**10–12
-2.  **54,5**12–14
-3.  **50,8**14–16
-4.  **48,0**16–18
-5.  **47,2**18–20
-6.  **47,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **60,2**10–12 мин
+2.  **54,5**12–14 мин
+3.  **50,8**14–16 мин
+4.  **48,0**16–18 мин
+5.  **47,2**18–20 мин
+6.  **47,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +260,7 @@ A
 
 ### Здоровяк
 
-Детона получает заряд "Здоровяка" на 12 сек. каждый раз, когда он или Бартс наносят урон врагу своими навыками (до 10 зарядов). Каждый заряд "Здоровяка" увеличивает размер Детоны и дает 4 - 10 (зависит от уровня "Приветствия Детоны"). При максимальных зарядах Детона получает 20% дополнительной устойчивости, а его базовые атаки заменяются на "Топот", который наносит (+140% общей физической атаки) (+3.5% Макс. ОЗ) единиц физического урона врагам в круговой области, замедляет их на 40% на 0.2 сек. и обновляет длительность "Здоровяка" с каждым попаданием.
+Детона получает заряд "Здоровяка" на 12 сек. каждый раз, когда он или Бартс наносят урон врагу своими навыками (до 10 зарядов). Каждый заряд "Здоровяка" увеличивает размер Детоны и дает 4 - 10 гибр. защита (зависит от уровня "Приветствия Детоны"). При максимальных зарядах Детона получает 20% дополнительной устойчивости, а его базовые атаки заменяются на "Топот", который наносит (+140% общей физической атаки) (+3.5% Макс. ОЗ) единиц физического урона врагам в круговой области, замедляет их на 40% на 0.2 сек. и обновляет длительность "Здоровяка" с каждым попаданием.
 
 1-й навык
 
@@ -367,17 +332,24 @@ A
 
 [![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
+### С кем Бартс выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,1%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,6%](https://boostmlbb.ru/heroes/rafaela.html)
+
 ## Скины Бартса
 
 [![](/images/skins/cards/barats/sunken-predator.webp)Затонувший хищникДелюкс · 2025](https://boostmlbb.ru/skins/barats/sunken-predator.html)[![](/images/skins/cards/barats/war-chief.webp)ВождьОбычный · 2022](https://boostmlbb.ru/skins/barats/war-chief.html)[![](/images/skins/cards/barats/baratstein.webp)БартсштейнИсключительный · 2021](https://boostmlbb.ru/skins/barats/baratstein.html)[![](/images/skins/cards/barats/toy-rex.webp)Игрушечный рексОбычный · 2021](https://boostmlbb.ru/skins/barats/toy-rex.html)[![](/images/skins/cards/barats/armored-lizard.webp)Брониро­ванный ящерОбычный · 2020](https://boostmlbb.ru/skins/barats/armored-lizard.html)
 
 [Все 5 скинов Бартса: цены и как получить](https://boostmlbb.ru/skins/barats.html)
 
-## История
+## История Бартса
 
-> Искатель приключений верхом на ящере-драконе.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Barats)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=99)
+Искатель приключений верхом на ящере-драконе.
 
 **Сколько стоит буст на герое «Бартс»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -407,7 +379,7 @@ A
 
 Какая сборка на Бартса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Крылья королевы» и «Кираса грубой силы», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 59,35% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Кираса грубой силы» выигрывают 59,35% матчей.
 
 Когда последний раз меняли Бартса?
 

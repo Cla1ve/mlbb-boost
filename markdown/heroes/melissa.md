@@ -1,5 +1,5 @@
 ---
-title: "Мелисса MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,41% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,5%
 
+Мифическая слава, 7 дней
+
+-   [**№60**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Мелиссу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20030.webp)Вдохновение
 
 ### Характеристики
 
@@ -49,70 +65,36 @@ B
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.23**11 ноября 2026_▲_БаффПрошлые правки ослабили Мелиссу сильнее, чем планировалось, поэтому мы частично их откатываем. Её сила в начале матча останется под контролем, а урон в конце сохранится.](https://boostmlbb.ru/patches/2-2-23.html#melissa)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
-### Места в рейтингах
+## Сборка на Мелиссу
 
--   [Лучшие стрелки MLBB**11 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1крит, урон издалекаСборка 2уронСборка 3против взрывного урона
 
-## Сборка
+### Золото · крит, урон издалека
 
-Сборка 1Сборка 2Сборка 3
+11 180 золота · патч 2.2.23
 
-Победы
-
-61,6%
-
-Выбор
-
-9,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)Вдохновение
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 
 #### Эмблема и таланты
 
@@ -120,60 +102,35 @@ B
 
 Эмблема стрелка
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Проворность
+    Фатальность
 
 -   ![](/images/mlbb/talents/621.webp)
 
     Охотник за скидками
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/1231.webp)
 
-    Боевой клич
+    Точно в цель
 
-
-Победы
-
-54,4%
-
-Выбор
-
-4,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Золото · урон
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -194,56 +151,22 @@ B
     Точно в цель
 
 
-Победы
-
-60,3%
-
-Выбор
-
-2,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/2009.webp)
-
-    Золотой посох
-
-
-
-    ](https://boostmlbb.ru/items/golden-staff.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Золото · против взрывного урона
+
+11 400 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -251,9 +174,9 @@ B
 
 Эмблема стрелка
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Проворность
+    Фатальность
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -262,6 +185,92 @@ B
 -   ![](/images/mlbb/talents/1231.webp)
 
     Точно в цель
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Сборки профи на Мелиссу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Jowm**TNC Pro Team
+
+    MPL Филиппины, сезон 182 октября 2026
+
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **5,5**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Филиппины, сезон 1813 сентября 2026
+
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **17,0**KDA
+
+-   **Kelra**ONIC
+
+    MPL Индонезия, сезон 1813 сентября 2026
+
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **9,5**KDA
+
+-   **Kelra**ONIC
+
+    MPL Индонезия, сезон 1813 сентября 2026
+
+    -   ![Роба тишины](/images/mlbb/items/2203.webp "Роба тишины")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **5,0**KDA
+
+-   **SuperMarco**Team Falcons
+
+    MPL Филиппины, сезон 1812 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **14,0**KDA
 
 
 ## Как играть за Мелиссу
@@ -290,14 +299,12 @@ B
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 54,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,2**10–12
-2.  **50,7**12–14
-3.  **53,0**14–16
-4.  **54,2**16–18
-5.  **54,6**18–20
-6.  **53,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,2**10–12 мин
+2.  **50,7**12–14 мин
+3.  **53,0**14–16 мин
+4.  **54,2**16–18 мин
+5.  **54,6**18–20 мин
+6.  **53,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -432,17 +439,24 @@ B
 
 [![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
+### С кем Мелисса выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+3,3%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/joy.webp)Джой+1,9%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,6%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/fanny.webp)Фанни+1,5%](https://boostmlbb.ru/heroes/fanny.html)
+
 ## Скины Мелиссы
 
 [![](/images/skins/cards/melissa/umbra-bloom.webp)Цветение тениИзысканный · 2025](https://boostmlbb.ru/skins/melissa/umbra-bloom.html)[![](/images/skins/cards/melissa/sparkle-melissa.webp)Мелисса SPARKLEДелюкс · 2024](https://boostmlbb.ru/skins/melissa/sparkle-melissa.html)[![](/images/skins/cards/melissa/nightwalker.webp)Ночная странницаИсключительный · 2023](https://boostmlbb.ru/skins/melissa/nightwalker.html)[![](/images/skins/cards/melissa/nobara-kugisaki.webp)Нобара КугисакиГрандиозный · 2023](https://boostmlbb.ru/skins/melissa/nobara-kugisaki.html)[![](/images/skins/cards/melissa/twinge-weaver.webp)Ткачиха болиОбычный · 2022](https://boostmlbb.ru/skins/melissa/twinge-weaver.html)
 
 [Все 5 скинов Мелиссы: цены и как получить](https://boostmlbb.ru/skins/melissa.html)
 
-## История
+## История Мелиссы
 
-> Девушка с проклятыми иглами, хозяйка лавки портного, которая решает проблемы своих клиентов.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Melissa)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=114)
+Девушка с проклятыми иглами, хозяйка лавки портного, которая решает проблемы своих клиентов.
 
 **Сколько стоит буст на герое «Мелисса»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -472,7 +486,7 @@ B
 
 Какая сборка на Мелиссу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка», эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Боевой клич» и заклинание «Вдохновение». С ней выигрывают 61,59% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 61,59% матчей.
 
 Когда последний раз меняли Мелиссу?
 

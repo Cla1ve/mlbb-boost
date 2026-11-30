@@ -1,5 +1,5 @@
 ---
-title: "Халид MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Халид MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,02% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/khaleed.html
 language: ru
@@ -27,9 +27,26 @@ D
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№116**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№25**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Халида[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -49,62 +66,72 @@ D
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Халида[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_◆_ИзменёнСнижен урон взрывом в начале и середине матча, повышена живучесть, герой стал сбалансированнее.](https://boostmlbb.ru/patches/2-1-88.html#khaleed)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
-### Места в рейтингах
+## Сборка на Халида
 
--   [Лучшие бойцы MLBB**39 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие роумеры MLBB**25 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1живучесть, вампиризмСборка 2ПоощрениеСборка 3контроль
 
-## Сборка
+### Опыт · живучесть, вампиризм
 
-Сборка 1Сборка 2Сборка 3
+10 870 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-55,7%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20007.webp)
 
-4,3%
+Эмблема бойца
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/711.webp)
 
--   [
+    Прочность
 
-    ![](/images/mlbb/items/2212.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Штормовой пояс
+    Кровавое пиршество
 
+-   ![](/images/mlbb/talents/731.webp)
 
+    Отвага
 
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Роум · Поощрение
+
+10 650 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +152,22 @@ D
     Ударная волна
 
 
-Победы
-
-54,6%
-
-Выбор
-
-2,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2207.webp)
-
-    Шипованная броня
-
-
-
-    ](https://boostmlbb.ru/items/blade-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Роум · контроль
+
+10 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -186,65 +188,88 @@ D
     Ударная волна
 
 
-Победы
-
-57,8%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
+Вспышка
 
-![](/images/mlbb/emblems/20003.webp)
+### Сборки профи на Халида
 
-Эмблема танка
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/111.webp)
+-   **alekk**AE
 
-    Трепет
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
 
--   ![](/images/mlbb/talents/121.webp)
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
 
-    Благословение природы
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
 
--   ![](/images/mlbb/talents/331.webp)
+    **2,0**KDA
 
-    Ударная волна
+-   **alekk**AE
+
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
+
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **1,5**KDA
+
+-   **Light**Aurora Gaming
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Броня неустрашимости](/images/mlbb/items/2205.webp "Броня неустрашимости")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **3,5**KDA
+
+-   **Light**Aurora Gaming
+
+    MPL Филиппины, сезон 182 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **10,0**KDA
+
+-   **SUPERYOSHI**ONIC PH
+
+    MPL Филиппины, сезон 1830 августа 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **0,6**KDA
 
 
 ## Как играть за Халида
@@ -273,14 +298,12 @@ D
 
 Сила ровная всю игру, от 47,7% до 49,3%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,7**10–12
-2.  **49,0**12–14
-3.  **49,3**14–16
-4.  **49,2**16–18
-5.  **47,9**18–20
-6.  **47,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **47,7**10–12 мин
+2.  **49,0**12–14 мин
+3.  **49,3**14–16 мин
+4.  **49,2**16–18 мин
+5.  **47,9**18–20 мин
+6.  **47,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -314,7 +337,7 @@ D
 
 Перезарядка **18 с**
 
-Халид защищает себя зыбучим песком, восстанавливая ОЗ в размере 60 + 5% от его и 10 силы пустыни каждые 0.5 сек. Он также получает 25% снижения урона на время до 4 сек.
+Халид защищает себя зыбучим песком, восстанавливая ОЗ в размере 60 + 5% от его макс. ОЗ и 10 силы пустыни каждые 0.5 сек. Он также получает 25% снижения урона на время до 4 сек.
 
 Во время действия навыка под ногами появляется зыбучий песок, который замедляет врагов на 60%.
 
@@ -357,17 +380,24 @@ D
 
 [![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
+### С кем Халид выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/saber.webp)Сабер+2,5%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,0%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,9%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+1,9%](https://boostmlbb.ru/heroes/silvanna.html)
+
 ## Скины Халида
 
 [![](/images/skins/cards/khaleed/desert-salamander.webp)Пустынная саламандраОбычный · 2025](https://boostmlbb.ru/skins/khaleed/desert-salamander.html)[![](/images/skins/cards/khaleed/wave-strider.webp)Покоритель волнДелюкс · 2024](https://boostmlbb.ru/skins/khaleed/wave-strider.html)[![](/images/skins/cards/khaleed/crescent-scimitar.webp)Скимитар полумесяцаОбычный · 2021](https://boostmlbb.ru/skins/khaleed/crescent-scimitar.html)[![](/images/skins/cards/khaleed/prince-of-sand.webp)Принц песковОбычный · 2020](https://boostmlbb.ru/skins/khaleed/prince-of-sand.html)
 
 [Все 4 скина Халида: цены и как получить](https://boostmlbb.ru/skins/khaleed.html)
 
-## История
+## История Халида
 
-> Бесстрашный лидер клана, ходящий по пескам.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Khaleed)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=98)
+Бесстрашный лидер клана, ходящий по пескам.
 
 **Сколько стоит буст на герое «Халид»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -397,7 +427,7 @@ D
 
 Какая сборка на Халида лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Господство льда» и «Наплечник наказания», эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 55,73% матчей.
+Полная сборка: «Сапоги воина», «Топор войны», «Штормовой пояс», «Оракул», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 55,73% матчей.
 
 Когда последний раз меняли Халида?
 

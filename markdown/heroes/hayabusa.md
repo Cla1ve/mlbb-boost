@@ -1,5 +1,5 @@
 ---
-title: "Хаябуса MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 48,40% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,6%
 
+Мифическая слава, 7 дней
+
+-   [**№79**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№19**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Хаябусу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Хаябусу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.95a**25 августа 2026_▲_БаффДля убийцы у 1-го навыка Хаябусы было маловато урона, а 2-м было трудно попасть. Основная сила шла от ультимейта, который почти не требует умения, — это не похоже на ниндзя. Поэтому мы изменили Хаябусу.](https://boostmlbb.ru/patches/2-1-95a.html#hayabusa)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
-### Места в рейтингах
+## Сборка на Хаябусу
 
--   [Лучшие лесники MLBB**19 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**17 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1стандартСборка 2ранний темпСборка 3ловля
 
-## Сборка
+### Лес · стандарт
 
-Сборка 1Сборка 2Сборка 3
+11 270 золота · патч 2.2.23
 
-Победы
-
-51,4%
-
-Выбор
-
-14,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ C
     Боевой клич
 
 
-Победы
-
-55,1%
-
-Выбор
-
-12,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ранний темп
+
+11 400 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +152,22 @@ C
     Боевой клич
 
 
-Победы
-
-52,0%
-
-Выбор
-
-7,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ловля
+
+11 950 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +186,61 @@ C
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Сборки профи на Хаябусу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **K1NGKONG**ONIC PH
+
+    MPL Филиппины, сезон 183 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Топор великана](/images/mlbb/items/2002.webp "Топор великана")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **5,0**KDA
+
+-   **Nnael**BTR
+
+    MPL Индонезия, сезон 1820 сентября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **2,8**KDA
+
+-   **Raizen**Smart Omega
+
+    MPL Филиппины, сезон 1820 сентября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **2,0**KDA
 
 
 ## Как играть за Хаябусу
@@ -277,14 +273,12 @@ C
 
 Сила ровная всю игру, от 47,8% до 49,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,9**10–12
-2.  **48,3**12–14
-3.  **47,8**14–16
-4.  **48,0**16–18
-5.  **48,3**18–20
-6.  **49,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **48,9**10–12 мин
+2.  **48,3**12–14 мин
+3.  **47,8**14–16 мин
+4.  **48,0**16–18 мин
+5.  **48,3**18–20 мин
+6.  **49,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -395,17 +389,24 @@ C
 
 [![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
+### С кем Хаябуса выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/joy.webp)Джой+3,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,3%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/edith.webp)Эдит+0,9%](https://boostmlbb.ru/heroes/edith.html)
+-   [![](/images/heroes/masha.webp)Маша+0,8%](https://boostmlbb.ru/heroes/masha.html)
+
 ## Скины Хаябусы
 
 [![](/images/skins/cards/hayabusa/kitsune-s-shadow.webp)Тень кицунэИсключительный · 2026](https://boostmlbb.ru/skins/hayabusa/kitsune-s-shadow.html)[![](/images/skins/cards/hayabusa/kakashi-hatake.webp)Какаши ХатакеГрандиозный · 2025](https://boostmlbb.ru/skins/hayabusa/kakashi-hatake.html)[![](/images/skins/cards/hayabusa/exorcist-hayabusa.webp)Экзорцист ХаябусаГрандиозный · 2024](https://boostmlbb.ru/skins/hayabusa/exorcist-hayabusa.html)[![](/images/skins/cards/hayabusa/techie-ninja.webp)Ниндзя-технарьОбычный · 2022](https://boostmlbb.ru/skins/hayabusa/techie-ninja.html)[![](/images/skins/cards/hayabusa/shura.webp)ШураГрандиозный · 2021](https://boostmlbb.ru/skins/hayabusa/shura.html)[![](/images/skins/cards/hayabusa/biological-weapon.webp)Биологи­ческое оружиеИсключительный · 2020](https://boostmlbb.ru/skins/hayabusa/biological-weapon.html)[![](/images/skins/cards/hayabusa/shadow-of-obscurity.webp)Тень без­вестностиИзысканный · 2019](https://boostmlbb.ru/skins/hayabusa/shadow-of-obscurity.html)[![](/images/skins/cards/hayabusa/sushi-master.webp)Мастер сушиИсключительный · 2019](https://boostmlbb.ru/skins/hayabusa/sushi-master.html)[![](/images/skins/cards/hayabusa/experiment-21.webp)Экспе­римент 21Изысканный · 2018](https://boostmlbb.ru/skins/hayabusa/experiment-21.html)[![](/images/skins/cards/hayabusa/future-enforcer.webp)Страж будущегоОбычный · 2017](https://boostmlbb.ru/skins/hayabusa/future-enforcer.html)[![](/images/skins/cards/hayabusa/spacetime-shadow.webp)Тень пространства-времениОбычный · 2016](https://boostmlbb.ru/skins/hayabusa/spacetime-shadow.html)
 
 [Все 11 скинов Хаябусы: цены и как получить](https://boostmlbb.ru/skins/hayabusa.html)
 
-## История
+## История Хаябусы
 
-> Молодой лидер фракции Тени, который орудует своим клинком в безлунные ночи и бесстрашно идет по пути ниндо.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Hayabusa)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=21)
+Молодой лидер фракции Тени, который орудует своим клинком в безлунные ночи и бесстрашно идет по пути ниндо.
 
 **Сколько стоит буст на герое «Хаябуса»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -435,7 +436,7 @@ C
 
 Какая сборка на Хаябусу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Удар охотника», «Топор войны» и «Злобный рык», эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич» и заклинание «Возмездие». С ней выигрывают 51,40% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Трезубец» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,40% матчей.
 
 Когда последний раз меняли Хаябусу?
 

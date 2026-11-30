@@ -1,5 +1,5 @@
 ---
-title: "Лапу-Лапу MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,08% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№113**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Лапу-Лапу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,61 +65,72 @@ C
 4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Лапу-Лапу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#lapu-lapu)[**Патч 2.1.88**17 июня 2026_▼_НерфНовое: наносимый урон −6%](https://boostmlbb.ru/patches/2-1-88.html#lapu-lapu)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Лапу-Лапу
 
--   [Лучшие бойцы MLBB**38 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1живучестьСборка 2живучестьСборка 3вампиризм
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 260 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-54,6%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20007.webp)
 
-8,3%
+Эмблема бойца
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/711.webp)
 
--   [
+    Прочность
 
-    ![](/images/mlbb/items/2013.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Топор войны
+    Опытный охотник
 
+-   ![](/images/mlbb/talents/731.webp)
 
+    Отвага
 
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · живучесть
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +151,22 @@ C
     Отвага
 
 
-Победы
-
-56,1%
-
-Выбор
-
-5,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · вампиризм
+
+10 950 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -185,65 +187,45 @@ C
     Отвага
 
 
-Победы
-
-57,9%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
+Вспышка
 
-![](/images/mlbb/emblems/20007.webp)
+### Сборки профи на Лапу-Лапу
 
-Эмблема бойца
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/111.webp)
+-   **Sanford**Team Liquid PH
 
-    Трепет
+    MPL Филиппины, сезон 1811 октября 2026
 
--   ![](/images/mlbb/talents/721.webp)
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
 
-    Кровавое пиршество
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
 
--   ![](/images/mlbb/talents/731.webp)
+    **5,0**KDA
 
-    Отвага
+-   **Flap**Team Falcons
+
+    MPL Филиппины, сезон 1822 августа 2026
+
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **2,0**KDA
 
 
 ## Как играть за Лапу-Лапу
@@ -273,14 +255,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,3**10–12
-2.  **49,6**12–14
-3.  **47,6**14–16
-4.  **46,1**16–18
-5.  **45,4**18–20
-6.  **45,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,3**10–12 мин
+2.  **49,6**12–14 мин
+3.  **47,6**14–16 мин
+4.  **46,1**16–18 мин
+5.  **45,4**18–20 мин
+6.  **45,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -328,7 +308,7 @@ C
 
 За этот навык и навыки, примененные в преобразованном состоянии, Лапу-Лапу получает в 3 р. больше "Благословения храбрости".
 
-Затем Лапу-Лапу переходит в стойку с тяжелым мечом на 10 сек., получает 30 , усиливает все свои навыки и увеличивает урон базовой атаки до 120%.
+Затем Лапу-Лапу переходит в стойку с тяжелым мечом на 10 сек., получает 30 гибр. защита, усиливает все свои навыки и увеличивает урон базовой атаки до 120%.
 
 Этот навык нельзя прервать.
 
@@ -365,17 +345,24 @@ C
 
 [![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
+### С кем Лапу-Лапу выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,7%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,4%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/alucard.webp)Алукард+1,3%](https://boostmlbb.ru/heroes/alucard.html)
+
 ## Скины Лапу-Лапу
 
 [![](/images/skins/cards/lapu-lapu/adlaw-s-chosen.webp)Избранник АдлауИзысканный · 2024](https://boostmlbb.ru/skins/lapu-lapu/adlaw-s-chosen.html)[![](/images/skins/cards/lapu-lapu/son-of-the-wild.webp)Сын дикой природыОбычный · 2022](https://boostmlbb.ru/skins/lapu-lapu/son-of-the-wild.html)[![](/images/skins/cards/lapu-lapu/special-force.webp)СпецназИсключительный · 2021](https://boostmlbb.ru/skins/lapu-lapu/special-force.html)[![](/images/skins/cards/lapu-lapu/vulcan.webp)ВулканИсключительный · 2019](https://boostmlbb.ru/skins/lapu-lapu/vulcan.html)[![](/images/skins/cards/lapu-lapu/ancestral-blade.webp)Клинок предковОбычный · 2017](https://boostmlbb.ru/skins/lapu-lapu/ancestral-blade.html)[![](/images/skins/cards/lapu-lapu/imperial-champion.webp)Имперский чемпионОбычный · 2017](https://boostmlbb.ru/skins/lapu-lapu/imperial-champion.html)
 
 [Все 6 скинов Лапу-Лапу: цены и как получить](https://boostmlbb.ru/skins/lapu-lapu.html)
 
-## История
+## История Лапу-Лапу
 
-> Герой, защищающий Острова Вонетис от захватчиков
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Lapu_Lapu)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=37)
+Герой, защищающий Острова Вонетис от захватчиков
 
 **Сколько стоит буст на герое «Лапу-Лапу»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -405,7 +392,7 @@ C
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Удар охотника» и «Крылья королевы», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага» и заклинание «Вспышка». С ней выигрывают 54,65% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Опытный охотник» и «Отвага»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,65% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

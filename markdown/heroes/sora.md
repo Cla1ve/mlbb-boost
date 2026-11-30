@@ -1,5 +1,5 @@
 ---
-title: "Сора MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,51% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 3,1%
 
+Мифическая слава, 7 дней
+
+-   [**№33**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Сору[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,72 @@ B
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Сору[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#sora)[**Патч 2.1.67**22 апреля 2026_▼_НерфНа линии Сора немного слабее, но с 4-го уровня может очень сильно навязывать бои один на один.](https://boostmlbb.ru/patches/2-1-67.html#sora)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
-### Места в рейтингах
+## Сборка на Сору
 
--   [Лучшие бойцы MLBB**11 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**7 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1живучестьСборка 2стандартСборка 3живучесть
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 170 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-54,2%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20007.webp)
 
-10,6%
+Эмблема бойца
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Живучесть
 
-    ![](/images/mlbb/items/2208.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Крылья королевы
+    Опытный охотник
 
+-   ![](/images/mlbb/talents/134.webp)
 
+    Временное правление
 
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · стандарт
+
+10 940 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -125,53 +152,28 @@ B
     Ударная волна
 
 
-Победы
-
-56,8%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · живучесть
+
+11 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Эмблема бойца
+Эмблема танка
 
 -   ![](/images/mlbb/talents/311.webp)
 
@@ -186,66 +188,11 @@ B
     Ударная волна
 
 
-Победы
-
-53,7%
-
-Выбор
-
-3,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
+Вспышка
 
 ## Как играть за Сору
 
@@ -279,14 +226,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,4**10–12
-2.  **51,6**12–14
-3.  **49,7**14–16
-4.  **47,5**16–18
-5.  **46,6**18–20
-6.  **46,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **54,4**10–12 мин
+2.  **51,6**12–14 мин
+3.  **49,7**14–16 мин
+4.  **47,5**16–18 мин
+5.  **46,6**18–20 мин
+6.  **46,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -304,9 +249,9 @@ B
 
 Сора может возвыситься до "Грома" или "Ливня", используя свой ультимейт. После возвышения нанесение урона героям или призванным существам дает 1 заряд "Облачного шага". При 5 зарядах он открывает "Истинное искусство".
 
-**Гром:** принимает стиль убийцы, преобразуя 30% в (в размере 10% от ).
+**Гром:** принимает стиль убийцы, преобразуя 30% ОЗ в физ. атака (в размере 10% от ОЗ).
 
-**Ливень:** принимает стиль танка, преобразуя 30% в (получает 10 ОЗ за каждую 1 ед. атаки).
+**Ливень:** принимает стиль танка, преобразуя 30% физ. атака в ОЗ (получает 10 ОЗ за каждую 1 ед. атаки).
 
 1-й навык
 
@@ -414,17 +359,24 @@ B
 
 [![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
+### С кем Сора выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/bane.webp)Бэйн+2,5%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,7%](https://boostmlbb.ru/heroes/estes.html)
+
 ## Скины Соры
 
 [![](/images/skins/cards/sora/azure-cloud.webp)Лазурное облакоОбычный · 2025](https://boostmlbb.ru/skins/sora/azure-cloud.html)
 
 [Все 1 скин Соры: цены и как получить](https://boostmlbb.ru/skins/sora.html)
 
-## История
+## История Соры
 
-> Юноша с чистым сердцем и непоколебимой решимостью, странствующий по золотым пескам.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/sora)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=131)
+Юноша с чистым сердцем и непоколебимой решимостью, странствующий по золотым пескам.
 
 **Сколько стоит буст на герое «Сора»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -454,7 +406,7 @@ B
 
 Какая сборка на Сору лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Крылья королевы», «Оракул» и «Господство льда», эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 54,19% матчей.
+Полная сборка: «Прочные сапоги», «Проклятый шлем», «Топор войны», «Кираса грубой силы», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Живучесть», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,19% матчей.
 
 Когда последний раз меняли Сору?
 

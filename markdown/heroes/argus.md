@@ -1,5 +1,5 @@
 ---
-title: "Аргус MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,41% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 0,7%
 
+Мифическая слава, 7 дней
+
+-   [**№55**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№17**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Аргуса[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20070.webp)Окаменение
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **56,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Аргуса[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#argus)[**Патч 2.2.16**16 сентября 2026_▲_БаффПо вашим отзывам мы сделали ещё один заход по балансу и геймплею Аргуса.](https://boostmlbb.ru/patches/2-2-16.html#argus)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Аргуса
 
--   [Лучшие бойцы MLBB**17 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1крит, пушСборка 2критСборка 3взрывной урон, контроль
 
-## Сборка
+### Опыт · крит, пуш
 
-Сборка 1Сборка 2Сборка 3
+11 120 золота · патч 2.2.23
 
-Победы
-
-61,5%
-
-Выбор
-
-2,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)Окаменение
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -124,56 +115,22 @@ B
     Боевой клич
 
 
-Победы
-
-68,9%
-
-Выбор
-
-2,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · крит
+
+11 270 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -185,84 +142,56 @@ B
 
     Фатальность
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Охотник за скидками
+    Мастер-убийца
 
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
 
-
-Победы
-
-63,3%
-
-Выбор
-
-1,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Злобный рык
-
-
-
-    ](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20070.webp)Окаменение
+![](/images/mlbb/spells/20070.webp)
+
+Окаменение
+
+### Опыт · взрывной урон, контроль
+
+10 980 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема стрелка
+Эмблема бойца
 
--   ![](/images/mlbb/talents/1211.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Фатальность
+    Прочность
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Охотник за скидками
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Аргуса
 
@@ -292,14 +221,12 @@ B
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 61,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **51,9**10–12
-2.  **55,6**12–14
-3.  **57,7**14–16
-4.  **60,5**16–18
-5.  **61,8**18–20
-6.  **60,3**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **51,9**10–12 мин
+2.  **55,6**12–14 мин
+3.  **57,7**14–16 мин
+4.  **60,5**16–18 мин
+5.  **61,8**18–20 мин
+6.  **60,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -315,7 +242,7 @@ B
 
 ### Милитарист
 
-Злая энергия дает Аргусу начальный шанс крита 30%. Вместо обычного критического урона криты Аргуса преобразуются в "Демонический удар", который игнорирует 30% цели, наносит ей 90 (+25% общей физической атаки) единиц физического урона и восстанавливает 140 ОЗ.
+Злая энергия дает Аргусу начальный шанс крита 30%. Вместо обычного критического урона криты Аргуса преобразуются в "Демонический удар", который игнорирует 30% физ. защита цели, наносит ей 90 (+25% общей физической атаки) единиц физического урона и восстанавливает 140 ОЗ.
 
 "Демонический удар" не может быть критическим, но может активировать эффекты, связанные с критом.
 
@@ -347,7 +274,7 @@ B
 
 Перезарядка **45 с**
 
-Аргус снимает с себя все эффекты контроля, получает иммунитет к смерти на 4 сек. и наносит 150 (+50% общей физической атаки) единиц физического урона ближайшим врагам. Этот урон увеличивается по мере снижения текущих Аргуса, достигая 150%, когда они опускаются ниже 30%. По окончании иммунитета к смерти Аргус восстанавливает ОЗ, равные всему урону, нанесенному вражеским героям за время его действия.
+Аргус снимает с себя все эффекты контроля, получает иммунитет к смерти на 4 сек. и наносит 150 (+50% общей физической атаки) единиц физического урона ближайшим врагам. Этот урон увеличивается по мере снижения текущих ОЗ Аргуса, достигая 150%, когда они опускаются ниже 30%. По окончании иммунитета к смерти Аргус восстанавливает ОЗ, равные всему урону, нанесенному вражеским героям за время его действия.
 
 **Пассивный:** если Аргус получает смертельный урон, когда "Бесконечное зло" не на перезарядке, он снимает с себя все эффекты контроля и автоматически получает иммунитет к смерти, не нанося массового урона.
 
@@ -484,17 +411,24 @@ B
 
 [![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
+### С кем Аргус выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/alice.webp)Алиса+2,1%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,1%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/masha.webp)Маша+1,4%](https://boostmlbb.ru/heroes/masha.html)
+
 ## Скины Аргуса
 
 [![](/images/skins/cards/argus/raiden-maru.webp)Райден-маруИзысканный · 2026](https://boostmlbb.ru/skins/argus/raiden-maru.html)[![](/images/skins/cards/argus/darth-vader.webp)Дарт ВейдерГрандиозный · 2021](https://boostmlbb.ru/skins/argus/darth-vader.html)[![](/images/skins/cards/argus/winged-nightmare.webp)Крылатый кошмарОбычный · 2019](https://boostmlbb.ru/skins/argus/winged-nightmare.html)[![](/images/skins/cards/argus/catastrophe.webp)КатастрофаОбычный · 2018](https://boostmlbb.ru/skins/argus/catastrophe.html)[![](/images/skins/cards/argus/dark-draconic.webp)Тёмный драконИсключительный · 2017](https://boostmlbb.ru/skins/argus/dark-draconic.html)[![](/images/skins/cards/argus/light-of-dawn.webp)Свет зариОбычный · 2017](https://boostmlbb.ru/skins/argus/light-of-dawn.html)
 
 [Все 6 скинов Аргуса: цены и как получить](https://boostmlbb.ru/skins/argus.html)
 
-## История
+## История Аргуса
 
-> Ангел, оставивший свет и падший во тьму.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/argus)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=45)
+Ангел, оставивший свет и падший во тьму.
 
 **Сколько стоит буст на герое «Аргус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -524,7 +458,7 @@ B
 
 Какая сборка на Аргуса лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Говорящий с ветром», «Коса коррозии» и «Когти Хааса», эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Боевой клич» и заклинание «Окаменение». С ней выигрывают 61,50% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка» и «Злобный рык»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Боевой клич»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Коса коррозии» и «Когти Хааса» выигрывают 61,50% матчей.
 
 Когда последний раз меняли Аргуса?
 

@@ -1,5 +1,5 @@
 ---
-title: "Атлас MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 48,95% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 7,9%
 
+Мифическая слава, 7 дней
+
+-   [**№12**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№4**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№5**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Атласа[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ A
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.32**12 ноября 2026_▼_Нерфтестовый серверЧастично отменено прошлое повышение живучести Атласа.](https://boostmlbb.ru/patches/test/2-2-32.html#atlas)[**Патч 2.2.23**11 ноября 2026_▼_НерфПассивный навык Атласа слишком часто замораживал врагов, поэтому мы сократили «Ледяное дыхание» и увеличили перезарядку заморозки.](https://boostmlbb.ru/patches/2-2-23.html#atlas)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Атласа
 
--   [Лучшие танки MLBB**4 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**5 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Поощрение, живучестьСборка 2против физического уронаСборка 3Маскировка, ловля
 
-## Сборка
+### Роум · Поощрение, живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 650 золота · патч 2.2.23
 
-Победы
-
-55,8%
-
-Выбор
-
-9,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ A
     Ударная волна
 
 
-Победы
-
-52,0%
-
-Выбор
-
-4,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · против физического урона
+
+11 460 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 
 #### Эмблема и таланты
 
@@ -186,53 +152,28 @@ A
     Ударная волна
 
 
-Победы
-
-53,5%
-
-Выбор
-
-2,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Роум · Маскировка, ловля
+
+11 570 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Эмблема танка
+Эмблема поддержки
 
 -   ![](/images/mlbb/talents/811.webp)
 
@@ -245,6 +186,31 @@ A
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Атласа
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Finn**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **17,0**KDA
 
 
 ## Как играть за Атласа
@@ -270,14 +236,12 @@ A
 
 Сила ровная всю игру, от 49,1% до 50,4%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **50,4**10–12
-2.  **50,1**12–14
-3.  **50,0**14–16
-4.  **49,5**16–18
-5.  **49,1**18–20
-6.  **49,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **50,4**10–12 мин
+2.  **50,1**12–14 мин
+3.  **50,0**14–16 мин
+4.  **49,5**16–18 мин
+5.  **49,1**18–20 мин
+6.  **49,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +259,7 @@ A
 
 При каждом использовании навыка Атлас создает вокруг себя "Холодное дыхание" на 4 сек. Враги под действием "Холодного дыхания" будут постепенно замедляться в течение 2 сек., после чего заморозятся на 0.5 сек.
 
-Атлас получает 20 (+0.5% доп. макс. ОЗ) доп. , когда существует "Холодное дыхание".
+Атлас получает 20 (+0.5% доп. макс. ОЗ) доп. гибр. защита, когда существует "Холодное дыхание".
 
 1-й навык
 
@@ -420,17 +384,24 @@ A
 
 [![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
+### С кем Атлас выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/floryn.webp)Флорин+7,0%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+5,3%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Дигги+3,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+3,5%](https://boostmlbb.ru/heroes/mathilda.html)
+
 ## Скины Атласа
 
 [![](/images/skins/cards/atlas/sunken-curse.webp)Затонувшее проклятиеДелюкс · 2026](https://boostmlbb.ru/skins/atlas/sunken-curse.html)[![](/images/skins/cards/atlas/mecha-infernus.webp)Меха-ИнфернусИзысканный · 2024](https://boostmlbb.ru/skins/atlas/mecha-infernus.html)[![](/images/skins/cards/atlas/rune-of-sentinel.webp)Руна часовогоДелюкс · 2023](https://boostmlbb.ru/skins/atlas/rune-of-sentinel.html)[![](/images/skins/cards/atlas/space-mech.webp)Косми­ческий мехИсключительный · 2022](https://boostmlbb.ru/skins/atlas/space-mech.html)[![](/images/skins/cards/atlas/fuel-turbine.webp)Топливная турбинаОбычный · 2020](https://boostmlbb.ru/skins/atlas/fuel-turbine.html)[![](/images/skins/cards/atlas/reactor-core.webp)Ядро реактораОбычный · 2020](https://boostmlbb.ru/skins/atlas/reactor-core.html)[![](/images/skins/cards/atlas/maelstrom-lurker.webp)Тень водоворота](https://boostmlbb.ru/skins/atlas/maelstrom-lurker.html)
 
 [Все 7 скинов Атласа: цены и как получить](https://boostmlbb.ru/skins/atlas.html)
 
-## История
+## История Атласа
 
-> Создание из Ужасного моря, вырвавшееся из заточения.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/atlas)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=93)
+Создание из Ужасного моря, вырвавшееся из заточения.
 
 **Сколько стоит буст на герое «Атлас»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -460,7 +431,7 @@ A
 
 Какая сборка на Атласа лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Господство льда», «Наплечник наказания» и «Древняя кираса», эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 55,78% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Наплечник наказания», «Древняя кираса», «Щит валькирии» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Господство льда», «Наплечник наказания» и «Древняя кираса» выигрывают 55,78% матчей.
 
 Когда последний раз меняли Атласа?
 

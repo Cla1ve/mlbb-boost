@@ -1,5 +1,5 @@
 ---
-title: "Хуфра MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 54,95% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 4,2%
 
+Мифическая слава, 7 дней
+
+-   [**№48**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№16**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Хуфру[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **55,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **54,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффНемного увеличен урон Хуфры в начале и середине матча.](https://boostmlbb.ru/patches/2-1-88.html#khufra)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Хуфру
 
--   [Лучшие танки MLBB**11 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**16 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1Поощрение, живучестьСборка 2против физического уронаСборка 3Маскировка
 
-## Сборка
+### Роум · Поощрение, живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 060 золота · патч 2.2.23
 
-Победы
-
-61,7%
-
-Выбор
-
-9,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3201.webp)
-
-    Проклятый шлем
-
-
-
-    ](https://boostmlbb.ru/items/cursed-helmet.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ B
     Ударная волна
 
 
-Победы
-
-60,6%
-
-Выбор
-
-7,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3212.webp)
-
-    Наплечник наказания
-
-
-
-    ](https://boostmlbb.ru/items/chastise-pauldron.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · против физического урона
+
+10 730 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -186,47 +152,22 @@ B
     Ударная волна
 
 
-Победы
-
-59,3%
-
-Выбор
-
-4,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Роум · Маскировка
+
+10 680 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +186,47 @@ B
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Хуфру
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Owgwen**Team Falcons
+
+    MPL Филиппины, сезон 189 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **11,0**KDA
+
+-   **Owgwen**Team Falcons
+
+    MPL Филиппины, сезон 189 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **7,5**KDA
 
 
 ## Как играть за Хуфру
@@ -271,14 +253,12 @@ B
 
 Сила ровная всю игру, от 54,1% до 55,5%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **54,4**10–12
-2.  **54,8**12–14
-3.  **55,5**14–16
-4.  **55,5**16–18
-5.  **55,1**18–20
-6.  **54,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **54,4**10–12 мин
+2.  **54,8**12–14 мин
+3.  **55,5**14–16 мин
+4.  **55,5**16–18 мин
+5.  **55,1**18–20 мин
+6.  **54,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -294,7 +274,7 @@ B
 
 ### Заклинание проклятья
 
-Кажд. 8 сек. Хуфра активирует "Заклинание проклятья", оставленное Эсмеральдой, усиливая следующую базовую атаку. Усиленная базовая атака получает дополнительную дальность атаки и наносит 100 (+120% общей физической атаки) (+6% от цели) единиц магического урона. При попадании он также замедляет цель на 30% на 1.5 сек. и восстанавливает 8% от своих .
+Кажд. 8 сек. Хуфра активирует "Заклинание проклятья", оставленное Эсмеральдой, усиливая следующую базовую атаку. Усиленная базовая атака получает дополнительную дальность атаки и наносит 100 (+120% общей физической атаки) (+6% от ОЗ цели) единиц магического урона. При попадании он также замедляет цель на 30% на 1.5 сек. и восстанавливает 8% от своих ОЗ.
 
 Каждый раз, когда Хуфра накладывает эффект контроля на вражеского героя с помощью своего навыка, перезарядка "Заклинания проклятья" сокращается на 4 сек.
 
@@ -304,7 +284,7 @@ B
 
 Перезарядка **15 Mana Cost: 80 с**
 
-Хуфра натягивает повязки на своих руках, чтобы запустить себя в указанном направлении, нанося 50 (+7 (+1.5% дополнительной физической атаки)% от его ) единиц физического урона всем врагам на пути. При перемещении на самое дальнее расстояние или столкновении с первым вражеским героем Хуфра немедленно остановится, нанося 50 (+7 (+1.5% дополнительной физической атаки)% от его ) единиц физического урона ближайшим врагам и подбрасывая их на время до 1 сек.
+Хуфра натягивает повязки на своих руках, чтобы запустить себя в указанном направлении, нанося 50 (+7 (+1.5% дополнительной физической атаки)% от его ОЗ) единиц физического урона всем врагам на пути. При перемещении на самое дальнее расстояние или столкновении с первым вражеским героем Хуфра немедленно остановится, нанося 50 (+7 (+1.5% дополнительной физической атаки)% от его ОЗ) единиц физического урона ближайшим врагам и подбрасывая их на время до 1 сек.
 
 2-й навык
 
@@ -312,9 +292,9 @@ B
 
 Перезарядка **10 Mana Cost: 70 с**
 
-Хуфра использует повязки, чтобы превратиться в "Прыгающий шар", увеличивая на 30%. Враги, пытающиеся использовать навыки перемещения, чтобы пройти через Хуфру, будут подброшены.
+Хуфра использует повязки, чтобы превратиться в "Прыгающий шар", увеличивая гибр. защита на 30%. Враги, пытающиеся использовать навыки перемещения, чтобы пройти через Хуфру, будут подброшены.
 
-Каждый раз, когда "Прыгающий шар" ударяется о землю, он наносит 50 (+3 (+2% дополнительной физической атаки)% от его ) единиц магического урона ближайшим врагам и замедляет их на 80% на 0.2 сек.
+Каждый раз, когда "Прыгающий шар" ударяется о землю, он наносит 50 (+3 (+2% дополнительной физической атаки)% от его ОЗ) единиц магического урона ближайшим врагам и замедляет их на 80% на 0.2 сек.
 
 Ультимейт
 
@@ -354,17 +334,24 @@ B
 
 [![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
+### С кем Хуфра выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/natalia.webp)Наталья+3,1%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,4%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,3%](https://boostmlbb.ru/heroes/kalea.html)
+
 ## Скины Хуфры
 
 [![](/images/skins/cards/khufra/cursed-scroll.webp)Проклятый свитокДелюкс · 2025](https://boostmlbb.ru/skins/khufra/cursed-scroll.html)[![](/images/skins/cards/khufra/iron-hook.webp)Железный крюкОбычный · 2023](https://boostmlbb.ru/skins/khufra/iron-hook.html)[![](/images/skins/cards/khufra/gentleman-thief.webp)Джентльмен-ворИсключительный · 2023](https://boostmlbb.ru/skins/khufra/gentleman-thief.html)[![](/images/skins/cards/khufra/apophis.webp)АпофисОбычный · 2023](https://boostmlbb.ru/skins/khufra/apophis.html)[![](/images/skins/cards/khufra/dreadful-clown.webp)Жуткий клоунИсключительный · 2021](https://boostmlbb.ru/skins/khufra/dreadful-clown.html)[![](/images/skins/cards/khufra/volcanic-overlord.webp)Вулкани­ческий повелительИзысканный · 2020](https://boostmlbb.ru/skins/khufra/volcanic-overlord.html)[![](/images/skins/cards/khufra/desert-owl.webp)Пустынная соваОбычный · 2019](https://boostmlbb.ru/skins/khufra/desert-owl.html)
 
 [Все 7 скинов Хуфры: цены и как получить](https://boostmlbb.ru/skins/khufra.html)
 
-## История
+## История Хуфры
 
-> Запечатанный древний тиран.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/khufra)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=78)
+Запечатанный древний тиран.
 
 **Сколько стоит буст на герое «Хуфра»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -394,7 +381,7 @@ B
 
 Какая сборка на Хуфру лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Штормовой пояс», «Господство льда» и «Проклятый шлем», эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна» и заклинание «Вспышка». С ней выигрывают 61,72% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,72% матчей.
 
 Когда последний раз меняли Хуфру?
 

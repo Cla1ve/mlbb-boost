@@ -1,5 +1,5 @@
 ---
-title: "Лилия MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Лилия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,62% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lylia.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 0,2%
 
+Мифическая слава, 7 дней
+
+-   [**№38**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№8**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Лилию[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Лилию[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_▲_БаффГерой изменён вслед за правкой характеристик и затрат маны у магов.](https://boostmlbb.ru/patches/2-1-61.html#lylia)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
-### Места в рейтингах
+## Сборка на Лилию
 
--   [Лучшие маги MLBB**10 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**8 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1стандартСборка 2против взрывного уронаСборка 3живучесть, контроль
 
-## Сборка
+### Мид · стандарт
 
-Сборка 1Сборка 2Сборка 3
+12 060 золота · патч 2.2.23
 
-Победы
-
-52,4%
-
-Выбор
-
-8,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)Очищение
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -120,52 +111,63 @@ B
 
     Охотник за скидками
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
-
-Победы
-
-51,6%
-
-Выбор
-
-5,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20140.webp)Огненный выстрел
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · против взрывного урона
+
+10 820 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · живучесть, контроль
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -181,70 +183,64 @@ B
 
     Охотник за скидками
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
-
-Победы
-
-51,4%
-
-Выбор
-
-4,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Фонарь желаний
-
-
-
-    ](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
+Очищение
 
-![](/images/mlbb/emblems/20006.webp)
+### Сборки профи на Лилию
 
-Эмблема мага
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/611.webp)
+-   **Jiizee**NAVI
 
-    Вдохновение
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
--   ![](/images/mlbb/talents/621.webp)
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
 
-    Охотник за скидками
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
 
--   ![](/images/mlbb/talents/631.webp)
+    **10,0**KDA
 
-    Смертельное воспламенение
+-   **Drichel**TLID
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **20,0**KDA
+
+-   **Ryzaa**EVOS
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **4,7**KDA
 
 
 ## Как играть за Лилию
@@ -272,14 +268,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,5**10–12
-2.  **49,0**12–14
-3.  **47,7**14–16
-4.  **48,2**16–18
-5.  **48,4**18–20
-6.  **48,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,5**10–12 мин
+2.  **49,0**12–14 мин
+3.  **47,7**14–16 мин
+4.  **48,2**16–18 мин
+5.  **48,4**18–20 мин
+6.  **48,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -329,7 +323,7 @@ B
 
 Перезарядка **45 Mana Cost: 120 с**
 
-Лилия возвращается на место Черных башмаков 4 сек. назад, восстанавливая свои ОЗ и ману до предыдущего состояния и дополнительно восстанавливая 10% от .
+Лилия возвращается на место Черных башмаков 4 сек. назад, восстанавливая свои ОЗ и ману до предыдущего состояния и дополнительно восстанавливая 10% от ОЗ.
 
 Она также получает 20% скорости передвижения на 2 сек.
 
@@ -379,17 +373,24 @@ B
 
 [![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
+### С кем Лилия выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,4%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+3,4%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Харли+2,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,5%](https://boostmlbb.ru/heroes/natalia.html)
+
 ## Скины Лилии
 
 [![](/images/skins/cards/lylia/phantasmal-revelry.webp)Призрачное весельеДелюкс · 2026](https://boostmlbb.ru/skins/lylia/phantasmal-revelry.html)[![](/images/skins/cards/lylia/magitech-arsenal.webp)Магитех­нический арсеналИсключительный · 2024](https://boostmlbb.ru/skins/lylia/magitech-arsenal.html)[![](/images/skins/cards/lylia/neobeast-lylia.webp)Лилия NeobeastГрандиозный · 2023](https://boostmlbb.ru/skins/lylia/neobeast-lylia.html)[![](/images/skins/cards/lylia/haunted-doll.webp)Проклятая куклаИсключительный · 2020](https://boostmlbb.ru/skins/lylia/haunted-doll.html)[![](/images/skins/cards/lylia/future-star.webp)Звезда будущегоИсключительный · 2020](https://boostmlbb.ru/skins/lylia/future-star.html)[![](/images/skins/cards/lylia/star-student.webp)Звёздная ученицаОбычный · 2020](https://boostmlbb.ru/skins/lylia/star-student.html)[![](/images/skins/cards/lylia/school-idol.webp)Школьный кумирОбычный · 2019](https://boostmlbb.ru/skins/lylia/school-idol.html)
 
 [Все 7 скинов Лилии: цены и как получить](https://boostmlbb.ru/skins/lylia.html)
 
-## История
+## История Лилии
 
-> Веселая и остроумная маленькая ведьма.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/lylia)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=86)
+Веселая и остроумная маленькая ведьма.
 
 **Сколько стоит буст на герое «Лилия»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -419,7 +420,7 @@ B
 
 Какая сборка на Лилию лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний», эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Смертельное воспламенение» и заклинание «Очищение». С ней выигрывают 52,36% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,36% матчей.
 
 Когда последний раз меняли Лилию?
 

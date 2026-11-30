@@ -1,5 +1,5 @@
 ---
-title: "Хелкарт MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Хелкарт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 46,78% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/helcurt.html
 language: ru
@@ -27,9 +27,27 @@ C
 
 2,4%
 
+Мифическая слава, 7 дней
+
+-   [**№100**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№22**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Хелкарта[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,63 +67,111 @@ C
 4.  **47,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Хелкарта[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+
+### С кем Хелкарт выигрывает чаще
+
+-   [![](/images/heroes/akai.webp)Акай+2,9%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,7%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,7%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Хилос+2,6%](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
-### Места в рейтингах
+## Сборка на Хелкарта
 
--   [Лучшие лесники MLBB**26 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**22 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
--   [Лучшие роумеры MLBB**22 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1ловляСборка 2живучесть, уронСборка 3Острый удар, взрывной урон
 
-## Сборка
+### Лес · ловля
 
-Сборка 1Сборка 2Сборка 3
+11 040 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-51,9%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20005.webp)
 
-6,4%
+Эмблема убийцы
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/511.webp)
 
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/3007.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Клинок семи морей
+    Опытный охотник
 
+-   ![](/images/mlbb/talents/631.webp)
 
+    Смертельное воспламенение
 
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Удар охотника
-
-
-
-    ](https://boostmlbb.ru/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · живучесть, урон
+
+11 010 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Роум · Острый удар, взрывной урон
+
+10 420 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Эмблема и таланты
 
@@ -126,127 +192,11 @@ C
     Смертельное воспламенение
 
 
-Победы
-
-54,2%
-
-Выбор
-
-4,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20070.webp)
 
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-53,0%
-
-Выбор
-
-3,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2006.webp)
-
-    Меч охотника на демонов
-
-
-
-    ](https://boostmlbb.ru/items/demon-hunter-sword.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
+Окаменение
 
 ## Как играть за Хелкарта
 
@@ -273,14 +223,12 @@ C
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 50,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,4**10–12
-2.  **47,8**12–14
-3.  **49,0**14–16
-4.  **50,7**16–18
-5.  **50,8**18–20
-6.  **50,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **45,4**10–12 мин
+2.  **47,8**12–14 мин
+3.  **49,0**14–16 мин
+4.  **50,7**16–18 мин
+5.  **50,8**18–20 мин
+6.  **50,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -350,17 +298,24 @@ C
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
+### С кем Хелкарт выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/akai.webp)Акай+2,9%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,7%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,7%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Хилос+2,6%](https://boostmlbb.ru/heroes/hylos.html)
+
 ## Скины Хелкарта
 
 [![](/images/skins/cards/helcurt/kaiju-of-the-deep.webp)Кайдзю глубинИзысканный · 2026](https://boostmlbb.ru/skins/helcurt/kaiju-of-the-deep.html)[![](/images/skins/cards/helcurt/dream-prowler.webp)Хищник сновИсключительный · 2024](https://boostmlbb.ru/skins/helcurt/dream-prowler.html)[![](/images/skins/cards/helcurt/scorpio.webp)СкорпионДелюкс · 2019](https://boostmlbb.ru/skins/helcurt/scorpio.html)[![](/images/skins/cards/helcurt/evolved-predator.webp)Эволюциони­ровавший хищникИсключительный · 2018](https://boostmlbb.ru/skins/helcurt/evolved-predator.html)[![](/images/skins/cards/helcurt/ice-scythe.webp)Ледяная косаОбычный · 2018](https://boostmlbb.ru/skins/helcurt/ice-scythe.html)[![](/images/skins/cards/helcurt/exoracial-executer.webp)Палач-чужакОбычный · 2017](https://boostmlbb.ru/skins/helcurt/exoracial-executer.html)
 
 [Все 6 скинов Хелкарта: цены и как получить](https://boostmlbb.ru/skins/helcurt.html)
 
-## История
+## История Хелкарта
 
-> Ночной кошмар Бездны, готовый предать любого, чтобы выжить.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/HelcurtRE)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=51)
+Ночной кошмар Бездны, готовый предать любого, чтобы выжить.
 
 **Сколько стоит буст на герое «Хелкарт»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -390,4 +345,4 @@ C
 
 Какая сборка на Хелкарта лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Удар охотника» и «Меч охотника на демонов», эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Смертельное воспламенение» и заклинание «Возмездие». С ней выигрывают 51,94% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Меч охотника на демонов», «Удар охотника», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Меч охотника на демонов» выигрывают 51,94% матчей.

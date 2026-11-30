@@ -1,5 +1,5 @@
 ---
-title: "Броуди MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Броуди MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 49,91% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 1,0%
 
+Мифическая слава, 7 дней
+
+-   [**№42**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Броуди[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+4.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,122 +65,36 @@ B
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Броуди[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.67**22 апреля 2026_◆_ИзменёнИзменена кривая силы Броуди: он сильнее в начале и конце матча, немного слабее в середине. Механика 1-го навыка стала понятнее.](https://boostmlbb.ru/patches/2-1-67.html#brody)
 
 ### Другие стрелки этой линии
 
 [![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
-### Места в рейтингах
+## Сборка на Броуди
 
--   [Лучшие стрелки MLBB**6 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
+Сборка 1против взрывного уронаСборка 2стандартСборка 3взрывной урон
 
-## Сборка
+### Золото · против взрывного урона
 
-Сборка 1Сборка 2Сборка 3
+10 850 золота · патч 2.2.23
 
-Победы
-
-53,3%
-
-Выбор
-
-19,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-Победы
-
-57,0%
-
-Выбор
-
-7,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3007.webp)
-
-    Клинок семи морей
-
-
-
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +115,58 @@ B
     Квантовый заряд
 
 
-Победы
+#### Заклинание
 
-55,9%
+![](/images/mlbb/spells/20100.webp)
 
-Выбор
+Вспышка
 
-2,5%
+### Золото · стандарт
 
-#### Основные предметы
+10 370 золота · патч 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
-    ![](/images/mlbb/items/3007.webp)
+#### Эмблема и таланты
 
-    Клинок семи морей
+![](/images/mlbb/emblems/20007.webp)
 
+Эмблема бойца
 
+-   ![](/images/mlbb/talents/511.webp)
 
-    ](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [
+    Разрыв
 
-    ![](/images/mlbb/items/2014.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Пронзающий небеса
+    Стойкость
 
+-   ![](/images/mlbb/talents/132.webp)
 
+    Квантовый заряд
 
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3015.webp)
-
-    Губительный пулемет
-
-
-
-    ](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · взрывной урон
+
+10 710 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +185,91 @@ B
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Броуди
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **8,0**KDA
+
+-   **Shizou**AP BREN
+
+    MPL Филиппины, сезон 184 октября 2026
+
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **0,3**KDA
+
+-   **Savero**ONIC PH
+
+    MPL Филиппины, сезон 182 октября 2026
+
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **2,0**KDA
+
+-   **Cull**Smart Omega
+
+    MPL Филиппины, сезон 1820 сентября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **1,3**KDA
+
+-   **Cull**Smart Omega
+
+    MPL Филиппины, сезон 1820 сентября 2026
+
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **1,0**KDA
 
 
 ## Как играть за Броуди
@@ -274,14 +300,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 58,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,1**10–12
-2.  **53,8**12–14
-3.  **49,6**14–16
-4.  **46,3**16–18
-5.  **44,1**18–20
-6.  **44,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **58,1**10–12 мин
+2.  **53,8**12–14 мин
+3.  **49,6**14–16 мин
+4.  **46,3**16–18 мин
+5.  **44,1**18–20 мин
+6.  **44,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -329,7 +353,7 @@ B
 
 Броуди целится во всех врагов в пределах 8 ед., нанося им 216 (+165% дополнительной физической атаки) единиц физического урона.
 
-У каждой цели с зарядами "Метки Бездны" поглощаются все заряды, нанося дополнительно 94 (+72% дополнительной физической атаки) (+4% от потерянных цели) единиц физического урона за каждый заряд.
+У каждой цели с зарядами "Метки Бездны" поглощаются все заряды, нанося дополнительно 94 (+72% дополнительной физической атаки) (+4% от потерянных ОЗ цели) единиц физического урона за каждый заряд.
 
 ## Изменения Броуди в патчах
 
@@ -373,17 +397,24 @@ B
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
+### С кем Броуди выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/harith.webp)Харит+5,1%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,8%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+
 ## Скины Броуди
 
 [![](/images/skins/cards/brody/neobeast-brody.webp)Броуди NeobeastГрандиозный · 2025](https://boostmlbb.ru/skins/brody/neobeast-brody.html)[![](/images/skins/cards/brody/apbren.webp)APBrenДелюкс · 2024](https://boostmlbb.ru/skins/brody/apbren.html)[![](/images/skins/cards/brody/quantum-grip.webp)Квантовая хваткаИсключительный · 2023](https://boostmlbb.ru/skins/brody/quantum-grip.html)[![](/images/skins/cards/brody/ore-chemist.webp)РудохимикИзысканный · 2022](https://boostmlbb.ru/skins/brody/ore-chemist.html)[![](/images/skins/cards/brody/lethal-fang.webp)Смер­тельный клыкИсключительный · 2021](https://boostmlbb.ru/skins/brody/lethal-fang.html)[![](/images/skins/cards/brody/s-t-u-n-brody.webp)Броуди S.T.U.N.Делюкс · 2021](https://boostmlbb.ru/skins/brody/s-t-u-n-brody.html)[![](/images/skins/cards/brody/nameless-stray.webp)Безымянный бродягаОбычный · 2020](https://boostmlbb.ru/skins/brody/nameless-stray.html)
 
 [Все 7 скинов Броуди: цены и как получить](https://boostmlbb.ru/skins/brody.html)
 
-## История
+## История Броуди
 
-> Странник из пограничья, чья правая рука пропитана тьмой, обращает свою боль в стрелы, разящие захватчиков; "Одинокая звезда", пронзающая ночи Бесплодных земель.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Brody)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=100)
+Странник из пограничья, чья правая рука пропитана тьмой, обращает свою боль в стрелы, разящие захватчиков; "Одинокая звезда", пронзающая ночи Бесплодных земель.
 
 **Сколько стоит буст на герое «Броуди»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -413,7 +444,7 @@ B
 
 Какая сборка на Броуди лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет», эмблема убийцы с талантами «Разрыв», «Стойкость» и «Квантовый заряд» и заклинание «Вспышка». С ней выигрывают 53,34% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Губительный пулемет», «Золотой метеор», «Ветер природы» и «Бессмертие»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 53,34% матчей.
 
 Когда последний раз меняли Броуди?
 

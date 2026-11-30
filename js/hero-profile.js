@@ -67,6 +67,18 @@
     event.preventDefault();
     select(targets[event.key], { updateUrl: true, focus: true, keep: true });
   });
+  // Links inside the profile that point at a tab ("Все сборки" -> #build) open it like the tab bar does.
+  document.addEventListener('click', event => {
+    const link = event.target.closest('.atlas-chapters a[href^="#"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const index = tabs.findIndex(tab => tab.hash === link.hash);
+    if (index < 0) return;
+    event.preventDefault();
+    event.stopPropagation();
+    select(index, { updateUrl: true, keep: true });
+    const stuck = parseFloat(getComputedStyle(nav).top) || 0;
+    window.scrollTo({ top: Math.max(0, nav.getBoundingClientRect().top + window.scrollY - stuck), behavior: 'instant' });
+  }, true);
   window.addEventListener('hashchange', selectFromUrl);
   // A link to /heroes/x.html#build opens that tab and keeps the page at the top: the browser would otherwise scroll to the section.
   selectFromUrl();
@@ -75,7 +87,7 @@
   // Build switcher: one build at a time, the others stay in the DOM for search engines.
   const switcher = document.querySelector('.build-switch');
   if (switcher) {
-    const builds = [...document.querySelectorAll('.build[data-build]')];
+    const builds = [...document.querySelectorAll('.builds [data-build]')];
     const buttons = [...switcher.querySelectorAll('[data-pick-build]')];
     switcher.hidden = false;
     switcher.addEventListener('click', event => {

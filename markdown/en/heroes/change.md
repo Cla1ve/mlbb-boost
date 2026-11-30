@@ -1,5 +1,5 @@
 ---
-title: "Chang'e MLBB: build, combos and counters | MLBB Boost"
+title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
 description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.08% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#120**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#30**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#27**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Chang'e build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Chang'e[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_◆_AdjustedAdjusted the hero to align with Mage Attributes and Mana Cost adjustments.](https://boostmlbb.ru/en/patches/2-1-61.html#change)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Chang'e build
 
--   [Best MLBB mages**30 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**27 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1standardBuild 2attack speed, pushBuild 3anti burst, control
 
-## Build
+### Mid · standard
 
-Build 1Build 2Build 3
+12,240 gold · patch 2.2.23
 
-Win rate
-
-54.3%
-
-Pick rate
-
-5.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Lightning Truncheon
-
-
-
-    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 #### Emblem and talents
 
@@ -125,47 +116,58 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-52.2%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.7%
+### Mid · attack speed, push
 
-#### Core items
+11,820 gold · patch 2.2.23
 
--   [
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-    ![](/images/mlbb/items/2014.webp)
+#### Emblem and talents
 
-    Sky Piercer
+![](/images/mlbb/emblems/20012.webp)
 
+Marksman
 
+-   ![](/images/mlbb/talents/112.webp)
 
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
+    Swift
 
-    ![](/images/mlbb/items/3105.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Glowing Wand
+    Weapons Master
 
+-   ![](/images/mlbb/talents/1231.webp)
 
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
+    Weakness Finder
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
+![](/images/mlbb/spells/20040.webp)
 
-#### Spell
+Sprint
 
-![](/images/mlbb/spells/20100.webp)Flicker
+### Mid · anti burst, control
+
+11,740 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -186,66 +188,11 @@ Mage
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-50.9%
+![](/images/mlbb/spells/20080.webp)
 
-Pick rate
-
-1.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
+Purify
 
 ## How to play Chang'e
 
@@ -272,14 +219,12 @@ In the laning phase, get the buff from Chang'e's 2nd Skill first, then mark the 
 
 Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.8**10–12
-2.  **46.5**12–14
-3.  **47.0**14–16
-4.  **49.9**16–18
-5.  **51.3**18–20
-6.  **51.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **45.8**10–12 min
+2.  **46.5**12–14 min
+3.  **47.0**14–16 min
+4.  **49.9**16–18 min
+5.  **51.3**18–20 min
+6.  **51.5**20+ min
 
 ### Level-up priority
 
@@ -379,17 +324,40 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 [![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
+### Best teammates for Chang'e
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harley.webp)Harley+1.8%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.7%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/franco.webp)Franco+1.7%](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
+
 ## Chang'e skins
 
 [![](/images/skins/cards/change/golden-osmanthus.webp)Golden OsmanthusCommon · 2026](https://boostmlbb.ru/en/skins/change/golden-osmanthus.html)[![](/images/skins/cards/change/moonglow-troupe.webp)Moonglow TroupeExceptional · 2025](https://boostmlbb.ru/en/skins/change/moonglow-troupe.html)[![](/images/skins/cards/change/tech-tensai.webp)Tech TensaiGrand · 2024](https://boostmlbb.ru/en/skins/change/tech-tensai.html)[![](/images/skins/cards/change/new-moon.webp)New MoonDeluxe · 2023](https://boostmlbb.ru/en/skins/change/new-moon.html)[![](/images/skins/cards/change/moon-artist.webp)Moon ArtistGrand · 2022](https://boostmlbb.ru/en/skins/change/moon-artist.html)[![](/images/skins/cards/change/vine-cradle.webp)Vine CradleDeluxe · 2021](https://boostmlbb.ru/en/skins/change/vine-cradle.html)[![](/images/skins/cards/change/strawberry-parfait.webp)Strawberry ParfaitExceptional · 2020](https://boostmlbb.ru/en/skins/change/strawberry-parfait.html)[![](/images/skins/cards/change/lunar-magic.webp)Lunar MagicExquisite · 2020](https://boostmlbb.ru/en/skins/change/lunar-magic.html)[![](/images/skins/cards/change/floral-elfo.webp)Floral ElfoExceptional · 2019](https://boostmlbb.ru/en/skins/change/floral-elfo.html)[![](/images/skins/cards/change/crimson-moon.webp)Crimson MoonCommon · 2019](https://boostmlbb.ru/en/skins/change/crimson-moon.html)[![](/images/skins/cards/change/moonstruck.webp)MoonstruckCommon · 2018](https://boostmlbb.ru/en/skins/change/moonstruck.html)
 
 [All 11 Chang'e skins: prices and how to get them](https://boostmlbb.ru/en/skins/change.html)
 
-## Lore
+## Chang'e story
 
-> Naughty and cute disciple of the Great Dragon.
+> Naughty and cute disciple of the Great Dragon
 
-[Read the full story ↗](https://kazukiofficial.com/stories/chang-e)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=61)
+Naughty and cute disciple of the Great Dragon.
+
+The Great Dragon's youngest disciple. Because she was mischievous, the Great Dragon handed her over to Zilong for discipline. After Zilong took on the huge responsibility of protecting the Cadia Riverlands and left the Dragon Altar, Chang'e regained her willful nature. the Great Dragon was unable to bear it and drove her out of the Dragon Altar and ask her to help Zilong to make up for her mistake.
+
+Chang'e is the youngest disciple of the Great Dragon and from an early age, she exhibited amazing magical potential, quickly mastering the Great Dragon's greatest spell―The Sacred Satellite. From then on, Chang'e earned the Great Dragon's eternal love. However, Chang'e had an energetic and fun-loving personality that gave the Great Dragon quite a few headaches.
+
+Every time the Great Dragon, enjoyed a peaceful afternoon, he would most probably smell the rotten scent of trouble and soon enough, some of the servants in the Sanctuary would come running over to him, only to tell him that Chang'e had yet again caught up with some mischief, either shattering some antique vase, very dear to the Great Dragon's collection or running around the place with her jade bunny, making a mess of everything in her way.
+
+Finally, he realized that his old bones would be trampled in all this ruckus and asked Zilong, his adopted son, to look after Chang'e. The Great Dragon knew that only Zilong's patience could handle Chang'e and also was hopeful that Zilong's diligent and determined character could help guide Chang'e.
+
+Zilong came to love the vibrant and intelligent little rascal, Chang'e. They often spent countless hours together, practicing magic and finding divine creatures to play with and Zilong would occasionally play silly games with her, even if it meant a complete waste of time, for Zilong. Chang'e also loved spending time with her big brother, Zilong. To make things productive, Zilong began to teach her the art of Kung Fu and other things such as meditation and archery. Chang'e's favorite part of the day, however, was at the end of the training, when Zilong would carry her on his back on their way home.
+
+During the second War of the Planes, Zilong received orders to assist the wise rulers of the land, traveling between the Land of Dawn. After he left, Chang'e returned to her naughty and childish ways. At one point, the Great Dragon was not sure if there would ever be another day of peace- That is, until something big happened and the servants came running over to him. Chang'e had swallowed all of his sacred immortality pills by accident, thinking it was candy. The Great Dragon was furious, transforming into his dragon form, he scared Chang'e off her feet and immediately cast Chang'e out of his sanctuary ordering her to travel towards the Planes, to assist Zilong and atone for her mistakes, before she could return to the Sanctuary.
+
+Even then, the Great Dragon felt compelled to give Chang'e, his precious Crescent Moon to protect her. Letting Chang'e off, brought peace to the Great Dragon, but not happiness. He hoped that she would not consider him to have been too cold and hate him ever forward. However, Chang'e was excited to venture into the Land of Dawn, which she considered to be a place filled with lots and lots of new stuff. Mostly though, she was eager to see her big brother, Zilong, again.
 
 **How much is a boost on Chang'e?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -419,7 +387,7 @@ Tier C, #120 of 133 heroes and #30 among mages. The tier counts how often the he
 
 What is the best build for Chang'e?
 
-The most popular ranked build: Lightning Truncheon, Glowing Wand and Divine Glaive as core items, the Mage emblem with Thrill, Bargain Hunter and Impure Rage, and Flicker. It wins 54.27% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.27% of matches.
 
 When was Chang'e last changed?
 

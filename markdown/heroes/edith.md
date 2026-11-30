@@ -1,5 +1,5 @@
 ---
-title: "Эдит MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Эдит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,31% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/edith.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№101**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Эдит[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+4.  [![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+6.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20030.webp)Вдохновение
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Эдит[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#edith)[**Патч 2.2.16**16 сентября 2026_▲_БаффЭдит стала немного инициативнее и гибче.](https://boostmlbb.ru/patches/2-2-16.html#edith)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
-### Места в рейтингах
+## Сборка на Эдит
 
--   [Лучшие стрелки MLBB**20 из 23**](https://boostmlbb.ru/heroes/best-marksman.html)
--   [Лучшие танки MLBB**17 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
+Сборка 1стандартСборка 2против взрывного уронаСборка 3Маскировка, ловляСборка 4поздняя игра
 
-## Сборка
+### Опыт · стандарт
 
-Сборка 1Сборка 2Сборка 3
+10 660 золота · патч 2.2.23
 
-Победы
-
-60,9%
-
-Выбор
-
-5,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)Вдохновение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+4.  [_4_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 
 #### Эмблема и таланты
 
@@ -125,108 +116,22 @@ C
     Убийственный пир
 
 
-Победы
-
-60,9%
-
-Выбор
-
-4,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20030.webp)
 
-#### Эмблема и таланты
+Вдохновение
 
-![](/images/mlbb/emblems/20003.webp)
+### Опыт · против взрывного урона
 
-Эмблема танка
+11 060 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-Победы
-
-60,4%
-
-Выбор
-
-2,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
--   [
-
-    ![](/images/mlbb/items/2108.webp)
-
-    Райское перо
-
-
-
-    ](https://boostmlbb.ru/items/feather-of-heaven.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)Вдохновение
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+4.  [_4_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -245,6 +150,104 @@ C
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Роум · Маскировка, ловля
+
+10 760 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · поздняя игра
+
+11 190 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Эдит
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Ryota**TNC Pro Team
+
+    MPL Филиппины, сезон 1823 августа 2026
+
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **7,0**KDA
 
 
 ## Как играть за Эдит
@@ -274,14 +277,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,0**10–12
-2.  **55,9**12–14
-3.  **54,9**14–16
-4.  **52,9**16–18
-5.  **52,4**18–20
-6.  **51,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **57,0**10–12 мин
+2.  **55,9**12–14 мин
+3.  **54,9**14–16 мин
+4.  **52,9**16–18 мин
+5.  **52,4**18–20 мин
+6.  **51,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +298,7 @@ C
 
 ### Перегрузка
 
-После использования каждого навыка Эдит и Филакс входят в состояние перегрузки на 3 сек., во время которых все базовые атаки вызывают цепную молнию. Она наносит (+20% общей магической силы) (+3 (+0.2 × ур. героя)% от цели) единиц дополнительного магического урона, поражая до 4 врагов.
+После использования каждого навыка Эдит и Филакс входят в состояние перегрузки на 3 сек., во время которых все базовые атаки вызывают цепную молнию. Она наносит (+20% общей магической силы) (+3 (+0.2 × ур. героя)% от ОЗ цели) единиц дополнительного магического урона, поражая до 4 врагов.
 
 Урон цепной молнии по миньонам увеличен до 150%.
 
@@ -329,7 +330,7 @@ C
 
 **Пассивный:** находясь в Филакс, Эдит накапливает ярость, нанося врагам урон от навыка и получая урон (рассчитывается до снижения урона).
 
-**Активный:** Эдит выходит из Филакс, отталкивая ближайших врагов и взлетая на время до 8 сек. (получая 30 скорости передвижения). В это время она получает новые навыки и может совершать дальние базовые атаки, каждая из которых наносит 35 (+75% общей физической атаки) (+25% общей магической силы) единиц магического урона. Она также получает 350 (+5% Макс. ОЗ) - 350 (+20% Макс. ОЗ) дополнительного щита, 50% - 150% дополнительной скорости атаки и 5% - 20% гибридного вампиризма в зависимости от накопленной ярости, а также преобразует каждое очко дополнительной и дополнительной в 3.5 .
+**Активный:** Эдит выходит из Филакс, отталкивая ближайших врагов и взлетая на время до 8 сек. (получая 30 скорости передвижения). В это время она получает новые навыки и может совершать дальние базовые атаки, каждая из которых наносит 35 (+75% общей физической атаки) (+25% общей магической силы) единиц магического урона. Она также получает 350 (+5% Макс. ОЗ) - 350 (+20% Макс. ОЗ) дополнительного щита, 50% - 150% дополнительной скорости атаки и 5% - 20% гибридного вампиризма в зависимости от накопленной ярости, а также преобразует каждое очко дополнительной физ. защита и дополнительной маг. защита в 3.5 маг. сила.
 
 ## Изменения Эдит в патчах
 
@@ -388,17 +389,24 @@ C
 
 [![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
+### С кем Эдит выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/natalia.webp)Наталья+1,9%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,4%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Сан+1,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,3%](https://boostmlbb.ru/heroes/saber.html)
+
 ## Скины Эдит
 
 [![](/images/skins/cards/edith/prismatic-sentinel.webp)Призмати­ческая часоваяИсключительный · 2025](https://boostmlbb.ru/skins/edith/prismatic-sentinel.html)[![](/images/skins/cards/edith/red-bastion.webp)Красный бастионИзысканный · 2024](https://boostmlbb.ru/skins/edith/red-bastion.html)[![](/images/skins/cards/edith/beyond-the-clouds-edith.webp)Эдит «За облаками»Изысканный · 2024](https://boostmlbb.ru/skins/edith/beyond-the-clouds-edith.html)[![](/images/skins/cards/edith/ancient-warden.webp)Древняя стражницаИсключительный · 2023](https://boostmlbb.ru/skins/edith/ancient-warden.html)[![](/images/skins/cards/edith/celestial-safeguard.webp)Небесная защитницаОбычный · 2021](https://boostmlbb.ru/skins/edith/celestial-safeguard.html)
 
 [Все 5 скинов Эдит: цены и как получить](https://boostmlbb.ru/skins/edith.html)
 
-## История
+## История Эдит
 
-> Забытый страж с запечатанными воспоминаниями.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Edith)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=111)
+Забытый страж с запечатанными воспоминаниями.
 
 **Сколько стоит буст на герое «Эдит»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -428,7 +436,7 @@ C
 
 Какая сборка на Эдит лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Господство льда», «Сияющая броня» и «Райское перо», эмблема танка с талантами «Проворность», «Кровавое пиршество» и «Убийственный пир» и заклинание «Вдохновение». С ней выигрывают 60,93% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Сияющая броня», «Райское перо», «Концентрированная энергия» и «Золотой посох»; эмблема танка с талантами «Проворность», «Кровавое пиршество» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Господство льда», «Сияющая броня» и «Райское перо» выигрывают 60,93% матчей.
 
 Когда последний раз меняли Эдит?
 

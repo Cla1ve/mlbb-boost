@@ -1,5 +1,5 @@
 ---
-title: "Ло Йи MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ло Йи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,24% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/luo-yi.html
 language: ru
@@ -27,9 +27,26 @@ D
 
 0,0%
 
+Мифическая слава, 7 дней
+
+-   [**№131**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№32**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№29**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ло Йи[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20140.webp)Огненный выстрел
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ D
 4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ло Йи[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.61**11 марта 2026_▲_БаффВслед за правкой характеристик и затрат маны у магов мы перераспределили урон и усилили 1-й навык, чтобы быстрее чистить волны.](https://boostmlbb.ru/patches/2-1-61.html#luo-yi)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
-### Места в рейтингах
+## Сборка на Ло Йи
 
--   [Лучшие маги MLBB**32 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**29 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1взрывной урон, проникновениеСборка 2против взрывного уронаСборка 3контроль, перезарядка
 
-## Сборка
+### Мид · взрывной урон, проникновение
 
-Сборка 1Сборка 2Сборка 3
+11 260 золота · патч 2.2.23
 
-Победы
-
-49,0%
-
-Выбор
-
-5,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -116,117 +107,31 @@ D
 
     Разрыв
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-Победы
-
-48,7%
-
-Выбор
-
-2,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
 
 
-Победы
-
-49,9%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · против взрывного урона
+
+10 840 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -238,14 +143,56 @@ D
 
     Вдохновение
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Охотник за скидками
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · контроль, перезарядка
+
+12 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Ло Йи
 
@@ -270,14 +217,12 @@ D
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 48,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,5**10–12
-2.  **46,3**12–14
-3.  **46,8**14–16
-4.  **46,9**16–18
-5.  **47,2**18–20
-6.  **48,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **46,5**10–12 мин
+2.  **46,3**12–14 мин
+3.  **46,8**14–16 мин
+4.  **46,9**16–18 мин
+5.  **47,2**18–20 мин
+6.  **48,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -370,17 +315,24 @@ D
 
 [![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
+### С кем Ло Йи выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/atlas.webp)Атлас+1,4%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,3%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,2%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,1%](https://boostmlbb.ru/heroes/cyclops.html)
+
 ## Скины Ло Йи
 
 [![](/images/skins/cards/luo-yi/starborne-matron.webp)Звёздная матронаДелюкс · 2025](https://boostmlbb.ru/skins/luo-yi/starborne-matron.html)[![](/images/skins/cards/luo-yi/oracle-of-sol.webp)Оракул солнцаДелюкс · 2023](https://boostmlbb.ru/skins/luo-yi/oracle-of-sol.html)[![](/images/skins/cards/luo-yi/elysium-guardian.webp)Храни­тельница ЭлизиумаИзысканный · 2022](https://boostmlbb.ru/skins/luo-yi/elysium-guardian.html)[![](/images/skins/cards/luo-yi/siren-priestess.webp)Жрица-сиренаИсключительный · 2021](https://boostmlbb.ru/skins/luo-yi/siren-priestess.html)[![](/images/skins/cards/luo-yi/dawning-fortune.webp)Рассветная удачаИсключительный · 2021](https://boostmlbb.ru/skins/luo-yi/dawning-fortune.html)[![](/images/skins/cards/luo-yi/tenko.webp)ТэнкоОбычный · 2020](https://boostmlbb.ru/skins/luo-yi/tenko.html)[![](/images/skins/cards/luo-yi/yin-yang-mage.webp)Маг инь-янОбычный · 2020](https://boostmlbb.ru/skins/luo-yi/yin-yang-mage.html)
 
 [Все 7 скинов Ло Йи: цены и как получить](https://boostmlbb.ru/skins/luo-yi.html)
 
-## История
+## История Ло Йи
 
-> В поисках пути к возрождению древнего прошлого, она стала единственной, кто овладел секретами инь и ян.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/LuoYi)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=96)
+В поисках пути к возрождению древнего прошлого, она стала единственной, кто овладел секретами инь и ян.
 
 **Сколько стоит буст на герое «Ло Йи»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -410,7 +362,7 @@ D
 
 Какая сборка на Ло Йи лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пронзающий небеса», «Зачарованный талисман» и «Пылающий жезл», эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 49,01% матчей.
+Полная сборка: «Сапоги заклинателя», «Зачарованный талисман», «Палочка гения», «Пронзающий небеса», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Пронзающий небеса», «Зачарованный талисман» и «Пылающий жезл» выигрывают 49,01% матчей.
 
 Когда последний раз меняли Ло Йи?
 

@@ -1,5 +1,5 @@
 ---
-title: "Lylia MLBB: build, combos and counters | MLBB Boost"
+title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
 description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.62% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.2%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#38**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#8**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Lylia build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20080.webp)Purify
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Lylia[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.61**March 11, 2026_▲_BuffAdjusted the hero to align with Mage Attributes and Mana Cost adjustments.](https://boostmlbb.ru/en/patches/2-1-61.html#lylia)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
-### Places in the rankings
+## Lylia build
 
--   [Best MLBB mages**10 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**8 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1standardBuild 2anti burstBuild 3durability, control
 
-## Build
+### Mid · standard
 
-Build 1Build 2Build 3
+12,060 gold · patch 2.2.23
 
-Win rate
-
-52.4%
-
-Pick rate
-
-8.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
-
-
-
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2112.webp)
-
-    Wishing Lantern
-
-
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20080.webp)Purify
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -120,52 +111,63 @@ Mage
 
     Bargain Hunter
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Lethal Ignition
-
-
-Win rate
-
-51.6%
-
-Pick rate
-
-5.9%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
+![](/images/mlbb/spells/20080.webp)
 
-    ![](/images/mlbb/items/3105.webp)
+Purify
 
-    Glowing Wand
+### Mid · anti burst
+
+10,820 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
+![](/images/mlbb/spells/20080.webp)
 
-    ![](/images/mlbb/items/2112.webp)
+Purify
 
-    Wishing Lantern
+### Mid · durability, control
 
+11,100 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20140.webp)Flameshot
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
 
@@ -181,70 +183,64 @@ Mage
 
     Bargain Hunter
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Lethal Ignition
-
-
-Win rate
-
-51.4%
-
-Pick rate
-
-4.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Enchanted Talisman
+    Impure Rage
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [
+![](/images/mlbb/spells/20080.webp)
 
-    ![](/images/mlbb/items/3105.webp)
+Purify
 
-    Glowing Wand
+### Pro Lylia builds
 
+What MPL players bought in recent games.
 
+-   **Jiizee**NAVI
 
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
-    ![](/images/mlbb/items/2112.webp)
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
 
-    Wishing Lantern
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
+    **10.0**KDA
 
+-   **Drichel**TLID
 
-    ](https://boostmlbb.ru/en/items/wishing-lantern.html)
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
 
-#### Spell
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Mystery Codex](/images/mlbb/items/1101.webp "Mystery Codex")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
 
-![](/images/mlbb/spells/20100.webp)Flicker
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
 
-#### Emblem and talents
+    **20.0**KDA
 
-![](/images/mlbb/emblems/20006.webp)
+-   **Ryzaa**EVOS
 
-Mage
+    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
 
--   ![](/images/mlbb/talents/611.webp)
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
 
-    Inspire
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
 
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
+    **4.7**KDA
 
 
 ## How to play Lylia
@@ -272,14 +268,12 @@ Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, t
 
 Stronger early: 52.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.5**10–12
-2.  **49.0**12–14
-3.  **47.7**14–16
-4.  **48.2**16–18
-5.  **48.4**18–20
-6.  **48.4**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **52.5**10–12 min
+2.  **49.0**12–14 min
+3.  **47.7**14–16 min
+4.  **48.2**16–18 min
+5.  **48.4**18–20 min
+6.  **48.4**20+ min
 
 ### Level-up priority
 
@@ -329,7 +323,7 @@ Ultimate
 
 Cooldown **45 Mana Cost: 120 s**
 
-Lylia returns to the Black Shoes' location 4s ago, restoring her HP and Mana to their previous state and recovering an extra 10% .
+Lylia returns to the Black Shoes' location 4s ago, restoring her HP and Mana to their previous state and recovering an extra 10% HP.
 
 She also gains 20% Movement Speed for 2s.
 
@@ -379,17 +373,46 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 [![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
+### Best teammates for Lylia
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+3.4%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+
 ## Lylia skins
 
 [![](/images/skins/cards/lylia/phantasmal-revelry.webp)Phantasmal RevelryDeluxe · 2026](https://boostmlbb.ru/en/skins/lylia/phantasmal-revelry.html)[![](/images/skins/cards/lylia/magitech-arsenal.webp)Magitech ArsenalExceptional · 2024](https://boostmlbb.ru/en/skins/lylia/magitech-arsenal.html)[![](/images/skins/cards/lylia/neobeast-lylia.webp)Neobeast LyliaGrand · 2023](https://boostmlbb.ru/en/skins/lylia/neobeast-lylia.html)[![](/images/skins/cards/lylia/haunted-doll.webp)Haunted DollExceptional · 2020](https://boostmlbb.ru/en/skins/lylia/haunted-doll.html)[![](/images/skins/cards/lylia/future-star.webp)Future StarExceptional · 2020](https://boostmlbb.ru/en/skins/lylia/future-star.html)[![](/images/skins/cards/lylia/star-student.webp)Star StudentCommon · 2020](https://boostmlbb.ru/en/skins/lylia/star-student.html)[![](/images/skins/cards/lylia/school-idol.webp)School IdolCommon · 2019](https://boostmlbb.ru/en/skins/lylia/school-idol.html)
 
 [All 7 Lylia skins: prices and how to get them](https://boostmlbb.ru/en/skins/lylia.html)
 
-## Lore
+## Lylia story
 
-> A funny and witted little witch.
+> A funny and witted little witch
 
-[Read the full story ↗](https://kazukiofficial.com/stories/lylia)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=86)
+A funny and witted little witch.
+
+A descendant of the great magician of the Magic Academy and known as the "Little Witch". Though at a young age, she has mastered the techniques to control little creature "Gloom".
+
+Hundreds of years ago, when Magic reigned high, in the Land of Dawn, Dark Mages were important precursors of the creation of the Magic Academy. However, there had always been a big gap between them and White Magic. They had completely different opinions on magic ideas.
+
+The core of all this disputes was that Dark Magic possessed a mysterious power known as Alien Space Summoning. This magic could create a portal to the unknown worlds, bringing alien monsters to the Land of Dawn. It was destructive and unpredictable, and also a great threat to the human world. The White Mages had always opposed Summoning experiments. Yet, the Dark Mages turned a deaf ear to it. Finally, this dangerous magic went wrong during a summoning, causing a disturbance at the Magic Academy. The incident, ended with the death of a high rank, White Magician.
+
+This triggered strong resentfulness of the White magicians and after, the Senate ruling, the Dark Magicians assumed full responsibility. They were permanently banished to the west of the Land. This decision, also led to the end of Dark Magic. The esoteric Alien Space Summoning was also permanently banned and the Magic Academy was under control of White Magic.
+
+Even after the end of this incident, which people called the Rift War, there still remained a crisis, hidden deep within the Land of Dawn. The remaining Void Monsters were appearing everywhere and they kept looking for food to live on, especially Magical Powers and this time, they got close to the Magic Academy.
+
+At that time there was a young girl named, Lylia, who was one of the most gifted and top students of the Magic Academy, also happened to be the naughtiest girl. She also believed in Dark Magic and was the sole successor of Alien Space Summoning. She always used her powerful, but dark magic to prove that she was right. She bought horrors, rather than surprises to everyone, most of the time. Naturally, she was misunderstood by others, mainly because of her unusual characteristics and also, since she was a Black Wizard and the favourite Magic genius of the Magic Academy, the idol of apprentices. This also explains, why Lylia was hated and isolated by all her friends, why she was exiled along with other Dark Magician and also, why everyone called Lylia the "Little Witch". Overnight, she lost everything and turned to being a loner.
+
+Recently, however, there had been signs of Void Monsters in the Magic Academy. The magicians and Professors there, did their best to catch or at least, stop these strange creatures. Lylia had managed to capture one of the most special ones among these creatures. She not only felt his power, but also found out how cute he was. The Void Monsters were fond of Black Magic. After all, it was with the summoning of powerful black magic, that they were created.
+
+Lylia gave her new found pet, a name - Gloom. She considered him to be her friend, most likely, the only friend Lylia ever had, and wanted to introduce him to everyone in the Magic Academy. But, no one believed that Lylia could have tamed such a threatening creature all by herself. They began to question and even taunt Lylia. Gloom felt that his master was being provoked, and started attacking the magicians of the Academy. Some magicians were shocked to see Gloom's power, which was in fact, far greater than that of most void monsters. They thought this was one of Lylia's schemes, to destroy the Magic Academy. They decided to capture Lylia by force and also, eliminate Gloom.
+
+No matter what Lylia did, she couldn't stop those magicians from attacking Gloom. More magicians gathered together, to fight Lylia, as she tried to protect Gloom, and this made Gloom very angry. With the help of Lylia's dark magic, he summoned a portal to the outer world and called out many other Void Monsters to fight alongside him. Everything went out of control, as the void monsters started wrecking up the Magic Academy. A fierce battle followed, and many of those magicians were badly hurt. As a mentor and professor, Eudora summoned her lightning powers and tried her best to resist these Void Monsters, but nothing much happened. She and the other magic professors of the academy were surprised as to how these monsters had gone so vicious.
+
+Lylia, however, enjoyed the vibe, as she felt, she was having a thrilling and fun time, commanding around the void monsters and running everything like she was in charge. That's when Eudora realised that this was the powerful, ancient Alien Space Summoning magic and that, there was much more crisis to face. She warned the other professors of this invasion and along with the remaining magicians, tried fending off the monsters. However, the monsters regrouped, as a huge wave of new ones appeared from the rift, and launched an attack on Eudora. Even though, Lylia wanted everyone to suffer for distrusting her and treating her poorly, she realised what she was doing was absolutely wrong. As the monsters charged onward to devour Eudora and the rest of the Magic Academy, in a hurry, Lylia dived, in front of Eudora and used her Black Power to seal those monsters into Gloom. Lylia managed to save Eudora's life. Since then, Eudora found out, that despite how indifferent Lylia was, she was much more brave and powerful with magic. She also knew that Lylia's understanding of Dark Magic was superior to others, and realized that good and evil was determined by those who wield the magic, and not the nature of the magic itself.
 
 **How much is a boost on Lylia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -419,7 +442,7 @@ Tier B, #38 of 133 heroes and #10 among mages. The tier counts how often the her
 
 What is the best build for Lylia?
 
-The most popular ranked build: Enchanted Talisman, Glowing Wand and Wishing Lantern as core items, the Mage emblem with Inspire, Bargain Hunter and Lethal Ignition, and Purify. It wins 52.36% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.36% of matches.
 
 When was Lylia last changed?
 

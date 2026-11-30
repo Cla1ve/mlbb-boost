@@ -1,5 +1,5 @@
 ---
-title: "Зилонг MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,77% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
@@ -27,9 +27,26 @@ C
 
 0,3%
 
+Мифическая слава, 7 дней
+
+-   [**№127**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№44**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Зилонга[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20030.webp)Вдохновение
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ C
 4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Зилонга[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#zilong)[**Патч 2.2.16**16 сентября 2026_▼_НерфКлассический Зилонг оказался слишком сильным — с ним сложно было справиться даже в обычном режиме. Мы снизили его урон и частоту иммунитета к контролю.](https://boostmlbb.ru/patches/2-2-16.html#zilong-classic)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Зилонга
 
--   [Лучшие бойцы MLBB**44 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие убийцы MLBB**27 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1ловляСборка 2крит, пушСборка 3живучесть
 
-## Сборка
+### Опыт · ловля
 
-Сборка 1Сборка 2Сборка 3
+10 680 золота · патч 2.2.23
 
-Победы
-
-52,8%
-
-Выбор
-
-6,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Ярость берсерка
-
-
-
-    ](https://boostmlbb.ru/items/berserkers-fury.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)Вдохновение
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Эмблема и таланты
 
@@ -125,57 +116,32 @@ C
     Убийственный пир
 
 
-Победы
-
-53,0%
-
-Выбор
-
-3,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Коса коррозии
-
-
-
-    ](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Опыт · крит, пуш
+
+11 210 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема бойца
+Эмблема убийцы
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Проворность
+    Фатальность
 
 -   ![](/images/mlbb/talents/521.webp)
 
@@ -186,53 +152,28 @@ C
     Убийственный пир
 
 
-Победы
-
-52,7%
-
-Выбор
-
-2,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Золотой метеор
-
-
-
-    ](https://boostmlbb.ru/items/rose-gold-meteor.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Говорящий с ветром
-
-
-
-    ](https://boostmlbb.ru/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Когти Хааса
-
-
-
-    ](https://boostmlbb.ru/items/haas-claws.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
+
+### Опыт · живучесть
+
+11 150 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема бойца
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/1211.webp)
 
@@ -242,10 +183,16 @@ C
 
     Мастер-убийца
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Боевой клич
+    Смертельное воспламенение
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20030.webp)
+
+Вдохновение
 
 ## Как играть за Зилонга
 
@@ -272,14 +219,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 50,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,9**10–12
-2.  **45,8**12–14
-3.  **46,4**14–16
-4.  **48,1**16–18
-5.  **49,1**18–20
-6.  **50,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **44,9**10–12 мин
+2.  **45,8**12–14 мин
+3.  **46,4**14–16 мин
+4.  **48,1**16–18 мин
+5.  **49,1**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -315,7 +260,7 @@ C
 
 Перезарядка **12 Mana Cost: 40 с**
 
-Зилонг бросается к указанному врагу, нанося 250 (+60% общей физической атаки) единиц физического урона и снижая цели на 15 на 2 сек.
+Зилонг бросается к указанному врагу, нанося 250 (+60% общей физической атаки) единиц физического урона и снижая физ. защита цели на 15 на 2 сек.
 
 Перезарядка "Удара копья" сбрасывается каждый раз, когда Зилонг убивает врага.
 
@@ -398,17 +343,24 @@ C
 
 [![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
+### С кем Зилонг выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/gloo.webp)Глу+2,9%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,8%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hilda.webp)Хильда+2,2%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,9%](https://boostmlbb.ru/heroes/tigreal.html)
+
 ## Скины Зилонга
 
 [![](/images/skins/cards/zilong/ascendant-of-flame.webp)Восходящий пламениДелюкс · 2026](https://boostmlbb.ru/skins/zilong/ascendant-of-flame.html)[![](/images/skins/cards/zilong/dragon-of-prosperity.webp)Дракон процве­танияДелюкс · 2024](https://boostmlbb.ru/skins/zilong/dragon-of-prosperity.html)[![](/images/skins/cards/zilong/empyrean-paladin.webp)Небесный паладинИзысканный · 2022](https://boostmlbb.ru/skins/zilong/empyrean-paladin.html)[![](/images/skins/cards/zilong/storm-rider.webp)Всадник буриИсключительный · 2022](https://boostmlbb.ru/skins/zilong/storm-rider.html)[![](/images/skins/cards/zilong/loyal-spear.webp)Верное копьёОбычный · 2021](https://boostmlbb.ru/skins/zilong/loyal-spear.html)[![](/images/skins/cards/zilong/summer-waves.webp)Летние волныИсключительный · 2020](https://boostmlbb.ru/skins/zilong/summer-waves.html)[![](/images/skins/cards/zilong/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2018](https://boostmlbb.ru/skins/zilong/christmas-carnival.html)[![](/images/skins/cards/zilong/changbanpo-commander.webp)Командир ЧанбаньпоИзысканный · 2018](https://boostmlbb.ru/skins/zilong/changbanpo-commander.html)[![](/images/skins/cards/zilong/blazing-lancer.webp)Пылающий копейщикОбычный · 2018](https://boostmlbb.ru/skins/zilong/blazing-lancer.html)[![](/images/skins/cards/zilong/elite-warrior.webp)Элитный воинОбычный · 2017](https://boostmlbb.ru/skins/zilong/elite-warrior.html)[![](/images/skins/cards/zilong/eastern-warrior.webp)Восточный воинИсключительный · 2017](https://boostmlbb.ru/skins/zilong/eastern-warrior.html)[![](/images/skins/cards/zilong/glorious-general.webp)Славный генералДелюкс · 2017](https://boostmlbb.ru/skins/zilong/glorious-general.html)
 
 [Все 12 скинов Зилонга: цены и как получить](https://boostmlbb.ru/skins/zilong.html)
 
-## История
+## История Зилонга
 
-> Хранитель Алтаря дракона и Боец Востока, унаследовавший силу Облачного дракона.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Zilong)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=16)
+Хранитель Алтаря дракона и Боец Востока, унаследовавший силу Облачного дракона.
 
 **Сколько стоит буст на герое «Зилонг»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -438,7 +390,7 @@ C
 
 Какая сборка на Зилонга лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка», эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир» и заклинание «Вдохновение». С ней выигрывают 52,83% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,83% матчей.
 
 Когда последний раз меняли Зилонга?
 

@@ -1,5 +1,5 @@
 ---
-title: "Эйдора MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Эйдора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 50,15% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/eudora.html
 language: ru
@@ -27,9 +27,26 @@ A
 
 32,8%
 
+Мифическая слава, 7 дней
+
+-   [**№16**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№4**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№2**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Эйдору[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ A
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Эйдору[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16a**14 октября 2026_▼_НерфЭйдора слишком давила в начале и середине матча, поэтому урон ультимейта немного снижен на всех уровнях.](https://boostmlbb.ru/patches/2-2-16a.html#eudora)
 
 ### Другие маги этой линии
 
 [![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
-### Места в рейтингах
+## Сборка на Эйдору
 
--   [Лучшие маги MLBB**4 из 32**](https://boostmlbb.ru/heroes/best-mage.html)
--   [Лучшие мидеры MLBB**2 из 29**](https://boostmlbb.ru/heroes/best-mid.html)
+Сборка 1взрывной урон, ловляСборка 2контроль, командные боиСборка 3против взрывного урона
 
-## Сборка
+### Мид · взрывной урон, ловля
 
-Сборка 1Сборка 2Сборка 3
+11 840 золота · патч 2.2.23
 
-Победы
-
-54,1%
-
-Выбор
-
-6,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3108.webp)
-
-    Кровавые крылья
-
-
-
-    ](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 
 #### Эмблема и таланты
 
@@ -125,53 +116,64 @@ A
     Смертельное воспламенение
 
 
-Победы
-
-56,3%
-
-Выбор
-
-4,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · контроль, командные бои
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20006.webp)
 
-Эмблема убийцы
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона
+
+11 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -186,65 +188,104 @@ A
     Смертельное воспламенение
 
 
-Победы
-
-55,3%
-
-Выбор
-
-3,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Палочка гения
-
-
-
-    ](https://boostmlbb.ru/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3110.webp)
-
-    Жезл молний
-
-
-
-    ](https://boostmlbb.ru/items/lightning-truncheon.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
 
-#### Эмблема и таланты
+Очищение
 
-![](/images/mlbb/emblems/20005.webp)
+### Сборки профи на Эйдору
 
-Эмблема убийцы
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/511.webp)
+-   **Hijumee**AE
 
-    Разрыв
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
 
--   ![](/images/mlbb/talents/121.webp)
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
 
-    Благословение природы
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
 
--   ![](/images/mlbb/talents/631.webp)
+    **3,8**KDA
 
-    Смертельное воспламенение
+-   **Hijumee**AE
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
+
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **4,0**KDA
+
+-   **Hadji**Team Falcons
+
+    MPL Филиппины, сезон 1823 октября 2026
+
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **3,7**KDA
+
+-   **Yue**Aurora Gaming
+
+    MPL Филиппины, сезон 1823 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **3,5**KDA
+
+-   **Yue**Aurora Gaming
+
+    MPL Филиппины, сезон 1822 октября 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **3,8**KDA
+
+-   **Octa**DEWA
+
+    MPL Индонезия, сезон 1817 октября 2026
+
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **3,2**KDA
 
 
 ## Как играть за Эйдору
@@ -272,14 +313,12 @@ A
 
 Сильнее в начале: на 10–12 минутах выигрывает 50,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **50,7**10–12
-2.  **50,7**12–14
-3.  **50,6**14–16
-4.  **49,9**16–18
-5.  **49,2**18–20
-6.  **49,4**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **50,7**10–12 мин
+2.  **50,7**12–14 мин
+3.  **50,6**14–16 мин
+4.  **49,9**16–18 мин
+5.  **49,2**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -315,9 +354,9 @@ A
 
 Перезарядка **11 Mana Cost: 80 с**
 
-Эйдора запускает в указанного врага сферу молнии, снижая его на 10 на 1.8 сек., нанося 300 (+50% общей магической силы) единиц магического урона и оглушая цель на 1 сек.
+Эйдора запускает в указанного врага сферу молнии, снижая его маг. защита на 10 на 1.8 сек., нанося 300 (+50% общей магической силы) единиц магического урона и оглушая цель на 1 сек.
 
-Если цель находится под действием "Сверхпроводимости", сфера молнии снижает ближайших врагов, наносит массовый урон вокруг цели и оглушает всех ближайших врагов.
+Если цель находится под действием "Сверхпроводимости", сфера молнии снижает маг. защита ближайших врагов, наносит массовый урон вокруг цели и оглушает всех ближайших врагов.
 
 Ультимейт
 
@@ -413,17 +452,24 @@ A
 
 [![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
+### С кем Эйдора выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,1%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harley.webp)Харли+1,7%](https://boostmlbb.ru/heroes/harley.html)
+
 ## Скины Эйдоры
 
 [![](/images/skins/cards/eudora/midnight-s-allure.webp)Чары полуночиДелюкс · 2026](https://boostmlbb.ru/skins/eudora/midnight-s-allure.html)[![](/images/skins/cards/eudora/atomic-pop-eudora.webp)Эйдора Atomic PopДелюкс · 2023](https://boostmlbb.ru/skins/eudora/atomic-pop-eudora.html)[![](/images/skins/cards/eudora/cosmic-voyage.webp)Косми­ческое путе­шествиеИсключительный · 2022](https://boostmlbb.ru/skins/eudora/cosmic-voyage.html)[![](/images/skins/cards/eudora/countess-scarlet.webp)Графиня СкарлетОбычный · 2020](https://boostmlbb.ru/skins/eudora/countess-scarlet.html)[![](/images/skins/cards/eudora/vivo-selfie-goddess.webp)Богиня селфи VivoИсключительный · 2017](https://boostmlbb.ru/skins/eudora/vivo-selfie-goddess.html)[![](/images/skins/cards/eudora/emerald-enchantress.webp)Изумрудная чародейкаИзысканный · 2017](https://boostmlbb.ru/skins/eudora/emerald-enchantress.html)[![](/images/skins/cards/eudora/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2016](https://boostmlbb.ru/skins/eudora/christmas-carnival.html)[![](/images/skins/cards/eudora/flame-red-lips.webp)Огненно-алые губыОбычный · 2016](https://boostmlbb.ru/skins/eudora/flame-red-lips.html)
 
 [Все 8 скинов Эйдоры: цены и как получить](https://boostmlbb.ru/skins/eudora.html)
 
-## История
+## История Эйдоры
 
-> Эльфийская волшебница, чьи пальцы повелевают молниями, разрушает оковы предрассудков и озаряет путь к будущему.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Eudora)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=15)
+Эльфийская волшебница, чьи пальцы повелевают молниями, разрушает оковы предрассудков и озаряет путь к будущему.
 
 **Сколько стоит буст на герое «Эйдора»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -453,7 +499,7 @@ A
 
 Какая сборка на Эйдору лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пронзающий небеса», «Палочка гения» и «Кровавые крылья», эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 54,12% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Кровавые крылья» и «Пылающий жезл»; эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Кровавые крылья» выигрывают 54,12% матчей.
 
 Когда последний раз меняли Эйдору?
 

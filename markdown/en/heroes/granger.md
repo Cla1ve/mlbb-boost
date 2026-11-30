@@ -1,5 +1,5 @@
 ---
-title: "Granger MLBB: build, combos and counters | MLBB Boost"
+title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
 description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 43.99% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 1.0%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#91**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Granger build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,122 +65,36 @@ Ban rate
 4.  **41.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.88**June 17, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-1-88.html#granger)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Granger build
 
--   [Best MLBB marksmen**18 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1burstBuild 2durability
 
-## Build
+### Gold · burst
 
-Build 1Build 2Build 3
+11,250 gold · patch 2.2.23
 
-Win rate
-
-46.3%
-
-Pick rate
-
-27.6%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-Win rate
-
-45.6%
-
-Pick rate
-
-13.5%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3001.webp)
-
-    Malefic Roar
-
-
-
-    ](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
 
 #### Emblem and talents
 
@@ -185,47 +115,22 @@ Assassin
     Impure Rage
 
 
-Win rate
+#### Battle spell
 
-39.6%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-3.2%
+### Gold · durability
 
-#### Core items
+11,350 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3009.webp)
-
-    Hunter Strike
-
-
-
-    ](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Sky Piercer
-
-
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3013.webp)
-
-    Sea Halberd
-
-
-
-    ](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -244,6 +149,32 @@ Assassin
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Pro Granger builds
+
+What MPL players bought in recent games.
+
+-   **Domeng**Aurora Gaming
+
+    MPL Philippines Season 18August 23, 2026
+
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **3.5**KDA
 
 
 ## How to play Granger
@@ -272,14 +203,12 @@ In teamfights, use Granger's Ultimate to poke from a safe distance and continue 
 
 Stronger early: 47.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **47.3**10–12
-2.  **43.4**12–14
-3.  **40.8**14–16
-4.  **40.5**16–18
-5.  **40.7**18–20
-6.  **43.7**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **47.3**10–12 min
+2.  **43.4**12–14 min
+3.  **40.8**14–16 min
+4.  **40.5**16–18 min
+5.  **40.7**18–20 min
+6.  **43.7**20+ min
 
 ### Level-up priority
 
@@ -297,7 +226,7 @@ Passive
 
 Granger's unique Demon Hunting Gun and Cannon are powered by Demonic Energy. Both his weapons start with 800 max Energy. His Gun restores 8% Energy per second while his Cannon restores 2% Energy per second. Killing a Minion / Creep permanently increases their max Energy by 6 / 6, and instantly restores their Energy by 5% / 5%, respectively. Each kill or assist on an enemy hero permanently increases both weapons' max Energy by 12 and instantly restores 10% Energy.
 
-Every 1% Cooldown Reduction converts to 2 . Demonic Energy costs are not affected by Energy Cost Reduction.
+Every 1% Cooldown Reduction converts to 2 Physical Attack. Demonic Energy costs are not affected by Energy Cost Reduction.
 
 Skill 1
 
@@ -356,17 +285,78 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 [![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
+### Best teammates for Granger
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/baxia.webp)Baxia+8.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+4.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+3.4%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+
 ## Granger skins
 
 [![](/images/skins/cards/granger/lightborn-overrider.webp)Lightborn - OverriderDeluxe · 2024](https://boostmlbb.ru/en/skins/granger/lightborn-overrider.html)[![](/images/skins/cards/granger/alluring-enigma.webp)Alluring EnigmaDeluxe · 2024](https://boostmlbb.ru/en/skins/granger/alluring-enigma.html)[![](/images/skins/cards/granger/exorcist-granger.webp)Exorcist GrangerGrand · 2023](https://boostmlbb.ru/en/skins/granger/exorcist-granger.html)[![](/images/skins/cards/granger/hellbringer.webp)HellbringerExceptional · 2023](https://boostmlbb.ru/en/skins/granger/hellbringer.html)[![](/images/skins/cards/granger/megatron.webp)MegatronGrand · 2023](https://boostmlbb.ru/en/skins/granger/megatron.html)[![](/images/skins/cards/granger/starfall-knight.webp)Starfall KnightSupreme · 2021](https://boostmlbb.ru/en/skins/granger/starfall-knight.html)[![](/images/skins/cards/granger/agent-z.webp)Agent ZExquisite · 2020](https://boostmlbb.ru/en/skins/granger/agent-z.html)[![](/images/skins/cards/granger/biosoldier.webp)BiosoldierExceptional · 2020](https://boostmlbb.ru/en/skins/granger/biosoldier.html)[![](/images/skins/cards/granger/doomsday-terminator.webp)Doomsday TerminatorCommon · 2019](https://boostmlbb.ru/en/skins/granger/doomsday-terminator.html)[![](/images/skins/cards/granger/bardic-whisper.webp)Bardic WhisperCommon · 2019](https://boostmlbb.ru/en/skins/granger/bardic-whisper.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Cosmic Finality](https://boostmlbb.ru/en/skins/granger/cosmic-finality.html)[![](/images/skins/cards/granger/thunder-ascendant.webp)Thunder Ascendant](https://boostmlbb.ru/en/skins/granger/thunder-ascendant.html)
 
 [All 12 Granger skins: prices and how to get them](https://boostmlbb.ru/en/skins/granger.html)
 
-## Lore
+## Granger story
 
-> A mysterious demon hunter that operates outside the conventions of the Church of Light. Always seen with a violin case in hand, he hunts down demons with his two soul-devouring weapons.
+> A bard, a famed Demon Hunter
 
-[Read the full story ↗](https://kazukiofficial.com/stories/granger)Kazuki Official [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=79)
+A mysterious demon hunter that operates outside the conventions of the Church of Light. Always seen with a violin case in hand, he hunts down demons with his two soul-devouring weapons.
+
+Granger, a demon hunter who walks the line between human and demon, always preferred to keep to himself. But if someone could enter his world, they would realize how terrifying it is—the incessant howls and shrill cries constantly deafening his ears and heart. When he draws his demon-devouring weapons and unleashes a hail of bullets, the agonizing howls of demons become a requiem playing in the depths of his soul. Only the intertwining of their death shrieks and the sound of gunfire can drown out the noise that torments him daily. Each shot fired by Granger is not only his performance against the Abyss, but also an expression of his lament.
+
+An unnamed town on the edge of the Moniyan Empire is Granger's destination for this journey
+
+He walked quietly, the bright red scarf around his neck giving off an eerie aura. His skin was as pale as parchment, with a high collar covering half his face, revealing only a pair of somber eyes
+
+Granger made his way to the outskirts of town, fully aware of what was waiting for him. Although their deep growls were hard to catch, the ringing in his ears that he despises was getting louder
+
+Suddenly, a familiar melody caught Granger's attention. A child is sitting on the street, playing a tune on a flute. It's the "Hymn of Light," a song he often heard when he was young.
+
+Granger's childhood was tragic, to say the least
+
+One night, his town was attacked by demons. With no place to run, Granger's parents hid him in a small space under the floorboards. As the demons broke in and dragged his parents away, their cries and the demonic snarls left an indelible shadow in his young heart. That memory turned into a constant ringing in his ears, torturing Granger night after night. The pain caused him to distance himself from others and he became increasingly reclusive. Until the day a beautiful and gentle melody calmed the ringing, like a warm hand across his heart, granting him a moment of peace that he had almost forgotten.
+
+For the first time, he stepped out of his chaotic world and looked up to see a priest playing the violin.
+
+"What's the name of this piece?"
+
+The priest took out a pen and paper from his pocket and wrote down the words "Hymn of Light."
+
+It turned out that the priest was once the lead of the Monastery of Light's choir. It was his job to soothe the suffering hearts of the people with his voice. But years ago, when Alice infiltrated Lumina City and sent the city into chaos, the priest was struck by a demon and lost the ability to speak. But instead of wallowing in despair, he picked up the violin and continued to help others through music.
+
+Perhaps the violin's sound was too inviting. Granger came out of his world and followed the priest to the monastery. He even tried learning the violin but could only produce discordant noises.
+
+"Looks like I don't have any talent," a discouraged Granger lamented. The priest smiled and showed him that true melody doesn't come from talent, but from the kindness and perseverance in one's heart, and in this aspect, he believed Granger had plenty.
+
+Granger, who failed to make much progress with music, showed exceptional talent in hunting demons. The church's leaders personally invited him to join the ranks of their demon hunters, even gifting him a specialized weapon—a pair of demon-devouring guns that could absorb demonic energy and convert it into special demon-slaying bullets. The few friends he had, including Alucard, invited him to hunt demons together, but Granger refused. Although the priest's music had healed his chaotic world, the night his parents died still remained in his heart like a permanent wound, bleeding at the slightest touch.
+
+The priest respected Granger's decision. He believed that even the deepest wounds could heal one day, and this introverted and gentle child would eventually accept the past and walk into a brighter future.
+
+But that day would never come.
+
+Dyrroth, the Prince of the Abyss, led his Abyssal legions through the Moonlit Forest to attack the Moniyan Empire. In response, the Church of Light recruited demon hunters to prepare for the oncoming war. Seeing Granger unsettled by this, the priest let him take a leave from the monastery to decide his future. Whether he chose to remain a demon hunter or not, the monastery would always be his home.
+
+But when Granger returned to the monastery, he saw only burning ruins and the priest lying in a pool of blood—the demons had already struck.
+
+Whatever choice he made no longer held any meaning.
+
+The priest's hand still held the violin bow. Granger could almost picture the priest calmly playing his final requiem as the demons attacked. The ringing invaded his world again. But this time, there would be no Hymn of Light to soothe it. There would be no one to smile and comfort his pain, no one to play a lullaby to help him sleep. How could he silence this piercing noise... this creeping madness... this deafening rage in his chest?
+
+Sensing the presence of a living soul, the demons stationed nearby closed in. Granger pulled out his guns and began a frenzied "performance." As the demons' wails grew louder, the sound of bullets did too. The two cacophonies intertwined into a grand requiem, drowning out the ringing in Granger's ears. He suddenly realized that for him, this was the only way to soothe the pain. Blood for blood, until all evil was dead and gone.
+
+After that, Granger officially became a demon hunter. He named one of his guns "Dirge", and modified the other into a cannon and installed it into the priest's violin case, which he named "Requiem." He wrapped bandages around his hands to prevent the bloodshed from tainting the hands that once hoped to learn the violin. From that point on, every hunt became a requiem for the ones he lost.
+
+The memories that had surfaced shattered once again.
+
+Granger's attention snapped back to the present. Since setting foot in this small town, the ringing in his ears hasn't stopped, but he knew that everything would quiet down soon enough.
+
+He crouched down and gently placed a few coins in front of the child.
+
+As the "Ave Maria" reached its finale, the demon hunter's death sonata was about to begin.
 
 **How much is a boost on Granger?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -396,7 +386,7 @@ Tier C, #91 of 133 heroes and #18 among marksmen. The tier counts how often the 
 
 What is the best build for Granger?
 
-The most popular ranked build: Hunter Strike, Sky Piercer and Malefic Roar as core items, the Assassin emblem with Thrill, Festival of Blood and Impure Rage, and Flicker. It wins 46.25% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.25% of matches.
 
 When was Granger last changed?
 

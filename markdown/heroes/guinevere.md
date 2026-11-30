@@ -1,5 +1,5 @@
 ---
-title: "Гвиневра MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,24% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 1,3%
 
+Мифическая слава, 7 дней
+
+-   [**№53**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Гвиневру[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,122 +65,36 @@ B
 4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Гвиневру[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#guinevere)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Гвиневру
 
--   [Лучшие бойцы MLBB**16 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1ловляСборка 2взрывной урон, живучестьСборка 3живучесть, ловля
 
-## Сборка
+### Лес · ловля
 
-Сборка 1Сборка 2Сборка 3
+10 940 золота · патч 2.2.23
 
-Победы
-
-57,3%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Временное правление
-
-
-Победы
-
-54,0%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -180,52 +110,27 @@ B
 
     Опытный охотник
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Ударная волна
+    Нечестивая ярость
 
-
-Победы
-
-53,8%
-
-Выбор
-
-1,7%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/3208.webp)
-
-    Кираса грубой силы
-
-
-
-    ](https://boostmlbb.ru/items/brute-force-breastplate.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · взрывной урон, живучесть
+
+10 940 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -237,13 +142,75 @@ B
 
     Трепет
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Опытный охотник
+    Второе дыхание
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Временное правление
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · живучесть, ловля
+
+11 240 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+4.  [_4_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Гвиневру
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Rendyyy**EVOS
+
+    MPL Индонезия, сезон 1818 сентября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
+    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **4,7**KDA
 
 
 ## Как играть за Гвиневру
@@ -271,14 +238,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 53,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,8**10–12
-2.  **52,2**12–14
-3.  **50,9**14–16
-4.  **50,3**16–18
-5.  **49,8**18–20
-6.  **49,9**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **53,8**10–12 мин
+2.  **52,2**12–14 мин
+3.  **50,9**14–16 мин
+4.  **50,3**16–18 мин
+5.  **49,8**18–20 мин
+6.  **49,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +261,7 @@ B
 
 Гвиневра наносит 25% дополнительного урона подброшенным врагам. Ее базовые атаки также наносят (+80% общей физической атаки) (+60% общей магической силы) единиц магического урона.
 
-Гвиневра получает заряды "Супермагии" каждый раз, когда наносит урон. При максимальном количестве зарядов ее следующая базовая атака становится направленной, нанося 80 (+100% общей физической атаки) (+90% общей магической силы) единиц магического урона и восстанавливая 80 (+8% от ее ).
+Гвиневра получает заряды "Супермагии" каждый раз, когда наносит урон. При максимальном количестве зарядов ее следующая базовая атака становится направленной, нанося 80 (+100% общей физической атаки) (+90% общей магической силы) единиц магического урона и восстанавливая 80 (+8% от ее макс. ОЗ).
 
 Враги, пораженные навыками или усиленной базовой атакой Гвиневры, отмечаются на 5 сек. Враги с 3 метками будут подброшены при попадании навыком "Фиолетовый реквием".
 
@@ -358,17 +323,24 @@ B
 
 [![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
+### С кем Гвиневра выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/masha.webp)Маша+1,9%](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,7%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/aulus.webp)Аулус+1,6%](https://boostmlbb.ru/heroes/aulus.html)
+
 ## Скины Гвиневры
 
 [![](/images/skins/cards/guinevere/daybreak-halo.webp)Сияние рассветаГрандиозный · 2025](https://boostmlbb.ru/skins/guinevere/daybreak-halo.html)[![](/images/skins/cards/guinevere/lady-crane.webp)Леди-журавльИзысканный · 2025](https://boostmlbb.ru/skins/guinevere/lady-crane.html)[![](/images/skins/cards/guinevere/elegant-butterfly.webp)Изящная бабочкаОбычный · 2024](https://boostmlbb.ru/skins/guinevere/elegant-butterfly.html)[![](/images/skins/cards/guinevere/summer-breeze.webp)Летний бризИсключительный · 2024](https://boostmlbb.ru/skins/guinevere/summer-breeze.html)[![](/images/skins/cards/guinevere/psion-of-tomorrow.webp)Псион будущегоВысший · 2022](https://boostmlbb.ru/skins/guinevere/psion-of-tomorrow.html)[![](/images/skins/cards/guinevere/sakura-wishes.webp)Желания сакурыИсключительный · 2020](https://boostmlbb.ru/skins/guinevere/sakura-wishes.html)[![](/images/skins/cards/guinevere/amethyst-dance.webp)Аметис­товый танецИсключительный · 2020](https://boostmlbb.ru/skins/guinevere/amethyst-dance.html)[![](/images/skins/cards/guinevere/lotus.webp)ЛотосИсключительный · 2019](https://boostmlbb.ru/skins/guinevere/lotus.html)[![](/images/skins/cards/guinevere/athena-asamiya.webp)Афина АсамияГрандиозный · 2019](https://boostmlbb.ru/skins/guinevere/athena-asamiya.html)[![](/images/skins/cards/guinevere/fleur-de-bleau.webp)Синий цветокОбычный · 2019](https://boostmlbb.ru/skins/guinevere/fleur-de-bleau.html)
 
 [Все 10 скинов Гвиневры: цены и как получить](https://boostmlbb.ru/skins/guinevere.html)
 
-## История
+## История Гвиневры
 
-> Девушка из семьи аристократов со странным характером, любимица старшего брата Ланселота.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/guinevere)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=80)
+Девушка из семьи аристократов со странным характером, любимица старшего брата Ланселота.
 
 **Сколько стоит буст на герое «Гвиневра»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -398,7 +370,7 @@ B
 
 Какая сборка на Гвиневру лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Концентрированная энергия», «Кираса грубой силы» и «Крылья королевы», эмблема мага с талантами «Трепет», «Охотник за скидками» и «Временное правление» и заклинание «Вспышка». С ней выигрывают 57,26% матчей.
+Полная сборка: «Магические ботинки», «Концентрированная энергия», «Крылья королевы», «Зимняя корона», «Кираса грубой силы» и «Божественный меч»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Концентрированная энергия», «Кираса грубой силы» и «Крылья королевы» выигрывают 57,26% матчей.
 
 Когда последний раз меняли Гвиневру?
 

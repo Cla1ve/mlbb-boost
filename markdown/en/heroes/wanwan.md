@@ -1,5 +1,5 @@
 ---
-title: "Wanwan MLBB: build, combos and counters | MLBB Boost"
+title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
 description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 47.03% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
@@ -27,9 +27,25 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#126**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Wanwan build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+4.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20030.webp)Inspire
 
 ### Attributes
 
@@ -49,140 +65,36 @@ Ban rate
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Wanwan[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.1.67**April 22, 2026_▲_BuffSlightly increased the hero's early-game laning capability.](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)
 
 ### More marksmen on this lane
 
 [![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
-### Places in the rankings
+## Wanwan build
 
--   [Best MLBB marksmen**23 of 23**](https://boostmlbb.ru/en/heroes/best-marksman.html)
+Build 1standardBuild 2durabilityBuild 3burst
 
-## Build
+### Gold · standard
 
-Build 1Build 2
+12,010 gold · patch 2.2.23
 
-Win rate
-
-57.5%
-
-Pick rate
-
-3.8%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3012.webp)
-
-    Rose Gold Meteor
-
-
-
-    ](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Weakness Finder
-
-
-Win rate
-
-61.8%
-
-Pick rate
-
-2.3%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/2008.webp)
-
-    Corrosion Scythe
-
-
-
-    ](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3005.webp)
-
-    Windtalker
-
-
-
-    ](https://boostmlbb.ru/en/items/windtalker.html)
--   [
-
-    ![](/images/mlbb/items/3002.webp)
-
-    Haas's Claws
-
-
-
-    ](https://boostmlbb.ru/en/items/haas-claws.html)
--   [
-
-    ![](/images/mlbb/items/3003.webp)
-
-    Berserker's Fury
-
-
-
-    ](https://boostmlbb.ru/en/items/berserkers-fury.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20030.webp)Inspire
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
 
 #### Emblem and talents
 
@@ -202,6 +114,84 @@ Marksman
 
     Weakness Finder
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20030.webp)
+
+Inspire
+
+### Gold · durability
+
+12,240 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20030.webp)
+
+Inspire
+
+### Gold · burst
+
+10,820 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20030.webp)
+
+Inspire
 
 ## How to play Wanwan
 
@@ -228,14 +218,12 @@ In the laning phase, Wanwan can poke enemies with her 1st Skill and then use Bas
 
 Stronger late: 52.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.1**10–12
-2.  **45.1**12–14
-3.  **47.6**14–16
-4.  **50.2**16–18
-5.  **51.2**18–20
-6.  **52.5**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **41.1**10–12 min
+2.  **45.1**12–14 min
+3.  **47.6**14–16 min
+4.  **50.2**16–18 min
+5.  **51.2**18–20 min
+6.  **52.5**20+ min
 
 ### Level-up priority
 
@@ -311,17 +299,34 @@ Slightly increased the hero's early-game laning capability.
 
 [![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
+### Best teammates for Wanwan
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/harith.webp)Harith+3.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/roger.webp)Roger+1.8%](https://boostmlbb.ru/en/heroes/roger.html)
+
 ## Wanwan skins
 
 [![](/images/skins/cards/wanwan/summer-splash.webp)Summer SplashExceptional · 2025](https://boostmlbb.ru/en/skins/wanwan/summer-splash.html)[![](/images/skins/cards/wanwan/flying-swallow.webp)Flying SwallowGrand · 2024](https://boostmlbb.ru/en/skins/wanwan/flying-swallow.html)[![](/images/skins/cards/wanwan/m-world-wanwan.webp)M-World WanwanDeluxe · 2022](https://boostmlbb.ru/en/skins/wanwan/m-world-wanwan.html)[![](/images/skins/cards/wanwan/e-girl.webp)E-girlExceptional · 2021](https://boostmlbb.ru/en/skins/wanwan/e-girl.html)[![](/images/skins/cards/wanwan/pixel-blast.webp)Pixel BlastExquisite · 2021](https://boostmlbb.ru/en/skins/wanwan/pixel-blast.html)[![](/images/skins/cards/wanwan/teen-pop.webp)Teen PopExceptional · 2020](https://boostmlbb.ru/en/skins/wanwan/teen-pop.html)[![](/images/skins/cards/wanwan/shoujo-commander.webp)Shoujo CommanderCommon · 2020](https://boostmlbb.ru/en/skins/wanwan/shoujo-commander.html)[![](/images/skins/cards/wanwan/darting-star.webp)Darting StarCommon · 2019](https://boostmlbb.ru/en/skins/wanwan/darting-star.html)
 
 [All 8 Wanwan skins: prices and how to get them](https://boostmlbb.ru/en/skins/wanwan.html)
 
-## Lore
+## Wanwan story
 
-> The Agile Tiger of the Oriental Fighters and a lively young girl who wields the Crossbow of Tang.
+> To me, fun is all that matters.
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Wanwan)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=89)
+The Agile Tiger of the Oriental Fighters and a lively young girl who wields the Crossbow of Tang.
+
+In the south of the Cadia Riverlands lies a picturesque land where the civilization of Ba and Shu lived. “The Land of Abundance” was what the natives called this place. Tangmen, a faction that was known for their hidden weapons and skilled craft, originated from this land. However, Tangmen’s new leader found that many people often used Tangmen’s crafts and hidden weapons to do evil, which was running against his will. Because of that, he decided to disband his faction and exiled himself to the forest, in a place of solitude with his daughter.
+
+Since birth, Wanwan lived together with her father. The forest was her home and she spent a lot of time hunting and training there. On her fifth birthday, her father gave her a set of needles as a birthday gift that was made from a particular silver found at the bottom of the sea. That day, he also revealed the history of Tangmen to her. This set of Needles was a valuable and secret weapon created by Tangmen, which consisted of a total of 81 needles. Tangmen’s skilled craft forged the Needles into a lethal weapon, killing anyone who dared to challenge its power. Wanwan’s father told her to use the weapon only if she was in danger. That’s the first lesson her father taught her. One day, Wanwan and her father found Black Dragon at the bottom of a cliff. It is the first time that Wanwan saw a person who was injured so badly and she couldn’t bear to leave him alone. With the help of her father, she carried the Black Dragon to their home and took care of him. The Black Dragon was moved by this kind-hearted girl and opened his mind to her. He spent many hours with the young girl, telling her his story, his dream, and his ambition, teaching her how to become more powerful. However, the Black Dragon left Wanwan a few months later without leaving any word, which made Wanwan sad for a long time.
+
+Ten years later, Wanwan grew up. Her skills with the darts became more pronounced, being able to split a drop of dew a hundred steps away into 2 with a single dart. Her father told her not to show her formidable skills to others and to keep away from trouble. But Wanwan was too curious and she wanted to travel the world. On the day Wanwan started her journey, her father gave her the most precious craft of Tangmen – the Crossbow of Tang, which could launch a rain of arrows to attack the enemy, and its power could scale along with the power of the handler.
+
+At the beginning of her journey, Wanwan heard a piece of astonishing news - The Black Dragon wanted to destroy the Dragon Altar and dominate the Cadia Riverlands. Wanwan couldn’t believe that the once closest friend would do such a thing. She decided to find the Black Dragon and seek out the truth.
 
 **How much is a boost on Wanwan?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -351,7 +356,7 @@ Tier D, #126 of 133 heroes and #23 among marksmen. The tier counts how often the
 
 What is the best build for Wanwan?
 
-The most popular ranked build: Corrosion Scythe, Windtalker, Rose Gold Meteor and Haas's Claws as core items, the Marksman emblem with Swift, Master Assassin and Weakness Finder, and Inspire. It wins 57.47% of matches.
+A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Rose Gold Meteor and Haas's Claws first win 57.47% of matches.
 
 When was Wanwan last changed?
 

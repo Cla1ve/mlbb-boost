@@ -1,5 +1,5 @@
 ---
-title: "Odette MLBB: build, combos and counters | MLBB Boost"
+title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
 description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.16% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
@@ -27,9 +27,26 @@ Ban rate
 
 0.1%
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Lore](https://boostmlbb.ru/#lore)
+Mythical Glory, 7 days
+
+-   [**#96**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#21**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
+
+### Odette build[All builds](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+4.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -49,62 +66,36 @@ Ban rate
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
-Dashed line: 50% win rate
+### Who counters Odette[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch 2.2.16**September 16, 2026_◆_AdjustedTo make Odette feel more like a graceful dancer, she can now move freely at a slightly reduced speed while casting her Ultimate.](https://boostmlbb.ru/en/patches/2-2-16.html#odette)
 
 ### More mages on this lane
 
 [![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-### Places in the rankings
+## Odette build
 
--   [Best MLBB mages**23 of 32**](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [Best MLBB mid laners**21 of 29**](https://boostmlbb.ru/en/heroes/best-mid.html)
+Build 1sustain, damageBuild 2durabilityBuild 3control
 
-## Build
+### Mid · sustain, damage
 
-Build 1Build 2Build 3
+11,850 gold · patch 2.2.23
 
-Win rate
-
-52.3%
-
-Pick rate
-
-5.7%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3101.webp)
-
-    Divine Glaive
-
-
-
-    ](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [
-
-    ![](/images/mlbb/items/2107.webp)
-
-    Winter Crown
-
-
-
-    ](https://boostmlbb.ru/en/items/winter-crown.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 #### Emblem and talents
 
@@ -120,52 +111,27 @@ Assassin
 
     Weapons Master
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Impure Rage
-
-
-Win rate
-
-57.8%
-
-Pick rate
-
-3.4%
-
-#### Core items
-
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
+    Lethal Ignition
 
 
+#### Battle spell
 
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
+![](/images/mlbb/spells/20100.webp)
 
-    ![](/images/mlbb/items/2014.webp)
+Flicker
 
-    Sky Piercer
+### Mid · durability
 
+11,090 gold · patch 2.2.23
 
-
-    ](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
@@ -177,62 +143,37 @@ Assassin
 
     Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Bargain Hunter
+    Wilderness Blessing
 
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
 
 
-Win rate
+#### Battle spell
 
-56.0%
+![](/images/mlbb/spells/20100.webp)
 
-Pick rate
+Flicker
 
-1.9%
+### Mid · control
 
-#### Core items
+10,980 gold · patch 2.2.23
 
--   [
-
-    ![](/images/mlbb/items/3111.webp)
-
-    Genius Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/genius-wand.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Glowing Wand
-
-
-
-    ](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Holy Crystal
-
-
-
-    ](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Spell
-
-![](/images/mlbb/spells/20100.webp)Flicker
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Mage
+Assassin
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -242,10 +183,16 @@ Mage
 
     Weapons Master
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Lethal Ignition
+    War Cry
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
 
 ## How to play Odette
 
@@ -272,14 +219,12 @@ In the laning phase, use Odette's 1st Skill to harass the opponent, and immobili
 
 Even through the game, from 49.3% to 51.0%. Pick fights by your items rather than the clock.
 
-1.  **49.3**10–12
-2.  **50.0**12–14
-3.  **51.0**14–16
-4.  **50.3**16–18
-5.  **50.1**18–20
-6.  **49.8**20+
-
-Win rate % by match length in minutes, all ranks. Dashed line: 50%
+1.  **49.3**10–12 min
+2.  **50.0**12–14 min
+3.  **51.0**14–16 min
+4.  **50.3**16–18 min
+5.  **50.1**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -374,17 +319,62 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 [![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
+### Best teammates for Odette
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+9.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+4.7%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.6%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+2.6%](https://boostmlbb.ru/en/heroes/mathilda.html)
+
 ## Odette skins
 
 [![](/images/skins/cards/odette/song-of-devotion.webp)Song of DevotionExquisite · 2026](https://boostmlbb.ru/en/skins/odette/song-of-devotion.html)[![](/images/skins/cards/odette/wisdom-of-the-stars.webp)Wisdom of the StarsExceptional · 2024](https://boostmlbb.ru/en/skins/odette/wisdom-of-the-stars.html)[![](/images/skins/cards/odette/sage-of-the-currents.webp)Sage of the CurrentsDeluxe · 2020](https://boostmlbb.ru/en/skins/odette/sage-of-the-currents.html)[![](/images/skins/cards/odette/auspicious-charm.webp)Auspicious CharmExceptional · 2019](https://boostmlbb.ru/en/skins/odette/auspicious-charm.html)[![](/images/skins/cards/odette/virgo.webp)VirgoDeluxe · 2019](https://boostmlbb.ru/en/skins/odette/virgo.html)[![](/images/skins/cards/odette/mermaid-princess.webp)Mermaid PrincessExquisite · 2018](https://boostmlbb.ru/en/skins/odette/mermaid-princess.html)[![](/images/skins/cards/odette/butterfly-goddess.webp)Butterfly GoddessExceptional · 2018](https://boostmlbb.ru/en/skins/odette/butterfly-goddess.html)[![](/images/skins/cards/odette/christmas-carnival.webp)Christmas CarnivalExceptional · 2018](https://boostmlbb.ru/en/skins/odette/christmas-carnival.html)[![](/images/skins/cards/odette/black-swan.webp)Black SwanCommon · 2017](https://boostmlbb.ru/en/skins/odette/black-swan.html)
 
 [All 9 Odette skins: prices and how to get them](https://boostmlbb.ru/en/skins/odette.html)
 
-## Lore
+## Odette story
 
-> Innocent princess that grew up in the Swan Castle and genius mage that excels in sword and scepter.
+> Love outshines the golden crown!
 
-[Read the full story ↗](https://play.mobilelegends.com/lore/hero/Odette)Official Mobile Legends site [Hero stats on the game site ↗](https://www.mobilelegends.com/hero/detail?heroid=46)
+Innocent princess that grew up in the Swan Castle and genius mage that excels in sword and scepter.
+
+The Swan Castle located near the Azure Lake was the fief of Prince Alvin of the Moniyan Empire. The first liege of this land—Prince Alvin I was a desperately romantic crown prince. To marry a woman of humble birth, he resigned and gave up the throne to his brother—Sirius IV, leaving the Lumina City and settling down in the countryside now known as the Swan Castle.
+
+House Alvin and their romanticism were then passed down through generations. Prince Alvin II also assumed his royal title at a young age—his brother and the eldest son of Prince Alvin I focused on religious endeavors and later became the archbishop of the Church of Light. Princess Odette was the third generation scion of the family, and this elegant, lovable Swan Princess's love story perfectly attested to the romantic nature of House Alvin's descendants.
+
+Owning right to the throne, Prince Alvin and his family understood the tricky situation they were in and rarely got involved in domestic politics or had much contact with the other nobles. Since childhood, Odette had been leading a peaceful, tranquil life within the Swan Castle, without ever setting foot out of their territory. But the seemingly quiet girl had been filled with curiosity and longing for the outside world.
+
+By the time she reached adolescence, she worked up the courage to conceal herself under a mantle and sneak out to visit the market nearby without her parents' permission. The naive princess once tried to pay for bread with a whole bag of gold coins and offered a beggar all the jewelry she had on her after hearing his routine tear-jerking story, but these little delinquencies just outside her home were enough for Odette to feel adventurous.
+
+But eventually her adventures brought her trouble—this clueless young princess only learned what powerless felt like when she was harassed by a few thugs in a tavern... Thankfully in a drunken stupor, Lancelot drew his sword and drove those men away. But Odette felt at a loss of what to do seeing her rescuer get injured and fall on the ground, her eyes brimming with tears. So, she made a decision that went against her family rules—to bring the unconscious Lancelot back to the Swan Castle.
+
+In a room atop their castle tower, Odette dressed Lancelot's wound and casted her family's healing spell with a scepter to treat him with the help of a young maid. She spent the whole day and night watching over Lancelot who was on the verge of death, and only let out a sigh of relief and smiled wearily when the man finally opened his eyes again...
+
+For the following days, Odette hid Lancelot inside the Swan Castle so that he could recover, and she would bring food to him every day with the maid and listen to the interesting romantic knight of Castle Gorge as he played the harp and sang songs about the adventures he'd had throughout the land. These songs were fun melodies Odette had never heard as she'd only known royal music, and the lyrics once again piqued her strong curiosity and yearning for the outside world.
+
+Odette's meetings with Lancelot became the greatest fun of her days. As she gradually opened up to this new friend of hers, she would also tell him about her little adventures of rebellious delinquencies and even learned from him a few sword fighting techniques for self defense.
+
+As they bounded over time, Lancelot slowly became reticent and withdrawn. He no longer played those funny songs in praise of the hero Lancelot, and yet often caroled about the love story between a knight and a young maiden, exalting a kind and beautiful princess.
+
+The innocent Odette didn't understand the reason behind his change, until the sneaky maid suddenly asked her in a whisper, "Who do you think Lancelot is playing these songs to, Your Grace?"
+
+The maid's words awoke the blind princess. Odette finally came to realize that someone was subtly courting her!
+
+It was once again the mischievous young maid persuading Odette to not run away or ignore his courtship that the princess had the courage to face Lancelot's feelings. But she still hadn't worked out whether she was also in love with him.
+
+As Lancelot's injury healed with each day, Odette knew that the day of his departure was nearing. Her spirits sank low, and one day a letter delivered by his father disturbed her mind even more—"Duke Baroque was proposing to me on behalf of his son? What an annoying suitor!"
+
+But Odette suddenly came to a realization: wasn't the "romantic knight of Castle Gorge" from House Baroque's fief? So, the duke's son must be...
+
+Despite her heart beating out of her chest, Odette had to feign calmness before her parents. But when she returned to her bedchamber, she couldn't help but giggle to herself and even danced cheerfully with the maid. But unsure how to face Lancelot, Odette realized that she couldn't bring herself to see him now.
+
+But unexpectedly, Lancelot left a letter and went away without a farewell a few days later. Feeling dejected, Odette finally realized how much she'd adored him...
+
+Until one night, having made up her mind, Odette wrote a letter to her parents before quietly leaving the Swan Castle.
+
+She would follow the traces Lancelot left behind and search for the love of her life...
 
 **How much is a boost on Odette?**A booster can raise the hero's rating for the server top. The calculator shows the price.
 
@@ -414,7 +404,7 @@ Tier C, #96 of 133 heroes and #23 among mages. The tier counts how often the her
 
 What is the best build for Odette?
 
-The most popular ranked build: Genius Wand, Divine Glaive and Winter Crown as core items, the Assassin emblem with Rupture, Weapons Master and Impure Rage, and Flicker. It wins 52.33% of matches.
+A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.33% of matches.
 
 When was Odette last changed?
 

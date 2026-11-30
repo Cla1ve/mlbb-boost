@@ -1,5 +1,5 @@
 ---
-title: "Ангела MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,56% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 11,2%
 
+Мифическая слава, 7 дней
+
+-   [**№36**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№13**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Ангелу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Ангелу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#angela)[**Патч 2.1.88**17 июня 2026_▲_БаффОптимизированы затраты маны на навыки.](https://boostmlbb.ru/patches/2-1-88.html#angela)
 
 ### Другие герои поддержки этой линии
 
 [![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-### Места в рейтингах
+## Сборка на Ангелу
 
--   [Лучшие роумеры MLBB**13 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1БлагосклонностьСборка 2стандартСборка 3против лечения, живучесть
 
-## Сборка
+### Роум · Благосклонность
 
-Сборка 1Сборка 2Сборка 3
+11 710 золота · патч 2.2.23
 
-Победы
-
-56,7%
-
-Выбор
-
-16,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ B
     Фокус-метка
 
 
-Победы
-
-55,6%
-
-Выбор
-
-9,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · стандарт
+
+11 790 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +151,22 @@ B
     Фокус-метка
 
 
-Победы
-
-56,1%
-
-Выбор
-
-4,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3105.webp)
-
-    Пылающий жезл
-
-
-
-    ](https://boostmlbb.ru/items/glowing-wand.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Роум · против лечения, живучесть
+
+10 650 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -244,6 +185,76 @@ B
 -   ![](/images/mlbb/talents/831.webp)
 
     Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Ангелу
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Morenooo**BTR
+
+    MPL Индонезия, сезон 182 октября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **4,3**KDA
+
+-   **Jaypee**Team Liquid PH
+
+    MPL Филиппины, сезон 1819 сентября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
+    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
+
+    **11,0**KDA
+
+-   **Minguin**Smart Omega
+
+    MPL Филиппины, сезон 1813 сентября 2026
+
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
+    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Фокус-метка](/images/mlbb/talents/831.webp "Фокус-метка")
+
+    **10,0**KDA
+
+-   **Clayyy**RRQ
+
+    MPL Индонезия, сезон 1812 сентября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **3,7**KDA
 
 
 ## Как играть за Ангелу
@@ -271,14 +282,12 @@ B
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 50,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,4**10–12
-2.  **50,6**12–14
-3.  **51,8**14–16
-4.  **50,8**16–18
-5.  **50,2**18–20
-6.  **49,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **44,4**10–12 мин
+2.  **50,6**12–14 мин
+3.  **51,8**14–16 мин
+4.  **50,8**16–18 мин
+5.  **50,2**18–20 мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -384,17 +393,24 @@ B
 
 [![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
+### С кем Ангела выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/uranus.webp)Уранус+3,7%](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+3,6%](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/akai.webp)Акай+3,4%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/lancelot.webp)Ланселот+3,2%](https://boostmlbb.ru/heroes/lancelot.html)
+
 ## Скины Ангелы
 
 [![](/images/skins/cards/angela/strings-of-fate.webp)Нити судьбыГрандиозный · 2025](https://boostmlbb.ru/skins/angela/strings-of-fate.html)[![](/images/skins/cards/angela/avatar-of-time.webp)Аватар времениИзысканный · 2023](https://boostmlbb.ru/skins/angela/avatar-of-time.html)[![](/images/skins/cards/angela/heartstring.webp)Струны сердцаГрандиозный · 2022](https://boostmlbb.ru/skins/angela/heartstring.html)[![](/images/skins/cards/angela/floral-elf.webp)Цветочная эльфийкаИзысканный · 2021](https://boostmlbb.ru/skins/angela/floral-elf.html)[![](/images/skins/cards/angela/cyber-cherubin.webp)Кибер-херувимГрандиозный · 2020](https://boostmlbb.ru/skins/angela/cyber-cherubin.html)[![](/images/skins/cards/angela/scream-doll.webp)Кричащая куклаИсключительный · 2019](https://boostmlbb.ru/skins/angela/scream-doll.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)Оса V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/angela/summer-vibes.webp)Летнее настроениеИсключительный · 2019](https://boostmlbb.ru/skins/angela/summer-vibes.html)[![](/images/skins/cards/angela/shanghai-maiden.webp)Шанхайская деваИсключительный · 2018](https://boostmlbb.ru/skins/angela/shanghai-maiden.html)[![](/images/skins/cards/angela/dove-love.webp)Голубка любвиОбычный · 2018](https://boostmlbb.ru/skins/angela/dove-love.html)[![](/images/skins/cards/angela/wind-up-courier.webp)Заводная курьерша](https://boostmlbb.ru/skins/angela/wind-up-courier.html)
 
 [Все 11 скинов Ангелы: цены и как получить](https://boostmlbb.ru/skins/angela.html)
 
-## История
+## История Ангелы
 
-> Искусственный человек, созданный в Лаборатории 1718.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/angela)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=55)
+Искусственный человек, созданный в Лаборатории 1718.
 
 **Сколько стоит буст на герое «Ангела»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -424,7 +440,7 @@ B
 
 Какая сборка на Ангелу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фляга Оазиса», «Пылающий жезл» и «Зачарованный талисман», эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка» и заклинание «Вспышка». С ней выигрывают 56,70% матчей.
+Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Пылающий жезл», «Жезл снежной королевы» и «Священный кристалл»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фляга Оазиса», «Пылающий жезл» и «Зачарованный талисман» выигрывают 56,70% матчей.
 
 Когда последний раз меняли Ангелу?
 

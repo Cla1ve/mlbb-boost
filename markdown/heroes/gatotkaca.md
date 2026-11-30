@@ -1,5 +1,5 @@
 ---
-title: "Гатоткача MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,30% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
@@ -27,9 +27,27 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№89**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№15**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№20**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Гатоткачу[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20050.webp)Восстановление
 
 ### Характеристики
 
@@ -49,63 +67,72 @@ C
 4.  **44,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Гатоткачу[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.32**12 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-32.html#gatotkaca)[**Патч 2.1.88**17 июня 2026_▲_БаффНемного выросла живучесть героя в начале и середине матча вслед за изменением характеристик героев роума.](https://boostmlbb.ru/patches/2-1-88.html#gatotkaca)
 
 ### Другие танки этой линии
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
-### Места в рейтингах
+## Сборка на Гатоткачу
 
--   [Лучшие бойцы MLBB**27 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
--   [Лучшие танки MLBB**15 из 25**](https://boostmlbb.ru/heroes/best-tank.html)
--   [Лучшие роумеры MLBB**20 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1живучестьСборка 2гибрид
 
-## Сборка
+### Роум · живучесть
 
-Сборка 1Сборка 2Сборка 3
+11 000 золота · патч 2.2.23
 
-Победы
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-55,0%
+#### Эмблема и таланты
 
-Выбор
+![](/images/mlbb/emblems/20003.webp)
 
-3,1%
+Эмблема танка
 
-#### Основные предметы
+-   ![](/images/mlbb/talents/311.webp)
 
--   [
+    Живучесть
 
-    ![](/images/mlbb/items/3103.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Концентрированная энергия
+    Стойкость
 
+-   ![](/images/mlbb/talents/331.webp)
 
+    Ударная волна
 
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
+
+### Опыт · гибрид
+
+10 800 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -113,139 +140,71 @@ C
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Трепет
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-Победы
-
-57,3%
-
-Выбор
-
-1,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2212.webp)
-
-    Штормовой пояс
-
-
-
-    ](https://boostmlbb.ru/items/thunder-belt.html)
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
+    Разрыв
 
 -   ![](/images/mlbb/talents/321.webp)
 
     Стойкость
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Ударная волна
+    Смертельное воспламенение
 
-
-Победы
-
-50,8%
-
-Выбор
-
-1,8%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3206.webp)
-
-    Господство льда
-
-
-
-    ](https://boostmlbb.ru/items/dominance-ice.html)
--   [
-
-    ![](/images/mlbb/items/3203.webp)
-
-    Древняя кираса
-
-
-
-    ](https://boostmlbb.ru/items/antique-cuirass.html)
--   [
-
-    ![](/images/mlbb/items/3210.webp)
-
-    Сияющая броня
-
-
-
-    ](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20100.webp)
 
-#### Эмблема и таланты
+Вспышка
 
-![](/images/mlbb/emblems/20003.webp)
+### Сборки профи на Гатоткачу
 
-Эмблема танка
+Что собирали игроки MPL в недавних матчах.
 
--   ![](/images/mlbb/talents/311.webp)
+-   **Aprho**NAVI
 
-    Живучесть
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
--   ![](/images/mlbb/talents/321.webp)
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
 
-    Стойкость
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")
 
--   ![](/images/mlbb/talents/331.webp)
+    **2,3**KDA
 
-    Ударная волна
+-   **Aprho**NAVI
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")
+
+    **8,5**KDA
+
+-   **Light**Aurora Gaming
+
+    MPL Филиппины, сезон 1823 октября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Прочность](/images/mlbb/talents/711.webp "Прочность")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **2,6**KDA
 
 
 ## Как играть за Гатоткачу
@@ -273,14 +232,12 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 48,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **41,5**10–12
-2.  **45,0**12–14
-3.  **47,2**14–16
-4.  **47,8**16–18
-5.  **47,9**18–20
-6.  **48,0**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **41,5**10–12 мин
+2.  **45,0**12–14 мин
+3.  **47,2**14–16 мин
+4.  **47,8**16–18 мин
+5.  **47,9**18–20 мин
+6.  **48,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +253,7 @@ C
 
 ### Стальные кости
 
-Гатоткача получает , равную 2% от его потерянных ОЗ (вплоть до 200). Он получает 5 ярости (вплоть до 100) за кажд. 300 ед. получаемого урона (рассчитывается до снижения).
+Гатоткача получает физ. защита, равную 2% от его потерянных ОЗ (вплоть до 200). Он получает 5 ярости (вплоть до 100) за кажд. 300 ед. получаемого урона (рассчитывается до снижения).
 
 По достижении 25 ярости следующая базовая атака Гатоткачи усиливается: она потребляет всю ярость, чтобы нанести (+100% общей физической атаки) (+200% общей магической силы) (+8.2-11 \* потребленная ярость) единиц магического урона (зависит от уровня героя) и восстановить (8 \* потребленная ярость) ОЗ.
 
@@ -364,17 +321,24 @@ C
 
 [![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
+### С кем Гатоткача выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/angela.webp)Ангела+3,6%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,4%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,1%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,9%](https://boostmlbb.ru/heroes/estes.html)
+
 ## Скины Гатоткачи
 
 [![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Щелкунчик-монархИсключительный · 2024](https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Хранитель приливовДелюкс · 2024](https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)ИскраОбычный · 2019](https://boostmlbb.ru/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)ЧасовойИзысканный · 2018](https://boostmlbb.ru/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Король архатовОбычный · 2018](https://boostmlbb.ru/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Могучий стражОбычный · 2017](https://boostmlbb.ru/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Солнечная искра](https://boostmlbb.ru/skins/gatotkaca/solar-spark.html)
 
 [Все 7 скинов Гатоткачи: цены и как получить](https://boostmlbb.ru/skins/gatotkaca.html)
 
-## История
+## История Гатоткачи
 
-> Воин из Вселенной Аркадем.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/gatotkaca)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=41)
+Воин из Вселенной Аркадем.
 
 **Сколько стоит буст на герое «Гатоткача»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -404,7 +368,7 @@ C
 
 Какая сборка на Гатоткачу лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Концентрированная энергия», «Крылья королевы» и «Пронзающий небеса», эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость» и заклинание «Месть». С ней выигрывают 55,05% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Древняя кираса», «Сияющая броня», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Пронзающий небеса» выигрывают 55,05% матчей.
 
 Когда последний раз меняли Гатоткачу?
 

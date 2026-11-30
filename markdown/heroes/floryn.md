@@ -1,5 +1,5 @@
 ---
-title: "Флорин MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Флорин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 53,95% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/floryn.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 14,3%
 
+Мифическая слава, 7 дней
+
+-   [**№31**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Флорин[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
+2.  [![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+3.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,122 +65,36 @@ B
 4.  **54,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Флорин[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.1.88**17 июня 2026_▲_БаффОптимизированы затраты маны на навыки.](https://boostmlbb.ru/patches/2-1-88.html#floryn)
 
 ### Другие герои поддержки этой линии
 
 [![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-### Места в рейтингах
+## Сборка на Флорин
 
--   [Лучшие роумеры MLBB**10 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3поздняя игра, помощь команде
 
-## Сборка
+### Роум · Благосклонность
 
-Сборка 1Сборка 2Сборка 3
+9 740 золота · патч 2.2.23
 
-Победы
-
-53,9%
-
-Выбор
-
-24,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/10001.webp)
-
-    Фонарь надежды
-
-
-
-    ](https://boostmlbb.ru/items/lantern-of-hope.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
-
-Победы
-
-55,0%
-
-Выбор
-
-9,3%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/10001.webp)
-
-    Фонарь надежды
-
-
-
-    ](https://boostmlbb.ru/items/lantern-of-hope.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
+2.  [_2_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -185,47 +115,22 @@ B
     Фокус-метка
 
 
-Победы
-
-55,4%
-
-Выбор
-
-9,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/10001.webp)
-
-    Фонарь надежды
-
-
-
-    ](https://boostmlbb.ru/items/lantern-of-hope.html)
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/3109.webp)
-
-    Мимолетное время
-
-
-
-    ](https://boostmlbb.ru/items/fleeting-time.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · против лечения, живучесть
+
+8 490 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 
 #### Эмблема и таланты
 
@@ -237,14 +142,56 @@ B
 
     Вдохновение
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Благословение природы
+    Второе дыхание
 
 -   ![](/images/mlbb/talents/831.webp)
 
     Фокус-метка
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · поздняя игра, помощь команде
+
+9 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
+2.  [_2_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Восстановление
 
 ## Как играть за Флорин
 
@@ -269,14 +216,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 58,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,0**10–12
-2.  **56,1**12–14
-3.  **54,1**14–16
-4.  **51,7**16–18
-5.  **49,9**18–20
-6.  **47,1**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **58,0**10–12 мин
+2.  **56,1**12–14 мин
+3.  **54,1**14–16 мин
+4.  **51,7**16–18 мин
+5.  **49,9**18–20 мин
+6.  **47,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -357,17 +302,24 @@ B
 
 [![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
+### С кем Флорин выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/baxia.webp)Баксий+7,5%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/atlas.webp)Атлас+7,0%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+6,3%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/kalea.webp)Калеа+6,1%](https://boostmlbb.ru/heroes/kalea.html)
+
 ## Скины Флорин
 
 [![](/images/skins/cards/floryn/herald-of-autumn.webp)Вестница осениГрандиозный · 2026](https://boostmlbb.ru/skins/floryn/herald-of-autumn.html)[![](/images/skins/cards/floryn/melody-of-light.webp)Мелодия светаИзысканный · 2025](https://boostmlbb.ru/skins/floryn/melody-of-light.html)[![](/images/skins/cards/floryn/yatai-waitress.webp)Официантка ятайИсключительный · 2024](https://boostmlbb.ru/skins/floryn/yatai-waitress.html)[![](/images/skins/cards/floryn/paw-power.webp)Сила лапокОбычный · 2023](https://boostmlbb.ru/skins/floryn/paw-power.html)[![](/images/skins/cards/floryn/fluffy-dream.webp)Пушистая мечтаГрандиозный · 2022](https://boostmlbb.ru/skins/floryn/fluffy-dream.html)[![](/images/skins/cards/floryn/springtide.webp)Весенний приливОбычный · 2021](https://boostmlbb.ru/skins/floryn/springtide.html)
 
 [Все 6 скинов Флорин: цены и как получить](https://boostmlbb.ru/skins/floryn.html)
 
-## История
+## История Флорин
 
-> Добрая девушка, которая полна решимости озеленить весь мир.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Floryn)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=112)
+Добрая девушка, которая полна решимости озеленить весь мир.
 
 **Сколько стоит буст на герое «Флорин»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -397,7 +349,7 @@ B
 
 Какая сборка на Флорин лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фонарь надежды», «Фляга Оазиса» и «Мимолетное время», эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Фокус-метка» и заклинание «Вспышка». С ней выигрывают 53,86% матчей.
+Полная сборка: «Фонарь надежды», «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фонарь надежды», «Фляга Оазиса» и «Мимолетное время» выигрывают 53,86% матчей.
 
 Когда последний раз меняли Флорин?
 

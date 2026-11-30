@@ -1,5 +1,5 @@
 ---
-title: "Карина MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 48,98% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
@@ -27,9 +27,26 @@ B
 
 5,3%
 
+Мифическая слава, 7 дней
+
+-   [**№64**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Карину[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -49,62 +66,36 @@ B
 4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Карину[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16**16 сентября 2026_▲_БаффМы хотим, чтобы Карина чаще применяла 1-й навык, и усиливаем её усиленную базовую атаку.](https://boostmlbb.ru/patches/2-2-16.html#karina)
 
 ### Другие убийцы этой линии
 
 [![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
-### Места в рейтингах
+## Сборка на Карину
 
--   [Лучшие лесники MLBB**15 из 37**](https://boostmlbb.ru/heroes/best-jungle.html)
--   [Лучшие убийцы MLBB**14 из 29**](https://boostmlbb.ru/heroes/best-assassin.html)
+Сборка 1живучестьСборка 2вампиризм, ранний темпСборка 3взрывной урон
 
-## Сборка
+### Лес · живучесть
 
-Сборка 1Сборка 2Сборка 3
+12 020 золота · патч 2.2.23
 
-Победы
-
-56,5%
-
-Выбор
-
-4,4%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)Возмездие
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -125,47 +116,22 @@ B
     Убийственный пир
 
 
-Победы
-
-58,0%
-
-Выбор
-
-3,6%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
--   [
-
-    ![](/images/mlbb/items/3103.webp)
-
-    Концентрированная энергия
-
-
-
-    ](https://boostmlbb.ru/items/concentrated-energy.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · вампиризм, ранний темп
+
+11 610 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -177,56 +143,31 @@ B
 
     Трепет
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Мастер оружий
+    Опытный охотник
 
--   ![](/images/mlbb/talents/531.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Убийственный пир
+    Смертельное воспламенение
 
-
-Победы
-
-56,6%
-
-Выбор
-
-3,5%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2014.webp)
-
-    Пронзающий небеса
-
-
-
-    ](https://boostmlbb.ru/items/sky-piercer.html)
--   [
-
-    ![](/images/mlbb/items/3106.webp)
-
-    Старлиумовая коса
-
-
-
-    ](https://boostmlbb.ru/items/starlium-scythe.html)
--   [
-
-    ![](/images/mlbb/items/3102.webp)
-
-    Священный кристалл
-
-
-
-    ](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · взрывной урон
+
+12 080 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -238,14 +179,20 @@ B
 
     Трепет
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Мастер оружий
+    Опытный охотник
 
 -   ![](/images/mlbb/talents/531.webp)
 
     Убийственный пир
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Карину
 
@@ -274,14 +221,12 @@ B
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 54,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **40,2**10–12
-2.  **47,2**12–14
-3.  **50,8**14–16
-4.  **53,2**16–18
-5.  **54,1**18–20
-6.  **53,5**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **40,2**10–12 мин
+2.  **47,2**12–14 мин
+3.  **50,8**14–16 мин
+4.  **53,2**16–18 мин
+5.  **54,1**18–20 мин
+6.  **53,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +242,7 @@ B
 
 ### Теневое комбо
 
-Третья последовательная атака Карины по одному и тому же врагу наносит 100 (+5 (+2.5% общей магической силы)% от потерянных цели) единиц дополнительного чистого урона.
+Третья последовательная атака Карины по одному и тому же врагу наносит 100 (+5 (+2.5% общей магической силы)% от потерянных ОЗ цели) единиц дополнительного чистого урона.
 
 Если целью является вражеский герой, эта атака также сокращает перезарядку ее навыков (кроме ультимейта) на 1.5 сек.
 
@@ -358,17 +303,24 @@ B
 
 [![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
+### С кем Карина выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/chip.webp)Чип+1,9%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/joy.webp)Джой+1,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,4%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/zetian.webp)Цзэтянь+1,1%](https://boostmlbb.ru/heroes/zetian.html)
+
 ## Скины Карины
 
 [![](/images/skins/cards/karina/keyforged-champion.webp)Чемпионка ключаОбычный · 2025](https://boostmlbb.ru/skins/karina/keyforged-champion.html)[![](/images/skins/cards/karina/blood-moon.webp)Кровавая лунаОбычный · 2020](https://boostmlbb.ru/skins/karina/blood-moon.html)[![](/images/skins/cards/karina/gemini-halo.webp)Близнецы: СияниеДелюкс · 2019](https://boostmlbb.ru/skins/karina/gemini-halo.html)[![](/images/skins/cards/karina/leona.webp)ЛеонаГрандиозный · 2019](https://boostmlbb.ru/skins/karina/leona.html)[![](/images/skins/cards/karina/doom-duelist.webp)Роковая дуэлянткаИзысканный · 2018](https://boostmlbb.ru/skins/karina/doom-duelist.html)[![](/images/skins/cards/karina/spider-lily.webp)Паучья лилияОбычный · 2018](https://boostmlbb.ru/skins/karina/spider-lily.html)[![](/images/skins/cards/karina/black-pearl.webp)Чёрная жемчужинаИсключительный · 2017](https://boostmlbb.ru/skins/karina/black-pearl.html)[![](/images/skins/cards/karina/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2016](https://boostmlbb.ru/skins/karina/christmas-carnival.html)[![](/images/skins/cards/karina/phantom-blade.webp)Призрачный клинокОбычный · 2016](https://boostmlbb.ru/skins/karina/phantom-blade.html)
 
 [Все 9 скинов Карины: цены и как получить](https://boostmlbb.ru/skins/karina.html)
 
-## История
+## История Карины
 
-> Убийца из племени темных эльфов, которая пытается спасти свою сестру Селену.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Karina)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=8)
+Убийца из племени темных эльфов, которая пытается спасти свою сестру Селену.
 
 **Сколько стоит буст на герое «Карина»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -398,7 +350,7 @@ B
 
 Какая сборка на Карину лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл», эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир» и заклинание «Возмездие». С ней выигрывают 56,50% матчей.
+Полная сборка: «Прочные сапоги», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Крылья королевы» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,50% матчей.
 
 Когда последний раз меняли Карину?
 

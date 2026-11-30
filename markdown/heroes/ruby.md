@@ -1,5 +1,5 @@
 ---
-title: "Руби MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,00% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
@@ -27,9 +27,25 @@ C
 
 0,1%
 
+Мифическая слава, 7 дней
+
+-   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Руби[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ C
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Руби[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.36**26 ноября 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#ruby)[**Патч 2.1.88**17 июня 2026_▲_БаффКак боец Руби слишком мало угрожает врагам. Мы хотим поднять её урон, а для баланса снизить вампиризм. Но вампиризм при низком ОЗ остаётся прежним, это основа героини.](https://boostmlbb.ru/patches/2-1-88.html#ruby)
 
 ### Другие бойцы этой линии
 
 [![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
-### Места в рейтингах
+## Сборка на Руби
 
--   [Лучшие бойцы MLBB**35 из 44**](https://boostmlbb.ru/heroes/best-fighter.html)
+Сборка 1вампиризм, контрольСборка 2стандартСборка 3живучесть, ловля
 
-## Сборка
+### Опыт · вампиризм, контроль
 
-Сборка 1Сборка 2Сборка 3
+11 330 золота · патч 2.2.23
 
-Победы
-
-56,7%
-
-Выбор
-
-8,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3204.webp)
-
-    Оракул
-
-
-
-    ](https://boostmlbb.ru/items/oracle.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -124,47 +115,22 @@ C
     Отвага
 
 
-Победы
-
-58,9%
-
-Выбор
-
-6,2%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · стандарт
+
+11 430 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -185,65 +151,81 @@ C
     Отвага
 
 
-Победы
-
-58,3%
-
-Выбор
-
-3,9%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/2013.webp)
-
-    Топор войны
-
-
-
-    ](https://boostmlbb.ru/items/war-axe.html)
--   [
-
-    ![](/images/mlbb/items/3004.webp)
-
-    Бесконечная битва
-
-
-
-    ](https://boostmlbb.ru/items/endless-battle.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Роум · живучесть, ловля
+
+10 700 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Эмблема бойца
+Эмблема танка
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Трепет
+    Живучесть
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Кровавое пиршество
+    Стойкость
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Отвага
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Сборки профи на Руби
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Jowm**TNC Pro Team
+
+    MPL Филиппины, сезон 1821 октября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **1,3**KDA
+
+-   **Sanford**Team Liquid PH
+
+    MPL Филиппины, сезон 1818 сентября 2026
+
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Шипованная броня](/images/mlbb/items/2207.webp "Шипованная броня")
+    -   ![Кристалл здоровья](/images/mlbb/items/1201.webp "Кристалл здоровья")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **1,8**KDA
 
 
 ## Как играть за Руби
@@ -271,14 +253,12 @@ C
 
 Сильнее в начале: на 10–12 минутах выигрывает 52,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,7**10–12
-2.  **50,7**12–14
-3.  **49,2**14–16
-4.  **47,6**16–18
-5.  **47,9**18–20
-6.  **47,6**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **52,7**10–12 мин
+2.  **50,7**12–14 мин
+3.  **49,2**14–16 мин
+4.  **47,6**16–18 мин
+5.  **47,9**18–20 мин
+6.  **47,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +276,7 @@ C
 
 Навыки Руби имеют процент вампиризма от навыков в размере 75% (ее базовые атаки не могут активировать вампиризм). За каждые потерянные 1% ОЗ ее процент вампиризма от навыков увеличивается на 1%, вплоть до 150%.
 
-После каждого применения навыка Руби может совершить рывок в другое место и получить 8-25 ед. (зависит от уровня) на 4 сек. (складывается до 3 раз).
+После каждого применения навыка Руби может совершить рывок в другое место и получить 8-25 ед. гибр. защита (зависит от уровня) на 4 сек. (складывается до 3 раз).
 
 1-й навык
 
@@ -384,17 +364,24 @@ C
 
 [![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
+### С кем Руби выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/faramis.webp)Фарамис+2,0%](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,8%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Сан+1,6%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,4%](https://boostmlbb.ru/heroes/estes.html)
+
 ## Скины Руби
 
 [![](/images/skins/cards/ruby/neon-edge.webp)Неоновый клинокИсключительный · 2025](https://boostmlbb.ru/skins/ruby/neon-edge.html)[![](/images/skins/cards/ruby/crescent-dervish.webp)Дервиш полумесяцаИсключительный · 2025](https://boostmlbb.ru/skins/ruby/crescent-dervish.html)[![](/images/skins/cards/ruby/soul-reaper.webp)Жнец душИсключительный · 2024](https://boostmlbb.ru/skins/ruby/soul-reaper.html)[![](/images/skins/cards/ruby/mecha-maiden.webp)Меха-деваГрандиозный · 2023](https://boostmlbb.ru/skins/ruby/mecha-maiden.html)[![](/images/skins/cards/ruby/prismatic-plume.webp)Призмати­ческое пероИзысканный · 2023](https://boostmlbb.ru/skins/ruby/prismatic-plume.html)[![](/images/skins/cards/ruby/pirate-parrot.webp)Пиратский попугайИсключительный · 2021](https://boostmlbb.ru/skins/ruby/pirate-parrot.html)[![](/images/skins/cards/ruby/lady-zombie.webp)Леди-зомбиИзысканный · 2019](https://boostmlbb.ru/skins/ruby/lady-zombie.html)[![](/images/skins/cards/ruby/edelweiss.webp)ЭдельвейсОбычный · 2018](https://boostmlbb.ru/skins/ruby/edelweiss.html)[![](/images/skins/cards/ruby/cat-girl.webp)КошечкаОбычный · 2017](https://boostmlbb.ru/skins/ruby/cat-girl.html)[![](/images/skins/cards/ruby/hidden-orchid-butterfly.webp)Бабочка тайной орхидеиОбычный · 2017](https://boostmlbb.ru/skins/ruby/hidden-orchid-butterfly.html)
 
 [Все 10 скинов Руби: цены и как получить](https://boostmlbb.ru/skins/ruby.html)
 
-## История
+## История Руби
 
-> Девушка, воспитанная Роджером.
-
-[Читать полную историю ↗](https://kazukiofficial.com/stories/ruby)Kazuki Official, английский [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=29)
+Девушка, воспитанная Роджером.
 
 **Сколько стоит буст на герое «Руби»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -424,7 +411,7 @@ C
 
 Какая сборка на Руби лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Топор войны», «Крылья королевы» и «Оракул», эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага» и заклинание «Вспышка». С ней выигрывают 56,69% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Кираса грубой силы» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 56,69% матчей.
 
 Когда последний раз меняли Руби?
 

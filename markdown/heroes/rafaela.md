@@ -1,5 +1,5 @@
 ---
-title: "Рафаэль MLBB: сборка, комбо и контрпики | MLBB Boost"
+title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
 description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,42% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
@@ -27,9 +27,25 @@ B
 
 8,6%
 
+Мифическая слава, 7 дней
+
+-   [**№34**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
+
+### Сборка на Рафаэль[Все сборки](https://boostmlbb.ru/#build)
+
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20040.webp)Спринт
 
 ### Характеристики
 
@@ -49,61 +65,36 @@ B
 4.  **55,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
-Пунктир: 50% побед
+### Кто контрит Рафаэль[Все контрпики](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+
+### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
+
+[**Патч 2.2.16a**14 октября 2026_▼_НерфРафаэль слишком часто применяла навыки и давала команде слишком много урона издалека и пользы, поэтому мы увеличили перезарядку 1-го и 2-го навыков на высоких уровнях.](https://boostmlbb.ru/patches/2-2-16a.html#rafaela)
 
 ### Другие герои поддержки этой линии
 
 [![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-### Места в рейтингах
+## Сборка на Рафаэль
 
--   [Лучшие роумеры MLBB**12 из 34**](https://boostmlbb.ru/heroes/best-roam.html)
+Сборка 1контрольСборка 2БлагосклонностьСборка 3против лечения, вампиризм
 
-## Сборка
+### Роум · контроль
 
-Сборка 1Сборка 2Сборка 3
+10 900 золота · патч 2.2.23
 
-Победы
-
-57,0%
-
-Выбор
-
-4,1%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)Вспышка
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -124,108 +115,22 @@ B
     Фокус-метка
 
 
-Победы
-
-61,9%
-
-Выбор
-
-4,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/2208.webp)
-
-    Крылья королевы
-
-
-
-    ](https://boostmlbb.ru/items/queens-wings.html)
-
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)Восстановление
+![](/images/mlbb/spells/20040.webp)
 
-#### Эмблема и таланты
+Спринт
 
-![](/images/mlbb/emblems/20008.webp)
+### Роум · Благосклонность
 
-Эмблема поддержки
+11 030 золота · патч 2.2.23
 
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
-
-Победы
-
-59,5%
-
-Выбор
-
-3,0%
-
-#### Основные предметы
-
--   [
-
-    ![](/images/mlbb/items/3112.webp)
-
-    Фляга Оазиса
-
-
-
-    ](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [
-
-    ![](/images/mlbb/items/2106.webp)
-
-    Зачарованный талисман
-
-
-
-    ](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [
-
-    ![](/images/mlbb/items/3104.webp)
-
-    Жезл снежной королевы
-
-
-
-    ](https://boostmlbb.ru/items/ice-queen-wand.html)
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)Восстановление
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -241,9 +146,86 @@ B
 
     Благословение природы
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Фокус-метка
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · против лечения, вампиризм
+
+10 650 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Сборки профи на Рафаэль
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Owgwen**Team Falcons
+
+    MPL Филиппины, сезон 1823 октября 2026
+
+    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Фокус-метка](/images/mlbb/talents/831.webp "Фокус-метка")
+
+    **6,0**KDA
+
+-   **Hajirin**RRQ
+
+    MPL Индонезия, сезон 1816 октября 2026
+
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
+    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
+    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **1,7**KDA
 
 
 ## Как играть за Рафаэль
@@ -269,14 +251,12 @@ B
 
 Сильнее в начале: на 10–12 минутах выигрывает 55,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,8**10–12
-2.  **55,1**12–14
-3.  **54,1**14–16
-4.  **53,1**16–18
-5.  **53,0**18–20
-6.  **51,8**20+
-
-Проценты побед по длине матча в минутах, все ранги. Пунктир: 50%
+1.  **55,8**10–12 мин
+2.  **55,1**12–14 мин
+3.  **54,1**14–16 мин
+4.  **53,1**16–18 мин
+5.  **53,0**18–20 мин
+6.  **51,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -312,7 +292,7 @@ B
 
 Рафаэль призывает священный свет, восстанавливая 100 (+35% общей магической силы) ОЗ ближайшим союзным героям, а также дополнительно 150 (+65% общей магической силы) ОЗ себе и наиболее раненному союзному герою в радиусе действия. Она также увеличивает скорость передвижения ближайших союзных героев на 30% и дает иммунитет к замедлению на 1 сек.
 
-Кажд. 10 ед. увеличивают бонус к скорости передвижения на 1%.
+Кажд. 10 ед. маг. сила увеличивают бонус к скорости передвижения на 1%.
 
 Ультимейт
 
@@ -385,17 +365,24 @@ B
 
 [![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
+### С кем Рафаэль выигрывает чаще
+
+Прибавка к проценту побед, когда этот герой в команде, 30 дней.
+
+-   [![](/images/heroes/kalea.webp)Калеа+4,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Атлас+3,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,1%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
+
 ## Скины Рафаэль
 
 [![](/images/skins/cards/rafaela/bloom-of-abundance.webp)Цветение изобилияДелюкс · 2025](https://boostmlbb.ru/skins/rafaela/bloom-of-abundance.html)[![](/images/skins/cards/rafaela/seraphic-selfie.webp)Серафи­ческое селфиИсключительный · 2023](https://boostmlbb.ru/skins/rafaela/seraphic-selfie.html)[![](/images/skins/cards/rafaela/angelic-sonata.webp)Ангельская сонатаИсключительный · 2022](https://boostmlbb.ru/skins/rafaela/angelic-sonata.html)[![](/images/skins/cards/rafaela/star-chaser.webp)Охотница за звёздамиОбычный · 2020](https://boostmlbb.ru/skins/rafaela/star-chaser.html)[![](/images/skins/cards/rafaela/biomedic.webp)БиомедикИсключительный · 2018](https://boostmlbb.ru/skins/rafaela/biomedic.html)[![](/images/skins/cards/rafaela/s-a-b-e-r-savior.webp)Спаси­тельница S.A.B.E.R.Делюкс · 2017](https://boostmlbb.ru/skins/rafaela/s-a-b-e-r-savior.html)[![](/images/skins/cards/rafaela/flower-fairy.webp)Цветочная феяДелюкс · 2017](https://boostmlbb.ru/skins/rafaela/flower-fairy.html)[![](/images/skins/cards/rafaela/fertility-goddess.webp)Богиня плодородияОбычный · 2016](https://boostmlbb.ru/skins/rafaela/fertility-goddess.html)
 
 [Все 8 скинов Рафаэль: цены и как получить](https://boostmlbb.ru/skins/rafaela.html)
 
-## История
+## История Рафаэль
 
-> Ангел, почитаемый всеми людьми этого мира.
-
-[Читать полную историю ↗](https://play.mobilelegends.com/lore/hero/Rafaela)Официальный сайт Mobile Legends [Характеристики на сайте игры ↗](https://www.mobilelegends.com/hero/detail?heroid=14)
+Ангел, почитаемый всеми людьми этого мира.
 
 **Сколько стоит буст на герое «Рафаэль»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
 
@@ -425,7 +412,7 @@ B
 
 Какая сборка на Рафаэль лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Фляга Оазиса», «Зачарованный талисман» и «Жезл снежной королевы», эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Фокус-метка» и заклинание «Вспышка». С ней выигрывают 57,02% матчей.
+Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Фляга Оазиса», «Жезл снежной королевы», «Кровавые крылья» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Фокус-метка»; заклинание «Спринт». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Жезл снежной королевы» выигрывают 57,02% матчей.
 
 Когда последний раз меняли Рафаэль?
 
