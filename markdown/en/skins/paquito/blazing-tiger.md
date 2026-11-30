@@ -15,7 +15,7 @@ language: en
 
 # Blazing Tiger
 
-ExquisiteCollectorLimited
+Exquisite[Collector](https://boostmlbb.ru/en/skins/collector.html)Limited
 
 How to get
 

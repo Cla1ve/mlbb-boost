@@ -1,0 +1,211 @@
+---
+title: "Leon Esports TH MLBB: состав, матчи на M8 и результаты | MLBB Boost"
+description: "Leon Esports TH на M8 по Mobile Legends: состав (Jvckkk, Kairo, Xerross, Karnnz, Lrizz), расписание и результаты матчей, любимые герои по линиям, титулы — MSL Thailand Season 2, MLBB Super League Thailand Season 2 - Open Qualifier."
+canonical: https://boostmlbb.ru/m8/leon-esports-th.html
+language: ru
+---
+
+[M8](https://boostmlbb.ru/m8/)
+
+![](/images/esports/teams/leon-esports-th.webp)
+
+# Leon Esports TH
+
+Юго-Восточная Азия · Таиланд
+
+На M8
+
+Wild Card с 17 декабря
+
+Путь на M8
+
+MSL Thailand S2, чемпион
+
+Титулов
+
+2
+
+## Состав Leon Esports TH
+
+-   ![](/images/mlbb/filters/exp.webp)Линия опыта
+
+    Jvckkk
+
+    Anousak Aphayasane · Лаос
+
+    В команде с июль 2026
+
+-   ![](/images/mlbb/filters/exp.webp)Линия опыта
+
+    Kairo
+
+    Purichavas Khiawprasoet · Таиланд
+
+    В команде с июль 2026
+
+-   ![](/images/mlbb/filters/jungle.webp)Лес
+
+    Xerross
+
+    Jakkraphan Khanti · Таиланд
+
+    В команде с июль 2026
+
+    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 9")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 8")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 6")
+
+-   ![](/images/mlbb/filters/mid.webp)Мид
+
+    Karnnz
+
+    Tassapong Supatarporn · Таиланд
+
+    В команде с июль 2026
+
+    [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 9")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 8")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 4")
+
+-   ![](/images/mlbb/filters/gold.webp)Линия золота
+
+    Lrizz
+
+    Лаос
+
+    В команде с июль 2026
+
+-   ![](/images/mlbb/filters/gold.webp)Линия золота
+
+    SuperManes
+
+    Puttipong Tongplod · Таиланд
+
+    В команде с июль 2026
+
+-   ![](/images/mlbb/filters/roam.webp)Роум
+
+    Sylvie
+
+    Jakkapop Khanti · Таиланд
+
+    В команде с июль 2026
+
+    [![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 7")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 6")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 5")
+
+
+## Матчи на M8
+
+Команда начинает с Wild Card в Бангкоке 17 декабря. Соперников по группе определит жеребьёвка 14 декабря — матчи появятся здесь сами.
+
+[Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
+
+## Герои Leon Esports TH
+
+39 игр отбора MSL Thailand S2, сколько раз брали
+
+[![](/images/heroes/carmilla.webp)**Кармилла**14 · 100% побед](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/brody.webp)**Броуди**11 · 91% побед](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/freya.webp)**Фрейя**10 · 60% побед](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/hirara.webp)**Хирара**9 · 100% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/zhuxin.webp)**Чжусинь**9 · 56% побед](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/aulus.webp)**Аулус**8 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)
+
+Линия
+
+Игрок
+
+Чаще всего
+
+![](/images/mlbb/filters/exp.webp)Линия опыта
+
+Jvckkk, Kairo
+
+[![](/images/heroes/carmilla.webp)Кармилла9](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/lukas.webp)Лукас8](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/freya.webp)Фрейя4](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/cici.webp)Чичи4](https://boostmlbb.ru/heroes/cici.html "Чичи")
+
+![](/images/mlbb/filters/jungle.webp)Лес
+
+Xerross
+
+[![](/images/heroes/hirara.webp)Хирара9](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/aulus.webp)Аулус8](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/nolan.webp)Нолан6](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син6](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син")
+
+![](/images/mlbb/filters/mid.webp)Средняя линия
+
+Karnnz
+
+[![](/images/heroes/zhuxin.webp)Чжусинь9](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/kimmy.webp)Кимми8](https://boostmlbb.ru/heroes/kimmy.html "Кимми")[![](/images/heroes/eudora.webp)Эйдора4](https://boostmlbb.ru/heroes/eudora.html "Эйдора")[![](/images/heroes/selena.webp)Селена4](https://boostmlbb.ru/heroes/selena.html "Селена")
+
+![](/images/mlbb/filters/gold.webp)Линия золота
+
+Lrizz, SuperManes
+
+[![](/images/heroes/brody.webp)Броуди11](https://boostmlbb.ru/heroes/brody.html "Броуди")[![](/images/heroes/bruno.webp)Бруно6](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/freya.webp)Фрейя6](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/obsidia.webp)Обсидия4](https://boostmlbb.ru/heroes/obsidia.html "Обсидия")
+
+![](/images/mlbb/filters/roam.webp)Роум
+
+Sylvie
+
+[![](/images/heroes/minotaur.webp)Минотавр7](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/gatotkaca.webp)Гатоткача6](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/carmilla.webp)Кармилла5](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/marcel.webp)Марсель5](https://boostmlbb.ru/heroes/marcel.html "Марсель")
+
+## Достижения
+
+Дата
+
+Турнир
+
+Место
+
+Финал
+
+Призовые
+
+2026-11-12
+
+GG Gaming Festival 2026 - Men
+
+5-е место
+
+1:2
+
+2026-10-18
+
+MSL Thailand Season 2
+
+чемпион
+
+4:3
+
+$12,000
+
+2026-07-26
+
+MLBB Super League Thailand Season 2 - Open Qualifier
+
+чемпион
+
+3:1
+
+## Где следить за командой
+
+[Instagram](https://www.instagram.com/leon.esportsofficial)
+
+## Другие команды M8
+
+[![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality](https://boostmlbb.ru/m8/bigetron-by-vitality.html)[![](/images/esports/teams/natus-vincere.webp)Natus Vincere](https://boostmlbb.ru/m8/natus-vincere.html)[![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH](https://boostmlbb.ru/m8/aurora-gaming-ph.html)[![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH](https://boostmlbb.ru/m8/team-falcons-ph.html)[![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants](https://boostmlbb.ru/m8/selangor-red-giants.html)[![](/images/esports/teams/team-rey.webp)Team Rey](https://boostmlbb.ru/m8/team-rey.html)[![](/images/esports/teams/the-mongolz.webp)The MongolZ](https://boostmlbb.ru/m8/the-mongolz.html)[![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports](https://boostmlbb.ru/m8/dreammax-e-sports.html)[![](/images/esports/teams/team-spirit.webp)Team Spirit](https://boostmlbb.ru/m8/team-spirit.html)[![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming](https://boostmlbb.ru/m8/aurora-gaming.html)[![](/images/esports/teams/team-falcons.webp)Team Falcons](https://boostmlbb.ru/m8/team-falcons.html)[![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)[![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)[![](/images/esports/teams/lyon.webp)LYON](https://boostmlbb.ru/m8/lyon.html)[![](/images/esports/teams/aurevia-team.webp)Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)Team Yandex](https://boostmlbb.ru/m8/team-yandex.html)[![](/images/esports/teams/fut-esports.webp)FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)[![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
+
+**Сколько стоит дойти до Бессмертного?**Укажите ранг сейчас — калькулятор сразу покажет цену.
+
+[![](/images/ranks/Mythical_Immortal.webp)Рассчитать цену](https://boostmlbb.ru/order.html?type=standard&to=immortal&ts=100)
+
+## Частые вопросы
+
+Кто играет в Leon Esports TH по MLBB?
+
+Jvckkk (линия опыта), Kairo (линия опыта), Xerross (лес), Karnnz (мид), Lrizz (линия золота), SuperManes (линия золота), Sylvie (роум).
+
+Когда Leon Esports TH играет на M8?
+
+С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+
+Как Leon Esports TH попала на M8?
+
+Через MSL Thailand S2 (чемпион).
+
+Что выигрывала Leon Esports TH?
+
+MSL Thailand Season 2 (2026), MLBB Super League Thailand Season 2 - Open Qualifier (2026).
+
+Каких героев чаще берёт Leon Esports TH?
+
+Кармилла (14), Броуди (11), Фрейя (10), Хирара (9), Чжусинь (9).

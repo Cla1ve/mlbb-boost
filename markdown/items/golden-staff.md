@@ -1,6 +1,6 @@
 ---
 title: "Золотой посох в MLBB: цена 2000, сборка и эффект | MLBB Boost"
-description: "Золотой посох (Golden Staff) в Mobile Legends: +55 физическая атака, +15% скорость атаки. Пассивка «Быстрота». Собирается из: Обычное копье и Кинжал ×2. Собирают Фрейя, Сан и Ханаби."
+description: "Золотой посох (Golden Staff) в Mobile Legends: +55 физическая атака, +15% скорость атаки. Пассивка «Быстрота». Собирается из: Обычное копье и Кинжал ×2. Собирают Фрейя, Сан и Клауд."
 canonical: https://boostmlbb.ru/items/golden-staff.html
 language: ru
 ---
@@ -54,12 +54,12 @@ Golden Staff
 
 -   [![](/images/heroes/freya.webp)Фрейя59,9%](https://boostmlbb.ru/heroes/freya.html#build)
 -   [![](/images/heroes/sun.webp)Сан58,3%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса54,2%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,4%](https://boostmlbb.ru/heroes/claude.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса54,2%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Москов55,4%](https://boostmlbb.ru/heroes/moskov.html#build)
--   [![](/images/heroes/minsitthar.webp)Минситтар58,8%](https://boostmlbb.ru/heroes/minsitthar.html#build)
 -   [![](/images/heroes/karrie.webp)Кэрри56,0%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/minsitthar.webp)Минситтар58,8%](https://boostmlbb.ru/heroes/minsitthar.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо53,8%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## История
@@ -90,4 +90,4 @@ Golden Staff
 
 Каким героям собирать «Золотой посох»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Сан, Ханаби, Мелисса, Клауд и Москов.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Сан, Клауд, Мелисса, Ханаби и Москов.

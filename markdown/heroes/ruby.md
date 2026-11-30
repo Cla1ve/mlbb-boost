@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,97% побед, тир C."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,97% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Руби
 
-C
+D
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№110**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№106**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,7 +71,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Руби
 
@@ -415,7 +415,7 @@ C
 
 Стоит ли брать Руби в текущей мете?
 
-Тир C, 110-е место из 133 героев и 36-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 49,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,4% катков.
+Тир D, 106-е место из 133 героев и 37-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,1%) и выигрывает 49,0%.
 
 Какая сборка на Руби лучшая?
 

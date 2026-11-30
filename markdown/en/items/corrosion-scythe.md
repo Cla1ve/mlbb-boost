@@ -56,19 +56,19 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/freya.webp)Freya59.1%](https://boostmlbb.ru/en/heroes/freya.html#build)
 -   [![](/images/heroes/obsidia.webp)Obsidia56.9%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.9%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/melissa.webp)Melissa61.5%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.4%](https://boostmlbb.ru/en/heroes/claude.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa61.5%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
 -   [![](/images/heroes/argus.webp)Argus61.6%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/karrie.webp)Karrie56.0%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/thamuz.webp)Thamuz55.5%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar58.8%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia56.0%](https://boostmlbb.ru/en/heroes/ixia.html#build)
--   [![](/images/heroes/karrie.webp)Karrie56.0%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo54.5%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/thamuz.webp)Thamuz55.5%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt54.0%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
--   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan57.4%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
 
@@ -98,4 +98,4 @@ What does Corrosion Scythe give?
 
 Which heroes build Corrosion Scythe?
 
-It is in the popular ranked builds of 17 heroes, among them Masha, Freya, Obsidia, Sun, Hanabi and Melissa.
+It is in the popular ranked builds of 17 heroes, among them Masha, Freya, Obsidia, Sun, Claude and Melissa.

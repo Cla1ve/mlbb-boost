@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.28% win rate, tier C."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Irithel
 
-C
+D
 
 ![](/images/mlbb/filters/marksman.webp)Marksman![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#75**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#97**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Irithel build
 
@@ -412,7 +412,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier C, #75 of 133 heroes and #15 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 53.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier D, #97 of 133 heroes and #17 among marksmen. In professional games over the last month Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.1%) and wins 53.3%.
 
 What is the best build for Irithel?
 

@@ -15,7 +15,7 @@ language: en
 
 # Maiden of the Tide
 
-ExceptionalStarLightLimited
+Exceptional[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)Limited
 
 How to get
 

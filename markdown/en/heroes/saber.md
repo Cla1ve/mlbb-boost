@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.66% win rate, tier B."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.66% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Saber
 
-B
+C
 
 ![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/jungle.webp)Jungle![](/images/mlbb/filters/roam.webp)Roam
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#33**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#11**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among junglersof 38](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## Saber build
 
@@ -480,7 +480,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier B, #33 of 133 heroes and #7 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 14.6% of matches, 53.7% win rate. In professional games over the last month the hero is drafted in 3.4% of them.
+Tier C, #49 of 133 heroes and #10 among assassins. In professional games over the last month Saber is picked or banned in 3.0% of them; at Mythical Glory over 7 days the hero is in the draft of 23.5% of matches (banned in 14.6%) and wins 53.7%.
 
 What is the best build for Saber?
 

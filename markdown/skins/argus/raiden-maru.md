@@ -17,7 +17,7 @@ language: ru
 
 Raiden Maru
 
-Изысканный ExquisiteКоллекционный: ТитаныОграниченный
+Изысканный Exquisite[Коллекционный: Титаны](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

@@ -15,7 +15,7 @@ language: en
 
 # Capricorn
 
-DeluxeZodiacLimited
+Deluxe[Zodiac](https://boostmlbb.ru/en/skins/zodiac.html)Limited
 
 How to get
 

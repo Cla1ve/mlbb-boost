@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 53,00% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 53,00% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Сан
 
-B
+A
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№16**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№6**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№27**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Сана
 
@@ -487,7 +487,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 16-е место из 133 героев и 6-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 60,3% матчей, 53,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир A, 27-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 75,1% матчей (бан 60,3%) и выигрывает 53,0%.
 
 Какая сборка на Сана лучшая?
 

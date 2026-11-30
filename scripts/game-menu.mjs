@@ -3,6 +3,7 @@ const sections = [
   ['items', '/items/', 'm5 4 3 1 11 11-3 3L5 8 4 4Zm10 13 4-4m-1 5 2 2m-7-12 3-3 4-1-1 4-3 3m-7 3-4 4m2 2-3-3', 'Предметы', 'Items'],
   ['skins', '/skins/', 'M12 4a8 8 0 1 0 0 16h1a2 2 0 0 0 1.6-3.2 1.4 1.4 0 0 1 1.1-2.3H18a2 2 0 0 0 2-2 8 8 0 0 0-8-8ZM8 11h.01M11 8h.01M15 8h.01', 'Скины', 'Skins'],
   ['patches', '/patches/', 'M8 4v14m0 0-3.5-3.5M8 18l3.5-3.5M16 20V6m0 0-3.5 3.5M16 6l3.5 3.5', 'Патчи', 'Patches'],
+  ['m8', '/m8/', 'M4 5h5v4H4zm0 10h5v4H4zm5-8h3v10H9m3-5h3m0-3h5v6h-5z', 'M8', 'M8'],
   ['nickname-generator', '/nickname-generator/', 'm5 16-1 4 4-1 11-11-3-3L5 16Zm9-9 3 3M4 8h5M4 11h3m5 9h7', 'Генератор ников', 'Nickname generator'],
   ['news', '/news/', 'M5 4h13v15a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V4h1Zm13 6h2v7a3 3 0 0 1-3 3M8 8h6m-6 4h6m-6 4h4', 'Новости и гайды', 'News & guides']
 ];

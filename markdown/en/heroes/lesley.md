@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.69% win rate, tier B."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.69% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Lesley
 
-B
+C
 
 ![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/marksman.webp)Marksman![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#41**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#8**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#47**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -375,7 +375,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier B, #41 of 133 heroes and #8 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 5.8% of matches, 48.7% win rate. In professional games over the last month the hero is drafted in 4.6% of them.
+Tier C, #47 of 133 heroes and #9 among assassins. In professional games over the last month Lesley is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 5.8%) and wins 48.7%.
 
 What is the best build for Lesley?
 

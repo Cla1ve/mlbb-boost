@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,67% побед, тир C."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,67% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Бенедетта
 
-C
+D
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№85**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Бенедетту
 
@@ -390,7 +390,7 @@ C
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир C, 85-е место из 133 героев и 26-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,3% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 0,8% катков.
+Тир D, 93-е место из 133 героев и 31-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,3%) и выигрывает 51,7%.
 
 Какая сборка на Бенедетту лучшая?
 

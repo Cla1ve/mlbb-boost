@@ -17,7 +17,15 @@ language: ru
 
 ## Новые скины
 
+![](/images/heroes/art/lylia.webp)ОжидаетсяЗаклина­тельница драконовЛилия · декабрь 2026
+
+![](/images/heroes/art/suyou.webp)ОжидаетсяДуэлянт ледяного клинкаСу Ё · декабрь 2026
+
 [![](/images/skins/cards/bruno/the-purifier.webp)ОчистительБруно · 2026](https://boostmlbb.ru/skins/bruno/the-purifier.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)Морячка, рождённая приливомКалеа · 2026](https://boostmlbb.ru/skins/kalea/tideborn-sailor.html)[![](/images/skins/cards/zilong/ascendant-of-flame.webp)Восходящий пламениЗилонг · 2026](https://boostmlbb.ru/skins/zilong/ascendant-of-flame.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)Райко Серебряная МолнияСелена · 2026](https://boostmlbb.ru/skins/selena/silverbolt-raiko.html)[![](/images/skins/cards/layla/prismatic-rhythm.webp)Призмати­ческий ритмЛейла · 2026](https://boostmlbb.ru/skins/layla/prismatic-rhythm.html)[![](/images/skins/cards/obsidia/imperatrix-arashi.webp)Импе­ратрица АрасиОбсидия · 2026](https://boostmlbb.ru/skins/obsidia/imperatrix-arashi.html)[![](/images/skins/cards/sun/celestial-rebel.webp)Небесный бунтарьСан · 2026](https://boostmlbb.ru/skins/sun/celestial-rebel.html)[![](/images/skins/cards/hayabusa/kitsune-s-shadow.webp)Тень кицунэХаябуса · 2026](https://boostmlbb.ru/skins/hayabusa/kitsune-s-shadow.html)[![](/images/skins/cards/change/golden-osmanthus.webp)Золотой османтусЧан'Э · 2026](https://boostmlbb.ru/skins/change/golden-osmanthus.html)[![](/images/skins/cards/mathilda/arcane-verdict.webp)Тайный вердиктМатильда · 2026](https://boostmlbb.ru/skins/mathilda/arcane-verdict.html)[![](/images/skins/cards/vale/windborne-waltz.webp)Вальс на ветруВэйл · 2026](https://boostmlbb.ru/skins/vale/windborne-waltz.html)[![](/images/skins/cards/clint/scarlet-musketeer.webp)Алый мушкетёрКлинт · 2026](https://boostmlbb.ru/skins/clint/scarlet-musketeer.html)
+
+## Серии [Как получить скины](https://boostmlbb.ru/skins/how-to-get.html)
+
+[![](/images/skins/cards/bruno/the-purifier.webp)**Коллекционные**63 скина](https://boostmlbb.ru/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Легендарные**16 скинов](https://boostmlbb.ru/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**Аспиранты**10 скинов](https://boostmlbb.ru/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Зодиак**13 скинов](https://boostmlbb.ru/skins/zodiac.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)**Звёздный участник**117 скинов](https://boostmlbb.ru/news/mlbb-starlight/)
 
 ## Герои
 

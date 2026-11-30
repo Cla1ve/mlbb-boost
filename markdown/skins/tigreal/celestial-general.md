@@ -17,7 +17,7 @@ language: ru
 
 Celestial General
 
-Коллекционный
+[Коллекционный](https://boostmlbb.ru/skins/collector.html)
 
 Как получить
 

@@ -1,6 +1,6 @@
 ---
 title: "Blade of the Heptaseas MLBB: 1,950 gold, recipe and effect | MLBB Boost"
-description: "Blade of the Heptaseas in Mobile Legends: +15 Physical Penetration, +70 Physical Attack, +250 HP. Unique passive Ambush. Builds from Fury Hammer and Ogre Tomahawk. Built by Nolan, Fanny and Brody."
+description: "Blade of the Heptaseas in Mobile Legends: +15 Physical Penetration, +70 Physical Attack, +250 HP. Unique passive Ambush. Builds from Fury Hammer and Ogre Tomahawk. Built by Nolan, Fanny and Chou."
 canonical: https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html
 language: en
 ---
@@ -47,12 +47,12 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/nolan.webp)Nolan52.1%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny48.0%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/brody.webp)Brody53.3%](https://boostmlbb.ru/en/heroes/brody.html#build)
 -   [![](/images/heroes/chou.webp)Chou51.2%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/brody.webp)Brody53.3%](https://boostmlbb.ru/en/heroes/brody.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth60.9%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Aldous59.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/benedetta.webp)Benedetta54.0%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt52.0%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
+-   [![](/images/heroes/benedetta.webp)Benedetta54.0%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous59.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/natalia.webp)Natalia60.5%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin53.7%](https://boostmlbb.ru/en/heroes/yin.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead57.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
@@ -85,4 +85,4 @@ What does Blade of the Heptaseas give?
 
 Which heroes build Blade of the Heptaseas?
 
-It is in the popular ranked builds of 11 heroes, among them Nolan, Fanny, Brody, Chou, Dyrroth and Aldous.
+It is in the popular ranked builds of 11 heroes, among them Nolan, Fanny, Chou, Brody, Dyrroth and Helcurt.

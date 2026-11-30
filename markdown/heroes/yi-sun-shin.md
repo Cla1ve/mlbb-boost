@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№67**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№63**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№12**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -73,7 +73,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Ли Сун-Сина
 
@@ -455,7 +455,7 @@ C
 
 Стоит ли брать Ли Сун-Сина в текущей мете?
 
-Тир C, 67-е место из 133 героев и 15-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,4% матчей, 48,5% побед. В профессиональных матчах за месяц героя драфтуют в 1,5% катков.
+Тир C, 63-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,4%) и выигрывает 48,5%.
 
 Какая сборка на Ли Сун-Сина лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.91% win rate, tier C."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.91% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Yin
 
-C
+D
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#105**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among junglersof 38](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Yin build
 
@@ -420,7 +420,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Yin strong in the current meta?
 
-Tier C, #105 of 133 heroes and #33 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier D, #111 of 133 heroes and #39 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.5%) and wins 49.9%.
 
 What is the best build for Yin?
 

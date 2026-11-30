@@ -15,7 +15,7 @@ language: en
 
 # Guardian Battalion
 
-StarLight
+[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)
 
 How to get
 

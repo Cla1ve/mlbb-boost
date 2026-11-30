@@ -57,8 +57,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/aldous.webp)Aldous62.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.3%](https://boostmlbb.ru/en/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan57.4%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Patch changes
 

@@ -17,7 +17,7 @@ language: ru
 
 Obsidian Blade
 
-Высший SupremeЛегендарныйВ продаже
+Высший Supreme[Легендарный](https://boostmlbb.ru/skins/legend.html)В продаже
 
 Как получить
 

@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 43,05% побед, тир B."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 43,05% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Фанни
 
-B
+A
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№32**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№20**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -75,7 +75,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Фанни
 
@@ -436,7 +436,7 @@ B
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир B, 32-е место из 133 героев и 6-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,6% матчей, 43,0% побед. В профессиональных матчах за месяц героя драфтуют в 46,6% катков.
+Тир A, 20-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 49,8% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 1,6%) и выигрывает 43,0%.
 
 Какая сборка на Фанни лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,96% побед, тир C."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,96% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Тэризла
 
-C
+D
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№108**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№105**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -72,7 +72,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Тэризлу
 
@@ -392,7 +392,7 @@ C
 
 Стоит ли брать Тэризлу в текущей мете?
 
-Тир C, 108-е место из 133 героев и 19-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 50,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,4% катков.
+Тир D, 105-е место из 133 героев и 19-е среди танков. В турнирах за последний месяц Тэризлу берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 0,1%) и выигрывает 50,0%.
 
 Какая сборка на Тэризлу лучшая?
 

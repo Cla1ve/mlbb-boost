@@ -1,6 +1,6 @@
 ---
 title: "Фонарь желаний в MLBB: цена 2250, сборка и эффект | MLBB Boost"
-description: "Фонарь желаний (Wishing Lantern) в Mobile Legends: +75 магическая сила, +400 мана, +10% сокращение перезарядки. Пассивка «Бабочка-богиня». Собирается из: Волшебная палочка, Книга мудрости и Кристалл силы. Собирают Валир, Селена и Лилия."
+description: "Фонарь желаний (Wishing Lantern) в Mobile Legends: +75 магическая сила, +400 мана, +10% сокращение перезарядки. Пассивка «Бабочка-богиня». Собирается из: Волшебная палочка, Книга мудрости и Кристалл силы. Собирают Валир, Лилия и Селена."
 canonical: https://boostmlbb.ru/items/wishing-lantern.html
 language: ru
 ---
@@ -47,12 +47,12 @@ Wishing Lantern
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/valir.webp)Валир59,4%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Селена53,4%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия52,2%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,4%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
 -   [![](/images/heroes/gord.webp)Горд55,8%](https://boostmlbb.ru/heroes/gord.html#build)
--   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора53,9%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
 
@@ -82,4 +82,4 @@ Wishing Lantern
 
 Каким героям собирать «Фонарь желаний»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Валир, Селена, Лилия, Сесилион, Горд и Нана.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Валир, Лилия, Селена, Сесилион, Горд и Аврора.

@@ -17,7 +17,7 @@ language: ru
 
 Revenant of Roses
 
-Высший SupremeЛегендарныйОграниченный
+Высший Supreme[Легендарный](https://boostmlbb.ru/skins/legend.html)Ограниченный
 
 Как получить
 

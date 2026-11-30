@@ -13,7 +13,7 @@ language: ru
 
 S
 
-![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта
+![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роумв турнирах
 
 Победы
 
@@ -32,6 +32,7 @@ S
 -   [**№1**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№1**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№1**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +81,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Сборка на Машу
 
@@ -484,11 +485,11 @@ S
 
 Какая роль и линия у Маши?
 
-Танк и боец, играет на линии опыта.
+Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (84%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 1-е место из 133 героев и 1-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 65,7% матчей, 58,9% побед. В профессиональных матчах за месяц героя драфтуют в 100,0% катков.
+Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 100,0% игр; в Мифической славе за 7 дней герой попадает в драфт 72,1% матчей (бан 65,7%) и выигрывает 58,9%.
 
 Какая сборка на Машу лучшая?
 

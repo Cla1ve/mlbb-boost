@@ -17,7 +17,7 @@ language: ru
 
 Melody of Light
 
-Изысканный ExquisiteКоллекционныйОграниченный
+Изысканный Exquisite[Коллекционный](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

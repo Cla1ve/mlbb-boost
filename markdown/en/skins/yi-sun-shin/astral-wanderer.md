@@ -15,7 +15,7 @@ language: en
 
 # Astral Wanderer
 
-ExquisiteCollectorLimited
+Exquisite[Collector](https://boostmlbb.ru/en/skins/collector.html)Limited
 
 How to get
 

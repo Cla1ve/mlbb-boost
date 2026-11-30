@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,49% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,49% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -11,9 +11,9 @@ language: ru
 
 # Рафаэль
 
-B
+C
 
-![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
+![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/mid.webp)Средняя линияв турнирах
 
 Победы
 
@@ -29,8 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№53**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№13**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +80,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Рафаэль
 
@@ -452,11 +453,11 @@ B
 
 Какая роль и линия у Рафаэль?
 
-Поддержка, играет в роуме.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (56%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир B, 39-е место из 133 героев и 9-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 8,5% матчей, 53,5% побед. В профессиональных матчах за месяц героя драфтуют в 4,8% катков.
+Тир C, 53-е место из 133 героев и 9-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 4,5% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 8,5%) и выигрывает 53,5%.
 
 Какая сборка на Рафаэль лучшая?
 

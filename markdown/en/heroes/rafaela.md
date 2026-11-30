@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.49% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.49% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -11,9 +11,9 @@ language: en
 
 # Rafaela
 
-B
+C
 
-![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
+![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/mid.webp)Mid Lanepro
 
 Win rate
 
@@ -29,8 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#39**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -79,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Rafaela build
 
@@ -452,11 +453,11 @@ What is Rafaela’s win rate right now?
 
 What role and lane does Rafaela play?
 
-Support, played on roam.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (56%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #39 of 133 heroes and #9 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 8.5% of matches, 53.5% win rate. In professional games over the last month the hero is drafted in 4.8% of them.
+Tier C, #53 of 133 heroes and #9 among supports. In professional games over the last month Rafaela is picked or banned in 4.5% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 8.5%) and wins 53.5%.
 
 What is the best build for Rafaela?
 

@@ -1,6 +1,6 @@
 ---
 title: "Нана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,27% побед, тир C."
+description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/nana.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Нана
 
-C
+D
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№22**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№128**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№32**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№31**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Нану
 
@@ -399,7 +399,7 @@ C
 
 Стоит ли брать Нану в текущей мете?
 
-Тир C, 99-е место из 133 героев и 25-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,9% матчей, 45,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир D, 128-е место из 133 героев и 32-е среди магов. В турнирах за последний месяц Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 0,9%) и выигрывает 45,3%.
 
 Какая сборка на Нану лучшая?
 

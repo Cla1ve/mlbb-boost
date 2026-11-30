@@ -1,6 +1,6 @@
 ---
 title: "Concentrated Energy MLBB: 2,020 gold, recipe and effect | MLBB Boost"
-description: "Concentrated Energy in Mobile Legends: +20% Hybrid Lifesteal, +75 Magic Power, +400 HP. Unique passive Recharge. Builds from Magic Wand, Mystic Container and Vitality Crystal. Built by Alice, Kimmy and Harley."
+description: "Concentrated Energy in Mobile Legends: +20% Hybrid Lifesteal, +75 Magic Power, +400 HP. Unique passive Recharge. Builds from Magic Wand, Mystic Container and Vitality Crystal. Built by Alice, Kimmy and Gatotkaca."
 canonical: https://boostmlbb.ru/en/items/concentrated-energy.html
 language: en
 ---
@@ -47,10 +47,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/kimmy.webp)Kimmy53.7%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca55.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/harley.webp)Harley49.3%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/guinevere.webp)Guinevere54.9%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
 -   [![](/images/heroes/karina.webp)Karina58.2%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca55.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.8%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
 -   [![](/images/heroes/julian.webp)Julian52.7%](https://boostmlbb.ru/en/heroes/julian.html#build)
@@ -95,4 +95,4 @@ What does Concentrated Energy give?
 
 Which heroes build Concentrated Energy?
 
-It is in the popular ranked builds of 11 heroes, among them Alice, Kimmy, Harley, Guinevere, Karina and Gatotkaca.
+It is in the popular ranked builds of 11 heroes, among them Alice, Kimmy, Gatotkaca, Harley, Guinevere and Karina.

@@ -50,7 +50,7 @@ const SERIES = {
   'Double 11': { ru: 'Распродажа 11.11', kind: 'shop' }, '515': { ru: 'Фестиваль 5.15', kind: 'event' }, 'Golden Month': { ru: 'Золотой месяц', kind: 'event' }, 'Golden Month 2026': { ru: 'Золотой месяц 2026', kind: 'event' },
   'Epic 10th': { ru: 'Эпический, 10 лет MLBB', kind: 'event' }, 'Special 10th': { ru: 'Особый, 10 лет MLBB', kind: 'event' },
   '5th Anniversary': { ru: '5 лет MLBB', kind: 'event' }, '7th Anniversary': { ru: '7 лет MLBB', kind: 'event' }, '8th Anniversary': { ru: '8 лет MLBB', kind: 'event' }, '9th Anniversary': { ru: '9 лет MLBB', kind: 'event' },
-  'The Aspirants': { ru: 'Претенденты', kind: 'event' }, 'Lightborn': { ru: 'Рождённые светом', kind: 'event' }, 'Dragon Tamer': { ru: 'Укротители драконов', kind: 'event' },
+  'The Aspirants': { ru: 'Аспиранты', kind: 'event' }, 'Lightborn': { ru: 'Рождённые светом', kind: 'event' }, 'Dragon Tamer': { ru: 'Укротители драконов', kind: 'event' },
   'Blazing Bounties': { ru: 'Пылающие награды', kind: 'event' }, 'Dawning Stars': { ru: 'Восходящие звёзды', kind: 'event' }, 'Covenant': { ru: 'Завет', kind: 'event' },
   'The Exorcists': { ru: 'Экзорцисты', kind: 'event' }, 'Clouds': { ru: 'За облаками', kind: 'event' }, 'Metro Zero': { ru: 'Метро Зеро', kind: 'event' },
   'Kishin Densetsu': { ru: 'Кисин дэнсэцу', kind: 'event' }, 'Mystic Meow': { ru: 'Мистические коты', kind: 'event' }, 'Mistbenders': { ru: 'Заклинатели тумана', kind: 'event' },
@@ -70,6 +70,8 @@ const SERIES = {
   'Ducati': COLLAB('Ducati'), 'Neymar Jr': COLLAB('Неймар-младший', 'Neymar Jr'), 'SpongeBob': COLLAB('Губка Боб', 'SpongeBob'), 'Pacquiao Licensed': COLLAB('Мэнни Пакьяо', 'Manny Pacquiao'),
   'Street Fighter': COLLAB('Street Fighter'), 'Street Fighter 6': COLLAB('Street Fighter 6'), 'Avatar': COLLAB('Аватар: Легенда об Аанге', 'Avatar: The Last Airbender')
 };
+// Series with their own page (or article): the series tag of a skin page links there.
+const SERIES_LINK = series => ({ collector: '/skins/collector.html', legend: '/skins/legend.html', zodiac: '/skins/zodiac.html', starlight: '/news/mlbb-starlight/' })[series.kind] || (series.key === 'The Aspirants' ? '/skins/aspirants.html' : '');
 // Season rewards (S1 ... S42) and tournament skins (M1 ... M7, MSC 2018 ...) follow a pattern.
 function seriesOf(label) {
   if (!label) return null;
@@ -83,7 +85,7 @@ function seriesOf(label) {
   return { key: label, ru: label, kind: 'event' };
 }
 
-export function skinGuides(data, ruNames, heroesData, cases = {}) {
+export function skinGuides(data, ruNames, heroesData, cases = {}, seriesConfig = null) {
   const esc = text => String(text ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const heroList = heroesData.heroes;
   const heroBySlug = Object.fromEntries(heroList.map(hero => [hero.slug, hero]));
@@ -261,7 +263,8 @@ export function skinGuides(data, ruNames, heroesData, cases = {}) {
         <fieldset class="atlas-choice skins-roles"><legend class="arena-sr">${t('Роль', 'Role')}</legend><div>${roleButtons}</div></fieldset>
       </div>
       <p class="arena-sr" role="status" id="skin-status"></p>
-      <section class="skins-block" id="new" data-skins-new><h2>${t('Новые скины', 'New skins')}</h2><div class="rail">${newest.slice(0, 12).map((skin, i) => card(skin, lang, { hero: true, eager: i < 4 })).join('')}</div></section>
+      <section class="skins-block" id="new" data-skins-new><h2>${t('Новые скины', 'New skins')}</h2><div class="rail"><!--expected-->${newest.slice(0, 12).map((skin, i) => card(skin, lang, { hero: true, eager: i < 4 })).join('')}</div></section>
+      <!--series-->
       <section class="skins-block" id="heroes"><h2 data-heroes-title>${t('Герои', 'Heroes')}</h2><div class="hero-gallery">${heroOrder(lang).map(slug => heroCard(slug, lang)).join('')}</div></section>
       <section class="skins-block" id="found" data-skins-found hidden><h2>${t('Скины', 'Skins')}</h2><div class="skin-grid" data-skins-results></div><button type="button" class="skins-more" data-skins-more hidden>${t('Показать ещё', 'Show more')}</button></section>
       <div class="skins-empty" id="skin-empty" hidden><p>${t('Ничего не нашлось. Проверьте название или сбросьте фильтр.', 'Nothing found. Check the spelling or clear the filter.')}</p><button type="button" data-skin-reset>${t('Сбросить', 'Clear')}</button></div>
@@ -368,7 +371,7 @@ export function skinGuides(data, ruNames, heroesData, cases = {}) {
         : `<button type="button" class="skin-art skin-art--card" data-zoom="${skin.cardSrc}" aria-label="${t('Открыть арт крупно', 'Open the art larger')}"><img src="${skin.cardSrc}" width="240" height="390" alt="${esc(alt)}" fetchpriority="high"></button>`;
       const tags = [
         skin.tierInfo ? `<span class="sheet__tag tier-tag"${tierStyle(skin)}><i class="tier-dot" aria-hidden="true"></i>${tierName(skin, lang)}${en ? '' : ` <small lang="en">${skin.tier}</small>`}</span>` : '',
-        skin.series ? `<span class="sheet__tag">${esc(seriesName(skin, lang))}</span>` : '',
+        skin.series ? (SERIES_LINK(skin.series) ? `<a class="sheet__tag" href="${SERIES_LINK(skin.series)}">${esc(seriesName(skin, lang))}</a>` : `<span class="sheet__tag">${esc(seriesName(skin, lang))}</span>`) : '',
         skin.availability ? `<span class="sheet__tag">${skin.availability === 'Available' ? t('В продаже', 'In the shop') : t('Ограниченный', 'Limited')}</span>` : ''
       ].join('');
       const price = priceShort(skin, lang);
@@ -427,7 +430,301 @@ export function skinGuides(data, ruNames, heroesData, cases = {}) {
       ogImage: skin.artSrc || skin.cardSrc, ru: lang('ru'), en: lang('en') };
   });
 
+  const seriesUrl = slug => `/skins/${slug}.html`;
+  // ---------- Series pages (/skins/collector.html …) and the "how to get skins" guide ----------
+  // One page per series people search for: every skin of the series by month with the card art, how the series is
+  // obtained, what it costs, and the next one when leaks name it (marked "expected", it disappears once the skin is out).
+  // The Aspirants carry the "event" kind in the shared series table; their page groups them by label.
+  for (const skin of all) if (skin.series?.key === 'The Aspirants') skin.series = { ...skin.series, kind: 'aspirants' };
+  const expected = (seriesConfig?.expected || []).filter(item => heroBySlug[item.hero] && !all.some(skin => skin.hero.slug === item.hero && skin.series?.kind === item.series && String(skin.release || '') >= item.month));
+  const ofKind = kind => all.filter(skin => skin.series?.kind === kind).sort((a, b) => b.sortKey.localeCompare(a.sortKey));
+  const monthLabel = (skin, lang) => {
+    const [y, m] = String(skin.release || '').split('-').map(Number);
+    if (!y) return lang === 'en' ? 'date unknown' : 'дата неизвестна';
+    return m ? (lang === 'en' ? `${MONTHS_EN[m - 1]} ${y}` : `${MONTHS_RU_NOM[m - 1]} ${y}`) : String(y);
+  };
+  const monthPrep = skin => { const [y, m] = String(skin.release || '').split('-').map(Number); return m ? `${MONTHS_RU_PREP[m - 1]} ${y}` : `${y} году`; };
+  const seriesCard = (skin, lang) => `<a class="scard" href="${skin.url}"${tierStyle(skin)}><span class="scard__img"><img src="${skin.cardSrc}" width="240" height="390" alt="" loading="lazy" decoding="async"></span><span class="scard__name">${esc(soft(skinName(skin, lang)))}</span><span class="scard__meta">${esc(heroName(skin.hero, lang))} · ${esc(monthLabel(skin, lang))}</span></a>`;
+  const expectedCard = (item, lang) => {
+    const hero = heroBySlug[item.hero];
+    return `<div class="scard scard--expected"><span class="scard__img"><img src="/images/heroes/art/${hero.slug}.webp" width="240" height="390" alt="" loading="lazy" decoding="async"><span class="scard__flag">${lang === 'en' ? 'Expected' : 'Ожидается'}</span></span><span class="scard__name">${esc(soft(lang === 'en' ? item.en : item.ru))}</span><span class="scard__meta">${esc(heroName(hero, lang))} · ${esc(monthLabel({ release: item.month }, lang))}</span></div>`;
+  };
+  const byYear = (list, lang) => {
+    const yearOf = skin => String(skin.release || '').slice(0, 4) || '—';
+    return [...new Set(list.map(yearOf))].map(year => {
+      const items = list.filter(skin => yearOf(skin) === year);
+      return `<section class="series-year"><h3>${year === '—' ? (lang === 'en' ? 'Date unknown' : 'Без даты') : year} <span>${items.length}</span></h3><div class="skin-grid">${items.map(skin => seriesCard(skin, lang)).join('')}</div></section>`;
+    }).join('');
+  };
+  const roleCount = (list, lang) => Object.entries(list.reduce((acc, skin) => { const role = skin.hero.roles[0]; acc[role] = (acc[role] || 0) + 1; return acc; }, {}))
+    .sort((a, b) => b[1] - a[1]).map(([role, n]) => `${(lang === 'en' ? ROLE[role][1] : ROLE[role][0]).toLowerCase()} — ${n}`).join(', ');
+  const repeatHeroes = list => Object.entries(list.reduce((acc, skin) => { acc[skin.hero.slug] = (acc[skin.hero.slug] || 0) + 1; return acc; }, {})).filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]);
+  const latestOf = list => list.find(skin => skin.release) || list[0];
+  const accOf = hero => cases[hero.slug]?.[0] || hero.ru;
+  const ZODIAC = { Aries: ['Овен', '21 марта — 19 апреля', [321, 419]], Taurus: ['Телец', '20 апреля — 20 мая', [420, 520]], Gemini: ['Близнецы', '21 мая — 20 июня', [521, 620]], Cancer: ['Рак', '21 июня — 22 июля', [621, 722]], Leo: ['Лев', '23 июля — 22 августа', [723, 822]], Virgo: ['Дева', '23 августа — 22 сентября', [823, 922]], Libra: ['Весы', '23 сентября — 22 октября', [923, 1022]], Scorpio: ['Скорпион', '23 октября — 21 ноября', [1023, 1121]], Sagittarius: ['Стрелец', '22 ноября — 21 декабря', [1122, 1221]], Capricorn: ['Козерог', '22 декабря — 19 января', [1222, 119]], Aquarius: ['Водолей', '20 января — 18 февраля', [120, 218]], Pisces: ['Рыбы', '19 февраля — 20 марта', [219, 320]] };
+  const signOf = skin => Object.keys(ZODIAC).find(sign => skin.en.startsWith(sign));
+  const SERIES_PAGES = [
+    {
+      slug: 'collector', kind: 'collector', ru: 'Коллекционные скины', en: 'Collector skins', label: ['Коллекционные', 'Collector'],
+      lead: (list, lang) => lang === 'en'
+        ? `${list.length} Collector skins, a new one every month. The latest is ${latestOf(list).en} for ${latestOf(list).hero.en} (${monthLabel(latestOf(list), 'en')}).`
+        : `${list.length} ${plural(list.length, ['облик', 'облика', 'обликов'])}, новый выходит каждый месяц. Последний — «${latestOf(list).ru}» на ${accOf(latestOf(list).hero)} (${monthLabel(latestOf(list), 'ru')}).`,
+      how: lang => lang === 'en' ? [
+        ['Where it drops', 'The top prize of the Exquisite Collection draw (formerly Grand Collection). The event runs for the whole month and brings a new Collector skin each month.'],
+        ['What it costs', 'Draws are paid with diamonds. A skin usually takes 2,500–3,500 diamonds; with the daily half-price draw and the spending tasks it comes to under 2,000.'],
+        ['Discounts', 'The first single draw of the day is 50% off, the first 10x draw of the event is 30% off. Free draws come from the diamond spending tasks, the StarLight pass of the month included.'],
+        ['Missed it', 'Collector skins are limited: after their month they come back only in later collection events.']
+      ] : [
+        ['Где выпадает', 'Главный приз розыгрыша «Изысканная коллекция» (Exquisite Collection, раньше Grand Collection). Событие идёт весь месяц, и каждый месяц в нём новый облик.'],
+        ['Сколько стоит', 'Попытки покупаются за алмазы. Обычно облик обходится в 2 500–3 500 алмазов. Если каждый день брать попытку за полцены и выполнять задания на трату алмазов, выходит меньше 2 000.'],
+        ['Скидки', 'Первая одиночная попытка за день — со скидкой 50%, первая серия из десяти за событие — со скидкой 30%. Бесплатные попытки дают за задания на трату алмазов, в том числе за звёздный пропуск месяца.'],
+        ['Если пропустили', 'Коллекционные облики ограниченные: после своего месяца они возвращаются только в следующих коллекционных событиях.']
+      ],
+      faq: (list, lang) => {
+        const next = expected.find(item => item.series === 'collector');
+        const latest = latestOf(list);
+        const repeat = repeatHeroes(list).slice(0, 4);
+        return lang === 'en' ? [
+          ['What is the next Collector skin in MLBB?', next ? `Leaks name ${next.en} for ${heroBySlug[next.hero].en} in ${monthLabel({ release: next.month }, 'en')}. MOONTON has not announced it yet.` : `MOONTON shows the next Collector skin at the start of the month; the latest is ${latest.en} for ${latest.hero.en}.`],
+          ['How much does a Collector skin cost?', 'Usually 2,500–3,500 diamonds in the Exquisite Collection draw, under 2,000 with the daily half-price draw and spending tasks.'],
+          ['How many Collector skins are there?', `${list.length}. By role: ${roleCount(list, 'en')}.${repeat.length ? ` More than one: ${repeat.map(([slug, n]) => `${heroBySlug[slug].en} (${n})`).join(', ')}.` : ''}`]
+        ] : [
+          ['Какой следующий коллекционный скин в MLBB?', next ? `По утечкам — «${next.ru}» (${next.en}) на ${accOf(heroBySlug[next.hero])}, ${monthLabel({ release: next.month }, 'ru')}. Официально MOONTON его ещё не объявила.` : `Новый коллекционный облик показывают в начале месяца. Последний — «${latest.ru}» на ${accOf(latest.hero)}.`],
+          ['Сколько стоит выбить коллекционный скин?', 'Обычно 2 500–3 500 алмазов в розыгрыше «Изысканная коллекция». Со скидкой 50% на первую попытку дня и заданиями на трату алмазов — меньше 2 000.'],
+          ['Сколько всего коллекционных скинов?', `${list.length}. По ролям: ${roleCount(list, 'ru')}.${repeat.length ? ` Больше одного у ${repeat.map(([slug, n]) => `${gen(heroBySlug[slug])} (${n})`).join(', ')}.` : ''}`],
+          [`Какой коллектор вышел в ${monthPrep(latest)}?`, `«${latest.ru}» (${latest.en}) на ${accOf(latest.hero)}.`]
+        ];
+      }
+    },
+    {
+      slug: 'legend', kind: 'legend', ru: 'Легендарные скины', en: 'Legend skins', label: ['Легендарные', 'Legend'],
+      lead: (list, lang) => {
+        const wheel = list.filter(skin => skin.price.mc);
+        return lang === 'en' ? `${list.length} Legend skins, the top class of the game (Supreme). ${wheel.length} of them are exchanged in the Magic Wheel.` : `${list.length} ${plural(list.length, ['облик', 'облика', 'обликов'])} высшего класса (Supreme), самые дорогие в игре. ${wheel.length} из них меняют в Магическом колесе.`;
+      },
+      how: lang => {
+        const wheel = ofKind('legend').filter(skin => skin.price.mc);
+        const limited = ofKind('legend').filter(skin => !skin.price.mc);
+        const cost = wheel[0]?.price.mc || 200;
+        return lang === 'en' ? [
+          ['Where to get', `The Magic Wheel: every draw gives Magic Crystals, and a Legend skin is exchanged for ${cost} of them.`],
+          ['In the wheel', `${wheel.map(skin => `${skin.hero.en} (${skin.en})`).join(', ')}.`],
+          ['Event only', `${limited.map(skin => `${skin.hero.en} (${skin.en})`).join(', ')} came out in events and are not in the wheel.`]
+        ] : [
+          ['Где получить', `В Магическом колесе: каждая попытка даёт магические кристаллы, а легендарный облик меняется на ${cost} кристаллов.`],
+          ['Есть в колесе', `${wheel.map(skin => `${skin.hero.ru} — «${skin.ru}»`).join(', ')}.`],
+          ['Только в событиях', `${limited.map(skin => `${skin.hero.ru} — «${skin.ru}»`).join(', ')}: выходили в событиях, в колесе их нет.`]
+        ];
+      },
+      faq: (list, lang) => {
+        const wheel = list.filter(skin => skin.price.mc);
+        const latest = latestOf(list);
+        return lang === 'en' ? [
+          ['How do you get a Legend skin in MLBB?', `Exchange ${wheel[0]?.price.mc || 200} Magic Crystals in the Magic Wheel. Crystals drop from the wheel's draws, which cost diamonds.`],
+          ['How many Legend skins are there?', `${list.length}: ${list.map(skin => skin.hero.en).join(', ')}.`],
+          ['What is the newest Legend skin?', `${latest.en} for ${latest.hero.en} (${monthLabel(latest, 'en')}).`]
+        ] : [
+          ['Как получить легендарный скин в MLBB?', `Обменять ${wheel[0]?.price.mc || 200} магических кристаллов в Магическом колесе. Кристаллы выпадают в попытках колеса, попытки покупают за алмазы.`],
+          ['Сколько легендарных скинов в MLBB?', `${list.length}: ${list.map(skin => skin.hero.ru).join(', ')}.`],
+          ['Какой легендарный скин вышел последним?', `«${latest.ru}» на ${accOf(latest.hero)} (${monthLabel(latest, 'ru')}).`]
+        ];
+      }
+    },
+    {
+      slug: 'aspirants', kind: 'aspirants', ru: 'Скины «Аспиранты»', en: 'The Aspirants skins', label: ['Аспиранты', 'The Aspirants'],
+      lead: (list, lang) => {
+        const latest = list.filter(skin => skin.release === latestOf(list).release);
+        return lang === 'en' ? `${list.length} skins of The Aspirants, an anime-style event series. The latest pair: ${latest.map(skin => `${skin.hero.en} (${skin.en})`).join(' and ')}.` : `${list.length} ${plural(list.length, ['облик', 'облика', 'обликов'])} серии The Aspirants в стиле аниме. Последние — ${latest.map(skin => `${skin.hero.ru} («${skin.ru}»)`).join(' и ')}.`;
+      },
+      how: lang => {
+        const releases = [...new Set(ofKind('aspirants').map(skin => String(skin.release).slice(0, 7)))];
+        return lang === 'en' ? [
+          ['How to get', 'Each Aspirants release is a separate limited event with its own draw paid with diamonds. The skins are Grand class: new model, effects, voice-over and showcase.'],
+          ['Releases', `${releases.length}: ${releases.map(month => monthLabel({ release: month }, 'en')).join(', ')}.`],
+          ['After the event', 'The skins leave the game shop and come back only in later Aspirants events.']
+        ] : [
+          ['Как получить', 'Каждый выпуск «Аспирантов» — отдельное ограниченное событие со своим розыгрышем за алмазы. Облики класса Grand: новая модель, эффекты, озвучка и анимация показа.'],
+          ['Выпуски', `${releases.length}: ${releases.map(month => monthLabel({ release: month }, 'ru')).join(', ')}.`],
+          ['После события', 'Облики уходят из магазина и возвращаются только в следующих событиях «Аспирантов».']
+        ];
+      },
+      faq: (list, lang) => {
+        const latest = list.filter(skin => skin.release === latestOf(list).release);
+        const selena = list.find(skin => skin.hero.slug === 'selena');
+        return lang === 'en' ? [
+          ['Which heroes have Aspirants skins?', `${list.map(skin => skin.hero.en).join(', ')}.`],
+          ['What are the newest Aspirants skins?', `${latest.map(skin => `${skin.en} for ${skin.hero.en}`).join(' and ')} (${monthLabel(latest[0], 'en')}).`]
+        ] : [
+          ['У каких героев есть скины «Аспиранты»?', `${list.map(skin => skin.hero.ru).join(', ')}.`],
+          ['Какие скины «Аспиранты» вышли последними?', `${latest.map(skin => `«${skin.ru}» на ${accOf(skin.hero)}`).join(' и ')} (${monthLabel(latest[0], 'ru')}).`],
+          ...(selena ? [['Как называется скин Селены из «Аспирантов»?', `«${selena.ru}» (${selena.en}), ${monthLabel(selena, 'ru')}.`]] : [])
+        ];
+      }
+    },
+    {
+      slug: 'zodiac', kind: 'zodiac', ru: 'Скины «Зодиак»', en: 'Zodiac skins', label: ['Зодиак', 'Zodiac'],
+      lead: (list, lang) => lang === 'en' ? `${list.length} Zodiac skins, one for each sign (Gemini has two). They return in the Zodiac Summon by the sign of the month.` : `${list.length} ${plural(list.length, ['облик', 'облика', 'обликов'])}: по одному на знак, у Близнецов два. Возвращаются в розыгрыше «Зодиак» по знаку месяца.`,
+      how: lang => lang === 'en' ? [
+        ['How the draw works', 'One draw costs 20 diamonds or 20 Crystals of Aurora and gives 1–5 Star Power. 100 Star Power guarantee the skin of the current sign.'],
+        ['What it costs', 'Usually 1,200–2,000 diamonds from zero Star Power.'],
+        ['Which skin is in the draw', 'The draw follows the zodiac sign of the month, so each skin returns about once a year.']
+      ] : [
+        ['Как работает розыгрыш', 'Одна попытка стоит 20 алмазов или 20 кристаллов авроры и даёт от 1 до 5 очков силы звёзд. 100 очков гарантируют облик текущего знака.'],
+        ['Сколько стоит', 'Обычно 1 200–2 000 алмазов, если копить с нуля.'],
+        ['Какой облик в розыгрыше', 'Розыгрыш меняется по знаку зодиака месяца, поэтому каждый облик возвращается примерно раз в год.']
+      ],
+      table: lang => {
+        const rows = Object.entries(ZODIAC).map(([sign, [ru, dates]]) => {
+          const skins = ofKind('zodiac').filter(skin => signOf(skin) === sign);
+          return `<tr><th scope="row">${lang === 'en' ? sign : ru}</th>${lang === 'en' ? '' : `<td>${dates}</td>`}<td>${skins.map(skin => `<a href="${skin.url}">${esc(heroName(skin.hero, lang))}</a>`).join(', ') || '—'}</td></tr>`;
+        }).join('');
+        return `<div class="series-table-wrap"><table class="series-table"><thead><tr><th scope="col">${lang === 'en' ? 'Sign' : 'Знак'}</th>${lang === 'en' ? '' : '<th scope="col">Даты знака</th>'}<th scope="col">${lang === 'en' ? 'Hero' : 'Герой'}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      },
+      faq: (list, lang) => {
+        const now = new Date(Date.parse(String(data.updated || '2026-11-30').slice(0, 10)));
+        const md = (now.getUTCMonth() + 1) * 100 + now.getUTCDate();
+        const current = Object.keys(ZODIAC).find(sign => { const [a, b] = ZODIAC[sign][2]; return a <= b ? md >= a && md <= b : md >= a || md <= b; });
+        const skins = list.filter(skin => signOf(skin) === current);
+        return lang === 'en' ? [
+          ['How does the Zodiac Summon work?', 'A draw costs 20 diamonds and gives 1–5 Star Power; 100 Star Power guarantee the skin of the current sign.'],
+          ['Which heroes have Zodiac skins?', `${list.map(skin => `${skin.hero.en} (${skin.en})`).join(', ')}.`]
+        ] : [
+          ['Как работает розыгрыш «Зодиак»?', 'Попытка стоит 20 алмазов и даёт от 1 до 5 очков силы звёзд, 100 очков гарантируют облик текущего знака. Обычно на облик уходит 1 200–2 000 алмазов.'],
+          ['Какой знак зодиака сейчас в MLBB?', `${ZODIAC[current][0]} (${ZODIAC[current][1]})${skins.length ? `: облик ${skins.map(skin => `«${skin.ru}» на ${accOf(skin.hero)}`).join(' и ')}` : ''}. Какой облик стоит в розыгрыше сегодня, видно в самой игре.`],
+          ['У каких героев есть скины «Зодиак»?', `${list.map(skin => `${skin.hero.ru} («${skin.ru}»)`).join(', ')}.`]
+        ];
+      }
+    }
+  ];
+  const seriesPages = SERIES_PAGES.map(page => {
+    const list = ofKind(page.kind);
+    const next = expected.filter(item => item.series === page.kind);
+    const lead = list.find(skin => skin.artSrc) || list[0];
+    const head = lang => {
+      const en = lang === 'en';
+      const h1 = `${en ? page.en : page.ru} MLBB`;
+      const latest = latestOf(list);
+      const stat = (dt, dd) => `<div><dt>${dt}</dt><dd>${dd}</dd></div>`;
+      return { h1, html: `<header class="arena-mast series-mast"><div><h1>${h1}</h1><p>${esc(page.lead(list, lang))}</p>
+        <dl class="series-stats">${stat(en ? 'Skins' : 'Обликов', list.length)}${stat(en ? 'Latest' : 'Последний', `<a href="${latest.url}">${esc(heroName(latest.hero, lang))}</a> · ${esc(monthLabel(latest, lang))}`)}${next.length ? stat(en ? 'Expected' : 'Ожидается', `${esc(heroName(heroBySlug[next[0].hero], lang))} · ${esc(monthLabel({ release: next[0].month }, lang))}`) : ''}</dl></div></header>` };
+    };
+    const body = lang => {
+      const en = lang === 'en';
+      const t = (ru, english) => en ? english : ru;
+      const how = `<section class="skins-block" id="how"><h2>${t('Как получить', 'How to get')}</h2><dl class="series-how">${page.how(lang).map(([dt, dd]) => `<div><dt>${dt}</dt><dd>${esc(dd)}</dd></div>`).join('')}</dl></section>`;
+      const upcoming = next.length ? `<section class="skins-block" id="next"><h2>${t('Следующий', 'Next')}</h2><p class="skins-note">${t('По утечкам, MOONTON его ещё не объявила.', 'From leaks, not announced by MOONTON yet.')}</p><div class="skin-grid skin-grid--next">${next.map(item => expectedCard(item, lang)).join('')}</div></section>` : '';
+      const table = page.table ? `<section class="skins-block" id="signs"><h2>${t('Знаки и герои', 'Signs and heroes')}</h2>${page.table(lang)}</section>` : '';
+      const others = SERIES_PAGES.filter(other => other !== page).map(other => `<a href="${seriesUrl(other.slug)}">${en ? other.label[1] : other.label[0]}</a>`).join('');
+      return `${upcoming}<section class="skins-block" id="all"><h2>${t('Все облики по годам', 'All skins by year')}</h2>${byYear(list, lang)}</section>${table}${how}
+        <nav class="series-nav" aria-label="${t('Другие серии', 'Other series')}"><span>${t('Другие серии', 'Other series')}</span>${others}<a href="/news/mlbb-starlight/">${t('Звёздный участник', 'StarLight')}</a><a href="/skins/how-to-get.html">${t('Как получить скины', 'How to get skins')}</a></nav>
+        ${cta(lang)}
+        ${script}`;
+    };
+    const meta = lang => {
+      const latest = latestOf(list);
+      return lang === 'en'
+        ? [`MLBB ${page.en}: all ${list.length} by month, price${next.length ? ' and the next one' : ' and how to get'} | MLBB Boost`, `Every Mobile Legends ${page.label[1]} skin with art and release month, how to get one and what it costs${next.length ? ', plus the expected next skin' : ''}. Latest: ${latest.en} for ${latest.hero.en}.`]
+        : [`${page.ru} MLBB: все ${list.length} по месяцам, цена${next.length ? ' и следующий' : ' и как получить'} | MLBB Boost`, `${page.ru} Mobile Legends: все ${list.length} ${plural(list.length, ['облик', 'облика', 'обликов'])} с артами и месяцем выхода, как получить и сколько стоит${next.length ? ', какой выйдет следующим' : ''}. Последний — «${latest.ru}» на ${accOf(latest.hero)}.`];
+    };
+    const lang = l => [...meta(l), body(l), page.faq(list, l), head(l)];
+    return { file: `skins/${page.slug}.html`, kind: 'skin', layout: 'landing', published: '2026-11-30', updated: data.updated, ruOnly: true,
+      crumb: ['/skins/', 'Скины', 'Skins'], crumbs: [['/skins/', 'Скины', 'Skins']], ogImage: lead?.artSrc || lead?.cardSrc,
+      itemList: l => list.map(skin => ({ name: l === 'en' ? `${skin.hero.en} — ${skin.en}` : `${skin.hero.ru} — ${skin.ru}`, url: skin.url })),
+      ru: lang('ru'), en: lang('en') };
+  });
+  // The "how to get skins" guide: prices by class from the catalogue, the free ways, gifting and sharing.
+  const shopPrices = Object.fromEntries(Object.keys(SKIN_TIERS).map(tier => {
+    const prices = all.filter(skin => skin.tier === tier && skin.availability === 'Available' && skin.price.dm && !skin.price.mc).map(skin => Number(skin.price.dm));
+    const counts = prices.reduce((acc, price) => { acc[price] = (acc[price] || 0) + 1; return acc; }, {});
+    const usual = Object.entries(counts).filter(([, n]) => n >= Math.max(3, prices.length * 0.08)).map(([price]) => Number(price)).sort((a, b) => a - b);
+    return [tier, { count: prices.length, usual }];
+  }));
+  const seasonSkins = all.filter(skin => skin.series?.kind === 'season');
+  const legendWheel = ofKind('legend').filter(skin => skin.price.mc);
+  const howToGuide = (() => {
+    const priceRow = (tier, lang) => {
+      const info = SKIN_TIERS[tier];
+      const shop = shopPrices[tier];
+      const en = lang === 'en';
+      const how = {
+        Common: shop.usual.length ? (en ? `${shop.usual.map(p => num(p, 'en')).join(' or ')} diamonds in the shop` : `${shop.usual.map(p => num(p, 'ru')).join(' или ')} алмазов в магазине`) : '',
+        Exceptional: shop.usual.length ? (en ? `${shop.usual.map(p => num(p, 'en')).join(' or ')} diamonds in the shop` : `${shop.usual.map(p => num(p, 'ru')).join(' или ')} алмазов в магазине`) : '',
+        Deluxe: shop.usual.length ? (en ? `${shop.usual.map(p => num(p, 'en')).join(' or ')} diamonds in the shop; Zodiac skins from the Zodiac Summon` : `${shop.usual.map(p => num(p, 'ru')).join(' или ')} алмазов в магазине; «Зодиак» — в своём розыгрыше`) : '',
+        Exquisite: en ? 'Collector skins: Exquisite Collection draw, usually 2,500–3,500 diamonds' : 'Коллекционные: розыгрыш «Изысканная коллекция», обычно 2 500–3 500 алмазов',
+        Grand: en ? 'Event draws: The Aspirants, collaborations, anniversaries' : 'Розыгрыши событий: «Аспиранты», коллаборации, годовщины',
+        Supreme: en ? `Legend skins: ${legendWheel[0]?.price.mc || 200} Magic Crystals in the Magic Wheel` : `Легендарные: ${legendWheel[0]?.price.mc || 200} магических кристаллов в Магическом колесе`
+      }[tier];
+      const n = all.filter(skin => skin.tier === tier).length;
+      return `<tr style="--tier:${info.color}"><th scope="row"><i class="tier-dot" aria-hidden="true"></i>${en ? tier : `${info.ru} <small lang="en">${tier}</small>`}</th><td>${n}</td><td>${esc(how)}</td></tr>`;
+    };
+    const body = lang => {
+      const en = lang === 'en';
+      const t = (ru, english) => en ? english : ru;
+      const table = `<div class="series-table-wrap"><table class="series-table"><thead><tr><th scope="col">${t('Класс', 'Class')}</th><th scope="col">${t('Обликов', 'Skins')}</th><th scope="col">${t('Где взять и сколько стоит', 'Where and what it costs')}</th></tr></thead><tbody>${Object.keys(SKIN_TIERS).map(tier => priceRow(tier, lang)).join('')}</tbody></table></div>`;
+      const series = SERIES_PAGES.map(page => { const list = ofKind(page.kind); const top = list.find(skin => skin.cardSrc); return `<a class="series-tile" href="${seriesUrl(page.slug)}"><img src="${top.cardSrc}" width="240" height="390" alt="" loading="lazy" decoding="async"><span><b>${en ? page.label[1] : page.label[0]}</b><small>${list.length} ${skinWord(list.length, lang)}</small></span></a>`; }).join('');
+      const free = en ? [
+        ['Ranked season rewards', `Each ranked season gives a skin for reaching the required rank: ${seasonSkins.length} such skins so far.`],
+        ['Events', 'Many events give a skin for tasks or logins: anniversaries, collaborations, returning-player events.'],
+        ['Free draws', 'Collector and other draws give free attempts for daily logins and spending tasks.']
+      ] : [
+        ['Награды за сезон', `Каждый рейтинговый сезон даёт облик за нужный ранг — таких уже ${seasonSkins.length}.`],
+        ['События', 'Многие события дают облик за задания или ежедневный вход: годовщины, коллаборации, события для вернувшихся игроков.'],
+        ['Бесплатные попытки', 'В коллекционных и других розыгрышах есть бесплатные попытки за вход и задания на трату алмазов.']
+      ];
+      const share = en ? [
+        ['Gift a skin', 'Shop → the gift icon at the top → pick a skin and a friend. Paid with diamonds; you can gift only to friends, following someone is not enough.'],
+        ['Share for a match', 'In the returning-friends event you can let a friend use your skins: link accounts by an invitation code and press "Share Skin". It works in Classic, Ranked and Brawl, up to 15 times a week with up to 2 friends.']
+      ] : [
+        ['Подарить скин', 'Магазин → значок подарка вверху → выберите облик и друга. Оплата алмазами, дарить можно только друзьям: подписки недостаточно.'],
+        ['Поделиться на матч', 'В событии для вернувшихся друзей можно дать другу свои облики: свяжите аккаунты кодом приглашения и нажмите «Поделиться обликом». Работает в обычных, рейтинговых матчах и «Бравле», до 15 раз в неделю и с двумя друзьями.']
+      ];
+      const dl = rows => `<dl class="series-how">${rows.map(([dt, dd]) => `<div><dt>${dt}</dt><dd>${esc(dd)}</dd></div>`).join('')}</dl>`;
+      return `<section class="skins-block" id="prices"><h2>${t('Сколько стоят скины', 'What skins cost')}</h2>${table}</section>
+        <section class="skins-block" id="free"><h2>${t('Как получить скин бесплатно', 'How to get a skin for free')}</h2>${dl(free)}</section>
+        <section class="skins-block" id="share"><h2>${t('Как подарить или поделиться скином', 'How to gift or share a skin')}</h2>${dl(share)}</section>
+        <section class="skins-block" id="series"><h2>${t('Серии скинов', 'Skin series')}</h2><div class="series-tiles">${series}<a class="series-tile" href="/news/mlbb-starlight/"><img src="${ofKind('starlight')[0]?.cardSrc || ''}" width="240" height="390" alt="" loading="lazy" decoding="async"><span><b>${t('Звёздный участник', 'StarLight')}</b><small>${ofKind('starlight').length} ${skinWord(ofKind('starlight').length, lang)}</small></span></a></div></section>
+        ${cta(lang)}
+        ${script}`;
+    };
+    const head = lang => {
+      const en = lang === 'en';
+      const h1 = en ? 'How to get skins in MLBB' : 'Как получить скины в MLBB';
+      return { h1, html: `<header class="arena-mast series-mast"><div><h1>${h1}</h1><p>${en ? 'Prices by class, free skins, gifting and sharing.' : 'Цены по классам, бесплатные облики, как подарить и поделиться.'}</p></div></header>` };
+    };
+    const faq = lang => {
+      const en = lang === 'en';
+      const top = Object.keys(SKIN_TIERS).at(-1);
+      return en ? [
+        ['How much does a skin cost in MLBB?', `In the shop: Common ${shopPrices.Common.usual.map(p => num(p, 'en')).join(' or ')} diamonds, Exceptional ${shopPrices.Exceptional.usual.map(p => num(p, 'en')).join(' or ')}, Deluxe ${shopPrices.Deluxe.usual.map(p => num(p, 'en')).join(' or ')}. Collector, Legend and event skins come from draws.`],
+        ['What is the most expensive skin in MLBB?', `Legend skins (${SKIN_TIERS[top] ? top : 'Supreme'} class): ${legendWheel[0]?.price.mc || 200} Magic Crystals from the Magic Wheel each.`],
+        ['Can you gift a skin to a friend?', 'Yes: Shop → gift icon → skin and friend, paid with diamonds. Only friends can receive gifts.']
+      ] : [
+        ['Сколько стоит скин в MLBB?', `В магазине: обычный — ${shopPrices.Common.usual.map(p => num(p, 'ru')).join(' или ')} алмазов, исключительный — ${shopPrices.Exceptional.usual.map(p => num(p, 'ru')).join(' или ')}, делюкс — ${shopPrices.Deluxe.usual.map(p => num(p, 'ru')).join(' или ')}. Коллекционные, легендарные и облики событий получают в розыгрышах.`],
+        ['Какой самый дорогой скин в MLBB?', `Легендарные, класс Supreme: каждый стоит ${legendWheel[0]?.price.mc || 200} магических кристаллов из Магического колеса.`],
+        ['Можно ли подарить скин другу в MLBB?', 'Да: Магазин → значок подарка → облик и друг, оплата алмазами. Подарок получит только тот, кто у вас в друзьях.'],
+        ['Как поделиться скином в MLBB?', 'В событии для вернувшихся друзей: аккаунты связывают кодом приглашения, после этого друг может играть в ваших обликах в обычных и рейтинговых матчах и «Бравле», до 15 раз в неделю.']
+      ];
+    };
+    const meta = lang => lang === 'en'
+      ? ['How to get skins in MLBB: free, prices and gifting | MLBB Boost', 'How to get Mobile Legends skins: shop prices by class, free skins from seasons and events, how to gift a skin and share it with a friend, the most expensive skins.']
+      : ['Как получить скины в MLBB: бесплатно, цены и как подарить | MLBB Boost', 'Как получить скины в Mobile Legends: цены в магазине по классам, бесплатные облики за сезон и события, как подарить скин и поделиться с другом, самые дорогие скины.'];
+    const lang = l => [...meta(l), body(l), faq(l), head(l)];
+    return { file: 'skins/how-to-get.html', kind: 'skin', layout: 'landing', published: '2026-11-30', updated: data.updated, ruOnly: true,
+      crumb: ['/skins/', 'Скины', 'Skins'], crumbs: [['/skins/', 'Скины', 'Skins']], ogImage: legendWheel[0]?.artSrc || undefined, ru: lang('ru'), en: lang('en') };
+  })();
+
+  // The hub gets the series tiles and the expected skins (placeholders in hubBody: the series are built after the hub).
+  const seriesTiles = lang => {
+    const en = lang === 'en';
+    const tile = (href, src, name, count) => `<a class="series-tile" href="${href}"><img src="${src}" width="240" height="390" alt="" loading="lazy" decoding="async"><span><b>${name}</b><small>${count}</small></span></a>`;
+    const tiles = SERIES_PAGES.map(page => { const list = ofKind(page.kind); return tile(seriesUrl(page.slug), list.find(skin => skin.cardSrc).cardSrc, en ? page.label[1] : page.label[0], `${list.length} ${skinWord(list.length, lang)}`); });
+    const starlight = ofKind('starlight');
+    if (starlight.length) tiles.push(tile('/news/mlbb-starlight/', starlight[0].cardSrc, en ? 'StarLight' : 'Звёздный участник', `${starlight.length} ${skinWord(starlight.length, lang)}`));
+    return `<section class="skins-block" id="series"><h2>${en ? 'Series' : 'Серии'} <a class="skins-block__more" href="/skins/how-to-get.html">${en ? 'How to get skins' : 'Как получить скины'}</a></h2><div class="series-tiles">${tiles.join('')}</div></section>`;
+  };
+  for (const lang of ['ru', 'en']) hub[lang][2] = hub[lang][2].replace('<!--series-->', seriesTiles(lang)).replace('<!--expected-->', expected.map(item => expectedCard(item, lang)).join(''));
+
   // The search index for the hub: hero, skin names in both languages, class and picture. Loaded on the first search.
   const index = all.map(skin => [skin.hero.slug, skin.slug, skin.ru, skin.en, skin.tier, String(skin.release || '').slice(0, 4), skin.hero.roles.join(' '), skin.series ? `${skin.series.ru} ${skin.series.en || skin.series.key}` : '']);
-  return { guides: [hub, ...heroPages, ...skinPages], index, byHero, total, tiers: SKIN_TIERS, card };
+  return { guides: [hub, ...seriesPages, howToGuide, ...heroPages, ...skinPages], index, byHero, total, tiers: SKIN_TIERS, card };
 }

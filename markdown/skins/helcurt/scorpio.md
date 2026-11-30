@@ -17,7 +17,7 @@ language: ru
 
 Scorpio
 
-Делюкс DeluxeЗодиакОграниченный
+Делюкс Deluxe[Зодиак](https://boostmlbb.ru/skins/zodiac.html)Ограниченный
 
 Как получить
 

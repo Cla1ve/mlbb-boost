@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#6**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#3**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#2**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#3**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Kalea build
 
@@ -471,7 +471,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 133 heroes and #3 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 14.5% of matches, 51.9% win rate. In professional games over the last month the hero is drafted in 99.8% of them.
+Tier S, #3 of 133 heroes and #2 among fighters. In professional games over the last month Kalea is picked or banned in 99.8% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 14.5%) and wins 51.9%.
 
 What is the best build for Kalea?
 

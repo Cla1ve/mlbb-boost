@@ -17,7 +17,7 @@ language: ru
 
 Pure Heroine
 
-Исключительный ExceptionalЗвёздный участникОграниченный
+Исключительный Exceptional[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)Ограниченный
 
 Как получить
 

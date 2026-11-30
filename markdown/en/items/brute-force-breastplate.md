@@ -1,6 +1,6 @@
 ---
 title: "Brute Force Breastplate MLBB: 2,070 gold, recipe and effect | MLBB Boost"
-description: "Brute Force Breastplate in Mobile Legends: +800 HP, +20 Physical Defense, +10% Cooldown Reduction. Unique passive Brute Force. Builds from Ares Belt, Leather Jerkin and Hero's Ring. Built by Aulus, Alice and Valir."
+description: "Brute Force Breastplate in Mobile Legends: +800 HP, +20 Physical Defense, +10% Cooldown Reduction. Unique passive Brute Force. Builds from Ares Belt, Leather Jerkin and Hero's Ring. Built by Aulus, Alice and Barats."
 canonical: https://boostmlbb.ru/en/items/brute-force-breastplate.html
 language: en
 ---
@@ -46,20 +46,20 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/aulus.webp)Aulus52.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/valir.webp)Valir60.7%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/barats.webp)Barats59.2%](https://boostmlbb.ru/en/heroes/barats.html#build)
--   [![](/images/heroes/kaja.webp)Kaja54.4%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/saber.webp)Saber57.6%](https://boostmlbb.ru/en/heroes/saber.html#build)
+-   [![](/images/heroes/valir.webp)Valir60.7%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/cici.webp)Cici58.2%](https://boostmlbb.ru/en/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Sora53.6%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/harley.webp)Harley45.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja54.4%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/saber.webp)Saber57.6%](https://boostmlbb.ru/en/heroes/saber.html#build)
+-   [![](/images/heroes/yve.webp)Yve52.3%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth55.9%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/guinevere.webp)Guinevere54.9%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
--   [![](/images/heroes/fredrinn.webp)Fredrinn61.2%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/x-borg.webp)X.Borg55.0%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo53.8%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/yve.webp)Yve52.3%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/leomord.webp)Leomord56.3%](https://boostmlbb.ru/en/heroes/leomord.html#build)
+-   [![](/images/heroes/x-borg.webp)X.Borg55.0%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn61.2%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo53.8%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot44.2%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
 ## Story
@@ -90,4 +90,4 @@ What does Brute Force Breastplate give?
 
 Which heroes build Brute Force Breastplate?
 
-It is in the popular ranked builds of 17 heroes, among them Aulus, Alice, Valir, Barats, Kaja and Saber.
+It is in the popular ranked builds of 17 heroes, among them Aulus, Alice, Barats, Valir, Cici and Sora.

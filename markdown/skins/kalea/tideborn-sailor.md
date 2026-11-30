@@ -17,7 +17,7 @@ language: ru
 
 Tideborn Sailor
 
-Звёздный участникОграниченный
+[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)Ограниченный
 
 Как получить
 

@@ -30,7 +30,7 @@ A
 Мифическая слава, 7 дней
 
 -   [**№14**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№6**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№2**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
@@ -73,7 +73,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Сборка на Алису
 
@@ -422,7 +422,7 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 14-е место из 133 героев и 6-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 8,2% матчей, 50,3% побед. В профессиональных матчах за месяц героя драфтуют в 59,0% катков.
+Тир A, 14-е место из 133 героев и 6-е среди танков. В турнирах за последний месяц Алису берут или банят в 62,1% игр; в Мифической славе за 7 дней герой попадает в драфт 17,4% матчей (бан 8,2%) и выигрывает 50,3%.
 
 Какая сборка на Алису лучшая?
 

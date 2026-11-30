@@ -429,6 +429,22 @@
     {
       "source": "/en/news/mlbb-faceit",
       "destination": "/en/news/mlbb-faceit/index.html"
+    },
+    {
+      "source": "/m8/",
+      "destination": "/m8/index.html"
+    },
+    {
+      "source": "/m8",
+      "destination": "/m8/index.html"
+    },
+    {
+      "source": "/en/m8/",
+      "destination": "/en/m8/index.html"
+    },
+    {
+      "source": "/en/m8",
+      "destination": "/en/m8/index.html"
     }
   ]
 }

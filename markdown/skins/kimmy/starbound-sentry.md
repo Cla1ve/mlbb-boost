@@ -17,7 +17,7 @@ language: ru
 
 Starbound Sentry
 
-КоллекционныйОграниченный
+[Коллекционный](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

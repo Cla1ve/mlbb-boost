@@ -20,7 +20,7 @@ const svg = def => `<svg viewBox="0 0 ${def.icon[0]} ${def.icon[1]}" aria-hidden
 
 // Liquipedia writes picks as short names (esme, paqu, yz): exact name, aliases, then a unique prefix.
 const ALIASES = { changee: 'change', popol: 'popol-and-kupa', popolkupa: 'popol-and-kupa', xb: 'x-borg', yz: 'yu-zhong', yss: 'yi-sun-shin', zx: 'zhuxin', val: 'valir', lapu: 'lapu-lapu', pove: 'phoveus', ls: 'lesley' };
-function heroResolver(heroes) {
+export function heroResolver(heroes) {
   const norm = text => String(text).toLowerCase().replace(/[^a-z0-9]/g, '');
   const by = {};
   for (const hero of heroes) { by[norm(hero.en)] = hero; by[norm(hero.slug)] = hero; }
@@ -44,7 +44,7 @@ export function m8Toc(locale) {
   ];
 }
 
-export function renderM8(data, locale, heroes = []) {
+export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl = null, ldInline = true } = {}) {
   const en = locale === 'en';
   const lang = en ? 'en' : 'ru';
   const t = (ru, english) => en ? english : ru;
@@ -218,7 +218,8 @@ export function renderM8(data, locale, heroes = []) {
   const teamCard = entry => {
     const key = entry.name.toLowerCase(), info = entry.name ? team(key) : null;
     const route = ROUTES[entry.route] || entry.route.replace(/_/g, ' ').split('/')[0];
-    return `<li class="tc${info ? '' : ' is-tbd'}"${CIS.has(key) ? ' data-cis' : ''}>${logo(info, 40)}<span><b>${info ? esc(info.name) : t('Определится', 'To be decided')}</b><small>${esc(route)}${entry.place ? `, ${place(entry.place)}` : ''}</small></span>${CIS.has(key) ? `<i class="cis">${t('СНГ', 'CIS')}</i>` : ''}</li>`;
+    const href = info && teamHref ? teamHref(key) : '';
+    return `<li class="tc${info ? '' : ' is-tbd'}"${CIS.has(key) ? ' data-cis' : ''}>${logo(info, 40)}<span><b>${href ? `<a class="tc__link" href="${href}">${esc(info.name)}</a>` : info ? esc(info.name) : t('Определится', 'To be decided')}</b><small>${esc(route)}${entry.place ? `, ${place(entry.place)}` : ''}</small></span>${CIS.has(key) ? `<i class="cis">${t('СНГ', 'CIS')}</i>` : ''}</li>`;
   };
 
   const streams = (data.streams?.[en ? 'en' : 'ru'] || []);
@@ -236,7 +237,7 @@ export function renderM8(data, locale, heroes = []) {
   const lastDay = gf?.at || [...koMatches, ...swissMatches].map(m => m.at).filter(Boolean).sort().at(-1) || first?.at;
   const eventLd = first ? {
     "@context": "https://schema.org", "@type": "SportsEvent", name: "M8 World Championship (Mobile Legends: Bang Bang)",
-    url: `https://boostmlbb.ru${en ? "/en" : ""}/news/m8-istanbul-world-road/`, startDate: first.at, endDate: lastDay, sport: "Mobile Legends: Bang Bang",
+    url: `https://boostmlbb.ru${en ? "/en" : ""}${pageUrl || '/news/m8-istanbul-world-road/'}`, startDate: first.at, endDate: lastDay, sport: "Mobile Legends: Bang Bang",
     eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
     location: [{ "@type": "Place", name: "ICONSIAM", address: { "@type": "PostalAddress", addressLocality: "Bangkok", addressCountry: "TH" } }, { "@type": "Place", name: "Ora Arena", address: { "@type": "PostalAddress", addressLocality: "Istanbul", addressCountry: "TR" } }],
     organizer: { "@type": "Organization", name: "MOONTON", url: "https://en.moonton.com/" },
@@ -265,6 +266,14 @@ export function renderM8(data, locale, heroes = []) {
     <dialog class="m8-dialog" data-m8-dialog aria-labelledby="m8-dialog-title"><div class="m8-dialog__body"></div></dialog>
     <script type="application/json" data-m8-json>${JSON.stringify({ matches: payload, watch: streams.map(s => [s.kind, STREAM_NAMES[s.kind], s.url, svg(ICONS[s.kind])]) }).replace(/</g, '\\u003c')}</script>
   </section>
-  ${eventLd ? `<script type="application/ld+json">${JSON.stringify(eventLd).replace(/</g, '\u003c')}</script>` : ''}
-  <script src="/js/m8.js?v=7" defer></script>`;
+  ${eventLd && ldInline ? `<script type="application/ld+json">${JSON.stringify(eventLd).replace(/</g, '\u003c')}</script>` : ''}
+  <script src="/js/m8.js?v=8" defer></script>`;
+}
+// The same event object for pages whose structured data is collected by the site build (site-build.mjs removes inline JSON-LD).
+export function m8EventLd(data, locale, pageUrl) {
+  const html = renderM8(data, locale, [], { pageUrl, ldInline: true });
+  const found = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  if (!found) return null;
+  const { '@context': context, ...event } = JSON.parse(found[1].replace(/\u003c/g, '<'));
+  return event;
 }

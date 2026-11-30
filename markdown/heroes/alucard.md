@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,41% побед, тир C."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Алукард
 
-C
+D
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№112**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№40**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -73,7 +73,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ## Сборка на Алукарда
 
@@ -362,7 +362,7 @@ C
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир C, 109-е место из 133 героев и 35-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 49,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир D, 112-е место из 133 героев и 40-е среди бойцов. В турнирах за последний месяц Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,1%) и выигрывает 49,4%.
 
 Какая сборка на Алукарда лучшая?
 

@@ -17,7 +17,15 @@ All![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/fighter.webp)
 
 ## New skins
 
+![](/images/heroes/art/lylia.webp)ExpectedDragon CharmerLylia · December 2026
+
+![](/images/heroes/art/suyou.webp)ExpectedFrostblade DuelistSuyou · December 2026
+
 [![](/images/skins/cards/bruno/the-purifier.webp)The PurifierBruno · 2026](https://boostmlbb.ru/en/skins/bruno/the-purifier.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)Tideborn SailorKalea · 2026](https://boostmlbb.ru/en/skins/kalea/tideborn-sailor.html)[![](/images/skins/cards/zilong/ascendant-of-flame.webp)Ascendant of FlameZilong · 2026](https://boostmlbb.ru/en/skins/zilong/ascendant-of-flame.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)Silverbolt RaikoSelena · 2026](https://boostmlbb.ru/en/skins/selena/silverbolt-raiko.html)[![](/images/skins/cards/layla/prismatic-rhythm.webp)Prismatic RhythmLayla · 2026](https://boostmlbb.ru/en/skins/layla/prismatic-rhythm.html)[![](/images/skins/cards/obsidia/imperatrix-arashi.webp)Imperatrix ArashiObsidia · 2026](https://boostmlbb.ru/en/skins/obsidia/imperatrix-arashi.html)[![](/images/skins/cards/sun/celestial-rebel.webp)Celestial RebelSun · 2026](https://boostmlbb.ru/en/skins/sun/celestial-rebel.html)[![](/images/skins/cards/hayabusa/kitsune-s-shadow.webp)Kitsune's ShadowHayabusa · 2026](https://boostmlbb.ru/en/skins/hayabusa/kitsune-s-shadow.html)[![](/images/skins/cards/change/golden-osmanthus.webp)Golden OsmanthusChang'e · 2026](https://boostmlbb.ru/en/skins/change/golden-osmanthus.html)[![](/images/skins/cards/mathilda/arcane-verdict.webp)Arcane VerdictMathilda · 2026](https://boostmlbb.ru/en/skins/mathilda/arcane-verdict.html)[![](/images/skins/cards/vale/windborne-waltz.webp)Windborne WaltzVale · 2026](https://boostmlbb.ru/en/skins/vale/windborne-waltz.html)[![](/images/skins/cards/clint/scarlet-musketeer.webp)Scarlet MusketeerClint · 2026](https://boostmlbb.ru/en/skins/clint/scarlet-musketeer.html)
+
+## Series [How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
+
+[![](/images/skins/cards/bruno/the-purifier.webp)**Collector**63 skins](https://boostmlbb.ru/en/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Legend**16 skins](https://boostmlbb.ru/en/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**The Aspirants**10 skins](https://boostmlbb.ru/en/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Zodiac**13 skins](https://boostmlbb.ru/en/skins/zodiac.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)**StarLight**117 skins](https://boostmlbb.ru/en/news/mlbb-starlight/)
 
 ## Heroes
 

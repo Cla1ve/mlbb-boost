@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,83% побед, тир A."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,83% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Лукас
 
-A
+B
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№38**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Лукаса
 
@@ -523,7 +523,7 @@ A
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир A, 28-е место из 133 героев и 8-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 26,3% матчей, 50,8% побед. В профессиональных матчах за месяц героя драфтуют в 6,6% катков.
+Тир B, 38-е место из 133 героев и 14-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 5,2% игр; в Мифической славе за 7 дней герой попадает в драфт 34,9% матчей (бан 26,3%) и выигрывает 50,8%.
 
 Какая сборка на Лукаса лучшая?
 

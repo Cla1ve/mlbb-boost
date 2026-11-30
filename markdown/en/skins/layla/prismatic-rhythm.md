@@ -15,7 +15,7 @@ language: en
 
 # Prismatic Rhythm
 
-ExquisiteCollector 10thLimited
+Exquisite[Collector 10th](https://boostmlbb.ru/en/skins/collector.html)Limited
 
 How to get
 

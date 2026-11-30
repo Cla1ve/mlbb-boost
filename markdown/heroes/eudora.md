@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№15**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№3**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№1**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№18**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№5**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№3**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Эйдору
 
@@ -521,7 +521,7 @@ A
 
 Стоит ли брать Эйдору в текущей мете?
 
-Тир A, 15-е место из 133 героев и 3-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 32,6% матчей, 50,2% побед. В профессиональных матчах за месяц героя драфтуют в 27,0% катков.
+Тир A, 18-е место из 133 героев и 5-е среди магов. В турнирах за последний месяц Эйдору берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 49,1% матчей (бан 32,6%) и выигрывает 50,2%.
 
 Какая сборка на Эйдору лучшая?
 

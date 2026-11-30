@@ -47,22 +47,22 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/kalea.webp)Kalea51.5%](https://boostmlbb.ru/en/heroes/kalea.html#build)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.4%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
 -   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/gloo.webp)Gloo57.2%](https://boostmlbb.ru/en/heroes/gloo.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus58.7%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/gloo.webp)Gloo57.2%](https://boostmlbb.ru/en/heroes/gloo.html#build)
+-   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong55.4%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
 -   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
--   [![](/images/heroes/badang.webp)Badang55.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/fredrinn.webp)Fredrinn61.2%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus57.2%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/badang.webp)Badang55.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/thamuz.webp)Thamuz55.5%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu56.0%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn61.2%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla57.2%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby56.7%](https://boostmlbb.ru/en/heroes/ruby.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu56.0%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/balmond.webp)Balmond52.5%](https://boostmlbb.ru/en/heroes/balmond.html#build)
--   [![](/images/heroes/chip.webp)Chip53.7%](https://boostmlbb.ru/en/heroes/chip.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda53.2%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/chip.webp)Chip53.7%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond52.5%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 
 ## Patch changes
 
@@ -102,4 +102,4 @@ What does Oracle give?
 
 Which heroes build Oracle?
 
-It is in the popular ranked builds of 19 heroes, among them Kalea, Esmeralda, Alice, Sun, Gloo and Uranus.
+It is in the popular ranked builds of 19 heroes, among them Kalea, Esmeralda, Alice, Uranus, Gloo and Sun.

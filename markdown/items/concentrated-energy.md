@@ -1,6 +1,6 @@
 ---
 title: "Концентрированная энергия в MLBB: цена 2020, сборка и эффект | MLBB Boost"
-description: "Концентрированная энергия (Concentrated Energy) в Mobile Legends: +20% гибридный вампиризм, +75 магическая сила, +400 оз. Пассивка «Подзарядка». Собирается из: Волшебная палочка, Загадочный сосуд и Кристалл здоровья. Собирают Алиса, Кимми и Харли."
+description: "Концентрированная энергия (Concentrated Energy) в Mobile Legends: +20% гибридный вампиризм, +75 магическая сила, +400 оз. Пассивка «Подзарядка». Собирается из: Волшебная палочка, Загадочный сосуд и Кристалл здоровья. Собирают Алиса, Кимми и Гатоткача."
 canonical: https://boostmlbb.ru/items/concentrated-energy.html
 language: ru
 ---
@@ -49,10 +49,10 @@ Concentrated Energy
 
 -   [![](/images/heroes/alice.webp)Алиса57,6%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/kimmy.webp)Кимми53,7%](https://boostmlbb.ru/heroes/kimmy.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача55,0%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/harley.webp)Харли49,3%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра54,9%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/karina.webp)Карина58,2%](https://boostmlbb.ru/heroes/karina.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача55,0%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана56,9%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/julian.webp)Джулиан52,7%](https://boostmlbb.ru/heroes/julian.html#build)
@@ -97,4 +97,4 @@ Concentrated Energy
 
 Каким героям собирать «Концентрированная энергия»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Алиса, Кимми, Харли, Гвиневра, Карина и Гатоткача.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Алиса, Кимми, Гатоткача, Харли, Гвиневра и Карина.

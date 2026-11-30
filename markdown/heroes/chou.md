@@ -13,7 +13,7 @@ language: ru
 
 B
 
-![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
+![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/gold.webp)Линия золотав турнирах
 
 Победы
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№52**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№16**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№35**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Чу
 
@@ -403,11 +403,11 @@ B
 
 Какая роль и линия у Чу?
 
-Боец, играет на линии опыта или в роуме.
+Боец, играет на линии опыта или в роуме. В турнирах героя ставят ещё и на линии золота (67%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чу в текущей мете?
 
-Тир B, 52-е место из 133 героев и 14-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 44,6% побед. В профессиональных матчах за месяц героя драфтуют в 20,5% катков.
+Тир B, 35-е место из 133 героев и 12-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 20,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 1,9%) и выигрывает 44,6%.
 
 Какая сборка на Чу лучшая?
 

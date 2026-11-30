@@ -1,6 +1,6 @@
 ---
 title: "Лесли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,69% побед, тир B."
+description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,69% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lesley.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Лесли
 
-B
+C
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№47**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -375,7 +375,7 @@ B
 
 Стоит ли брать Лесли в текущей мете?
 
-Тир B, 41-е место из 133 героев и 8-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,8% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 4,6% катков.
+Тир C, 47-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Лесли берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 26,4% матчей (бан 5,8%) и выигрывает 48,7%.
 
 Какая сборка на Лесли лучшая?
 

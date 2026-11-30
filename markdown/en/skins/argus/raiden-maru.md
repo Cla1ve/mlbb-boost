@@ -15,7 +15,7 @@ language: en
 
 # Raiden Maru
 
-ExquisiteCollector TitansLimited
+Exquisite[Collector Titans](https://boostmlbb.ru/en/skins/collector.html)Limited
 
 How to get
 

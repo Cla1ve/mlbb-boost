@@ -1,6 +1,6 @@
 ---
 title: "Старлиумовая коса в MLBB: цена 2120, сборка и эффект | MLBB Boost"
-description: "Старлиумовая коса (Starlium Scythe) в Mobile Legends: +75 магическая сила, +10% сокращение перезарядки, +8% гибридный вампиризм. Пассивка «Кризис». Собирается из: Лазурный клинок, Волшебная палочка и Книга мудрости. Собирают Селена, Карина и Харит."
+description: "Старлиумовая коса (Starlium Scythe) в Mobile Legends: +75 магическая сила, +10% сокращение перезарядки, +8% гибридный вампиризм. Пассивка «Кризис». Собирается из: Лазурный клинок, Волшебная палочка и Книга мудрости. Собирают Селена, Харит и Карина."
 canonical: https://boostmlbb.ru/items/starlium-scythe.html
 language: ru
 ---
@@ -50,8 +50,8 @@ Starlium Scythe
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/selena.webp)Селена53,4%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/karina.webp)Карина56,2%](https://boostmlbb.ru/heroes/karina.html#build)
 -   [![](/images/heroes/harith.webp)Харит55,3%](https://boostmlbb.ru/heroes/harith.html#build)
+-   [![](/images/heroes/karina.webp)Карина56,2%](https://boostmlbb.ru/heroes/karina.html#build)
 
 ## Изменения в патчах
 
@@ -105,4 +105,4 @@ Starlium Scythe
 
 Каким героям собирать «Старлиумовая коса»?
 
-Предмет есть в популярных сборках 3 героев в рейтинге, среди них Селена, Карина и Харит.
+Предмет есть в популярных сборках 3 героев в рейтинге, среди них Селена, Харит и Карина.

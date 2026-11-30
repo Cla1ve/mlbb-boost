@@ -1,6 +1,6 @@
 ---
 title: "Эдит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,29% побед, тир C."
+description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/edith.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Эдит
 
-C
+D
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№119**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№21**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Эдит
 
@@ -506,7 +506,7 @@ C
 
 Стоит ли брать Эдит в текущей мете?
 
-Тир C, 102-е место из 133 героев и 17-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 52,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир D, 119-е место из 133 героев и 21-е среди танков. В турнирах за последний месяц Эдит берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,1%) и выигрывает 52,3%.
 
 Какая сборка на Эдит лучшая?
 

@@ -628,3 +628,6 @@ a.kit__item:hover span, a.kit__item:focus-visible span { color: var(--arena-acce
   .sheet__ranks a:hover, a.kit__item:hover img, .ov-faces a:hover img { transform: none; }
 }
 .stat-ico { display: inline-block; margin: 0 1px; padding: 0 6px; border: 1px solid #2c4a66; border-radius: 6px; background: #13293f; color: var(--arena-ink); font-size: .875em; font-weight: 600; line-height: 1.5; white-space: nowrap; vertical-align: 1px; }
+
+/* A lane the pros play the hero in besides the official ones (Freya in the gold lane): same chip, quieter note. */
+.sheet__tag--pro small { margin-left: 6px; font-size: .78em; font-weight: 500; color: var(--muted, #8fa3b8); }

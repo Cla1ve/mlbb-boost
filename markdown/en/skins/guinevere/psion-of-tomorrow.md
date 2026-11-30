@@ -15,7 +15,7 @@ language: en
 
 # Psion of Tomorrow
 
-SupremeLegendLimited
+Supreme[Legend](https://boostmlbb.ru/en/skins/legend.html)Limited
 
 How to get
 

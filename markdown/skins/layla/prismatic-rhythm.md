@@ -17,7 +17,7 @@ language: ru
 
 Prismatic Rhythm
 
-Изысканный ExquisiteКоллекционный, 10 лет MLBBОграниченный
+Изысканный Exquisite[Коллекционный, 10 лет MLBB](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

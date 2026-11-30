@@ -17,7 +17,7 @@ language: ru
 
 Tremor of the Deep
 
-Коллекционный
+[Коллекционный](https://boostmlbb.ru/skins/collector.html)
 
 Как получить
 

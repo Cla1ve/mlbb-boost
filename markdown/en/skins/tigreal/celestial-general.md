@@ -15,7 +15,7 @@ language: en
 
 # Celestial General
 
-Collector
+[Collector](https://boostmlbb.ru/en/skins/collector.html)
 
 How to get
 

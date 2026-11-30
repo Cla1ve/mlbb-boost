@@ -51,14 +51,14 @@ Haas's Claws
 -   [![](/images/heroes/obsidia.webp)Обсидия55,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/bruno.webp)Бруно61,5%](https://boostmlbb.ru/heroes/bruno.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/argus.webp)Аргус61,6%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/miya.webp)Мия55,8%](https://boostmlbb.ru/heroes/miya.html#build)
+-   [![](/images/heroes/argus.webp)Аргус61,6%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/ling.webp)Линг57,7%](https://boostmlbb.ru/heroes/ling.html#build)
--   [![](/images/heroes/irithel.webp)Иритель58,8%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/layla.webp)Лейла54,7%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/irithel.webp)Иритель58,8%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/roger.webp)Роджер56,5%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,8%](https://boostmlbb.ru/heroes/zilong.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван57,4%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,8%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 
@@ -88,4 +88,4 @@ Haas's Claws
 
 Каким героям собирать «Когти Хааса»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Бруно, Мелисса, Аргус, Мия и Линг.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Бруно, Мелисса, Мия, Аргус и Линг.

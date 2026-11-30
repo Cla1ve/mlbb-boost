@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,52% побед, тир B."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,52% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Ангела
 
-B
+C
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№37**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№48**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -436,7 +436,7 @@ B
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир B, 37-е место из 133 героев и 8-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 11,2% матчей, 49,5% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 48-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,4% матчей (бан 11,2%) и выигрывает 49,5%.
 
 Какая сборка на Ангелу лучшая?
 

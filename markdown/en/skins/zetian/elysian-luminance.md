@@ -15,7 +15,7 @@ language: en
 
 # Elysian Luminance
 
-StarLight
+[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)
 
 How to get
 

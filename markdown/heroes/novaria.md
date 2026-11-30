@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 48,34% побед, тир B."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 48,34% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Новария
 
-B
+C
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№60**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№14**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№12**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№57**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№15**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Новарию
 
@@ -467,7 +467,7 @@ B
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир B, 60-е место из 133 героев и 14-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 2,0% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 3,2% катков.
+Тир C, 57-е место из 133 героев и 16-е среди магов. В турнирах за последний месяц Новарию берут или банят в 3,7% игр; в Мифической славе за 7 дней герой попадает в драфт 13,5% матчей (бан 2,0%) и выигрывает 48,3%.
 
 Какая сборка на Новарию лучшая?
 

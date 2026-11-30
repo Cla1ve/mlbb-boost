@@ -55,8 +55,8 @@ Cursed Helmet
 -   [![](/images/heroes/carmilla.webp)Кармилла57,3%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,6%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд53,2%](https://boostmlbb.ru/heroes/balmond.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий54,5%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд53,2%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## История
 
@@ -86,4 +86,4 @@ Cursed Helmet
 
 Каким героям собирать «Проклятый шлем»?
 
-Предмет есть в популярных сборках 5 героев в рейтинге, среди них Кармилла, Глу, Хуфра, Бальмонд и Баксий.
+Предмет есть в популярных сборках 5 героев в рейтинге, среди них Кармилла, Глу, Хуфра, Баксий и Бальмонд.

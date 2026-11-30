@@ -17,7 +17,7 @@ language: ru
 
 Starfall Knight
 
-Высший SupremeЛегендарныйОграниченный
+Высший Supreme[Легендарный](https://boostmlbb.ru/skins/legend.html)Ограниченный
 
 Как получить
 

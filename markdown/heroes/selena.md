@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№25**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№8**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№6**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -73,7 +73,7 @@ A
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 ## Сборка на Селену
 
@@ -385,7 +385,7 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 25-е место из 133 героев и 4-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 3,3% матчей, 48,4% побед. В профессиональных матчах за месяц героя драфтуют в 35,9% катков.
+Тир A, 28-е место из 133 героев и 6-е среди убийц. В турнирах за последний месяц Селену берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 17,0% матчей (бан 3,3%) и выигрывает 48,4%.
 
 Какая сборка на Селену лучшая?
 

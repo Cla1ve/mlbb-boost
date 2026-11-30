@@ -17,7 +17,7 @@ language: ru
 
 Kaiju of the Deep
 
-Изысканный ExquisiteКоллекционныйОграниченный
+Изысканный Exquisite[Коллекционный](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

@@ -1,6 +1,6 @@
 ---
 title: "Лучшие бойцы MLBB: рейтинг на ноябрь 2026 | MLBB Boost"
-description: "Рейтинг бойцов Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Маша, Фрейя и Калеа."
+description: "Рейтинг бойцов Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Маша, Калеа и Фрейя."
 canonical: https://boostmlbb.ru/heroes/best-fighter.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 58,9% побед и бан в 65,7% матчей Мифической славы за 7 дней. В списке 44 героя, из них 7 в тире S или A.
+Среди бойцов сейчас лидируют Маша, Калеа и Фрейя. Маша: 58,9% побед и бан в 65,7% матчей Мифической славы за 7 дней. В списке 44 героя, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -71,63 +71,9 @@ S
 
 Окаменение
 
-[![](/images/heroes/art/freya.webp)](https://boostmlbb.ru/heroes/freya.html)
-
-2
-
-### [Фрейя](https://boostmlbb.ru/heroes/freya.html)
-
-S
-
-Победы
-
-52,1%
-
-Выбор
-
-1,3%
-
-Баны
-
-12,1%
-
-[
-
-![](/images/mlbb/items/2009.webp)
-
-Золотой посох
-
-
-
-](https://boostmlbb.ru/items/golden-staff.html)[
-
-![](/images/mlbb/items/2013.webp)
-
-Топор войны
-
-
-
-](https://boostmlbb.ru/items/war-axe.html)[
-
-![](/images/mlbb/items/3004.webp)
-
-Бесконечная битва
-
-
-
-](https://boostmlbb.ru/items/endless-battle.html)
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
-
 [![](/images/heroes/art/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html)
 
-3
+2
 
 ### [Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
@@ -179,6 +125,60 @@ S
 
 Вспышка
 
+[![](/images/heroes/art/freya.webp)](https://boostmlbb.ru/heroes/freya.html)
+
+3
+
+### [Фрейя](https://boostmlbb.ru/heroes/freya.html)
+
+S
+
+Победы
+
+52,1%
+
+Выбор
+
+1,3%
+
+Баны
+
+12,1%
+
+[
+
+![](/images/mlbb/items/2009.webp)
+
+Золотой посох
+
+
+
+](https://boostmlbb.ru/items/golden-staff.html)[
+
+![](/images/mlbb/items/2013.webp)
+
+Топор войны
+
+
+
+](https://boostmlbb.ru/items/war-axe.html)[
+
+![](/images/mlbb/items/3004.webp)
+
+Бесконечная битва
+
+
+
+](https://boostmlbb.ru/items/endless-battle.html)
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Все бойцы по рейтингу
 
 Мифическая слава, 7 дней. «Турниры»: доля профессиональных катков за месяц, где героя взяли или забанили.
@@ -213,20 +213,6 @@ S
 
 2
 
-[![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
-
-S
-
-52,1%
-
-1,3%
-
-12,1%
-
-98,8%
-
-3
-
 [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 S
@@ -238,6 +224,20 @@ S
 14,5%
 
 99,8%
+
+3
+
+[![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+
+S
+
+52,1%
+
+1,3%
+
+12,1%
+
+93,1%
 
 4
 
@@ -251,13 +251,13 @@ S
 
 15,2%
 
-74,3%
+71,3%
 
 5
 
 [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
-A
+S
 
 50,1%
 
@@ -265,23 +265,9 @@ A
 
 10,0%
 
-66,2%
+67,6%
 
 6
-
-[![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
-
-B
-
-53,0%
-
-1,5%
-
-60,3%
-
-—
-
-7
 
 [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
@@ -293,27 +279,13 @@ A
 
 2,8%
 
-45,5%
+45,3%
 
-8
-
-[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
-
-A
-
-50,8%
-
-0,9%
-
-26,3%
-
-6,6%
-
-9
+7
 
 [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
-B
+A
 
 49,3%
 
@@ -321,9 +293,23 @@ B
 
 2,1%
 
-24,1%
+32,6%
 
-10
+8
+
+[![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+
+A
+
+53,0%
+
+1,5%
+
+60,3%
+
+—
+
+9
 
 [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
@@ -335,9 +321,9 @@ B
 
 0,7%
 
-30,0%
+29,3%
 
-11
+10
 
 [![](/images/heroes/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
@@ -349,37 +335,23 @@ B
 
 0,3%
 
-27,4%
+26,8%
+
+11
+
+[![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+
+B
+
+44,3%
+
+0,3%
+
+0,1%
+
+24,4%
 
 12
-
-[![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
-
-B
-
-49,5%
-
-0,9%
-
-3,1%
-
-17,4%
-
-13
-
-[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
-
-B
-
-50,0%
-
-1,5%
-
-5,4%
-
-4,9%
-
-14
 
 [![](/images/heroes/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
@@ -393,119 +365,35 @@ B
 
 20,5%
 
+13
+
+[![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+
+B
+
+49,5%
+
+0,9%
+
+3,1%
+
+18,4%
+
+14
+
+[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+
+B
+
+50,8%
+
+0,9%
+
+26,3%
+
+5,2%
+
 15
-
-[![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
-
-B
-
-51,3%
-
-1,1%
-
-1,0%
-
-3,8%
-
-16
-
-[![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
-
-B
-
-51,2%
-
-1,1%
-
-1,3%
-
-2,2%
-
-17
-
-[![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
-
-B
-
-57,4%
-
-0,6%
-
-0,7%
-
-—
-
-18
-
-[![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
-
-B
-
-52,0%
-
-0,6%
-
-2,8%
-
-—
-
-19
-
-[![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
-
-C
-
-44,3%
-
-0,3%
-
-0,1%
-
-23,3%
-
-20
-
-[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
-
-C
-
-52,5%
-
-0,6%
-
-1,2%
-
-—
-
-21
-
-[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
-
-C
-
-48,0%
-
-0,7%
-
-1,0%
-
-6,9%
-
-22
-
-[![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
-
-C
-
-48,6%
-
-0,4%
-
-4,4%
-
-2,4%
-
-23
 
 [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
@@ -517,125 +405,97 @@ C
 
 0,5%
 
-12,8%
+17,2%
 
-24
+16
 
-[![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
-
-C
-
-50,4%
-
-0,7%
-
-0,8%
-
-—
-
-25
-
-[![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 C
 
-53,2%
+50,0%
 
-0,4%
+1,5%
 
-0,4%
+5,4%
 
-—
+5,0%
 
-26
+17
 
-[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
-
-C
-
-51,7%
-
-0,5%
-
-0,3%
-
-0,8%
-
-27
-
-[![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 C
 
-48,9%
+51,3%
 
-0,5%
+1,1%
 
 1,0%
 
-2,1%
+3,6%
 
-28
+18
 
-[![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 C
 
 48,0%
 
-0,8%
+0,7%
 
-0,2%
+1,0%
+
+5,4%
+
+19
+
+[![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+
+C
+
+51,2%
+
+1,1%
+
+1,3%
+
+1,6%
+
+20
+
+[![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+
+C
+
+57,4%
+
+0,6%
 
 0,7%
 
-29
-
-[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
-
-C
-
-48,4%
-
-0,6%
-
-0,5%
-
-2,2%
-
-30
-
-[![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
-
-C
-
-49,3%
-
-0,6%
-
-0,3%
-
 —
 
-31
+21
 
-[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+[![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 C
 
-51,5%
+48,6%
 
 0,4%
 
-0,1%
+4,4%
 
-—
+1,8%
 
-32
+22
 
 [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
-C
+D
 
 50,0%
 
@@ -645,67 +505,151 @@ C
 
 3,8%
 
-33
+23
 
-[![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
-C
+D
 
-49,9%
+48,4%
+
+0,6%
+
+0,5%
+
+1,6%
+
+24
+
+[![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+
+D
+
+48,9%
+
+0,5%
+
+1,0%
+
+1,6%
+
+25
+
+[![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+
+D
+
+48,0%
+
+0,8%
+
+0,2%
+
+0,5%
+
+26
+
+[![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+
+D
+
+52,0%
+
+0,6%
+
+2,8%
+
+—
+
+27
+
+[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+
+D
+
+46,0%
 
 0,3%
 
 0,5%
 
+2,1%
+
+28
+
+[![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+
+D
+
+50,4%
+
+0,7%
+
+0,8%
+
 —
 
-34
+29
 
-[![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
-C
+D
 
-50,0%
+47,1%
+
+0,4%
+
+0,1%
+
+1,4%
+
+30
+
+[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+
+D
+
+52,5%
+
+0,6%
+
+1,2%
+
+—
+
+31
+
+[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+D
+
+51,7%
+
+0,5%
 
 0,3%
 
-0,1%
+0,6%
 
-0,4%
+32
 
-35
+[![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
-[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+D
 
-C
+49,3%
 
-49,4%
+0,6%
 
-0,4%
-
-0,1%
+0,3%
 
 —
 
-36
-
-[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
-
-C
-
-49,0%
-
-0,4%
-
-0,1%
-
-0,4%
-
-37
+33
 
 [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
-C
+D
 
 47,4%
 
@@ -715,21 +659,7 @@ C
 
 —
 
-38
-
-[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
-
-C
-
-47,1%
-
-0,4%
-
-0,1%
-
-1,2%
-
-39
+34
 
 [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
@@ -741,27 +671,97 @@ D
 
 0,1%
 
-2,1%
+1,6%
 
-40
+35
 
-[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
-C
+D
 
-46,0%
+53,2%
+
+0,4%
+
+0,4%
+
+—
+
+36
+
+[![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+
+D
+
+50,0%
+
+0,3%
+
+0,1%
+
+0,5%
+
+37
+
+[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+
+D
+
+49,0%
+
+0,4%
+
+0,1%
+
+0,3%
+
+38
+
+[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+
+D
+
+51,5%
+
+0,4%
+
+0,1%
+
+—
+
+39
+
+[![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+
+D
+
+49,9%
 
 0,3%
 
 0,5%
 
-0,9%
+—
+
+40
+
+[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+
+D
+
+49,4%
+
+0,4%
+
+0,1%
+
+—
 
 41
 
 [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
-C
+D
 
 47,6%
 
@@ -789,7 +789,7 @@ D
 
 [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
-C
+D
 
 45,0%
 
@@ -797,13 +797,13 @@ C
 
 0,2%
 
-0,2%
+0,1%
 
 44
 
 [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
-C
+D
 
 44,8%
 
@@ -854,7 +854,7 @@ C
 
 Кто лучший боец в MLBB сейчас?
 
-Маша: тир S, 58,9% побед, бан в 65,7% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 29 ноября 2026 года.
+Маша: тир S, 58,9% побед, бан в 65,7% матчей Мифической славы за 7 дней. Следом идут Калеа и Фрейя. Данные на 29 ноября 2026 года.
 
 Что выбрать новичку среди бойцов?
 

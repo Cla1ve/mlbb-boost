@@ -15,7 +15,7 @@ language: en
 
 # Kitsune's Shadow
 
-ExceptionalStarLightLimited
+Exceptional[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)Limited
 
 How to get
 

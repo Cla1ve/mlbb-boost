@@ -200,3 +200,51 @@
   .mast-btn { width: 100%; box-sizing: border-box; background: var(--panel); border-color: var(--line); }
   .mast-btn span { margin-left: auto; }
 }
+
+/* ---------- Series pages (/skins/collector.html …) and the "how to get skins" guide ---------- */
+.series-mast p { max-width: 62ch; }
+.series-stats { display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 16px 0 0; }
+.series-stats div { display: grid; gap: 2px; }
+.series-stats dt { color: var(--muted); font-size: .8125rem; }
+.series-stats dd { margin: 0; color: var(--arena-ink); font-family: 'Exo 2', var(--font, sans-serif); font-size: 1.25rem; font-weight: 600; }
+.series-stats dd a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+.series-stats dd a:hover { border-color: var(--arena-accent); }
+.series-year { margin: 0 0 32px; }
+.series-year h3 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 14px; color: var(--arena-ink); font-family: 'Exo 2', var(--font, sans-serif); font-size: 1.25rem; font-weight: 600; }
+.series-year h3 span { color: var(--muted); font-size: .9375rem; font-weight: 500; }
+.series-how { display: grid; gap: 0; margin: 0; border-top: 1px solid var(--line); }
+.series-how div { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.series-how dt { color: var(--arena-ink); font-weight: 600; }
+.series-how dd { margin: 0; color: var(--soft, #c9d4de); line-height: 1.6; }
+.series-table-wrap { overflow-x: auto; }
+.series-table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.series-table th, .series-table td { padding: 12px 14px 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.series-table thead th { color: var(--muted); font-size: .8125rem; font-weight: 500; }
+.series-table tbody th { color: var(--arena-ink); font-weight: 600; white-space: nowrap; }
+.series-table tbody th small { margin-left: 4px; color: var(--muted); font-weight: 400; }
+.series-table td a { color: var(--arena-ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.series-table td a:hover { border-color: var(--arena-accent); }
+.series-table .tier-dot { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--tier); vertical-align: middle; }
+.series-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 16px; }
+.series-tile { position: relative; display: block; aspect-ratio: 240 / 300; border-radius: 12px; overflow: hidden; background: var(--arena-raised); outline: 1px solid var(--line); outline-offset: -1px; color: var(--arena-ink); text-decoration: none; }
+.series-tile img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; transition: transform .35s var(--ease-out); }
+.series-tile span { position: absolute; inset: auto 0 0; display: grid; gap: 2px; padding: 40px 12px 12px; background: linear-gradient(to top, rgba(7, 17, 29, .96) 30%, rgba(7, 17, 29, 0)); }
+.series-tile b { font-size: 1rem; font-weight: 600; }
+.series-tile small { color: var(--muted); font-size: .8125rem; }
+.series-tile:hover img, .series-tile:focus-visible img { transform: scale(1.04); }
+.series-tile:hover { outline-color: var(--arena-accent); }
+.scard--expected .scard__img img { filter: grayscale(.55) brightness(.6); }
+.scard__flag { position: absolute; left: 8px; top: 8px; z-index: 1; padding: 3px 8px; border-radius: 6px; background: rgba(7, 17, 29, .82); color: var(--arena-accent); font-size: .75rem; font-weight: 600; }
+.skin-grid--next { grid-template-columns: repeat(auto-fill, minmax(156px, 200px)); }
+.series-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 32px 0 0; }
+.series-nav span { margin-right: 4px; color: var(--muted); font-size: .9375rem; }
+.series-nav a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; color: var(--arena-ink); font-size: .9375rem; text-decoration: none; }
+.series-nav a:hover { border-color: var(--arena-accent); }
+a.sheet__tag { text-decoration: none; }
+a.sheet__tag:hover { border-color: var(--arena-accent); color: var(--arena-ink); }
+@media (max-width: 640px) {
+  .series-how div { grid-template-columns: 1fr; gap: 4px; }
+  .series-stats { gap: 8px 20px; }
+  .series-tiles { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .skin-grid--next { grid-template-columns: repeat(2, 1fr); }
+}

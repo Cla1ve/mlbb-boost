@@ -15,7 +15,7 @@ language: en
 
 # Imperatrix Arashi
 
-GrandThe AspirantsLimited
+Grand[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)Limited
 
 How to get
 

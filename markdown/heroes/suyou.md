@@ -1,6 +1,6 @@
 ---
 title: "Су Ё MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,34% побед, тир B."
+description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,34% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/suyou.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Су Ё
 
-B
+A
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№29**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№26**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№8**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№5**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -73,7 +73,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ## Сборка на Су Ё
 
@@ -420,7 +420,7 @@ B
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир B, 29-е место из 133 героев и 9-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 2,1% матчей, 49,3% побед. В профессиональных матчах за месяц героя драфтуют в 24,1% катков.
+Тир A, 26-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 32,6% игр; в Мифической славе за 7 дней герой попадает в драфт 18,9% матчей (бан 2,1%) и выигрывает 49,3%.
 
 Какая сборка на Су Ё лучшая?
 

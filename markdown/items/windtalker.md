@@ -49,16 +49,16 @@ Windtalker
 -   [![](/images/heroes/obsidia.webp)Обсидия55,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,9%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/argus.webp)Аргус61,6%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/miya.webp)Мия55,8%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/irithel.webp)Иритель58,8%](https://boostmlbb.ru/heroes/irithel.html#build)
+-   [![](/images/heroes/argus.webp)Аргус61,6%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/layla.webp)Лейла54,7%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/julian.webp)Джулиан52,7%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/irithel.webp)Иритель58,8%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/natan.webp)Натан54,0%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,3%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,8%](https://boostmlbb.ru/heroes/zilong.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван57,4%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,8%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 
@@ -88,4 +88,4 @@ Windtalker
 
 Каким героям собирать «Говорящий с ветром»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Обсидия, Сан, Мелисса, Аргус, Мия и Иритель.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Обсидия, Сан, Мелисса, Мия, Аргус и Лейла.

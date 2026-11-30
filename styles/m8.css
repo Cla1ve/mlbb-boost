@@ -1,4 +1,4 @@
-/* Live M8 block on /news/m8-istanbul-world-road/. Uses the journal tokens (--j-*). */
+/* Live M8 block of the /m8/ section. Uses the journal tokens (--j-*), defined for the section in esports.css. */
 .m8hub { --through: #00ff9d; --playoff: #f2c14e; --box: 228px; --gap: 36px; --slot: 116px; padding-block: 8px 24px; }
 .m8hub *, .m8hub *::before, .m8hub *::after { box-sizing: border-box; }
 .m8hub [hidden] { display: none !important; }
@@ -170,6 +170,12 @@ img.tl { width: auto; max-width: var(--s, 24px); }
 
 /* ---------- match window ---------- */
 .m8-dialog { width: min(600px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid var(--j-line-strong); border-radius: 18px; background: var(--j-panel); color: var(--j-text); box-shadow: 0 24px 64px rgba(0, 0, 0, .5); }
+/* The site reset (main.css: * { margin: 0 }) removed the browser's margin: auto of a modal dialog and pinned the window to the
+   top left corner. A modal is centred on the screen; on phones it is a sheet at the bottom (see the media query). */
+.m8-dialog { margin: auto; inset: 0; }
+.m8-dialog[open] { animation: m8-dialog-in .18s ease-out; }
+@keyframes m8-dialog-in { from { opacity: 0; transform: translateY(8px) scale(.98); } }
+@media (prefers-reduced-motion: reduce) { .m8-dialog[open] { animation: none; } }
 .m8-dialog::backdrop { background: rgba(3, 10, 18, .72); }
 .m8-dialog__body { padding: 0 22px 22px; }
 .md-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 -22px; padding: 14px 14px 14px 22px; border-bottom: 1px solid var(--j-line); background: var(--j-panel); }
@@ -221,3 +227,11 @@ img.tl { width: auto; max-width: var(--s, 24px); }
 }
 @media (prefers-reduced-motion: reduce) { .ws, .mb { transition: none; } .ws:hover { transform: none; } }
 .st abbr { text-decoration: none; }
+
+/* Participant cards link to the team pages: the whole card is the link. */
+.tc { position: relative; }
+.tc__link { color: inherit; text-decoration: none; }
+.tc__link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.tc:has(.tc__link):hover { border-color: var(--j-line-strong); background: var(--j-raised); }
+.tc__link:focus-visible { outline: none; }
+.tc:has(.tc__link:focus-visible) { outline: 2px solid var(--j-accent); outline-offset: 2px; }

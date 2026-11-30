@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.52% win rate, tier B."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.52% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Angela
 
-B
+C
 
 ![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#37**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#12**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -436,7 +436,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier B, #37 of 133 heroes and #8 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 11.2% of matches, 49.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #48 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 30.4% of matches (banned in 11.2%) and wins 49.5%.
 
 What is the best build for Angela?
 

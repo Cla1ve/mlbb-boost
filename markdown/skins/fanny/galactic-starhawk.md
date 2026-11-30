@@ -17,7 +17,7 @@ language: ru
 
 Galactic Starhawk
 
-ЛегендарныйОграниченный
+[Легендарный](https://boostmlbb.ru/skins/legend.html)Ограниченный
 
 Как получить
 

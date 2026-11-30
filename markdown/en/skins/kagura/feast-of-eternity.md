@@ -15,7 +15,7 @@ language: en
 
 # Feast of Eternity
 
-LegendLimited
+[Legend](https://boostmlbb.ru/en/skins/legend.html)Limited
 
 How to get
 

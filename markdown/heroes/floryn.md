@@ -1,6 +1,6 @@
 ---
 title: "Флорин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 53,94% побед, тир B."
+description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 53,94% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/floryn.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Флорин
 
-B
+C
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№31**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№51**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -395,7 +395,7 @@ B
 
 Стоит ли брать Флорин в текущей мете?
 
-Тир B, 31-е место из 133 героев и 7-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,5% матчей, 53,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 51-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 27,0% матчей (бан 14,5%) и выигрывает 53,9%.
 
 Какая сборка на Флорин лучшая?
 

@@ -17,7 +17,7 @@ language: ru
 
 Guardian Battalion
 
-Звёздный участник
+[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)
 
 Как получить
 

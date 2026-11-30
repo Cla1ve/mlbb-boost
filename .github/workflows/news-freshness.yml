@@ -57,6 +57,17 @@ jobs:
         timeout-minutes: 10
         run: npm run heroes:pro
 
+      # M8 teams: roster, achievements, links and qualifier drafts from Liquipedia (about 25 requests, 2.6 s apart).
+      - name: Refresh M8 teams
+        continue-on-error: true
+        timeout-minutes: 8
+        run: node scripts/esports-teams.mjs
+
+      # Daily tier snapshot (tier and meta score per hero) for the "moved up / moved down" block of the tier list.
+      - name: Save the tier snapshot
+        continue-on-error: true
+        run: node scripts/tier-history.mjs
+
       # Builds, skills and teammates from the in-game Academy (Rone Arena API, ridwaanhall / RoneAI).
       # The script skips itself when the data is younger than 3 days; failures keep the previous file.
       - name: Refresh hero builds and skills
@@ -126,7 +137,7 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- '*.html' en guides markdown content/public-data.json content/heroes.json content/heroes-academy.json content/heroes-play.json content/m8.json content/skins.json images/esports images/mlbb images/skins skins patches content/patches images/patches images/heroes content/hero-builds.json content/hero-lore content/heroes-pending.json content/hero-art.json content/news/research/heroes content/site-pages.json content/translation-gaps.json js/prices.js js/review-stats.js js/i18n-seo.js .well-known llms.txt llms-full.txt news-sitemap.xml sitemap.xml news
+          git add -- '*.html' en guides markdown content/public-data.json content/heroes.json content/heroes-academy.json content/heroes-play.json content/m8.json content/esports content/pro-meta.json content/pro-meta content/tier-history.json content/skins.json images/esports images/mlbb images/skins skins patches content/patches images/patches images/heroes content/hero-builds.json content/hero-lore content/heroes-pending.json content/hero-art.json content/news/research/heroes content/site-pages.json content/translation-gaps.json js/prices.js js/review-stats.js js/i18n-seo.js .well-known llms.txt llms-full.txt news-sitemap.xml sitemap.xml news
           git commit -m "chore(site): refresh public data, hero statistics and generated pages"
           git push origin HEAD:main
           # GITHUB_TOKEN commits do not trigger the default Pages build.

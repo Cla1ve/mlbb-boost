@@ -29,11 +29,11 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№12**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№10**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№37**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№10**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№9**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -74,7 +74,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Харли
 
@@ -522,7 +522,7 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 45-е место из 133 героев и 10-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,8% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 26,5% катков.
+Тир B, 37-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 20,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,3% матчей (бан 0,8%) и выигрывает 48,7%.
 
 Какая сборка на Харли лучшая?
 

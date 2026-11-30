@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.65% win rate, tier A."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.65% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -11,9 +11,9 @@ language: en
 
 # Estes
 
-A
+B
 
-![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
+![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/mid.webp)Mid Lanepro
 
 Win rate
 
@@ -29,8 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#21**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#7**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#31**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -79,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Estes build
 
@@ -390,11 +391,11 @@ What is Estes’s win rate right now?
 
 What role and lane does Estes play?
 
-Support, played on roam.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (45%) of the hero's picks over 60 days.
 
 Is Estes strong in the current meta?
 
-Tier A, #21 of 133 heroes and #4 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 33.3% of matches, 52.6% win rate. In professional games over the last month the hero is drafted in 12.6% of them.
+Tier B, #31 of 133 heroes and #4 among supports. In professional games over the last month Estes is picked or banned in 11.5% of them; at Mythical Glory over 7 days the hero is in the draft of 39.5% of matches (banned in 33.3%) and wins 52.6%.
 
 What is the best build for Estes?
 

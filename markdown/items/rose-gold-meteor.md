@@ -59,8 +59,8 @@ Rose Gold Meteor
 -   [![](/images/heroes/aldous.webp)Алдос62,2%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,3%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,9%](https://boostmlbb.ru/heroes/zilong.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван57,4%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,9%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## Изменения в патчах
 

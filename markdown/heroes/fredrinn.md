@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,49% побед, тир C."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,49% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Фредрин
 
-C
+D
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№71**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№18**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди лесниковиз 38](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№30**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№16**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -484,7 +484,7 @@ C
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир C, 71-е место из 133 героев и 14-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,2% матчей, 52,5% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир D, 90-е место из 133 героев и 16-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,8% матчей (бан 1,2%) и выигрывает 52,5%.
 
 Какая сборка на Фредрина лучшая?
 

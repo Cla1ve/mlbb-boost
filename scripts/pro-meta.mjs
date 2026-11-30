@@ -15,7 +15,7 @@
 //    Game weight = tier of the tournament x recency (half-life 12 days).
 //
 // Usage: node scripts/pro-meta.mjs [--discover] [--force]
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -32,6 +32,8 @@ export const WINDOW_DAYS = 30;                           // only games played in
 const MIN_GAMES = 150;                                   // below this the prize threshold steps down
 const TIER_WEIGHT = { 1: 1, 2: 0.7, 3: 0.45 };           // S, A, B
 const HALF_LIFE_DAYS = 12;
+export const LANE_DAYS = 60;                             // horizon for the lanes heroes are played in
+export const LANES = ['exp', 'jungle', 'mid', 'gold', 'roam'];
 const SKIP_PAGE = /statistics|qualif|results|prize|teams|rosters/i;
 const EXCLUDE = /women|academy|collegiate|showmatch/i;
 const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
@@ -98,8 +100,10 @@ async function discover(today) {
   return [...found.values()].filter(item => !EXCLUDE.test(item.name)).sort((a, b) => b.end.localeCompare(a.end));
 }
 
-// "November 4, 2026 - 14:30 {{Abbr/ICT}}" -> "2026-11-04"
-function parseMatchDate(text) {
+// "November 4, 2026 - 14:30 {{Abbr/ICT}}" -> "2026-11-04"; some leagues (MPL PH, SG, KH) write "2026-09-18 - 13:00".
+export function parseMatchDate(text) {
+  const iso = String(text).match(/\b(20\d\d)-(\d{2})-(\d{2})\b/);
+  if (iso) return `${iso[1]}-${iso[2]}-${iso[3]}`;
   const match = String(text).match(/([A-Za-z]+)\s+(\d{1,2}),?\s+(20\d\d)/);
   if (!match) return null;
   const month = MONTH_NAMES.indexOf(match[1].toLowerCase());
@@ -221,10 +225,31 @@ async function main() {
     delete hero.wins;
   }
   if (unknown.size) console.warn(`pro-meta: unmatched hero names: ${[...unknown].join(', ')}`);
+  // Lanes: Liquipedia lists the five picks of a team by position (EXP, Jungle, Mid, Gold, Roam); checked 30.11.2026, 82-91%
+  // of picks of every tournament sit in the hero's usual slot. A longer horizon (every cached game of the last 60 days)
+  // keeps flex picks (Freya in the gold lane, Masha roaming) from flickering with a few games.
+  const laneCutoff = new Date(today.getTime() - LANE_DAYS * 864e5).toISOString().slice(0, 10);
+  const seen = new Set();
+  let laneGames = 0;
+  for (const file of (await readdir(CACHE_DIR)).filter(name => name.endsWith('.json'))) {
+    const entry = await readJson(path.join(CACHE_DIR, file));
+    for (const game of entry?.games || []) {
+      const key = game.d + game.p.join(',');
+      if (game.d < laneCutoff || game.d > todayIso || seen.has(key)) continue;
+      seen.add(key);
+      laneGames++;
+      game.p.forEach((name, index) => {
+        const slug = slugOf(name);
+        if (!slug) return;
+        const lanes = heroes[slug].lanes ||= {};
+        lanes[LANES[index % 5]] = (lanes[LANES[index % 5]] || 0) + 1;
+      });
+    }
+  }
   const unused = Object.values(heroes).filter(hero => hero.presence === 0).length;
   const output = {
     updated: today.toISOString(), source: 'Liquipedia Mobile Legends (CC BY-SA)', windowDays: WINDOW_DAYS, windowStart: cutoff, minPrize: prizeUsed,
-    games: windowGames.length, tournaments: chosen.map(item => ({ name: item.name, tier: item.tier, prize: item.prize, end: item.end, games: item.games })), unused, heroes
+    games: windowGames.length, laneDays: LANE_DAYS, laneGames, tournaments: chosen.map(item => ({ name: item.name, tier: item.tier, prize: item.prize, end: item.end, games: item.games })), unused, heroes
   };
   await writeFile(OUT, JSON.stringify(output, null, 1) + '\n');
   console.log(`pro-meta: ${windowGames.length} games from ${chosen.length} tournaments since ${cutoff}, ${unused} heroes never drafted`);

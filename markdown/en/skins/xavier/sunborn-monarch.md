@@ -15,7 +15,7 @@ language: en
 
 # Sunborn Monarch
 
-Collector
+[Collector](https://boostmlbb.ru/en/skins/collector.html)
 
 How to get
 

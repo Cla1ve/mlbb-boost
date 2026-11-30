@@ -1,6 +1,6 @@
 ---
 title: "Wishing Lantern MLBB: 2,250 gold, recipe and effect | MLBB Boost"
-description: "Wishing Lantern in Mobile Legends: +75 Magic Power, +400 Mana, +10% Cooldown Reduction. Unique passive Butterfly Goddess. Builds from Magic Wand, Book of Sages and Power Crystal. Built by Valir, Selena and Lylia."
+description: "Wishing Lantern in Mobile Legends: +75 Magic Power, +400 Mana, +10% Cooldown Reduction. Unique passive Butterfly Goddess. Builds from Magic Wand, Book of Sages and Power Crystal. Built by Valir, Lylia and Selena."
 canonical: https://boostmlbb.ru/en/items/wishing-lantern.html
 language: en
 ---
@@ -45,12 +45,12 @@ Parts cost 1,490, assembly adds 760 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/valir.webp)Valir59.4%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Lylia52.2%](https://boostmlbb.ru/en/heroes/lylia.html#build)
+-   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/gord.webp)Gord55.8%](https://boostmlbb.ru/en/heroes/gord.html#build)
--   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 -   [![](/images/heroes/aurora.webp)Aurora53.9%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
 
@@ -80,4 +80,4 @@ What does Wishing Lantern give?
 
 Which heroes build Wishing Lantern?
 
-It is in the popular ranked builds of 7 heroes, among them Valir, Selena, Lylia, Cecilion, Gord and Nana.
+It is in the popular ranked builds of 7 heroes, among them Valir, Lylia, Selena, Cecilion, Gord and Aurora.

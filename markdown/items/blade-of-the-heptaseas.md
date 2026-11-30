@@ -1,6 +1,6 @@
 ---
 title: "Клинок семи морей в MLBB: цена 1950, сборка и эффект | MLBB Boost"
-description: "Клинок семи морей (Blade of the Heptaseas) в Mobile Legends: +15 физическое проникновение, +70 физическая атака, +250 оз. Пассивка «Засада». Собирается из: Молот гнева и Топор великана. Собирают Нолан, Фанни и Броуди."
+description: "Клинок семи морей (Blade of the Heptaseas) в Mobile Legends: +15 физическое проникновение, +70 физическая атака, +250 оз. Пассивка «Засада». Собирается из: Молот гнева и Топор великана. Собирают Нолан, Фанни и Чу."
 canonical: https://boostmlbb.ru/items/blade-of-the-heptaseas.html
 language: ru
 ---
@@ -49,12 +49,12 @@ Blade of the Heptaseas
 
 -   [![](/images/heroes/nolan.webp)Нолан52,1%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни48,0%](https://boostmlbb.ru/heroes/fanny.html#build)
--   [![](/images/heroes/brody.webp)Броуди53,3%](https://boostmlbb.ru/heroes/brody.html#build)
 -   [![](/images/heroes/chou.webp)Чу51,2%](https://boostmlbb.ru/heroes/chou.html#build)
+-   [![](/images/heroes/brody.webp)Броуди53,3%](https://boostmlbb.ru/heroes/brody.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус60,9%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/benedetta.webp)Бенедетта54,0%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт52,0%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/benedetta.webp)Бенедетта54,0%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья60,5%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь53,7%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака57,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
@@ -87,4 +87,4 @@ Blade of the Heptaseas
 
 Каким героям собирать «Клинок семи морей»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Броуди, Чу, Дариус и Алдос.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Чу, Броуди, Дариус и Хелкарт.

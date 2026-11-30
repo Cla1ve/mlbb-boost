@@ -1,6 +1,6 @@
 ---
 title: "Кровавые крылья в MLBB: цена 2100, сборка и эффект | MLBB Boost"
-description: "Кровавые крылья (Blood Wings) в Mobile Legends: +90 магическая сила. Пассивка «Защита». Собирается из: Волшебная палочка ×2. Собирают Эйдора, Гвиневра и Валентина."
+description: "Кровавые крылья (Blood Wings) в Mobile Legends: +90 магическая сила. Пассивка «Защита». Собирается из: Волшебная палочка ×2. Собирают Эйдора, Валентина и Гвиневра."
 canonical: https://boostmlbb.ru/items/blood-wings.html
 language: ru
 ---
@@ -45,12 +45,12 @@ Blood Wings
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/eudora.webp)Эйдора54,1%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/guinevere.webp)Гвиневра56,2%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина52,2%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/guinevere.webp)Гвиневра56,2%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора54,7%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша53,0%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
 
@@ -80,4 +80,4 @@ Blood Wings
 
 Каким героям собирать «Кровавые крылья»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Эйдора, Гвиневра, Валентина, Нана, Аврора и Фаша.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Эйдора, Валентина, Гвиневра, Аврора, Фаша и Матильда.

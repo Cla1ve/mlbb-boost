@@ -15,7 +15,7 @@ language: en
 
 # Magitech Wraith
 
-StarLightLimited
+[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)Limited
 
 How to get
 

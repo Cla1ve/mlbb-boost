@@ -53,8 +53,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/carmilla.webp)Carmilla57.3%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/gloo.webp)Gloo57.2%](https://boostmlbb.ru/en/heroes/gloo.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/balmond.webp)Balmond53.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 -   [![](/images/heroes/baxia.webp)Baxia54.5%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond53.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 
 ## Story
 
@@ -84,4 +84,4 @@ What does Cursed Helmet give?
 
 Which heroes build Cursed Helmet?
 
-It is in the popular ranked builds of 5 heroes, among them Carmilla, Gloo, Khufra, Balmond and Baxia.
+It is in the popular ranked builds of 5 heroes, among them Carmilla, Gloo, Khufra, Baxia and Balmond.

@@ -60,7 +60,11 @@
   }
 
   function renderTable(matches) {
-    const compare = sort === 'name' ? (a, b) => collator.compare(a.name, b.name) : (a, b) => Number(a[sort]) - Number(b[sort]);
+    // Sorting by tier keeps tiers together (S, then A…), the place in the list orders heroes inside a tier.
+    const tierOrder = 'SABCD';
+    const compare = sort === 'name' ? (a, b) => collator.compare(a.name, b.name)
+      : sort === 'rank' ? (a, b) => tierOrder.indexOf(a.tier) - tierOrder.indexOf(b.tier) || Number(a.rank) - Number(b.rank)
+      : (a, b) => Number(a[sort]) - Number(b[sort]);
     matches.sort((a, b) => (ascending ? 1 : -1) * compare(a, b) || Number(a.rank) - Number(b.rank));
     const fragment = document.createDocumentFragment();
     for (const entry of matches) {

@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№76**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№15**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№20**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№70**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -73,7 +73,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ## Сборка на Хильду
 
@@ -429,7 +429,7 @@ C
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир C, 76-е место из 133 героев и 15-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 4,4% матчей, 48,6% побед. В профессиональных матчах за месяц героя драфтуют в 2,4% катков.
+Тир C, 70-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 4,4%) и выигрывает 48,6%.
 
 Какая сборка на Хильду лучшая?
 

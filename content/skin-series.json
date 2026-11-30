@@ -1,0 +1,7 @@
+{
+  "note": "Skins announced in leaks but not in the game yet. A card disappears by itself once the skin is in content/skins.json (same hero, same series, released in that month or later). Update monthly.",
+  "expected": [
+    { "series": "collector", "hero": "lylia", "en": "Dragon Charmer", "ru": "Заклинательница драконов", "month": "2026-12" },
+    { "series": "starlight", "hero": "suyou", "en": "Frostblade Duelist", "ru": "Дуэлянт ледяного клинка", "month": "2026-12" }
+  ]
+}

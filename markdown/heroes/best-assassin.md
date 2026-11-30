@@ -1,6 +1,6 @@
 ---
 title: "Лучшие убийцы MLBB: рейтинг на ноябрь 2026 | MLBB Boost"
-description: "Рейтинг убийц Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Нолан, Хирара и Пакито."
+description: "Рейтинг убийц Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Хирара, Нолан и Пакито."
 canonical: https://boostmlbb.ru/heroes/best-assassin.html
 language: ru
 ---
@@ -13,67 +13,13 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Нолан, Хирара и Пакито. Нолан: 50,6% побед и бан в 43,1% матчей Мифической славы за 7 дней. В списке 29 героев, из них 4 в тире S или A.
+Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 49,5% побед и бан в 84,2% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
-[![](/images/heroes/art/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html)
-
-1
-
-### [Нолан](https://boostmlbb.ru/heroes/nolan.html)
-
-S
-
-Победы
-
-50,6%
-
-Выбор
-
-2,3%
-
-Баны
-
-43,1%
-
-[
-
-![](/images/mlbb/items/3009.webp)
-
-Удар охотника
-
-
-
-](https://boostmlbb.ru/items/hunter-strike.html)[
-
-![](/images/mlbb/items/3007.webp)
-
-Клинок семи морей
-
-
-
-](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)[
-
-![](/images/mlbb/items/3001.webp)
-
-Злобный рык
-
-
-
-](https://boostmlbb.ru/items/malefic-roar.html)
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
 [![](/images/heroes/art/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html)
 
-2
+1
 
 ### [Хирара](https://boostmlbb.ru/heroes/hirara.html)
 
@@ -125,13 +71,67 @@ S
 
 Возмездие
 
+[![](/images/heroes/art/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html)
+
+2
+
+### [Нолан](https://boostmlbb.ru/heroes/nolan.html)
+
+S
+
+Победы
+
+50,6%
+
+Выбор
+
+2,3%
+
+Баны
+
+43,1%
+
+[
+
+![](/images/mlbb/items/3009.webp)
+
+Удар охотника
+
+
+
+](https://boostmlbb.ru/items/hunter-strike.html)[
+
+![](/images/mlbb/items/3007.webp)
+
+Клинок семи морей
+
+
+
+](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)[
+
+![](/images/mlbb/items/3001.webp)
+
+Злобный рык
+
+
+
+](https://boostmlbb.ru/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 [![](/images/heroes/art/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html)
 
 3
 
 ### [Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
-A
+S
 
 Победы
 
@@ -199,20 +199,6 @@ A
 
 1
 
-[![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
-
-S
-
-50,6%
-
-2,3%
-
-43,1%
-
-77,7%
-
-2
-
 [![](/images/heroes/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)
 
 S
@@ -223,13 +209,27 @@ S
 
 84,2%
 
-60,1%
+63,0%
+
+2
+
+[![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+
+S
+
+50,6%
+
+2,3%
+
+43,1%
+
+76,5%
 
 3
 
 [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
-A
+S
 
 50,1%
 
@@ -237,9 +237,37 @@ A
 
 10,0%
 
-66,2%
+67,6%
 
 4
+
+[![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+
+A
+
+43,0%
+
+0,8%
+
+1,6%
+
+49,8%
+
+5
+
+[![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
+
+A
+
+49,3%
+
+1,7%
+
+2,1%
+
+32,6%
+
+6
 
 [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 
@@ -251,65 +279,9 @@ A
 
 3,3%
 
-35,9%
-
-5
-
-[![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
-
-B
-
-49,3%
-
-1,7%
-
-2,1%
-
-24,1%
-
-6
-
-[![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
-
-B
-
-43,0%
-
-0,8%
-
-1,6%
-
-46,6%
+31,4%
 
 7
-
-[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
-
-B
-
-53,7%
-
-0,9%
-
-14,6%
-
-3,4%
-
-8
-
-[![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
-
-B
-
-48,7%
-
-2,1%
-
-5,8%
-
-4,6%
-
-9
 
 [![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
@@ -321,9 +293,9 @@ B
 
 3,1%
 
-17,4%
+18,4%
 
-10
+8
 
 [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 
@@ -335,79 +307,37 @@ B
 
 0,8%
 
-26,5%
+20,4%
 
-11
+9
 
-[![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
-
-B
-
-51,7%
-
-0,9%
-
-0,7%
-
-—
-
-12
-
-[![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
-
-B
-
-48,9%
-
-0,9%
-
-5,5%
-
-—
-
-13
-
-[![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
-
-B
-
-51,2%
-
-0,9%
-
-1,9%
-
-—
-
-14
-
-[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
-
-B
-
-48,9%
-
-1,2%
-
-1,9%
-
-—
-
-15
-
-[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 
 C
 
-48,5%
+48,7%
 
-1,1%
+2,1%
 
-1,4%
+5,8%
 
-1,5%
+3,9%
 
-16
+10
+
+[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+
+C
+
+53,7%
+
+0,9%
+
+14,6%
+
+3,0%
+
+11
 
 [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
@@ -419,23 +349,51 @@ C
 
 1,0%
 
-6,9%
+5,4%
 
-17
+12
 
-[![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 C
 
-49,2%
-
-0,8%
+48,5%
 
 1,1%
 
+1,4%
+
+1,1%
+
+13
+
+[![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+
+C
+
+48,9%
+
+0,9%
+
+5,5%
+
 —
 
-18
+14
+
+[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+
+C
+
+48,9%
+
+1,2%
+
+1,9%
+
+—
+
+15
 
 [![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
@@ -447,27 +405,55 @@ C
 
 0,6%
 
-2,2%
+2,6%
 
-19
+16
 
-[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 C
 
-51,7%
+51,2%
+
+0,9%
+
+1,9%
 
 0,5%
 
-0,3%
+17
+
+[![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+
+D
+
+51,7%
+
+0,9%
+
+0,7%
+
+—
+
+18
+
+[![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+
+D
+
+49,2%
 
 0,8%
 
-20
+1,1%
+
+—
+
+19
 
 [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
-C
+D
 
 49,3%
 
@@ -477,31 +463,45 @@ C
 
 —
 
-21
-
-[![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
-
-C
-
-49,3%
-
-0,6%
-
-0,3%
-
-—
-
-22
+20
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
-C
+D
 
 46,8%
 
 0,5%
 
 2,4%
+
+—
+
+21
+
+[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+D
+
+51,7%
+
+0,5%
+
+0,3%
+
+0,6%
+
+22
+
+[![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
+
+D
+
+49,3%
+
+0,6%
+
+0,3%
 
 —
 
@@ -523,7 +523,7 @@ D
 
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
-C
+D
 
 49,9%
 
@@ -537,7 +537,7 @@ C
 
 [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
-C
+D
 
 49,4%
 
@@ -559,37 +559,9 @@ D
 
 0,2%
 
-0,9%
+0,7%
 
 27
-
-[![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
-
-C
-
-44,8%
-
-0,3%
-
-0,3%
-
-—
-
-28
-
-[![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
-
-C
-
-42,2%
-
-0,5%
-
-0,2%
-
-0,5%
-
-29
 
 [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
@@ -602,6 +574,34 @@ D
 0,2%
 
 0,9%
+
+28
+
+[![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
+
+D
+
+42,2%
+
+0,5%
+
+0,2%
+
+0,4%
+
+29
+
+[![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+
+D
+
+44,8%
+
+0,3%
+
+0,3%
+
+—
 
 ## Что собирают чаще всего
 
@@ -644,7 +644,7 @@ D
 
 Кто лучший убийца в MLBB сейчас?
 
-Нолан: тир S, 50,6% побед, бан в 43,1% матчей Мифической славы за 7 дней. Следом идут Хирара и Пакито. Данные на 29 ноября 2026 года.
+Хирара: тир S, 49,5% побед, бан в 84,2% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 29 ноября 2026 года.
 
 Что выбрать новичку среди убийц?
 

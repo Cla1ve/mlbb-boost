@@ -1,6 +1,6 @@
 ---
 title: "Сияющая броня в MLBB: цена 1880, сборка и эффект | MLBB Boost"
-description: "Сияющая броня (Radiant Armor) в Mobile Legends: +950 оз, +40 магическая защита, +12 регенерация оз. Пассивка «Святое благословение». Собирается из: Роба тишины, Плащ сопротивления магии и Исцеляющее ожерелье. Собирают Атлас, Уранус и Тигрил."
+description: "Сияющая броня (Radiant Armor) в Mobile Legends: +950 оз, +40 магическая защита, +12 регенерация оз. Пассивка «Святое благословение». Собирается из: Роба тишины, Плащ сопротивления магии и Исцеляющее ожерелье. Собирают Атлас, Уранус и Гатоткача."
 canonical: https://boostmlbb.ru/items/radiant-armor.html
 language: ru
 ---
@@ -49,12 +49,12 @@ Radiant Armor
 
 -   [![](/images/heroes/atlas.webp)Атлас52,2%](https://boostmlbb.ru/heroes/atlas.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус57,0%](https://boostmlbb.ru/heroes/uranus.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил49,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача50,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
--   [![](/images/heroes/edith.webp)Эдит60,5%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил49,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
 -   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/lolita.webp)Лолита60,5%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/edith.webp)Эдит60,5%](https://boostmlbb.ru/heroes/edith.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий54,5%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита60,5%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История
 
@@ -84,4 +84,4 @@ Radiant Armor
 
 Каким героям собирать «Сияющая броня»?
 
-Предмет есть в популярных сборках 8 героев в рейтинге, среди них Атлас, Уранус, Тигрил, Гатоткача, Эдит и Грок.
+Предмет есть в популярных сборках 8 героев в рейтинге, среди них Атлас, Уранус, Гатоткача, Тигрил, Грок и Эдит.

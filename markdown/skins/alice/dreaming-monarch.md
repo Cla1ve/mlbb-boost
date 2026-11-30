@@ -17,7 +17,7 @@ language: ru
 
 Dreaming Monarch
 
-КоллекционныйОграниченный
+[Коллекционный](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

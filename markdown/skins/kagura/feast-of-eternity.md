@@ -17,7 +17,7 @@ language: ru
 
 Feast of Eternity
 
-ЛегендарныйОграниченный
+[Легендарный](https://boostmlbb.ru/skins/legend.html)Ограниченный
 
 Как получить
 

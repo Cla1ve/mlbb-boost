@@ -1,6 +1,6 @@
 ---
 title: "Golden Staff MLBB: 2,000 gold, recipe and effect | MLBB Boost"
-description: "Golden Staff in Mobile Legends: +55 Physical Attack, +15% Attack Speed. Unique passive Swift. Builds from Regular Spear and Dagger ×2. Built by Freya, Sun and Hanabi."
+description: "Golden Staff in Mobile Legends: +55 Physical Attack, +15% Attack Speed. Unique passive Swift. Builds from Regular Spear and Dagger ×2. Built by Freya, Sun and Claude."
 canonical: https://boostmlbb.ru/en/items/golden-staff.html
 language: en
 ---
@@ -52,12 +52,12 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/freya.webp)Freya59.9%](https://boostmlbb.ru/en/heroes/freya.html#build)
 -   [![](/images/heroes/sun.webp)Sun58.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/melissa.webp)Melissa54.2%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.4%](https://boostmlbb.ru/en/heroes/claude.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa54.2%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov55.4%](https://boostmlbb.ru/en/heroes/moskov.html#build)
--   [![](/images/heroes/minsitthar.webp)Minsitthar58.8%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie56.0%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar58.8%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo53.8%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 
 ## Story
@@ -88,4 +88,4 @@ What does Golden Staff give?
 
 Which heroes build Golden Staff?
 
-It is in the popular ranked builds of 9 heroes, among them Freya, Sun, Hanabi, Melissa, Claude and Moskov.
+It is in the popular ranked builds of 9 heroes, among them Freya, Sun, Claude, Melissa, Hanabi and Moskov.

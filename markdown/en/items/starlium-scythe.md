@@ -1,6 +1,6 @@
 ---
 title: "Starlium Scythe MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Starlium Scythe in Mobile Legends: +75 Magic Power, +10% Cooldown Reduction, +8% Hybrid Lifesteal. Unique passive Crisis. Builds from Azure Blade, Magic Wand and Book of Sages. Built by Selena, Karina and Harith."
+description: "Starlium Scythe in Mobile Legends: +75 Magic Power, +10% Cooldown Reduction, +8% Hybrid Lifesteal. Unique passive Crisis. Builds from Azure Blade, Magic Wand and Book of Sages. Built by Selena, Harith and Karina."
 canonical: https://boostmlbb.ru/en/items/starlium-scythe.html
 language: en
 ---
@@ -48,8 +48,8 @@ Parts cost 1,870, assembly adds 250 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/karina.webp)Karina56.2%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/harith.webp)Harith55.3%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/karina.webp)Karina56.2%](https://boostmlbb.ru/en/heroes/karina.html#build)
 
 ## Patch changes
 
@@ -103,4 +103,4 @@ What does Starlium Scythe give?
 
 Which heroes build Starlium Scythe?
 
-It is in the popular ranked builds of 3 heroes, among them Selena, Karina and Harith.
+It is in the popular ranked builds of 3 heroes, among them Selena, Harith and Karina.

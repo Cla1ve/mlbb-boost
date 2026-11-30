@@ -30,21 +30,34 @@ const LANE_SHORT = { 'EXP Lane': ['Опыт', 'EXP'], 'Gold Lane': ['Золот�
 const ROLE_HUB = { Tank: ['Лучшие танки', 'Best tanks'], Fighter: ['Лучшие бойцы', 'Best fighters'], Assassin: ['Лучшие убийцы', 'Best assassins'], Mage: ['Лучшие маги', 'Best mages'], Marksman: ['Лучшие стрелки', 'Best marksmen'], Support: ['Лучшая поддержка', 'Best supports'] };
 const TIERS = ['S', 'A', 'B', 'C', 'D'];
 
-// Tier = how contested a hero is in current drafts. Two sources:
-// 1. Professional games of the last 30 days (content/pro-meta.json: tournaments from $10,000 prize pools, every game
-//    dated on its own). "Presence" is the share of games in which the hero was picked or banned. It is the largest single weight, but half at most:
-//    what the pros draft is the meta, and a hero nobody drafted in professional play cannot be in the top tiers.
-// 2. Ranked games of the last 7 days in Mythical Glory (official MOONTON statistics): presence = 10 * pick + ban, because a
-//    pick rate is a share of all picks (ten per match) and a ban rate is a share of matches, plus the win rate pulled toward
-//    50% when a hero is rarely picked.
-// Without professional data the ranked numbers alone are used (60% presence, 40% win rate).
-export const TIER_WEIGHTS = { pro: 0.5, rankedPresence: 0.38, rankedWin: 0.12 };
-export const PRO_CURVE = 1;   // presence counts as it is: 5% is 5%, no boost for rarely drafted heroes
-// S needs both sources to agree (about the top 8%).
-export const TIER_CUTS = [['S', 1.85], ['A', 0.5], ['B', -0.35], ['C', -1.1]];
-// The mirror of the "not drafted by pros: at most B" rule: a hero almost nobody plays (under a third of the average pick rate in
-// ranked Glory and under 3% in pro drafts) is D, whatever its win rate. The cut-off alone would put a hero played by thousands (Lancelot, 42% wins) next to one nobody plays (Baxia, 0.05%).
-export const RARE_PICK = 0.25, RARE_PRO = 3;
+// Tier = how contested a hero is in current drafts ("meta"), one rule for every hero, no per-hero values and no caps.
+// Both sources measure the same thing on the same scale, the share of drafts in which the hero was picked or banned:
+// 1. Tournaments: professional games of the last 30 days (content/pro-meta.json: tournaments from $10,000 prize pools,
+//    every game dated on its own, weighted by tournament tier and freshness).
+// 2. Ranked: the last 7 days in Mythical Glory, Immortal included (official MOONTON statistics). A pick rate there is a share
+//    of all picks (ten per match) and a ban rate is a share of matches, so 10 * pick + ban is the share of matches in which
+//    the hero was in the draft.
+// Meta = 65% tournaments + 35% ranked: what the pros draft weighs more, so a hero the pros never draft tops out at A.
+// With fewer than 150 tournament games in the window the tournament share shrinks toward the ranked one.
+// The win rate only nudges the result: below 48% it takes off up to 8 points (less when the pros draft the hero, since a low
+// ranked win rate of a pro staple is about difficulty, not strength), above 52% it adds up to 4.
+// Tiers halve: S is drafted in at least half of the games, A in a quarter, B in an eighth, C from 4%, D almost never.
+export const TIER_WEIGHTS = { pro: 0.65, ranked: 0.35 };
+export const PRO_FULL_GAMES = 150;
+export const TIER_CUTS = [['S', 50], ['A', 25], ['B', 12.5], ['C', 4]];
+export const WIN_NUDGE = { low: 48, perPoint: 2, maxDown: 8, proImmune: 30, high: 52, maxUp: 4 };
+// A lane the pros play the hero in, beyond the official ones: at least 8 picks in that slot over the last 60 days and a
+// quarter of the hero's picks (Freya in the gold lane, Masha roaming).
+export const PRO_LANE = { picks: 8, share: 0.25 };
+const LANE_KEYS = { exp: 'EXP Lane', jungle: 'Jungle', mid: 'Mid Lane', gold: 'Gold Lane', roam: 'Roam' };
+export function proLanes(hero) {
+  const lanes = hero.pro?.lanes || {};
+  const total = Object.values(lanes).reduce((sum, value) => sum + value, 0);
+  return Object.entries(lanes).filter(([, count]) => count >= PRO_LANE.picks && count / total >= PRO_LANE.share)
+    .sort((a, b) => b[1] - a[1]).map(([key, count]) => ({ lane: LANE_KEYS[key], share: Math.round(count / total * 100) }));
+}
+// Official lanes plus the lanes the pros actually play the hero in: the lane filter and the lane lists use this.
+export const metaLanes = hero => [...new Set([...(hero.lanes || []), ...proLanes(hero).map(item => item.lane)])];
 // Ranks of the official statistics page (the 7-day tables). Glory is the top bracket and includes Immortal players;
 // "top" is the mean of Mythic, Honor and Glory. Glory is the default: it is where drafts are contested hardest.
 export const RANKS = [
@@ -60,35 +73,31 @@ export const DEFAULT_RANK = 'glory';
 const base30 = hero => ({ win: hero.win, pick: hero.pick, ban: hero.ban });
 export const statsOf = (hero, key = DEFAULT_RANK) => (key === 'top' ? hero.top : hero.r7?.[key]) || hero.top || base30(hero);
 const meta = hero => statsOf(hero);
-export function rateHeroes(list, key = DEFAULT_RANK) {
-  const meta = hero => statsOf(hero, key);
-  const mean = values => values.reduce((sum, value) => sum + value, 0) / values.length;
-  const deviation = values => { const m = mean(values); return Math.sqrt(mean(values.map(value => (value - m) ** 2))) || 1; };
-  const z = values => values.map(value => (value - mean(values)) / deviation(values));
-  const ranked = list.map(hero => { const m = meta(hero); return 10 * m.pick + m.ban; });
-  const win = list.map(hero => { const m = meta(hero); return 50 + (m.win - 50) * (m.pick / (m.pick + 0.3)); });
-  const hasPro = list.some(hero => hero.pro?.presence > 0);
-  const proPresence = list.map(hero => hero.pro?.presence || 0);
-  const zr = z(ranked.map(Math.sqrt)), zw = z(win), zp = z(proPresence.map(value => (value / 100) ** PRO_CURVE));
-  const raw = list.map((_, i) => hasPro
-    ? TIER_WEIGHTS.pro * zp[i] + TIER_WEIGHTS.rankedPresence * zr[i] + TIER_WEIGHTS.rankedWin * zw[i]
-    : 0.6 * zr[i] + 0.4 * zw[i]);
-  const center = mean(raw), spread = deviation(raw);
-  const order = ['S', 'A', 'B', 'C', 'D'];
-  const rated = list.map((hero, i) => {
-    const zScore = (raw[i] - center) / spread;
-    let tier = (TIER_CUTS.find(([, cut]) => zScore >= cut) || ['D'])[0];
-    // A hero the pros did not draft at all in the window is not the meta, whatever the ranked numbers say: at most B.
-    if (hasPro && !proPresence[i] && order.indexOf(tier) < order.indexOf('B')) tier = 'B';
-    if (meta(hero).pick < RARE_PICK && proPresence[i] < RARE_PRO) tier = 'D';
-    return { ...hero, winRank: hero.rank, presence: Math.round(ranked[i] * 10) / 10, proPresence: proPresence[i], z: zScore, score: Math.max(1, Math.min(99, Math.round(50 + 15 * zScore))), tier };
+// Ranked draft share: 10 * pick + ban (a pick rate is a share of all ten picks of a match, a ban rate a share of matches).
+export const rankedDraft = (hero, key = DEFAULT_RANK) => { const m = statsOf(hero, key); return Math.min(100, 10 * m.pick + m.ban); };
+export function rateHeroes(list, key = DEFAULT_RANK, proGames = list.proGames) {
+  const games = proGames ?? (list.some(hero => hero.pro?.presence > 0) ? PRO_FULL_GAMES : 0);
+  const proWeight = TIER_WEIGHTS.pro * Math.min(1, games / PRO_FULL_GAMES);
+  const rated = list.map(hero => {
+    const m = statsOf(hero, key);
+    const ranked = rankedDraft(hero, key);
+    const pro = hero.pro?.presence || 0;
+    // The win rate of a rarely picked hero says little: pull it toward 50% by how often the hero is picked.
+    const win = 50 + (m.win - 50) * (m.pick / (m.pick + 0.3));
+    let nudge = 0;
+    if (win < WIN_NUDGE.low) nudge = -Math.min(WIN_NUDGE.maxDown, (WIN_NUDGE.low - win) * WIN_NUDGE.perPoint) * (1 - Math.min(pro, WIN_NUDGE.proImmune) / WIN_NUDGE.proImmune);
+    else if (win > WIN_NUDGE.high) nudge = Math.min(WIN_NUDGE.maxUp, win - WIN_NUDGE.high);
+    const score = Math.max(0, proWeight * pro + (1 - proWeight) * ranked + nudge);
+    const tier = (TIER_CUTS.find(([, cut]) => score >= cut) || ['D'])[0];
+    return { ...hero, winRank: hero.rank, presence: Math.round(ranked * 10) / 10, proPresence: pro, score: Math.round(score * 10) / 10, nudge: Math.round(nudge * 10) / 10, tier, metaLanes: metaLanes(hero), proLaneShares: proLanes(hero) };
   });
-  const sorted = [...rated].sort((a, b) => b.z - a.z || a.winRank - b.winRank);
+  // The order follows the score, so a table sorted by tier never mixes tiers.
+  const sorted = [...rated].sort((a, b) => b.score - a.score || b.proPresence - a.proPresence || a.winRank - b.winRank);
   sorted.forEach((hero, index) => { hero.rank = index + 1; });
   return sorted;
 }
 
-export function heroGuides(data, academy = null, storyFallbacks = {}, { play = null, comboRu = {}, cases = {}, skins = null, patches = null, fullBuilds = null, catalogItems = null, lore = null } = {}) {
+export function heroGuides(data, academy = null, storyFallbacks = {}, { play = null, comboRu = {}, cases = {}, skins = null, patches = null, fullBuilds = null, catalogItems = null, lore = null, tierHistory = null } = {}) {
   const heroes = rateHeroes(data.heroes);
   const acad = academy?.heroes || {};
   const dict = academy || { items: {}, spells: {}, talents: {}, emblems: {} };
@@ -97,6 +106,10 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
   const statsStamp = data.recentUpdated && hasTop ? data.recentUpdated : data.updated;
   const [year, month, day] = dayOf(statsStamp);
   const longDate = lang => lang === 'en' ? `${day} ${MONTHS_EN[month - 1]} ${year}` : `${day} ${MONTHS_RU[month - 1]} ${year} года`;
+  // "ноябрь 2026" / "November 2026": the month of the statistics, for the meta title.
+  const MONTHS_RU_NOM = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
+  const persons = n => `${n} ${n % 10 === 1 && n % 100 !== 11 ? 'персонаж' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'персонажа' : 'персонажей'}`;
+  const metaMonth = lang => lang === 'en' ? `${MONTHS_EN[month - 1]} ${year}` : `${MONTHS_RU_NOM[month - 1]} ${year}`;
   const shortDate = lang => lang === 'en' ? `${day} ${MONTHS_EN[month - 1]}` : `${day} ${MONTHS_RU[month - 1]}`;
   const statsDay = statsStamp.slice(0, 10);
   const updated = statsDay > UPDATED ? statsDay : UPDATED;
@@ -281,6 +294,21 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     const join = (list, lang) => list.length > 1 ? `${list.slice(0, -1).join(', ')} ${lang === 'en' ? 'and' : 'и'} ${list.at(-1)}` : list[0];
     const roleRank = role => withRole(role).findIndex(item => item.slug === hero.slug) + 1;
     const laneAt = { 'EXP Lane': ['на линии опыта', 'in the EXP Lane'], 'Gold Lane': ['на линии золота', 'in the Gold Lane'], 'Mid Lane': ['на средней линии', 'in the Mid Lane'], Jungle: ['в лесу', 'in the jungle'], Roam: ['в роуме', 'on roam'] };
+    // Lanes the pros play the hero in besides the official ones (Freya in the gold lane).
+    const proLaneText = (item, lang) => {
+      const extra = item.proLaneShares.filter(entry => !item.lanes.includes(entry.lane));
+      if (!extra.length) return '';
+      const list = extra.map(entry => `${laneAt[entry.lane][lang === 'en' ? 1 : 0]} (${entry.share}%)`);
+      return lang === 'en' ? ` In professional games the hero also goes ${list.join(' and ')} of the hero's picks over 60 days.` : ` В турнирах героя ставят ещё и ${list.join(' и ')} — доля от всех выходов героя за 60 дней.`;
+    };
+    // The tier in numbers: the two draft shares it is made of and the win rate.
+    const metaText = (item, lang) => {
+      const m = meta(item);
+      const proPart = item.pro && heroes.some(other => other.pro?.presence > 0);
+      return lang === 'en'
+        ? `Tier ${item.tier}, #${item.rank} of ${heroes.length} heroes and #${roleRank(item.roles[0])} among ${ROLE[item.roles[0]].enPlural}.${proPart ? ` In professional games over the last month ${item.en} is picked or banned in ${pct1(item.proPresence, 'en')} of them;` : ''} ${(proPart ? (text => text) : capital)(hasTop ? `${rankIn('en')} over 7 days` : 'in ranked')} the hero is in the draft of ${pct1(item.presence, 'en')} of matches (banned in ${pct1(m.ban, 'en')}) and wins ${pct1(m.win, 'en')}.`
+        : `Тир ${item.tier}, ${item.rank}-е место из ${heroes.length} героев и ${roleRank(item.roles[0])}-е среди ${ROLE[item.roles[0]].gen}.${proPart ? ` В турнирах за последний месяц ${acc(item)} берут или банят в ${pct1(item.proPresence, 'ru')} игр;` : ''} ${(proPart ? (text => text) : capital)(hasTop ? `${rankIn('ru')} за 7 дней` : 'в рейтинге')} герой попадает в драфт ${pct1(item.presence, 'ru')} матчей (бан ${pct1(m.ban, 'ru')}) и выигрывает ${pct1(m.win, 'ru')}.`;
+    };
     const similar = byScore(heroes.filter(other => other.slug !== hero.slug && other.roles[0] === hero.roles[0] && other.lanes.some(lane => hero.lanes.includes(lane)))).slice(0, 8);
     // Overview summary: the build, who counters the hero, the last patch change (or the best teammates).
     const overviewTop = (hero, lang) => {
@@ -446,10 +474,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
         [en ? `What is ${hero.en}’s win rate right now?` : `Какой процент побед у ${gen(hero)} сейчас?`, en
           ? `${hasTop ? `${pct(m.win, 'en')} ${rankIn('en')} over the last 7 days and ` : ''}${pct(hero.win, 'en')} across all ranks over 30 days, as of ${longDate('en')}.`
           : `${hasTop ? `${pct(m.win, 'ru')} ${rankIn('ru')} за последние 7 дней и ` : ''}${pct(hero.win, 'ru')} на всех рангах за 30 дней, данные на ${longDate('ru')}.`],
-        [en ? `What role and lane does ${hero.en} play?` : `Какая роль и линия у ${gen(hero)}?`, en ? `${capital(roleList(hero, 'en'))}, played ${hero.lanes.map(lane => laneAt[lane][1]).join(' or ')}.` : `${capital(roleList(hero, 'ru'))}, играет ${hero.lanes.map(lane => laneAt[lane][0]).join(' или ')}.`],
-        [en ? `Is ${hero.en} strong in the current meta?` : `Стоит ли брать ${acc(hero)} в текущей мете?`, en
-          ? `Tier ${hero.tier}, #${hero.rank} of ${heroes.length} heroes and #${roleRank(hero.roles[0])} among ${ROLE[hero.roles[0]].enPlural}. The tier counts how often the hero is picked and banned and how well it wins${hasTop ? ` ${rankIn('en')} over 7 days` : ''}: banned in ${pct1(m.ban, 'en')} of matches, ${pct1(m.win, 'en')} win rate.${hero.pro?.presence >= 0 && heroes.some(item => item.pro?.presence > 0) ? ` In professional games over the last month the hero is drafted in ${pct1(hero.pro.presence, 'en')} of them.` : ''}`
-          : `Тир ${hero.tier}, ${hero.rank}-е место из ${heroes.length} героев и ${roleRank(hero.roles[0])}-е среди ${ROLE[hero.roles[0]].gen}. Тир учитывает, как часто героя берут и банят и как он выигрывает${hasTop ? ` ${rankIn('ru')} за 7 дней` : ''}: бан в ${pct1(m.ban, 'ru')} матчей, ${pct1(m.win, 'ru')} побед.${hero.pro?.presence >= 0 && heroes.some(item => item.pro?.presence > 0) ? ` В профессиональных матчах за месяц героя драфтуют в ${pct1(hero.pro.presence, 'ru')} катков.` : ''}`],
+        [en ? `What role and lane does ${hero.en} play?` : `Какая роль и линия у ${gen(hero)}?`, (en ? `${capital(roleList(hero, 'en'))}, played ${hero.lanes.map(lane => laneAt[lane][1]).join(' or ')}.` : `${capital(roleList(hero, 'ru'))}, играет ${hero.lanes.map(lane => laneAt[lane][0]).join(' или ')}.`) + proLaneText(hero, lang)],
+        [en ? `Is ${hero.en} strong in the current meta?` : `Стоит ли брать ${acc(hero)} в текущей мете?`, metaText(hero, lang)],
         ...buildFaq(lang),
         ...(patches ? patches.heroFaq(hero, lang) : [])
       ];
@@ -463,7 +489,8 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       const ac = acad[hero.slug];
       const m = meta(hero);
       const roles = hero.roles.map(role => `<span class="sheet__tag">${icon(role.toLowerCase(), 18)}${capital(roleName(role, lang))}</span>`).join('');
-      const lanes = hero.lanes.map(lane => `<span class="sheet__tag">${icon(LANE_ICONS[lane], 18)}${LANE[lane][lang]}</span>`).join('');
+      const lanes = hero.lanes.map(lane => `<span class="sheet__tag">${icon(LANE_ICONS[lane], 18)}${LANE[lane][lang]}</span>`).join('')
+        + hero.proLaneShares.filter(item => !hero.lanes.includes(item.lane)).map(item => `<span class="sheet__tag sheet__tag--pro" title="${t(`В турнирах за 60 дней: ${item.share}% выходов героя`, `Pro games, last 60 days: ${item.share}% of the hero's picks`)}">${icon(LANE_ICONS[item.lane], 18)}${LANE[item.lane][lang]}<small>${t('в турнирах', 'pro')}</small></span>`).join('');
       const stat = (title, value, kind = '') => `<div${kind ? ` class="is-${kind}"` : ''}><dt>${title}</dt><dd>${value}</dd></div>`;
       const html = `<header class="sheet" data-grade="${hero.tier}">
         <img class="sheet__art" src="/images/heroes/art/${hero.slug}.webp" width="240" height="390" alt="${esc(t(`Арт героя ${hero.ru}`, `${hero.en} hero art`))}" fetchpriority="high">
@@ -490,7 +517,7 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     const tile = hero => {
       const label = esc(name(hero, lang));
       const m = meta(hero);
-      return `<a class="tile" href="/heroes/${hero.slug}.html" data-tier="${hero.tier}" data-roles="${hero.roles.join(' ')}" data-lanes="${esc(hero.lanes.join('|'))}" data-names="${esc(hero.ru + ' ' + hero.en)}" data-slug="${hero.slug}" data-name="${label}" data-rank="${hero.rank}" data-win="${m.win}" data-pick="${m.pick}" data-ban="${m.ban}"${hasPro ? ` data-pro="${hero.pro?.presence || 0}"` : ''}><img src="/images/heroes/${hero.slug}.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><span class="tile__name">${label}</span></a>`;
+      return `<a class="tile" href="/heroes/${hero.slug}.html" data-tier="${hero.tier}" data-roles="${hero.roles.join(' ')}" data-lanes="${esc(hero.metaLanes.join('|'))}" data-names="${esc(hero.ru + ' ' + hero.en)}" data-slug="${hero.slug}" data-name="${label}" data-rank="${hero.rank}" data-win="${m.win}" data-pick="${m.pick}" data-ban="${m.ban}" data-draft="${hero.presence}"${hasPro ? ` data-pro="${hero.pro?.presence || 0}"` : ''}><img src="/images/heroes/${hero.slug}.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><span class="tile__name">${label}</span></a>`;
     };
     const tiersHTML = TIERS.map(tier => {
       const members = heroes.filter(hero => hero.tier === tier);
@@ -502,7 +529,10 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       return `<button type="button" data-filter-value="${value}" aria-pressed="${value === ''}" title="${full}">${image}<span>${text}</span></button>`;
     };
     const laneButtons = option('', null, t('Все', 'All'), t('Все линии', 'All lanes')) + Object.entries(LANE).map(([key, lane]) => option(key, LANE_ICONS[key], LANE_SHORT[key][en ? 1 : 0], lane[lang])).join('');
-    const headings = [['name', t('Герой', 'Hero')], ['rank', t('Тир', 'Tier')], ...(hasPro ? [['pro', t('Турниры', 'Pro')]] : []), ['win', t('Победы', 'Win')], ['pick', t('Выбор', 'Pick')], ['ban', t('Баны', 'Ban')]];
+    const headings = [['name', t('Герой', 'Hero')], ['rank', t('Тир', 'Tier')],
+      ...(hasPro ? [['pro', t('Турниры', 'Pro'), t('Доля турнирных игр за 30 дней, где героя взяли или забанили', 'Share of pro games over 30 days in which the hero was picked or banned')]] : []),
+      ['draft', t('Рейтинг', 'Ranked'), t('Доля матчей Мифической славы за 7 дней, где героя взяли или забанили', 'Share of Mythical Glory matches over 7 days in which the hero was picked or banned')],
+      ['win', t('Победы', 'Win')], ['pick', t('Выбор', 'Pick')], ['ban', t('Баны', 'Ban')]];
 
     // What moved: most banned, and the biggest win rate change of the last 7 days against the 30-day figure.
     const moved = heroes.filter(hero => hero.recent && hero.recent.pick >= 0.3).map(hero => ({ hero, delta: hero.recent.win - hero.win }));
@@ -510,15 +540,29 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
     const rising = moved.filter(item => item.delta > 0).sort((a, b) => b.delta - a.delta).slice(0, 5);
     const falling = moved.filter(item => item.delta < 0).sort((a, b) => a.delta - b.delta).slice(0, 5);
     const list = (title, caption, rows) => rows.length ? `<section><h3>${title}</h3><p>${caption}</p><ol>${rows.map(([hero, value]) => `<li>${chip(hero.slug, lang, value)}</li>`).join('')}</ol></section>` : '';
+    // Tier moves against the snapshot about a week back (content/tier-history.json, scripts/tier-history.mjs).
+    const today = statsStamp.slice(0, 10);
+    const past = (tierHistory?.snapshots || []).filter(item => (Date.parse(today) - Date.parse(item.date)) / 864e5 >= 5).at(-1);
+    const order = 'SABCD';
+    const shifts = past ? heroes.filter(hero => past.tiers[hero.slug]).map(hero => ({ hero, from: past.tiers[hero.slug][0], step: order.indexOf(past.tiers[hero.slug][0]) - order.indexOf(hero.tier), delta: hero.score - past.tiers[hero.slug][1] })) : [];
+    const ups = shifts.filter(item => item.step > 0).sort((a, b) => b.step - a.step || b.delta - a.delta).slice(0, 5);
+    const downs = shifts.filter(item => item.step < 0).sort((a, b) => a.step - b.step || a.delta - b.delta).slice(0, 5);
+    const since = past ? (() => { const [, mm, dd] = past.date.split('-').map(Number); return en ? `since ${MONTHS_EN[mm - 1]} ${dd}` : `с ${dd} ${MONTHS_RU[mm - 1]}`; })() : '';
     const changes = [
       list(t('Чаще всего банят', 'Most banned'), period(lang), bans.map(hero => [hero, pct1(meta(hero).ban, lang)])),
-      list(t('Растут за неделю', 'Rising this week'), t('победы, все ранги, п. п. к 30 дням', 'win rate, all ranks, pp against 30 days'), rising.map(item => [item.hero, signed(item.delta, lang)])),
-      list(t('Падают за неделю', 'Falling this week'), t('победы, все ранги, п. п. к 30 дням', 'win rate, all ranks, pp against 30 days'), falling.map(item => [item.hero, signed(item.delta, lang)]))
+      ...(ups.length || downs.length ? [
+        list(t('Поднялись в тир-листе', 'Moved up'), since, ups.map(item => [item.hero, `${item.from} → ${item.hero.tier}`])),
+        list(t('Опустились', 'Moved down'), since, downs.map(item => [item.hero, `${item.from} → ${item.hero.tier}`]))
+      ] : [
+        list(t('Растут за неделю', 'Rising this week'), t('победы, все ранги, п. п. к 30 дням', 'win rate, all ranks, pp against 30 days'), rising.map(item => [item.hero, signed(item.delta, lang)])),
+        list(t('Падают за неделю', 'Falling this week'), t('победы, все ранги, п. п. к 30 дням', 'win rate, all ranks, pp against 30 days'), falling.map(item => [item.hero, signed(item.delta, lang)]))
+      ])
     ].join('');
+    const cut = tier => { const value = TIER_CUTS.find(([name]) => name === tier)[1]; return fmt(value, lang, value % 1 ? 1 : 0); };
     const method = hasPro
-      ? t('Тир показывает, что реально драфтуют сейчас. Больше всего весит профессиональная сцена: доля катков последнего месяца на турнирах с призовым от $10 000, где героя взяли или забанили (данные Liquipedia). Меньше весят рейтинговые игры в Мифической славе за 7 дней по официальной статистике MOONTON: как часто героя берут и банят и как он побеждает. Бессмертные входят в Мифическую славу, отдельного фильтра в статистике нет. Герой, которого почти не драфтуют профессионалы, не поднимется выше B, как бы он ни играл в рейтинге, а тот, кого почти не берут ни в рейтинге, ни у профессионалов, попадает в D. У каждого героя на странице есть и данные за 30 дней по всем рангам.',
-          'The tier shows what is actually drafted right now. The professional scene weighs the most: the share of games over the last month, at tournaments with prize pools of $10,000 or more, in which the hero was picked or banned (Liquipedia data). Ranked games in Mythical Glory over 7 days weigh less, from official MOONTON statistics: how often the hero is picked and banned and how well it wins. Immortal players are part of Mythical Glory: the statistics have no separate filter. A hero the pros hardly draft stays at B or below however well it plays in ranked, and one almost nobody picks, in ranked or by the pros, is D. Each hero page also has 30-day figures across all ranks.')
-      : t('Тир строится на официальных данных MOONTON за 7 дней в Мифической славе: как часто героя берут и банят и как он побеждает.', 'The tier uses official MOONTON data for 7 days in Mythical Glory: how often a hero is picked and banned and how well it wins.');
+      ? t(`Тир показывает мету: как часто героя берут или банят. Считаются две доли драфтов. Турниры — игры последних 30 дней на турнирах с призовым от $10 000. Рейтинг — матчи Мифической славы за 7 дней по официальной статистике MOONTON, Бессмертные входят сюда же. Турниры весят 65%, рейтинг — 35%: героя, которого не берут профессионалы, рейтинг поднимет не выше A. Процент побед почти не влияет: ниже 48% он снимает до 8 пунктов, выше 52% добавляет до 4. Каждый следующий тир вдвое реже: S — в драфте половины игр и чаще, A — от ${cut('A')}%, B — от ${cut('B')}%, C — от ${cut('C')}%, D — почти не встречается. Правило одно для всех героев. В фильтре линий герой стоит и там, куда его ставят на турнирах, если это не меньше четверти его выходов (Фрейя на золоте).`,
+          `The tier shows the meta: how often a hero is picked or banned. Two draft shares count. Pro: games of the last 30 days at tournaments with prize pools of $10,000 or more. Ranked: Mythical Glory matches over 7 days from official MOONTON statistics, Immortal included. Pro games weigh 65%, ranked 35%, so ranked numbers alone lift a hero the pros ignore to A at most. The win rate barely matters: below 48% it takes off up to 8 points, above 52% it adds up to 4. Each tier is half as frequent as the one above: S is in the draft of half the games or more, A from ${cut('A')}%, B from ${cut('B')}%, C from ${cut('C')}%, D almost never. The same rule applies to every hero. The lane filter also lists a hero in a lane the pros play it in, when that is at least a quarter of its picks (Freya in the gold lane).`)
+      : t('Тир строится на официальных данных MOONTON за 7 дней в Мифической славе: как часто героя берут и банят.', 'The tier uses official MOONTON data for 7 days in Mythical Glory: how often a hero is picked and banned.');
     return `<div class="arena-workspace">
       <div class="atlas-tools" hidden>
         <label class="atlas-search"><span class="arena-sr">${t('Найти героя', 'Find a hero')}</span><i class="fas fa-search" aria-hidden="true"></i><input type="search" id="hero-query" autocomplete="off" placeholder="${t('Найти героя', 'Find a hero')}"></label>
@@ -528,24 +572,24 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
         </div>
       </div>
       <div class="tier-board">${tiersHTML}</div>
-      <table class="tier-stats" hidden><caption class="arena-sr">${t('Победы, выбор и баны героев', 'Win, pick and ban rates')}</caption><thead><tr>${headings.map(([key, text]) => `<th scope="col"><button type="button" data-hero-sort="${key}">${text}</button></th>`).join('')}</tr></thead><tbody></tbody></table>
+      <table class="tier-stats" hidden><caption class="arena-sr">${t('Победы, выбор и баны героев', 'Win, pick and ban rates')}</caption><thead><tr>${headings.map(([key, text, hint]) => `<th scope="col"${hint ? ` title="${hint}"` : ''}><button type="button" data-hero-sort="${key}">${text}</button></th>`).join('')}</tr></thead><tbody></tbody></table>
       <div id="hero-empty" hidden><p role="status">${t('Герои не найдены.', 'No heroes found.')}</p><button type="button" data-hero-reset>${t('Сбросить фильтры', 'Clear filters')}</button></div>
     </div>
     <details class="tier-method"><summary>${t('Как считается тир', 'How the tier is calculated')}</summary><p>${method}</p></details>
     ${section('week', t('Что изменилось', 'What changed'), `<div class="atlas-roles">${changes}</div>`)}
     ${section('roles', t('Лучшие герои по ролям', 'Best heroes by role'), `<div class="atlas-roles">${roleLists}</div>`)}
-    <script src="/js/hero-finder.js?v=10" defer></script>`;
+    <script src="/js/hero-finder.js?v=11" defer></script>`;
   };
   const hubHead = lang => {
     const en = lang === 'en';
-    const h1 = en ? 'MLBB tier list' : 'Тир-лист MLBB';
+    const h1 = en ? 'MLBB tier list and meta' : 'Тир-лист и мета MLBB';
     // "Updated N days ago" is computed in the browser from the data stamp (hero-finder.js); the date is the fallback.
-    const sub = `${heroes.length} ${en ? 'heroes' : 'персонажа'} · <time datetime="${statsStamp.slice(0, 10)}" data-ago>${en ? `Updated ${shortDate('en')}` : `Обновлено ${shortDate('ru')}`}</time>`;
+    const sub = `${en ? `Meta for ${metaMonth('en')}` : `Мета на ${metaMonth('ru')}`} · ${en ? `${heroes.length} heroes` : persons(heroes.length)} · <time datetime="${statsStamp.slice(0, 10)}" data-ago>${en ? `Updated ${shortDate('en')}` : `Обновлено ${shortDate('ru')}`}</time>`;
     return { h1, html: `<header class="arena-mast"><div><h1>${h1}</h1><p>${sub}</p></div></header>` };
   };
   const hub = { file: 'heroes/index.html', kind: 'hero', layout: 'landing', published: '2026-11-22', updated, ruOnly: true, crumb: ['/news/', 'Новости', 'News'],
-    ru: ['Тир-лист MLBB: все персонажи, 133 героя и контрпики | MLBB Boost', 'Все персонажи Mobile Legends в тир-листе по актуальной мете: кого берут и банят в Мифической славе за 7 дней. Лучшие герои по ролям, сборки, комбо и контрпики.', hubBody('ru'), [], hubHead('ru')],
-    en: ['MLBB tier list: all 133 heroes, builds and counters | MLBB Boost', 'Mobile Legends tier list for the current meta: who gets picked and banned most in Mythical Glory over 7 days. The best heroes by role, builds, skills and counters for all 133 heroes.', hubBody('en'), [], hubHead('en')] };
+    ru: [`Тир-лист MLBB и мета на ${metaMonth('ru')}: все ${persons(heroes.length)} | MLBB Boost`, `Мета Mobile Legends на ${metaMonth('ru')}: кого берут и банят на турнирах и в Мифической славе. Тир-лист всех героев (${heroes.length}) по линиям, кто поднялся за неделю, сборки и контрпики.`, hubBody('ru'), [], hubHead('ru')],
+    en: [`MLBB tier list and meta for ${metaMonth('en')}: all ${heroes.length} heroes | MLBB Boost`, `Mobile Legends meta for ${metaMonth('en')}: who gets picked and banned at tournaments and in Mythical Glory. Tier list of all ${heroes.length} heroes by lane, who moved this week, builds and counters.`, hubBody('en'), [], hubHead('en')] };
   const ranking = rankingGuides({ heroes, acad, dict, buildsOf, statsOf, name, esc, fmt, pct1, chip, gear, icon, longDate, shortDate, statsStamp, hasTop, updated, ROLE, BOT_PRICE, MONTHS_EN });
   return [hub, ...pages, ...ranking];
 }

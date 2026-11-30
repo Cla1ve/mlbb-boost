@@ -17,7 +17,7 @@ language: ru
 
 Angelic Agent
 
-Высший SupremeЛегендарныйОграниченный
+Высший Supreme[Легендарный](https://boostmlbb.ru/skins/legend.html)Ограниченный
 
 Как получить
 

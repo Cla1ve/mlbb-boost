@@ -54,6 +54,11 @@ function priority(url) {
   if (/^\/(offer|privacy|terms|cookies|disclaimer|refund|security|documents|sitemap-page)\.html$/.test(path)) return 800;
   const core = ['/', '/prices.html', '/services.html', '/order.html', '/boost/mythic.html', '/boost/hero.html', '/guides/mythic-placement.html', '/guides/party-boost.html', '/heroes/', '/items/', '/skins/', '/news/', '/reviews.html', '/faq.html', '/about.html'];
   if (core.includes(path)) return core.indexOf(path);
+  // M8 (December–January): the section and the team pages ("team spirit mlbb") go first while the event is on.
+  if (path === '/m8/') return -0.5;
+  if (/^\/m8\/[a-z0-9-]+\.html$/.test(path)) return 18;
+  // Skin series (collector, legend, aspirants, zodiac) and the "how to get skins" guide: big searches, few pages.
+  if (/^\/skins\/(collector|legend|aspirants|zodiac|how-to-get)\.html$/.test(path)) return 19;
   // Ranking lists (best junglers, heroes for beginners): right after the core pages, they are the entry points for hero searches.
   if (/^\/heroes\/(best-[a-z]+|for-beginners)\.html$/.test(path)) return 20;
   if (newsDate[url]) return 100 + (1 - Date.parse(newsDate[url]) / 1e13);

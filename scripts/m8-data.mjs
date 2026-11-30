@@ -60,6 +60,12 @@ export function templates(text, wanted) {
 }
 
 export function parseDate(value) {
+  // Some pages write "2026-12-17 - 13:10 {{Abbr/ICT}}".
+  const iso = String(value).match(/\b(20\d\d)-(\d{2})-(\d{2})(?:\s*-\s*(\d{1,2}):(\d{2}))?\s*(?:\{\{[Aa]bbr\/([A-Z]+)\}\})?/);
+  if (iso) {
+    const day = `${iso[1]}-${iso[2]}-${iso[3]}`;
+    return iso[4] ? { day, at: `${day}T${iso[4].padStart(2, '0')}:${iso[5]}:00${OFFSETS[iso[6]] || '+00:00'}` } : { day, at: null };
+  }
   const match = String(value).match(/([A-Za-z]+)\s+(\d{1,2}),?\s+(20\d\d)(?:\s*-\s*(\d{1,2}):(\d{2}))?\s*(?:\{\{[Aa]bbr\/([A-Z]+)\}\})?/);
   if (!match) return null;
   const month = MONTHS.indexOf(match[1].toLowerCase());
@@ -91,11 +97,12 @@ export function parseMatch(source) {
     if (!map || map.finished === 'skip') continue;
     const winner = Number(map.winner);
     if (winner === 1 || winner === 2) wins[winner - 1]++;
-    const side = team => [1, 2, 3, 4, 5].map(n => String(map[`t${team}h${n}`] || '').trim().toLowerCase()).filter(Boolean);
+    const side = (team, kind = 'h') => [1, 2, 3, 4, 5].map(n => String(map[`t${team}${kind}${n}`] || '').trim().toLowerCase()).filter(Boolean);
     const picks = [side(1), side(2)];
+    const bans = [side(1, 'b'), side(2, 'b')];
     if (!(winner === 1 || winner === 2) && !picks[0].length) continue;
     const vod = String(map.vod || '').trim();
-    games.push({ w: winner === 1 || winner === 2 ? winner : 0, len: String(map.length || '').trim(), picks, vod: /^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(vod) ? vod : '' });
+    games.push({ w: winner === 1 || winner === 2 ? winner : 0, len: String(map.length || '').trim(), picks, ...(bans[0].length || bans[1].length ? { bans } : {}), vod: /^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(vod) ? vod : '' });
   }
   if (a.score !== null && b.score !== null) wins = [a.score, b.score];
   const need = Math.floor(bo / 2) + 1;

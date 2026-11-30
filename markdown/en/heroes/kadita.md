@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.20% win rate, tier B."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.20% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Kadita
 
-B
+C
 
 ![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#15**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#13**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#71**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#16**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#18**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -423,7 +423,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier B, #62 of 133 heroes and #13 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.9% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #71 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 51.2%.
 
 What is the best build for Kadita?
 

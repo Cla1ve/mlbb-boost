@@ -15,7 +15,7 @@ language: en
 
 # Divine Goddess
 
-SupremeLegendIn the shop
+Supreme[Legend](https://boostmlbb.ru/en/skins/legend.html)In the shop
 
 How to get
 

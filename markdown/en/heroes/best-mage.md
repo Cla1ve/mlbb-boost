@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB mages: ranking for November 2026 | MLBB Boost"
-description: "Ranking of mages in Mobile Legends for November 2026: win, pick and ban rates, pro drafts, common builds and counters. Esmeralda, Alice and Eudora lead."
+description: "Ranking of mages in Mobile Legends for November 2026: win, pick and ban rates, pro drafts, common builds and counters. Esmeralda, Alice and Zhuxin lead."
 canonical: https://boostmlbb.ru/en/heroes/best-mage.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Alice and Eudora lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.4% of them. The list has 32 heroes, 8 of them in tier S or A.
+Esmeralda, Alice and Zhuxin lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.4% of them. The list has 32 heroes, 9 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -23,7 +23,7 @@ Esmeralda, Alice and Eudora lead the mages right now. Esmeralda wins 46.7% of My
 
 ### [Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
-A
+S
 
 Win rate
 
@@ -125,55 +125,55 @@ Tank
 
 Revitalize
 
-[![](/images/heroes/art/eudora.webp)](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 3
 
-### [Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+### [Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 A
 
 Win rate
 
-50.2%
+49.6%
 
 Pick rate
 
-1.6%
+0.3%
 
 Ban rate
 
-32.6%
+0.5%
 
 [
 
-![](/images/mlbb/items/2014.webp)
+![](/images/mlbb/items/3113.webp)
 
-Sky Piercer
-
-
-
-](https://boostmlbb.ru/en/items/sky-piercer.html)[
-
-![](/images/mlbb/items/3111.webp)
-
-Genius Wand
+Clock of Destiny
 
 
 
-](https://boostmlbb.ru/en/items/genius-wand.html)[
+](https://boostmlbb.ru/en/items/clock-of-destiny.html)[
 
-![](/images/mlbb/items/3108.webp)
+![](/images/mlbb/items/3105.webp)
 
-Blood Wings
+Glowing Wand
 
 
 
-](https://boostmlbb.ru/en/items/blood-wings.html)
+](https://boostmlbb.ru/en/items/glowing-wand.html)[
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/items/3104.webp)
 
-Assassin
+Ice Queen Wand
+
+
+
+](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
 
 ![](/images/mlbb/spells/20100.webp)
 
@@ -201,7 +201,7 @@ Pro
 
 [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
-A
+S
 
 46.7%
 
@@ -209,7 +209,7 @@ A
 
 1.4%
 
-84.2%
+82.7%
 
 2
 
@@ -223,65 +223,9 @@ A
 
 8.2%
 
-59.0%
+62.1%
 
 3
-
-[![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
-
-A
-
-50.2%
-
-1.6%
-
-32.6%
-
-27.0%
-
-4
-
-[![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
-
-A
-
-53.4%
-
-1.3%
-
-4.5%
-
-36.8%
-
-5
-
-[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
-
-A
-
-48.1%
-
-0.8%
-
-0.5%
-
-61.5%
-
-6
-
-[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
-
-A
-
-50.1%
-
-1.8%
-
-3.2%
-
-34.3%
-
-7
 
 [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
@@ -293,9 +237,79 @@ A
 
 0.5%
 
-63.8%
+67.5%
+
+4
+
+[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+
+A
+
+48.1%
+
+0.8%
+
+0.5%
+
+63.4%
+
+5
+
+[![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+
+A
+
+50.2%
+
+1.6%
+
+32.6%
+
+31.4%
+
+6
+
+[![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+A
+
+53.4%
+
+1.3%
+
+4.5%
+
+34.5%
+
+7
+
+[![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
+
+A
+
+47.7%
+
+0.5%
+
+0.2%
+
+42.4%
 
 8
+
+[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+
+A
+
+50.1%
+
+1.8%
+
+3.2%
+
+32.6%
+
+9
 
 [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 
@@ -307,51 +321,9 @@ A
 
 3.3%
 
-35.9%
-
-9
-
-[![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
-
-B
-
-47.7%
-
-0.5%
-
-0.2%
-
-41.5%
+31.4%
 
 10
-
-[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
-
-B
-
-53.1%
-
-1.9%
-
-1.6%
-
-4.0%
-
-11
-
-[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
-
-B
-
-51.9%
-
-0.9%
-
-2.0%
-
-13.1%
-
-12
 
 [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 
@@ -363,51 +335,9 @@ B
 
 0.8%
 
-26.5%
+20.4%
 
-13
-
-[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
-
-B
-
-50.5%
-
-1.1%
-
-1.5%
-
-0.4%
-
-14
-
-[![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
-
-B
-
-48.3%
-
-1.1%
-
-2.0%
-
-3.2%
-
-15
-
-[![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
-
-B
-
-51.2%
-
-0.9%
-
-1.9%
-
-—
-
-16
+11
 
 [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
@@ -419,51 +349,37 @@ B
 
 0.1%
 
-26.7%
+22.3%
 
-17
+12
 
-[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
-
-C
-
-51.0%
-
-0.8%
-
-0.7%
-
-—
-
-18
-
-[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 C
 
-48.5%
+51.9%
 
-1.1%
+0.9%
 
-0.4%
+2.0%
 
-—
+12.3%
 
-19
+13
 
-[![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
+[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 C
 
-50.6%
+53.1%
 
-0.7%
+1.9%
 
-0.1%
+1.6%
 
-0.8%
+4.4%
 
-20
+14
 
 [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
@@ -475,37 +391,9 @@ C
 
 0.0%
 
-13.2%
+12.9%
 
-21
-
-[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
-
-C
-
-51.8%
-
-0.5%
-
-0.1%
-
-—
-
-22
-
-[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
-
-C
-
-51.2%
-
-0.4%
-
-0.1%
-
-—
-
-23
+15
 
 [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
@@ -517,55 +405,111 @@ C
 
 0.0%
 
-13.3%
+12.6%
 
-24
+16
 
-[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+[![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
 C
 
-51.5%
+48.3%
+
+1.1%
+
+2.0%
+
+3.7%
+
+17
+
+[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+
+C
+
+50.5%
+
+1.1%
+
+1.5%
+
+0.5%
+
+18
+
+[![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+
+C
+
+51.2%
+
+0.9%
+
+1.9%
+
+0.5%
+
+19
+
+[![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
+
+D
+
+50.6%
+
+0.7%
+
+0.1%
+
+2.0%
+
+20
+
+[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+
+D
+
+48.5%
+
+1.1%
 
 0.4%
 
-0.1%
+—
+
+21
+
+[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+
+D
+
+51.0%
+
+0.8%
+
+0.7%
 
 —
 
-25
+22
 
-[![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
-C
-
-45.3%
-
-0.9%
-
-0.9%
-
-—
-
-26
-
-[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
-
-C
+D
 
 51.8%
 
-0.3%
+0.5%
 
 0.1%
 
-—
+0.5%
 
-27
+23
 
 [![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
 
-C
+D
 
 48.5%
 
@@ -575,49 +519,7 @@ C
 
 —
 
-28
-
-[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
-
-C
-
-49.0%
-
-0.3%
-
-0.1%
-
-—
-
-29
-
-[![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
-
-D
-
-50.6%
-
-0.1%
-
-0.4%
-
-0.4%
-
-30
-
-[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
-
-C
-
-46.2%
-
-0.4%
-
-0.1%
-
-—
-
-31
+24
 
 [![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
@@ -629,9 +531,93 @@ D
 
 0.1%
 
+1.0%
+
+25
+
+[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+
+D
+
+51.2%
+
 0.4%
 
-32
+0.1%
+
+—
+
+26
+
+[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+
+D
+
+51.5%
+
+0.4%
+
+0.1%
+
+—
+
+27
+
+[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+
+D
+
+49.0%
+
+0.3%
+
+0.1%
+
+—
+
+28
+
+[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
+
+D
+
+46.2%
+
+0.4%
+
+0.1%
+
+—
+
+29
+
+[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+
+D
+
+51.8%
+
+0.3%
+
+0.1%
+
+—
+
+30
+
+[![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+
+D
+
+50.6%
+
+0.1%
+
+0.4%
+
+0.3%
+
+31
 
 [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
@@ -642,6 +628,20 @@ D
 0.1%
 
 0.0%
+
+—
+
+32
+
+[![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+
+D
+
+45.3%
+
+0.9%
+
+0.9%
 
 —
 
@@ -686,7 +686,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier A, 46.7% win rate, banned in 1.4% of Mythical Glory games over 7 days. Alice and Eudora follow. Data as of 29 November 2026.
+Esmeralda: tier S, 46.7% win rate, banned in 1.4% of Mythical Glory games over 7 days. Alice and Zhuxin follow. Data as of 29 November 2026.
 
 Which of the mages should a beginner pick?
 

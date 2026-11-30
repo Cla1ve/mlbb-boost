@@ -17,7 +17,7 @@ language: ru
 
 Elysian Luminance
 
-Звёздный участник
+[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)
 
 Как получить
 

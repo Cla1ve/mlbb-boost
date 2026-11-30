@@ -17,7 +17,7 @@ language: ru
 
 Aeon of Twilight
 
-Изысканный ExquisiteКоллекционныйОграниченный
+Изысканный Exquisite[Коллекционный](https://boostmlbb.ru/skins/collector.html)Ограниченный
 
 Как получить
 

@@ -1,0 +1,8930 @@
+{
+ "updated": "2026-11-30T14:29:13Z",
+ "source": "Liquipedia Mobile Legends (CC BY-SA)",
+ "teams": {
+  "bigetron by vitality": {
+   "name": "Bigetron by Vitality",
+   "short": "BTR",
+   "logo": "/images/esports/teams/bigetron-by-vitality.webp",
+   "slug": "bigetron-by-vitality",
+   "start": "swiss",
+   "route": "MPL/Indonesia/Season_18",
+   "place": 1,
+   "page": "Bigetron by Vitality",
+   "location": "Indonesia",
+   "location2": "France",
+   "region": "Southeast Asia",
+   "created": "2017-12-26",
+   "website": "https://bigetron.gg/",
+   "youtube": "@bigetron_esports",
+   "twitter": "bigetronesports",
+   "instagram": "bigetronesports",
+   "facebook": "bigetronesports",
+   "tiktok": "bigetronesports",
+   "roster": [
+    {
+     "nick": "Shogun",
+     "page": "Shogun",
+     "country": "ID",
+     "name": "Dylont Ananda Setya Huraihira",
+     "position": "EXP Lane",
+     "joined": "2025-08-09"
+    },
+    {
+     "nick": "Nnael",
+     "page": "Nnael",
+     "country": "ID",
+     "name": "Manuel Simbolon",
+     "position": "Jungler",
+     "joined": "2025-08-09"
+    },
+    {
+     "nick": "Moreno",
+     "page": "Moreno",
+     "country": "ID",
+     "name": "Marcel Juan Moreno Sinulingga",
+     "position": "Middle",
+     "joined": "2022-07-25"
+    },
+    {
+     "nick": "EMANN",
+     "page": "EMANN",
+     "country": "PH",
+     "name": "Eman Llanda Sangco",
+     "position": "Gold Lane",
+     "joined": "2024-02-02"
+    },
+    {
+     "nick": "Finn",
+     "page": "Finn",
+     "country": "ID",
+     "name": "Muhammad Arifin Hikmatullah",
+     "position": "Roamer",
+     "joined": "2025-04-17"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-08",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 18",
+     "result": "4:3",
+     "prize": ""
+    },
+    {
+     "date": "2026-08-09",
+     "place": "1st",
+     "tier": "S",
+     "tournament": "Games of the Future 2026",
+     "result": "3:1",
+     "prize": "$315,000"
+    },
+    {
+     "date": "2026-07-29",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "1:3",
+     "prize": "$100,000"
+    },
+    {
+     "date": "2026-06-14",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 17",
+     "result": "4:1",
+     "prize": ""
+    },
+    {
+     "date": "2024-10-26",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 14",
+     "result": "0:3",
+     "prize": ""
+    },
+    {
+     "date": "2024-06-07",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 13",
+     "result": "0:3",
+     "prize": ""
+    },
+    {
+     "date": "2023-10-14",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 12",
+     "result": "2:3",
+     "prize": ""
+    },
+    {
+     "date": "2023-07-23",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "Snapdragon Pro Series Season 3 SEA - Challenge Finals",
+     "result": "0:4",
+     "prize": "$32,000"
+    },
+    {
+     "date": "2021-05-02",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 7",
+     "result": "2:4",
+     "prize": ""
+    },
+    {
+     "date": "2020-10-18",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 6",
+     "result": "0:2",
+     "prize": "$30,014"
+    }
+   ],
+   "qualifier": {
+    "games": 67,
+    "wins": 36,
+    "picks": [
+     [
+      "uranus",
+      "hayabusa",
+      "novaria",
+      "ixia",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "paquito",
+      "selena",
+      "chou",
+      "mathilda"
+     ],
+     [
+      "ruby",
+      "suyou",
+      "novaria",
+      "brody",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "selena",
+      "brody",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "clint",
+      "mathilda"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "lylia",
+      "brody",
+      "mathilda"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "selena",
+      "moskov",
+      "gatotkaca"
+     ],
+     [
+      "belerick",
+      "fanny",
+      "selena",
+      "claude",
+      "rafaela"
+     ],
+     [
+      "uranus",
+      "harley",
+      "novaria",
+      "claude",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "novaria",
+      "melissa",
+      "rafaela"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "lylia",
+      "claude",
+      "atlas"
+     ],
+     [
+      "hylos",
+      "harley",
+      "novaria",
+      "claude",
+      "marcel"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "lylia",
+      "miya",
+      "mathilda"
+     ],
+     [
+      "uranus",
+      "yi sun-shin",
+      "lylia",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "selena",
+      "claude",
+      "rafaela"
+     ],
+     [
+      "belerick",
+      "fanny",
+      "selena",
+      "moskov",
+      "chou"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "eudora",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "lylia",
+      "claude",
+      "belerick"
+     ],
+     [
+      "barats",
+      "guin",
+      "selena",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "selena",
+      "granger",
+      "gloo"
+     ],
+     [
+      "carmilla",
+      "paquito",
+      "rafaela",
+      "brody",
+      "kalea"
+     ],
+     [
+      "kalea",
+      "paquito",
+      "selena",
+      "cici",
+      "minotaur"
+     ],
+     [
+      "barats",
+      "hayabusa",
+      "valentina",
+      "obsidia",
+      "minotaur"
+     ],
+     [
+      "lukas",
+      "nolan",
+      "novaria",
+      "moskov",
+      "minotaur"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "zhuxin",
+      "cici",
+      "gloo"
+     ],
+     [
+      "alice",
+      "hirara",
+      "angela",
+      "lesley",
+      "gloo"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "selena",
+      "claude",
+      "mathilda"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "eudora",
+      "chou",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "fanny",
+      "selena",
+      "chou",
+      "minotaur"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "valentina",
+      "obsidia",
+      "gloo"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "valentina",
+      "chou",
+      "atlas"
+     ],
+     [
+      "lukas",
+      "nolan",
+      "valentina",
+      "chou",
+      "mathilda"
+     ],
+     [
+      "freya",
+      "alpha",
+      "valentina",
+      "cici",
+      "gloo"
+     ],
+     [
+      "freya",
+      "aulus",
+      "kimmy",
+      "ruby",
+      "marcel"
+     ],
+     [
+      "phoveus",
+      "nolan",
+      "zhuxin",
+      "cici",
+      "marcel"
+     ],
+     [
+      "freya",
+      "nolan",
+      "selena",
+      "sora",
+      "hylos"
+     ],
+     [
+      "phoveus",
+      "nolan",
+      "zhuxin",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "alice",
+      "nolan",
+      "selena",
+      "kimmy",
+      "marcel"
+     ],
+     [
+      "sora",
+      "alpha",
+      "valir",
+      "freya",
+      "marcel"
+     ],
+     [
+      "yz",
+      "nolan",
+      "kimmy",
+      "esmeralda",
+      "masha"
+     ],
+     [
+      "phoveus",
+      "nolan",
+      "valir",
+      "cici",
+      "mathilda"
+     ],
+     [
+      "freya",
+      "aulus",
+      "zhuxin",
+      "moskov",
+      "kalea"
+     ],
+     [
+      "yu zhong",
+      "fanny",
+      "selena",
+      "cici",
+      "kalea"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "novaria",
+      "cici",
+      "gloo"
+     ],
+     [
+      "uranus",
+      "alice",
+      "kimmy",
+      "cici",
+      "gatot"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "selena",
+      "claude",
+      "masha"
+     ],
+     [
+      "alice",
+      "nolan",
+      "valir",
+      "paquito",
+      "gloo"
+     ],
+     [
+      "yz",
+      "yss",
+      "novaria",
+      "cici",
+      "gloo"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "valir",
+      "paquito",
+      "marcel"
+     ],
+     [
+      "freya",
+      "nolan",
+      "yve",
+      "chou",
+      "gloo"
+     ],
+     [
+      "yz",
+      "nolan",
+      "zhuxin",
+      "chou",
+      "atlas"
+     ],
+     [
+      "freya",
+      "suyou",
+      "zetian",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "alice",
+      "nolan",
+      "yve",
+      "cici",
+      "gloo"
+     ],
+     [
+      "freya",
+      "aulus",
+      "lylia",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "pove",
+      "hirara",
+      "yve",
+      "cici",
+      "masha"
+     ],
+     [
+      "pove",
+      "hirara",
+      "zx",
+      "lesley",
+      "gloo"
+     ],
+     [
+      "esme",
+      "aulus",
+      "zx",
+      "chou",
+      "gloo"
+     ],
+     [
+      "yz",
+      "harley",
+      "yve",
+      "freya",
+      "atlas"
+     ],
+     [
+      "bene",
+      "alice",
+      "lylia",
+      "cici",
+      "atlas"
+     ],
+     [
+      "yz",
+      "harley",
+      "nova",
+      "clint",
+      "masha"
+     ],
+     [
+      "sora",
+      "nolan",
+      "selena",
+      "freya",
+      "gloo"
+     ],
+     [
+      "phoveus",
+      "hirara",
+      "zhuxin",
+      "brody",
+      "atlas"
+     ],
+     [
+      "yu zhong",
+      "aulus",
+      "yve",
+      "freya",
+      "atlas"
+     ],
+     [
+      "phoveus",
+      "nolan",
+      "selena",
+      "cici",
+      "atlas"
+     ],
+     [
+      "alice",
+      "nolan",
+      "selena",
+      "clint",
+      "gloo"
+     ],
+     [
+      "sora",
+      "fanny",
+      "yve",
+      "brody",
+      "marcel"
+     ],
+     [
+      "sora",
+      "hirara",
+      "zhuxin",
+      "chou",
+      "gloo"
+     ]
+    ],
+    "won": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   }
+  },
+  "natus vincere": {
+   "name": "Natus Vincere",
+   "short": "NAVI",
+   "logo": "/images/esports/teams/natus-vincere.webp",
+   "slug": "natus-vincere",
+   "start": "swiss",
+   "route": "MPL/Indonesia/Season_18",
+   "place": 2,
+   "page": "Natus Vincere",
+   "location": "Indonesia",
+   "location2": "Ukraine",
+   "region": "Southeast Asia",
+   "created": "2021-11-04",
+   "website": "https://navi.gg",
+   "telegram": "natus_vincere_official",
+   "youtube": "@navi_mlbb_official",
+   "twitter": "NAVIMLBB_",
+   "instagram": "navi_mlbb",
+   "facebook": "NAVIMLBB1",
+   "tiktok": "navimlbb_",
+   "roster": [
+    {
+     "nick": "Karss",
+     "page": "Karss",
+     "country": "ID",
+     "name": "Karsten William Tjugito",
+     "position": "EXP Lane",
+     "joined": "2025-08-16"
+    },
+    {
+     "nick": "Febbb",
+     "page": "Febbb",
+     "country": "ID",
+     "name": "Rio Wijaya",
+     "position": "EXP Lane",
+     "joined": "2026-08-06"
+    },
+    {
+     "nick": "Andoryuuu",
+     "page": "Andoryuuu",
+     "country": "PH",
+     "name": "Andrew Lew Flora",
+     "position": "Jungler",
+     "joined": "2025-08-21"
+    },
+    {
+     "nick": "Joshua",
+     "page": "Joshua",
+     "country": "ID",
+     "name": "Joshua Adonai Nathan Kurniawan",
+     "position": "Jungler",
+     "joined": "2026-08-06"
+    },
+    {
+     "nick": "Jiizee",
+     "page": "Jiizee",
+     "country": "ID",
+     "name": "Muhammad Najiyullah",
+     "position": "Middle",
+     "joined": "2026-05-07"
+    },
+    {
+     "nick": "Zeonn",
+     "page": "Zeonn",
+     "country": "ID",
+     "name": "Budi Liunardi",
+     "position": "Gold Lane",
+     "joined": "2026-05-07"
+    },
+    {
+     "nick": "Aprho",
+     "page": "Aprho",
+     "country": "ID",
+     "name": "Muhammad Azzidan Marchiano",
+     "position": "Roamer",
+     "joined": "2025-08-14"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-08",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 18",
+     "result": "3:4",
+     "prize": ""
+    },
+    {
+     "date": "2026-05-24",
+     "place": "8th",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 17",
+     "result": "",
+     "prize": ""
+    },
+    {
+     "date": "2025-10-29",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 16",
+     "result": "1:3",
+     "prize": ""
+    },
+    {
+     "date": "2025-05-26",
+     "place": "9th",
+     "tier": "A",
+     "tournament": "MPL Indonesia Season 15",
+     "result": "",
+     "prize": ""
+    },
+    {
+     "date": "2022-05-19",
+     "place": "4th",
+     "tier": "D",
+     "tournament": "Murk Tournament",
+     "result": "1:2",
+     "prize": "$120"
+    },
+    {
+     "date": "2021-12-15",
+     "place": "7th - 8th",
+     "tier": "S",
+     "tournament": "M3 World Championship",
+     "result": "2:3",
+     "prize": "$30,000"
+    }
+   ],
+   "qualifier": {
+    "games": 53,
+    "wins": 34,
+    "picks": [
+     [
+      "barats",
+      "hirara",
+      "lylia",
+      "claude",
+      "valentina"
+     ],
+     [
+      "barats",
+      "paquito",
+      "eudora",
+      "brody",
+      "chou"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "valentina",
+      "claude",
+      "belerick"
+     ],
+     [
+      "alice",
+      "hirara",
+      "zhuxin",
+      "miya",
+      "belerick"
+     ],
+     [
+      "lapu",
+      "hirara",
+      "novaria",
+      "claude",
+      "belerick"
+     ],
+     [
+      "belerick",
+      "harley",
+      "novaria",
+      "claude",
+      "rafaela"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "novaria",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "lylia",
+      "claude",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "valentina",
+      "claude",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "pharsa",
+      "melissa",
+      "marcel"
+     ],
+     [
+      "ruby",
+      "paquito",
+      "pharsa",
+      "melissa",
+      "rafaela"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "pharsa",
+      "claude",
+      "chip"
+     ],
+     [
+      "sora",
+      "nolan",
+      "selena",
+      "miya",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "pharsa",
+      "claude",
+      "belerick"
+     ],
+     [
+      "atlas",
+      "paquito",
+      "valentina",
+      "melissa",
+      "mathilda"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "eudora",
+      "moskov",
+      "mathilda"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "lylia",
+      "miya",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "novaria",
+      "moskov",
+      "gatotkaca"
+     ],
+     [
+      "minotaur",
+      "hirara",
+      "selena",
+      "miya",
+      "gatot"
+     ],
+     [
+      "dyrroth",
+      "paquito",
+      "selena",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "atlas",
+      "paquito",
+      "kagura",
+      "miya",
+      "gloo"
+     ],
+     [
+      "arlott",
+      "nolan",
+      "selena",
+      "moskov",
+      "marcel"
+     ],
+     [
+      "phoveus",
+      "nolan",
+      "valentina",
+      "miya",
+      "minotaur"
+     ],
+     [
+      "cici",
+      "leomord",
+      "zhuxin",
+      "moskov",
+      "masha"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "zhuxin",
+      "cici",
+      "khaleed"
+     ],
+     [
+      "freya",
+      "paquito",
+      "novaria",
+      "cici",
+      "masha"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "kimmy",
+      "cici",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "valentina",
+      "miya",
+      "minotaur"
+     ],
+     [
+      "alice",
+      "aulus",
+      "zhuxin",
+      "cici",
+      "gatotkaca"
+     ],
+     [
+      "alice",
+      "aulus",
+      "valir",
+      "cici",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "valentina",
+      "obsidia",
+      "atlas"
+     ],
+     [
+      "badang",
+      "hirara",
+      "zhuxin",
+      "moskov",
+      "marcel"
+     ],
+     [
+      "paquito",
+      "hayabusa",
+      "valentina",
+      "esmeralda",
+      "atlas"
+     ],
+     [
+      "lukas",
+      "paquito",
+      "lylia",
+      "cici",
+      "marcel"
+     ],
+     [
+      "freya",
+      "saber",
+      "zhuxin",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "freya",
+      "hirara",
+      "eudora",
+      "cici",
+      "khufra"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "kimmy",
+      "cici",
+      "carmilla"
+     ],
+     [
+      "sora",
+      "hirara",
+      "valentina",
+      "paquito",
+      "carmilla"
+     ],
+     [
+      "masha",
+      "paquito",
+      "valir",
+      "chou",
+      "atlas"
+     ],
+     [
+      "freya",
+      "paquito",
+      "zhuxin",
+      "chou",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "hilda"
+     ],
+     [
+      "freya",
+      "suyou",
+      "valir",
+      "chou",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "kimmy",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "freya",
+      "nolan",
+      "selena",
+      "claude",
+      "atlas"
+     ],
+     [
+      "masha",
+      "suyou",
+      "kimmy",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "freya",
+      "nolan",
+      "lylia",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "phoveus",
+      "lancelot",
+      "kimmy",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "belerick",
+      "paquito",
+      "lylia",
+      "freya",
+      "carmilla"
+     ],
+     [
+      "sora",
+      "hirara",
+      "zhuxin",
+      "esmeralda",
+      "gatotkaca"
+     ],
+     [
+      "alice",
+      "hirara",
+      "zhuxin",
+      "freya",
+      "gloo"
+     ],
+     [
+      "atlas",
+      "paquito",
+      "zhuxin",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "moskov",
+      "hilda"
+     ],
+     [
+      "atlas",
+      "paquito",
+      "lylia",
+      "obsidia",
+      "carmilla"
+     ]
+    ],
+    "won": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "aurora gaming ph": {
+   "name": "Aurora Gaming PH",
+   "short": "RORA",
+   "logo": "/images/esports/teams/aurora-gaming-ph.webp",
+   "slug": "aurora-gaming-ph",
+   "start": "swiss",
+   "route": "MPL/Philippines/Season_18",
+   "place": 1,
+   "page": "Aurora Gaming PH",
+   "location": "Philippines",
+   "location2": "Serbia",
+   "region": "SEA",
+   "created": "2022-03-01",
+   "website": "https://auroragg.com",
+   "youtube": "@auroraggmlbb",
+   "vk": "auroragamingg",
+   "twitter": "auroraggmlbb",
+   "instagram": "auroraggmlbb",
+   "facebook": "61561765882705",
+   "tiktok": "auroraggmlbb",
+   "roster": [
+    {
+     "nick": "Nathzz",
+     "page": "Nathzz",
+     "country": "PH",
+     "name": "Nathanael Sumpay Estrologo",
+     "position": "EXP Lane",
+     "joined": "2026-08-13"
+    },
+    {
+     "nick": "Koyl",
+     "page": "Koyl",
+     "country": "PH",
+     "name": "Kyle Shawn Reyes",
+     "position": "Jungler",
+     "joined": "2026-08-13"
+    },
+    {
+     "nick": "Yue",
+     "page": "Yue",
+     "country": "PH",
+     "name": "Kenneth Carl Tadeo",
+     "position": "Middle",
+     "joined": "2024-07-27"
+    },
+    {
+     "nick": "Domeng",
+     "page": "Domeng",
+     "country": "PH",
+     "name": "Jan Dominic Del Delmundo",
+     "position": "Gold Lane",
+     "joined": "2024-07-27"
+    },
+    {
+     "nick": "Light",
+     "page": "Light",
+     "country": "PH",
+     "name": "Dylan Aaron Poblete Catipon",
+     "position": "Roamer",
+     "joined": "2025-08-11"
+    },
+    {
+     "nick": "Yecs",
+     "page": "Yecs",
+     "country": "PH",
+     "name": "",
+     "position": "Flex",
+     "joined": "2026-08-13"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-25",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 18",
+     "result": "4:2",
+     "prize": "$44,160"
+    },
+    {
+     "date": "2026-06-28",
+     "place": "3rd",
+     "tier": "B",
+     "tournament": "Cyberhero x Donatov.net AFK Masters Cup Season 1",
+     "result": "2:3",
+     "prize": ""
+    },
+    {
+     "date": "2026-05-27",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 17",
+     "result": "2:3",
+     "prize": "$9,260"
+    },
+    {
+     "date": "2026-01-25",
+     "place": "1st",
+     "tier": "S",
+     "tournament": "M7 World Championship",
+     "result": "4:0",
+     "prize": "$320,000"
+    },
+    {
+     "date": "2025-12-23",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "Games of the Future 2025",
+     "result": "2:0",
+     "prize": "$108,000"
+    },
+    {
+     "date": "2025-10-26",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 16",
+     "result": "0:4",
+     "prize": "$30,660"
+    },
+    {
+     "date": "2025-05-30",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 15",
+     "result": "0:3",
+     "prize": "$15,360"
+    },
+    {
+     "date": "2024-12-06",
+     "place": "12th - 14th",
+     "tier": "S",
+     "tournament": "M6 World Championship",
+     "result": "",
+     "prize": "$16,000"
+    },
+    {
+     "date": "2024-10-20",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 14",
+     "result": "3:4",
+     "prize": "$29,160"
+    },
+    {
+     "date": "2024-08-09",
+     "place": "5th - 6th",
+     "tier": "B",
+     "tournament": "1xBet Supernova",
+     "result": "1:2",
+     "prize": "$2,500"
+    }
+   ],
+   "qualifier": {
+    "games": 60,
+    "wins": 36,
+    "picks": [
+     [
+      "alice",
+      "hirara",
+      "rafaela",
+      "claude",
+      "belerick"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "lylia",
+      "melissa",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "cecilion",
+      "brody",
+      "kaja"
+     ],
+     [
+      "esmeralda",
+      "suyou",
+      "zhuxin",
+      "melissa",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "harley",
+      "vexana",
+      "granger",
+      "rafaela"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "zhuxin",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "kimmy",
+      "moskov",
+      "mathilda"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "eudora",
+      "clint",
+      "marcel"
+     ],
+     [
+      "belerick",
+      "paquito",
+      "pharsa",
+      "clint",
+      "rafaela"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "pharsa",
+      "clint",
+      "rafaela"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "eudora",
+      "clint",
+      "marcel"
+     ],
+     [
+      "atlas",
+      "fanny",
+      "selena",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "rafaela",
+      "clint",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "rafaela",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "valentina",
+      "moskov",
+      "gatotkaca"
+     ],
+     [
+      "sora",
+      "hirara",
+      "rafaela",
+      "moskov",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "nolan",
+      "rafaela",
+      "clint",
+      "hylos"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "yve",
+      "clint",
+      "gatotkaca"
+     ],
+     [
+      "gatotkaca",
+      "yss",
+      "kimmy",
+      "freya",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "eudora",
+      "claude",
+      "gloo"
+     ],
+     [
+      "minotaur",
+      "nolan",
+      "rafaela",
+      "clint",
+      "masha"
+     ],
+     [
+      "minotaur",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "gloo"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "pharsa",
+      "paquito",
+      "rafaela"
+     ],
+     [
+      "alice",
+      "hirara",
+      "cecilion",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "eudora",
+      "miya",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "zhuxin",
+      "obsidia",
+      "khaleed"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "zhuxin",
+      "miya",
+      "atlas"
+     ],
+     [
+      "barats",
+      "harley",
+      "zhuxin",
+      "obsidia",
+      "badang"
+     ],
+     [
+      "gatotkaca",
+      "fanny",
+      "zhuxin",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "lylia",
+      "obsidia",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "suyou",
+      "kimmy",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "paq",
+      "zhuxin",
+      "miya",
+      "carmilla"
+     ],
+     [
+      "gatot",
+      "aulus",
+      "eudora",
+      "obsidia",
+      "badang"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zhuxin",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "alice",
+      "paquito",
+      "lylia",
+      "miya",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "gloo"
+     ],
+     [
+      "minotaur",
+      "hirara",
+      "zetian",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zetian",
+      "claude",
+      "belerick"
+     ],
+     [
+      "alice",
+      "hirara",
+      "zhuxin",
+      "harith",
+      "khaleed"
+     ],
+     [
+      "barats",
+      "hirara",
+      "kimmy",
+      "esmeralda",
+      "masha"
+     ],
+     [
+      "cici",
+      "hirara",
+      "kimmy",
+      "esmeralda",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "eudora",
+      "clint",
+      "marcel"
+     ],
+     [
+      "barats",
+      "aulus",
+      "zetian",
+      "kimmy",
+      "marcel"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zetian",
+      "claude",
+      "masha"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "yve",
+      "cici",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "hirara",
+      "eudora",
+      "esmeralda",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "zhuxin",
+      "claude",
+      "marcel"
+     ],
+     [
+      "gatotkaca",
+      "nolan",
+      "zetian",
+      "cici",
+      "belerick"
+     ],
+     [
+      "yz",
+      "suyou",
+      "yve",
+      "freya",
+      "kalea"
+     ],
+     [
+      "cici",
+      "nolan",
+      "lylia",
+      "thamuz",
+      "kalea"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zhuxin",
+      "cici",
+      "kalea"
+     ],
+     [
+      "barats",
+      "nolan",
+      "zetian",
+      "claude",
+      "marcel"
+     ],
+     [
+      "barats",
+      "hirara",
+      "kimmy",
+      "cici",
+      "hylos"
+     ],
+     [
+      "yu zhong",
+      "suyou",
+      "kimmy",
+      "harith",
+      "atlas"
+     ],
+     [
+      "arlott",
+      "suyou",
+      "zhuxin",
+      "chou",
+      "atlas"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "zetian",
+      "kimmy",
+      "belerick"
+     ],
+     [
+      "barats",
+      "suyou",
+      "zhuxin",
+      "chou",
+      "atlas"
+     ],
+     [
+      "barats",
+      "suyou",
+      "estes",
+      "kimmy",
+      "masha"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "yve",
+      "chou",
+      "estes"
+     ],
+     [
+      "barats",
+      "suyou",
+      "zhuxin",
+      "clint",
+      "atlas"
+     ]
+    ],
+    "won": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "team falcons ph": {
+   "name": "Team Falcons PH",
+   "short": "FLCP",
+   "logo": "/images/esports/teams/team-falcons-ph.webp",
+   "slug": "team-falcons-ph",
+   "start": "swiss",
+   "route": "MPL/Philippines/Season_18",
+   "place": 2,
+   "page": "Team Falcons PH",
+   "location": "Philippines",
+   "location2": "Saudi Arabia",
+   "region": "sea",
+   "created": "2025-02-01",
+   "website": "https://www.teamfalcons.gg/",
+   "youtube": "channel/UC8tgxAxKG7vYG6F7FoZVi4A",
+   "twitter": "FalconsEsport",
+   "instagram": "teamfalconsph",
+   "roster": [
+    {
+     "nick": "FlapTzy",
+     "page": "FlapTzy",
+     "country": "PH",
+     "name": "David Charles Canon",
+     "position": "EXP Lane",
+     "joined": "2025-02-01"
+    },
+    {
+     "nick": "Ferdz",
+     "page": "Ferdz",
+     "country": "PH",
+     "name": "Edferdz P. Fernandez",
+     "position": "EXP Lane",
+     "joined": "2025-08-16"
+    },
+    {
+     "nick": "KyleTzy",
+     "page": "KyleTzy",
+     "country": "PH",
+     "name": "Michael Angelo Sayson",
+     "position": "Jungler",
+     "joined": "2025-02-01"
+    },
+    {
+     "nick": "Hadji",
+     "page": "Hadji",
+     "country": "PH",
+     "name": "Salic Alauya Imam",
+     "position": "Middle",
+     "joined": "2026-02-23"
+    },
+    {
+     "nick": "Super Marco",
+     "page": "SUPER MARCO",
+     "country": "PH",
+     "name": "Marco Stephen Requitiano",
+     "position": "Gold Lane",
+     "joined": "2025-02-01"
+    },
+    {
+     "nick": "Owgwen",
+     "page": "Owgwen",
+     "country": "PH",
+     "name": "Rowgien Stimpson Unigo",
+     "position": "Roamer",
+     "joined": "2025-02-01"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-25",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 18",
+     "result": "2:4",
+     "prize": "$30,960"
+    },
+    {
+     "date": "2026-08-07",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "Games of the Future 2026",
+     "result": "1:2",
+     "prize": "$31,500"
+    },
+    {
+     "date": "2026-08-01",
+     "place": "4th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "0:3",
+     "prize": "$150,000"
+    },
+    {
+     "date": "2026-05-31",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 17",
+     "result": "2:4",
+     "prize": "$31,560"
+    },
+    {
+     "date": "2026-03-15",
+     "place": "2nd",
+     "tier": "Qualifier",
+     "tournament": "SIBOL National Team Selection for Asian Games 2026",
+     "result": "2:3",
+     "prize": ""
+    },
+    {
+     "date": "2025-10-22",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 16",
+     "result": "1:3",
+     "prize": "$8,960"
+    },
+    {
+     "date": "2025-05-31",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MPL Philippines Season 15",
+     "result": "2:4",
+     "prize": "$18,560"
+    },
+    {
+     "date": "2025-04-23",
+     "place": "1st",
+     "tier": "Qualifier",
+     "tournament": "SIBOL 2025 National Team Selection for 17th IESF - Men",
+     "result": "3:2",
+     "prize": ""
+    },
+    {
+     "date": "2025-04-12",
+     "place": "3rd - 4th",
+     "tier": "A",
+     "tournament": "ESL Snapdragon Pro Series: Mobile Masters 2025",
+     "result": "1:3",
+     "prize": "$20,000"
+    },
+    {
+     "date": "2025-02-15",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "Snapdragon Pro Series Season 6 APAC - Challenge Finals",
+     "result": "1:2",
+     "prize": "$10,000"
+    }
+   ],
+   "qualifier": {
+    "games": 50,
+    "wins": 34,
+    "picks": [
+     [
+      "belerick",
+      "hirara",
+      "eudora",
+      "brody",
+      "marcel"
+     ],
+     [
+      "barats",
+      "fanny",
+      "rafaela",
+      "claude",
+      "belerick"
+     ],
+     [
+      "barats",
+      "hirara",
+      "valentina",
+      "brody",
+      "rafaela"
+     ],
+     [
+      "belerick",
+      "nolan",
+      "vexana",
+      "paquito",
+      "rafaela"
+     ],
+     [
+      "lapu",
+      "paquito",
+      "rafaela",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "novaria",
+      "brody",
+      "marcel"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "mathilda",
+      "brody",
+      "belerick"
+     ],
+     [
+      "carmilla",
+      "fanny",
+      "mathilda",
+      "brody",
+      "hylos"
+     ],
+     [
+      "ruby",
+      "paquito",
+      "eudora",
+      "clint",
+      "belerick"
+     ],
+     [
+      "alice",
+      "paquito",
+      "rafaela",
+      "claude",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "mathilda",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "selena",
+      "miya",
+      "khufra"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "rafaela",
+      "miya",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "vexana",
+      "melissa",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "hirara",
+      "vexana",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "hirara",
+      "selena",
+      "miya",
+      "carmilla"
+     ],
+     [
+      "minotaur",
+      "hirara",
+      "eudora",
+      "miya",
+      "belerick"
+     ],
+     [
+      "minotaur",
+      "nolan",
+      "eudora",
+      "melissa",
+      "belerick"
+     ],
+     [
+      "minotaur",
+      "hirara",
+      "valentina",
+      "paquito",
+      "gloo"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "selena",
+      "clint",
+      "minotaur"
+     ],
+     [
+      "hylos",
+      "nolan",
+      "valentina",
+      "obsidia",
+      "masha"
+     ],
+     [
+      "cici",
+      "guin",
+      "eudora",
+      "paquito",
+      "minotaur"
+     ],
+     [
+      "minotaur",
+      "harley",
+      "valentina",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "barats",
+      "nolan",
+      "kimmy",
+      "aulus",
+      "estes"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "eudora",
+      "aulus",
+      "marcel"
+     ],
+     [
+      "minotaur",
+      "nolan",
+      "vexana",
+      "paquito",
+      "belerick"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "eudora",
+      "obsidia",
+      "khufra"
+     ],
+     [
+      "hylos",
+      "nolan",
+      "eudora",
+      "chou",
+      "marcel"
+     ],
+     [
+      "sora",
+      "nolan",
+      "valentina",
+      "paquito",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "nolan",
+      "eudora",
+      "chou",
+      "marcel"
+     ],
+     [
+      "atlas",
+      "harley",
+      "eudora",
+      "paquito",
+      "khufra"
+     ],
+     [
+      "hylos",
+      "nolan",
+      "selena",
+      "freya",
+      "khu"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "lylia",
+      "chou",
+      "marcel"
+     ],
+     [
+      "hylos",
+      "paq",
+      "eudora",
+      "freya",
+      "marcel"
+     ],
+     [
+      "hylos",
+      "paq",
+      "eudora",
+      "esme",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "alice",
+      "eudora",
+      "freya",
+      "gatot"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "zhuxin",
+      "paquito",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "hirara",
+      "rafaela",
+      "paquito",
+      "kalea"
+     ],
+     [
+      "cici",
+      "alice",
+      "pharsa",
+      "paquito",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "eudora",
+      "cici",
+      "rafaela"
+     ],
+     [
+      "cici",
+      "aulus",
+      "rafaela",
+      "esmeralda",
+      "kalea"
+     ],
+     [
+      "dyrroth",
+      "nolan",
+      "lylia",
+      "chou",
+      "kalea"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "lylia",
+      "cici",
+      "marcel"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "pharsa",
+      "cici",
+      "kalea"
+     ],
+     [
+      "alice",
+      "hirara",
+      "eudora",
+      "cici",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "saber",
+      "zhuxin",
+      "claude",
+      "kalea"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "pharsa",
+      "cici",
+      "marcel"
+     ],
+     [
+      "cici",
+      "hirara",
+      "rafaela",
+      "claude",
+      "kalea"
+     ],
+     [
+      "hylos",
+      "aulus",
+      "zhuxin",
+      "paquito",
+      "mathilda"
+     ],
+     [
+      "kalea",
+      "hirara",
+      "kimmy",
+      "miya",
+      "marcel"
+     ]
+    ],
+    "won": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "selangor red giants": {
+   "name": "Selangor Red Giants",
+   "short": "SRG",
+   "logo": "/images/esports/teams/selangor-red-giants.webp",
+   "slug": "selangor-red-giants",
+   "start": "swiss",
+   "route": "MPL/Malaysia/Season_18",
+   "place": 1,
+   "page": "Selangor Red Giants",
+   "location": "Malaysia",
+   "region": "Southeast Asia",
+   "created": "2023-01-19",
+   "youtube": "@SelangorRedGiants",
+   "instagram": "srg.esportsmy",
+   "facebook": "redgiantsesports",
+   "tiktok": "srg.esportsmy",
+   "roster": [
+    {
+     "nick": "Kramm",
+     "page": "Kramm",
+     "country": "PH",
+     "name": "Mark Genzon Sojero Rusiana",
+     "position": "EXP Lane",
+     "joined": "2024-01-24"
+    },
+    {
+     "nick": "Sekys",
+     "page": "Sekys",
+     "country": "MY",
+     "name": "Muhammad Haqqullah Bin Ahmad Shahrul Zaman",
+     "position": "Jungler",
+     "joined": "2023-01-19"
+    },
+    {
+     "nick": "Unii",
+     "page": "Unii",
+     "country": "MY",
+     "name": "Muhammad Danish Fitri Bin Razman",
+     "position": "Jungler",
+     "joined": "2026-03-06"
+    },
+    {
+     "nick": "Stormie",
+     "page": "Stormie",
+     "country": "MY",
+     "name": "Hazziq Danish Bin Mohamad Rizwan",
+     "position": "Middle",
+     "joined": "2024-01-27"
+    },
+    {
+     "nick": "Innocent",
+     "page": "Innocent",
+     "country": "PH",
+     "name": "John Vincent Banal",
+     "position": "Gold Lane",
+     "joined": "2024-01-25"
+    },
+    {
+     "nick": "Yums",
+     "page": "Yums",
+     "country": "MY",
+     "name": "Muhammad Qayyum Ariffin Bin Mohd Suhairi",
+     "position": "Roamer",
+     "joined": "2023-11-26"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-01",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 18",
+     "result": "4:3",
+     "prize": "$33,340"
+    },
+    {
+     "date": "2026-06-07",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 17",
+     "result": "4:0",
+     "prize": "$33,340"
+    },
+    {
+     "date": "2026-01-24",
+     "place": "3rd",
+     "tier": "S",
+     "tournament": "M7 World Championship",
+     "result": "1:3",
+     "prize": "$90,000"
+    },
+    {
+     "date": "2025-11-16",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 16",
+     "result": "4:0",
+     "prize": "$31,900"
+    },
+    {
+     "date": "2025-08-02",
+     "place": "2nd",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2025",
+     "result": "1:4",
+     "prize": "$500,000"
+    },
+    {
+     "date": "2025-06-15",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 15",
+     "result": "4:0",
+     "prize": "$32,300"
+    },
+    {
+     "date": "2024-12-14",
+     "place": "3rd",
+     "tier": "S",
+     "tournament": "M6 World Championship",
+     "result": "0:3",
+     "prize": "$90,000"
+    },
+    {
+     "date": "2024-11-03",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 14",
+     "result": "4:2",
+     "prize": "$31,900"
+    },
+    {
+     "date": "2024-07-14",
+     "place": "1st",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2024",
+     "result": "4:3",
+     "prize": "$1,000,000"
+    },
+    {
+     "date": "2024-06-02",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 13",
+     "result": "4:2",
+     "prize": "$32,500"
+    }
+   ],
+   "qualifier": {
+    "games": 45,
+    "wins": 34,
+    "picks": [
+     [
+      "ruby",
+      "paquito",
+      "rafaela",
+      "clint",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "melissa",
+      "badang"
+     ],
+     [
+      "barats",
+      "leomord",
+      "rafaela",
+      "clint",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "rafaela",
+      "obsidia",
+      "ruby"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zhuxin",
+      "clint",
+      "rafaela"
+     ],
+     [
+      "ruby",
+      "leomord",
+      "rafaela",
+      "clint",
+      "belerick"
+     ],
+     [
+      "ruby",
+      "hirara",
+      "zhuxin",
+      "moskov",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "melissa",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "leomord",
+      "rafaela",
+      "claude",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "rafaela",
+      "moskov",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "leomord",
+      "rafaela",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "esme",
+      "paquito",
+      "rafaela",
+      "moskov",
+      "kalea"
+     ],
+     [
+      "hylos",
+      "paquito",
+      "rafaela",
+      "miya",
+      "gloo"
+     ],
+     [
+      "barats",
+      "hirara",
+      "pharsa",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "selena",
+      "claude",
+      "badang"
+     ],
+     [
+      "esme",
+      "nolan",
+      "ruby",
+      "melis",
+      "rafa"
+     ],
+     [
+      "lapu",
+      "hirara",
+      "eudora",
+      "moskov",
+      "carmilla"
+     ],
+     [
+      "mino",
+      "nolan",
+      "selena",
+      "melis",
+      "carmilla"
+     ],
+     [
+      "esme",
+      "hirara",
+      "novaria",
+      "claude",
+      "badang"
+     ],
+     [
+      "esme",
+      "hirara",
+      "novaria",
+      "moskov",
+      "badang"
+     ],
+     [
+      "ruby",
+      "leomord",
+      "valentina",
+      "melissa",
+      "atlas"
+     ],
+     [
+      "esme",
+      "nolan",
+      "eudora",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "mino",
+      "paquito",
+      "eudora",
+      "bruno",
+      "gatot"
+     ],
+     [
+      "ruby",
+      "fanny",
+      "eudora",
+      "melissa",
+      "belerick"
+     ],
+     [
+      "esmeralda",
+      "leomord",
+      "rafaela",
+      "miya",
+      "carmilla"
+     ],
+     [
+      "mino",
+      "nolan",
+      "eudora",
+      "obsidia",
+      "gatot"
+     ],
+     [
+      "dyrroth",
+      "nolan",
+      "selena",
+      "obsidia",
+      "gloo"
+     ],
+     [
+      "alice",
+      "nolan",
+      "luo yi",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "dyrroth",
+      "hirara",
+      "eudora",
+      "cici",
+      "atlas"
+     ],
+     [
+      "alice",
+      "hirara",
+      "pharsa",
+      "cici",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "selena",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "selena",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "thamuz",
+      "suyou",
+      "zetian",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "lylia",
+      "moskov",
+      "marcel"
+     ],
+     [
+      "alice",
+      "nolan",
+      "selena",
+      "moskov",
+      "marcel"
+     ],
+     [
+      "alice",
+      "harley",
+      "zetian",
+      "freya",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "lylia",
+      "kimmy",
+      "atlas"
+     ],
+     [
+      "freya",
+      "suyou",
+      "zetian",
+      "claude",
+      "gloo"
+     ],
+     [
+      "alice",
+      "nolan",
+      "selena",
+      "miya",
+      "masha"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "valentina",
+      "moskov",
+      "kalea"
+     ],
+     [
+      "esmeralda",
+      "suyou",
+      "lylia",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "alice",
+      "suyou",
+      "yve",
+      "bruno",
+      "masha"
+     ],
+     [
+      "lapu",
+      "suyou",
+      "zhuxin",
+      "claude",
+      "marcel"
+     ],
+     [
+      "thamuz",
+      "suyou",
+      "zetian",
+      "miya",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "suyou",
+      "zhuxin",
+      "claude",
+      "hilda"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "team rey": {
+   "name": "Team Rey",
+   "short": "REY",
+   "logo": "/images/esports/teams/team-rey.webp",
+   "slug": "team-rey",
+   "start": "swiss",
+   "route": "MPL/Malaysia/Season_18",
+   "place": 2,
+   "page": "Team Rey",
+   "location": "Malaysia",
+   "region": "Sea",
+   "created": "2024-08-12",
+   "youtube": "TeamReyEsports",
+   "instagram": "teamrey_esports",
+   "facebook": "TeamReyeSports",
+   "tiktok": "teamrey_esports",
+   "roster": [
+    {
+     "nick": "JWen",
+     "page": "Teh O Ice",
+     "country": "MY",
+     "name": "",
+     "position": "EXP Lane",
+     "joined": "2026-08-03"
+    },
+    {
+     "nick": "Sepat",
+     "page": "Sepat",
+     "country": "MY",
+     "name": "Muhammad Irfan bin Aujang",
+     "position": "EXP Lane",
+     "joined": "2026-08-27"
+    },
+    {
+     "nick": "Dolynn",
+     "page": "Dolynn",
+     "country": "ID",
+     "name": "Muhammad Aditya Irawan",
+     "position": "Jungler",
+     "joined": "2026-08-03"
+    },
+    {
+     "nick": "Kyym",
+     "page": "Kyym",
+     "country": "MY",
+     "name": "Adam Alhakim Bin Mohamad Ali",
+     "position": "Middle (Loan)",
+     "joined": "2026-08-03"
+    },
+    {
+     "nick": "Cliveee",
+     "page": "Cliveee",
+     "country": "ID",
+     "name": "Ervino Clice Sutanto",
+     "position": "Gold Lane (Loan)",
+     "joined": "2026-08-03"
+    },
+    {
+     "nick": "NovaXcobar",
+     "page": "NovaXcobar",
+     "country": "MY",
+     "name": "Abdul Azim bin Abdul Rashid",
+     "position": "Roamer",
+     "joined": "2026-08-03"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-01",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 18",
+     "result": "3:4",
+     "prize": "$19,620"
+    },
+    {
+     "date": "2026-06-03",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 17",
+     "result": "0:3",
+     "prize": "$7,640"
+    },
+    {
+     "date": "2025-10-19",
+     "place": "8th",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 16",
+     "result": "",
+     "prize": "$4,700"
+    },
+    {
+     "date": "2025-05-25",
+     "place": "8th",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 15",
+     "result": "",
+     "prize": "$4,700"
+    },
+    {
+     "date": "2025-03-11",
+     "place": "9th - 12th",
+     "tier": "B",
+     "tournament": "Piala Esports Malaysia 2025",
+     "result": "0:2",
+     "prize": ""
+    },
+    {
+     "date": "2024-10-13",
+     "place": "8th",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 14",
+     "result": "",
+     "prize": "$5,100"
+    },
+    {
+     "date": "2024-09-16",
+     "place": "3rd - 4th",
+     "tier": "Qualifier",
+     "tournament": "Snapdragon Pro Series Season 6 - MY/SG Open Qualifier 2",
+     "result": "1:2",
+     "prize": ""
+    },
+    {
+     "date": "2024-06-13",
+     "place": "5th - 8th",
+     "tier": "B",
+     "tournament": "Felda Nation Esports Championship",
+     "result": "0:2",
+     "prize": ""
+    },
+    {
+     "date": "2024-05-26",
+     "place": "1st",
+     "tier": "Qualifier",
+     "tournament": "MPL Malaysia Season 14 - Qualifier",
+     "result": "3:2",
+     "prize": ""
+    },
+    {
+     "date": "2024-05-12",
+     "place": "9th",
+     "tier": "A",
+     "tournament": "MPL Malaysia Season 13",
+     "result": "",
+     "prize": "$3,700"
+    }
+   ],
+   "qualifier": {
+    "games": 52,
+    "wins": 32,
+    "picks": [
+     [
+      "barats",
+      "paquito",
+      "novaria",
+      "claude",
+      "belerick"
+     ],
+     [
+      "barats",
+      "hirara",
+      "valentina",
+      "brody",
+      "mathilda"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "eudora",
+      "claude",
+      "badang"
+     ],
+     [
+      "sora",
+      "fanny",
+      "valentina",
+      "claude",
+      "belerick"
+     ],
+     [
+      "barats",
+      "paquito",
+      "novaria",
+      "clint",
+      "minotaur"
+     ],
+     [
+      "barats",
+      "hirara",
+      "novaria",
+      "brody",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "hanzo",
+      "lylia",
+      "brody",
+      "rafaela"
+     ],
+     [
+      "barats",
+      "hirara",
+      "valentina",
+      "brody",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "suyou",
+      "vexana",
+      "claude",
+      "mathilda"
+     ],
+     [
+      "esmeralda",
+      "ling",
+      "vexana",
+      "melissa",
+      "atlas"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "lylia",
+      "claude",
+      "minotaur"
+     ],
+     [
+      "uranus",
+      "fanny",
+      "selena",
+      "claude",
+      "hylos"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "rafaela",
+      "miya",
+      "belerick"
+     ],
+     [
+      "barats",
+      "harley",
+      "lylia",
+      "claude",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "paq",
+      "rafa",
+      "miya",
+      "hylos"
+     ],
+     [
+      "barats",
+      "hirara",
+      "rafa",
+      "miya",
+      "mino"
+     ],
+     [
+      "uranus",
+      "fanny",
+      "selena",
+      "harith",
+      "gatot"
+     ],
+     [
+      "barats",
+      "paq",
+      "rafa",
+      "claude",
+      "gatot"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "eudora",
+      "paq",
+      "mathil"
+     ],
+     [
+      "barats",
+      "paq",
+      "rafa",
+      "moskov",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "paq",
+      "eudora",
+      "moskov",
+      "hylos"
+     ],
+     [
+      "hylos",
+      "suyou",
+      "selena",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "carmilla",
+      "suyou",
+      "pharsa",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "hylos",
+      "nolan",
+      "valentina",
+      "moskov",
+      "minotaur"
+     ],
+     [
+      "minotaur",
+      "hirara",
+      "lylia",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "fanny",
+      "selena",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "phoveus",
+      "hirara",
+      "cecilion",
+      "esmeralda",
+      "carmilla"
+     ],
+     [
+      "cici",
+      "aulus",
+      "zhuxin",
+      "esmeralda",
+      "khaleed"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "kimmy",
+      "cici",
+      "gloo"
+     ],
+     [
+      "hylos",
+      "nolan",
+      "kimmy",
+      "cici",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "zetian",
+      "chou",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "hirara",
+      "selena",
+      "obsidia",
+      "hylos"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "zetian",
+      "cici",
+      "minotaur"
+     ],
+     [
+      "aulus",
+      "alice",
+      "zhuxin",
+      "bruno",
+      "gloo"
+     ],
+     [
+      "phoveus",
+      "nolan",
+      "zetian",
+      "claude",
+      "marcel"
+     ],
+     [
+      "aulus",
+      "alice",
+      "kimmy",
+      "chou",
+      "rafaela"
+     ],
+     [
+      "esmeralda",
+      "suyou",
+      "valentina",
+      "cici",
+      "gatotkaca"
+     ],
+     [
+      "freya",
+      "alice",
+      "zetian",
+      "wanwan",
+      "minotaur"
+     ],
+     [
+      "alice",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "kimmy",
+      "freya",
+      "hylos"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "zhuxin",
+      "claude",
+      "kalea"
+     ],
+     [
+      "alice",
+      "fanny",
+      "zetian",
+      "obsidia",
+      "chou"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "lylia",
+      "cici",
+      "kalea"
+     ],
+     [
+      "barats",
+      "suyou",
+      "zhuxin",
+      "claude",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "suyou",
+      "valentina",
+      "claude",
+      "kalea"
+     ],
+     [
+      "minotaur",
+      "suyou",
+      "valentina",
+      "claude",
+      "kalea"
+     ],
+     [
+      "cici",
+      "alice",
+      "zhuxin",
+      "bruno",
+      "masha"
+     ],
+     [
+      "alice",
+      "yss",
+      "zetian",
+      "paquito",
+      "masha"
+     ],
+     [
+      "barats",
+      "alpha",
+      "zhuxin",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "barats",
+      "alice",
+      "zetian",
+      "obsidia",
+      "rafaela"
+     ],
+     [
+      "cici",
+      "alice",
+      "valentina",
+      "bruno",
+      "masha"
+     ],
+     [
+      "barats",
+      "nolan",
+      "zetian",
+      "bruno",
+      "chou"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "the mongolz": {
+   "name": "The MongolZ",
+   "short": "MGLZ",
+   "logo": "/images/esports/teams/the-mongolz.webp",
+   "slug": "the-mongolz",
+   "start": "swiss",
+   "route": "MCT/2026/East_Asia/Split_2",
+   "place": 1,
+   "page": "The MongolZ",
+   "location": "Mongolia",
+   "region": "East Asia",
+   "created": "2024-01-17",
+   "youtube": "1mongolz",
+   "twitter": "1mongolz",
+   "instagram": "mongolz.gg",
+   "facebook": "TheMongolZ",
+   "roster": [
+    {
+     "nick": "Bankai",
+     "page": "Bankai",
+     "country": "MN",
+     "name": "Erkhembayar Batkhuu",
+     "position": "EXP Lane",
+     "joined": "2026-08-23"
+    },
+    {
+     "nick": "Zxaura",
+     "page": "Zxaura",
+     "country": "MN",
+     "name": "Bagabandi Tegshjargal",
+     "position": "Jungler",
+     "joined": "2026-01-30"
+    },
+    {
+     "nick": "Mayki",
+     "page": "Mayki",
+     "country": "MN",
+     "name": "Lkhagvasuren Otgonbayar",
+     "position": "Middle",
+     "joined": "2024-01-17"
+    },
+    {
+     "nick": "Garou",
+     "page": "Garou",
+     "country": "MN",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-08-23"
+    },
+    {
+     "nick": "Kei",
+     "page": "Kei",
+     "country": "MN",
+     "name": "Erdenebileg Erdensuren",
+     "position": "Gold Lane",
+     "joined": "2026-10-28"
+    },
+    {
+     "nick": "Aizn",
+     "page": "Aizn",
+     "country": "MN",
+     "name": "Enkhbat Munkhharaa",
+     "position": "Roamer",
+     "joined": "2026-08-23"
+    },
+    {
+     "nick": "Dino",
+     "page": "Dino",
+     "country": "MN",
+     "name": "",
+     "position": "Flex",
+     "joined": "2026-06-22"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-31",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MCT EA 2026 Ulaanbaatar",
+     "result": "5:3",
+     "prize": "$10,000"
+    },
+    {
+     "date": "2026-09-20",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "ESN National Championship League Season 1",
+     "result": "4:2",
+     "prize": ""
+    },
+    {
+     "date": "2026-08-05",
+     "place": "13th - 16th",
+     "tier": "S",
+     "tournament": "Games of the Future 2026",
+     "result": "0:2",
+     "prize": "$13,500"
+    },
+    {
+     "date": "2026-07-03",
+     "place": "22nd - 23rd",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "1:2",
+     "prize": "$27,000"
+    },
+    {
+     "date": "2026-05-24",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MCT EA x ACL 2026",
+     "result": "1:3",
+     "prize": "$3,000"
+    },
+    {
+     "date": "2026-05-03",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "ESN National Championship 2026 Season 1 - Men",
+     "result": "4:1",
+     "prize": ""
+    },
+    {
+     "date": "2025-12-19",
+     "place": "13th - 16th",
+     "tier": "A",
+     "tournament": "Games of the Future 2025",
+     "result": "0:2",
+     "prize": "$13,500"
+    },
+    {
+     "date": "2025-07-12",
+     "place": "18th - 19th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2025",
+     "result": "0:2",
+     "prize": "$35,000"
+    },
+    {
+     "date": "2025-05-24",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "MLBB Mid Season Cup 2025 - Mongolia Qualifier",
+     "result": "4:1",
+     "prize": ""
+    },
+    {
+     "date": "2024-09-29",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "ESN National Championship 2024",
+     "result": "4:1",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 20,
+    "wins": 13,
+    "picks": [
+     [
+      "kalea",
+      "paquito",
+      "yve",
+      "kimmy",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "saber",
+      "kimmy",
+      "esmeralda",
+      "gloo"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "kimmy",
+      "harith",
+      "rafaela"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zhuxin",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "barats",
+      "paquito",
+      "lylia",
+      "esmeralda",
+      "atlas"
+     ],
+     [
+      "alice",
+      "nolan",
+      "zhuxin",
+      "chou",
+      "belerick"
+     ],
+     [
+      "alice",
+      "paquito",
+      "lylia",
+      "esmeralda",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "zhuxin",
+      "claude",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "zhuxin",
+      "cici",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "kimmy",
+      "cici",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "lylia",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "suyou",
+      "zhuxin",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "lylia",
+      "kimmy",
+      "carmilla"
+     ],
+     [
+      "alice",
+      "hirara",
+      "cecilion",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "cici",
+      "hirara",
+      "zhuxin",
+      "esmeralda",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "nolan",
+      "zhuxin",
+      "cici",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "yss",
+      "zhuxin",
+      "esmeralda",
+      "carmilla"
+     ],
+     [
+      "freya",
+      "suyou",
+      "lylia",
+      "esmeralda",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "lylia",
+      "brody",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "zetian",
+      "kimmy",
+      "belerick"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "dreammax e-sports": {
+   "name": "DreamMax e-Sports",
+   "short": "DMX",
+   "logo": "/images/esports/teams/dreammax-e-sports.webp",
+   "slug": "dreammax-e-sports",
+   "start": "swiss",
+   "route": "MCT/2026/Americas/Split_2",
+   "place": 1,
+   "page": "DreamMax e-Sports",
+   "location": "Brazil",
+   "region": "South America",
+   "created": "2020-01-24",
+   "website": "https://www.dreammaxesports.com",
+   "twitter": "dreammaxesports",
+   "instagram": "dreammaxesports",
+   "facebook": "dreammaxesports",
+   "roster": [
+    {
+     "nick": "9Norvas",
+     "page": "9Norvas",
+     "country": "BR",
+     "name": "",
+     "position": "EXP Lane",
+     "joined": "2026-02-20"
+    },
+    {
+     "nick": "Akashi",
+     "page": "Akashi",
+     "country": "BR",
+     "name": "Nicolas Sanches Vieira",
+     "position": "EXP Lane",
+     "joined": "2026-09-03"
+    },
+    {
+     "nick": "Kiing",
+     "page": "Kiing",
+     "country": "BR",
+     "name": "Lucas Felipe De Oliveira Godoy",
+     "position": "Jungler",
+     "joined": "2026-05-08"
+    },
+    {
+     "nick": "Chaykite",
+     "page": "Chay",
+     "country": "UY",
+     "name": "Camila Cardozo",
+     "position": "Middle",
+     "joined": "2026-04-14"
+    },
+    {
+     "nick": "Gustalagusta",
+     "page": "Gustalagusta",
+     "country": "BR",
+     "name": "Gustavo Da Costa Lima",
+     "position": "Gold Lane",
+     "joined": "2026-09-02"
+    },
+    {
+     "nick": "Alborocrazy",
+     "page": "Alborocrazy",
+     "country": "BR",
+     "name": "Israel Moreira",
+     "position": "Roamer",
+     "joined": "2026-09-01"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-14",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MCT AMER 2026 Split 2",
+     "result": "4:1",
+     "prize": "$12,000"
+    },
+    {
+     "date": "2026-05-24",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MCT AMER 2026 Split 1",
+     "result": "0:3",
+     "prize": "$5,000"
+    },
+    {
+     "date": "2025-11-01",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MPL LATAM Season 4",
+     "result": "2:3",
+     "prize": "$5,000"
+    },
+    {
+     "date": "2024-04-22",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MPL LATAM Season 1",
+     "result": "",
+     "prize": "$7,000"
+    },
+    {
+     "date": "2023-08-26",
+     "place": "3rd",
+     "tier": "B",
+     "tournament": "MPL Brazil Season 5",
+     "result": "1:3",
+     "prize": "$6,000"
+    },
+    {
+     "date": "2022-10-23",
+     "place": "2nd",
+     "tier": "B",
+     "tournament": "MPL Brazil Season 3",
+     "result": "1:4",
+     "prize": "$8,000"
+    },
+    {
+     "date": "2022-06-19",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "Liga Latam Season 2",
+     "result": "2:3",
+     "prize": "$8,000"
+    },
+    {
+     "date": "2022-05-01",
+     "place": "2nd",
+     "tier": "B",
+     "tournament": "MPL Brazil Season 2",
+     "result": "0:4",
+     "prize": "$8,000"
+    },
+    {
+     "date": "2021-01-24",
+     "place": "9th - 12th",
+     "tier": "S",
+     "tournament": "M2 World Championship",
+     "result": "",
+     "prize": "$4,250"
+    },
+    {
+     "date": "2020-12-14",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "Brazil National Championship 2020",
+     "result": "4:3",
+     "prize": "$7,000"
+    }
+   ],
+   "qualifier": {
+    "games": 32,
+    "wins": 24,
+    "picks": [
+     [
+      "carmilla",
+      "nolan",
+      "vexana",
+      "melissa",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "hayabusa",
+      "selena",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "vexana",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "atlas",
+      "suyou",
+      "valentina",
+      "claude",
+      "khufra"
+     ],
+     [
+      "minotaur",
+      "balmond",
+      "lylia",
+      "miya",
+      "rafaela"
+     ],
+     [
+      "alice",
+      "paquito",
+      "cecilion",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "yi sun-shin",
+      "valentina",
+      "claude",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "pharsa",
+      "claude",
+      "marcel"
+     ],
+     [
+      "barats",
+      "hirara",
+      "valentina",
+      "bruno",
+      "mathilda"
+     ],
+     [
+      "cici",
+      "nolan",
+      "yve",
+      "beatrix",
+      "carmilla"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "kimmy",
+      "clint",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "zhuxin",
+      "granger",
+      "hylos"
+     ],
+     [
+      "barats",
+      "hirara",
+      "pharsa",
+      "beatrix",
+      "minotaur"
+     ],
+     [
+      "alice",
+      "paquito",
+      "valentina",
+      "karrie",
+      "atlas"
+     ],
+     [
+      "belerick",
+      "nolan",
+      "kimmy",
+      "cici",
+      "chou"
+     ],
+     [
+      "barats",
+      "saber",
+      "zetian",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "phoveus",
+      "aulus",
+      "pharsa",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "zhuxin",
+      "harith",
+      "khufra"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "kimmy",
+      "bruno",
+      "minotaur"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "yve",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "belerick",
+      "suyou",
+      "pharsa",
+      "harith",
+      "marcel"
+     ],
+     [
+      "phoveus",
+      "paquito",
+      "estes",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "kimmy",
+      "bruno",
+      "mathilda"
+     ],
+     [
+      "atlas",
+      "alice",
+      "yve",
+      "cici",
+      "valentina"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "zhuxin",
+      "claude",
+      "chou"
+     ],
+     [
+      "barats",
+      "harley",
+      "kagura",
+      "freya",
+      "carmilla"
+     ],
+     [
+      "belerick",
+      "aulus",
+      "zetian",
+      "clint",
+      "gloo"
+     ],
+     [
+      "barats",
+      "suyou",
+      "selena",
+      "brody",
+      "kalea"
+     ],
+     [
+      "belerick",
+      "harley",
+      "pharsa",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "xavier",
+      "obsidia",
+      "hylos"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "claude",
+      "masha"
+     ],
+     [
+      "lukas",
+      "alice",
+      "novaria",
+      "moskov",
+      "minotaur"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "team spirit": {
+   "name": "Team Spirit",
+   "short": "TS",
+   "logo": "/images/esports/teams/team-spirit.webp",
+   "slug": "team-spirit",
+   "start": "swiss",
+   "route": "MLBB_Continental_Championships/Season_8",
+   "place": 1,
+   "page": "Team Spirit",
+   "location": "Russia",
+   "location2": "Serbia",
+   "region": "CIS",
+   "created": "2024-03-07",
+   "website": "https://teamspirit.gg/",
+   "telegram": "TSpiritMLBB",
+   "youtube": "@TeamSpiritMLBB",
+   "vk": "team_spirit",
+   "twitter": "Team__Spirit",
+   "instagram": "team__spirit",
+   "facebook": "teamspiritpage",
+   "roster": [
+    {
+     "nick": "Kid Bomba",
+     "page": "Kid Bomba",
+     "country": "DE",
+     "name": "Mathaios Panagiotis Chatzilakos",
+     "position": "EXP Lane",
+     "joined": "2024-03-07"
+    },
+    {
+     "nick": "zaur egoist",
+     "page": "Zaur egoist",
+     "country": "RU",
+     "name": "Zaur Magomadov",
+     "position": "Jungler",
+     "joined": "2026-02-21"
+    },
+    {
+     "nick": "Sunset Lover",
+     "page": "Sunset Lover",
+     "country": "RU",
+     "name": "Kemiran Kochkarov",
+     "position": "Middle",
+     "joined": "2024-03-07"
+    },
+    {
+     "nick": "Hiko",
+     "page": "Hiko",
+     "country": "RU",
+     "name": "Anton Igorevich Pak",
+     "position": "Gold Lane",
+     "joined": "2024-03-07"
+    },
+    {
+     "nick": "SAWO",
+     "page": "SAWO",
+     "country": "RU",
+     "name": "Stanislav Reshniak",
+     "position": "Roamer",
+     "joined": "2024-03-07"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-08-22",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "BetBoom Rise of Legends Season 10",
+     "result": "4:0",
+     "prize": ""
+    },
+    {
+     "date": "2026-08-01",
+     "place": "1st",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "4:3",
+     "prize": "$1,000,000"
+    },
+    {
+     "date": "2026-06-07",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MLBB Continental Championships Season 7",
+     "result": "4:0",
+     "prize": "$12,000"
+    },
+    {
+     "date": "2026-01-23",
+     "place": "5th - 6th",
+     "tier": "S",
+     "tournament": "M7 World Championship",
+     "result": "1:3",
+     "prize": "$50,000"
+    },
+    {
+     "date": "2025-07-31",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2025",
+     "result": "1:3",
+     "prize": "$100,000"
+    },
+    {
+     "date": "2025-05-04",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MLBB Super Cup Invitational 2025",
+     "result": "4:0",
+     "prize": ""
+    },
+    {
+     "date": "2024-12-14",
+     "place": "4th",
+     "tier": "S",
+     "tournament": "M6 World Championship",
+     "result": "0:3",
+     "prize": "$60,000"
+    },
+    {
+     "date": "2024-10-27",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MLBB Continental Championships Season 4",
+     "result": "4:2",
+     "prize": "$13,000"
+    },
+    {
+     "date": "2024-07-14",
+     "place": "9th - 12th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2024",
+     "result": "",
+     "prize": "$56,000"
+    },
+    {
+     "date": "2024-06-02",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MLBB Continental Championships Season 3",
+     "result": "4:3",
+     "prize": "$13,000"
+    }
+   ],
+   "qualifier": {
+    "games": 40,
+    "wins": 36,
+    "picks": [
+     [
+      "barats",
+      "harley",
+      "rafaela",
+      "granger",
+      "atlas"
+     ],
+     [
+      "barats",
+      "hirara",
+      "rafaela",
+      "clint",
+      "hilda"
+     ],
+     [
+      "barats",
+      "harley",
+      "eudora",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "barats",
+      "paquito",
+      "zhuxin",
+      "clint",
+      "atlas"
+     ],
+     [
+      "barats",
+      "hirara",
+      "rafaela",
+      "clint",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "paquito",
+      "rafaela",
+      "brody",
+      "marcel"
+     ],
+     [
+      "lapu",
+      "hirara",
+      "selena",
+      "paquito",
+      "mathilda"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "rafaela",
+      "miya",
+      "belerick"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "novaria",
+      "clint",
+      "belerick"
+     ],
+     [
+      "ruby",
+      "harley",
+      "zhuxin",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "novaria",
+      "freya",
+      "belerick"
+     ],
+     [
+      "barats",
+      "paquito",
+      "nova",
+      "granger",
+      "mathilda"
+     ],
+     [
+      "dyrroth",
+      "nolan",
+      "selena",
+      "clint",
+      "atlas"
+     ],
+     [
+      "sora",
+      "nolan",
+      "selena",
+      "melissa",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "hayabusa",
+      "eudora",
+      "granger",
+      "belerick"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "novaria",
+      "sora",
+      "bruno"
+     ],
+     [
+      "barats",
+      "hirara",
+      "novaria",
+      "gatotkaca",
+      "claude"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "novaria",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "eudora",
+      "granger",
+      "atlas"
+     ],
+     [
+      "barats",
+      "harley",
+      "novaria",
+      "aulus",
+      "masha"
+     ],
+     [
+      "barats",
+      "hirara",
+      "novaria",
+      "claude",
+      "gatotkaca"
+     ],
+     [
+      "minotaur",
+      "hirara",
+      "valir",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "aulus",
+      "badang"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "valentina",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "barats",
+      "hirara",
+      "rafa",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "hirara",
+      "valentina",
+      "obsidia",
+      "badang"
+     ],
+     [
+      "carmilla",
+      "paquito",
+      "rafa",
+      "obsidia",
+      "atlas"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "rafa",
+      "brody",
+      "atlas"
+     ],
+     [
+      "barats",
+      "aulus",
+      "rafa",
+      "clint",
+      "atlas"
+     ],
+     [
+      "barats",
+      "paquito",
+      "rafa",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "claude",
+      "carmilla"
+     ],
+     [
+      "hylos",
+      "paquito",
+      "eudora",
+      "granger",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "saber",
+      "zhuxin",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "fanny",
+      "zhuxin",
+      "obsidia",
+      "atlas"
+     ],
+     [
+      "barats",
+      "paquito",
+      "valentina",
+      "claude",
+      "atlas"
+     ],
+     [
+      "barats",
+      "harley",
+      "zhuxin",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "harley",
+      "eudora",
+      "bruno",
+      "minotaur"
+     ],
+     [
+      "barats",
+      "nolan",
+      "eudora",
+      "clint",
+      "marcel"
+     ],
+     [
+      "barats",
+      "hirara",
+      "eudora",
+      "bruno",
+      "gatotkaca"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "aurora gaming": {
+   "name": "Aurora Gaming",
+   "short": "AUR",
+   "logo": "/images/esports/teams/aurora-gaming.webp",
+   "slug": "aurora-gaming",
+   "start": "swiss",
+   "route": "MTC_Turkiye_Championship/Season_8",
+   "place": 1,
+   "page": "Aurora Gaming",
+   "location": "Turkey",
+   "location2": "Serbia",
+   "region": "Europe",
+   "created": "2022-03-01",
+   "website": "https://auroragg.com",
+   "telegram": "AuroraMLBB",
+   "vk": "auroragamingg",
+   "twitter": "auroraggmlbb",
+   "roster": [
+    {
+     "nick": "Lunar",
+     "page": "Lunar",
+     "country": "TR",
+     "name": "Mehmet Ibrahim Ilgun",
+     "position": "EXP Lane",
+     "joined": "2025-03-13"
+    },
+    {
+     "nick": "Tienzy",
+     "page": "Tienzy",
+     "country": "TR",
+     "name": "Sidar Menteşe",
+     "position": "Jungler",
+     "joined": "2025-03-13"
+    },
+    {
+     "nick": "Rosa",
+     "page": "Rosa",
+     "country": "TR",
+     "name": "Ahmet Taha Batır",
+     "position": "Middle",
+     "joined": "2025-03-13"
+    },
+    {
+     "nick": "Sigibum",
+     "page": "Sigibum",
+     "country": "TR",
+     "name": "Şiyar Akbulut",
+     "position": "Gold Lane",
+     "joined": "2025-03-13"
+    },
+    {
+     "nick": "Pagu",
+     "page": "Pagu",
+     "country": "PL",
+     "name": "Lukasz Bigus",
+     "position": "Roamer",
+     "joined": "2025-09-20"
+    },
+    {
+     "nick": "APEX47",
+     "page": "APEX47",
+     "country": "TR",
+     "name": "Furkan Akbulut",
+     "position": "Roamer",
+     "joined": "2026-06-25"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-07",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 8",
+     "result": "4:3",
+     "prize": ""
+    },
+    {
+     "date": "2026-08-09",
+     "place": "3rd",
+     "tier": "S",
+     "tournament": "Games of the Future 2026",
+     "result": "2:0",
+     "prize": "$108,000"
+    },
+    {
+     "date": "2026-07-30",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "2:3",
+     "prize": "$100,000"
+    },
+    {
+     "date": "2026-06-07",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 7",
+     "result": "4:2",
+     "prize": ""
+    },
+    {
+     "date": "2026-01-23",
+     "place": "5th - 6th",
+     "tier": "S",
+     "tournament": "M7 World Championship",
+     "result": "1:3",
+     "prize": "$50,000"
+    },
+    {
+     "date": "2025-12-23",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "Games of the Future 2025",
+     "result": "0:3",
+     "prize": "$144,000"
+    },
+    {
+     "date": "2025-10-25",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 6",
+     "result": "4:0",
+     "prize": ""
+    },
+    {
+     "date": "2025-07-30",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2025",
+     "result": "0:3",
+     "prize": "$100,000"
+    },
+    {
+     "date": "2025-06-14",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "BtcTurk GameFest",
+     "result": "4:3",
+     "prize": ""
+    },
+    {
+     "date": "2025-05-24",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 5",
+     "result": "4:1",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 44,
+    "wins": 36,
+    "picks": [
+     [
+      "carmilla",
+      "nolan",
+      "novaria",
+      "brody",
+      "rafaela"
+     ],
+     [
+      "carmilla",
+      "yss",
+      "novaria",
+      "freya",
+      "mathilda"
+     ],
+     [
+      "baxia",
+      "hirara",
+      "rafaela",
+      "paquito",
+      "angela"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "angela",
+      "beatrix",
+      "kaja"
+     ],
+     [
+      "carmilla",
+      "balmond",
+      "novaria",
+      "clint",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "hirara",
+      "eudora",
+      "melissa",
+      "chou"
+     ],
+     [
+      "barats",
+      "hirara",
+      "eudora",
+      "brody",
+      "mathilda"
+     ],
+     [
+      "mino",
+      "guinevere",
+      "novaria",
+      "paquito",
+      "carmilla"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "faramis",
+      "obsidia",
+      "mino"
+     ],
+     [
+      "hylos",
+      "harley",
+      "rafaela",
+      "paquito",
+      "mino"
+     ],
+     [
+      "hilda",
+      "paquito",
+      "rafaela",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "barats",
+      "nolan",
+      "selena",
+      "clint",
+      "gloo"
+     ],
+     [
+      "aulus",
+      "hirara",
+      "angela",
+      "paquito",
+      "belerick"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "novaria",
+      "aulus",
+      "mathilda"
+     ],
+     [
+      "mino",
+      "fanny",
+      "lylia",
+      "paquito",
+      "masha"
+     ],
+     [
+      "mino",
+      "alice",
+      "novaria",
+      "cici",
+      "masha"
+     ],
+     [
+      "mino",
+      "aulus",
+      "selena",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "alice",
+      "fanny",
+      "selena",
+      "paquito",
+      "mino"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "novaria",
+      "aulus",
+      "mino"
+     ],
+     [
+      "belerick",
+      "harith",
+      "estes",
+      "aulus",
+      "atlas"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "selena",
+      "brody",
+      "khufra"
+     ],
+     [
+      "barats",
+      "hirara",
+      "valentina",
+      "obsidia",
+      "mino"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "zhuxin",
+      "cici",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "novaria",
+      "freya",
+      "mino"
+     ],
+     [
+      "belerick",
+      "nolan",
+      "novaria",
+      "esmeralda",
+      "masha"
+     ],
+     [
+      "alice",
+      "hirara",
+      "selena",
+      "freya",
+      "mathilda"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "eudora",
+      "paquito",
+      "khufra"
+     ],
+     [
+      "carmilla",
+      "paquito",
+      "eudora",
+      "aulus",
+      "masha"
+     ],
+     [
+      "lukas",
+      "alice",
+      "zhuxin",
+      "freya",
+      "gloo"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "novaria",
+      "chou",
+      "kalea"
+     ],
+     [
+      "phoveus",
+      "aulus",
+      "eudora",
+      "chou",
+      "atlas"
+     ],
+     [
+      "mino",
+      "hirara",
+      "selena",
+      "cici",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "luoyi",
+      "brody",
+      "kalea"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "faramis",
+      "obsidia",
+      "gatot"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "valentina",
+      "cici",
+      "masha"
+     ],
+     [
+      "alice",
+      "suyou",
+      "faramis",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "barats",
+      "nolan",
+      "selena",
+      "cici",
+      "atlas"
+     ],
+     [
+      "alice",
+      "hirara",
+      "selena",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "yu zhong",
+      "hirara",
+      "selena",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "alice",
+      "hirara",
+      "eudora",
+      "esmeralda",
+      "khufra"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "selena",
+      "harith",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "harley",
+      "novaria",
+      "paquito",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "harith",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "nolan",
+      "eudora",
+      "harith",
+      "marcel"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1
+    ]
+   }
+  },
+  "team falcons": {
+   "name": "Team Falcons",
+   "short": "FLCM",
+   "logo": "/images/esports/teams/team-falcons.webp",
+   "slug": "team-falcons",
+   "start": "swiss",
+   "route": "MPL/MENA/Season_10",
+   "place": 1,
+   "page": "Team Falcons",
+   "location": "Saudi Arabia",
+   "region": "MENA",
+   "created": "2023-07-22",
+   "website": "http://www.falcons.sa",
+   "youtube": "@TeamFalconsGG",
+   "twitter": "TeamFalconsGG",
+   "instagram": "teamfalconsgg",
+   "facebook": "teamfalcongg",
+   "tiktok": "falcons.esports",
+   "roster": [
+    {
+     "nick": "MuMu",
+     "page": "MuMu",
+     "country": "MN",
+     "name": "Ermuunbaatar Tumurbaatar",
+     "position": "EXP Lane",
+     "joined": "2026-09-10"
+    },
+    {
+     "nick": "Xeno",
+     "page": "Xeno",
+     "country": "MN",
+     "name": "Anand Baatarkhuu",
+     "position": "Jungler",
+     "joined": "2026-09-10"
+    },
+    {
+     "nick": "Cuffin",
+     "page": "Cuffin",
+     "country": "SA",
+     "name": "Muath Saad S Alkoraini",
+     "position": "Middle",
+     "joined": "2025-02-26"
+    },
+    {
+     "nick": "Saano",
+     "page": "Saano",
+     "country": "SA",
+     "name": "Sulaiman Musallam S Alrashdi",
+     "position": "Gold Lane",
+     "joined": "2025-02-26"
+    },
+    {
+     "nick": "Koba",
+     "page": "Koba",
+     "country": "EG",
+     "name": "Mohamed Mahmoud Mohamed Telep AbdRabuo",
+     "position": "Gold Lane",
+     "joined": "2025-04-19"
+    },
+    {
+     "nick": "Trolll",
+     "page": "Trolll",
+     "country": "SA",
+     "name": "Moayed Ayman M Kharaba",
+     "position": "Roamer",
+     "joined": "2025-02-26"
+    },
+    {
+     "nick": "Kakashi",
+     "page": "Kakashi",
+     "country": "EG",
+     "name": "Amr Wafed Yassein Hafez Elsayed",
+     "position": "Roamer",
+     "joined": "2026-05-01"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-23",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL MENA Season 10",
+     "result": "4:2",
+     "prize": "$30,000"
+    },
+    {
+     "date": "2026-07-26",
+     "place": "9th - 12th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "0:2",
+     "prize": "$65,000"
+    },
+    {
+     "date": "2026-05-22",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL MENA Season 9",
+     "result": "3:4",
+     "prize": "$13,000"
+    },
+    {
+     "date": "2026-05-07",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "Saudi eLeague 2026 - Major 1",
+     "result": "3:1",
+     "prize": ""
+    },
+    {
+     "date": "2025-12-21",
+     "place": "5th - 8th",
+     "tier": "A",
+     "tournament": "Games of the Future 2025",
+     "result": "1:2",
+     "prize": "$31,500"
+    },
+    {
+     "date": "2025-10-17",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL MENA Season 8",
+     "result": "4:1",
+     "prize": "$30,000"
+    },
+    {
+     "date": "2025-05-31",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL MENA Season 7",
+     "result": "1:4",
+     "prize": "$13,000"
+    },
+    {
+     "date": "2024-07-14",
+     "place": "13th - 16th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2024",
+     "result": "",
+     "prize": "$56,000"
+    },
+    {
+     "date": "2024-06-15",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL MENA Season 5",
+     "result": "4:1",
+     "prize": "$37,800"
+    },
+    {
+     "date": "2023-10-21",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL MENA Fall 2023",
+     "result": "2:4",
+     "prize": "$17,800"
+    }
+   ],
+   "qualifier": {
+    "games": 35,
+    "wins": 25,
+    "picks": [
+     [
+      "alice",
+      "hirara",
+      "eudora",
+      "clint",
+      "mathil"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "angela",
+      "clint",
+      "chou"
+     ],
+     [
+      "alice",
+      "hirara",
+      "angela",
+      "obsidia",
+      "hylos"
+     ],
+     [
+      "akai",
+      "fanny",
+      "selena",
+      "clint",
+      "gatot"
+     ],
+     [
+      "uranus",
+      "fanny",
+      "eudora",
+      "clint",
+      "atlas"
+     ],
+     [
+      "barats",
+      "haya",
+      "selena",
+      "miya",
+      "mathil"
+     ],
+     [
+      "barats",
+      "paq",
+      "selena",
+      "brody",
+      "mathil"
+     ],
+     [
+      "lukas",
+      "alice",
+      "kag",
+      "brody",
+      "mathil"
+     ],
+     [
+      "carmilla",
+      "haya",
+      "rafa",
+      "obsidia",
+      "mino"
+     ],
+     [
+      "alice",
+      "paq",
+      "valir",
+      "miya",
+      "gatot"
+     ],
+     [
+      "alice",
+      "aulus",
+      "selena",
+      "miya",
+      "mino"
+     ],
+     [
+      "barats",
+      "aulus",
+      "odette",
+      "miya",
+      "atlas"
+     ],
+     [
+      "esme",
+      "aulus",
+      "selena",
+      "miya",
+      "mino"
+     ],
+     [
+      "barats",
+      "paq",
+      "nova",
+      "clint",
+      "marcel"
+     ],
+     [
+      "esme",
+      "aulus",
+      "kag",
+      "miya",
+      "mathil"
+     ],
+     [
+      "barats",
+      "paq",
+      "vexana",
+      "cici",
+      "marcel"
+     ],
+     [
+      "lukas",
+      "nolan",
+      "selena",
+      "freya",
+      "mino"
+     ],
+     [
+      "esme",
+      "yss",
+      "selena",
+      "freya",
+      "mino"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "eudora",
+      "claude",
+      "gloo"
+     ],
+     [
+      "esme",
+      "aulus",
+      "lylia",
+      "obsidia",
+      "rafa"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "kimmy",
+      "obsidia",
+      "rafa"
+     ],
+     [
+      "alice",
+      "suyou",
+      "zhuxin",
+      "cici",
+      "atlas"
+     ],
+     [
+      "alice",
+      "suyou",
+      "selena",
+      "esme",
+      "marcel"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "selena",
+      "freya",
+      "marcel"
+     ],
+     [
+      "lukas",
+      "alice",
+      "lylia",
+      "freya",
+      "rafa"
+     ],
+     [
+      "carmilla",
+      "suyou",
+      "yve",
+      "freya",
+      "rafa"
+     ],
+     [
+      "esme",
+      "saber",
+      "eudora",
+      "claude",
+      "gloo"
+     ],
+     [
+      "hylos",
+      "alice",
+      "zhuxin",
+      "miya",
+      "mino"
+     ],
+     [
+      "mino",
+      "ling",
+      "zhuxin",
+      "cici",
+      "gloo"
+     ],
+     [
+      "cici",
+      "aulus",
+      "zhuxin",
+      "obsidia",
+      "hylos"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "aulus",
+      "minotaur"
+     ],
+     [
+      "cici",
+      "nolan",
+      "lylia",
+      "esmeralda",
+      "atlas"
+     ],
+     [
+      "carmilla",
+      "aulus",
+      "kimmy",
+      "esmeralda",
+      "gloo"
+     ],
+     [
+      "lukas",
+      "suyou",
+      "kimmy",
+      "esmeralda",
+      "carmilla"
+     ],
+     [
+      "freya",
+      "nolan",
+      "yve",
+      "esmeralda",
+      "minotaur"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "leon esports th": {
+   "name": "Leon Esports TH",
+   "short": "LEON",
+   "logo": "/images/esports/teams/leon-esports-th.webp",
+   "slug": "leon-esports-th",
+   "start": "wildcard",
+   "route": "MLBB Super League/Thailand/Season 2",
+   "place": 1,
+   "page": "Leon Esports TH",
+   "location": "Thailand",
+   "location2": "Laos",
+   "region": "SEA",
+   "created": "",
+   "instagram": "leon.esportsofficial",
+   "facebook": "leon.esports.la",
+   "roster": [
+    {
+     "nick": "Jvckkk",
+     "page": "Jvckkk",
+     "country": "LA",
+     "name": "Anousak Aphayasane",
+     "position": "EXP Lane",
+     "joined": "2026-07-16"
+    },
+    {
+     "nick": "Kairo",
+     "page": "Kairo",
+     "country": "TH",
+     "name": "Purichavas Khiawprasoet",
+     "position": "EXP Lane",
+     "joined": "2026-07-16"
+    },
+    {
+     "nick": "Xerross",
+     "page": "Xerross",
+     "country": "TH",
+     "name": "Jakkraphan Khanti",
+     "position": "Jungler",
+     "joined": "2026-07-16"
+    },
+    {
+     "nick": "Karnnz",
+     "page": "Karnnz",
+     "country": "TH",
+     "name": "Tassapong Supatarporn",
+     "position": "Middle",
+     "joined": "2026-07-16"
+    },
+    {
+     "nick": "Lrizz",
+     "page": "Lrizz",
+     "country": "LA",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-07-16"
+    },
+    {
+     "nick": "SuperManes",
+     "page": "SuperManes",
+     "country": "TH",
+     "name": "Puttipong Tongplod",
+     "position": "Gold Lane",
+     "joined": "2026-07-16"
+    },
+    {
+     "nick": "Sylvie",
+     "page": "Sylvie",
+     "country": "TH",
+     "name": "Jakkapop Khanti",
+     "position": "Roamer",
+     "joined": "2026-07-16"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-12",
+     "place": "5th - 7th",
+     "tier": "B",
+     "tournament": "GG Gaming Festival 2026 - Men",
+     "result": "1:2",
+     "prize": ""
+    },
+    {
+     "date": "2026-10-18",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MSL Thailand Season 2",
+     "result": "4:3",
+     "prize": "$12,000"
+    },
+    {
+     "date": "2026-07-26",
+     "place": "1st - 2nd",
+     "tier": "Qualifier",
+     "tournament": "MLBB Super League Thailand Season 2 - Open Qualifier",
+     "result": "3:1",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 39,
+    "wins": 29,
+    "picks": [
+     [
+      "carmilla",
+      "harley",
+      "lylia",
+      "miya",
+      "belerick"
+     ],
+     [
+      "freya",
+      "leomord",
+      "lylia",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "terizla",
+      "harley",
+      "novaria",
+      "miya",
+      "belerick"
+     ],
+     [
+      "terizla",
+      "harley",
+      "novaria",
+      "claude",
+      "belerick"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "valentina",
+      "harith",
+      "atlas"
+     ],
+     [
+      "balmond",
+      "hirara",
+      "eudora",
+      "brody",
+      "badang"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "lunox",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "carmilla",
+      "harley",
+      "eudora",
+      "brody",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "aulus",
+      "eudora",
+      "brody",
+      "badang"
+     ],
+     [
+      "barats",
+      "nolan",
+      "zetian",
+      "brody",
+      "atlas"
+     ],
+     [
+      "carmilla",
+      "yi sun-shin",
+      "selena",
+      "bruno",
+      "gloo"
+     ],
+     [
+      "balmond",
+      "aulus",
+      "selena",
+      "bruno",
+      "gloo"
+     ],
+     [
+      "carmilla",
+      "yi sun-shin",
+      "selena",
+      "bruno",
+      "gloo"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "zhuxin",
+      "bruno",
+      "minotaur"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "zhuxin",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "eudora",
+      "brody",
+      "kalea"
+     ],
+     [
+      "lukas",
+      "nolan",
+      "kimmy",
+      "freya",
+      "carmilla"
+     ],
+     [
+      "alice",
+      "nolan",
+      "zhuxin",
+      "clint",
+      "minotaur"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "kimmy",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "kimmy",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "kimmy",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "cici",
+      "paquito",
+      "zhuxin",
+      "bruno",
+      "badang"
+     ],
+     [
+      "lapu-lapu",
+      "aulus",
+      "kimmy",
+      "freya",
+      "marcel"
+     ],
+     [
+      "cici",
+      "hirara",
+      "kimmy",
+      "paquito",
+      "marcel"
+     ],
+     [
+      "cici",
+      "aulus",
+      "lylia",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "kimmy",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "lapu-lapu",
+      "nolan",
+      "valentina",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "carmilla",
+      "yi sun-shin",
+      "selena",
+      "paquito",
+      "chou"
+     ],
+     [
+      "cici",
+      "yi sun-shin",
+      "kimmy",
+      "freya",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "hirara",
+      "zhuxin",
+      "moskov",
+      "grock"
+     ],
+     [
+      "lukas",
+      "aulus",
+      "zhuxin",
+      "clint",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "aulus",
+      "zetian",
+      "brody",
+      "marcel"
+     ],
+     [
+      "freya",
+      "suyou",
+      "cecilion",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "dyrroth",
+      "yi sun-shin",
+      "zhuxin",
+      "freya",
+      "badang"
+     ],
+     [
+      "lukas",
+      "leomord",
+      "cecilion",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "lukas",
+      "nolan",
+      "zetian",
+      "esmeralda",
+      "minotaur"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "zhuxin",
+      "obsidia",
+      "gatotkaca"
+     ],
+     [
+      "minotaur",
+      "yi sun-shin",
+      "zhuxin",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "lukas",
+      "harley",
+      "cecilion",
+      "paquito",
+      "carmilla"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "dianfengyaoguai": {
+   "name": "DianFengYaoGuai",
+   "short": "DFYG",
+   "logo": "/images/esports/teams/dianfengyaoguai.webp",
+   "slug": "dianfengyaoguai",
+   "start": "wildcard",
+   "route": "MCT/2026/East_Asia/Split_2",
+   "place": 2,
+   "page": "DianFengYaoGuai",
+   "location": "China",
+   "region": "East Asia",
+   "created": "2024-02-29",
+   "twitter": "XYGMLBB2024",
+   "instagram": "dfygmlbb",
+   "facebook": "profile.php?id=61560422913154",
+   "roster": [
+    {
+     "nick": "FishGod",
+     "page": "FishGod",
+     "country": "CN",
+     "name": "Wang Weijie",
+     "position": "EXP Lane",
+     "joined": "2026-07-28"
+    },
+    {
+     "nick": "ZERROO",
+     "page": "ZERROO",
+     "country": "CN",
+     "name": "",
+     "position": "EXP Lane",
+     "joined": "2026-10-23"
+    },
+    {
+     "nick": "zaoshui",
+     "page": "Zaoshui",
+     "country": "CN",
+     "name": "Chen Yiming",
+     "position": "Jungler",
+     "joined": "2026-03-23"
+    },
+    {
+     "nick": "Yione",
+     "page": "Yione",
+     "country": "CN",
+     "name": "Lin Haifeng",
+     "position": "Middle",
+     "joined": "2025-10-12"
+    },
+    {
+     "nick": "Unicorn",
+     "page": "Unicorn",
+     "country": "CN",
+     "name": "Li Bonian",
+     "position": "Middle (Loan)",
+     "joined": "2026-09-01"
+    },
+    {
+     "nick": "Loong",
+     "page": "Loong (Chinese player)",
+     "country": "CN",
+     "name": "Tang Zelong",
+     "position": "Gold Lane",
+     "joined": "2024-02-29"
+    },
+    {
+     "nick": "zzzed",
+     "page": "Zzzed",
+     "country": "CN",
+     "name": "Liu Chenjian",
+     "position": "Roamer",
+     "joined": "2025-05-28"
+    },
+    {
+     "nick": "Swim",
+     "page": "Swim",
+     "country": "CN",
+     "name": "You Yang",
+     "position": "Roamer (Loan)",
+     "joined": "2026-09-02"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-31",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MCT EA 2026 Ulaanbaatar",
+     "result": "3:5",
+     "prize": "$3,000"
+    },
+    {
+     "date": "2026-08-07",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "Games of the Future 2026",
+     "result": "0:2",
+     "prize": "$31,500"
+    },
+    {
+     "date": "2026-05-10",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MLBB China Masters Season 2",
+     "result": "2:3",
+     "prize": ""
+    },
+    {
+     "date": "2026-01-12",
+     "place": "15th - 16th",
+     "tier": "S",
+     "tournament": "M7 World Championship",
+     "result": "0:2",
+     "prize": "$13,500"
+    },
+    {
+     "date": "2025-12-23",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "Games of the Future 2025",
+     "result": "0:2",
+     "prize": "$63,000"
+    },
+    {
+     "date": "2025-11-16",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MLBB China Masters 2025 Season 1",
+     "result": "3:2",
+     "prize": ""
+    },
+    {
+     "date": "2025-07-26",
+     "place": "13th - 16th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2025",
+     "result": "0:2",
+     "prize": "$50,000"
+    },
+    {
+     "date": "2025-05-04",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MLBB Super Cup Invitational 2025",
+     "result": "0:4",
+     "prize": ""
+    },
+    {
+     "date": "2024-12-15",
+     "place": "18th - 19th",
+     "tier": "S",
+     "tournament": "M6 World Championship",
+     "result": "",
+     "prize": "$9,000"
+    },
+    {
+     "date": "2024-07-14",
+     "place": "13th - 16th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2024",
+     "result": "",
+     "prize": "$56,000"
+    }
+   ],
+   "qualifier": {
+    "games": 16,
+    "wins": 11,
+    "picks": [
+     [
+      "lukas",
+      "nolan",
+      "rafaela",
+      "paquito",
+      "belerick"
+     ],
+     [
+      "alice",
+      "suyou",
+      "eudora",
+      "paquito",
+      "rafaela"
+     ],
+     [
+      "yu zhong",
+      "nolan",
+      "lylia",
+      "esmeralda",
+      "masha"
+     ],
+     [
+      "alice",
+      "nolan",
+      "eudora",
+      "claude",
+      "marcel"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "lylia",
+      "paquito",
+      "rafaela"
+     ],
+     [
+      "sora",
+      "nolan",
+      "zhuxin",
+      "claude",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "kimmy",
+      "cici",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "alice",
+      "kimmy",
+      "moskov",
+      "carmilla"
+     ],
+     [
+      "arlott",
+      "nolan",
+      "eudora",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "kimmy",
+      "paquito",
+      "valentina"
+     ],
+     [
+      "alice",
+      "paquito",
+      "kimmy",
+      "claude",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "eudora",
+      "paquito",
+      "gatotkaca"
+     ],
+     [
+      "lapu",
+      "nolan",
+      "eudora",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "yz",
+      "nolan",
+      "pharsa",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "alice",
+      "aulus",
+      "kimmy",
+      "paquito",
+      "rafaela"
+     ],
+     [
+      "sora",
+      "nolan",
+      "lylia",
+      "esmeralda",
+      "gloo"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "guangzhou gaming": {
+   "name": "Guangzhou Gaming",
+   "short": "GZG",
+   "logo": "/images/esports/teams/guangzhou-gaming.webp",
+   "slug": "guangzhou-gaming",
+   "start": "wildcard",
+   "route": "MCT/2026/East_Asia/Split_2",
+   "place": 3,
+   "page": "Guangzhou Gaming",
+   "location": "China",
+   "region": "East Asia",
+   "created": "",
+   "roster": [
+    {
+     "nick": "Modi",
+     "page": "Modi",
+     "country": "CN",
+     "name": "Li Gaorong",
+     "position": "EXP Lane",
+     "joined": "2025-05-29"
+    },
+    {
+     "nick": "ReCall",
+     "page": "ReCall",
+     "country": "CN",
+     "name": "Peng Kuohai",
+     "position": "Jungler",
+     "joined": "2025-03-12"
+    },
+    {
+     "nick": "Wolf",
+     "page": "Wolf (Hong Kong player)",
+     "country": "HK",
+     "name": "Wang Calvin Jacob",
+     "position": "Jungler",
+     "joined": "2026-04-02"
+    },
+    {
+     "nick": "Canoneo",
+     "page": "Canoneo",
+     "country": "PH",
+     "name": "Prince Jeck Canoneo",
+     "position": "Jungler",
+     "joined": "2026-10-28"
+    },
+    {
+     "nick": "xYing",
+     "page": "Xying",
+     "country": "CN",
+     "name": "Xu Weile",
+     "position": "Middle",
+     "joined": "2025-03-12"
+    },
+    {
+     "nick": "Cy",
+     "page": "Cy",
+     "country": "PH",
+     "name": "Cymond Torres",
+     "position": "Gold Lane",
+     "joined": "2026-04-02"
+    },
+    {
+     "nick": "Meii",
+     "page": "Meii",
+     "country": "CN",
+     "name": "Zhou Ri",
+     "position": "Roamer",
+     "joined": "2025-10-15"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-31",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MCT EA 2026 Ulaanbaatar",
+     "result": "0:3",
+     "prize": "$2,000"
+    },
+    {
+     "date": "2026-10-11",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MLBB China Masters Season 3",
+     "result": "0:4",
+     "prize": ""
+    },
+    {
+     "date": "2026-07-26",
+     "place": "9th - 12th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "1:2",
+     "prize": "$65,000"
+    },
+    {
+     "date": "2026-05-24",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MCT EA x ACL 2026",
+     "result": "3:1",
+     "prize": "$10,000"
+    },
+    {
+     "date": "2026-05-10",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MLBB China Masters Season 2",
+     "result": "3:0",
+     "prize": ""
+    },
+    {
+     "date": "2026-01-06",
+     "place": "17th - 18th",
+     "tier": "S",
+     "tournament": "M7 World Championship",
+     "result": "2:3",
+     "prize": "$12,000"
+    },
+    {
+     "date": "2025-12-03",
+     "place": "1st",
+     "tier": "Showmatch",
+     "tournament": "Shanghai Esports Masters 2025",
+     "result": "2:1",
+     "prize": ""
+    },
+    {
+     "date": "2025-11-16",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MLBB China Masters 2025 Season 1",
+     "result": "2:3",
+     "prize": ""
+    },
+    {
+     "date": "2025-08-17",
+     "place": "3rd",
+     "tier": "Qualifier",
+     "tournament": "MLBB China Masters 2025: Closed Qualifier",
+     "result": "4:3",
+     "prize": ""
+    },
+    {
+     "date": "2025-05-02",
+     "place": "7th - 8th",
+     "tier": "A",
+     "tournament": "MLBB Super Cup Invitational 2025",
+     "result": "",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 13,
+    "wins": 6,
+    "picks": [
+     [
+      "alice",
+      "nolan",
+      "eudora",
+      "paquito",
+      "mathilda"
+     ],
+     [
+      "dyrroth",
+      "suyou",
+      "lylia",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "cici",
+      "nolan",
+      "zhuxin",
+      "claude",
+      "belerick"
+     ],
+     [
+      "alice",
+      "nolan",
+      "yve",
+      "cici",
+      "belerick"
+     ],
+     [
+      "alice",
+      "nolan",
+      "zhuxin",
+      "karrie",
+      "mathilda"
+     ],
+     [
+      "yu zhong",
+      "hirara",
+      "zhuxin",
+      "harith",
+      "kalea"
+     ],
+     [
+      "hylos",
+      "hirara",
+      "kimmy",
+      "cici",
+      "belerick"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "lylia",
+      "cici",
+      "kalea"
+     ],
+     [
+      "phoveus",
+      "hirara",
+      "lylia",
+      "harith",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "paquito",
+      "eudora",
+      "cici",
+      "rafaela"
+     ],
+     [
+      "carmilla",
+      "nolan",
+      "lylia",
+      "freya",
+      "mathilda"
+     ],
+     [
+      "sora",
+      "suyou",
+      "eudora",
+      "paquito",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "eudora",
+      "claude",
+      "carmilla"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "lyon": {
+   "name": "LYON",
+   "short": "LYON",
+   "logo": "/images/esports/teams/lyon.webp",
+   "slug": "lyon",
+   "start": "wildcard",
+   "route": "MCT/2026/Americas/Split_2",
+   "place": 2,
+   "page": "LYON",
+   "location": "Mexico",
+   "region": "North America",
+   "website": "https://www.r7-esport.com/",
+   "youtube": "LyonLATAM",
+   "twitter": "LyonLATAM",
+   "instagram": "lyon.mobile",
+   "facebook": "LyonLATAM",
+   "tiktok": "lyonlatam",
+   "roster": [
+    {
+     "nick": "RR",
+     "page": "RR",
+     "country": "CA",
+     "name": "",
+     "position": "EXP Lane",
+     "joined": "2026-09-05"
+    },
+    {
+     "nick": "bestplayer1",
+     "page": "Bestplayer1",
+     "country": "US",
+     "name": "Carlos Ortega Vega",
+     "position": "Jungler",
+     "joined": "2026-10-17"
+    },
+    {
+     "nick": "Coleen",
+     "page": "Coleen",
+     "country": "CA",
+     "name": "",
+     "position": "Middle",
+     "joined": "2026-10-17"
+    },
+    {
+     "nick": "Kisler",
+     "page": "Kisler",
+     "country": "US",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-09-05"
+    },
+    {
+     "nick": "Mitsuke",
+     "page": "Mitsuke",
+     "country": "US",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-09-12"
+    },
+    {
+     "nick": "Merlin",
+     "page": "Merlin",
+     "country": "US",
+     "name": "",
+     "position": "Roamer",
+     "joined": "2026-09-05"
+    },
+    {
+     "nick": "JOYBOJ",
+     "page": "JOYBOJ",
+     "country": "US",
+     "name": "Zidric Ibrahim Capili Beltran",
+     "position": "Roamer",
+     "joined": "2026-09-12"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-14",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MCT AMER 2026 Split 2",
+     "result": "1:4",
+     "prize": "$7,000"
+    },
+    {
+     "date": "2026-05-08",
+     "place": "13th - 16th",
+     "tier": "A",
+     "tournament": "MCT AMER 2026 Split 1",
+     "result": "0:3",
+     "prize": "$500"
+    }
+   ],
+   "qualifier": {
+    "games": 32,
+    "wins": 18,
+    "picks": [
+     [
+      "barats",
+      "leomord",
+      "eudora",
+      "miya",
+      "rafaela"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "mathilda",
+      "harith",
+      "uranus"
+     ],
+     [
+      "uranus",
+      "yi sun-shin",
+      "novaria",
+      "harith",
+      "khufra"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "pharsa",
+      "clint",
+      "tigreal"
+     ],
+     [
+      "belerick",
+      "yi sun-shin",
+      "pharsa",
+      "sun",
+      "masha"
+     ],
+     [
+      "alice",
+      "joy",
+      "cecilion",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "sora",
+      "joy",
+      "valentina",
+      "obsidia",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "yi sun-shin",
+      "lylia",
+      "miya",
+      "belerick"
+     ],
+     [
+      "yu zhong",
+      "lukas",
+      "selena",
+      "helcurt",
+      "chou"
+     ],
+     [
+      "alice",
+      "leomord",
+      "zhuxin",
+      "freya",
+      "minotaur"
+     ],
+     [
+      "sora",
+      "nolan",
+      "cecilion",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "yi sun-shin",
+      "eudora",
+      "natan",
+      "kalea"
+     ],
+     [
+      "aulus",
+      "hirara",
+      "lylia",
+      "sun",
+      "belerick"
+     ],
+     [
+      "cici",
+      "ling",
+      "valir",
+      "harith",
+      "khufra"
+     ],
+     [
+      "esmeralda",
+      "suyou",
+      "zhuxin",
+      "harith",
+      "chou"
+     ],
+     [
+      "minotaur",
+      "aulus",
+      "valentina",
+      "claude",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "harley",
+      "cecilion",
+      "obsidia",
+      "atlas"
+     ],
+     [
+      "kalea",
+      "alice",
+      "kimmy",
+      "esmeralda",
+      "estes"
+     ],
+     [
+      "barats",
+      "suyou",
+      "valentina",
+      "melissa",
+      "carmilla"
+     ],
+     [
+      "phoveus",
+      "guinevere",
+      "valir",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "fanny",
+      "zhuxin",
+      "harith",
+      "belerick"
+     ],
+     [
+      "alice",
+      "yi sun shin",
+      "lylia",
+      "lesley",
+      "atlas"
+     ],
+     [
+      "sora",
+      "aulus",
+      "cecilion",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "hirara",
+      "yve",
+      "sun",
+      "gloo"
+     ],
+     [
+      "x.borg",
+      "nolan",
+      "zetian",
+      "melissa",
+      "kalea"
+     ],
+     [
+      "arlott",
+      "fredrinn",
+      "pharsa",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "barats",
+      "ling",
+      "estes",
+      "harith",
+      "belerick"
+     ],
+     [
+      "xavier",
+      "aulus",
+      "faramis",
+      "benedetta",
+      "chip"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "valentina",
+      "clint",
+      "hilda"
+     ],
+     [
+      "freya",
+      "leomord",
+      "valir",
+      "harith",
+      "belerick"
+     ],
+     [
+      "barats",
+      "nolan",
+      "yve",
+      "kimmy",
+      "minotaur"
+     ],
+     [
+      "sora",
+      "yi sun shin",
+      "lylia",
+      "esmeralda",
+      "atlas"
+     ]
+    ],
+    "won": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "aurevia team": {
+   "name": "Aurevia Team",
+   "short": "ARV",
+   "logo": "/images/esports/teams/aurevia-team.webp",
+   "slug": "aurevia-team",
+   "start": "wildcard",
+   "route": "MLBB_Continental_Championships/Season_8",
+   "place": 2,
+   "roster": [
+    {
+     "nick": "BadKot",
+     "page": "BadKot",
+     "country": "",
+     "name": "",
+     "position": "EXP Lane",
+     "joined": ""
+    },
+    {
+     "nick": "Magistor",
+     "page": "Magistor",
+     "country": "",
+     "name": "",
+     "position": "Jungler",
+     "joined": ""
+    },
+    {
+     "nick": "Bober",
+     "page": "Bober",
+     "country": "",
+     "name": "",
+     "position": "Middle",
+     "joined": ""
+    },
+    {
+     "nick": "Super Egorka",
+     "page": "Super Egorka",
+     "country": "",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": ""
+    },
+    {
+     "nick": "Fangor",
+     "page": "Fangor",
+     "country": "",
+     "name": "",
+     "position": "Roamer",
+     "joined": ""
+    },
+    {
+     "nick": "orb1t",
+     "page": "orb1t",
+     "country": "RU",
+     "name": "",
+     "position": "Jungler",
+     "joined": "",
+     "sub": true
+    }
+   ],
+   "rosterFrom": "MLBB_Continental_Championships/Season_8",
+   "qualifier": {
+    "games": 56,
+    "wins": 30,
+    "picks": [
+     [
+      "yu zhong",
+      "hirara",
+      "eudora",
+      "karrie",
+      "atlas"
+     ],
+     [
+      "freya",
+      "hirara",
+      "selena",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "hirara",
+      "zhuxin",
+      "bruno",
+      "mathilda"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "valentina",
+      "granger",
+      "marcel"
+     ],
+     [
+      "phoveus",
+      "hirara",
+      "valentina",
+      "karrie",
+      "marcel"
+     ],
+     [
+      "freya",
+      "paquito",
+      "zhuxin",
+      "clint",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "harley",
+      "lunox",
+      "brody",
+      "atlas"
+     ],
+     [
+      "barats",
+      "harley",
+      "eudora",
+      "clint",
+      "hylos"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "eudora",
+      "karrie",
+      "gloo"
+     ],
+     [
+      "barats",
+      "cyclops",
+      "valentina",
+      "clint",
+      "atlas"
+     ],
+     [
+      "barats",
+      "harley",
+      "pharsa",
+      "granger",
+      "chou"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "eudora",
+      "brody",
+      "gloo"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "rafaela",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "barats",
+      "hirara",
+      "selena",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "kimmy",
+      "melissa",
+      "badang"
+     ],
+     [
+      "esmeralda",
+      "yss",
+      "rafa",
+      "clint",
+      "belerick"
+     ],
+     [
+      "esmeralda",
+      "dyrroth",
+      "rafa",
+      "clint",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "novaria",
+      "granger",
+      "belerick"
+     ],
+     [
+      "lapu",
+      "harley",
+      "selena",
+      "brody",
+      "belerick"
+     ],
+     [
+      "cici",
+      "nolan",
+      "kimmy",
+      "freya",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "kimmy",
+      "clint",
+      "badang"
+     ],
+     [
+      "cici",
+      "guinevere",
+      "cecilion",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "selena",
+      "clint",
+      "khufra"
+     ],
+     [
+      "dyrroth",
+      "hirara",
+      "rafa",
+      "clint",
+      "minotaur"
+     ],
+     [
+      "minotaur",
+      "harley",
+      "selena",
+      "aulus",
+      "badang"
+     ],
+     [
+      "aulus",
+      "hirara",
+      "selena",
+      "clint",
+      "minotaur"
+     ],
+     [
+      "minotaur",
+      "aulus",
+      "valentina",
+      "clint",
+      "masha"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "cecilion",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "paquito",
+      "cecilion",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "freya",
+      "nolan",
+      "eudora",
+      "granger",
+      "minotaur"
+     ],
+     [
+      "uranus",
+      "hayabusa",
+      "valentina",
+      "aulus",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "valentina",
+      "bruno",
+      "minotaur"
+     ],
+     [
+      "freya",
+      "hayabusa",
+      "selena",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "freya",
+      "harley",
+      "valentina",
+      "clint",
+      "masha"
+     ],
+     [
+      "freya",
+      "harley",
+      "selena",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "valir",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "arlott",
+      "harley",
+      "valentina",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "arlott",
+      "harley",
+      "valentina",
+      "brody",
+      "carmilla"
+     ],
+     [
+      "freya",
+      "harley",
+      "valir",
+      "aulus",
+      "selena"
+     ],
+     [
+      "arlott",
+      "paquito",
+      "valentina",
+      "clint",
+      "marcel"
+     ],
+     [
+      "paquito",
+      "harley",
+      "valentina",
+      "aulus",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "harley",
+      "valentina",
+      "aulus",
+      "minotaur"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "valentina",
+      "clint",
+      "marcel"
+     ],
+     [
+      "lapu-lapu",
+      "harley",
+      "valentina",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "arlott",
+      "hirara",
+      "valentina",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "arlott",
+      "hirara",
+      "valir",
+      "clint",
+      "rafa"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "miya",
+      "rafa"
+     ],
+     [
+      "cici",
+      "harley",
+      "kimmy",
+      "esmeralda",
+      "belerick"
+     ],
+     [
+      "cici",
+      "harley",
+      "kimmy",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "cici",
+      "suyou",
+      "yve",
+      "clint",
+      "marcel"
+     ],
+     [
+      "cici",
+      "harley",
+      "kimmy",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "yz",
+      "nolan",
+      "eudora",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "cici",
+      "paquito",
+      "kimmy",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valentina",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "cici",
+      "harley",
+      "valentina",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "cici",
+      "harley",
+      "valentina",
+      "karrie",
+      "khufra"
+     ]
+    ],
+    "won": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "team yandex": {
+   "name": "Team Yandex",
+   "short": "YNDX",
+   "logo": "/images/esports/teams/team-yandex.webp",
+   "slug": "team-yandex",
+   "start": "wildcard",
+   "route": "MLBB_Continental_Championships/Season_8",
+   "place": 3,
+   "page": "Team Yandex",
+   "location": "Russia",
+   "region": "CIS",
+   "website": "https://ya.ru",
+   "telegram": "team_yandex_mlbb",
+   "youtube": "@Team_Yandex",
+   "roster": [
+    {
+     "nick": "Castle",
+     "page": "Castle",
+     "country": "RU",
+     "name": "Atalaev Atalaevich Ramazan",
+     "position": "EXP Lane",
+     "joined": "2026-07-20"
+    },
+    {
+     "nick": "Marbon",
+     "page": "Marbon",
+     "country": "RU",
+     "name": "Ruslan Ildarovich Gabdrakhmanov",
+     "position": "EXP Lane (Stand-in)",
+     "joined": "2026-10-08"
+    },
+    {
+     "nick": "Yustinian",
+     "page": "Yustinian",
+     "country": "RU",
+     "name": "Aleksandr Anatolievich Markov",
+     "position": "Jungler",
+     "joined": "2026-07-20"
+    },
+    {
+     "nick": "Kodjikk",
+     "page": "Kodjikk",
+     "country": "RU",
+     "name": "Ermek Eduardovich Baibulsinov",
+     "position": "Middle",
+     "joined": "2026-07-20"
+    },
+    {
+     "nick": "Black march",
+     "page": "Black march",
+     "country": "RU",
+     "name": "Timur Yurievich Falin",
+     "position": "Gold Lane",
+     "joined": "2026-07-20"
+    },
+    {
+     "nick": "A F K",
+     "page": "A F K",
+     "country": "RU",
+     "name": "Andrey Yurevich Loginov",
+     "position": "Roamer",
+     "joined": "2026-07-20"
+    },
+    {
+     "nick": "EvilKing",
+     "page": "EvilKing",
+     "country": "RU",
+     "name": "Ruslan",
+     "position": "Flex",
+     "joined": "2026-03-10"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-15",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "BetBoom Rise of Legends Season 11",
+     "result": "4:0",
+     "prize": ""
+    },
+    {
+     "date": "2026-10-31",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MLBB Continental Championships Season 8",
+     "result": "2:3",
+     "prize": "$5,000"
+    },
+    {
+     "date": "2026-08-16",
+     "place": "1st",
+     "tier": "C",
+     "tournament": "Road to BIG OLIMP",
+     "result": "3:0",
+     "prize": "$3,200"
+    },
+    {
+     "date": "2026-06-28",
+     "place": "5th",
+     "tier": "B",
+     "tournament": "Cyberhero x Donatov.net AFK Masters Cup Season 1",
+     "result": "",
+     "prize": ""
+    },
+    {
+     "date": "2026-06-19",
+     "place": "5th",
+     "tier": "A",
+     "tournament": "BetBoom Rise of Legends Season 10",
+     "result": "2:4",
+     "prize": ""
+    },
+    {
+     "date": "2026-06-06",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MLBB Continental Championships Season 7",
+     "result": "2:3",
+     "prize": "$4,000"
+    }
+   ],
+   "qualifier": {
+    "games": 46,
+    "wins": 33,
+    "picks": [
+     [
+      "terizla",
+      "harley",
+      "eudora",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "hilda",
+      "suyou",
+      "eudora",
+      "brody",
+      "atlas"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "eudora",
+      "ixia",
+      "atlas"
+     ],
+     [
+      "alice",
+      "suyou",
+      "eudora",
+      "clint",
+      "belerick"
+     ],
+     [
+      "lapu",
+      "yi sun-shin",
+      "eudora",
+      "clint",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "selena",
+      "clint",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "novaria",
+      "clint",
+      "mathilda"
+     ],
+     [
+      "barats",
+      "hirara",
+      "rafaela",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "rafaela",
+      "brody",
+      "minotaur"
+     ],
+     [
+      "esmeralda",
+      "saber",
+      "novaria",
+      "clint",
+      "marcel"
+     ],
+     [
+      "arlott",
+      "hirara",
+      "selena",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "nova",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "dyrroth",
+      "paquito",
+      "estes",
+      "melissa",
+      "edith"
+     ],
+     [
+      "arlott",
+      "paquito",
+      "nova",
+      "melissa",
+      "mathilda"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "eudora",
+      "clint",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "zhuxin",
+      "clint",
+      "mathilda"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "lylia",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "hirara",
+      "barats",
+      "cici",
+      "kalea",
+      "kimmy"
+     ],
+     [
+      "barats",
+      "eudora",
+      "atlas",
+      "clint",
+      "fanny"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zhuxin",
+      "clint",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "zhuxin",
+      "brody",
+      "mathilda"
+     ],
+     [
+      "cici",
+      "hirara",
+      "rafa",
+      "bruno",
+      "gatotkaca"
+     ],
+     [
+      "esmeralda",
+      "paquito",
+      "cecilion",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "clint",
+      "kalea"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "kimmy",
+      "cici",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "cecilion",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "cici",
+      "hirara",
+      "zhuxin",
+      "bruno",
+      "kalea"
+     ],
+     [
+      "minotaur",
+      "paquito",
+      "cecilion",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "arlott",
+      "hirara",
+      "kimmy",
+      "cici",
+      "gatotkaca"
+     ],
+     [
+      "paquito",
+      "nolan",
+      "valir",
+      "aulus",
+      "gatotkaca"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "selena",
+      "bruno",
+      "minotaur"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "zhuxin",
+      "clint",
+      "gatotkaca"
+     ],
+     [
+      "paquito",
+      "alice",
+      "zhuxin",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "belerick",
+      "hirara",
+      "zhuxin",
+      "brody",
+      "mathilda"
+     ],
+     [
+      "uranus",
+      "hayabusa",
+      "zhuxin",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "saber",
+      "zhuxin",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "gatotkaca",
+      "paquito",
+      "zhuxin",
+      "bruno",
+      "rafa"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "zhuxin",
+      "clint",
+      "khaleed"
+     ],
+     [
+      "yu zhong",
+      "saber",
+      "eudora",
+      "cici",
+      "marcel"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "kimmy",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "arlott",
+      "paquito",
+      "zhuxin",
+      "clint",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "zhuxin",
+      "clint",
+      "marcel"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "eudora",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "yz",
+      "paquito",
+      "selena",
+      "harith",
+      "belerick"
+     ],
+     [
+      "paquito",
+      "hirara",
+      "zhuxin",
+      "obsidia",
+      "gatotkaca"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "fut esports": {
+   "name": "FUT Esports",
+   "short": "FUT",
+   "logo": "/images/esports/teams/fut-esports.webp",
+   "slug": "fut-esports",
+   "start": "wildcard",
+   "route": "MTC_Turkiye_Championship/Season_8",
+   "place": 2,
+   "page": "FUT Esports",
+   "location": "Turkey",
+   "region": "Europe",
+   "created": "2025-09-13",
+   "website": "https://futesports.gg/",
+   "youtube": "FutbolistCo",
+   "twitter": "futesportsgg",
+   "instagram": "futesportsgg",
+   "facebook": "futesports",
+   "tiktok": "futesportsgg",
+   "roster": [
+    {
+     "nick": "Ekşi",
+     "page": "EKSI",
+     "country": "TR",
+     "name": "Egemen Önem",
+     "position": "EXP Lane",
+     "joined": "2026-03-29"
+    },
+    {
+     "nick": "Kazue",
+     "page": "Kazue",
+     "country": "TR",
+     "name": "Mehmed Akif Öztürk",
+     "position": "Jungler",
+     "joined": "2026-03-29"
+    },
+    {
+     "nick": "Saiki",
+     "page": "Saiki",
+     "country": "DE",
+     "name": "Mustafa Ege Akın",
+     "position": "Middle",
+     "joined": "2026-03-29"
+    },
+    {
+     "nick": "Rx",
+     "page": "Rx",
+     "country": "TR",
+     "name": "Necdet Efe Arslan",
+     "position": "Gold Lane",
+     "joined": "2026-03-29"
+    },
+    {
+     "nick": "Ranque",
+     "page": "Ranque",
+     "country": "TR",
+     "name": "Ebubekir Erten",
+     "position": "Gold Lane",
+     "joined": "2026-08-31"
+    },
+    {
+     "nick": "Blotzfet",
+     "page": "Blotzfet",
+     "country": "TR",
+     "name": "Görkem Altin",
+     "position": "Roamer",
+     "joined": "2025-09-13"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-11-15",
+     "place": "3rd",
+     "tier": "B",
+     "tournament": "BetBoom Rise of Legends Season 11",
+     "result": "3:0",
+     "prize": ""
+    },
+    {
+     "date": "2026-11-07",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 8",
+     "result": "3:4",
+     "prize": ""
+    },
+    {
+     "date": "2026-08-07",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "Games of the Future 2026",
+     "result": "0:2",
+     "prize": "$31,500"
+    },
+    {
+     "date": "2026-07-04",
+     "place": "18th - 19th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2026",
+     "result": "1:2",
+     "prize": "$31,500"
+    },
+    {
+     "date": "2026-06-07",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 7",
+     "result": "2:4",
+     "prize": ""
+    },
+    {
+     "date": "2026-04-03",
+     "place": "5th - 8th",
+     "tier": "B",
+     "tournament": "SURGE Pro League Season 1",
+     "result": "1:2",
+     "prize": ""
+    },
+    {
+     "date": "2025-10-18",
+     "place": "5th - 6th",
+     "tier": "A",
+     "tournament": "MTC Turkiye Championship Season 6",
+     "result": "0:2",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 50,
+    "wins": 36,
+    "picks": [
+     [
+      "valen",
+      "fanny",
+      "rafaela",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "ruby",
+      "hirara",
+      "rafaela",
+      "clint",
+      "khufra"
+     ],
+     [
+      "barats",
+      "paquito",
+      "selena",
+      "clint",
+      "mino"
+     ],
+     [
+      "barats",
+      "nolan",
+      "selena",
+      "clint",
+      "khufra"
+     ],
+     [
+      "belerick",
+      "fanny",
+      "eudora",
+      "moskov",
+      "chou"
+     ],
+     [
+      "alice",
+      "paquito",
+      "valentina",
+      "claude",
+      "belerick"
+     ],
+     [
+      "barats",
+      "nolan",
+      "valentina",
+      "paquito",
+      "belerick"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "rafaela",
+      "moskov",
+      "mino"
+     ],
+     [
+      "belerick",
+      "alice",
+      "pharsa",
+      "claude",
+      "rafaela"
+     ],
+     [
+      "barats",
+      "nolan",
+      "rafaela",
+      "freya",
+      "tigreal"
+     ],
+     [
+      "ruby",
+      "harley",
+      "valentina",
+      "obsidia",
+      "belerick"
+     ],
+     [
+      "barats",
+      "alice",
+      "rafaela",
+      "bruno",
+      "mino"
+     ],
+     [
+      "barats",
+      "nolan",
+      "rafaela",
+      "moskov",
+      "gloo"
+     ],
+     [
+      "sora",
+      "aulus",
+      "rafaela",
+      "bruno",
+      "mino"
+     ],
+     [
+      "barats",
+      "aulus",
+      "rafaela",
+      "moskov",
+      "khufra"
+     ],
+     [
+      "valentina",
+      "aulus",
+      "rafaela",
+      "melissa",
+      "gloo"
+     ],
+     [
+      "alice",
+      "hirara",
+      "rafaela",
+      "moskov",
+      "belerick"
+     ],
+     [
+      "alice",
+      "hirara",
+      "zhuxin",
+      "freya",
+      "marcel"
+     ],
+     [
+      "barats",
+      "alice",
+      "rafaela",
+      "moskov",
+      "mino"
+     ],
+     [
+      "freya",
+      "nolan",
+      "valentina",
+      "karrie",
+      "gloo"
+     ],
+     [
+      "freya",
+      "harley",
+      "selena",
+      "carmilla",
+      "claude"
+     ],
+     [
+      "alpha",
+      "nolan",
+      "zhuxin",
+      "paquito",
+      "marcel"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "mino"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "zhuxin",
+      "chou",
+      "masha"
+     ],
+     [
+      "alice",
+      "hirara",
+      "valentina",
+      "paquito",
+      "mino"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "zhuxin",
+      "esmeralda",
+      "marcel"
+     ],
+     [
+      "alice",
+      "nolan",
+      "selena",
+      "chou",
+      "atlas"
+     ],
+     [
+      "alice",
+      "nolan",
+      "zhuxin",
+      "cici",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "selena",
+      "chou",
+      "atlas"
+     ],
+     [
+      "gatot",
+      "alice",
+      "selena",
+      "paquito",
+      "tigreal"
+     ],
+     [
+      "valentina",
+      "nolan",
+      "selena",
+      "freya",
+      "gatot"
+     ],
+     [
+      "alice",
+      "nolan",
+      "valentina",
+      "paquito",
+      "belerick"
+     ],
+     [
+      "sora",
+      "paquito",
+      "valentina",
+      "freya",
+      "kalea"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "valentina",
+      "paquito",
+      "kalea"
+     ],
+     [
+      "mino",
+      "hirara",
+      "selena",
+      "cici",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "selena",
+      "paquito",
+      "kalea"
+     ],
+     [
+      "masha",
+      "saber",
+      "valentina",
+      "cici",
+      "khufra"
+     ],
+     [
+      "cici",
+      "alice",
+      "lylia",
+      "paquito",
+      "masha"
+     ],
+     [
+      "belerick",
+      "nolan",
+      "zhuxin",
+      "claude",
+      "atlas"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "valentina",
+      "bruno",
+      "kalea"
+     ],
+     [
+      "valentina",
+      "alice",
+      "selena",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "sora",
+      "alice",
+      "selena",
+      "claude",
+      "marcel"
+     ],
+     [
+      "alice",
+      "suyou",
+      "kimmy",
+      "obsidia",
+      "kalea"
+     ],
+     [
+      "barats",
+      "nolan",
+      "valentina",
+      "kimmy",
+      "masha"
+     ],
+     [
+      "atlas",
+      "nolan",
+      "zhuxin",
+      "obsidia",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "aulus",
+      "selena",
+      "freya",
+      "marcel"
+     ],
+     [
+      "belerick",
+      "paquito",
+      "kimmy",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "sora",
+      "nolan",
+      "selena",
+      "kimmy",
+      "marcel"
+     ],
+     [
+      "atlas",
+      "harley",
+      "valentina",
+      "claude",
+      "minotaur"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "selena",
+      "obsidia",
+      "gatotkaca"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "titan esports club ar": {
+   "name": "Titan Esports Club AR",
+   "short": "TEC",
+   "logo": "/images/esports/teams/titan-esports-club-ar.webp",
+   "slug": "titan-esports-club-ar",
+   "start": "wildcard",
+   "route": "MPL/MENA/Season_10",
+   "place": 2,
+   "page": "Titan Esports Club AR",
+   "location": "Egypt",
+   "location2": "China",
+   "region": "MENA",
+   "created": "2026-08-02",
+   "instagram": "titan.esports.club.ar",
+   "tiktok": "titan_esports_club",
+   "roster": [
+    {
+     "nick": "Alpho",
+     "page": "Alpho",
+     "country": "EG",
+     "name": "Ahmed Osama Ibrahim Aly",
+     "position": "EXP Lane",
+     "joined": "2026-08-21"
+    },
+    {
+     "nick": "Throwboy",
+     "page": "Throwboy",
+     "country": "EG",
+     "name": "Osama Abdel-baset Saleh",
+     "position": "Jungler",
+     "joined": "2026-08-25"
+    },
+    {
+     "nick": "Sanz",
+     "page": "Sanz (Egyptian player)",
+     "country": "EG",
+     "name": "",
+     "position": "Middle",
+     "joined": "2026-08-20"
+    },
+    {
+     "nick": "Quanok",
+     "page": "Quanok",
+     "country": "EG",
+     "name": "Omar Sami Ali",
+     "position": "Middle",
+     "joined": "2026-08-24"
+    },
+    {
+     "nick": "Venox",
+     "page": "Venox",
+     "country": "EG",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-08-18"
+    },
+    {
+     "nick": "Carvi",
+     "page": "Carvi",
+     "country": "NO",
+     "name": "Carl Vincent Tinio",
+     "position": "Gold Lane",
+     "joined": "2026-08-22"
+    },
+    {
+     "nick": "boro",
+     "page": "Boro",
+     "country": "DE",
+     "name": "Meikel Busch",
+     "position": "Roamer",
+     "joined": "2026-08-23"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-10-23",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MPL MENA Season 10",
+     "result": "2:4",
+     "prize": "$13,000"
+    }
+   ],
+   "qualifier": {
+    "games": 29,
+    "wins": 20,
+    "picks": [
+     [
+      "carmilla",
+      "paq",
+      "selena",
+      "freya",
+      "chip"
+     ],
+     [
+      "uranus",
+      "paq",
+      "nova",
+      "melis",
+      "mino"
+     ],
+     [
+      "carmilla",
+      "paq",
+      "pharsa",
+      "melis",
+      "gatot"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "valen",
+      "harith",
+      "badang"
+     ],
+     [
+      "carmilla",
+      "suyou",
+      "valen",
+      "claude",
+      "atlas"
+     ],
+     [
+      "barats",
+      "paq",
+      "rafa",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "paq",
+      "luo",
+      "karrie",
+      "gatot"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "pharsa",
+      "bruno",
+      "rafa"
+     ],
+     [
+      "barats",
+      "yss",
+      "kadita",
+      "brody",
+      "atlas"
+     ],
+     [
+      "baxia",
+      "aulus",
+      "selena",
+      "clint",
+      "masha"
+     ],
+     [
+      "uranus",
+      "paq",
+      "rafa",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "esme",
+      "suyou",
+      "zhuxin",
+      "obsidia",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "rafa",
+      "clint",
+      "gloo"
+     ],
+     [
+      "esme",
+      "paq",
+      "zetian",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "rafa",
+      "freya",
+      "khaleed"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "valen",
+      "harith",
+      "mino"
+     ],
+     [
+      "esme",
+      "hirara",
+      "valen",
+      "harith",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "zhuxin",
+      "moskov",
+      "baxia"
+     ],
+     [
+      "lukas",
+      "hirara",
+      "eudora",
+      "harith",
+      "gloo"
+     ],
+     [
+      "paq",
+      "harley",
+      "zhuxin",
+      "bea",
+      "gloo"
+     ],
+     [
+      "lukas",
+      "suyou",
+      "rafa",
+      "esme",
+      "mino"
+     ],
+     [
+      "esme",
+      "aulus",
+      "zhuxin",
+      "harith",
+      "badang"
+     ],
+     [
+      "lukas",
+      "paq",
+      "zhuxin",
+      "harith",
+      "mino"
+     ],
+     [
+      "kalea",
+      "nolan",
+      "valentina",
+      "harith",
+      "carmilla"
+     ],
+     [
+      "kalea",
+      "harley",
+      "eudora",
+      "paquito",
+      "carmilla"
+     ],
+     [
+      "lukas",
+      "yi sun shin",
+      "zhuxin",
+      "freya",
+      "gatotkaca"
+     ],
+     [
+      "hylos",
+      "nolan",
+      "zhuxin",
+      "karrie",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "eudora",
+      "paquito",
+      "atlas"
+     ],
+     [
+      "belerick",
+      "suyou",
+      "kimmy",
+      "harith",
+      "carmilla"
+     ]
+    ],
+    "won": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}

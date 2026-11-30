@@ -1,6 +1,6 @@
 ---
 title: "Ice Queen Wand MLBB: 2,040 gold, recipe and effect | MLBB Boost"
-description: "Ice Queen Wand in Mobile Legends: +60 Magic Power, +10% Spell Vamp, +300 HP. Unique passive Ice Bound. Builds from Exotic Veil, Mystic Container and Mystery Codex. Built by Valir, Zhuxin and Rafaela."
+description: "Ice Queen Wand in Mobile Legends: +60 Magic Power, +10% Spell Vamp, +300 HP. Unique passive Ice Bound. Builds from Exotic Veil, Mystic Container and Mystery Codex. Built by Zhuxin, Valir and Rafaela."
 canonical: https://boostmlbb.ru/en/items/ice-queen-wand.html
 language: en
 ---
@@ -46,11 +46,11 @@ Parts cost 1,400, assembly adds 640 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/valir.webp)Valir59.4%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin56.7%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/valir.webp)Valir59.4%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela56.9%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/gord.webp)Gord57.7%](https://boostmlbb.ru/en/heroes/gord.html#build)
 -   [![](/images/heroes/yve.webp)Yve58.0%](https://boostmlbb.ru/en/heroes/yve.html#build)
+-   [![](/images/heroes/gord.webp)Gord57.7%](https://boostmlbb.ru/en/heroes/gord.html#build)
 
 ## Patch changes
 
@@ -94,4 +94,4 @@ What does Ice Queen Wand give?
 
 Which heroes build Ice Queen Wand?
 
-It is in the popular ranked builds of 5 heroes, among them Valir, Zhuxin, Rafaela, Gord and Yve.
+It is in the popular ranked builds of 5 heroes, among them Zhuxin, Valir, Rafaela, Yve and Gord.

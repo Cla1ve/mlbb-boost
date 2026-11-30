@@ -15,7 +15,7 @@ language: en
 
 # Veil of the Celestials
 
-ExquisiteCollectorLimited
+Exquisite[Collector](https://boostmlbb.ru/en/skins/collector.html)Limited
 
 How to get
 
