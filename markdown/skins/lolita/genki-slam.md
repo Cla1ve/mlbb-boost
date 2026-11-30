@@ -1,6 +1,6 @@
 ---
 title: "Удар генки (Genki Slam) — скин Лолиты в MLBB | MLBB Boost"
-description: "Скин Лолиты «Удар генки» (Genki Slam) в Mobile Legends: класс исключительный, серия «Особый», вышел сентябрь 2023. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Лолиты «Удар генки» (Genki Slam) в Mobile Legends: класс исключительный, серия «Особый», вышел в сентябре 2023. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/lolita/genki-slam.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Genki Slam
 Вышел
 
 сентябрь 2023
+
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Что меняет облик
 

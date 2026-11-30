@@ -1,6 +1,6 @@
 ---
-title: "Свирепый разыгрывающий (Savage Pointguard) — скин Бальмонда в MLBB | MLBB Boost"
-description: "Скин Бальмонда «Свирепый разыгрывающий» (Savage Pointguard) в Mobile Legends: класс исключительный, серия «Особый», вышел 2018 год. Продаётся в магазине обликов за 749 алмазов."
+title: "Свирепый разыгрывающий (Savage Pointguard) — скин Бальмонда в MLBB"
+description: "Скин Бальмонда «Свирепый разыгрывающий» (Savage Pointguard) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2018 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/balmond/savage-pointguard.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Savage Pointguard
 Вышел
 
 2018 год
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

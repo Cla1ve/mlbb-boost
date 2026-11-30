@@ -1,6 +1,6 @@
 ---
 title: "Moonlight Sonata Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Moonlight Sonata skin in Mobile Legends: Common class, released 17 April 2018. Sold in the skin shop for 269 diamonds."
+description: "Gusion Moonlight Sonata skin in Mobile Legends: Common class, released on 17 April 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gusion/moonlight-sonata.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 April 2018
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

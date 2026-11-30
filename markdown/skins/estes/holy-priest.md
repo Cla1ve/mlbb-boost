@@ -1,6 +1,6 @@
 ---
 title: "Святой жрец (Holy Priest) — скин Эстеса в MLBB | MLBB Boost"
-description: "Скин Эстеса «Святой жрец» (Holy Priest) в Mobile Legends: класс обычный, вышел 2017 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Эстеса «Святой жрец» (Holy Priest) в Mobile Legends: класс обычный, вышел в 2017 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/estes/holy-priest.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Holy Priest
 Вышел
 
 2017 год
+
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
 
 ## Что меняет облик
 

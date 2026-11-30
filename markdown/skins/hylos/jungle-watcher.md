@@ -27,6 +27,8 @@ Jungle Watcher
 
 21 сентября 2019
 
+[![](/images/heroes/hylos.webp)Хилос: сборка и контрпики→](https://boostmlbb.ru/heroes/hylos.html)
+
 ## Что меняет облик
 
 -   Новая внешность

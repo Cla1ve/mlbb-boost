@@ -1,6 +1,6 @@
 ---
 title: "Откровение зари (Dawn Revelation) — скин Люнокс в MLBB | MLBB Boost"
-description: "Скин Люнокс «Откровение зари» (Dawn Revelation) в Mobile Legends: класс делюкс, серия «Эпический», вышел сентябрь 2019. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Люнокс «Откровение зари» (Dawn Revelation) в Mobile Legends: класс делюкс, серия «Эпический», вышел в сентябре 2019. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/lunox/dawn-revelation.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Dawn Revelation
 Вышел
 
 сентябрь 2019
+
+[![](/images/heroes/lunox.webp)Люнокс: сборка и контрпики→](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Что меняет облик
 

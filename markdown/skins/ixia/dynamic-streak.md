@@ -27,6 +27,8 @@ Dynamic Streak
 
 1 марта 2024
 
+[![](/images/heroes/ixia.webp)Иксия: сборка и контрпики→](https://boostmlbb.ru/heroes/ixia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

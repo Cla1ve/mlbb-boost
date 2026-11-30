@@ -1,6 +1,6 @@
 ---
 title: "Wavebreaker Yi Sun-shin skin MLBB: price and how to get | MLBB Boost"
-description: "Yi Sun-shin Wavebreaker skin in Mobile Legends: Exceptional class, Special series, released 18 December 2025. First top-up gift in Season 39."
+description: "Yi Sun-shin Wavebreaker skin in Mobile Legends: Exceptional class, Special series, released on 18 December 2025. First top-up gift in Season 39."
 canonical: https://boostmlbb.ru/en/skins/yi-sun-shin/wavebreaker.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 39.
 Released
 
 18 December 2025
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin build and counters→](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## What the skin changes
 

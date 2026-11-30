@@ -1,6 +1,6 @@
 ---
 title: "Dimension Walker Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Dimension Walker skin in Mobile Legends: Grand class, Double 11 series, released 9 November 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Gusion Dimension Walker skin in Mobile Legends: Grand class, Double 11 series, released on 9 November 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gusion/dimension-walker.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 9 November 2023
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

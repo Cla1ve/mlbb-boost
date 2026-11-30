@@ -31,6 +31,8 @@ Dream Groove
 
 24 февраля 2022
 
+[![](/images/heroes/mathilda.webp)Матильда: сборка и контрпики→](https://boostmlbb.ru/heroes/mathilda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -31,6 +31,8 @@ Abyss Guard
 
 4 июня 2019
 
+[![](/images/heroes/terizla.webp)Тэризла: сборка и контрпики→](https://boostmlbb.ru/heroes/terizla.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

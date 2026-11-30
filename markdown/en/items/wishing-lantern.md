@@ -1,6 +1,6 @@
 ---
 title: "Wishing Lantern MLBB: 2,250 gold, recipe and effect | MLBB Boost"
-description: "Wishing Lantern in Mobile Legends: +75 Magic Power, +400 Mana, +10% Cooldown Reduction. Unique passive Butterfly Goddess. Builds from Magic Wand, Book of Sages and Power Crystal. Built by Selena, Lylia and Valir."
+description: "Wishing Lantern in Mobile Legends: 2,250 gold, +75 Magic Power, +400 Mana, +10% Cooldown Reduction. Builds from Magic Wand, Book of Sages and Power Crystal."
 canonical: https://boostmlbb.ru/en/items/wishing-lantern.html
 language: en
 ---

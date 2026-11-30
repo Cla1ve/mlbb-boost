@@ -31,6 +31,8 @@ Susanoo
 
 1 марта 2018
 
+[![](/images/heroes/badang.webp)Баданг: сборка и контрпики→](https://boostmlbb.ru/heroes/badang.html)
+
 ## Что меняет облик
 
 -   Новая внешность

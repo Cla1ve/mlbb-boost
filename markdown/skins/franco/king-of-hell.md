@@ -1,6 +1,6 @@
 ---
 title: "Король ада (King of Hell) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Король ада» (King of Hell) в Mobile Legends: класс высший, серия «Легендарный», вышел 2023 год. Обменивается на 200 магических кристаллов из Магического колеса."
+description: "Скин Франко «Король ада» (King of Hell) в Mobile Legends: класс высший, серия «Легендарный», вышел в 2023 году. Обменивается на 200 магических кристаллов из Магического колеса."
 canonical: https://boostmlbb.ru/skins/franco/king-of-hell.html
 language: ru
 ---
@@ -30,6 +30,8 @@ King of Hell
 Вышел
 
 2023 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

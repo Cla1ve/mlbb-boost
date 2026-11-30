@@ -1,6 +1,6 @@
 ---
 title: "Tyrant Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Tyrant skin in Mobile Legends: Common class, released February 2018. Sold in the skin shop for 269 diamonds."
+description: "Martis Tyrant skin in Mobile Legends: Common class, released in February 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/martis/tyrant.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 February 2018
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

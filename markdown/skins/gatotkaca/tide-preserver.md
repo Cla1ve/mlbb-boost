@@ -1,5 +1,5 @@
 ---
-title: "Хранитель приливов (Tide Preserver) — скин Гатоткачи в MLBB | MLBB Boost"
+title: "Хранитель приливов (Tide Preserver) — скин Гатоткачи в MLBB"
 description: "Скин Гатоткачи «Хранитель приливов» (Tide Preserver) в Mobile Legends: класс делюкс, серия «Эпический», вышел 1 января 2024. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html
 language: ru
@@ -30,6 +30,8 @@ Tide Preserver
 Вышел
 
 1 января 2024
+
+[![](/images/heroes/gatotkaca.webp)Гатоткача: сборка и контрпики→](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ## Что меняет облик
 

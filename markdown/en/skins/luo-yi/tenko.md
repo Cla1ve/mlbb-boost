@@ -1,6 +1,6 @@
 ---
 title: "Tenko Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Tenko skin in Mobile Legends: Common class, Elite series, released 27 October 2020. Sold in the skin shop for 599 diamonds."
+description: "Luo Yi Tenko skin in Mobile Legends: Common class, Elite series, released on 27 October 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/tenko.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 October 2020
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Monolith Watcher Phoveus skin MLBB: price and how to get | MLBB Boost"
-description: "Phoveus Monolith Watcher skin in Mobile Legends: Common class, released 11 May 2021. Sold in the skin shop for 269 diamonds."
+description: "Phoveus Monolith Watcher skin in Mobile Legends: Common class, released on 11 May 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/phoveus/monolith-watcher.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 May 2021
+
+[![](/images/heroes/phoveus.webp)Phoveus build and counters→](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## What the skin changes
 

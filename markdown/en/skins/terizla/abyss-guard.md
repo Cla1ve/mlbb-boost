@@ -1,6 +1,6 @@
 ---
 title: "Abyss Guard Terizla skin MLBB: price and how to get | MLBB Boost"
-description: "Terizla Abyss Guard skin in Mobile Legends: Common class, released 4 June 2019. Sold in the skin shop for 269 diamonds."
+description: "Terizla Abyss Guard skin in Mobile Legends: Common class, released on 4 June 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/terizla/abyss-guard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 4 June 2019
+
+[![](/images/heroes/terizla.webp)Terizla build and counters→](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Breath of Naraka
 
 7 февраля 2025
 
+[![](/images/heroes/karrie.webp)Кэрри: сборка и контрпики→](https://boostmlbb.ru/heroes/karrie.html)
+
 ## Что меняет облик
 
 -   Новая внешность

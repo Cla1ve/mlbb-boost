@@ -1,6 +1,6 @@
 ---
 title: "Winged Nightmare Argus skin MLBB: price and how to get | MLBB Boost"
-description: "Argus Winged Nightmare skin in Mobile Legends: Common class, Season 27 series, released 2 November 2019. Ranked Season 27 reward."
+description: "Argus Winged Nightmare skin in Mobile Legends: Common class, Season 27 series, released on 2 November 2019. Ranked Season 27 reward."
 canonical: https://boostmlbb.ru/en/skins/argus/winged-nightmare.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 27 reward.
 Released
 
 2 November 2019
+
+[![](/images/heroes/argus.webp)Argus build and counters→](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## What the skin changes
 

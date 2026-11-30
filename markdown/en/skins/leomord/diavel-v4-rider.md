@@ -1,6 +1,6 @@
 ---
 title: "Diavel V4 Rider Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Diavel V4 Rider skin in Mobile Legends: Grand class, Ducati series, released 18 February 2023. Released in the MLBB × DUCATI event."
+description: "Leomord Diavel V4 Rider skin in Mobile Legends: Grand class, Ducati series, released on 18 February 2023. Released in the MLBB × DUCATI event."
 canonical: https://boostmlbb.ru/en/skins/leomord/diavel-v4-rider.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × DUCATI event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

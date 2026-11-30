@@ -1,6 +1,6 @@
 ---
 title: "Контролёр №1 (No.1 Controller) — скин Горда в MLBB | MLBB Boost"
-description: "Скин Горда «Контролёр №1» (No.1 Controller) в Mobile Legends: класс изысканный, серия «Ежегодный звёздный участник», вышел 2019 год. Событие StarLight Fest 2019."
+description: "Скин Горда «Контролёр №1» (No.1 Controller) в Mobile Legends: класс изысканный, серия «Ежегодный звёздный участник», вышел в 2019 году. Событие StarLight Fest 2019."
 canonical: https://boostmlbb.ru/skins/gord/no-1-controller.html
 language: ru
 ---
@@ -26,6 +26,8 @@ No.1 Controller
 Вышел
 
 2019 год
+
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
 
 ## Что меняет облик
 

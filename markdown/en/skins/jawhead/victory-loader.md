@@ -1,6 +1,6 @@
 ---
 title: "Victory Loader Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead Victory Loader skin in Mobile Legends: Common class, Season 33 series, released 29 June 2024. Ranked Season 33 reward."
+description: "Jawhead Victory Loader skin in Mobile Legends: Common class, Season 33 series, released on 29 June 2024. Ranked Season 33 reward."
 canonical: https://boostmlbb.ru/en/skins/jawhead/victory-loader.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 33 reward.
 Released
 
 29 June 2024
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

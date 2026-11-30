@@ -31,6 +31,8 @@ Exoracial Executer
 
 12 декабря 2017
 
+[![](/images/heroes/helcurt.webp)Хелкарт: сборка и контрпики→](https://boostmlbb.ru/heroes/helcurt.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

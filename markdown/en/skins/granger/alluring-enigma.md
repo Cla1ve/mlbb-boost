@@ -1,6 +1,6 @@
 ---
 title: "Alluring Enigma Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Alluring Enigma skin in Mobile Legends: Deluxe class, Valentine series, released 13 February 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Granger Alluring Enigma skin in Mobile Legends: Deluxe class, Valentine series, released on 13 February 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/granger/alluring-enigma.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 13 February 2024
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

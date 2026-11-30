@@ -1,6 +1,6 @@
 ---
 title: "Cannon and Roses Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Cannon and Roses skin in Mobile Legends: Exceptional class, Valentine series, released 2017. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Layla Cannon and Roses skin in Mobile Legends: Exceptional class, Valentine series, released on 2017. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/layla/cannon-and-roses.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

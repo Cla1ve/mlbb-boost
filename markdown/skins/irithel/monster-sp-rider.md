@@ -1,5 +1,5 @@
 ---
-title: "Гонщица на Monster SP (Monster SP Rider) — скин Иритель в MLBB | MLBB Boost"
+title: "Гонщица на Monster SP (Monster SP Rider) — скин Иритель в MLBB"
 description: "Скин Иритель «Гонщица на Monster SP» (Monster SP Rider) в Mobile Legends: класс грандиозный, серия «Ducati», вышел 7 октября 2023. Выходил в событии коллаборации MLBB × DUCATI."
 canonical: https://boostmlbb.ru/skins/irithel/monster-sp-rider.html
 language: ru
@@ -26,6 +26,8 @@ Monster SP Rider
 Вышел
 
 7 октября 2023
+
+[![](/images/heroes/irithel.webp)Иритель: сборка и контрпики→](https://boostmlbb.ru/heroes/irithel.html)
 
 ## Что меняет облик
 

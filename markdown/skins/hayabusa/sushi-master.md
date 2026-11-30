@@ -1,6 +1,6 @@
 ---
 title: "Мастер суши (Sushi Master) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Мастер суши» (Sushi Master) в Mobile Legends: класс исключительный, серия «Летний», вышел 2019 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Хаябусы «Мастер суши» (Sushi Master) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2019 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/hayabusa/sushi-master.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Sushi Master
 Вышел
 
 2019 год
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

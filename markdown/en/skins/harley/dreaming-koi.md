@@ -1,6 +1,6 @@
 ---
 title: "Dreaming Koi Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Dreaming Koi skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2026. StarLight reward for January 2026."
+description: "Harley Dreaming Koi skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2026. StarLight reward for January 2026."
 canonical: https://boostmlbb.ru/en/skins/harley/dreaming-koi.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2026.
 Released
 
 1 January 2026
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

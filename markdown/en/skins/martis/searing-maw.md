@@ -1,6 +1,6 @@
 ---
 title: "Searing Maw Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Searing Maw skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2018. StarLight reward for May 2018."
+description: "Martis Searing Maw skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2018. StarLight reward for May 2018."
 canonical: https://boostmlbb.ru/en/skins/martis/searing-maw.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2018.
 Released
 
 1 May 2018
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

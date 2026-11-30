@@ -31,6 +31,8 @@ Night's Edge
 
 25 октября 2021
 
+[![](/images/heroes/aamon.webp)Эймон: сборка и контрпики→](https://boostmlbb.ru/heroes/aamon.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

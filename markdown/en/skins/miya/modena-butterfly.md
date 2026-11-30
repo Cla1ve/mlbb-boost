@@ -1,6 +1,6 @@
 ---
 title: "Modena Butterfly Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Modena Butterfly skin in Mobile Legends: Supreme class, Legend series, released 19 September 2017. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Miya Modena Butterfly skin in Mobile Legends: Supreme class, Legend series, released on 19 September 2017. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/miya/modena-butterfly.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 19 September 2017
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

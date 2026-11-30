@@ -1,6 +1,6 @@
 ---
 title: "Arhat King Gatotkaca skin MLBB: price and how to get | MLBB Boost"
-description: "Gatotkaca Arhat King skin in Mobile Legends: Common class, Elite series, released 7 October 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Gatotkaca Arhat King skin in Mobile Legends: Common class, Elite series, released on 7 October 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 7 October 2018
+
+[![](/images/heroes/gatotkaca.webp)Gatotkaca build and counters→](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## What the skin changes
 

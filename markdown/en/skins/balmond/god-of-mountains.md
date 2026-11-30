@@ -1,6 +1,6 @@
 ---
 title: "God of Mountains Balmond skin MLBB: price and how to get | MLBB Boost"
-description: "Balmond God of Mountains skin in Mobile Legends: Exquisite class, Collector series, released August 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Balmond God of Mountains skin in Mobile Legends: Exquisite class, Collector series, released in August 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/balmond/god-of-mountains.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 August 2021
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

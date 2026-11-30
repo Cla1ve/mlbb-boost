@@ -1,6 +1,6 @@
 ---
 title: "Кувшинка (Water Lily) — скин Кагуры в MLBB | MLBB Boost"
-description: "Скин Кагуры «Кувшинка» (Water Lily) в Mobile Legends: класс изысканный, серия «Ежегодный звёздный участник», вышел ноябрь 2021. Событие StarLight Fest 2021."
+description: "Скин Кагуры «Кувшинка» (Water Lily) в Mobile Legends: класс изысканный, серия «Ежегодный звёздный участник», вышел в ноябре 2021. Событие StarLight Fest 2021."
 canonical: https://boostmlbb.ru/skins/kagura/water-lily.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Water Lily
 Вышел
 
 ноябрь 2021
+
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Что меняет облик
 

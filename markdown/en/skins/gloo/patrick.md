@@ -1,6 +1,6 @@
 ---
 title: "Patrick Gloo skin MLBB: price and how to get | MLBB Boost"
-description: "Gloo Patrick skin in Mobile Legends: Deluxe class, SpongeBob series, released 21 December 2025. Released in the MLBB × SpongeBob collaboration event. Limited skins come back in event draws from time to time."
+description: "Gloo Patrick skin in Mobile Legends: Deluxe class, SpongeBob series, released on 21 December 2025. Released in the MLBB × SpongeBob collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gloo/patrick.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × SpongeBob collaboration event. Limited skins come back i
 Released
 
 21 December 2025
+
+[![](/images/heroes/gloo.webp)Gloo build and counters→](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## What the skin changes
 

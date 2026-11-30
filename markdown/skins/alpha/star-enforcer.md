@@ -27,6 +27,8 @@ Star Enforcer
 
 1 сентября 2023
 
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
+
 ## Что меняет облик
 
 -   Новая внешность

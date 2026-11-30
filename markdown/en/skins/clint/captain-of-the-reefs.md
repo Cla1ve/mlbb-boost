@@ -1,6 +1,6 @@
 ---
-title: "Captain of the Reefs Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Captain of the Reefs skin in Mobile Legends: Deluxe class, Epic series, released 2024. Sold in the skin shop for 899 diamonds."
+title: "Captain of the Reefs Clint skin MLBB: price and how to get"
+description: "Clint Captain of the Reefs skin in Mobile Legends: Deluxe class, Epic series, released on 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/clint/captain-of-the-reefs.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2024
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

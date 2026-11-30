@@ -1,6 +1,6 @@
 ---
 title: "SPARKLE Melissa Melissa skin MLBB: price and how to get | MLBB Boost"
-description: "Melissa SPARKLE Melissa skin in Mobile Legends: Deluxe class, Sparkle series, released 16 March 2024. Released in the Sparkle event. Limited skins come back in event draws from time to time."
+description: "Melissa SPARKLE Melissa skin in Mobile Legends: Deluxe class, Sparkle series, released on 16 March 2024. Released in the Sparkle event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/melissa/sparkle-melissa.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Sparkle event. Limited skins come back in event draws from time 
 Released
 
 16 March 2024
+
+[![](/images/heroes/melissa.webp)Melissa build and counters→](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Cursed Scroll Khufra skin MLBB: price and how to get | MLBB Boost"
-description: "Khufra Cursed Scroll skin in Mobile Legends: Deluxe class, Epic series, released 17 September 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Khufra Cursed Scroll skin in Mobile Legends: Deluxe class, Epic series, released on 17 September 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/khufra/cursed-scroll.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 17 September 2025
+
+[![](/images/heroes/khufra.webp)Khufra build and counters→](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## What the skin changes
 

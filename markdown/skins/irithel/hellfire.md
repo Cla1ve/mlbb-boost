@@ -31,6 +31,8 @@ Hellfire
 
 2 ноября 2017
 
+[![](/images/heroes/irithel.webp)Иритель: сборка и контрпики→](https://boostmlbb.ru/heroes/irithel.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
-title: "Ловчая S.A.B.E.R. (S.A.B.E.R. Manhunter) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Ловчая S.A.B.E.R.» (S.A.B.E.R. Manhunter) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел 2022 год. Продаётся в магазине обликов за 899 алмазов."
+title: "Ловчая S.A.B.E.R. (S.A.B.E.R. Manhunter) — скин Фрейи в MLBB"
+description: "Скин Фрейи «Ловчая S.A.B.E.R.» (S.A.B.E.R. Manhunter) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел в 2022 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/freya/s-a-b-e-r-manhunter.html
 language: ru
 ---
@@ -30,6 +30,8 @@ S.A.B.E.R. Manhunter
 Вышел
 
 2022 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

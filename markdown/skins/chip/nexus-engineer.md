@@ -31,6 +31,8 @@ Nexus Engineer
 
 16 марта 2024
 
+[![](/images/heroes/chip.webp)Чип: сборка и контрпики→](https://boostmlbb.ru/heroes/chip.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

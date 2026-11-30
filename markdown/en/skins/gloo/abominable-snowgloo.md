@@ -21,6 +21,8 @@ How to get
 
 Released in the skin shop during an event. Limited skins come back in event draws from time to time.
 
+[![](/images/heroes/gloo.webp)Gloo build and counters→](https://boostmlbb.ru/en/heroes/gloo.html)
+
 ## All Gloo skins [4](https://boostmlbb.ru/en/skins/gloo.html)
 
 [![](/images/skins/cards/gloo/patrick.webp)PatrickDeluxe · 2025](https://boostmlbb.ru/en/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)JellymanExceptional · 2023](https://boostmlbb.ru/en/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Verdant EnchanterCommon · 2021](https://boostmlbb.ru/en/skins/gloo/verdant-enchanter.html)[![](/images/skins/cards/gloo/abominable-snowgloo.webp)Abominable Snowgloo](https://boostmlbb.ru/en/skins/gloo/abominable-snowgloo.html)

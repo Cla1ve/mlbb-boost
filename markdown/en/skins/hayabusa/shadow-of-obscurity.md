@@ -1,6 +1,6 @@
 ---
-title: "Shadow of Obscurity Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Shadow of Obscurity skin in Mobile Legends: Exquisite class, Luckybox series, released October 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+title: "Shadow of Obscurity Hayabusa skin MLBB: price and how to get"
+description: "Hayabusa Shadow of Obscurity skin in Mobile Legends: Exquisite class, Luckybox series, released in October 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/shadow-of-obscurity.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 October 2019
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ Haunted Doll
 
 18 октября 2020
 
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
-title: "Lightborn - Overrider Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Lightborn - Overrider skin in Mobile Legends: Deluxe class, Lightborn series, released 16 March 2024. Sold in the skin shop for 1,080 diamonds."
+title: "Lightborn - Overrider Granger skin MLBB: price and how to get"
+description: "Granger Lightborn - Overrider skin in Mobile Legends: Deluxe class, Lightborn series, released on 16 March 2024. Sold in the skin shop for 1,080 diamonds."
 canonical: https://boostmlbb.ru/en/skins/granger/lightborn-overrider.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 March 2024
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

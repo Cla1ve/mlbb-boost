@@ -1,6 +1,6 @@
 ---
 title: "V.E.N.O.M. Cobra Dyrroth skin MLBB: price and how to get | MLBB Boost"
-description: "Dyrroth V.E.N.O.M. Cobra skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released 24 March 2022. Sold in the skin shop for 899 diamonds."
+description: "Dyrroth V.E.N.O.M. Cobra skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released on 24 March 2022. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/dyrroth/v-e-n-o-m-cobra.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 March 2022
+
+[![](/images/heroes/dyrroth.webp)Dyrroth build and counters→](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## What the skin changes
 

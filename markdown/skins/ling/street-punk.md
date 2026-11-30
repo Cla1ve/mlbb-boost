@@ -27,6 +27,8 @@ Street Punk
 
 1 марта 2020
 
+[![](/images/heroes/ling.webp)Линг: сборка и контрпики→](https://boostmlbb.ru/heroes/ling.html)
+
 ## Что меняет облик
 
 -   Новая внешность

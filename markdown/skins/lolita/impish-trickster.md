@@ -1,6 +1,6 @@
 ---
 title: "Проказница (Impish Trickster) — скин Лолиты в MLBB | MLBB Boost"
-description: "Скин Лолиты «Проказница» (Impish Trickster) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел 2017 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Лолиты «Проказница» (Impish Trickster) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел в 2017 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/lolita/impish-trickster.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Impish Trickster
 Вышел
 
 2017 год
+
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Что меняет облик
 

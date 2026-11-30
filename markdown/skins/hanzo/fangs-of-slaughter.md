@@ -27,6 +27,8 @@ Fangs of Slaughter
 
 1 сентября 2026
 
+[![](/images/heroes/hanzo.webp)Ханзо: сборка и контрпики→](https://boostmlbb.ru/heroes/hanzo.html)
+
 ## Что меняет облик
 
 -   Новая внешность

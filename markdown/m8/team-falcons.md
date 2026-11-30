@@ -1,6 +1,6 @@
 ---
-title: "Team Falcons (Фалконс) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Team Falcons на M8 по Mobile Legends: состав (MuMu, Xeno, Cuffin, Saano, Koba), расписание и результаты матчей, любимые герои по линиям, титулы — MPL MENA Season 10, Saudi eLeague 2026 - Major 1."
+title: "Team Falcons (Фалконс) MLBB: состав, матчи на M8 и результаты"
+description: "Team Falcons на M8 по Mobile Legends: состав (MuMu, Xeno, Cuffin, Saano, Koba), расписание и результаты матчей, любимые герои по линиям, титул — MPL MENA Season 10."
 canonical: https://boostmlbb.ru/m8/team-falcons.html
 language: ru
 ---

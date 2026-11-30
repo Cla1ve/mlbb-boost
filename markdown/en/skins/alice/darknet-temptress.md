@@ -1,6 +1,6 @@
 ---
 title: "Darknet Temptress Alice skin MLBB: price and how to get | MLBB Boost"
-description: "Alice Darknet Temptress skin in Mobile Legends: Deluxe class, Epic series, released 2 August 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Alice Darknet Temptress skin in Mobile Legends: Deluxe class, Epic series, released on 2 August 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alice/darknet-temptress.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2 August 2024
+
+[![](/images/heroes/alice.webp)Alice build and counters→](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## What the skin changes
 

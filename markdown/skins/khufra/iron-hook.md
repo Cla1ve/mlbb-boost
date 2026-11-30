@@ -27,6 +27,8 @@ Iron Hook
 
 1 ноября 2023
 
+[![](/images/heroes/khufra.webp)Хуфра: сборка и контрпики→](https://boostmlbb.ru/heroes/khufra.html)
+
 ## Что меняет облик
 
 -   Новая внешность

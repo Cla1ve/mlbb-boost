@@ -1,6 +1,6 @@
 ---
 title: "Blazing Gun Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Blazing Gun skin in Mobile Legends: Deluxe class, Blazing Bounties series, released 20 November 2020. Sold in the skin shop for 899 diamonds."
+description: "Layla Blazing Gun skin in Mobile Legends: Deluxe class, Blazing Bounties series, released on 20 November 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/layla/blazing-gun.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 20 November 2020
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Field Op Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Field Op skin in Mobile Legends: Exceptional class, Special series, released 25 May 2022. Sold in the skin shop for 749 diamonds."
+description: "Hanabi Field Op skin in Mobile Legends: Exceptional class, Special series, released on 25 May 2022. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hanabi/field-op.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 May 2022
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

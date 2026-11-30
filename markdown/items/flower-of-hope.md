@@ -1,6 +1,6 @@
 ---
 title: "Цветок надежды в MLBB: сборка и эффект | MLBB Boost"
-description: "Цветок надежды (Flower of Hope) в Mobile Legends. Пассивка «Цветок надежды»."
+description: "Цветок надежды (Flower of Hope) в Mobile Legends — особый предмет для Флорин. Пассивка «Цветок надежды»: его Флорин передаёт союзникам, слот не занимает."
 canonical: https://boostmlbb.ru/items/flower-of-hope.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 Flower of Hope
 
-[Магия](https://boostmlbb.ru/items/#magic)Особый предмет[Только с героем Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[Магия](https://boostmlbb.ru/items/#magic)Особый предмет[Только для Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 Цена
 
@@ -39,6 +39,6 @@ Flower of Hope
 
 ## Частые вопросы
 
-Что даёт «Цветок надежды»?
+Что даёт предмет «Цветок надежды»?
 
 «Цветок надежды»: его Флорин передаёт союзникам, слот не занимает. Раз в 6 с навык или базовая атака наносит 60 (+30% общей физ. атаки, +30% общей маг. силы) магического урона.

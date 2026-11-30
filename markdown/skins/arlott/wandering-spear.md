@@ -1,5 +1,5 @@
 ---
-title: "Странствующее копьё (Wandering Spear) — скин Арлотта в MLBB | MLBB Boost"
+title: "Странствующее копьё (Wandering Spear) — скин Арлотта в MLBB"
 description: "Скин Арлотта «Странствующее копьё» (Wandering Spear) в Mobile Legends: класс обычный, вышел 14 февраля 2023. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/arlott/wandering-spear.html
 language: ru
@@ -30,6 +30,8 @@ Wandering Spear
 Вышел
 
 14 февраля 2023
+
+[![](/images/heroes/arlott.webp)Арлотт: сборка и контрпики→](https://boostmlbb.ru/heroes/arlott.html)
 
 ## Что меняет облик
 

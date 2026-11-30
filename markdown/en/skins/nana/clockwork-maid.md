@@ -1,6 +1,6 @@
 ---
 title: "Clockwork Maid Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Clockwork Maid skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 399 diamonds."
+description: "Nana Clockwork Maid skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/nana/clockwork-maid.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

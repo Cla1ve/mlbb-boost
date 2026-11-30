@@ -1,6 +1,6 @@
 ---
 title: "Golden Osmanthus Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Golden Osmanthus skin in Mobile Legends: Common class, Elite series, released 25 September 2026. Released in a limited-time event."
+description: "Chang'e Golden Osmanthus skin in Mobile Legends: Common class, Elite series, released on 25 September 2026. Released in a limited-time event."
 canonical: https://boostmlbb.ru/en/skins/change/golden-osmanthus.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in a limited-time event.
 Released
 
 25 September 2026
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

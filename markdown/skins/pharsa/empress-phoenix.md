@@ -27,6 +27,8 @@ Empress Phoenix
 
 6 августа 2020
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

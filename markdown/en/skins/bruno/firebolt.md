@@ -1,6 +1,6 @@
 ---
 title: "Firebolt Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno Firebolt skin in Mobile Legends: Grand class, Dawning Stars series, released 2020. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
+description: "Bruno Firebolt skin in Mobile Legends: Grand class, Dawning Stars series, released on 2020. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/bruno/firebolt.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Dawning Stars event. Limited skins come back in event draws from
 Released
 
 2020
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

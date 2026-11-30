@@ -1,6 +1,6 @@
 ---
 title: "Infernal Warlord Balmond skin MLBB: price and how to get | MLBB Boost"
-description: "Balmond Infernal Warlord skin in Mobile Legends: Deluxe class, Epic series, released 2023. Sold in the skin shop for 899 diamonds."
+description: "Balmond Infernal Warlord skin in Mobile Legends: Deluxe class, Epic series, released on 2023. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/balmond/infernal-warlord.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2023
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ Blue Storm
 
 9 августа 2019
 
+[![](/images/heroes/x-borg.webp)Икс.Борг: сборка и контрпики→](https://boostmlbb.ru/heroes/x-borg.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

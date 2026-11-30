@@ -1,6 +1,6 @@
 ---
 title: "Dragon Maiden Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Dragon Maiden skin in Mobile Legends: Exquisite class, Luckybox series, released 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Kagura Dragon Maiden skin in Mobile Legends: Exquisite class, Luckybox series, released on 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kagura/dragon-maiden.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2018
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

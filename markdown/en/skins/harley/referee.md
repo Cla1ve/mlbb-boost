@@ -1,6 +1,6 @@
 ---
 title: "Referee Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Referee skin in Mobile Legends: Exceptional class, Special series, released 7 June 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Harley Referee skin in Mobile Legends: Exceptional class, Special series, released on 7 June 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/harley/referee.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 7 June 2018
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

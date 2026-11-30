@@ -1,6 +1,6 @@
 ---
 title: "Clock of Destiny MLBB: 2,030 gold, recipe and effect | MLBB Boost"
-description: "Clock of Destiny in Mobile Legends: +45 Magic Power, +400 HP, +400 Mana. Unique passive Destiny. Builds from Elegant Gem and Book of Sages. Built by Zhuxin, Alice and Cecilion."
+description: "Clock of Destiny in Mobile Legends: 2,030 gold, +45 Magic Power, +400 HP, +400 Mana. Builds from Elegant Gem and Book of Sages. Built by Zhuxin, Alice and Cecilion."
 canonical: https://boostmlbb.ru/en/items/clock-of-destiny.html
 language: en
 ---

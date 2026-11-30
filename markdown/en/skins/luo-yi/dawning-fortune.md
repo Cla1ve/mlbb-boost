@@ -1,6 +1,6 @@
 ---
 title: "Dawning Fortune Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Dawning Fortune skin in Mobile Legends: Exceptional class, Lunar Festival series, released 10 February 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Luo Yi Dawning Fortune skin in Mobile Legends: Exceptional class, Lunar Festival series, released on 10 February 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/dawning-fortune.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 10 February 2021
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Ore-chemist Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody Ore-chemist skin in Mobile Legends: Exquisite class, Collector series, released 7 April 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Brody Ore-chemist skin in Mobile Legends: Exquisite class, Collector series, released on 7 April 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/brody/ore-chemist.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 7 April 2022
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

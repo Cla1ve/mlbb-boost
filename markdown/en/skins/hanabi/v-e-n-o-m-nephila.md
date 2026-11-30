@@ -1,6 +1,6 @@
 ---
 title: "V.E.N.O.M. Nephila Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi V.E.N.O.M. Nephila skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released 27 July 2019. Sold in the skin shop for 899 diamonds."
+description: "Hanabi V.E.N.O.M. Nephila skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released on 27 July 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hanabi/v-e-n-o-m-nephila.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 July 2019
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

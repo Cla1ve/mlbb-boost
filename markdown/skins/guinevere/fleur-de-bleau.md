@@ -31,6 +31,8 @@ Fleur de Bleau
 
 21 февраля 2019
 
+[![](/images/heroes/guinevere.webp)Гвиневра: сборка и контрпики→](https://boostmlbb.ru/heroes/guinevere.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

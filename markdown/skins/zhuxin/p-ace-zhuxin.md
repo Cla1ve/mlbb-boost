@@ -31,6 +31,8 @@ P.ACE Zhuxin
 
 9 октября 2025
 
+[![](/images/heroes/zhuxin.webp)Чжусинь: сборка и контрпики→](https://boostmlbb.ru/heroes/zhuxin.html)
+
 ## Что меняет облик
 
 -   Новая внешность

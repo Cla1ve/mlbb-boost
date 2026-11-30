@@ -1,6 +1,6 @@
 ---
 title: "Пламя Нараки (Naraka Flame) — скин Дариуса в MLBB | MLBB Boost"
-description: "Скин Дариуса «Пламя Нараки» (Naraka Flame) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел январь 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Дариуса «Пламя Нараки» (Naraka Flame) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в январе 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/dyrroth/naraka-flame.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Naraka Flame
 Вышел
 
 январь 2023
+
+[![](/images/heroes/dyrroth.webp)Дариус: сборка и контрпики→](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ## Что меняет облик
 

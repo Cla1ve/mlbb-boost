@@ -27,6 +27,8 @@ Kula Diamond
 
 20 августа 2019
 
+[![](/images/heroes/aurora.webp)Аврора: сборка и контрпики→](https://boostmlbb.ru/heroes/aurora.html)
+
 ## Что меняет облик
 
 -   Новая внешность

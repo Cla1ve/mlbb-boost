@@ -1,5 +1,5 @@
 ---
-title: "Вулканический повелитель (Volcanic Overlord) — скин Хуфры в MLBB | MLBB Boost"
+title: "Вулканический повелитель (Volcanic Overlord) — скин Хуфры в MLBB"
 description: "Скин Хуфры «Вулканический повелитель» (Volcanic Overlord) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 9 сентября 2020. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/khufra/volcanic-overlord.html
 language: ru
@@ -26,6 +26,8 @@ Volcanic Overlord
 Вышел
 
 9 сентября 2020
+
+[![](/images/heroes/khufra.webp)Хуфра: сборка и контрпики→](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Что меняет облик
 

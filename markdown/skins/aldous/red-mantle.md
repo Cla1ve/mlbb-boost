@@ -31,6 +31,8 @@ Red Mantle
 
 24 июля 2018
 
+[![](/images/heroes/aldous.webp)Алдос: сборка и контрпики→](https://boostmlbb.ru/heroes/aldous.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
 title: "Phantom Dancer Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Phantom Dancer skin in Mobile Legends: Exceptional class, StarLight series, released 1 April 2017. StarLight reward for April 2017."
+description: "Natalia Phantom Dancer skin in Mobile Legends: Exceptional class, StarLight series, released on 1 April 2017. StarLight reward for April 2017."
 canonical: https://boostmlbb.ru/en/skins/natalia/phantom-dancer.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for April 2017.
 Released
 
 1 April 2017
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Legion Sword MLBB: 910 gold, recipe and effect | MLBB Boost"
-description: "Legion Sword in Mobile Legends: +60 Physical Attack. Builds from Dagger ×2."
+description: "Legion Sword in Mobile Legends: 910 gold, +60 Physical Attack. Builds from Dagger ×2. Builds into Sea Halberd, Blade of Despair, Berserker's Fury and 2 more."
 canonical: https://boostmlbb.ru/en/items/legion-sword.html
 language: en
 ---

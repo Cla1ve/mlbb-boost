@@ -31,6 +31,8 @@ Summer Splash
 
 7 июля 2025
 
+[![](/images/heroes/wanwan.webp)Ванван: сборка и контрпики→](https://boostmlbb.ru/heroes/wanwan.html)
+
 ## Что меняет облик
 
 -   Новая внешность

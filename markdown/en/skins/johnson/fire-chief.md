@@ -1,6 +1,6 @@
 ---
 title: "Fire Chief Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson Fire Chief skin in Mobile Legends: Common class, released 2017. Sold in the skin shop for 269 diamonds."
+description: "Johnson Fire Chief skin in Mobile Legends: Common class, released on 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/johnson/fire-chief.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

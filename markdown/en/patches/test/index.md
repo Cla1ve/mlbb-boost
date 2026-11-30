@@ -1,5 +1,5 @@
 ---
-title: "MLBB test server: patch 2.2.36 and what the next update changes | MLBB Boost"
+title: "MLBB test server: patch 2.2.36 and what the next update changes"
 description: "Mobile Legends test server changes after patch 2.2.23: which heroes the next update buffs and nerfs."
 canonical: https://boostmlbb.ru/en/patches/test/
 language: en

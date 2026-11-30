@@ -27,6 +27,8 @@ Gemini - Halo
 
 21 мая 2019
 
+[![](/images/heroes/karina.webp)Карина: сборка и контрпики→](https://boostmlbb.ru/heroes/karina.html)
+
 ## Что меняет облик
 
 -   Новая внешность

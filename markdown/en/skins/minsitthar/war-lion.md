@@ -1,6 +1,6 @@
 ---
 title: "War Lion Minsitthar skin MLBB: price and how to get | MLBB Boost"
-description: "Minsitthar War Lion skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2023. StarLight reward for July 2023."
+description: "Minsitthar War Lion skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2023. StarLight reward for July 2023."
 canonical: https://boostmlbb.ru/en/skins/minsitthar/war-lion.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2023.
 Released
 
 1 July 2023
+
+[![](/images/heroes/minsitthar.webp)Minsitthar build and counters→](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## What the skin changes
 

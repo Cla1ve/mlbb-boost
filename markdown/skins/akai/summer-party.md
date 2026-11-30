@@ -1,6 +1,6 @@
 ---
 title: "Летняя вечеринка (Summer Party) — скин Акая в MLBB | MLBB Boost"
-description: "Скин Акая «Летняя вечеринка» (Summer Party) в Mobile Legends: класс исключительный, серия «Летний», вышел 2016 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Акая «Летняя вечеринка» (Summer Party) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2016 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/akai/summer-party.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Summer Party
 Вышел
 
 2016 год
+
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
 
 ## Что меняет облик
 

@@ -21,6 +21,8 @@ How to get
 
 Released in the skin shop during an event. Limited skins come back in event draws from time to time.
 
+[![](/images/heroes/kadita.webp)Kadita build and counters→](https://boostmlbb.ru/en/heroes/kadita.html)
+
 ## All Kadita skins [6](https://boostmlbb.ru/en/skins/kadita.html)
 
 [![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Maiden of the TideExceptional · 2025](https://boostmlbb.ru/en/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaDeluxe · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)Hydro­mancerExceptional · 2023](https://boostmlbb.ru/en/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)White RobinExceptional · 2019](https://boostmlbb.ru/en/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Atlantean PrincessCommon · 2018](https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Anthem of Tides](https://boostmlbb.ru/en/skins/kadita/anthem-of-tides.html)

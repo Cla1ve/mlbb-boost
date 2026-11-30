@@ -1,6 +1,6 @@
 ---
 title: "Draconic Flame Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Draconic Flame skin in Mobile Legends: Deluxe class, Dragon Tamer series, released 27 July 2019. Sold in the skin shop for 899 diamonds."
+description: "Valir Draconic Flame skin in Mobile Legends: Deluxe class, Dragon Tamer series, released on 27 July 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/valir/draconic-flame.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 July 2019
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

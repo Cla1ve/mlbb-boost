@@ -1,6 +1,6 @@
 ---
 title: "Levi Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Levi skin in Mobile Legends: Grand class, Attack on Titan series, released 21 January 2024. Released in the MLBB × Attack on Titan collaboration event. Limited skins come back in event draws from time to time."
+description: "Martis Levi skin in Mobile Legends: Grand class, Attack on Titan series, released on 21 January 2024. Released in the MLBB × Attack on Titan collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/martis/levi.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Attack on Titan collaboration event. Limited skins come 
 Released
 
 21 January 2024
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

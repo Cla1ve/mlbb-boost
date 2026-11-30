@@ -1,6 +1,6 @@
 ---
 title: "Чу S.T.U.N. (S.T.U.N. Chou) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Чу S.T.U.N.» (S.T.U.N. Chou) в Mobile Legends: класс делюкс, серия «S.T.U.N.», вышел апрель 2021. Цена на старте: 899 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
+description: "Скин Чу «Чу S.T.U.N.» (S.T.U.N. Chou) в Mobile Legends: класс делюкс, серия «S.T.U.N.», вышел в апреле 2021. Цена на старте: 899 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/chou/s-t-u-n-chou.html
 language: ru
 ---
@@ -30,6 +30,8 @@ S.T.U.N. Chou
 Вышел
 
 апрель 2021
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

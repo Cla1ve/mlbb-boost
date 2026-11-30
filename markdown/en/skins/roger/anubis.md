@@ -1,6 +1,6 @@
 ---
 title: "Anubis Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Anubis skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2018. StarLight reward for February 2018."
+description: "Roger Anubis skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2018. StarLight reward for February 2018."
 canonical: https://boostmlbb.ru/en/skins/roger/anubis.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2018.
 Released
 
 1 February 2018
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

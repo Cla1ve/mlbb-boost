@@ -31,6 +31,8 @@ Soul Defiler
 
 19 апреля 2023
 
+[![](/images/heroes/bane.webp)Бэйн: сборка и контрпики→](https://boostmlbb.ru/heroes/bane.html)
+
 ## Что меняет облик
 
 -   Новая внешность

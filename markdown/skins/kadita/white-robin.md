@@ -31,6 +31,8 @@ White Robin
 
 11 сентября 2019
 
+[![](/images/heroes/kadita.webp)Кадита: сборка и контрпики→](https://boostmlbb.ru/heroes/kadita.html)
+
 ## Что меняет облик
 
 -   Новая внешность

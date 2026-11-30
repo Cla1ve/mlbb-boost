@@ -1,6 +1,6 @@
 ---
 title: "Призрачный клинок (Phantom Blade) — скин Карины в MLBB | MLBB Boost"
-description: "Скин Карины «Призрачный клинок» (Phantom Blade) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Карины «Призрачный клинок» (Phantom Blade) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/karina/phantom-blade.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Phantom Blade
 Вышел
 
 2016 год
+
+[![](/images/heroes/karina.webp)Карина: сборка и контрпики→](https://boostmlbb.ru/heroes/karina.html)
 
 ## Что меняет облик
 

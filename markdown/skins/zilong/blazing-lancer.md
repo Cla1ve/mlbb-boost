@@ -1,6 +1,6 @@
 ---
 title: "Пылающий копейщик (Blazing Lancer) — скин Зилонга в MLBB | MLBB Boost"
-description: "Скин Зилонга «Пылающий копейщик» (Blazing Lancer) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Зилонга «Пылающий копейщик» (Blazing Lancer) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/zilong/blazing-lancer.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Blazing Lancer
 Вышел
 
 2018 год
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

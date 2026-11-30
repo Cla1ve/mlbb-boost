@@ -1,6 +1,6 @@
 ---
 title: "Lord Shen Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling Lord Shen skin in Mobile Legends: Grand class, Kung Fu Panda series, released 21 August 2022. Released in the MLBB × Kung Fu Panda collaboration event. Limited skins come back in event draws from time to time."
+description: "Ling Lord Shen skin in Mobile Legends: Grand class, Kung Fu Panda series, released on 21 August 2022. Released in the MLBB × Kung Fu Panda collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ling/lord-shen.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Kung Fu Panda collaboration event. Limited skins come ba
 Released
 
 21 August 2022
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

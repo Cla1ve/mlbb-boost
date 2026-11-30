@@ -1,6 +1,6 @@
 ---
 title: "S.T.U.N. Brody Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody S.T.U.N. Brody skin in Mobile Legends: Deluxe class, S.T.U.N. series, released 8 May 2021. Released in the S.T.U.N. event. Limited skins come back in event draws from time to time."
+description: "Brody S.T.U.N. Brody skin in Mobile Legends: Deluxe class, S.T.U.N. series, released on 8 May 2021. Released in the S.T.U.N. event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/brody/s-t-u-n-brody.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the S.T.U.N. event. Limited skins come back in event draws from time
 Released
 
 8 May 2021
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Мальчик-дракон (Dragon Boy) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Мальчик-дракон» (Dragon Boy) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2017 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Чу «Мальчик-дракон» (Dragon Boy) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2017 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/chou/dragon-boy.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Dragon Boy
 Вышел
 
 2017 год
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

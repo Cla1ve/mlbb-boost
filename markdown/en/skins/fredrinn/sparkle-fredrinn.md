@@ -1,6 +1,6 @@
 ---
 title: "SPARKLE Fredrinn Fredrinn skin MLBB: price and how to get | MLBB Boost"
-description: "Fredrinn SPARKLE Fredrinn skin in Mobile Legends: Deluxe class, Sparkle series, released 28 March 2024. Released in the Sparkle event. Limited skins come back in event draws from time to time."
+description: "Fredrinn SPARKLE Fredrinn skin in Mobile Legends: Deluxe class, Sparkle series, released on 28 March 2024. Released in the Sparkle event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/fredrinn/sparkle-fredrinn.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Sparkle event. Limited skins come back in event draws from time 
 Released
 
 28 March 2024
+
+[![](/images/heroes/fredrinn.webp)Fredrinn build and counters→](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## What the skin changes
 

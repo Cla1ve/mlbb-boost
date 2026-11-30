@@ -1,6 +1,6 @@
 ---
 title: "Ярость глубин (Fury of the Deep) — скин Арлотта в MLBB | MLBB Boost"
-description: "Скин Арлотта «Ярость глубин» (Fury of the Deep) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел декабрь 2023. Награда «Звёздного участника» в декабре 2023."
+description: "Скин Арлотта «Ярость глубин» (Fury of the Deep) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел в декабре 2023. Награда «Звёздного участника» в декабре 2023."
 canonical: https://boostmlbb.ru/skins/arlott/fury-of-the-deep.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Fury of the Deep
 Вышел
 
 декабрь 2023
+
+[![](/images/heroes/arlott.webp)Арлотт: сборка и контрпики→](https://boostmlbb.ru/heroes/arlott.html)
 
 ## Что меняет облик
 

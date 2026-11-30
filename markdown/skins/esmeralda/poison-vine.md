@@ -27,6 +27,8 @@ Poison Vine
 
 10 октября 2019
 
+[![](/images/heroes/esmeralda.webp)Эсмеральда: сборка и контрпики→](https://boostmlbb.ru/heroes/esmeralda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

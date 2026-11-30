@@ -1,6 +1,6 @@
 ---
 title: "Swift Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Swift Boots in Mobile Legends: +40 Movement Speed, +15% Attack Speed. Builds from Knife and Boots."
+description: "Swift Boots in Mobile Legends: 720 gold, +40 Movement Speed, +15% Attack Speed. Builds from Knife and Boots."
 canonical: https://boostmlbb.ru/en/items/swift-boots.html
 language: en
 ---

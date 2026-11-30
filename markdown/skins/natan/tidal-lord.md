@@ -27,6 +27,8 @@ Tidal Lord
 
 4 марта 2023
 
+[![](/images/heroes/natan.webp)Натан: сборка и контрпики→](https://boostmlbb.ru/heroes/natan.html)
+
 ## Что меняет облик
 
 -   Новая внешность

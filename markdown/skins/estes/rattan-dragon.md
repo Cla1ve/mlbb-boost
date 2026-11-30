@@ -31,6 +31,8 @@ Rattan Dragon
 
 2 ноября 2017
 
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
+
 ## Что меняет облик
 
 -   Новая внешность

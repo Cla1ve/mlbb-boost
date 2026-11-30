@@ -1,6 +1,6 @@
 ---
 title: "Great Inventor Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Great Inventor skin in Mobile Legends: Deluxe class, Epic series, released 2 August 2018. Sold in the skin shop for 899 diamonds."
+description: "Harley Great Inventor skin in Mobile Legends: Deluxe class, Epic series, released on 2 August 2018. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/harley/great-inventor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 August 2018
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

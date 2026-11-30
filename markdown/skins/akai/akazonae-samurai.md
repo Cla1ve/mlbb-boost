@@ -27,6 +27,8 @@ Akazonae Samurai
 
 1 июня 2018
 
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
+
 ## Что меняет облик
 
 -   Новая внешность

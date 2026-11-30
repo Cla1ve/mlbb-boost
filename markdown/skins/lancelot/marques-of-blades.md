@@ -1,6 +1,6 @@
 ---
-title: "Маркиз клинков (Marques of Blades) — скин Ланселота в MLBB | MLBB Boost"
-description: "Скин Ланселота «Маркиз клинков» (Marques of Blades) в Mobile Legends: класс обычный, серия «Элитный», вышел 2024 год. Подарок за первое пополнение в сезоне 30."
+title: "Маркиз клинков (Marques of Blades) — скин Ланселота в MLBB"
+description: "Скин Ланселота «Маркиз клинков» (Marques of Blades) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2024 году. Подарок за первое пополнение в сезоне 30."
 canonical: https://boostmlbb.ru/skins/lancelot/marques-of-blades.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Marques of Blades
 Вышел
 
 2024 год
+
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Что меняет облик
 

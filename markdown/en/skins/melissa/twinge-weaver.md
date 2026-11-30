@@ -1,6 +1,6 @@
 ---
 title: "Twinge Weaver Melissa skin MLBB: price and how to get | MLBB Boost"
-description: "Melissa Twinge Weaver skin in Mobile Legends: Common class, released 22 February 2022. Sold in the skin shop for 269 diamonds."
+description: "Melissa Twinge Weaver skin in Mobile Legends: Common class, released on 22 February 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/melissa/twinge-weaver.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 February 2022
+
+[![](/images/heroes/melissa.webp)Melissa build and counters→](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ## What the skin changes
 

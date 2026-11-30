@@ -1,6 +1,6 @@
 ---
 title: "Завоеватель (Conqueror) — скин Горда в MLBB | MLBB Boost"
-description: "Скин Горда «Завоеватель» (Conqueror) в Mobile Legends: класс высший, серия «Легендарный», вышел 2018 год. Обменивается на 200 магических кристаллов из Магического колеса."
+description: "Скин Горда «Завоеватель» (Conqueror) в Mobile Legends: класс высший, серия «Легендарный», вышел в 2018 году. Обменивается на 200 магических кристаллов из Магического колеса."
 canonical: https://boostmlbb.ru/skins/gord/conqueror.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Conqueror
 Вышел
 
 2018 год
+
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
 
 ## Что меняет облик
 

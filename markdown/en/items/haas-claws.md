@@ -1,6 +1,6 @@
 ---
 title: "Haas's Claws MLBB: 2,020 gold, recipe and effect | MLBB Boost"
-description: "Haas's Claws in Mobile Legends: +20% Lifesteal, +40 Physical Attack, +15% Attack Speed. Unique passive Frenzy. Builds from Rogue Meteor, Vampire Mallet and Dagger. Built by Obsidia, Bruno and Melissa."
+description: "Haas's Claws in Mobile Legends: 2,020 gold, +20% Lifesteal, +40 Physical Attack, +15% Attack Speed. Unique passive Frenzy: critical strikes grant 20% Attack Speed for 2s."
 canonical: https://boostmlbb.ru/en/items/haas-claws.html
 language: en
 ---

@@ -27,6 +27,8 @@ Herald of Autumn
 
 20 февраля 2026
 
+[![](/images/heroes/floryn.webp)Флорин: сборка и контрпики→](https://boostmlbb.ru/heroes/floryn.html)
+
 ## Что меняет облик
 
 -   Новая внешность

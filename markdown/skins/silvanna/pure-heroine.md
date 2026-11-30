@@ -27,6 +27,8 @@ Pure Heroine
 
 1 октября 2020
 
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
+
 ## Что меняет облик
 
 -   Новая внешность

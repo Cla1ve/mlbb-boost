@@ -25,6 +25,8 @@ language: ru
 
 3 ноября 2020
 
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
+
 ## Что меняет облик
 
 -   Новая внешность

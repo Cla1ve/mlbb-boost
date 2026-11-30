@@ -1,6 +1,6 @@
 ---
 title: "Pegasus Seiya Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Pegasus Seiya skin in Mobile Legends: Deluxe class, Saint Seiya series, released 24 October 2022. Released in the MLBB × Saint Seiya collaboration event. Limited skins come back in event draws from time to time."
+description: "Badang Pegasus Seiya skin in Mobile Legends: Deluxe class, Saint Seiya series, released on 24 October 2022. Released in the MLBB × Saint Seiya collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/badang/pegasus-seiya.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Saint Seiya collaboration event. Limited skins come back
 Released
 
 24 October 2022
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Посланница света (Light Envoy) — скин Эсмеральды в MLBB | MLBB Boost"
-description: "Скин Эсмеральды «Посланница света» (Light Envoy) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел июнь 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Эсмеральды «Посланница света» (Light Envoy) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в июне 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/esmeralda/light-envoy.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Light Envoy
 Вышел
 
 июнь 2022
+
+[![](/images/heroes/esmeralda.webp)Эсмеральда: сборка и контрпики→](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ## Что меняет облик
 

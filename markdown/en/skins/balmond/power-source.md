@@ -1,6 +1,6 @@
 ---
 title: "Power Source Balmond skin MLBB: price and how to get | MLBB Boost"
-description: "Balmond Power Source skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Balmond Power Source skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/balmond/power-source.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

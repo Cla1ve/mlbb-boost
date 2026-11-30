@@ -204,7 +204,14 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
       const nicks = players.filter(player => !/\(stand-in|loan\)/i.test(player.position)).map(player => player.nick).slice(0, 5).join(', ');
       return en
         ? [`${name} MLBB: roster, M8 matches and results | MLBB Boost`, `${name} at M8, the Mobile Legends world championship: roster${nicks ? ` (${nicks})` : ''}, match schedule and results, most picked heroes by lane${titles.length ? ', titles' : ''}.`]
-        : [`${name}${alias ? ` (${alias})` : ''} MLBB: состав, матчи на M8 и результаты | MLBB Boost`, `${name} на M8 по Mobile Legends: состав${nicks ? ` (${nicks})` : ''}, расписание и результаты матчей, любимые герои по линиям${titles.length ? `, титулы — ${titles.slice(0, 2).map(row => row.tournament).join(', ')}` : ''}.`];
+        : [`${name}${alias ? ` (${alias})` : ''} MLBB: состав, матчи на M8 и результаты | MLBB Boost`, (() => {
+          // The snippet keeps the roster; the biggest title (S-tier first, then the newest) is added only while the text
+          // stays short enough to show whole.
+          const base = `${name} на M8 по Mobile Legends: состав${nicks ? ` (${nicks})` : ''}, расписание и результаты матчей, любимые герои по линиям`;
+          const top = titles.find(row => row.tier === 'S') || titles[0];
+          const title = top ? `, титул — ${top.tournament}` : '';
+          return `${(base + title).length <= 175 ? base + title : base}.`;
+        })()];
     };
     const ld = lang => [{ '@type': 'SportsTeam', name, alternateName: alias || undefined, sport: 'Mobile Legends: Bang Bang', url: `https://boostmlbb.ru${lang === 'en' ? '/en' : ''}/m8/${team.slug}.html`, ...(team.logo ? { logo: `https://boostmlbb.ru${team.logo}` } : {}), ...(team.location ? { location: { '@type': 'Place', name: team.location } } : {}), athlete: roster.filter(player => POSITION_SLOT[player.position.toLowerCase().replace(/\s*\(.*\)$/, '')] !== undefined).map(player => ({ '@type': 'Person', name: player.nick })), memberOf: { '@type': 'SportsOrganization', name: 'M8 World Championship' } }];
     const lang = l => [...meta(l), body(l), faq(l), head(l)];

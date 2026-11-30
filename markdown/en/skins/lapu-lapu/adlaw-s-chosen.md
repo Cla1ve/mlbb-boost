@@ -1,6 +1,6 @@
 ---
 title: "Adlaw's Chosen Lapu-Lapu skin MLBB: price and how to get | MLBB Boost"
-description: "Lapu-Lapu Adlaw's Chosen skin in Mobile Legends: Exquisite class, Collector series, released January 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Lapu-Lapu Adlaw's Chosen skin in Mobile Legends: Exquisite class, Collector series, released in January 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lapu-lapu/adlaw-s-chosen.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 January 2024
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu build and counters→](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## What the skin changes
 

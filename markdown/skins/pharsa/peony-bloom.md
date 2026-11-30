@@ -27,6 +27,8 @@ Peony Bloom
 
 1 сентября 2021
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

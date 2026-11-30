@@ -1,6 +1,6 @@
 ---
 title: "Storm Rider Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Storm Rider skin in Mobile Legends: Exceptional class, 515 series, released 2022. Released in the 515 event. Limited skins come back in event draws from time to time."
+description: "Zilong Storm Rider skin in Mobile Legends: Exceptional class, 515 series, released on 2022. Released in the 515 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/zilong/storm-rider.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the 515 event. Limited skins come back in event draws from time to t
 Released
 
 2022
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

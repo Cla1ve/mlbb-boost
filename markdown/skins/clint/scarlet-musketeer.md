@@ -31,6 +31,8 @@ Scarlet Musketeer
 
 16 сентября 2026
 
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

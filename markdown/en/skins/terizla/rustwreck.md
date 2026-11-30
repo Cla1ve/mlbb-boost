@@ -1,6 +1,6 @@
 ---
 title: "Rustwreck Terizla skin MLBB: price and how to get | MLBB Boost"
-description: "Terizla Rustwreck skin in Mobile Legends: Common class, Season 22 series, released 1 November 2023. Ranked Season 22 reward."
+description: "Terizla Rustwreck skin in Mobile Legends: Common class, Season 22 series, released on 1 November 2023. Ranked Season 22 reward."
 canonical: https://boostmlbb.ru/en/skins/terizla/rustwreck.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 22 reward.
 Released
 
 1 November 2023
+
+[![](/images/heroes/terizla.webp)Terizla build and counters→](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Feline Ranger Joy skin MLBB: price and how to get | MLBB Boost"
-description: "Joy Feline Ranger skin in Mobile Legends: Common class, released 18 November 2022. Sold in the skin shop for 269 diamonds."
+description: "Joy Feline Ranger skin in Mobile Legends: Common class, released on 18 November 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/joy/feline-ranger.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 November 2022
+
+[![](/images/heroes/joy.webp)Joy build and counters→](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## What the skin changes
 

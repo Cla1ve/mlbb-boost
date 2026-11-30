@@ -1,6 +1,6 @@
 ---
 title: "Dark Necro Faramis skin MLBB: price and how to get | MLBB Boost"
-description: "Faramis Dark Necro skin in Mobile Legends: Common class, released 18 May 2019. Sold in the skin shop for 269 diamonds."
+description: "Faramis Dark Necro skin in Mobile Legends: Common class, released on 18 May 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/faramis/dark-necro.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 May 2019
+
+[![](/images/heroes/faramis.webp)Faramis build and counters→](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## What the skin changes
 

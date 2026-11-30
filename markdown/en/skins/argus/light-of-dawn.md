@@ -1,6 +1,6 @@
 ---
 title: "Light of Dawn Argus skin MLBB: price and how to get | MLBB Boost"
-description: "Argus Light of Dawn skin in Mobile Legends: Common class, released 29 September 2017. Sold in the skin shop for 269 diamonds."
+description: "Argus Light of Dawn skin in Mobile Legends: Common class, released on 29 September 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/argus/light-of-dawn.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 September 2017
+
+[![](/images/heroes/argus.webp)Argus build and counters→](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## What the skin changes
 

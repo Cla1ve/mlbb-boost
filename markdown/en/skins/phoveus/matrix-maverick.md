@@ -1,6 +1,6 @@
 ---
 title: "Matrix Maverick Phoveus skin MLBB: price and how to get | MLBB Boost"
-description: "Phoveus Matrix Maverick skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2025. StarLight reward for July 2025."
+description: "Phoveus Matrix Maverick skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2025. StarLight reward for July 2025."
 canonical: https://boostmlbb.ru/en/skins/phoveus/matrix-maverick.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2025.
 Released
 
 1 July 2025
+
+[![](/images/heroes/phoveus.webp)Phoveus build and counters→](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## What the skin changes
 

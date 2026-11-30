@@ -1,6 +1,6 @@
 ---
 title: "Iceland Golem Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Iceland Golem skin in Mobile Legends: Exceptional class, StarLight series, released 1 November 2019. StarLight reward for November 2019."
+description: "Grock Iceland Golem skin in Mobile Legends: Exceptional class, StarLight series, released on 1 November 2019. StarLight reward for November 2019."
 canonical: https://boostmlbb.ru/en/skins/grock/iceland-golem.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2019.
 Released
 
 1 November 2019
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

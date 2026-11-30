@@ -1,6 +1,6 @@
 ---
 title: "Dreadnaught Armor MLBB: 730 gold, recipe and effect | MLBB Boost"
-description: "Dreadnaught Armor in Mobile Legends: +30 Physical Defense. Unique passive Deter. Builds from Leather Jerkin ×2."
+description: "Dreadnaught Armor in Mobile Legends: 730 gold, +30 Physical Defense. Builds from Leather Jerkin ×2. Builds into Antique Cuirass."
 canonical: https://boostmlbb.ru/en/items/dreadnaught-armor.html
 language: en
 ---

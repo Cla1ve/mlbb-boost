@@ -1,6 +1,6 @@
 ---
 title: "Arcane Seeker Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Arcane Seeker skin in Mobile Legends: Common class, Elite series, released August 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Valir Arcane Seeker skin in Mobile Legends: Common class, Elite series, released in August 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/valir/arcane-seeker.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 August 2018
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

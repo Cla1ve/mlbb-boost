@@ -1,6 +1,6 @@
 ---
 title: "Отшельник потока (Stream Recluse) — скин Акая в MLBB | MLBB Boost"
-description: "Скин Акая «Отшельник потока» (Stream Recluse) в Mobile Legends: класс обычный, серия «Элитный», вышел 2020 год. Подарок за первое пополнение в сезоне 14."
+description: "Скин Акая «Отшельник потока» (Stream Recluse) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2020 году. Подарок за первое пополнение в сезоне 14."
 canonical: https://boostmlbb.ru/skins/akai/stream-recluse.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Stream Recluse
 Вышел
 
 2020 год
+
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Pixel Blast Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan Pixel Blast skin in Mobile Legends: Exquisite class, Collector series, released 5 February 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Wanwan Pixel Blast skin in Mobile Legends: Exquisite class, Collector series, released on 5 February 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/wanwan/pixel-blast.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 5 February 2021
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
-title: "Guardian of the Shrine Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Guardian of the Shrine skin in Mobile Legends: Grand class, Kishin Densetsu series, released 7 February 2025. Released in the Kishin Densetsu event. Limited skins come back in event draws from time to time."
+title: "Guardian of the Shrine Lancelot skin MLBB: price and how to get"
+description: "Lancelot Guardian of the Shrine skin in Mobile Legends: Grand class, Kishin Densetsu series, released on 7 February 2025. Released in the Kishin Densetsu event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lancelot/guardian-of-the-shrine.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Kishin Densetsu event. Limited skins come back in event draws fr
 Released
 
 7 February 2025
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

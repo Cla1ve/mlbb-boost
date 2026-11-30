@@ -1,5 +1,5 @@
 ---
-title: "Мистик тлеющего огонька (Emberwisp Mystic) — скин Чжусинь в MLBB | MLBB Boost"
+title: "Мистик тлеющего огонька (Emberwisp Mystic) — скин Чжусинь в MLBB"
 description: "Скин Чжусинь «Мистик тлеющего огонька» (Emberwisp Mystic) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 января 2025. Награда «Звёздного участника» в январе 2025."
 canonical: https://boostmlbb.ru/skins/zhuxin/emberwisp-mystic.html
 language: ru
@@ -26,6 +26,8 @@ Emberwisp Mystic
 Вышел
 
 1 января 2025
+
+[![](/images/heroes/zhuxin.webp)Чжусинь: сборка и контрпики→](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Foxy Lady Aurora skin MLBB: price and how to get | MLBB Boost"
-description: "Aurora Foxy Lady skin in Mobile Legends: Exceptional class, Lunar Festival series, released 16 February 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Aurora Foxy Lady skin in Mobile Legends: Exceptional class, Lunar Festival series, released on 16 February 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/aurora/foxy-lady.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 16 February 2018
+
+[![](/images/heroes/aurora.webp)Aurora build and counters→](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## What the skin changes
 

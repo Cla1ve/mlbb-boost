@@ -31,6 +31,8 @@ Ancient Soul
 
 17 апреля 2018
 
+[![](/images/heroes/uranus.webp)Уранус: сборка и контрпики→](https://boostmlbb.ru/heroes/uranus.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

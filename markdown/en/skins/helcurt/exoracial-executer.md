@@ -1,6 +1,6 @@
 ---
-title: "Exoracial Executer Helcurt skin MLBB: price and how to get | MLBB Boost"
-description: "Helcurt Exoracial Executer skin in Mobile Legends: Common class, released 12 December 2017. Sold in the skin shop for 269 diamonds."
+title: "Exoracial Executer Helcurt skin MLBB: price and how to get"
+description: "Helcurt Exoracial Executer skin in Mobile Legends: Common class, released on 12 December 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/helcurt/exoracial-executer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 December 2017
+
+[![](/images/heroes/helcurt.webp)Helcurt build and counters→](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## What the skin changes
 

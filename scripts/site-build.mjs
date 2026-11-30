@@ -108,7 +108,11 @@ function translateDOM(element, file) {
   }
   [...element.childNodes].forEach(node => translateDOM(node, file));
 }
-const pageFiles = (await readdir(root)).filter(file => file.endsWith('.html') && !file.startsWith('enot_'));
+// Root redirect stubs (old addresses such as contact.html, written by hand with meta refresh) are not pages: they stay
+// as they are, out of the build, the sitemap and the English copy.
+const isRedirectStub = async file => /<meta\s+http-equiv="refresh"/i.test(await readFile(path.join(root, file), 'utf8'));
+const pageFiles = [];
+for (const file of (await readdir(root)).filter(file => file.endsWith('.html') && !file.startsWith('enot_'))) if (!(await isRedirectStub(file))) pageFiles.push(file);
 const filePath = file => file === 'index.html' ? '/' : file.endsWith('/index.html') ? `/${file.slice(0, -'index.html'.length)}` : `/${file}`;
 const localized = (pathname, lang) => lang === 'en' ? `/en${pathname}` : pathname;
 const allPaths = new Set([...pageFiles.map(filePath), ...config.guides.map(g => filePath(g.file))]);
@@ -471,7 +475,10 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     document.documentElement.setAttribute('data-static-locale', lang);
     const guide = config.guides.find(g => g.file === file);
     const metadata = guide ? guide[lang] : config.pages[file]?.[lang];
-    const title = metadata?.[0] || (lang === 'en' ? translate(document.title, file) : document.title);
+    // Long generated titles (skins, items, patches) lose the brand suffix: search results cut a title near 60–70
+    // characters, and the page name matters more than the site name there.
+    const fullTitle = metadata?.[0] || (lang === 'en' ? translate(document.title, file) : document.title);
+    const title = fullTitle.length > 70 ? fullTitle.replace(/\s+\|\s+MLBB Boost(?: - boostmlbb\.ru)?$/, '') : fullTitle;
     const description = metadata?.[1] || (lang === 'en' ? translate(document.querySelector('meta[name="description"]')?.content || '', file) : document.querySelector('meta[name="description"]')?.content || '');
     if (guide) document.querySelector('main').innerHTML = guideArticle(guide, lang);
     if (guide?.kind === 'tool') {

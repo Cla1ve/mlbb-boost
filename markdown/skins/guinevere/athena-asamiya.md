@@ -1,6 +1,6 @@
 ---
 title: "Афина Асамия (Athena Asamiya) — скин Гвиневры в MLBB | MLBB Boost"
-description: "Скин Гвиневры «Афина Асамия» (Athena Asamiya) в Mobile Legends: класс грандиозный, серия «The King of Fighters», вышел март 2019. Выходил в событии коллаборации MLBB × The King of Fighters."
+description: "Скин Гвиневры «Афина Асамия» (Athena Asamiya) в Mobile Legends: класс грандиозный, серия «The King of Fighters», вышел в марте 2019. Выходил в событии коллаборации MLBB × The King of Fighters."
 canonical: https://boostmlbb.ru/skins/guinevere/athena-asamiya.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Athena Asamiya
 Вышел
 
 март 2019
+
+[![](/images/heroes/guinevere.webp)Гвиневра: сборка и контрпики→](https://boostmlbb.ru/heroes/guinevere.html)
 
 ## Что меняет облик
 

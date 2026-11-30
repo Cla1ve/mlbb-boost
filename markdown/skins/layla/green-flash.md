@@ -1,6 +1,6 @@
 ---
 title: "Зелёная вспышка (Green Flash) — скин Лейлы в MLBB | MLBB Boost"
-description: "Скин Лейлы «Зелёная вспышка» (Green Flash) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Лейлы «Зелёная вспышка» (Green Flash) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/layla/green-flash.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Green Flash
 Вышел
 
 2016 год
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

@@ -31,6 +31,8 @@ Tiger's Claw
 
 22 февраля 2022
 
+[![](/images/heroes/belerick.webp)Белерик: сборка и контрпики→](https://boostmlbb.ru/heroes/belerick.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

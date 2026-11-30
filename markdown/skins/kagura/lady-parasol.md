@@ -27,6 +27,8 @@ Lady Parasol
 
 17 сентября 2025
 
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
+
 ## Что меняет облик
 
 -   Новая внешность

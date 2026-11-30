@@ -27,6 +27,8 @@ Floral Crown
 
 13 мая 2021
 
+[![](/images/heroes/mathilda.webp)Матильда: сборка и контрпики→](https://boostmlbb.ru/heroes/mathilda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

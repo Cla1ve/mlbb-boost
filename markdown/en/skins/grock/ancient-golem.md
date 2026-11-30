@@ -1,6 +1,6 @@
 ---
 title: "Ancient Golem Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Ancient Golem skin in Mobile Legends: Common class, Season 24 series, released 2 November 2019. Ranked Season 24 reward."
+description: "Grock Ancient Golem skin in Mobile Legends: Common class, Season 24 series, released on 2 November 2019. Ranked Season 24 reward."
 canonical: https://boostmlbb.ru/en/skins/grock/ancient-golem.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 24 reward.
 Released
 
 2 November 2019
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Bio Frontier Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Bio Frontier skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2019. StarLight reward for March 2019."
+description: "Kimmy Bio Frontier skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2019. StarLight reward for March 2019."
 canonical: https://boostmlbb.ru/en/skins/kimmy/bio-frontier.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2019.
 Released
 
 1 March 2019
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

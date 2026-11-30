@@ -1,6 +1,6 @@
 ---
 title: "APBren Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody APBren skin in Mobile Legends: Deluxe class, Champion series, released 19 September 2024. Esports skin of Champion: it was released in the tournament event."
+description: "Brody APBren skin in Mobile Legends: Deluxe class, Champion series, released on 19 September 2024. Esports skin of Champion: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/brody/apbren.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of Champion: it was released in the tournament event. Limited skins
 Released
 
 19 September 2024
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

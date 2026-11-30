@@ -1,6 +1,6 @@
 ---
 title: "New Baron Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord New Baron skin in Mobile Legends: Common class, Season 21 series, released 2021. Ranked Season 21 reward."
+description: "Gord New Baron skin in Mobile Legends: Common class, Season 21 series, released on 2021. Ranked Season 21 reward."
 canonical: https://boostmlbb.ru/en/skins/gord/new-baron.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 21 reward.
 Released
 
 2021
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

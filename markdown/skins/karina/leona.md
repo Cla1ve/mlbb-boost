@@ -1,6 +1,6 @@
 ---
 title: "Леона (Leona) — скин Карины в MLBB | MLBB Boost"
-description: "Скин Карины «Леона» (Leona) в Mobile Legends: класс грандиозный, серия «The King of Fighters», вышел март 2019. Выходил в событии коллаборации MLBB × The King of Fighters. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Карины «Леона» (Leona) в Mobile Legends: класс грандиозный, серия «The King of Fighters», вышел в марте 2019. Выходил в событии коллаборации MLBB × The King of Fighters. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/karina/leona.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Leona
 Вышел
 
 март 2019
+
+[![](/images/heroes/karina.webp)Карина: сборка и контрпики→](https://boostmlbb.ru/heroes/karina.html)
 
 ## Что меняет облик
 

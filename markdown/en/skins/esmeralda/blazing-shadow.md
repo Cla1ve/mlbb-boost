@@ -1,6 +1,6 @@
 ---
 title: "Blazing Shadow Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Blazing Shadow skin in Mobile Legends: Deluxe class, Blazing Bounties series, released 20 December 2020. Sold in the skin shop for 899 diamonds."
+description: "Esmeralda Blazing Shadow skin in Mobile Legends: Deluxe class, Blazing Bounties series, released on 20 December 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/blazing-shadow.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 20 December 2020
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

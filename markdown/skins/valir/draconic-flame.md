@@ -31,6 +31,8 @@ Draconic Flame
 
 27 июля 2019
 
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
+
 ## Что меняет облик
 
 -   Новая внешность

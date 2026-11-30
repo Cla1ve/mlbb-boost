@@ -1,6 +1,6 @@
 ---
 title: "King of Muay Thai Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou King of Muay Thai skin in Mobile Legends: Common class, Elite series, released 2017. Sold in the skin shop for 599 diamonds."
+description: "Chou King of Muay Thai skin in Mobile Legends: Common class, Elite series, released on 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/chou/king-of-muay-thai.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

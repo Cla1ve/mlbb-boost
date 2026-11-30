@@ -1,6 +1,6 @@
 ---
 title: "Savannah Cat Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith Savannah Cat skin in Mobile Legends: Common class, released 22 November 2018. Sold in the skin shop for 269 diamonds."
+description: "Harith Savannah Cat skin in Mobile Legends: Common class, released on 22 November 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/harith/savannah-cat.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 November 2018
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

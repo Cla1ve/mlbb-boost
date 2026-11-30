@@ -1,5 +1,5 @@
 ---
-title: "Причудливый карнавал (Whimsical Carnival) — скин Чичи в MLBB | MLBB Boost"
+title: "Причудливый карнавал (Whimsical Carnival) — скин Чичи в MLBB"
 description: "Скин Чичи «Причудливый карнавал» (Whimsical Carnival) в Mobile Legends: класс обычный, вышел 27 декабря 2023. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/cici/whimsical-carnival.html
 language: ru
@@ -30,6 +30,8 @@ Whimsical Carnival
 Вышел
 
 27 декабря 2023
+
+[![](/images/heroes/cici.webp)Чичи: сборка и контрпики→](https://boostmlbb.ru/heroes/cici.html)
 
 ## Что меняет облик
 

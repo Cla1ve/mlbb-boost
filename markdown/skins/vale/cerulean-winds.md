@@ -31,6 +31,8 @@ Cerulean Winds
 
 29 января 2019
 
+[![](/images/heroes/vale.webp)Вэйл: сборка и контрпики→](https://boostmlbb.ru/heroes/vale.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

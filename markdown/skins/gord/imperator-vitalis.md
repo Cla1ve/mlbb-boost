@@ -27,6 +27,8 @@ Imperator Vitalis
 
 1 июня 2025
 
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
+
 ## Что меняет облик
 
 -   Новая внешность

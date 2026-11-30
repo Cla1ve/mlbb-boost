@@ -1,6 +1,6 @@
 ---
-title: "Монарх, рождённый солнцем (Sunborn Monarch) — скин Ксавьера в MLBB | MLBB Boost"
-description: "Скин Ксавьера «Монарх, рождённый солнцем» (Sunborn Monarch) в Mobile Legends, серия «Коллекционный», вышел январь 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+title: "Монарх, рождённый солнцем (Sunborn Monarch) — скин Ксавьера в MLBB"
+description: "Скин Ксавьера «Монарх, рождённый солнцем» (Sunborn Monarch) в Mobile Legends, серия «Коллекционный», вышел в январе 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/xavier/sunborn-monarch.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Sunborn Monarch
 Вышел
 
 январь 2026
+
+[![](/images/heroes/xavier.webp)Ксавьер: сборка и контрпики→](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Все скины Ксавьера [5](https://boostmlbb.ru/skins/xavier.html)
 

@@ -1,6 +1,6 @@
 ---
-title: "Snake Eye Commander Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Snake Eye Commander skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2017. StarLight reward for May 2017."
+title: "Snake Eye Commander Moskov skin MLBB: price and how to get"
+description: "Moskov Snake Eye Commander skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2017. StarLight reward for May 2017."
 canonical: https://boostmlbb.ru/en/skins/moskov/snake-eye-commander.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2017.
 Released
 
 1 May 2017
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

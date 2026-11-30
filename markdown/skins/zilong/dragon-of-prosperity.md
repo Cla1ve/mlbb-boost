@@ -1,5 +1,5 @@
 ---
-title: "Дракон процветания (Dragon of Prosperity) — скин Зилонга в MLBB | MLBB Boost"
+title: "Дракон процветания (Dragon of Prosperity) — скин Зилонга в MLBB"
 description: "Скин Зилонга «Дракон процветания» (Dragon of Prosperity) в Mobile Legends: класс делюкс, серия «Лунный фестиваль», вышел 9 февраля 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/zilong/dragon-of-prosperity.html
 language: ru
@@ -26,6 +26,8 @@ Dragon of Prosperity
 Вышел
 
 9 февраля 2024
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

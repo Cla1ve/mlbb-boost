@@ -27,6 +27,8 @@ Spirited Gauntlet
 
 21 июня 2020
 
+[![](/images/heroes/masha.webp)Маша: сборка и контрпики→](https://boostmlbb.ru/heroes/masha.html)
+
 ## Что меняет облик
 
 -   Новая внешность

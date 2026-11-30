@@ -27,6 +27,8 @@ Pirate Parrot
 
 1 октября 2021
 
+[![](/images/heroes/ruby.webp)Руби: сборка и контрпики→](https://boostmlbb.ru/heroes/ruby.html)
+
 ## Что меняет облик
 
 -   Новая внешность

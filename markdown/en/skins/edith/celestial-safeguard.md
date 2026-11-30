@@ -1,6 +1,6 @@
 ---
 title: "Celestial Safeguard Edith skin MLBB: price and how to get | MLBB Boost"
-description: "Edith Celestial Safeguard skin in Mobile Legends: Common class, released 24 December 2021. Sold in the skin shop for 269 diamonds."
+description: "Edith Celestial Safeguard skin in Mobile Legends: Common class, released on 24 December 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/edith/celestial-safeguard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 December 2021
+
+[![](/images/heroes/edith.webp)Edith build and counters→](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## What the skin changes
 

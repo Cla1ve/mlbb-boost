@@ -1,5 +1,5 @@
 ---
-title: "Неземная безмятежность (Ethereal Serenity) — скин Чжусинь в MLBB | MLBB Boost"
+title: "Неземная безмятежность (Ethereal Serenity) — скин Чжусинь в MLBB"
 description: "Скин Чжусинь «Неземная безмятежность» (Ethereal Serenity) в Mobile Legends: класс обычный, вышел 29 июня 2024. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/zhuxin/ethereal-serenity.html
 language: ru
@@ -30,6 +30,8 @@ Ethereal Serenity
 Вышел
 
 29 июня 2024
+
+[![](/images/heroes/zhuxin.webp)Чжусинь: сборка и контрпики→](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ## Что меняет облик
 

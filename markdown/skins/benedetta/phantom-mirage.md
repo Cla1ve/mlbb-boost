@@ -27,6 +27,8 @@ Phantom Mirage
 
 19 марта 2025
 
+[![](/images/heroes/benedetta.webp)Бенедетта: сборка и контрпики→](https://boostmlbb.ru/heroes/benedetta.html)
+
 ## Что меняет облик
 
 -   Новая внешность

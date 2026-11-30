@@ -1,6 +1,6 @@
 ---
 title: "Епископ-ворон (Crow Bishop) — скин Эстеса в MLBB | MLBB Boost"
-description: "Скин Эстеса «Епископ-ворон» (Crow Bishop) в Mobile Legends: класс исключительный, серия «Особый», вышел январь 2020. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Эстеса «Епископ-ворон» (Crow Bishop) в Mobile Legends: класс исключительный, серия «Особый», вышел в январе 2020. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/estes/crow-bishop.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Crow Bishop
 Вышел
 
 январь 2020
+
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
 
 ## Что меняет облик
 

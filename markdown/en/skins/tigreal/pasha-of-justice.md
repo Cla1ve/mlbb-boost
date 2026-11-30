@@ -1,6 +1,6 @@
 ---
 title: "Pasha of Justice Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Pasha of Justice skin in Mobile Legends: Exceptional class, Special series, released 29 October 2024. Sold in the skin shop for 749 diamonds."
+description: "Tigreal Pasha of Justice skin in Mobile Legends: Exceptional class, Special series, released on 29 October 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/tigreal/pasha-of-justice.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 October 2024
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## What the skin changes
 

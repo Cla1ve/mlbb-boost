@@ -27,6 +27,8 @@ Dark Earl
 
 1 августа 2018
 
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
-title: "Рождённая светом: Рейнджер (Lightborn - Ranger) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Рождённая светом: Рейнджер» (Lightborn - Ranger) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел 2019 год. Продаётся в магазине обликов за 1 089 алмазов."
+title: "Рождённая светом: Рейнджер (Lightborn - Ranger) — скин Фанни в MLBB"
+description: "Скин Фанни «Рождённая светом: Рейнджер» (Lightborn - Ranger) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел в 2019 году. Продаётся в магазине обликов за 1 089 алмазов."
 canonical: https://boostmlbb.ru/skins/fanny/lightborn-ranger.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Lightborn - Ranger
 Вышел
 
 2019 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

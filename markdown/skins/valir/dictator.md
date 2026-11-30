@@ -27,6 +27,8 @@ Dictator
 
 1 января 2020
 
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
+
 ## Что меняет облик
 
 -   Новая внешность

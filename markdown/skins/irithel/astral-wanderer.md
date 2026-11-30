@@ -1,5 +1,5 @@
 ---
-title: "Астральный странник (Astral Wanderer) — скин Иритель в MLBB | MLBB Boost"
+title: "Астральный странник (Astral Wanderer) — скин Иритель в MLBB"
 description: "Скин Иритель «Астральный странник» (Astral Wanderer) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 5 ноября 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/irithel/astral-wanderer.html
 language: ru
@@ -26,6 +26,8 @@ Astral Wanderer
 Вышел
 
 5 ноября 2019
+
+[![](/images/heroes/irithel.webp)Иритель: сборка и контрпики→](https://boostmlbb.ru/heroes/irithel.html)
 
 ## Что меняет облик
 

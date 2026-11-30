@@ -1,6 +1,6 @@
 ---
 title: "Soulblight Tyrant Terizla skin MLBB: price and how to get | MLBB Boost"
-description: "Terizla Soulblight Tyrant skin in Mobile Legends: Exquisite class, Collector series, released 3 February 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Terizla Soulblight Tyrant skin in Mobile Legends: Exquisite class, Collector series, released on 3 February 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/terizla/soulblight-tyrant.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 3 February 2025
+
+[![](/images/heroes/terizla.webp)Terizla build and counters→](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## What the skin changes
 

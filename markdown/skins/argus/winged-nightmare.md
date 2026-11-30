@@ -27,6 +27,8 @@ Winged Nightmare
 
 2 ноября 2019
 
+[![](/images/heroes/argus.webp)Аргус: сборка и контрпики→](https://boostmlbb.ru/heroes/argus.html)
+
 ## Что меняет облик
 
 -   Новая внешность

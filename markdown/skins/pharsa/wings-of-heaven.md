@@ -31,6 +31,8 @@ Wings of Heaven
 
 27 декабря 2017
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

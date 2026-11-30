@@ -1,6 +1,6 @@
 ---
 title: "Vampire Mallet MLBB: 400 gold, recipe and effect | MLBB Boost"
-description: "Vampire Mallet in Mobile Legends: +8 Physical Attack, +8% Lifesteal."
+description: "Vampire Mallet in Mobile Legends: 400 gold, +8 Physical Attack, +8% Lifesteal. Builds into Haas's Claws, Wind of Nature, Demon Hunter Sword and 1 more."
 canonical: https://boostmlbb.ru/en/items/vampire-mallet.html
 language: en
 ---

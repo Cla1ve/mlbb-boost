@@ -27,6 +27,8 @@ SpongeBob
 
 19 декабря 2025
 
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,5 +1,5 @@
 ---
-title: "Реактивный штурмовик Первого ордена (First Order Jet Trooper) — скин Кимми в MLBB | MLBB Boost"
+title: "Реактивный штурмовик Первого ордена (First Order Jet Trooper) — скин Кимми в MLBB"
 description: "Скин Кимми «Реактивный штурмовик Первого ордена» (First Order Jet Trooper) в Mobile Legends: класс грандиозный, серия «Звёздные войны», вышел 18 февраля 2023. Выходил в событии коллаборации MLBB × Star Wars."
 canonical: https://boostmlbb.ru/skins/kimmy/first-order-jet-trooper.html
 language: ru
@@ -26,6 +26,8 @@ First Order Jet Trooper
 Вышел
 
 18 февраля 2023
+
+[![](/images/heroes/kimmy.webp)Кимми: сборка и контрпики→](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Что меняет облик
 

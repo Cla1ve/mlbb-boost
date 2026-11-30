@@ -1,6 +1,6 @@
 ---
-title: "Непобедимое солнце (Sol Invictus) — скин Минситтара в MLBB | MLBB Boost"
-description: "Скин Минситтара «Непобедимое солнце» (Sol Invictus) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел март 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+title: "Непобедимое солнце (Sol Invictus) — скин Минситтара в MLBB"
+description: "Скин Минситтара «Непобедимое солнце» (Sol Invictus) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в марте 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/minsitthar/sol-invictus.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Sol Invictus
 Вышел
 
 март 2024
+
+[![](/images/heroes/minsitthar.webp)Минситтар: сборка и контрпики→](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Dark Draconic Argus skin MLBB: price and how to get | MLBB Boost"
-description: "Argus Dark Draconic skin in Mobile Legends: Exceptional class, StarLight series, released 1 November 2017. StarLight reward for November 2017."
+description: "Argus Dark Draconic skin in Mobile Legends: Exceptional class, StarLight series, released on 1 November 2017. StarLight reward for November 2017."
 canonical: https://boostmlbb.ru/en/skins/argus/dark-draconic.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2017.
 Released
 
 1 November 2017
+
+[![](/images/heroes/argus.webp)Argus build and counters→](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Meowkin Hunter Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Meowkin Hunter skin in Mobile Legends: Deluxe class, Mystic Meow series, released 4 July 2025. Released in the Mystic Meow event. Limited skins come back in event draws from time to time."
+description: "Lesley Meowkin Hunter skin in Mobile Legends: Deluxe class, Mystic Meow series, released on 4 July 2025. Released in the Mystic Meow event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lesley/meowkin-hunter.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Mystic Meow event. Limited skins come back in event draws from t
 Released
 
 4 July 2025
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

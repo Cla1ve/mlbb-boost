@@ -1,6 +1,6 @@
 ---
-title: "Возмутители спокойствия (Trouble Makers) — скин Пополя и Купы в MLBB | MLBB Boost"
-description: "Скин Пополя и Купы «Возмутители спокойствия» (Trouble Makers) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел ноябрь 2022. Награда «Звёздного участника» в ноябре 2022."
+title: "Возмутители спокойствия (Trouble Makers) — скин Пополя и Купы в MLBB"
+description: "Скин Пополя и Купы «Возмутители спокойствия» (Trouble Makers) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел в ноябре 2022. Награда «Звёздного участника» в ноябре 2022."
 canonical: https://boostmlbb.ru/skins/popol-and-kupa/trouble-makers.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Trouble Makers
 Вышел
 
 ноябрь 2022
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа: сборка и контрпики→](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Бог гор (God of Mountains) — скин Бальмонда в MLBB | MLBB Boost"
-description: "Скин Бальмонда «Бог гор» (God of Mountains) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел август 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Бальмонда «Бог гор» (God of Mountains) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в августе 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/balmond/god-of-mountains.html
 language: ru
 ---
@@ -26,6 +26,8 @@ God of Mountains
 Вышел
 
 август 2021
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

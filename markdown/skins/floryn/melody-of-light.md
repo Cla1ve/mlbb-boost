@@ -27,6 +27,8 @@ Melody of Light
 
 7 марта 2025
 
+[![](/images/heroes/floryn.webp)Флорин: сборка и контрпики→](https://boostmlbb.ru/heroes/floryn.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -31,6 +31,8 @@ Pecados Rioter
 
 21 февраля 2025
 
+[![](/images/heroes/x-borg.webp)Икс.Борг: сборка и контрпики→](https://boostmlbb.ru/heroes/x-borg.html)
+
 ## Что меняет облик
 
 -   Новая внешность

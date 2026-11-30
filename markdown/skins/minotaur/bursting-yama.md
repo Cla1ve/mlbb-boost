@@ -1,6 +1,6 @@
 ---
 title: "Неистовый Яма (Bursting Yama) — скин Минотавра в MLBB | MLBB Boost"
-description: "Скин Минотавра «Неистовый Яма» (Bursting Yama) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Минотавра «Неистовый Яма» (Bursting Yama) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/minotaur/bursting-yama.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Bursting Yama
 Вышел
 
 2016 год
+
+[![](/images/heroes/minotaur.webp)Минотавр: сборка и контрпики→](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Sunborn Monarch Xavier skin MLBB: price and how to get | MLBB Boost"
-description: "Xavier Sunborn Monarch skin in Mobile Legends, Collector series, released January 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Xavier Sunborn Monarch skin in Mobile Legends, Collector series, released in January 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/xavier/sunborn-monarch.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 January 2026
+
+[![](/images/heroes/xavier.webp)Xavier build and counters→](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## All Xavier skins [5](https://boostmlbb.ru/en/skins/xavier.html)
 

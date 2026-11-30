@@ -1,5 +1,5 @@
 ---
-title: "Квантовый авангард (Quantum Vanguard) — скин Франко в MLBB | MLBB Boost"
+title: "Квантовый авангард (Quantum Vanguard) — скин Франко в MLBB"
 description: "Скин Франко «Квантовый авангард» (Quantum Vanguard) в Mobile Legends: класс исключительный, серия «MPL», вышел 9 августа 2024. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/franco/quantum-vanguard.html
 language: ru
@@ -30,6 +30,8 @@ Quantum Vanguard
 Вышел
 
 9 августа 2024
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

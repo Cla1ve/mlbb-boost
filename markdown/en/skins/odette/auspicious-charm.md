@@ -1,6 +1,6 @@
 ---
 title: "Auspicious Charm Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Auspicious Charm skin in Mobile Legends: Exceptional class, Lunar Festival series, released 2 November 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Odette Auspicious Charm skin in Mobile Legends: Exceptional class, Lunar Festival series, released on 2 November 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/odette/auspicious-charm.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2 November 2019
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

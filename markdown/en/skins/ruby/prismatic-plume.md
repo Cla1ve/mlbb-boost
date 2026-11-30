@@ -1,6 +1,6 @@
 ---
 title: "Prismatic Plume Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Prismatic Plume skin in Mobile Legends: Exquisite class, Collector series, released September 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Ruby Prismatic Plume skin in Mobile Legends: Exquisite class, Collector series, released in September 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ruby/prismatic-plume.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 September 2023
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
-title: "Christmas Carnival Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released 2 June 2018. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
+title: "Christmas Carnival Lancelot skin MLBB: price and how to get"
+description: "Lancelot Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released on 2 June 2018. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/lancelot/christmas-carnival.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 June 2018
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

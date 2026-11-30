@@ -27,6 +27,8 @@ Fist of Light
 
 20 декабря 2022
 
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
+
 ## Что меняет облик
 
 -   Новая внешность

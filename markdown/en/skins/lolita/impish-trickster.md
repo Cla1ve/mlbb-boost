@@ -1,6 +1,6 @@
 ---
 title: "Impish Trickster Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Impish Trickster skin in Mobile Legends: Exceptional class, Halloween series, released 2017. Sold in the skin shop for 749 diamonds."
+description: "Lolita Impish Trickster skin in Mobile Legends: Exceptional class, Halloween series, released on 2017. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lolita/impish-trickster.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

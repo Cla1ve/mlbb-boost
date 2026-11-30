@@ -1,6 +1,6 @@
 ---
 title: "Throw Forbidden MLBB: recipe and effect | MLBB Boost"
-description: "Throw Forbidden in Mobile Legends. Unique passive Heavy Mountain."
+description: "Throw Forbidden in Mobile Legends is a special item for Jawhead. Unique passive Heavy Mountain: become immune to allied Jawhead’s Ejector for the rest of the match."
 canonical: https://boostmlbb.ru/en/items/throw-forbidden.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Throw Forbidden
 
-[Movement](https://boostmlbb.ru/en/items/#movement)Special item[Hero Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+[Movement](https://boostmlbb.ru/en/items/#movement)Special item[Jawhead only](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 Price
 

@@ -1,6 +1,6 @@
 ---
-title: "Spear of Bone Dragon Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Spear of Bone Dragon skin in Mobile Legends: Common class, released 2017. Sold in the skin shop for 269 diamonds."
+title: "Spear of Bone Dragon Moskov skin MLBB: price and how to get"
+description: "Moskov Spear of Bone Dragon skin in Mobile Legends: Common class, released on 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/moskov/spear-of-bone-dragon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

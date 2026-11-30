@@ -1,6 +1,6 @@
 ---
 title: "Ancient Soul Uranus skin MLBB: price and how to get | MLBB Boost"
-description: "Uranus Ancient Soul skin in Mobile Legends: Common class, released 17 April 2018. Sold in the skin shop for 269 diamonds."
+description: "Uranus Ancient Soul skin in Mobile Legends: Common class, released on 17 April 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/uranus/ancient-soul.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 April 2018
+
+[![](/images/heroes/uranus.webp)Uranus build and counters→](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ## What the skin changes
 

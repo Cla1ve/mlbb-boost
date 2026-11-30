@@ -1,6 +1,6 @@
 ---
 title: "Mikasa Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Mikasa skin in Mobile Legends: Grand class, Attack on Titan series, released 18 February 2023. Released in the MLBB × Attack on Titan event."
+description: "Fanny Mikasa skin in Mobile Legends: Grand class, Attack on Titan series, released on 18 February 2023. Released in the MLBB × Attack on Titan event."
 canonical: https://boostmlbb.ru/en/skins/fanny/mikasa.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Attack on Titan event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

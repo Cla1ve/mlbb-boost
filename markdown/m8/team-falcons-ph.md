@@ -1,6 +1,6 @@
 ---
-title: "Team Falcons PH (Фалконс) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Team Falcons PH на M8 по Mobile Legends: состав (FlapTzy, Ferdz, KyleTzy, Hadji, Super Marco), расписание и результаты матчей, любимые герои по линиям, титулы — SIBOL 2025 National Team Selection for 17th IESF - Men."
+title: "Team Falcons PH (Фалконс) MLBB: состав, матчи на M8 и результаты"
+description: "Team Falcons PH на M8 по Mobile Legends: состав (FlapTzy, Ferdz, KyleTzy, Hadji, Super Marco), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/team-falcons-ph.html
 language: ru
 ---

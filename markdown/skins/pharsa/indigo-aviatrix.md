@@ -27,6 +27,8 @@ Indigo Aviatrix
 
 15 марта 2019
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Arcane Magistrate Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes Arcane Magistrate skin in Mobile Legends: Exceptional class, Special series, released 23 May 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Estes Arcane Magistrate skin in Mobile Legends: Exceptional class, Special series, released on 23 May 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/estes/arcane-magistrate.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 23 May 2025
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

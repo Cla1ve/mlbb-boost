@@ -27,6 +27,8 @@ Strings of Fate
 
 7 февраля 2025
 
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
+
 ## Что меняет облик
 
 -   Новая внешность

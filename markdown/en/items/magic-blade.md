@@ -1,6 +1,6 @@
 ---
 title: "Magic Blade MLBB: 1,050 gold, recipe and effect | MLBB Boost"
-description: "Magic Blade in Mobile Legends: +25 Physical Attack, +10% Lifesteal. Unique passive Lifeline. Builds from Vampire Mallet and Dagger."
+description: "Magic Blade in Mobile Legends: 1,050 gold, +25 Physical Attack, +10% Lifesteal. Builds from Vampire Mallet and Dagger. Builds into Rose Gold Meteor."
 canonical: https://boostmlbb.ru/en/items/magic-blade.html
 language: en
 ---

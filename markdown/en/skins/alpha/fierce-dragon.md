@@ -1,6 +1,6 @@
 ---
 title: "Fierce Dragon Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Fierce Dragon skin in Mobile Legends: Common class, released 11 August 2017. Sold in the skin shop for 269 diamonds."
+description: "Alpha Fierce Dragon skin in Mobile Legends: Common class, released on 11 August 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/alpha/fierce-dragon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

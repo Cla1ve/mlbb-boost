@@ -27,6 +27,8 @@ Celestial Rebel
 
 1 октября 2026
 
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Allow Throw MLBB: recipe and effect | MLBB Boost"
-description: "Allow Throw in Mobile Legends. Unique passive Trust."
+description: "Allow Throw in Mobile Legends is a special item for Jawhead. Unique passive Trust: allows allied Jawhead to fling you."
 canonical: https://boostmlbb.ru/en/items/allow-throw.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Allow Throw
 
-[Movement](https://boostmlbb.ru/en/items/#movement)Special item[Hero Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+[Movement](https://boostmlbb.ru/en/items/#movement)Special item[Jawhead only](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 Price
 

@@ -1,6 +1,6 @@
 ---
 title: "Cyber Assassin Aamon skin MLBB: price and how to get | MLBB Boost"
-description: "Aamon Cyber Assassin skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2023. StarLight reward for January 2023."
+description: "Aamon Cyber Assassin skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2023. StarLight reward for January 2023."
 canonical: https://boostmlbb.ru/en/skins/aamon/cyber-assassin.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2023.
 Released
 
 1 January 2023
+
+[![](/images/heroes/aamon.webp)Aamon build and counters→](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ## What the skin changes
 

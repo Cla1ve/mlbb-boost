@@ -1,5 +1,5 @@
 ---
-title: "Natus Vincere (НАВИ) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
+title: "Natus Vincere (НАВИ) MLBB: состав, матчи на M8 и результаты"
 description: "Natus Vincere на M8 по Mobile Legends: состав (Karss, Febbb, Andoryuuu, Joshua, Jiizee), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/natus-vincere.html
 language: ru

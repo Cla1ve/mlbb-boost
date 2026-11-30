@@ -27,6 +27,8 @@ Revenant of Roses
 
 22 марта 2025
 
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
+
 ## Что меняет облик
 
 -   Новая внешность

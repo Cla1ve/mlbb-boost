@@ -1,6 +1,6 @@
 ---
 title: "Monster SP Rider Irithel skin MLBB: price and how to get | MLBB Boost"
-description: "Irithel Monster SP Rider skin in Mobile Legends: Grand class, Ducati series, released 7 October 2023. Released in the MLBB × DUCATI event."
+description: "Irithel Monster SP Rider skin in Mobile Legends: Grand class, Ducati series, released on 7 October 2023. Released in the MLBB × DUCATI event."
 canonical: https://boostmlbb.ru/en/skins/irithel/monster-sp-rider.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × DUCATI event.
 Released
 
 7 October 2023
+
+[![](/images/heroes/irithel.webp)Irithel build and counters→](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ## What the skin changes
 

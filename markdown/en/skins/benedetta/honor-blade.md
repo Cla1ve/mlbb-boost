@@ -1,6 +1,6 @@
 ---
 title: "Honor Blade Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Honor Blade skin in Mobile Legends: Common class, released 7 November 2020. Sold in the skin shop for 269 diamonds."
+description: "Benedetta Honor Blade skin in Mobile Legends: Common class, released on 7 November 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/benedetta/honor-blade.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 November 2020
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

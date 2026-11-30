@@ -1,6 +1,6 @@
 ---
 title: "Constellation Diggie skin MLBB: price and how to get | MLBB Boost"
-description: "Diggie Constellation skin in Mobile Legends: Exceptional class, Special series, released 7 May 2019. Sold in the skin shop for 749 diamonds."
+description: "Diggie Constellation skin in Mobile Legends: Exceptional class, Special series, released on 7 May 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/diggie/constellation.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 May 2019
+
+[![](/images/heroes/diggie.webp)Diggie build and counters→](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## What the skin changes
 

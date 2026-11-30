@@ -1,5 +1,5 @@
 ---
-title: "Позолоченный король (Gilded King) — скин Минситтара в MLBB | MLBB Boost"
+title: "Позолоченный король (Gilded King) — скин Минситтара в MLBB"
 description: "Скин Минситтара «Позолоченный король» (Gilded King) в Mobile Legends: класс обычный, серия «Элитный», вышел 1 марта 2018. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/minsitthar/gilded-king.html
 language: ru
@@ -30,6 +30,8 @@ Gilded King
 Вышел
 
 1 марта 2018
+
+[![](/images/heroes/minsitthar.webp)Минситтар: сборка и контрпики→](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ## Что меняет облик
 

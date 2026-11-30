@@ -1,6 +1,6 @@
 ---
 title: "Abyssal Reaper Thamuz skin MLBB: price and how to get | MLBB Boost"
-description: "Thamuz Abyssal Reaper skin in Mobile Legends: Exceptional class, Special series, released 3 April 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Thamuz Abyssal Reaper skin in Mobile Legends: Exceptional class, Special series, released on 3 April 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/thamuz/abyssal-reaper.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 3 April 2025
+
+[![](/images/heroes/thamuz.webp)Thamuz build and counters→](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## What the skin changes
 

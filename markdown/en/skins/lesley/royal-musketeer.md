@@ -1,6 +1,6 @@
 ---
 title: "Royal Musketeer Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Royal Musketeer skin in Mobile Legends: Common class, released 6 February 2018. Sold in the skin shop for 269 diamonds."
+description: "Lesley Royal Musketeer skin in Mobile Legends: Common class, released on 6 February 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lesley/royal-musketeer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 February 2018
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

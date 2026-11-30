@@ -1,6 +1,6 @@
 ---
 title: "Underworld Outlaw Bane skin MLBB: price and how to get | MLBB Boost"
-description: "Bane Underworld Outlaw skin in Mobile Legends: Common class, Elite series, released 2022. First top-up gift in Season 24."
+description: "Bane Underworld Outlaw skin in Mobile Legends: Common class, Elite series, released on 2022. First top-up gift in Season 24."
 canonical: https://boostmlbb.ru/en/skins/bane/underworld-outlaw.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 24.
 Released
 
 2022
+
+[![](/images/heroes/bane.webp)Bane build and counters→](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## What the skin changes
 

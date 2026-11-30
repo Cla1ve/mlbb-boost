@@ -1,6 +1,6 @@
 ---
 title: "Genius Wand MLBB: 2,000 gold, recipe and effect | MLBB Boost"
-description: "Genius Wand in Mobile Legends: +10 Magic Penetration, +75 Magic Power, +5% Movement Speed. Unique passive Magic. Builds from Exotic Veil and Magic Wand. Built by Eudora, Harley and Yve."
+description: "Genius Wand in Mobile Legends: 2,000 gold, +10 Magic Penetration, +75 Magic Power, +5% Movement Speed. Builds from Exotic Veil and Magic Wand."
 canonical: https://boostmlbb.ru/en/items/genius-wand.html
 language: en
 ---

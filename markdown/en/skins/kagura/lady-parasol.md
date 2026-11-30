@@ -1,6 +1,6 @@
 ---
 title: "Lady Parasol Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Lady Parasol skin in Mobile Legends: Exceptional class, Special series, released 17 September 2025. First top-up gift in Season 37."
+description: "Kagura Lady Parasol skin in Mobile Legends: Exceptional class, Special series, released on 17 September 2025. First top-up gift in Season 37."
 canonical: https://boostmlbb.ru/en/skins/kagura/lady-parasol.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 37.
 Released
 
 17 September 2025
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

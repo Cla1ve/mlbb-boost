@@ -1,6 +1,6 @@
 ---
 title: "Hunter Strike MLBB: 2,010 gold, recipe and effect | MLBB Boost"
-description: "Hunter Strike in Mobile Legends: +15 Physical Penetration, +80 Physical Attack, +10% Cooldown Reduction. Unique passive Retribution. Builds from Fury Hammer, Iron Hunting Bow and Dagger. Built by Hirara, Nolan and Paquito."
+description: "Hunter Strike in Mobile Legends: 2,010 gold, +15 Physical Penetration, +80 Physical Attack, +10% Cooldown Reduction. Builds from Fury Hammer, Iron Hunting Bow and Dagger."
 canonical: https://boostmlbb.ru/en/items/hunter-strike.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Earthen Relic Uranus skin MLBB: price and how to get | MLBB Boost"
-description: "Uranus Earthen Relic skin in Mobile Legends: Common class, Season 25 series, released 16 April 2023. Ranked Season 25 reward."
+description: "Uranus Earthen Relic skin in Mobile Legends: Common class, Season 25 series, released on 16 April 2023. Ranked Season 25 reward."
 canonical: https://boostmlbb.ru/en/skins/uranus/earthen-relic.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 25 reward.
 Released
 
 16 April 2023
+
+[![](/images/heroes/uranus.webp)Uranus build and counters→](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ## What the skin changes
 

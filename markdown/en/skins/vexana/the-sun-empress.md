@@ -1,6 +1,6 @@
 ---
 title: "The Sun Empress Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana The Sun Empress skin in Mobile Legends: Exquisite class, Collector series, released 5 October 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Vexana The Sun Empress skin in Mobile Legends: Exquisite class, Collector series, released on 5 October 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vexana/the-sun-empress.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 5 October 2023
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

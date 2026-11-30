@@ -1,6 +1,6 @@
 ---
 title: "Berserker Aulus skin MLBB: price and how to get | MLBB Boost"
-description: "Aulus Berserker skin in Mobile Legends: Common class, released 31 August 2021. Sold in the skin shop for 269 diamonds."
+description: "Aulus Berserker skin in Mobile Legends: Common class, released on 31 August 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aulus/berserker.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 31 August 2021
+
+[![](/images/heroes/aulus.webp)Aulus build and counters→](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## What the skin changes
 

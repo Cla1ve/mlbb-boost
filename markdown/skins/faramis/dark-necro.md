@@ -31,6 +31,8 @@ Dark Necro
 
 18 мая 2019
 
+[![](/images/heroes/faramis.webp)Фарамис: сборка и контрпики→](https://boostmlbb.ru/heroes/faramis.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
-title: "Sky Force Maverick Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix Sky Force Maverick skin in Mobile Legends: Deluxe class, Finals MVP series, released 20 September 2025. Esports skin of Finals MVP: it was released in the tournament event."
+title: "Sky Force Maverick Beatrix skin MLBB: price and how to get"
+description: "Beatrix Sky Force Maverick skin in Mobile Legends: Deluxe class, Finals MVP series, released on 20 September 2025. Esports skin of Finals MVP: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/beatrix/sky-force-maverick.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of Finals MVP: it was released in the tournament event. Limited ski
 Released
 
 20 September 2025
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

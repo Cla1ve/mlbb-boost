@@ -1,6 +1,6 @@
 ---
 title: "Oracle of Sol Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Oracle of Sol skin in Mobile Legends: Deluxe class, Epic series, released 27 May 2023. Sold in the skin shop for 899 diamonds."
+description: "Luo Yi Oracle of Sol skin in Mobile Legends: Deluxe class, Epic series, released on 27 May 2023. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/oracle-of-sol.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 May 2023
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Kyo Kusanagi
 
 24 апреля 2024
 
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
+
 ## Что меняет облик
 
 -   Новая внешность

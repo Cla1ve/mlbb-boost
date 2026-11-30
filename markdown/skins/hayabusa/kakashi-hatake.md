@@ -27,6 +27,8 @@ Kakashi Hatake
 
 2 мая 2025
 
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

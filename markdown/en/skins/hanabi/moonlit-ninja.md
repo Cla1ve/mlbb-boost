@@ -1,6 +1,6 @@
 ---
 title: "Moonlit Ninja Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Moonlit Ninja skin in Mobile Legends: Grand class, ALLSTAR series, released 16 April 2023. Esports skin of ALLSTAR: it was released in the tournament event."
+description: "Hanabi Moonlit Ninja skin in Mobile Legends: Grand class, ALLSTAR series, released on 16 April 2023. Esports skin of ALLSTAR: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/hanabi/moonlit-ninja.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of ALLSTAR: it was released in the tournament event. Limited skins 
 Released
 
 16 April 2023
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

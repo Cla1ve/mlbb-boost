@@ -1,6 +1,6 @@
 ---
 title: "Feather of Heaven MLBB: 2,030 gold, recipe and effect | MLBB Boost"
-description: "Feather of Heaven in Mobile Legends: +60 Magic Power, +20% Attack Speed, +10% Lifesteal. Unique passive Affliction. Builds from Swift Crossbow and Book of Sages. Built by Kimmy, Harith and Aamon."
+description: "Feather of Heaven in Mobile Legends: 2,030 gold, +60 Magic Power, +20% Attack Speed, +10% Lifesteal. Builds from Swift Crossbow and Book of Sages."
 canonical: https://boostmlbb.ru/en/items/feather-of-heaven.html
 language: en
 ---

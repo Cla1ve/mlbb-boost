@@ -1,6 +1,6 @@
 ---
 title: "Antique Cuirass MLBB: 2,170 gold, recipe and effect | MLBB Boost"
-description: "Antique Cuirass in Mobile Legends: +920 HP, +40 Physical Defense, +4 HP Regen. Unique passive Deter. Builds from Ares Belt and Dreadnaught Armor. Built by Atlas, Carmilla and Belerick."
+description: "Antique Cuirass in Mobile Legends: 2,170 gold, +920 HP, +40 Physical Defense, +4 HP Regen. Builds from Ares Belt and Dreadnaught Armor."
 canonical: https://boostmlbb.ru/en/items/antique-cuirass.html
 language: en
 ---

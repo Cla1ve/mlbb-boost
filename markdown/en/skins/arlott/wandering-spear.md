@@ -1,6 +1,6 @@
 ---
 title: "Wandering Spear Arlott skin MLBB: price and how to get | MLBB Boost"
-description: "Arlott Wandering Spear skin in Mobile Legends: Common class, released 14 February 2023. Sold in the skin shop for 269 diamonds."
+description: "Arlott Wandering Spear skin in Mobile Legends: Common class, released on 14 February 2023. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/arlott/wandering-spear.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 14 February 2023
+
+[![](/images/heroes/arlott.webp)Arlott build and counters→](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Vine Cradle Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Vine Cradle skin in Mobile Legends: Deluxe class, Epic series, released 4 April 2021. Sold in the skin shop for 899 diamonds."
+description: "Chang'e Vine Cradle skin in Mobile Legends: Deluxe class, Epic series, released on 4 April 2021. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/change/vine-cradle.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 4 April 2021
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

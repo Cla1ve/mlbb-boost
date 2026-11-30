@@ -31,6 +31,8 @@ Flames of Judgement
 
 16 марта 2024
 
+[![](/images/heroes/terizla.webp)Тэризла: сборка и контрпики→](https://boostmlbb.ru/heroes/terizla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

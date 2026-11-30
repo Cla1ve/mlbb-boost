@@ -1,6 +1,6 @@
 ---
 title: "Grave Guardian Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Grave Guardian skin in Mobile Legends: Common class, released 29 September 2017. Sold in the skin shop for 269 diamonds."
+description: "Grock Grave Guardian skin in Mobile Legends: Common class, released on 29 September 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/grock/grave-guardian.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 September 2017
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

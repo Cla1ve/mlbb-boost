@@ -27,6 +27,8 @@ M-World Ling
 
 23 апреля 2022
 
+[![](/images/heroes/ling.webp)Линг: сборка и контрпики→](https://boostmlbb.ru/heroes/ling.html)
+
 ## Что меняет облик
 
 -   Новая внешность

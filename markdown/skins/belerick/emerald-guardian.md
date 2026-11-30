@@ -1,5 +1,5 @@
 ---
-title: "Изумрудный страж (Emerald Guardian) — скин Белерика в MLBB | MLBB Boost"
+title: "Изумрудный страж (Emerald Guardian) — скин Белерика в MLBB"
 description: "Скин Белерика «Изумрудный страж» (Emerald Guardian) в Mobile Legends: класс исключительный, серия «Особый», вышел 22 ноября 2018. Награда пропуска M3."
 canonical: https://boostmlbb.ru/skins/belerick/emerald-guardian.html
 language: ru
@@ -26,6 +26,8 @@ Emerald Guardian
 Вышел
 
 22 ноября 2018
+
+[![](/images/heroes/belerick.webp)Белерик: сборка и контрпики→](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Что меняет облик
 

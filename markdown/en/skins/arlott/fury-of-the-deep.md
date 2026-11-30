@@ -1,6 +1,6 @@
 ---
 title: "Fury of the Deep Arlott skin MLBB: price and how to get | MLBB Boost"
-description: "Arlott Fury of the Deep skin in Mobile Legends: Exceptional class, StarLight series, released December 2023. StarLight reward for December 2023."
+description: "Arlott Fury of the Deep skin in Mobile Legends: Exceptional class, StarLight series, released in December 2023. StarLight reward for December 2023."
 canonical: https://boostmlbb.ru/en/skins/arlott/fury-of-the-deep.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2023.
 Released
 
 December 2023
+
+[![](/images/heroes/arlott.webp)Arlott build and counters→](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ## What the skin changes
 

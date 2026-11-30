@@ -1,6 +1,6 @@
 ---
 title: "Angelic Fan Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Angelic Fan skin in Mobile Legends: Exceptional class, 9th Anniversary series, released 17 October 2025. Released in the 9th Anniversary event. Limited skins come back in event draws from time to time."
+description: "Lolita Angelic Fan skin in Mobile Legends: Exceptional class, 9th Anniversary series, released on 17 October 2025. Released in the 9th Anniversary event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lolita/angelic-fan.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the 9th Anniversary event. Limited skins come back in event draws fr
 Released
 
 17 October 2025
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

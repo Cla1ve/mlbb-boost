@@ -1,5 +1,5 @@
 ---
-title: "Рыцарь звездопада (Starfall Knight) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Рыцарь звездопада (Starfall Knight) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Рыцарь звездопада» (Starfall Knight) в Mobile Legends: класс высший, серия «Легендарный», вышел 23 апреля 2021. Обменивается на магические кристаллы из Магического колеса. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/granger/starfall-knight.html
 language: ru
@@ -26,6 +26,8 @@ Starfall Knight
 Вышел
 
 23 апреля 2021
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Что меняет облик
 

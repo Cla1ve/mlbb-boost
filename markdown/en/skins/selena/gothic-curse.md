@@ -1,6 +1,6 @@
 ---
 title: "Gothic Curse Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Gothic Curse skin in Mobile Legends: Common class, Elite series, released 3 September 2021. First top-up gift in Season 25."
+description: "Selena Gothic Curse skin in Mobile Legends: Common class, Elite series, released on 3 September 2021. First top-up gift in Season 25."
 canonical: https://boostmlbb.ru/en/skins/selena/gothic-curse.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 25.
 Released
 
 3 September 2021
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

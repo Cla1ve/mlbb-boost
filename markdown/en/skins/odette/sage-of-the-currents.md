@@ -1,6 +1,6 @@
 ---
-title: "Sage of the Currents Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Sage of the Currents skin in Mobile Legends: Deluxe class, Create series, released 3 November 2020. Sold in the skin shop for 899 diamonds."
+title: "Sage of the Currents Odette skin MLBB: price and how to get"
+description: "Odette Sage of the Currents skin in Mobile Legends: Deluxe class, Create series, released on 3 November 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/odette/sage-of-the-currents.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 November 2020
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

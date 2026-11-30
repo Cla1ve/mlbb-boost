@@ -1,6 +1,6 @@
 ---
-title: "Wisdom of the Stars Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Wisdom of the Stars skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2024. StarLight reward for September 2024."
+title: "Wisdom of the Stars Odette skin MLBB: price and how to get"
+description: "Odette Wisdom of the Stars skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2024. StarLight reward for September 2024."
 canonical: https://boostmlbb.ru/en/skins/odette/wisdom-of-the-stars.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2024.
 Released
 
 1 September 2024
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

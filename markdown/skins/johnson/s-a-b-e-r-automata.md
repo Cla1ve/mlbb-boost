@@ -1,6 +1,6 @@
 ---
-title: "Автомат S.A.B.E.R. (S.A.B.E.R. Automata) — скин Джонсона в MLBB | MLBB Boost"
-description: "Скин Джонсона «Автомат S.A.B.E.R.» (S.A.B.E.R. Automata) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел 2018 год. Продаётся в магазине обликов за 899 алмазов."
+title: "Автомат S.A.B.E.R. (S.A.B.E.R. Automata) — скин Джонсона в MLBB"
+description: "Скин Джонсона «Автомат S.A.B.E.R.» (S.A.B.E.R. Automata) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел в 2018 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/johnson/s-a-b-e-r-automata.html
 language: ru
 ---
@@ -30,6 +30,8 @@ S.A.B.E.R. Automata
 Вышел
 
 2018 год
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

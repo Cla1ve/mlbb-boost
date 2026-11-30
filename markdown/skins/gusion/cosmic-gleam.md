@@ -31,6 +31,8 @@ Cosmic Gleam
 
 6 января 2022
 
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
+
 ## Что меняет облик
 
 -   Новая внешность

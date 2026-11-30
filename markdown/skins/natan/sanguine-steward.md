@@ -1,5 +1,5 @@
 ---
-title: "Кровавый распорядитель (Sanguine Steward) — скин Натана в MLBB | MLBB Boost"
+title: "Кровавый распорядитель (Sanguine Steward) — скин Натана в MLBB"
 description: "Скин Натана «Кровавый распорядитель» (Sanguine Steward) в Mobile Legends: класс делюкс, серия «Завет», вышел 24 февраля 2026. Выходил в событии «Завет». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/natan/sanguine-steward.html
 language: ru
@@ -26,6 +26,8 @@ Sanguine Steward
 Вышел
 
 24 февраля 2026
+
+[![](/images/heroes/natan.webp)Натан: сборка и контрпики→](https://boostmlbb.ru/heroes/natan.html)
 
 ## Что меняет облик
 

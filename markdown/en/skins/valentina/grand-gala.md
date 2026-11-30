@@ -1,6 +1,6 @@
 ---
 title: "Grand Gala Valentina skin MLBB: price and how to get | MLBB Boost"
-description: "Valentina Grand Gala skin in Mobile Legends: Common class, Season 37 series, released 17 September 2025. Ranked Season 37 reward, given for reaching the required rank."
+description: "Valentina Grand Gala skin in Mobile Legends: Common class, Season 37 series, released on 17 September 2025. Ranked Season 37 reward, given for reaching the required rank."
 canonical: https://boostmlbb.ru/en/skins/valentina/grand-gala.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 37 reward, given for reaching the required rank.
 Released
 
 17 September 2025
+
+[![](/images/heroes/valentina.webp)Valentina build and counters→](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Witch Hunter Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Witch Hunter skin in Mobile Legends: Common class, Season 15 series, released 2020. Ranked Season 15 reward."
+description: "Clint Witch Hunter skin in Mobile Legends: Common class, Season 15 series, released on 2020. Ranked Season 15 reward."
 canonical: https://boostmlbb.ru/en/skins/clint/witch-hunter.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 15 reward.
 Released
 
 2020
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

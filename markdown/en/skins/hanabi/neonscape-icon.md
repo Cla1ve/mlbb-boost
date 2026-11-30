@@ -1,6 +1,6 @@
 ---
 title: "Neonscape Icon Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Neonscape Icon skin in Mobile Legends: Exceptional class, Golden Month 2026 series, released 17 February 2026. Released in the Golden Month 2026 event. Limited skins come back in event draws from time to time."
+description: "Hanabi Neonscape Icon skin in Mobile Legends: Exceptional class, Golden Month 2026 series, released on 17 February 2026. Released in the Golden Month 2026 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hanabi/neonscape-icon.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Golden Month 2026 event. Limited skins come back in event draws 
 Released
 
 17 February 2026
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Aries
 
 21 марта 2019
 
+[![](/images/heroes/hilda.webp)Хильда: сборка и контрпики→](https://boostmlbb.ru/heroes/hilda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

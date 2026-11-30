@@ -31,6 +31,8 @@ Shifting Sand
 
 29 июня 2023
 
+[![](/images/heroes/ixia.webp)Иксия: сборка и контрпики→](https://boostmlbb.ru/heroes/ixia.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

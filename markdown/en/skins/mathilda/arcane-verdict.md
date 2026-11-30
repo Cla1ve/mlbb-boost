@@ -1,6 +1,6 @@
 ---
 title: "Arcane Verdict Mathilda skin MLBB: price and how to get | MLBB Boost"
-description: "Mathilda Arcane Verdict skin in Mobile Legends: Exceptional class, Special series, released 19 September 2026. Released in the skin shop during an event."
+description: "Mathilda Arcane Verdict skin in Mobile Legends: Exceptional class, Special series, released on 19 September 2026. Released in the skin shop during an event."
 canonical: https://boostmlbb.ru/en/skins/mathilda/arcane-verdict.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event.
 Released
 
 19 September 2026
+
+[![](/images/heroes/mathilda.webp)Mathilda build and counters→](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ## What the skin changes
 

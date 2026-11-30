@@ -27,6 +27,8 @@ Neobeast Lylia
 
 5 сентября 2023
 
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
-title: "Exorcist Yu Zhong Yu Zhong skin MLBB: price and how to get | MLBB Boost"
-description: "Yu Zhong Exorcist Yu Zhong skin in Mobile Legends: Grand class, The Exorcists series, released 3 October 2022. Released in the The Exorcists event. Limited skins come back in event draws from time to time."
+title: "Exorcist Yu Zhong Yu Zhong skin MLBB: price and how to get"
+description: "Yu Zhong Exorcist Yu Zhong skin in Mobile Legends: Grand class, The Exorcists series, released on 3 October 2022. Released in the The Exorcists event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/yu-zhong/exorcist-yu-zhong.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Exorcists event. Limited skins come back in event draws from
 Released
 
 3 October 2022
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong build and counters→](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## What the skin changes
 

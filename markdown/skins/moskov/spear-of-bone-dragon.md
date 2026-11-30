@@ -1,6 +1,6 @@
 ---
-title: "Копьё костяного дракона (Spear of Bone Dragon) — скин Москова в MLBB | MLBB Boost"
-description: "Скин Москова «Копьё костяного дракона» (Spear of Bone Dragon) в Mobile Legends: класс обычный, вышел 2017 год. Продаётся в магазине обликов за 269 алмазов."
+title: "Копьё костяного дракона (Spear of Bone Dragon) — скин Москова в MLBB"
+description: "Скин Москова «Копьё костяного дракона» (Spear of Bone Dragon) в Mobile Legends: класс обычный, вышел в 2017 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/moskov/spear-of-bone-dragon.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Spear of Bone Dragon
 Вышел
 
 2017 год
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

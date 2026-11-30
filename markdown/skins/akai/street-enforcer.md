@@ -1,6 +1,6 @@
 ---
 title: "Уличный блюститель (Street Enforcer) — скин Акая в MLBB | MLBB Boost"
-description: "Скин Акая «Уличный блюститель» (Street Enforcer) в Mobile Legends: класс обычный, серия «Сезон 19», вышел 2021 год. Награда за рейтинговый сезон 19."
+description: "Скин Акая «Уличный блюститель» (Street Enforcer) в Mobile Legends: класс обычный, серия «Сезон 19», вышел в 2021 году. Награда за рейтинговый сезон 19."
 canonical: https://boostmlbb.ru/skins/akai/street-enforcer.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Street Enforcer
 Вышел
 
 2021 год
+
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
 
 ## Что меняет облик
 

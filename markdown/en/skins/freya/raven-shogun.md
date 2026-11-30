@@ -1,6 +1,6 @@
 ---
 title: "Raven Shogun Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya Raven Shogun skin in Mobile Legends: Deluxe class, Epic series, released 2020. Sold in the skin shop for 899 diamonds."
+description: "Freya Raven Shogun skin in Mobile Legends: Deluxe class, Epic series, released on 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/freya/raven-shogun.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2020
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

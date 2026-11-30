@@ -31,6 +31,8 @@ Astral Arcana
 
 26 июля 2024
 
+[![](/images/heroes/carmilla.webp)Кармилла: сборка и контрпики→](https://boostmlbb.ru/heroes/carmilla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

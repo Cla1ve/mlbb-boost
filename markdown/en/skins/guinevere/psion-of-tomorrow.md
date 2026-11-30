@@ -1,6 +1,6 @@
 ---
-title: "Psion of Tomorrow Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Psion of Tomorrow skin in Mobile Legends: Supreme class, Legend series, released 25 April 2022. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
+title: "Psion of Tomorrow Guinevere skin MLBB: price and how to get"
+description: "Guinevere Psion of Tomorrow skin in Mobile Legends: Supreme class, Legend series, released on 25 April 2022. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/guinevere/psion-of-tomorrow.html
 language: en
 ---
@@ -24,6 +24,8 @@ Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in ev
 Released
 
 25 April 2022
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

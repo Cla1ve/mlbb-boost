@@ -27,6 +27,8 @@ SPARKLE Fredrinn
 
 28 марта 2024
 
+[![](/images/heroes/fredrinn.webp)Фредрин: сборка и контрпики→](https://boostmlbb.ru/heroes/fredrinn.html)
+
 ## Что меняет облик
 
 -   Новая внешность

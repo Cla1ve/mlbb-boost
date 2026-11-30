@@ -1,6 +1,6 @@
 ---
 title: "Lady Thief Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Lady Thief skin in Mobile Legends: Exceptional class, Valentine series, released 1 February 2020. Sold in the skin shop for 749 diamonds."
+description: "Esmeralda Lady Thief skin in Mobile Legends: Exceptional class, Valentine series, released on 1 February 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/lady-thief.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 February 2020
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

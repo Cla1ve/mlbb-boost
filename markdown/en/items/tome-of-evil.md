@@ -1,6 +1,6 @@
 ---
 title: "Tome of Evil MLBB: 950 gold, recipe and effect | MLBB Boost"
-description: "Tome of Evil in Mobile Legends: +30 Magic Power, +2 Mana Regen, +10% Cooldown Reduction. Builds from Book of Sages and Magic Necklace."
+description: "Tome of Evil in Mobile Legends: 950 gold, +30 Magic Power, +2 Mana Regen, +10% Cooldown Reduction. Builds from Book of Sages and Magic Necklace."
 canonical: https://boostmlbb.ru/en/items/tome-of-evil.html
 language: en
 ---

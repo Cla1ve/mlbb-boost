@@ -1,6 +1,6 @@
 ---
 title: "Chaos Hunter Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Chaos Hunter skin in Mobile Legends: Common class, Elite series, released 18 February 2022. Sold in the skin shop for 599 diamonds."
+description: "Natan Chaos Hunter skin in Mobile Legends: Common class, Elite series, released on 18 February 2022. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natan/chaos-hunter.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2022
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Rattan Dragon Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes Rattan Dragon skin in Mobile Legends: Deluxe class, Dragon Tamer series, released 2 November 2017. Sold in the skin shop for 899 diamonds."
+description: "Estes Rattan Dragon skin in Mobile Legends: Deluxe class, Dragon Tamer series, released on 2 November 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/estes/rattan-dragon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 November 2017
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

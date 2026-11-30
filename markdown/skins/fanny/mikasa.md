@@ -27,6 +27,8 @@ Mikasa
 
 18 февраля 2023
 
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
+
 ## Что меняет облик
 
 -   Новая внешность

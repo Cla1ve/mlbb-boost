@@ -1,6 +1,6 @@
 ---
 title: "Vessel of Rage Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Vessel of Rage skin in Mobile Legends: Grand class, Soul Vessels series, released 9 December 2023. Released in the Soul Vessels event. Limited skins come back in event draws from time to time."
+description: "Hanabi Vessel of Rage skin in Mobile Legends: Grand class, Soul Vessels series, released on 9 December 2023. Released in the Soul Vessels event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hanabi/vessel-of-rage.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Soul Vessels event. Limited skins come back in event draws from 
 Released
 
 9 December 2023
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

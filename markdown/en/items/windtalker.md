@@ -1,6 +1,6 @@
 ---
 title: "Windtalker MLBB: 1,880 gold, recipe and effect | MLBB Boost"
-description: "Windtalker in Mobile Legends: +35% Attack Speed, +20% Crit Chance, +20 Movement Speed. Unique passive Typhoon. Builds from Rogue Meteor and Knife. Built by Obsidia, Sun and Melissa."
+description: "Windtalker in Mobile Legends: 1,880 gold, +35% Attack Speed, +20% Crit Chance, +20 Movement Speed. Builds from Rogue Meteor and Knife. Built by Obsidia, Sun and Melissa."
 canonical: https://boostmlbb.ru/en/items/windtalker.html
 language: en
 ---

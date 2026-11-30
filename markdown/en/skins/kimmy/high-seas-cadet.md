@@ -1,6 +1,6 @@
 ---
 title: "High Seas Cadet Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy High Seas Cadet skin in Mobile Legends: Common class, Elite series, released 21 December 2024. First top-up gift in Season 35."
+description: "Kimmy High Seas Cadet skin in Mobile Legends: Common class, Elite series, released on 21 December 2024. First top-up gift in Season 35."
 canonical: https://boostmlbb.ru/en/skins/kimmy/high-seas-cadet.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 35.
 Released
 
 21 December 2024
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

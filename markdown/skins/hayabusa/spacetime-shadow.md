@@ -1,6 +1,6 @@
 ---
-title: "Тень пространства-времени (Spacetime Shadow) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Тень пространства-времени» (Spacetime Shadow) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+title: "Тень пространства-времени (Spacetime Shadow) — скин Хаябусы в MLBB"
+description: "Скин Хаябусы «Тень пространства-времени» (Spacetime Shadow) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/hayabusa/spacetime-shadow.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Spacetime Shadow
 Вышел
 
 2016 год
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

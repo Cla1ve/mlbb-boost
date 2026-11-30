@@ -27,6 +27,8 @@ S.T.U.N. Brody
 
 8 мая 2021
 
+[![](/images/heroes/brody.webp)Броуди: сборка и контрпики→](https://boostmlbb.ru/heroes/brody.html)
+
 ## Что меняет облик
 
 -   Новая внешность

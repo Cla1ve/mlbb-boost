@@ -1,6 +1,6 @@
 ---
 title: "Deadeye Spectre Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Deadeye Spectre skin in Mobile Legends: Grand class, The Aspirants series, released 5 March 2024. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Lesley Deadeye Spectre skin in Mobile Legends: Grand class, The Aspirants series, released on 5 March 2024. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lesley/deadeye-spectre.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 5 March 2024
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
-title: "Astral Wanderer Yi Sun-shin skin MLBB: price and how to get | MLBB Boost"
-description: "Yi Sun-shin Astral Wanderer skin in Mobile Legends: Exquisite class, Collector series, released 5 November 2019. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+title: "Astral Wanderer Yi Sun-shin skin MLBB: price and how to get"
+description: "Yi Sun-shin Astral Wanderer skin in Mobile Legends: Exquisite class, Collector series, released on 5 November 2019. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/yi-sun-shin/astral-wanderer.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 5 November 2019
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin build and counters→](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## What the skin changes
 

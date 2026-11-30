@@ -1,5 +1,5 @@
 ---
-title: "Загадочный путник (Enigmatic Wayfarer) — скин Фарамиса в MLBB | MLBB Boost"
+title: "Загадочный путник (Enigmatic Wayfarer) — скин Фарамиса в MLBB"
 description: "Скин Фарамиса «Загадочный путник» (Enigmatic Wayfarer) в Mobile Legends: класс обычный, серия «Сезон 37», вышел 18 июня 2025. Награда за рейтинговый сезон 37."
 canonical: https://boostmlbb.ru/skins/faramis/enigmatic-wayfarer.html
 language: ru
@@ -26,6 +26,8 @@ Enigmatic Wayfarer
 Вышел
 
 18 июня 2025
+
+[![](/images/heroes/faramis.webp)Фарамис: сборка и контрпики→](https://boostmlbb.ru/heroes/faramis.html)
 
 ## Что меняет облик
 

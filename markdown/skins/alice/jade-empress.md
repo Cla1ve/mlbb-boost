@@ -27,6 +27,8 @@ Jade Empress
 
 23 июня 2023
 
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
+
 ## Что меняет облик
 
 -   Новая внешность

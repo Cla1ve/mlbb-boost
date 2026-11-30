@@ -1,6 +1,6 @@
 ---
 title: "Angelic Sonata Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Angelic Sonata skin in Mobile Legends: Exceptional class, Christmas series, released 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Rafaela Angelic Sonata skin in Mobile Legends: Exceptional class, Christmas series, released on 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/rafaela/angelic-sonata.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2022
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Bursting Yama Minotaur skin MLBB: price and how to get | MLBB Boost"
-description: "Minotaur Bursting Yama skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 399 diamonds."
+description: "Minotaur Bursting Yama skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/minotaur/bursting-yama.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/minotaur.webp)Minotaur build and counters→](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## What the skin changes
 

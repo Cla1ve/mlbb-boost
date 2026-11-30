@@ -1,6 +1,6 @@
 ---
 title: "Кричащая кукла (Scream Doll) — скин Ангелы в MLBB | MLBB Boost"
-description: "Скин Ангелы «Кричащая кукла» (Scream Doll) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел октябрь 2019. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Ангелы «Кричащая кукла» (Scream Doll) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел в октябре 2019. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/angela/scream-doll.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Scream Doll
 Вышел
 
 октябрь 2019
+
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
 
 ## Что меняет облик
 

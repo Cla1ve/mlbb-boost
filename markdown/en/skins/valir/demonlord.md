@@ -1,6 +1,6 @@
 ---
 title: "Demonlord Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Demonlord skin in Mobile Legends: Exquisite class, Collector series, released January 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Valir Demonlord skin in Mobile Legends: Exquisite class, Collector series, released in January 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/valir/demonlord.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 January 2021
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Спасительница S.A.B.E.R. (S.A.B.E.R. Savior) — скин Рафаэль в MLBB | MLBB Boost"
+title: "Спасительница S.A.B.E.R. (S.A.B.E.R. Savior) — скин Рафаэль в MLBB"
 description: "Скин Рафаэль «Спасительница S.A.B.E.R.» (S.A.B.E.R. Savior) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел 2 ноября 2017. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/rafaela/s-a-b-e-r-savior.html
 language: ru
@@ -30,6 +30,8 @@ S.A.B.E.R. Savior
 Вышел
 
 2 ноября 2017
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Exotic Veil MLBB: 600 gold, recipe and effect | MLBB Boost"
-description: "Exotic Veil in Mobile Legends: +30 Magic Power, +5% Movement Speed. Builds from Mystery Codex."
+description: "Exotic Veil in Mobile Legends: 600 gold, +30 Magic Power, +5% Movement Speed. Builds from Mystery Codex. Builds into Genius Wand, Glowing Wand and Ice Queen Wand."
 canonical: https://boostmlbb.ru/en/items/exotic-veil.html
 language: en
 ---

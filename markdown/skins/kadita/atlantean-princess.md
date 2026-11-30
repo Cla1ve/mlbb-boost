@@ -1,5 +1,5 @@
 ---
-title: "Принцесса Атлантиды (Atlantean Princess) — скин Кадиты в MLBB | MLBB Boost"
+title: "Принцесса Атлантиды (Atlantean Princess) — скин Кадиты в MLBB"
 description: "Скин Кадиты «Принцесса Атлантиды» (Atlantean Princess) в Mobile Legends: класс обычный, вышел 18 декабря 2018. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/kadita/atlantean-princess.html
 language: ru
@@ -30,6 +30,8 @@ Atlantean Princess
 Вышел
 
 18 декабря 2018
+
+[![](/images/heroes/kadita.webp)Кадита: сборка и контрпики→](https://boostmlbb.ru/heroes/kadita.html)
 
 ## Что меняет облик
 

@@ -31,6 +31,8 @@ Moonstruck
 
 24 июля 2018
 
+[![](/images/heroes/change.webp)Чан'Э: сборка и контрпики→](https://boostmlbb.ru/heroes/change.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

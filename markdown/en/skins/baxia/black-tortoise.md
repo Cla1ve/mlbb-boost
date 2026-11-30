@@ -1,6 +1,6 @@
 ---
 title: "Black Tortoise Baxia skin MLBB: price and how to get | MLBB Boost"
-description: "Baxia Black Tortoise skin in Mobile Legends: Common class, Season 30 series, released 23 September 2023. Ranked Season 30 reward."
+description: "Baxia Black Tortoise skin in Mobile Legends: Common class, Season 30 series, released on 23 September 2023. Ranked Season 30 reward."
 canonical: https://boostmlbb.ru/en/skins/baxia/black-tortoise.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 30 reward.
 Released
 
 23 September 2023
+
+[![](/images/heroes/baxia.webp)Baxia build and counters→](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## What the skin changes
 

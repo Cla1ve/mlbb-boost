@@ -1,6 +1,6 @@
 ---
 title: "Golden Staff MLBB: 2,000 gold, recipe and effect | MLBB Boost"
-description: "Golden Staff in Mobile Legends: +55 Physical Attack, +15% Attack Speed. Unique passive Swift. Builds from Regular Spear and Dagger ×2. Built by Freya, Claude and Sun."
+description: "Golden Staff in Mobile Legends: 2,000 gold, +55 Physical Attack, +15% Attack Speed. Builds from Regular Spear and Dagger ×2. Built by Freya, Claude and Sun."
 canonical: https://boostmlbb.ru/en/items/golden-staff.html
 language: en
 ---

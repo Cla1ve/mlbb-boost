@@ -1,6 +1,6 @@
 ---
-title: "Nutcracker Monarch Gatotkaca skin MLBB: price and how to get | MLBB Boost"
-description: "Gatotkaca Nutcracker Monarch skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2024. StarLight reward for August 2024."
+title: "Nutcracker Monarch Gatotkaca skin MLBB: price and how to get"
+description: "Gatotkaca Nutcracker Monarch skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2024. StarLight reward for August 2024."
 canonical: https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2024.
 Released
 
 1 August 2024
+
+[![](/images/heroes/gatotkaca.webp)Gatotkaca build and counters→](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## What the skin changes
 

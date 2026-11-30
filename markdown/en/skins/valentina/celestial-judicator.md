@@ -1,6 +1,6 @@
 ---
-title: "Celestial Judicator Valentina skin MLBB: price and how to get | MLBB Boost"
-description: "Valentina Celestial Judicator skin in Mobile Legends: Exquisite class, Collector series, released 3 December 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+title: "Celestial Judicator Valentina skin MLBB: price and how to get"
+description: "Valentina Celestial Judicator skin in Mobile Legends: Exquisite class, Collector series, released on 3 December 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/valentina/celestial-judicator.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 3 December 2023
+
+[![](/images/heroes/valentina.webp)Valentina build and counters→](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## What the skin changes
 

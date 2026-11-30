@@ -1,6 +1,6 @@
 ---
 title: "Stellaris Ghost Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Stellaris Ghost skin in Mobile Legends: Exquisite class, Luckybox series, released 24 August 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Lesley Stellaris Ghost skin in Mobile Legends: Exquisite class, Luckybox series, released on 24 August 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lesley/stellaris-ghost.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 24 August 2018
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

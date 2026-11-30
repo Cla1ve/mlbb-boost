@@ -1,6 +1,6 @@
 ---
-title: "Lightborn - Inspirer Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith Lightborn - Inspirer skin in Mobile Legends: Deluxe class, Lightborn series, released 22 November 2018. Sold in the skin shop for 1,080 diamonds."
+title: "Lightborn - Inspirer Harith skin MLBB: price and how to get"
+description: "Harith Lightborn - Inspirer skin in Mobile Legends: Deluxe class, Lightborn series, released on 22 November 2018. Sold in the skin shop for 1,080 diamonds."
 canonical: https://boostmlbb.ru/en/skins/harith/lightborn-inspirer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 November 2018
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

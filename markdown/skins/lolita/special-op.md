@@ -1,6 +1,6 @@
 ---
 title: "Спецоперация (Special Op) — скин Лолиты в MLBB | MLBB Boost"
-description: "Скин Лолиты «Спецоперация» (Special Op) в Mobile Legends: класс обычный, вышел 2020 год. Подарок за первое пополнение в сезоне 16."
+description: "Скин Лолиты «Спецоперация» (Special Op) в Mobile Legends: класс обычный, вышел в 2020 году. Подарок за первое пополнение в сезоне 16."
 canonical: https://boostmlbb.ru/skins/lolita/special-op.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Special Op
 Вышел
 
 2020 год
+
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Что меняет облик
 

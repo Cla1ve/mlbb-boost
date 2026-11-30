@@ -1,5 +1,5 @@
 ---
-title: "Солнечная императрица (The Sun Empress) — скин Вексаны в MLBB | MLBB Boost"
+title: "Солнечная императрица (The Sun Empress) — скин Вексаны в MLBB"
 description: "Скин Вексаны «Солнечная императрица» (The Sun Empress) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 5 октября 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/vexana/the-sun-empress.html
 language: ru
@@ -26,6 +26,8 @@ The Sun Empress
 Вышел
 
 5 октября 2023
+
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
 
 ## Что меняет облик
 

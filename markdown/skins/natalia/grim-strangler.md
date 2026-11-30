@@ -1,6 +1,6 @@
 ---
-title: "Мрачная душительница (Grim Strangler) — скин Натальи в MLBB | MLBB Boost"
-description: "Скин Натальи «Мрачная душительница» (Grim Strangler) в Mobile Legends: класс исключительный, серия «Особый», вышел 2020 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Мрачная душительница (Grim Strangler) — скин Натальи в MLBB"
+description: "Скин Натальи «Мрачная душительница» (Grim Strangler) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2020 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/natalia/grim-strangler.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Grim Strangler
 Вышел
 
 2020 год
+
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Что меняет облик
 

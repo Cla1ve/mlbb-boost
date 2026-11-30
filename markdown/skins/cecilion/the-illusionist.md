@@ -1,6 +1,6 @@
 ---
 title: "Иллюзионист (The Illusionist) — скин Сесилиона в MLBB | MLBB Boost"
-description: "Скин Сесилиона «Иллюзионист» (The Illusionist) в Mobile Legends: класс обычный, серия «Элитный», вышел август 2020. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Сесилиона «Иллюзионист» (The Illusionist) в Mobile Legends: класс обычный, серия «Элитный», вышел в августе 2020. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/cecilion/the-illusionist.html
 language: ru
 ---
@@ -30,6 +30,8 @@ The Illusionist
 Вышел
 
 август 2020
+
+[![](/images/heroes/cecilion.webp)Сесилион: сборка и контрпики→](https://boostmlbb.ru/heroes/cecilion.html)
 
 ## Что меняет облик
 

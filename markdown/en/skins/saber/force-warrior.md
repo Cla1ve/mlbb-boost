@@ -1,6 +1,6 @@
 ---
 title: "Force Warrior Saber skin MLBB: price and how to get | MLBB Boost"
-description: "Saber Force Warrior skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2016. StarLight reward for December 2016."
+description: "Saber Force Warrior skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2016. StarLight reward for December 2016."
 canonical: https://boostmlbb.ru/en/skins/saber/force-warrior.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2016.
 Released
 
 1 December 2016
+
+[![](/images/heroes/saber.webp)Saber build and counters→](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## What the skin changes
 

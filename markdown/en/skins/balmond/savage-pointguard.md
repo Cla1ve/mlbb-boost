@@ -1,6 +1,6 @@
 ---
 title: "Savage Pointguard Balmond skin MLBB: price and how to get | MLBB Boost"
-description: "Balmond Savage Pointguard skin in Mobile Legends: Exceptional class, Special series, released 2018. Sold in the skin shop for 749 diamonds."
+description: "Balmond Savage Pointguard skin in Mobile Legends: Exceptional class, Special series, released on 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/balmond/savage-pointguard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

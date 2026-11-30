@@ -1,6 +1,6 @@
 ---
 title: "Aquarius Aurora skin MLBB: price and how to get | MLBB Boost"
-description: "Aurora Aquarius skin in Mobile Legends: Deluxe class, Zodiac series, released 20 January 2019. Drawn in the Zodiac Summon."
+description: "Aurora Aquarius skin in Mobile Legends: Deluxe class, Zodiac series, released on 20 January 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/aurora/aquarius.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 20 January 2019
+
+[![](/images/heroes/aurora.webp)Aurora build and counters→](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## What the skin changes
 

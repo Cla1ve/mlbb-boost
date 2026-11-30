@@ -27,6 +27,8 @@ Moonblade
 
 4 мая 2022
 
+[![](/images/heroes/benedetta.webp)Бенедетта: сборка и контрпики→](https://boostmlbb.ru/heroes/benedetta.html)
+
 ## Что меняет облик
 
 -   Новая внешность

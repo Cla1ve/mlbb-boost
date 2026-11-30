@@ -1,6 +1,6 @@
 ---
 title: "Nightmare Count Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Nightmare Count skin in Mobile Legends: Deluxe class, Epic series, released 3 June 2025. Sold in the skin shop for 899 diamonds."
+description: "Leomord Nightmare Count skin in Mobile Legends: Deluxe class, Epic series, released on 3 June 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/leomord/nightmare-count.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 June 2025
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

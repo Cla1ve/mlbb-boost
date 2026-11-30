@@ -27,6 +27,8 @@ Arrow of Springs
 
 20 февраля 2026
 
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
+
 ## Что меняет облик
 
 -   Новая внешность

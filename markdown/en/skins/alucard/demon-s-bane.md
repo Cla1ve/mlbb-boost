@@ -1,6 +1,6 @@
 ---
 title: "Demon's Bane Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Demon's Bane skin in Mobile Legends: Exceptional class, Special series, released 19 March 2025. First top-up gift in Season 36."
+description: "Alucard Demon's Bane skin in Mobile Legends: Exceptional class, Special series, released on 19 March 2025. First top-up gift in Season 36."
 canonical: https://boostmlbb.ru/en/skins/alucard/demon-s-bane.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 36.
 Released
 
 19 March 2025
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

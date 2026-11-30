@@ -1,6 +1,6 @@
 ---
 title: "Flame Lotus Yve skin MLBB: price and how to get | MLBB Boost"
-description: "Yve Flame Lotus skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2025. StarLight reward for October 2025."
+description: "Yve Flame Lotus skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2025. StarLight reward for October 2025."
 canonical: https://boostmlbb.ru/en/skins/yve/flame-lotus.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2025.
 Released
 
 1 October 2025
+
+[![](/images/heroes/yve.webp)Yve build and counters→](https://boostmlbb.ru/en/heroes/yve.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Iron Hunting Bow MLBB: 450 gold, recipe and effect | MLBB Boost"
-description: "Iron Hunting Bow in Mobile Legends: +10 Physical Attack, +5% Cooldown Reduction."
+description: "Iron Hunting Bow in Mobile Legends: 450 gold, +10 Physical Attack, +5% Cooldown Reduction. Builds into Hunter Strike, Endless Battle, War Axe and 1 more."
 canonical: https://boostmlbb.ru/en/items/iron-hunting-bow.html
 language: en
 ---

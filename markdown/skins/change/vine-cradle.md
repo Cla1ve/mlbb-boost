@@ -31,6 +31,8 @@ Vine Cradle
 
 4 апреля 2021
 
+[![](/images/heroes/change.webp)Чан'Э: сборка и контрпики→](https://boostmlbb.ru/heroes/change.html)
+
 ## Что меняет облик
 
 -   Новая внешность

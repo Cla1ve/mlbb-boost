@@ -1,6 +1,6 @@
 ---
 title: "Генерал-майор (Major General) — скин Ли Сун-Сина в MLBB | MLBB Boost"
-description: "Скин Ли Сун-Сина «Генерал-майор» (Major General) в Mobile Legends: класс обычный, вышел 2017 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Ли Сун-Сина «Генерал-майор» (Major General) в Mobile Legends: класс обычный, вышел в 2017 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/yi-sun-shin/major-general.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Major General
 Вышел
 
 2017 год
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син: сборка и контрпики→](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Что меняет облик
 

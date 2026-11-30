@@ -27,6 +27,8 @@ Eternal Guardian
 
 1 августа 2023
 
+[![](/images/heroes/yin.webp)Инь: сборка и контрпики→](https://boostmlbb.ru/heroes/yin.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,5 +1,5 @@
 ---
-title: "Космический финал (Cosmic Finality) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Космический финал (Cosmic Finality) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Космический финал» (Cosmic Finality) в Mobile Legends, серия «PRIME». Выходил в событии «PRIME». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/granger/cosmic-finality.html
 language: ru
@@ -22,6 +22,8 @@ PRIMEОграниченный
 Как получить
 
 Выходил в событии «PRIME». Ограниченные облики иногда возвращаются в розыгрышах событий.
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Все скины Грейнджера [12](https://boostmlbb.ru/skins/granger.html)
 

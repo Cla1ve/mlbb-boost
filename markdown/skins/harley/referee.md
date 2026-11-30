@@ -27,6 +27,8 @@ Referee
 
 7 июня 2018
 
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

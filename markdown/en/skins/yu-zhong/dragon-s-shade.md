@@ -1,6 +1,6 @@
 ---
 title: "Dragon's Shade Yu Zhong skin MLBB: price and how to get | MLBB Boost"
-description: "Yu Zhong Dragon's Shade skin in Mobile Legends: Deluxe class, M5 World Championship series, released 20 November 2023. M5 Pass reward."
+description: "Yu Zhong Dragon's Shade skin in Mobile Legends: Deluxe class, M5 World Championship series, released on 20 November 2023. M5 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/yu-zhong/dragon-s-shade.html
 language: en
 ---
@@ -24,6 +24,8 @@ M5 Pass reward.
 Released
 
 20 November 2023
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong build and counters→](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## What the skin changes
 

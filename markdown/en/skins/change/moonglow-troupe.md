@@ -1,6 +1,6 @@
 ---
 title: "Moonglow Troupe Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Moonglow Troupe skin in Mobile Legends: Exceptional class, Special series, released 18 June 2025. First top-up gift in Season 37."
+description: "Chang'e Moonglow Troupe skin in Mobile Legends: Exceptional class, Special series, released on 18 June 2025. First top-up gift in Season 37."
 canonical: https://boostmlbb.ru/en/skins/change/moonglow-troupe.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 37.
 Released
 
 18 June 2025
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Rogue Talon Masha skin MLBB: price and how to get | MLBB Boost"
-description: "Masha Rogue Talon skin in Mobile Legends: Exceptional class, Special series, released 28 November 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Masha Rogue Talon skin in Mobile Legends: Exceptional class, Special series, released on 28 November 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/masha/rogue-talon.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 28 November 2022
+
+[![](/images/heroes/masha.webp)Masha build and counters→](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## What the skin changes
 

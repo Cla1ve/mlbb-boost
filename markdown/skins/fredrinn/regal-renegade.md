@@ -1,5 +1,5 @@
 ---
-title: "Царственный отступник (Regal Renegade) — скин Фредрина в MLBB | MLBB Boost"
+title: "Царственный отступник (Regal Renegade) — скин Фредрина в MLBB"
 description: "Скин Фредрина «Царственный отступник» (Regal Renegade) в Mobile Legends: класс обычный, вышел 12 августа 2022. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/fredrinn/regal-renegade.html
 language: ru
@@ -30,6 +30,8 @@ Regal Renegade
 Вышел
 
 12 августа 2022
+
+[![](/images/heroes/fredrinn.webp)Фредрин: сборка и контрпики→](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Что меняет облик
 

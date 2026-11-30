@@ -1,6 +1,6 @@
 ---
 title: "Summer Sparks Faramis skin MLBB: price and how to get | MLBB Boost"
-description: "Faramis Summer Sparks skin in Mobile Legends: Exceptional class, Summer series, released 1 March 2018. Sold in the skin shop for 749 diamonds."
+description: "Faramis Summer Sparks skin in Mobile Legends: Exceptional class, Summer series, released on 1 March 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/faramis/summer-sparks.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 March 2018
+
+[![](/images/heroes/faramis.webp)Faramis build and counters→](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## What the skin changes
 

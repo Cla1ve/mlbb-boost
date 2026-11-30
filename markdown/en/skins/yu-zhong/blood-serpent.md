@@ -1,6 +1,6 @@
 ---
 title: "Blood Serpent Yu Zhong skin MLBB: price and how to get | MLBB Boost"
-description: "Yu Zhong Blood Serpent skin in Mobile Legends: Exquisite class, Collector series, released 5 May 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Yu Zhong Blood Serpent skin in Mobile Legends: Exquisite class, Collector series, released on 5 May 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/yu-zhong/blood-serpent.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 5 May 2021
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong build and counters→](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## What the skin changes
 

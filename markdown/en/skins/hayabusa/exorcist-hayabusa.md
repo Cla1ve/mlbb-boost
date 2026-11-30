@@ -1,6 +1,6 @@
 ---
-title: "Exorcist Hayabusa Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Exorcist Hayabusa skin in Mobile Legends: Grand class, The Exorcists series, released May 2024. Released in the The Exorcists event. Limited skins come back in event draws from time to time."
+title: "Exorcist Hayabusa Hayabusa skin MLBB: price and how to get"
+description: "Hayabusa Exorcist Hayabusa skin in Mobile Legends: Grand class, The Exorcists series, released in May 2024. Released in the The Exorcists event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/exorcist-hayabusa.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Exorcists event. Limited skins come back in event draws from
 Released
 
 May 2024
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

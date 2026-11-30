@@ -1,6 +1,6 @@
 ---
 title: "Gentleman Thief Khufra skin MLBB: price and how to get | MLBB Boost"
-description: "Khufra Gentleman Thief skin in Mobile Legends: Exceptional class, Valentine series, released 1 November 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Khufra Gentleman Thief skin in Mobile Legends: Exceptional class, Valentine series, released on 1 November 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/khufra/gentleman-thief.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 1 November 2023
+
+[![](/images/heroes/khufra.webp)Khufra build and counters→](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## What the skin changes
 

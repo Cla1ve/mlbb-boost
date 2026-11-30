@@ -1,5 +1,5 @@
 ---
-title: "Страж святилища (Guardian of the Shrine) — скин Ланселота в MLBB | MLBB Boost"
+title: "Страж святилища (Guardian of the Shrine) — скин Ланселота в MLBB"
 description: "Скин Ланселота «Страж святилища» (Guardian of the Shrine) в Mobile Legends: класс грандиозный, серия «Кисин дэнсэцу», вышел 7 февраля 2025. Выходил в событии «Кисин дэнсэцу». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/lancelot/guardian-of-the-shrine.html
 language: ru
@@ -26,6 +26,8 @@ Guardian of the Shrine
 Вышел
 
 7 февраля 2025
+
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Что меняет облик
 

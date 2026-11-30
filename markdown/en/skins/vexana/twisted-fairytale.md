@@ -1,6 +1,6 @@
 ---
 title: "Twisted Fairytale Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Twisted Fairytale skin in Mobile Legends: Grand class, Zenith series, released 25 March 2024. Released in the Zenith event. Limited skins come back in event draws from time to time."
+description: "Vexana Twisted Fairytale skin in Mobile Legends: Grand class, Zenith series, released on 25 March 2024. Released in the Zenith event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vexana/twisted-fairytale.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Zenith event. Limited skins come back in event draws from time t
 Released
 
 25 March 2024
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

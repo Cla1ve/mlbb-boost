@@ -1,6 +1,6 @@
 ---
-title: "Цельнометаллический ронин (Fullmetal Ronin) — скин Сабера в MLBB | MLBB Boost"
-description: "Скин Сабера «Цельнометаллический ронин» (Fullmetal Ronin) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Цельнометаллический ронин (Fullmetal Ronin) — скин Сабера в MLBB"
+description: "Скин Сабера «Цельнометаллический ронин» (Fullmetal Ronin) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/saber/fullmetal-ronin.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Fullmetal Ronin
 Вышел
 
 2018 год
+
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
 
 ## Что меняет облик
 

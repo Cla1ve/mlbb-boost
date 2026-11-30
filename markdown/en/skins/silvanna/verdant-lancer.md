@@ -1,6 +1,6 @@
 ---
 title: "Verdant Lancer Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Verdant Lancer skin in Mobile Legends: Common class, Elite series, released 1 July 2024. First top-up gift in Season 29."
+description: "Silvanna Verdant Lancer skin in Mobile Legends: Common class, Elite series, released on 1 July 2024. First top-up gift in Season 29."
 canonical: https://boostmlbb.ru/en/skins/silvanna/verdant-lancer.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 29.
 Released
 
 1 July 2024
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Son of the Wild Lapu-Lapu skin MLBB: price and how to get | MLBB Boost"
-description: "Lapu-Lapu Son of the Wild skin in Mobile Legends: Common class, Season 28 series, released 31 December 2022. Ranked Season 28 reward."
+description: "Lapu-Lapu Son of the Wild skin in Mobile Legends: Common class, Season 28 series, released on 31 December 2022. Ranked Season 28 reward."
 canonical: https://boostmlbb.ru/en/skins/lapu-lapu/son-of-the-wild.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 28 reward.
 Released
 
 31 December 2022
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu build and counters→](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## What the skin changes
 

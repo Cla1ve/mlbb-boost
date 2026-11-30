@@ -1,6 +1,6 @@
 ---
-title: "Имперский чемпион (Imperial Champion) — скин Лапу-Лапу в MLBB | MLBB Boost"
-description: "Скин Лапу-Лапу «Имперский чемпион» (Imperial Champion) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Имперский чемпион (Imperial Champion) — скин Лапу-Лапу в MLBB"
+description: "Скин Лапу-Лапу «Имперский чемпион» (Imperial Champion) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/lapu-lapu/imperial-champion.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Imperial Champion
 Вышел
 
 2017 год
+
+[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу: сборка и контрпики→](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## Что меняет облик
 

@@ -1,5 +1,5 @@
 ---
-title: "Странник измерений (Dimension Walker) — скин Госсена в MLBB | MLBB Boost"
+title: "Странник измерений (Dimension Walker) — скин Госсена в MLBB"
 description: "Скин Госсена «Странник измерений» (Dimension Walker) в Mobile Legends: класс грандиозный, серия «Распродажа 11.11», вышел 9 ноября 2023. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/gusion/dimension-walker.html
 language: ru
@@ -26,6 +26,8 @@ Dimension Walker
 Вышел
 
 9 ноября 2023
+
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Что меняет облик
 

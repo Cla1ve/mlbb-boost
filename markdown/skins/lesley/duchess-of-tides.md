@@ -27,6 +27,8 @@ Duchess of Tides
 
 7 февраля 2025
 
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

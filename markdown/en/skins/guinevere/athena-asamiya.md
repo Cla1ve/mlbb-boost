@@ -1,6 +1,6 @@
 ---
 title: "Athena Asamiya Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Athena Asamiya skin in Mobile Legends: Grand class, KOF series, released March 2019. Released in the MLBB × The King of Fighters event."
+description: "Guinevere Athena Asamiya skin in Mobile Legends: Grand class, KOF series, released in March 2019. Released in the MLBB × The King of Fighters event."
 canonical: https://boostmlbb.ru/en/skins/guinevere/athena-asamiya.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × The King of Fighters event.
 Released
 
 March 2019
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

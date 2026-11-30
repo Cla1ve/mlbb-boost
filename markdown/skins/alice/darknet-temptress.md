@@ -1,5 +1,5 @@
 ---
-title: "Соблазнительница даркнета (Darknet Temptress) — скин Алисы в MLBB | MLBB Boost"
+title: "Соблазнительница даркнета (Darknet Temptress) — скин Алисы в MLBB"
 description: "Скин Алисы «Соблазнительница даркнета» (Darknet Temptress) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2 августа 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alice/darknet-temptress.html
 language: ru
@@ -26,6 +26,8 @@ Darknet Temptress
 Вышел
 
 2 августа 2024
+
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
 
 ## Что меняет облик
 

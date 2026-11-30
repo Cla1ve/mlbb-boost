@@ -1,6 +1,6 @@
 ---
 title: "Gemini - Halo Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Gemini - Halo skin in Mobile Legends: Deluxe class, Zodiac series, released 21 May 2019. Drawn in the Zodiac Summon."
+description: "Karina Gemini - Halo skin in Mobile Legends: Deluxe class, Zodiac series, released on 21 May 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/karina/gemini-halo.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 21 May 2019
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Horror Whiplash Kaja skin MLBB: price and how to get | MLBB Boost"
-description: "Kaja Horror Whiplash skin in Mobile Legends: Common class, Elite series, released 1 July 2019. Sold in the skin shop for 599 diamonds."
+description: "Kaja Horror Whiplash skin in Mobile Legends: Common class, Elite series, released on 1 July 2019. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kaja/horror-whiplash.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 July 2019
+
+[![](/images/heroes/kaja.webp)Kaja build and counters→](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## What the skin changes
 

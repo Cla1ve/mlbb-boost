@@ -31,6 +31,8 @@ Infernal Magister
 
 22 ноября 2018
 
+[![](/images/heroes/faramis.webp)Фарамис: сборка и контрпики→](https://boostmlbb.ru/heroes/faramis.html)
+
 ## Что меняет облик
 
 -   Новая внешность

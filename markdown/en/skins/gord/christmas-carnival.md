@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released December 2016. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Gord Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released in December 2016. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gord/christmas-carnival.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 December 2016
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

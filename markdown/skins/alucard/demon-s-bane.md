@@ -27,6 +27,8 @@ Demon's Bane
 
 19 марта 2025
 
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
+
 ## Что меняет облик
 
 -   Новая внешность

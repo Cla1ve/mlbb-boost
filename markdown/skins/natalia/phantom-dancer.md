@@ -1,5 +1,5 @@
 ---
-title: "Призрачная танцовщица (Phantom Dancer) — скин Натальи в MLBB | MLBB Boost"
+title: "Призрачная танцовщица (Phantom Dancer) — скин Натальи в MLBB"
 description: "Скин Натальи «Призрачная танцовщица» (Phantom Dancer) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 апреля 2017. Награда «Звёздного участника» в апреле 2017."
 canonical: https://boostmlbb.ru/skins/natalia/phantom-dancer.html
 language: ru
@@ -26,6 +26,8 @@ Phantom Dancer
 Вышел
 
 1 апреля 2017
+
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Что меняет облик
 

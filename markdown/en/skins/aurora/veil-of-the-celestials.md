@@ -1,6 +1,6 @@
 ---
-title: "Veil of the Celestials Aurora skin MLBB: price and how to get | MLBB Boost"
-description: "Aurora Veil of the Celestials skin in Mobile Legends: Exquisite class, Collector series, released 3 January 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+title: "Veil of the Celestials Aurora skin MLBB: price and how to get"
+description: "Aurora Veil of the Celestials skin in Mobile Legends: Exquisite class, Collector series, released on 3 January 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/aurora/veil-of-the-celestials.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 3 January 2025
+
+[![](/images/heroes/aurora.webp)Aurora build and counters→](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## What the skin changes
 

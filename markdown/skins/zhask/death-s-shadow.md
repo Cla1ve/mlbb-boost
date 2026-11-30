@@ -27,6 +27,8 @@ Death's Shadow
 
 1 октября 2024
 
+[![](/images/heroes/zhask.webp)Заск: сборка и контрпики→](https://boostmlbb.ru/heroes/zhask.html)
+
 ## Что меняет облик
 
 -   Новая внешность

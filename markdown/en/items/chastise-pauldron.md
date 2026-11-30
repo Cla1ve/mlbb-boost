@@ -1,6 +1,6 @@
 ---
 title: "Chastise Pauldron MLBB: 2,100 gold, recipe and effect | MLBB Boost"
-description: "Chastise Pauldron in Mobile Legends: +900 HP, +40 Physical Defense. Unique passive Chastise. Builds from Ares Belt and Steel Legplates. Built by Atlas, Carmilla and Belerick."
+description: "Chastise Pauldron in Mobile Legends: 2,100 gold, +900 HP, +40 Physical Defense. Builds from Ares Belt and Steel Legplates. Built by Atlas, Carmilla and Belerick."
 canonical: https://boostmlbb.ru/en/items/chastise-pauldron.html
 language: en
 ---

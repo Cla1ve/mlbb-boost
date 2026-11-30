@@ -27,6 +27,8 @@ Steam Glider
 
 1 февраля 2019
 
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
+
 ## Что меняет облик
 
 -   Новая внешность

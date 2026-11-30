@@ -1,6 +1,6 @@
 ---
 title: "Future Enforcer Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Future Enforcer skin in Mobile Legends: Common class, Elite series, released 2017. Sold in the skin shop for 599 diamonds."
+description: "Hayabusa Future Enforcer skin in Mobile Legends: Common class, Elite series, released on 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/future-enforcer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

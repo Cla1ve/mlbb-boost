@@ -1,6 +1,6 @@
 ---
 title: "Neobeast Brody Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody Neobeast Brody skin in Mobile Legends: Grand class, Neobeast 2 series, released 12 April 2025. Released in the Neobeast 2 event. Limited skins come back in event draws from time to time."
+description: "Brody Neobeast Brody skin in Mobile Legends: Grand class, Neobeast 2 series, released on 12 April 2025. Released in the Neobeast 2 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/brody/neobeast-brody.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Neobeast 2 event. Limited skins come back in event draws from ti
 Released
 
 12 April 2025
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

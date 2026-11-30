@@ -1,6 +1,6 @@
 ---
 title: "Dove&Love Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Dove&Love skin in Mobile Legends: Common class, released 6 February 2018. Sold in the skin shop for 269 diamonds."
+description: "Angela Dove&Love skin in Mobile Legends: Common class, released on 6 February 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/angela/dove-love.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 February 2018
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

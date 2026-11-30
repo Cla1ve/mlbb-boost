@@ -1,6 +1,6 @@
 ---
 title: "Eyes of Eternity Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Eyes of Eternity skin in Mobile Legends: Deluxe class, Epic series, released September 2019. Sold in the skin shop for 899 diamonds."
+description: "Lunox Eyes of Eternity skin in Mobile Legends: Deluxe class, Epic series, released in September 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lunox/eyes-of-eternity.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 September 2019
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

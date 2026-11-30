@@ -1,6 +1,6 @@
 ---
 title: "Soul Reaper Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Soul Reaper skin in Mobile Legends: Exceptional class, Special series, released 18 June 2024. Sold in the skin shop for 749 diamonds."
+description: "Ruby Soul Reaper skin in Mobile Legends: Exceptional class, Special series, released on 18 June 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/ruby/soul-reaper.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 June 2024
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

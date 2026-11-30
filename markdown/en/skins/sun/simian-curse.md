@@ -1,6 +1,6 @@
 ---
 title: "Simian Curse Sun skin MLBB: price and how to get | MLBB Boost"
-description: "Sun Simian Curse skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2021. StarLight reward for July 2021."
+description: "Sun Simian Curse skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2021. StarLight reward for July 2021."
 canonical: https://boostmlbb.ru/en/skins/sun/simian-curse.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2021.
 Released
 
 1 July 2021
+
+[![](/images/heroes/sun.webp)Sun build and counters→](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## What the skin changes
 

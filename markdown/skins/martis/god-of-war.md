@@ -27,6 +27,8 @@ God of War
 
 3 января 2020
 
+[![](/images/heroes/martis.webp)Мартис: сборка и контрпики→](https://boostmlbb.ru/heroes/martis.html)
+
 ## Что меняет облик
 
 -   Новая внешность

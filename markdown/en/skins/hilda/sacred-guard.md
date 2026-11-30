@@ -1,6 +1,6 @@
 ---
 title: "Sacred Guard Hilda skin MLBB: price and how to get | MLBB Boost"
-description: "Hilda Sacred Guard skin in Mobile Legends: Common class, Elite series, released 2018. Mentoring program reward."
+description: "Hilda Sacred Guard skin in Mobile Legends: Common class, Elite series, released on 2018. Mentoring program reward."
 canonical: https://boostmlbb.ru/en/skins/hilda/sacred-guard.html
 language: en
 ---
@@ -24,6 +24,8 @@ Mentoring program reward.
 Released
 
 2018
+
+[![](/images/heroes/hilda.webp)Hilda build and counters→](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## What the skin changes
 

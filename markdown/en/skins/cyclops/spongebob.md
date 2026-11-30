@@ -1,6 +1,6 @@
 ---
 title: "SpongeBob Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops SpongeBob skin in Mobile Legends: Deluxe class, SpongeBob series, released 19 December 2025. Released in the MLBB × SpongeBob collaboration event. Limited skins come back in event draws from time to time."
+description: "Cyclops SpongeBob skin in Mobile Legends: Deluxe class, SpongeBob series, released on 19 December 2025. Released in the MLBB × SpongeBob collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/cyclops/spongebob.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × SpongeBob collaboration event. Limited skins come back i
 Released
 
 19 December 2025
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

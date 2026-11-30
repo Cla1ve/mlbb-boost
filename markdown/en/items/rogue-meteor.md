@@ -1,6 +1,6 @@
 ---
 title: "Rogue Meteor MLBB: 900 gold, recipe and effect | MLBB Boost"
-description: "Rogue Meteor in Mobile Legends: +15% Attack Speed, +10% Crit Chance. Builds from Javelin and Knife."
+description: "Rogue Meteor in Mobile Legends: 900 gold, +15% Attack Speed, +10% Crit Chance. Builds from Javelin and Knife. Builds into Windtalker and Haas's Claws."
 canonical: https://boostmlbb.ru/en/items/rogue-meteor.html
 language: en
 ---

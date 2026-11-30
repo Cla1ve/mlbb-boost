@@ -1,6 +1,6 @@
 ---
 title: "Ethereal Serenity Zhuxin skin MLBB: price and how to get | MLBB Boost"
-description: "Zhuxin Ethereal Serenity skin in Mobile Legends: Common class, released 29 June 2024. Sold in the skin shop for 269 diamonds."
+description: "Zhuxin Ethereal Serenity skin in Mobile Legends: Common class, released on 29 June 2024. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zhuxin/ethereal-serenity.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 June 2024
+
+[![](/images/heroes/zhuxin.webp)Zhuxin build and counters→](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Armored Lizard Barats skin MLBB: price and how to get | MLBB Boost"
-description: "Barats Armored Lizard skin in Mobile Legends: Common class, released 18 September 2020. Sold in the skin shop for 269 diamonds."
+description: "Barats Armored Lizard skin in Mobile Legends: Common class, released on 18 September 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/barats/armored-lizard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 September 2020
+
+[![](/images/heroes/barats.webp)Barats build and counters→](https://boostmlbb.ru/en/heroes/barats.html)
 
 ## What the skin changes
 

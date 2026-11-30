@@ -31,6 +31,8 @@ Fiery Dance
 
 24 ноября 2019
 
+[![](/images/heroes/ling.webp)Линг: сборка и контрпики→](https://boostmlbb.ru/heroes/ling.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

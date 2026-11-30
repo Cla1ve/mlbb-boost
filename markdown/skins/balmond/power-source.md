@@ -1,6 +1,6 @@
 ---
 title: "Источник силы (Power Source) — скин Бальмонда в MLBB | MLBB Boost"
-description: "Скин Бальмонда «Источник силы» (Power Source) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Бальмонда «Источник силы» (Power Source) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/balmond/power-source.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Power Source
 Вышел
 
 2016 год
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

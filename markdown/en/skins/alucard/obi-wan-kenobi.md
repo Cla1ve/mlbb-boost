@@ -1,6 +1,6 @@
 ---
 title: "Obi-Wan Kenobi Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Obi-Wan Kenobi skin in Mobile Legends: Grand class, Star Wars series, released 2021. Released in the MLBB × Star Wars collaboration event. Limited skins come back in event draws from time to time."
+description: "Alucard Obi-Wan Kenobi skin in Mobile Legends: Grand class, Star Wars series, released on 2021. Released in the MLBB × Star Wars collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alucard/obi-wan-kenobi.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Star Wars collaboration event. Limited skins come back i
 Released
 
 2021
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

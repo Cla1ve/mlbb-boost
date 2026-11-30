@@ -1,6 +1,6 @@
 ---
 title: "Wicked Flames Sun skin MLBB: price and how to get | MLBB Boost"
-description: "Sun Wicked Flames skin in Mobile Legends: Exquisite class, Collector series, released 3 August 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Sun Wicked Flames skin in Mobile Legends: Exquisite class, Collector series, released on 3 August 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/sun/wicked-flames.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 3 August 2022
+
+[![](/images/heroes/sun.webp)Sun build and counters→](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## What the skin changes
 

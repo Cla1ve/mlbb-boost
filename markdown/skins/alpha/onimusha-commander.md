@@ -1,6 +1,6 @@
 ---
 title: "Командир Онимуся (Onimusha Commander) — скин Альфы в MLBB | MLBB Boost"
-description: "Скин Альфы «Командир Онимуся» (Onimusha Commander) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2017 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Альфы «Командир Онимуся» (Onimusha Commander) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2017 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alpha/onimusha-commander.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Onimusha Commander
 Вышел
 
 2017 год
+
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Что меняет облик
 

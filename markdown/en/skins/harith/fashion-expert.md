@@ -1,6 +1,6 @@
 ---
 title: "Fashion Expert Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith Fashion Expert skin in Mobile Legends: Exceptional class, 515 series, released 15 May 2021. Released in the 515 event. Limited skins come back in event draws from time to time."
+description: "Harith Fashion Expert skin in Mobile Legends: Exceptional class, 515 series, released on 15 May 2021. Released in the 515 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/harith/fashion-expert.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the 515 event. Limited skins come back in event draws from time to t
 Released
 
 15 May 2021
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

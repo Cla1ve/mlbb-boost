@@ -1,6 +1,6 @@
 ---
 title: "Пляжная красотка (Beach Sweetheart) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Пляжная красотка» (Beach Sweetheart) в Mobile Legends: класс исключительный, серия «Летний», вышел 2017 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Фрейи «Пляжная красотка» (Beach Sweetheart) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2017 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/freya/beach-sweetheart.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Beach Sweetheart
 Вышел
 
 2017 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

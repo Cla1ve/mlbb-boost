@@ -27,6 +27,8 @@ Street Thrasher
 
 1 января 2021
 
+[![](/images/heroes/benedetta.webp)Бенедетта: сборка и контрпики→](https://boostmlbb.ru/heroes/benedetta.html)
+
 ## Что меняет облик
 
 -   Новая внешность

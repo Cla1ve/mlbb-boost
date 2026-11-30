@@ -1,5 +1,5 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Мии в MLBB | MLBB Boost"
+title: "Рождественский карнавал (Christmas Carnival) — скин Мии в MLBB"
 description: "Скин Мии «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 11 декабря 2016. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/miya/christmas-carnival.html
 language: ru
@@ -26,6 +26,8 @@ Christmas Carnival
 Вышел
 
 11 декабря 2016
+
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
 
 ## Все скины Мии [13](https://boostmlbb.ru/skins/miya.html)
 

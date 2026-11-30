@@ -1,5 +1,5 @@
 ---
-title: "Биологическое оружие (Biological Weapon) — скин Хаябусы в MLBB | MLBB Boost"
+title: "Биологическое оружие (Biological Weapon) — скин Хаябусы в MLBB"
 description: "Скин Хаябусы «Биологическое оружие» (Biological Weapon) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 июля 2020. Награда «Звёздного участника» в июле 2020."
 canonical: https://boostmlbb.ru/skins/hayabusa/biological-weapon.html
 language: ru
@@ -26,6 +26,8 @@ Biological Weapon
 Вышел
 
 1 июля 2020
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

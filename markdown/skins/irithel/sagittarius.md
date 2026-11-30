@@ -27,6 +27,8 @@ Sagittarius
 
 7 ноября 2018
 
+[![](/images/heroes/irithel.webp)Иритель: сборка и контрпики→](https://boostmlbb.ru/heroes/irithel.html)
+
 ## Что меняет облик
 
 -   Новая внешность

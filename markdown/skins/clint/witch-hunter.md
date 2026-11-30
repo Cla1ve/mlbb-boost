@@ -1,6 +1,6 @@
 ---
 title: "Охотник на ведьм (Witch Hunter) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Охотник на ведьм» (Witch Hunter) в Mobile Legends: класс обычный, серия «Сезон 15», вышел 2020 год. Награда за рейтинговый сезон 15."
+description: "Скин Клинта «Охотник на ведьм» (Witch Hunter) в Mobile Legends: класс обычный, серия «Сезон 15», вышел в 2020 году. Награда за рейтинговый сезон 15."
 canonical: https://boostmlbb.ru/skins/clint/witch-hunter.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Witch Hunter
 Вышел
 
 2020 год
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

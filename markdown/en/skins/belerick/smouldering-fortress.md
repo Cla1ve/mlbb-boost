@@ -1,6 +1,6 @@
 ---
-title: "Smouldering Fortress Belerick skin MLBB: price and how to get | MLBB Boost"
-description: "Belerick Smouldering Fortress skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2026. StarLight reward for July 2026."
+title: "Smouldering Fortress Belerick skin MLBB: price and how to get"
+description: "Belerick Smouldering Fortress skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2026. StarLight reward for July 2026."
 canonical: https://boostmlbb.ru/en/skins/belerick/smouldering-fortress.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2026.
 Released
 
 1 July 2026
+
+[![](/images/heroes/belerick.webp)Belerick build and counters→](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## All Belerick skins [6](https://boostmlbb.ru/en/skins/belerick.html)
 

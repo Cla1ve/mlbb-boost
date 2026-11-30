@@ -1,6 +1,6 @@
 ---
 title: "Jellyman Gloo skin MLBB: price and how to get | MLBB Boost"
-description: "Gloo Jellyman skin in Mobile Legends: Exceptional class, Special series, released 4 May 2023. Sold in the skin shop for 749 diamonds."
+description: "Gloo Jellyman skin in Mobile Legends: Exceptional class, Special series, released on 4 May 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gloo/jellyman.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 4 May 2023
+
+[![](/images/heroes/gloo.webp)Gloo build and counters→](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## What the skin changes
 

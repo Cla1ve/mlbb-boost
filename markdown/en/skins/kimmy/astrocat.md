@@ -1,6 +1,6 @@
 ---
 title: "Astrocat Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Astrocat skin in Mobile Legends: Exquisite class, Luckybox series, released 1 March 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Kimmy Astrocat skin in Mobile Legends: Exquisite class, Luckybox series, released on 1 March 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kimmy/astrocat.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 1 March 2018
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

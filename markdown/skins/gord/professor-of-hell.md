@@ -1,6 +1,6 @@
 ---
 title: "Профессор ада (Professor of Hell) — скин Горда в MLBB | MLBB Boost"
-description: "Скин Горда «Профессор ада» (Professor of Hell) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Горда «Профессор ада» (Professor of Hell) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/gord/professor-of-hell.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Professor of Hell
 Вышел
 
 2016 год
+
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
 
 ## Что меняет облик
 

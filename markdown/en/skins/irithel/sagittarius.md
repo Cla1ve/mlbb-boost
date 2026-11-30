@@ -1,6 +1,6 @@
 ---
 title: "Sagittarius Irithel skin MLBB: price and how to get | MLBB Boost"
-description: "Irithel Sagittarius skin in Mobile Legends: Deluxe class, Zodiac series, released 7 November 2018. Drawn in the Zodiac Summon."
+description: "Irithel Sagittarius skin in Mobile Legends: Deluxe class, Zodiac series, released on 7 November 2018. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/irithel/sagittarius.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 7 November 2018
+
+[![](/images/heroes/irithel.webp)Irithel build and counters→](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ## What the skin changes
 

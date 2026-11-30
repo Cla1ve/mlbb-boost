@@ -1,6 +1,6 @@
 ---
 title: "Jade Blossom Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Jade Blossom skin in Mobile Legends: Deluxe class, Epic series, released 18 October 2024. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Kagura Jade Blossom skin in Mobile Legends: Deluxe class, Epic series, released on 18 October 2024. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/kagura/jade-blossom.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 October 2024
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

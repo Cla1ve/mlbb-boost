@@ -1,6 +1,6 @@
 ---
 title: "Go Ballistic Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou Go Ballistic skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2019. StarLight reward for August 2019."
+description: "Chou Go Ballistic skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2019. StarLight reward for August 2019."
 canonical: https://boostmlbb.ru/en/skins/chou/go-ballistic.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2019.
 Released
 
 1 August 2019
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Ночная сова (Night Owl) — скин Госсена в MLBB | MLBB Boost"
-description: "Скин Госсена «Ночная сова» (Night Owl) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел март 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Госсена «Ночная сова» (Night Owl) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в марте 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/gusion/night-owl.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Night Owl
 Вышел
 
 март 2021
+
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Что меняет облик
 

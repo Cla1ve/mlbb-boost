@@ -1,6 +1,6 @@
 ---
 title: "Орбитер (Orbiter) — скин Минотавра в MLBB | MLBB Boost"
-description: "Скин Минотавра «Орбитер» (Orbiter) в Mobile Legends: класс обычный, серия «Сезон 4», вышел 2018 год. Награда за рейтинговый сезон 4."
+description: "Скин Минотавра «Орбитер» (Orbiter) в Mobile Legends: класс обычный, серия «Сезон 4», вышел в 2018 году. Награда за рейтинговый сезон 4."
 canonical: https://boostmlbb.ru/skins/minotaur/orbiter.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Orbiter
 Вышел
 
 2018 год
+
+[![](/images/heroes/minotaur.webp)Минотавр: сборка и контрпики→](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Что меняет облик
 

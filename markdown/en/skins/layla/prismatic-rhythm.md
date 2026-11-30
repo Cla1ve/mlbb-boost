@@ -1,6 +1,6 @@
 ---
 title: "Prismatic Rhythm Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Prismatic Rhythm skin in Mobile Legends: Exquisite class, Collector 10th series, released 9 October 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Layla Prismatic Rhythm skin in Mobile Legends: Exquisite class, Collector 10th series, released on 9 October 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/layla/prismatic-rhythm.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 9 October 2026
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

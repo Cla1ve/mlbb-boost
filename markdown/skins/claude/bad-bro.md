@@ -27,6 +27,8 @@ Bad Bro
 
 5 марта 2020
 
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
+
 ## Что меняет облик
 
 -   Новая внешность

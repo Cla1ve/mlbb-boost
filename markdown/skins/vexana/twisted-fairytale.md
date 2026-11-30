@@ -1,5 +1,5 @@
 ---
-title: "Искажённая сказка (Twisted Fairytale) — скин Вексаны в MLBB | MLBB Boost"
+title: "Искажённая сказка (Twisted Fairytale) — скин Вексаны в MLBB"
 description: "Скин Вексаны «Искажённая сказка» (Twisted Fairytale) в Mobile Legends: класс грандиозный, серия «Zenith», вышел 25 марта 2024. Выходил в событии «Zenith». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/vexana/twisted-fairytale.html
 language: ru
@@ -26,6 +26,8 @@ Twisted Fairytale
 Вышел
 
 25 марта 2024
+
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
 
 ## Что меняет облик
 

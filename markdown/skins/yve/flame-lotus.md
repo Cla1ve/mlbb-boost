@@ -27,6 +27,8 @@ Flame Lotus
 
 1 октября 2025
 
+[![](/images/heroes/yve.webp)Ив: сборка и контрпики→](https://boostmlbb.ru/heroes/yve.html)
+
 ## Что меняет облик
 
 -   Новая внешность

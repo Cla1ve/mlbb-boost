@@ -1,6 +1,6 @@
 ---
 title: "Torch Guardian Belerick skin MLBB: price and how to get | MLBB Boost"
-description: "Belerick Torch Guardian skin in Mobile Legends: Common class, Elite series, released 1 August 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Belerick Torch Guardian skin in Mobile Legends: Common class, Elite series, released on 1 August 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/belerick/torch-guardian.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 1 August 2019
+
+[![](/images/heroes/belerick.webp)Belerick build and counters→](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## What the skin changes
 

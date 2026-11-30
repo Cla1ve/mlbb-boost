@@ -1,6 +1,6 @@
 ---
 title: "Катализатор гибели (Doom Catalyst) — скин Мии в MLBB | MLBB Boost"
-description: "Скин Мии «Катализатор гибели» (Doom Catalyst) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел сентябрь 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Мии «Катализатор гибели» (Doom Catalyst) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в сентябре 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/miya/doom-catalyst.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Doom Catalyst
 Вышел
 
 сентябрь 2022
+
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
 
 ## Все скины Мии [13](https://boostmlbb.ru/skins/miya.html)
 

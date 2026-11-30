@@ -1,5 +1,5 @@
 ---
-title: "Очарование класса (Classroom Charm) — скин Сильваны в MLBB | MLBB Boost"
+title: "Очарование класса (Classroom Charm) — скин Сильваны в MLBB"
 description: "Скин Сильваны «Очарование класса» (Classroom Charm) в Mobile Legends: класс исключительный, серия «Особый», вышел 17 июля 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/silvanna/classroom-charm.html
 language: ru
@@ -26,6 +26,8 @@ Classroom Charm
 Вышел
 
 17 июля 2024
+
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Что меняет облик
 

@@ -27,6 +27,8 @@ Siren Priestess
 
 1 августа 2021
 
+[![](/images/heroes/luo-yi.webp)Ло Йи: сборка и контрпики→](https://boostmlbb.ru/heroes/luo-yi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

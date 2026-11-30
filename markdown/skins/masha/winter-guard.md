@@ -31,6 +31,8 @@ Winter Guard
 
 17 сентября 2019
 
+[![](/images/heroes/masha.webp)Маша: сборка и контрпики→](https://boostmlbb.ru/heroes/masha.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

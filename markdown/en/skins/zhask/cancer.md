@@ -1,6 +1,6 @@
 ---
 title: "Cancer Zhask skin MLBB: price and how to get | MLBB Boost"
-description: "Zhask Cancer skin in Mobile Legends: Deluxe class, Zodiac series, released 22 June 2019. Drawn in the Zodiac Summon."
+description: "Zhask Cancer skin in Mobile Legends: Deluxe class, Zodiac series, released on 22 June 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/zhask/cancer.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 22 June 2019
+
+[![](/images/heroes/zhask.webp)Zhask build and counters→](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## What the skin changes
 

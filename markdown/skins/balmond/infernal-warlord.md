@@ -1,6 +1,6 @@
 ---
-title: "Адский полководец (Infernal Warlord) — скин Бальмонда в MLBB | MLBB Boost"
-description: "Скин Бальмонда «Адский полководец» (Infernal Warlord) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2023 год. Продаётся в магазине обликов за 899 алмазов."
+title: "Адский полководец (Infernal Warlord) — скин Бальмонда в MLBB"
+description: "Скин Бальмонда «Адский полководец» (Infernal Warlord) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2023 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/balmond/infernal-warlord.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Infernal Warlord
 Вышел
 
 2023 год
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

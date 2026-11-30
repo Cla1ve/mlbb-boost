@@ -27,6 +27,8 @@ Arcane Magistrate
 
 23 мая 2025
 
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
+
 ## Что меняет облик
 
 -   Новая внешность

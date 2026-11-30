@@ -1,6 +1,6 @@
 ---
 title: "Queen's Wings MLBB: 2,250 gold, recipe and effect | MLBB Boost"
-description: "Queen's Wings in Mobile Legends: +750 HP, +30 Adaptive Attack, +10% Cooldown Reduction. Unique passive Demonize. Builds from Expert Gloves, Ares Belt and Hero's Ring. Built by Hirara, Barats and Suyou."
+description: "Queen's Wings in Mobile Legends: 2,250 gold, +750 HP, +30 Adaptive Attack, +10% Cooldown Reduction. Builds from Expert Gloves, Ares Belt and Hero's Ring."
 canonical: https://boostmlbb.ru/en/items/queens-wings.html
 language: en
 ---

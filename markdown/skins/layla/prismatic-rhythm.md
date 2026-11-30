@@ -1,5 +1,5 @@
 ---
-title: "Призматический ритм (Prismatic Rhythm) — скин Лейлы в MLBB | MLBB Boost"
+title: "Призматический ритм (Prismatic Rhythm) — скин Лейлы в MLBB"
 description: "Скин Лейлы «Призматический ритм» (Prismatic Rhythm) в Mobile Legends: класс изысканный, серия «Коллекционный, 10 лет MLBB», вышел 9 октября 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/layla/prismatic-rhythm.html
 language: ru
@@ -26,6 +26,8 @@ Prismatic Rhythm
 Вышел
 
 9 октября 2026
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

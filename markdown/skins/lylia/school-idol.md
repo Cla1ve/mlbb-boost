@@ -31,6 +31,8 @@ School Idol
 
 23 июля 2019
 
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

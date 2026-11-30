@@ -1,6 +1,6 @@
 ---
 title: "Magic Wand MLBB: 820 gold, recipe and effect | MLBB Boost"
-description: "Magic Wand in Mobile Legends: +45 Magic Power. Builds from Mystery Codex."
+description: "Magic Wand in Mobile Legends: 820 gold, +45 Magic Power. Builds from Mystery Codex. Builds into Genius Wand, Lightning Truncheon, Blood Wings and 7 more."
 canonical: https://boostmlbb.ru/en/items/magic-wand.html
 language: en
 ---

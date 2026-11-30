@@ -1,6 +1,6 @@
 ---
 title: "Nameless Stray Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody Nameless Stray skin in Mobile Legends: Common class, released 16 October 2020. Sold in the skin shop for 269 diamonds."
+description: "Brody Nameless Stray skin in Mobile Legends: Common class, released on 16 October 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/brody/nameless-stray.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 October 2020
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

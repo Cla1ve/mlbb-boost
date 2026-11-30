@@ -1,6 +1,6 @@
 ---
 title: "Vulcan Lapu-Lapu skin MLBB: price and how to get | MLBB Boost"
-description: "Lapu-Lapu Vulcan skin in Mobile Legends: Exceptional class, Special series, released 2 November 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Lapu-Lapu Vulcan skin in Mobile Legends: Exceptional class, Special series, released on 2 November 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lapu-lapu/vulcan.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2 November 2019
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu build and counters→](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Triumph - Eagle
 
 16 марта 2024
 
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
+
 ## Что меняет облик
 
 -   Новая внешность

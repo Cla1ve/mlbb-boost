@@ -1,6 +1,6 @@
 ---
 title: "Capricorn Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Capricorn skin in Mobile Legends: Deluxe class, Zodiac series, released 25 May 2022. Drawn in the Zodiac Summon."
+description: "Martis Capricorn skin in Mobile Legends: Deluxe class, Zodiac series, released on 25 May 2022. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/martis/capricorn.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 25 May 2022
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

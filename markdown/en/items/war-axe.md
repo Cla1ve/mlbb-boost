@@ -1,6 +1,6 @@
 ---
 title: "War Axe MLBB: 2,100 gold, recipe and effect | MLBB Boost"
-description: "War Axe in Mobile Legends: +35 Physical Attack, +400 HP, +10% Cooldown Reduction. Unique passive Fighting Spirit. Builds from Ogre Tomahawk, Iron Hunting Bow and Hero's Ring. Built by Hirara, Freya and Aulus."
+description: "War Axe in Mobile Legends: 2,100 gold, +35 Physical Attack, +400 HP, +10% Cooldown Reduction. Builds from Ogre Tomahawk, Iron Hunting Bow and Hero's Ring."
 canonical: https://boostmlbb.ru/en/items/war-axe.html
 language: en
 ---

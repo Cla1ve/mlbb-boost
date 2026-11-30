@@ -1,6 +1,6 @@
 ---
 title: "Night Shade Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling Night Shade skin in Mobile Legends: Deluxe class, Dragon Tamer series, released 13 February 2024. Sold in the skin shop for 899 diamonds."
+description: "Ling Night Shade skin in Mobile Legends: Deluxe class, Dragon Tamer series, released on 13 February 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/ling/night-shade.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 13 February 2024
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

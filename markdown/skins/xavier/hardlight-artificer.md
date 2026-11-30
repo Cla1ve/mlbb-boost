@@ -1,5 +1,5 @@
 ---
-title: "Мастер твёрдого света (Hardlight Artificer) — скин Ксавьера в MLBB | MLBB Boost"
+title: "Мастер твёрдого света (Hardlight Artificer) — скин Ксавьера в MLBB"
 description: "Скин Ксавьера «Мастер твёрдого света» (Hardlight Artificer) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 декабря 2024. Награда «Звёздного участника» в декабре 2024."
 canonical: https://boostmlbb.ru/skins/xavier/hardlight-artificer.html
 language: ru
@@ -26,6 +26,8 @@ Hardlight Artificer
 Вышел
 
 1 декабря 2024
+
+[![](/images/heroes/xavier.webp)Ксавьер: сборка и контрпики→](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Что меняет облик
 

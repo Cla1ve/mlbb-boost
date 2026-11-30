@@ -1,5 +1,5 @@
 ---
-title: "Символ доблести (Symbol of Valor) — скин Минситтара в MLBB | MLBB Boost"
+title: "Символ доблести (Symbol of Valor) — скин Минситтара в MLBB"
 description: "Скин Минситтара «Символ доблести» (Symbol of Valor) в Mobile Legends: класс обычный, серия «Сезон 35», вышел 21 декабря 2024. Награда за рейтинговый сезон 35."
 canonical: https://boostmlbb.ru/skins/minsitthar/symbol-of-valor.html
 language: ru
@@ -26,6 +26,8 @@ Symbol of Valor
 Вышел
 
 21 декабря 2024
+
+[![](/images/heroes/minsitthar.webp)Минситтар: сборка и контрпики→](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ## Что меняет облик
 

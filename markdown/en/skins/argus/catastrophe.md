@@ -1,6 +1,6 @@
 ---
 title: "Catastrophe Argus skin MLBB: price and how to get | MLBB Boost"
-description: "Argus Catastrophe skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Argus Catastrophe skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/argus/catastrophe.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/argus.webp)Argus build and counters→](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## What the skin changes
 

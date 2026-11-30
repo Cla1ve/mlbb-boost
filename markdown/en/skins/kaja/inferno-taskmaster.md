@@ -1,6 +1,6 @@
 ---
 title: "Inferno Taskmaster Kaja skin MLBB: price and how to get | MLBB Boost"
-description: "Kaja Inferno Taskmaster skin in Mobile Legends: Deluxe class, Epic series, released 28 September 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Kaja Inferno Taskmaster skin in Mobile Legends: Deluxe class, Epic series, released on 28 September 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kaja/inferno-taskmaster.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 28 September 2023
+
+[![](/images/heroes/kaja.webp)Kaja build and counters→](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## What the skin changes
 

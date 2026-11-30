@@ -27,6 +27,8 @@ Iron Steed
 
 9 октября 2021
 
+[![](/images/heroes/hylos.webp)Хилос: сборка и контрпики→](https://boostmlbb.ru/heroes/hylos.html)
+
 ## Что меняет облик
 
 -   Новая внешность

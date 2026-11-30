@@ -1,5 +1,5 @@
 ---
-title: "Цирковая волшебница (Circus Magician) — скин Вексаны в MLBB | MLBB Boost"
+title: "Цирковая волшебница (Circus Magician) — скин Вексаны в MLBB"
 description: "Скин Вексаны «Цирковая волшебница» (Circus Magician) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 декабря 2022. Награда «Звёздного участника» в декабре 2022."
 canonical: https://boostmlbb.ru/skins/vexana/circus-magician.html
 language: ru
@@ -26,6 +26,8 @@ Circus Magician
 Вышел
 
 1 декабря 2022
+
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Mermaid Princess Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Mermaid Princess skin in Mobile Legends: Exquisite class, Luckybox series, released 24 August 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Odette Mermaid Princess skin in Mobile Legends: Exquisite class, Luckybox series, released on 24 August 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/odette/mermaid-princess.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 24 August 2018
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

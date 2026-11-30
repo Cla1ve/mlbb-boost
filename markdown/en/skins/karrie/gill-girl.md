@@ -1,6 +1,6 @@
 ---
 title: "Gill-Girl Karrie skin MLBB: price and how to get | MLBB Boost"
-description: "Karrie Gill-Girl skin in Mobile Legends: Deluxe class, Epic series, released 2 January 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Karrie Gill-Girl skin in Mobile Legends: Deluxe class, Epic series, released on 2 January 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/karrie/gill-girl.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2 January 2020
+
+[![](/images/heroes/karrie.webp)Karrie build and counters→](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ## What the skin changes
 

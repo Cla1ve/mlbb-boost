@@ -1,6 +1,6 @@
 ---
 title: "Dark Rose Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya Dark Rose skin in Mobile Legends: Common class, released 2017. Sold in the skin shop for 269 diamonds."
+description: "Freya Dark Rose skin in Mobile Legends: Common class, released on 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/freya/dark-rose.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

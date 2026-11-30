@@ -1,6 +1,6 @@
 ---
 title: "Shimmering Waves Kalea skin MLBB: price and how to get | MLBB Boost"
-description: "Kalea Shimmering Waves skin in Mobile Legends: Common class, released 19 March 2025. Sold in the skin shop for 269 diamonds."
+description: "Kalea Shimmering Waves skin in Mobile Legends: Common class, released on 19 March 2025. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kalea/shimmering-waves.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 19 March 2025
+
+[![](/images/heroes/kalea.webp)Kalea build and counters→](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## What the skin changes
 

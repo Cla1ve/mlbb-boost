@@ -1,6 +1,6 @@
 ---
 title: "Optimus Prime Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson Optimus Prime skin in Mobile Legends: Grand class, Transformers series, released 7 October 2023. Released in the MLBB × Transformers event."
+description: "Johnson Optimus Prime skin in Mobile Legends: Grand class, Transformers series, released on 7 October 2023. Released in the MLBB × Transformers event."
 canonical: https://boostmlbb.ru/en/skins/johnson/optimus-prime.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Transformers event.
 Released
 
 7 October 2023
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Bioroid
 
 1 апреля 2022
 
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
+
 ## Что меняет облик
 
 -   Новая внешность

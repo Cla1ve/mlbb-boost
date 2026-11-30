@@ -1,6 +1,6 @@
 ---
 title: "Lucent Beacon Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Lucent Beacon skin in Mobile Legends: Common class, released 31 May 2017. Sold in the skin shop for 269 diamonds."
+description: "Vexana Lucent Beacon skin in Mobile Legends: Common class, released on 31 May 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/vexana/lucent-beacon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 31 May 2017
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

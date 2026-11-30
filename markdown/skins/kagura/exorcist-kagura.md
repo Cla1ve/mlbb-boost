@@ -27,6 +27,8 @@ Exorcist Kagura
 
 3 октября 2022
 
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
+
 ## Что меняет облик
 
 -   Новая внешность

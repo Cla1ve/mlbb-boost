@@ -1,5 +1,5 @@
 ---
-title: "Скимитар полумесяца (Crescent Scimitar) — скин Халида в MLBB | MLBB Boost"
+title: "Скимитар полумесяца (Crescent Scimitar) — скин Халида в MLBB"
 description: "Скин Халида «Скимитар полумесяца» (Crescent Scimitar) в Mobile Legends: класс обычный, серия «Элитный», вышел 12 марта 2021. Цена на старте: 599 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/khaleed/crescent-scimitar.html
 language: ru
@@ -30,6 +30,8 @@ Crescent Scimitar
 Вышел
 
 12 марта 2021
+
+[![](/images/heroes/khaleed.webp)Халид: сборка и контрпики→](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Что меняет облик
 

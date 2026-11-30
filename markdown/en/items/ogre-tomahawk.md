@@ -1,6 +1,6 @@
 ---
 title: "Ogre Tomahawk MLBB: 650 gold, recipe and effect | MLBB Boost"
-description: "Ogre Tomahawk in Mobile Legends: +25 Physical Attack, +230 HP. Builds from Dagger and Vitality Crystal."
+description: "Ogre Tomahawk in Mobile Legends: 650 gold, +25 Physical Attack, +230 HP. Builds from Dagger and Vitality Crystal."
 canonical: https://boostmlbb.ru/en/items/ogre-tomahawk.html
 language: en
 ---

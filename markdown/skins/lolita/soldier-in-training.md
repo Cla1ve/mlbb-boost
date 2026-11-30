@@ -1,6 +1,6 @@
 ---
-title: "Солдат-новобранец (Soldier in Training) — скин Лолиты в MLBB | MLBB Boost"
-description: "Скин Лолиты «Солдат-новобранец» (Soldier in Training) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+title: "Солдат-новобранец (Soldier in Training) — скин Лолиты в MLBB"
+description: "Скин Лолиты «Солдат-новобранец» (Soldier in Training) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/lolita/soldier-in-training.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Soldier in Training
 Вышел
 
 2016 год
+
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Что меняет облик
 

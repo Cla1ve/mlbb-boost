@@ -1,6 +1,6 @@
 ---
 title: "Knife MLBB: 280 gold, recipe and effect | MLBB Boost"
-description: "Knife in Mobile Legends: +10% Attack Speed."
+description: "Knife in Mobile Legends: 280 gold, +10% Attack Speed. Builds into Rose Gold Meteor, Windtalker, Demon Hunter Sword and 5 more."
 canonical: https://boostmlbb.ru/en/items/knife.html
 language: en
 ---

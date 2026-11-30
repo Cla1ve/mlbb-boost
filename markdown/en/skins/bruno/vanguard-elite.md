@@ -1,6 +1,6 @@
 ---
 title: "Vanguard Elite Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno Vanguard Elite skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 399 diamonds."
+description: "Bruno Vanguard Elite skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/bruno/vanguard-elite.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Громовой кулак (Thunderfist) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Громовой кулак» (Thunderfist) в Mobile Legends: класс грандиозный, серия «Восходящие звёзды», вышел 2021 год. Выходил в событии «Восходящие звёзды». Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Чу «Громовой кулак» (Thunderfist) в Mobile Legends: класс грандиозный, серия «Восходящие звёзды», вышел в 2021 году. Выходил в событии «Восходящие звёзды». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/chou/thunderfist.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Thunderfist
 Вышел
 
 2021 год
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

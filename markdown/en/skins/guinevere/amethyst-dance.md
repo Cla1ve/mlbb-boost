@@ -1,6 +1,6 @@
 ---
 title: "Amethyst Dance Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Amethyst Dance skin in Mobile Legends: Exceptional class, Special series, released 9 January 2020. Sold in the skin shop for 749 diamonds."
+description: "Guinevere Amethyst Dance skin in Mobile Legends: Exceptional class, Special series, released on 9 January 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/guinevere/amethyst-dance.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 9 January 2020
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

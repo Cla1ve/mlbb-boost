@@ -1,6 +1,6 @@
 ---
 title: "Charge Leader Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Charge Leader skin in Mobile Legends: Exceptional class, Special series, released 22 November 2018. Sold in the skin shop for 749 diamonds."
+description: "Kimmy Charge Leader skin in Mobile Legends: Exceptional class, Special series, released on 22 November 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kimmy/charge-leader.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 November 2018
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

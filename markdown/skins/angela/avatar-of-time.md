@@ -27,6 +27,8 @@ Avatar of Time
 
 16 апреля 2023
 
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -31,6 +31,8 @@ Shimmering Waves
 
 19 марта 2025
 
+[![](/images/heroes/kalea.webp)Калеа: сборка и контрпики→](https://boostmlbb.ru/heroes/kalea.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

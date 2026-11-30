@@ -1,6 +1,6 @@
 ---
 title: "Фонарь надежды в MLBB: сборка и эффект | MLBB Boost"
-description: "Фонарь надежды (Lantern of Hope) в Mobile Legends. Пассивка «Фонарь надежды». Собирают Флорин."
+description: "Фонарь надежды (Lantern of Hope) в Mobile Legends — особый предмет для Флорин. Пассивка «Фонарь надежды»: стартовый предмет Флорин, занимает слот. Собирают Флорин."
 canonical: https://boostmlbb.ru/items/lantern-of-hope.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 Lantern of Hope
 
-[Магия](https://boostmlbb.ru/items/#magic)Особый предмет[Только с героем Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[Магия](https://boostmlbb.ru/items/#magic)Особый предмет[Только для Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 Цена
 
@@ -45,10 +45,10 @@ Lantern of Hope
 
 ## Частые вопросы
 
-Что даёт «Фонарь надежды»?
+Что даёт предмет «Фонарь надежды»?
 
 «Фонарь надежды»: стартовый предмет Флорин, занимает слот. Характеристики растут с уровнем героя.
 
-Каким героям собирать «Фонарь надежды»?
+Каким героям собирать предмет «Фонарь надежды»?
 
 Предмет есть в популярных сборках 1 героя в рейтинге, среди них Флорин.

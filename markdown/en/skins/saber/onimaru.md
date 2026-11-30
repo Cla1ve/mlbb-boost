@@ -1,6 +1,6 @@
 ---
 title: "Onimaru Saber skin MLBB: price and how to get | MLBB Boost"
-description: "Saber Onimaru skin in Mobile Legends: Exquisite class, Luckybox series, released March 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Saber Onimaru skin in Mobile Legends: Exquisite class, Luckybox series, released in March 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/saber/onimaru.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 March 2019
+
+[![](/images/heroes/saber.webp)Saber build and counters→](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## What the skin changes
 

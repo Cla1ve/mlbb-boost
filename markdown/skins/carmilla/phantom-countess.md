@@ -1,5 +1,5 @@
 ---
-title: "Призрачная графиня (Phantom Countess) — скин Кармиллы в MLBB | MLBB Boost"
+title: "Призрачная графиня (Phantom Countess) — скин Кармиллы в MLBB"
 description: "Скин Кармиллы «Призрачная графиня» (Phantom Countess) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел 14 февраля 2021. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/carmilla/phantom-countess.html
 language: ru
@@ -30,6 +30,8 @@ Phantom Countess
 Вышел
 
 14 февраля 2021
+
+[![](/images/heroes/carmilla.webp)Кармилла: сборка и контрпики→](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Что меняет облик
 

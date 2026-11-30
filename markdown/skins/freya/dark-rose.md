@@ -1,6 +1,6 @@
 ---
 title: "Тёмная роза (Dark Rose) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Тёмная роза» (Dark Rose) в Mobile Legends: класс обычный, вышел 2017 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Фрейи «Тёмная роза» (Dark Rose) в Mobile Legends: класс обычный, вышел в 2017 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/freya/dark-rose.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Dark Rose
 Вышел
 
 2017 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

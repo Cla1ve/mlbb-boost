@@ -1,6 +1,6 @@
 ---
 title: "Floral Elfo Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Floral Elfo skin in Mobile Legends: Exceptional class, Special series, released 17 October 2019. Sold in the skin shop for 749 diamonds."
+description: "Chang'e Floral Elfo skin in Mobile Legends: Exceptional class, Special series, released on 17 October 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/change/floral-elfo.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 October 2019
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

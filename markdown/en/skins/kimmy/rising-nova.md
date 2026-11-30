@@ -1,6 +1,6 @@
 ---
 title: "Rising Nova Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Rising Nova skin in Mobile Legends: Exceptional class, Special series, released 1 February 2025. M5 Pass reward."
+description: "Kimmy Rising Nova skin in Mobile Legends: Exceptional class, Special series, released on 1 February 2025. M5 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/kimmy/rising-nova.html
 language: en
 ---
@@ -24,6 +24,8 @@ M5 Pass reward.
 Released
 
 1 February 2025
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

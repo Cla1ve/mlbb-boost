@@ -1,6 +1,6 @@
 ---
 title: "Supernal Tempest Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Supernal Tempest skin in Mobile Legends: Exquisite class, Collector series, released 7 May 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Vale Supernal Tempest skin in Mobile Legends: Exquisite class, Collector series, released on 7 May 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vale/supernal-tempest.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 7 May 2022
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
-title: "Blacklist International Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes Blacklist International skin in Mobile Legends: Deluxe class, Champion series, released 16 March 2024. Esports skin of Champion: it was released in the tournament event."
+title: "Blacklist International Estes skin MLBB: price and how to get"
+description: "Estes Blacklist International skin in Mobile Legends: Deluxe class, Champion series, released on 16 March 2024. Esports skin of Champion: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/estes/blacklist-international.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of Champion: it was released in the tournament event. Limited skins
 Released
 
 16 March 2024
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

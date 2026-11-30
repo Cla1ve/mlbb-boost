@@ -1,6 +1,6 @@
 ---
 title: "Gemini - Shadow Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Gemini - Shadow skin in Mobile Legends: Deluxe class, Zodiac series, released 21 May 2019. Drawn in the Zodiac Summon."
+description: "Selena Gemini - Shadow skin in Mobile Legends: Deluxe class, Zodiac series, released on 21 May 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/selena/gemini-shadow.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 21 May 2019
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

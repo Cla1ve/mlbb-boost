@@ -1,6 +1,6 @@
 ---
 title: "Starwatcher Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Starwatcher skin in Mobile Legends: Deluxe class, Rising series, released 5 November 2024. MLBB Rising Open reward."
+description: "Lolita Starwatcher skin in Mobile Legends: Deluxe class, Rising series, released on 5 November 2024. MLBB Rising Open reward."
 canonical: https://boostmlbb.ru/en/skins/lolita/starwatcher.html
 language: en
 ---
@@ -24,6 +24,8 @@ MLBB Rising Open reward.
 Released
 
 5 November 2024
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

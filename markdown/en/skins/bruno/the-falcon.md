@@ -1,6 +1,6 @@
 ---
 title: "The Falcon Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno The Falcon skin in Mobile Legends: Exceptional class, Special series, released 2020. Sold in the skin shop for 749 diamonds."
+description: "Bruno The Falcon skin in Mobile Legends: Exceptional class, Special series, released on 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/bruno/the-falcon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2020
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

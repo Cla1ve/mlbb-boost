@@ -1,6 +1,6 @@
 ---
 title: "Пушки и розы (Guns and Roses) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Пушки и розы» (Guns and Roses) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел 2017 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Клинта «Пушки и розы» (Guns and Roses) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел в 2017 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/clint/guns-and-roses.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Guns and Roses
 Вышел
 
 2017 год
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

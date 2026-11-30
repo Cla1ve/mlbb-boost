@@ -1,6 +1,6 @@
 ---
 title: "Цветочная эльфийка (Floral Elf) — скин Ангелы в MLBB | MLBB Boost"
-description: "Скин Ангелы «Цветочная эльфийка» (Floral Elf) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел апрель 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Ангелы «Цветочная эльфийка» (Floral Elf) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в апреле 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/angela/floral-elf.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Floral Elf
 Вышел
 
 апрель 2021
+
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
 
 ## Что меняет облик
 

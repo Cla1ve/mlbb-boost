@@ -1,6 +1,6 @@
 ---
 title: "Nature's Harmony Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Nature's Harmony skin in Mobile Legends: Common class, Elite series, released 18 February 2023. First top-up gift in Season 33."
+description: "Lunox Nature's Harmony skin in Mobile Legends: Common class, Elite series, released on 18 February 2023. First top-up gift in Season 33."
 canonical: https://boostmlbb.ru/en/skins/lunox/nature-s-harmony.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 33.
 Released
 
 18 February 2023
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

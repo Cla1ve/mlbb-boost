@@ -1,6 +1,6 @@
 ---
 title: "Death Ride Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson Death Ride skin in Mobile Legends: Exceptional class, Special series, released 2021. Sold in the skin shop for 40 Lucky Gems."
+description: "Johnson Death Ride skin in Mobile Legends: Exceptional class, Special series, released on 2021. Sold in the skin shop for 40 Lucky Gems."
 canonical: https://boostmlbb.ru/en/skins/johnson/death-ride.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2021
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

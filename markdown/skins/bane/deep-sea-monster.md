@@ -1,6 +1,6 @@
 ---
 title: "Чудовище глубин (Deep Sea Monster) — скин Бэйна в MLBB | MLBB Boost"
-description: "Скин Бэйна «Чудовище глубин» (Deep Sea Monster) в Mobile Legends: класс обычный, вышел 2018 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Бэйна «Чудовище глубин» (Deep Sea Monster) в Mobile Legends: класс обычный, вышел в 2018 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/bane/deep-sea-monster.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Deep Sea Monster
 Вышел
 
 2018 год
+
+[![](/images/heroes/bane.webp)Бэйн: сборка и контрпики→](https://boostmlbb.ru/heroes/bane.html)
 
 ## Что меняет облик
 

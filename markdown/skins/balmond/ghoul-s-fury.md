@@ -1,6 +1,6 @@
 ---
 title: "Ярость гуля (Ghoul's Fury) — скин Бальмонда в MLBB | MLBB Boost"
-description: "Скин Бальмонда «Ярость гуля» (Ghoul's Fury) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Бальмонда «Ярость гуля» (Ghoul's Fury) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/balmond/ghoul-s-fury.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Ghoul's Fury
 Вышел
 
 2016 год
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

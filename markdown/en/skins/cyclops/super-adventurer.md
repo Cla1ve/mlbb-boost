@@ -1,6 +1,6 @@
 ---
 title: "Super Adventurer Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Super Adventurer skin in Mobile Legends: Common class, Elite series, released 2017. Sold in the skin shop for 599 diamonds."
+description: "Cyclops Super Adventurer skin in Mobile Legends: Common class, Elite series, released on 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cyclops/super-adventurer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

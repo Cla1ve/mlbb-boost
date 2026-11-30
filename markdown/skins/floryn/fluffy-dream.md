@@ -27,6 +27,8 @@ Fluffy Dream
 
 5 марта 2022
 
+[![](/images/heroes/floryn.webp)Флорин: сборка и контрпики→](https://boostmlbb.ru/heroes/floryn.html)
+
 ## Что меняет облик
 
 -   Новая внешность

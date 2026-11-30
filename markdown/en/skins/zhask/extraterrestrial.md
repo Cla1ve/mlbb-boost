@@ -1,6 +1,6 @@
 ---
 title: "Extraterrestrial Zhask skin MLBB: price and how to get | MLBB Boost"
-description: "Zhask Extraterrestrial skin in Mobile Legends: Exceptional class, Special series, released 11 June 2020. Sold in the skin shop for 749 diamonds."
+description: "Zhask Extraterrestrial skin in Mobile Legends: Exceptional class, Special series, released on 11 June 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zhask/extraterrestrial.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 June 2020
+
+[![](/images/heroes/zhask.webp)Zhask build and counters→](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Phantom Hunter Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Phantom Hunter skin in Mobile Legends: Deluxe class, Epic series, released 2 August 2018. Sold in the skin shop for 899 diamonds."
+description: "Roger Phantom Hunter skin in Mobile Legends: Deluxe class, Epic series, released on 2 August 2018. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/roger/phantom-hunter.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 August 2018
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

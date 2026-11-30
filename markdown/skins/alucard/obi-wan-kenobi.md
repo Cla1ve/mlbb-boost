@@ -1,6 +1,6 @@
 ---
 title: "Оби-Ван Кеноби (Obi-Wan Kenobi) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Оби-Ван Кеноби» (Obi-Wan Kenobi) в Mobile Legends: класс грандиозный, серия «Звёздные войны», вышел 2021 год. Выходил в событии коллаборации MLBB × Звёздные войны. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Алукарда «Оби-Ван Кеноби» (Obi-Wan Kenobi) в Mobile Legends: класс грандиозный, серия «Звёздные войны», вышел в 2021 году. Выходил в событии коллаборации MLBB × Звёздные войны. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alucard/obi-wan-kenobi.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Obi-Wan Kenobi
 Вышел
 
 2021 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

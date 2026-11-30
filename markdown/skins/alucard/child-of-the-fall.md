@@ -1,6 +1,6 @@
 ---
 title: "Дитя осени (Child of the Fall) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Дитя осени» (Child of the Fall) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2017 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Алукарда «Дитя осени» (Child of the Fall) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2017 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alucard/child-of-the-fall.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Child of the Fall
 Вышел
 
 2017 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Warrior Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Warrior Boots in Mobile Legends: +40 Movement Speed, +18 Physical Defense. Unique passive Valor. Builds from Boots and Leather Jerkin."
+description: "Warrior Boots in Mobile Legends: 720 gold, +40 Movement Speed, +18 Physical Defense. Builds from Boots and Leather Jerkin."
 canonical: https://boostmlbb.ru/en/items/warrior-boots.html
 language: en
 ---

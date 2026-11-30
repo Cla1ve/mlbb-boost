@@ -27,6 +27,8 @@ War Lion
 
 1 июля 2023
 
+[![](/images/heroes/minsitthar.webp)Минситтар: сборка и контрпики→](https://boostmlbb.ru/heroes/minsitthar.html)
+
 ## Что меняет облик
 
 -   Новая внешность

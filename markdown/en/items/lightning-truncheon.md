@@ -1,6 +1,6 @@
 ---
 title: "Lightning Truncheon MLBB: 2,250 gold, recipe and effect | MLBB Boost"
-description: "Lightning Truncheon in Mobile Legends: +75 Magic Power, +400 Mana, +10% Cooldown Reduction. Unique passive Resonate. Builds from Magic Wand, Book of Sages and Power Crystal. Built by Eudora, Selena and Zetian."
+description: "Lightning Truncheon in Mobile Legends: 2,250 gold, +75 Magic Power, +400 Mana, +10% Cooldown Reduction. Builds from Magic Wand, Book of Sages and Power Crystal."
 canonical: https://boostmlbb.ru/en/items/lightning-truncheon.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Божественная сова (Divine Owl) — скин Алисы в MLBB | MLBB Boost"
-description: "Скин Алисы «Божественная сова» (Divine Owl) в Mobile Legends: класс исключительный, серия «Особый», вышел 2018 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Алисы «Божественная сова» (Divine Owl) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2018 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/alice/divine-owl.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Divine Owl
 Вышел
 
 2018 год
+
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
 
 ## Что меняет облик
 

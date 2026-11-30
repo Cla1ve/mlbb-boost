@@ -1,6 +1,6 @@
 ---
 title: "M-World Wanwan Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan M-World Wanwan skin in Mobile Legends: Deluxe class, M-World series, released 16 April 2022. Released in the M-World event. Limited skins come back in event draws from time to time."
+description: "Wanwan M-World Wanwan skin in Mobile Legends: Deluxe class, M-World series, released on 16 April 2022. Released in the M-World event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/wanwan/m-world-wanwan.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the M-World event. Limited skins come back in event draws from time 
 Released
 
 16 April 2022
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

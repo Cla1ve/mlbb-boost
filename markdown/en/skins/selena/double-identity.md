@@ -1,6 +1,6 @@
 ---
 title: "Double Identity Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Double Identity skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2019. StarLight reward for October 2019."
+description: "Selena Double Identity skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2019. StarLight reward for October 2019."
 canonical: https://boostmlbb.ru/en/skins/selena/double-identity.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2019.
 Released
 
 1 October 2019
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Circus Clown Diggie skin MLBB: price and how to get | MLBB Boost"
-description: "Diggie Circus Clown skin in Mobile Legends: Common class, Elite series, released 9 October 2021. Sold in the skin shop for 599 diamonds."
+description: "Diggie Circus Clown skin in Mobile Legends: Common class, Elite series, released on 9 October 2021. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/diggie/circus-clown.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 9 October 2021
+
+[![](/images/heroes/diggie.webp)Diggie build and counters→](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## What the skin changes
 

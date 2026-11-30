@@ -1,5 +1,5 @@
 ---
-title: "Космический исследователь (Space Explorer) — скин Кусаки в MLBB | MLBB Boost"
+title: "Космический исследователь (Space Explorer) — скин Кусаки в MLBB"
 description: "Скин Кусаки «Космический исследователь» (Space Explorer) в Mobile Legends: класс исключительный, серия «MSC 2018», вышел 1 июля 2018. Награда «Звёздного участника» в июле 2018."
 canonical: https://boostmlbb.ru/skins/jawhead/space-explorer.html
 language: ru
@@ -26,6 +26,8 @@ Space Explorer
 Вышел
 
 1 июля 2018
+
+[![](/images/heroes/jawhead.webp)Кусака: сборка и контрпики→](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Что меняет облик
 

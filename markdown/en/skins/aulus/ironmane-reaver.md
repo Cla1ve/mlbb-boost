@@ -1,6 +1,6 @@
 ---
 title: "Ironmane Reaver Aulus skin MLBB: price and how to get | MLBB Boost"
-description: "Aulus Ironmane Reaver skin in Mobile Legends: Common class, Season 34 series, released 10 September 2024. Ranked Season 34 reward."
+description: "Aulus Ironmane Reaver skin in Mobile Legends: Common class, Season 34 series, released on 10 September 2024. Ranked Season 34 reward."
 canonical: https://boostmlbb.ru/en/skins/aulus/ironmane-reaver.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 34 reward.
 Released
 
 10 September 2024
+
+[![](/images/heroes/aulus.webp)Aulus build and counters→](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## What the skin changes
 

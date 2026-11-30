@@ -1,6 +1,6 @@
 ---
 title: "Элита авангарда (Vanguard Elite) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Элита авангарда» (Vanguard Elite) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Бруно «Элита авангарда» (Vanguard Elite) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/bruno/vanguard-elite.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Vanguard Elite
 Вышел
 
 2016 год
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

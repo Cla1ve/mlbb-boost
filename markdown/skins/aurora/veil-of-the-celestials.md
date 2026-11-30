@@ -1,5 +1,5 @@
 ---
-title: "Вуаль небожителей (Veil of the Celestials) — скин Авроры в MLBB | MLBB Boost"
+title: "Вуаль небожителей (Veil of the Celestials) — скин Авроры в MLBB"
 description: "Скин Авроры «Вуаль небожителей» (Veil of the Celestials) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 3 января 2025. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/aurora/veil-of-the-celestials.html
 language: ru
@@ -26,6 +26,8 @@ Veil of the Celestials
 Вышел
 
 3 января 2025
+
+[![](/images/heroes/aurora.webp)Аврора: сборка и контрпики→](https://boostmlbb.ru/heroes/aurora.html)
 
 ## Что меняет облик
 

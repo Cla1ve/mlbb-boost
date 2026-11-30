@@ -27,6 +27,8 @@ Blood Moon
 
 15 июня 2020
 
+[![](/images/heroes/karina.webp)Карина: сборка и контрпики→](https://boostmlbb.ru/heroes/karina.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Atomic Pop Miya Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Atomic Pop Miya skin in Mobile Legends: Deluxe class, Atomic series, released 2023. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Miya Atomic Pop Miya skin in Mobile Legends: Deluxe class, Atomic series, released on 2023. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/miya/atomic-pop-miya.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2023
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

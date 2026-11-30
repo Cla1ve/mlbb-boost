@@ -1,6 +1,6 @@
 ---
 title: "Molten Essence MLBB: 800 gold, recipe and effect | MLBB Boost"
-description: "Molten Essence in Mobile Legends: +540 HP. Unique passive Burning Soul. Builds from Vitality Crystal."
+description: "Molten Essence in Mobile Legends: 800 gold, +540 HP. Builds from Vitality Crystal. Builds into Cursed Helmet."
 canonical: https://boostmlbb.ru/en/items/molten-essence.html
 language: en
 ---

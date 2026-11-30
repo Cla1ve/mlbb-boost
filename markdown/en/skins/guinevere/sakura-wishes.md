@@ -1,6 +1,6 @@
 ---
 title: "Sakura Wishes Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Sakura Wishes skin in Mobile Legends: Exceptional class, Special series, released 31 December 2020. Sold in the skin shop for 749 diamonds."
+description: "Guinevere Sakura Wishes skin in Mobile Legends: Exceptional class, Special series, released on 31 December 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/guinevere/sakura-wishes.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 31 December 2020
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

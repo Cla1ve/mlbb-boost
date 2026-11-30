@@ -1,6 +1,6 @@
 ---
 title: "Space Mech Atlas skin MLBB: price and how to get | MLBB Boost"
-description: "Atlas Space Mech skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2022. StarLight reward for September 2022."
+description: "Atlas Space Mech skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2022. StarLight reward for September 2022."
 canonical: https://boostmlbb.ru/en/skins/atlas/space-mech.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2022.
 Released
 
 1 September 2022
+
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## What the skin changes
 

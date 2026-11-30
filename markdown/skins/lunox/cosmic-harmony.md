@@ -1,5 +1,5 @@
 ---
-title: "Космическая гармония (Cosmic Harmony) — скин Люнокс в MLBB | MLBB Boost"
+title: "Космическая гармония (Cosmic Harmony) — скин Люнокс в MLBB"
 description: "Скин Люнокс «Космическая гармония» (Cosmic Harmony) в Mobile Legends: класс обычный, серия «Элитный», вышел 22 января 2019. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/lunox/cosmic-harmony.html
 language: ru
@@ -30,6 +30,8 @@ Cosmic Harmony
 Вышел
 
 22 января 2019
+
+[![](/images/heroes/lunox.webp)Люнокс: сборка и контрпики→](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Что меняет облик
 

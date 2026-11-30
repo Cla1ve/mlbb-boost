@@ -1,6 +1,6 @@
 ---
 title: "Shoujo Commander Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan Shoujo Commander skin in Mobile Legends: Common class, Elite series, released March 2020. Sold in the skin shop for 599 diamonds."
+description: "Wanwan Shoujo Commander skin in Mobile Legends: Common class, Elite series, released in March 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/wanwan/shoujo-commander.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 March 2020
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Poison Vine Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Poison Vine skin in Mobile Legends: Common class, Elite series, released 10 October 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Esmeralda Poison Vine skin in Mobile Legends: Common class, Elite series, released on 10 October 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/poison-vine.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 10 October 2019
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

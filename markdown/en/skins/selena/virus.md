@@ -1,6 +1,6 @@
 ---
 title: "Virus Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Virus skin in Mobile Legends: Deluxe class, Epic series, released 8 January 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Selena Virus skin in Mobile Legends: Deluxe class, Epic series, released on 8 January 2019. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/selena/virus.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 8 January 2019
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

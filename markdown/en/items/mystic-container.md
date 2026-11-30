@@ -1,6 +1,6 @@
 ---
 title: "Mystic Container MLBB: 500 gold, recipe and effect | MLBB Boost"
-description: "Mystic Container in Mobile Legends: +15 Magic Power, +8% Spell Vamp. Builds from Mystery Codex."
+description: "Mystic Container in Mobile Legends: 500 gold, +15 Magic Power, +8% Spell Vamp. Builds from Mystery Codex. Builds into Ice Queen Wand and Concentrated Energy."
 canonical: https://boostmlbb.ru/en/items/mystic-container.html
 language: en
 ---

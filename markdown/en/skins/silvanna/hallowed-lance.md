@@ -1,6 +1,6 @@
 ---
 title: "Hallowed Lance Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Hallowed Lance skin in Mobile Legends: Common class, released 17 December 2019. Sold in the skin shop for 269 diamonds."
+description: "Silvanna Hallowed Lance skin in Mobile Legends: Common class, released on 17 December 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/silvanna/hallowed-lance.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 December 2019
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

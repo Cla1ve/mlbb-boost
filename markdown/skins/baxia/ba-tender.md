@@ -31,6 +31,8 @@ Ba-tender
 
 24 мая 2021
 
+[![](/images/heroes/baxia.webp)Баксий: сборка и контрпики→](https://boostmlbb.ru/heroes/baxia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

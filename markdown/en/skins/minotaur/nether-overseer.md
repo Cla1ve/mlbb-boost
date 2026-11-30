@@ -1,6 +1,6 @@
 ---
 title: "Nether Overseer Minotaur skin MLBB: price and how to get | MLBB Boost"
-description: "Minotaur Nether Overseer skin in Mobile Legends: Deluxe class, Epic series, released 8 September 2026. Sold in the skin shop for 899 diamonds."
+description: "Minotaur Nether Overseer skin in Mobile Legends: Deluxe class, Epic series, released on 8 September 2026. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/minotaur/nether-overseer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 8 September 2026
+
+[![](/images/heroes/minotaur.webp)Minotaur build and counters→](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## What the skin changes
 

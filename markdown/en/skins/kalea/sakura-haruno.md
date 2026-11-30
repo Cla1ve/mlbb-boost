@@ -1,6 +1,6 @@
 ---
 title: "Sakura Haruno Kalea skin MLBB: price and how to get | MLBB Boost"
-description: "Kalea Sakura Haruno skin in Mobile Legends: Grand class, Naruto series, released 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
+description: "Kalea Sakura Haruno skin in Mobile Legends: Grand class, Naruto series, released on 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kalea/sakura-haruno.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Naruto collaboration event. Limited skins come back in e
 Released
 
 2 May 2025
+
+[![](/images/heroes/kalea.webp)Kalea build and counters→](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## What the skin changes
 

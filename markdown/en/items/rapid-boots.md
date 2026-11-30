@@ -1,6 +1,6 @@
 ---
 title: "Rapid Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Rapid Boots in Mobile Legends: +65 Movement Speed, +35% Slow Reduction, +12 HP Regen. Unique passive Side Effect. Builds from Boots and Healing Necklace."
+description: "Rapid Boots in Mobile Legends: 720 gold, +65 Movement Speed, +35% Slow Reduction, +12 HP Regen. Builds from Boots and Healing Necklace."
 canonical: https://boostmlbb.ru/en/items/rapid-boots.html
 language: en
 ---

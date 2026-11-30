@@ -1,5 +1,5 @@
 ---
-title: "Глубоководный спасатель (Deep Sea Rescuer) — скин Циклопа в MLBB | MLBB Boost"
+title: "Глубоководный спасатель (Deep Sea Rescuer) — скин Циклопа в MLBB"
 description: "Скин Циклопа «Глубоководный спасатель» (Deep Sea Rescuer) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 сентября 2018. Награда «Звёздного участника» в сентябре 2018."
 canonical: https://boostmlbb.ru/skins/cyclops/deep-sea-rescuer.html
 language: ru
@@ -26,6 +26,8 @@ Deep Sea Rescuer
 Вышел
 
 1 сентября 2018
+
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Что меняет облик
 

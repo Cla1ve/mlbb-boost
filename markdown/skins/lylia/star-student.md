@@ -1,6 +1,6 @@
 ---
 title: "Звёздная ученица (Star Student) — скин Лилии в MLBB | MLBB Boost"
-description: "Скин Лилии «Звёздная ученица» (Star Student) в Mobile Legends: класс обычный, серия «Элитный», вышел март 2020. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Лилии «Звёздная ученица» (Star Student) в Mobile Legends: класс обычный, серия «Элитный», вышел в марте 2020. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/lylia/star-student.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Star Student
 Вышел
 
 март 2020
+
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
 
 ## Что меняет облик
 

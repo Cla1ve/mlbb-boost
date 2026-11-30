@@ -1,6 +1,6 @@
 ---
 title: "Warlord Bane skin MLBB: price and how to get | MLBB Boost"
-description: "Bane Warlord skin in Mobile Legends: Common class, Season 11 series, released 2019. Ranked Season 11 reward."
+description: "Bane Warlord skin in Mobile Legends: Common class, Season 11 series, released on 2019. Ranked Season 11 reward."
 canonical: https://boostmlbb.ru/en/skins/bane/warlord.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 11 reward.
 Released
 
 2019
+
+[![](/images/heroes/bane.webp)Bane build and counters→](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## What the skin changes
 

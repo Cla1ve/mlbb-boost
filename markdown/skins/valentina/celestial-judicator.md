@@ -1,5 +1,5 @@
 ---
-title: "Небесная судья (Celestial Judicator) — скин Валентины в MLBB | MLBB Boost"
+title: "Небесная судья (Celestial Judicator) — скин Валентины в MLBB"
 description: "Скин Валентины «Небесная судья» (Celestial Judicator) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 3 декабря 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/valentina/celestial-judicator.html
 language: ru
@@ -26,6 +26,8 @@ Celestial Judicator
 Вышел
 
 3 декабря 2023
+
+[![](/images/heroes/valentina.webp)Валентина: сборка и контрпики→](https://boostmlbb.ru/heroes/valentina.html)
 
 ## Что меняет облик
 

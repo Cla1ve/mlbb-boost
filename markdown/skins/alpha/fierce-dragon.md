@@ -31,6 +31,8 @@ Fierce Dragon
 
 11 августа 2017
 
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

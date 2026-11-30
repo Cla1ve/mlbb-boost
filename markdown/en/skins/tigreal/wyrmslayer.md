@@ -1,6 +1,6 @@
 ---
 title: "Wyrmslayer Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Wyrmslayer skin in Mobile Legends: Common class, Season 10 series, released 2018. Ranked Season 10 reward."
+description: "Tigreal Wyrmslayer skin in Mobile Legends: Common class, Season 10 series, released on 2018. Ranked Season 10 reward."
 canonical: https://boostmlbb.ru/en/skins/tigreal/wyrmslayer.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 10 reward.
 Released
 
 2018
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## What the skin changes
 

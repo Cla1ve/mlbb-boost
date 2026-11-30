@@ -1,6 +1,6 @@
 ---
 title: "War Lion Aulus skin MLBB: price and how to get | MLBB Boost"
-description: "Aulus War Lion skin in Mobile Legends: Exceptional class, Special series, released 1 March 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Aulus War Lion skin in Mobile Legends: Exceptional class, Special series, released on 1 March 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/aulus/war-lion.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 1 March 2023
+
+[![](/images/heroes/aulus.webp)Aulus build and counters→](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## What the skin changes
 

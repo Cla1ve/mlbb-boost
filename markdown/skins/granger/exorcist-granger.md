@@ -1,5 +1,5 @@
 ---
-title: "Экзорцист Грейнджер (Exorcist Granger) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Экзорцист Грейнджер (Exorcist Granger) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Экзорцист Грейнджер» (Exorcist Granger) в Mobile Legends: класс грандиозный, серия «Экзорцисты», вышел 18 февраля 2023. Выходил в событии «Экзорцисты». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/granger/exorcist-granger.html
 language: ru
@@ -26,6 +26,8 @@ Exorcist Granger
 Вышел
 
 18 февраля 2023
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Ares Belt MLBB: 700 gold, recipe and effect | MLBB Boost"
-description: "Ares Belt in Mobile Legends: +600 HP. Builds from Vitality Crystal."
+description: "Ares Belt in Mobile Legends: 700 gold, +600 HP. Builds from Vitality Crystal. Builds into Brute Force Breastplate, Immortality, Antique Cuirass and 5 more."
 canonical: https://boostmlbb.ru/en/items/ares-belt.html
 language: en
 ---

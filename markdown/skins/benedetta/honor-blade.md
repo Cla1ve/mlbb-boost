@@ -31,6 +31,8 @@ Honor Blade
 
 7 ноября 2020
 
+[![](/images/heroes/benedetta.webp)Бенедетта: сборка и контрпики→](https://boostmlbb.ru/heroes/benedetta.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
 title: "Экзорцист (Exorcist) — скин Циклопа в MLBB | MLBB Boost"
-description: "Скин Циклопа «Экзорцист» (Exorcist) в Mobile Legends: класс обычный, вышел 2017 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Циклопа «Экзорцист» (Exorcist) в Mobile Legends: класс обычный, вышел в 2017 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/cyclops/exorcist.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Exorcist
 Вышел
 
 2017 год
+
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Что меняет облик
 

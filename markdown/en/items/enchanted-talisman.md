@@ -1,6 +1,6 @@
 ---
 title: "Enchanted Talisman MLBB: 2,070 gold, recipe and effect | MLBB Boost"
-description: "Enchanted Talisman in Mobile Legends: +75 Magic Power, +300 HP, +15% Cooldown Reduction. Unique passive Mana Spring. Builds from Tome of Evil, Magic Wand and Magic Necklace. Built by Esmeralda, Selena and Lylia."
+description: "Enchanted Talisman in Mobile Legends: 2,070 gold, +75 Magic Power, +300 HP, +15% Cooldown Reduction. Unique passive Mana Spring: restores 15% Max Mana every 10s."
 canonical: https://boostmlbb.ru/en/items/enchanted-talisman.html
 language: en
 ---

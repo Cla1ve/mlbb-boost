@@ -1,6 +1,6 @@
 ---
 title: "Kannagi Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Kannagi skin in Mobile Legends: Common class, Elite series, released 1 November 2023. Sold in the skin shop for 599 diamonds."
+description: "Vale Kannagi skin in Mobile Legends: Common class, Elite series, released on 1 November 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/vale/kannagi.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 November 2023
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

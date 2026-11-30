@@ -27,6 +27,8 @@ Foxy Lady
 
 16 февраля 2018
 
+[![](/images/heroes/aurora.webp)Аврора: сборка и контрпики→](https://boostmlbb.ru/heroes/aurora.html)
+
 ## Что меняет облик
 
 -   Новая внешность

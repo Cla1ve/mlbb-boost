@@ -23,6 +23,8 @@ Anthem of Tides
 
 Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий.
 
+[![](/images/heroes/kadita.webp)Кадита: сборка и контрпики→](https://boostmlbb.ru/heroes/kadita.html)
+
 ## Все скины Кадиты [6](https://boostmlbb.ru/skins/kadita.html)
 
 [![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Дева приливаИсключительный · 2025](https://boostmlbb.ru/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Сердце моряДелюкс · 2024](https://boostmlbb.ru/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)ГидромантИсключительный · 2023](https://boostmlbb.ru/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)Белая малиновкаИсключительный · 2019](https://boostmlbb.ru/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Принцесса АтлантидыОбычный · 2018](https://boostmlbb.ru/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Гимн приливов](https://boostmlbb.ru/skins/kadita/anthem-of-tides.html)

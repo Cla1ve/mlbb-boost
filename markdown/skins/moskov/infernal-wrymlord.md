@@ -1,5 +1,5 @@
 ---
-title: "Адский повелитель змиев (Infernal Wrymlord) — скин Москова в MLBB | MLBB Boost"
+title: "Адский повелитель змиев (Infernal Wrymlord) — скин Москова в MLBB"
 description: "Скин Москова «Адский повелитель змиев» (Infernal Wrymlord) в Mobile Legends: класс грандиозный, серия «Матч всех звёзд 2024», вышел 6 апреля 2024. Киберспортивный облик (Матч всех звёзд 2024): выходил в событии турнира."
 canonical: https://boostmlbb.ru/skins/moskov/infernal-wrymlord.html
 language: ru
@@ -26,6 +26,8 @@ Infernal Wrymlord
 Вышел
 
 6 апреля 2024
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

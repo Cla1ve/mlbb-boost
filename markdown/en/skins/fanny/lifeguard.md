@@ -1,6 +1,6 @@
 ---
 title: "Lifeguard Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Lifeguard skin in Mobile Legends: Exceptional class, Summer series, released 2019. Sold in the skin shop for 749 diamonds."
+description: "Fanny Lifeguard skin in Mobile Legends: Exceptional class, Summer series, released on 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/fanny/lifeguard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

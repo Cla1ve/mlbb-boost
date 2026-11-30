@@ -1,6 +1,6 @@
 ---
 title: "Sweet Fantasy Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Sweet Fantasy skin in Mobile Legends: Exceptional class, Valentine series, released 11 February 2018. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Miya Sweet Fantasy skin in Mobile Legends: Exceptional class, Valentine series, released on 11 February 2018. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/miya/sweet-fantasy.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 February 2018
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

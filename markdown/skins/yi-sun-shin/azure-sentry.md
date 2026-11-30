@@ -1,6 +1,6 @@
 ---
 title: "Лазурный часовой (Azure Sentry) — скин Ли Сун-Сина в MLBB | MLBB Boost"
-description: "Скин Ли Сун-Сина «Лазурный часовой» (Azure Sentry) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел май 2021. Награда «Звёздного участника» в мае 2021."
+description: "Скин Ли Сун-Сина «Лазурный часовой» (Azure Sentry) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел в мае 2021. Награда «Звёздного участника» в мае 2021."
 canonical: https://boostmlbb.ru/skins/yi-sun-shin/azure-sentry.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Azure Sentry
 Вышел
 
 май 2021
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син: сборка и контрпики→](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Что меняет облик
 

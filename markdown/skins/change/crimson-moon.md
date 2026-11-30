@@ -31,6 +31,8 @@ Crimson Moon
 
 14 августа 2019
 
+[![](/images/heroes/change.webp)Чан'Э: сборка и контрпики→](https://boostmlbb.ru/heroes/change.html)
+
 ## Что меняет облик
 
 -   Новая внешность

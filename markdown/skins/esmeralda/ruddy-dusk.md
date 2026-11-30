@@ -31,6 +31,8 @@ Ruddy Dusk
 
 3 апреля 2019
 
+[![](/images/heroes/esmeralda.webp)Эсмеральда: сборка и контрпики→](https://boostmlbb.ru/heroes/esmeralda.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

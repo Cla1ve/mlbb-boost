@@ -1,6 +1,6 @@
 ---
 title: "Парящее сердце (Heart Afloat) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Парящее сердце» (Heart Afloat) в Mobile Legends: класс делюкс, серия «День святого Валентина», вышел февраль 2022. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Фанни «Парящее сердце» (Heart Afloat) в Mobile Legends: класс делюкс, серия «День святого Валентина», вышел в феврале 2022. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/fanny/heart-afloat.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Heart Afloat
 Вышел
 
 февраль 2022
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

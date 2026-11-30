@@ -27,6 +27,8 @@ Arcane Verdict
 
 19 сентября 2026
 
+[![](/images/heroes/mathilda.webp)Матильда: сборка и контрпики→](https://boostmlbb.ru/heroes/mathilda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

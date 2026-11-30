@@ -1,6 +1,6 @@
 ---
 title: "Undying Remnants Obsidia skin MLBB: price and how to get | MLBB Boost"
-description: "Obsidia Undying Remnants skin in Mobile Legends: Common class, released 17 September 2025. Sold in the skin shop for 269 diamonds."
+description: "Obsidia Undying Remnants skin in Mobile Legends: Common class, released on 17 September 2025. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/obsidia/undying-remnants.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 September 2025
+
+[![](/images/heroes/obsidia.webp)Obsidia build and counters→](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ## What the skin changes
 

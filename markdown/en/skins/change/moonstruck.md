@@ -1,6 +1,6 @@
 ---
 title: "Moonstruck Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Moonstruck skin in Mobile Legends: Common class, released 24 July 2018. Sold in the skin shop for 269 diamonds."
+description: "Chang'e Moonstruck skin in Mobile Legends: Common class, released on 24 July 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/change/moonstruck.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 July 2018
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

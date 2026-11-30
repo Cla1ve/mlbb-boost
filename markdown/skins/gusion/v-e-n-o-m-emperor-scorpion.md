@@ -1,5 +1,5 @@
 ---
-title: "Императорский скорпион V.E.N.O.M. (V.E.N.O.M. Emperor Scorpion) — скин Госсена в MLBB | MLBB Boost"
+title: "Императорский скорпион V.E.N.O.M. (V.E.N.O.M. Emperor Scorpion) — скин Госсена в MLBB"
 description: "Скин Госсена «Императорский скорпион V.E.N.O.M.» (V.E.N.O.M. Emperor Scorpion) в Mobile Legends: класс делюкс, серия «V.E.N.O.M.», вышел 27 июля 2019. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/gusion/v-e-n-o-m-emperor-scorpion.html
 language: ru
@@ -30,6 +30,8 @@ V.E.N.O.M. Emperor Scorpion
 Вышел
 
 27 июля 2019
+
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Что меняет облик
 

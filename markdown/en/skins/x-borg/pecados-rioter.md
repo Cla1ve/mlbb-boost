@@ -1,6 +1,6 @@
 ---
 title: "Pecados Rioter X.Borg skin MLBB: price and how to get | MLBB Boost"
-description: "X.Borg Pecados Rioter skin in Mobile Legends: Common class, MCGG series, released 21 February 2025. Sold in the skin shop for 599 diamonds."
+description: "X.Borg Pecados Rioter skin in Mobile Legends: Common class, MCGG series, released on 21 February 2025. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/x-borg/pecados-rioter.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 February 2025
+
+[![](/images/heroes/x-borg.webp)X.Borg build and counters→](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## What the skin changes
 

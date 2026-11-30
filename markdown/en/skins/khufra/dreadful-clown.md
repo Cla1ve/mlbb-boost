@@ -1,6 +1,6 @@
 ---
 title: "Dreadful Clown Khufra skin MLBB: price and how to get | MLBB Boost"
-description: "Khufra Dreadful Clown skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2021. StarLight reward for March 2021."
+description: "Khufra Dreadful Clown skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2021. StarLight reward for March 2021."
 canonical: https://boostmlbb.ru/en/skins/khufra/dreadful-clown.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2021.
 Released
 
 1 March 2021
+
+[![](/images/heroes/khufra.webp)Khufra build and counters→](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## What the skin changes
 

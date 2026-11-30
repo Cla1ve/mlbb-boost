@@ -1,6 +1,6 @@
 ---
 title: "Sentinel Gatotkaca skin MLBB: price and how to get | MLBB Boost"
-description: "Gatotkaca Sentinel skin in Mobile Legends: Exquisite class, Luckybox series, released 5 December 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Gatotkaca Sentinel skin in Mobile Legends: Exquisite class, Luckybox series, released on 5 December 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 5 December 2018
+
+[![](/images/heroes/gatotkaca.webp)Gatotkaca build and counters→](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## What the skin changes
 

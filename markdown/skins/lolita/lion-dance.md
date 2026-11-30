@@ -1,6 +1,6 @@
 ---
 title: "Танец льва (Lion Dance) — скин Лолиты в MLBB | MLBB Boost"
-description: "Скин Лолиты «Танец льва» (Lion Dance) в Mobile Legends: класс исключительный, серия «Лунный фестиваль», вышел февраль 2019. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
+description: "Скин Лолиты «Танец льва» (Lion Dance) в Mobile Legends: класс исключительный, серия «Лунный фестиваль», вышел в феврале 2019. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/lolita/lion-dance.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Lion Dance
 Вышел
 
 февраль 2019
+
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Что меняет облик
 

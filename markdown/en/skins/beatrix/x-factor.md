@@ -1,6 +1,6 @@
 ---
 title: "X Factor Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix X Factor skin in Mobile Legends: Common class, released 19 March 2021. Sold in the skin shop for 269 diamonds."
+description: "Beatrix X Factor skin in Mobile Legends: Common class, released on 19 March 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/beatrix/x-factor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 19 March 2021
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

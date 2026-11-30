@@ -31,6 +31,8 @@ V.E.N.O.M. Vespid
 
 27 июля 2019
 
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
+
 ## Что меняет облик
 
 -   Новая внешность

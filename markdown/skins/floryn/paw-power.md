@@ -31,6 +31,8 @@ Paw Power
 
 10 марта 2023
 
+[![](/images/heroes/floryn.webp)Флорин: сборка и контрпики→](https://boostmlbb.ru/heroes/floryn.html)
+
 ## Что меняет облик
 
 -   Новая внешность

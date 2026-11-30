@@ -1,6 +1,6 @@
 ---
 title: "Jack-o'-lantern Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Jack-o'-lantern skin in Mobile Legends: Exceptional class, Halloween series, released 30 October 2020. Sold in the skin shop for 749 diamonds."
+description: "Leomord Jack-o'-lantern skin in Mobile Legends: Exceptional class, Halloween series, released on 30 October 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/leomord/jack-o-lantern.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 30 October 2020
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

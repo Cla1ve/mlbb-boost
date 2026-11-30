@@ -1,6 +1,6 @@
 ---
 title: "Верное копьё (Loyal Spear) — скин Зилонга в MLBB | MLBB Boost"
-description: "Скин Зилонга «Верное копьё» (Loyal Spear) в Mobile Legends: класс обычный, вышел 2021 год. Подарок за первое пополнение в сезоне 19."
+description: "Скин Зилонга «Верное копьё» (Loyal Spear) в Mobile Legends: класс обычный, вышел в 2021 году. Подарок за первое пополнение в сезоне 19."
 canonical: https://boostmlbb.ru/skins/zilong/loyal-spear.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Loyal Spear
 Вышел
 
 2021 год
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

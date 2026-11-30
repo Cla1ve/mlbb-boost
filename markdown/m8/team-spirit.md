@@ -1,6 +1,6 @@
 ---
-title: "Team Spirit (Тим Спирит) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Team Spirit на M8 по Mobile Legends: состав (Kid Bomba, zaur egoist, Sunset Lover, Hiko, SAWO), расписание и результаты матчей, любимые герои по линиям, титулы — BetBoom Rise of Legends Season 10, MLBB Mid Season Cup 2026."
+title: "Team Spirit (Тим Спирит) MLBB: состав, матчи на M8 и результаты"
+description: "Team Spirit на M8 по Mobile Legends: состав (Kid Bomba, zaur egoist, Sunset Lover, Hiko, SAWO), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/team-spirit.html
 language: ru
 ---

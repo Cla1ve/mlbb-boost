@@ -27,6 +27,8 @@ Light Chaser
 
 20 июня 2022
 
+[![](/images/heroes/beatrix.webp)Беатрис: сборка и контрпики→](https://boostmlbb.ru/heroes/beatrix.html)
+
 ## Что меняет облик
 
 -   Новая внешность

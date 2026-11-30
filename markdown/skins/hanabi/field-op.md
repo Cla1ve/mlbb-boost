@@ -31,6 +31,8 @@ Field Op
 
 25 мая 2022
 
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

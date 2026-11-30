@@ -1,6 +1,6 @@
 ---
 title: "Багровый залп (Crimson Blast) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Багровый залп» (Crimson Blast) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел май 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Клинта «Багровый залп» (Crimson Blast) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в мае 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/clint/crimson-blast.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Crimson Blast
 Вышел
 
 май 2023
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

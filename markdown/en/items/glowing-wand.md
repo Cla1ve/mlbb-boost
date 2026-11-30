@@ -1,6 +1,6 @@
 ---
 title: "Glowing Wand MLBB: 2,050 gold, recipe and effect | MLBB Boost"
-description: "Glowing Wand in Mobile Legends: +60 Magic Power, +300 HP, +5% Movement Speed. Unique passive Scorch. Builds from Exotic Veil, Mystery Codex and Vitality Crystal. Built by Zhuxin, Eudora and Gloo."
+description: "Glowing Wand in Mobile Legends: 2,050 gold, +60 Magic Power, +300 HP, +5% Movement Speed. Builds from Exotic Veil, Mystery Codex and Vitality Crystal."
 canonical: https://boostmlbb.ru/en/items/glowing-wand.html
 language: en
 ---

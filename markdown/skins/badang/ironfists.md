@@ -31,6 +31,8 @@ Ironfists
 
 22 февраля 2022
 
+[![](/images/heroes/badang.webp)Баданг: сборка и контрпики→](https://boostmlbb.ru/heroes/badang.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

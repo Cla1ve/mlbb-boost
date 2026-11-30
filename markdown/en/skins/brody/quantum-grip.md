@@ -1,6 +1,6 @@
 ---
 title: "Quantum Grip Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody Quantum Grip skin in Mobile Legends: Exceptional class, MPL series, released 23 February 2023. Sold in the skin shop for 749 diamonds."
+description: "Brody Quantum Grip skin in Mobile Legends: Exceptional class, MPL series, released on 23 February 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/brody/quantum-grip.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 23 February 2023
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Regal Renegade Fredrinn skin MLBB: price and how to get | MLBB Boost"
-description: "Fredrinn Regal Renegade skin in Mobile Legends: Common class, released 12 August 2022. Sold in the skin shop for 269 diamonds."
+description: "Fredrinn Regal Renegade skin in Mobile Legends: Common class, released on 12 August 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/fredrinn/regal-renegade.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 August 2022
+
+[![](/images/heroes/fredrinn.webp)Fredrinn build and counters→](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## What the skin changes
 

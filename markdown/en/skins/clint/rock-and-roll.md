@@ -1,6 +1,6 @@
 ---
 title: "Rock and Roll Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Rock and Roll skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2017. StarLight reward for September 2017."
+description: "Clint Rock and Roll skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2017. StarLight reward for September 2017."
 canonical: https://boostmlbb.ru/en/skins/clint/rock-and-roll.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2017.
 Released
 
 1 September 2017
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

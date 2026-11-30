@@ -1,6 +1,6 @@
 ---
-title: "Hunting Pals Popol and Kupa skin MLBB: price and how to get | MLBB Boost"
-description: "Popol and Kupa Hunting Pals skin in Mobile Legends: Common class, released 21 April 2020. Sold in the skin shop for 269 diamonds."
+title: "Hunting Pals Popol and Kupa skin MLBB: price and how to get"
+description: "Popol and Kupa Hunting Pals skin in Mobile Legends: Common class, released on 21 April 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa/hunting-pals.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 April 2020
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa build and counters→](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## What the skin changes
 

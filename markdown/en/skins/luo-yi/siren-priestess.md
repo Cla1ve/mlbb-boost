@@ -1,6 +1,6 @@
 ---
 title: "Siren Priestess Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Siren Priestess skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2021. StarLight reward for August 2021."
+description: "Luo Yi Siren Priestess skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2021. StarLight reward for August 2021."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/siren-priestess.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2021.
 Released
 
 1 August 2021
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Leo Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Leo skin in Mobile Legends: Deluxe class, Zodiac series, released 23 July 2019. Drawn in the Zodiac Summon."
+description: "Badang Leo skin in Mobile Legends: Deluxe class, Zodiac series, released on 23 July 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/badang/leo.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 23 July 2019
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

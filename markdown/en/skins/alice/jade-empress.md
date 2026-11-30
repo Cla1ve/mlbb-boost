@@ -1,6 +1,6 @@
 ---
 title: "Jade Empress Alice skin MLBB: price and how to get | MLBB Boost"
-description: "Alice Jade Empress skin in Mobile Legends: Common class, Season 29 series, released 23 June 2023. Ranked Season 29 reward."
+description: "Alice Jade Empress skin in Mobile Legends: Common class, Season 29 series, released on 23 June 2023. Ranked Season 29 reward."
 canonical: https://boostmlbb.ru/en/skins/alice/jade-empress.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 29 reward.
 Released
 
 23 June 2023
+
+[![](/images/heroes/alice.webp)Alice build and counters→](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## What the skin changes
 

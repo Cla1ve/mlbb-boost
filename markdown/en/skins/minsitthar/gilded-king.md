@@ -1,6 +1,6 @@
 ---
 title: "Gilded King Minsitthar skin MLBB: price and how to get | MLBB Boost"
-description: "Minsitthar Gilded King skin in Mobile Legends: Common class, Elite series, released 1 March 2018. Sold in the skin shop for 599 diamonds."
+description: "Minsitthar Gilded King skin in Mobile Legends: Common class, Elite series, released on 1 March 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/minsitthar/gilded-king.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 March 2018
+
+[![](/images/heroes/minsitthar.webp)Minsitthar build and counters→](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## What the skin changes
 

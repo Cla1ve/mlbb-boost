@@ -1,6 +1,6 @@
 ---
 title: "Dragonsworn Novaria skin MLBB: price and how to get | MLBB Boost"
-description: "Novaria Dragonsworn skin in Mobile Legends: Exquisite class, Collector series, released 3 September 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Novaria Dragonsworn skin in Mobile Legends: Exquisite class, Collector series, released on 3 September 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/novaria/dragonsworn.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 3 September 2025
+
+[![](/images/heroes/novaria.webp)Novaria build and counters→](https://boostmlbb.ru/en/heroes/novaria.html)
 
 ## What the skin changes
 

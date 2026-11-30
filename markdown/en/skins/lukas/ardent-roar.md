@@ -1,6 +1,6 @@
 ---
 title: "Ardent Roar Lukas skin MLBB: price and how to get | MLBB Boost"
-description: "Lukas Ardent Roar skin in Mobile Legends: Common class, released 21 December 2024. Sold in the skin shop for 269 diamonds."
+description: "Lukas Ardent Roar skin in Mobile Legends: Common class, released on 21 December 2024. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lukas/ardent-roar.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 December 2024
+
+[![](/images/heroes/lukas.webp)Lukas build and counters→](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## What the skin changes
 

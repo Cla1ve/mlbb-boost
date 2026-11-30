@@ -27,6 +27,8 @@ Yokai Warlock
 
 10 апреля 2023
 
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
+
 ## Что меняет облик
 
 -   Новая внешность

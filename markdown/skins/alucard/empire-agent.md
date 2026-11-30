@@ -1,6 +1,6 @@
 ---
 title: "Агент Империи (Empire Agent) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Агент Империи» (Empire Agent) в Mobile Legends: класс обычный, вышел 2019 год. Выходил в ограниченном событии. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Алукарда «Агент Империи» (Empire Agent) в Mobile Legends: класс обычный, вышел в 2019 году. Выходил в ограниченном событии. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alucard/empire-agent.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Empire Agent
 Вышел
 
 2019 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

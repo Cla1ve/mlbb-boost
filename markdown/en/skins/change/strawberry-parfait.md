@@ -1,6 +1,6 @@
 ---
-title: "Strawberry Parfait Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Strawberry Parfait skin in Mobile Legends: Exceptional class, StarLight series, released 1 November 2020. StarLight reward for November 2020."
+title: "Strawberry Parfait Chang'e skin MLBB: price and how to get"
+description: "Chang'e Strawberry Parfait skin in Mobile Legends: Exceptional class, StarLight series, released on 1 November 2020. StarLight reward for November 2020."
 canonical: https://boostmlbb.ru/en/skins/change/strawberry-parfait.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2020.
 Released
 
 1 November 2020
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

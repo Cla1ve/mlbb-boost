@@ -1,6 +1,6 @@
 ---
 title: "Flare Terizla skin MLBB: price and how to get | MLBB Boost"
-description: "Terizla Flare skin in Mobile Legends: Common class, Elite series, released 18 February 2023. Sold in the skin shop for 599 diamonds."
+description: "Terizla Flare skin in Mobile Legends: Common class, Elite series, released on 18 February 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/terizla/flare.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2023
+
+[![](/images/heroes/terizla.webp)Terizla build and counters→](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## What the skin changes
 

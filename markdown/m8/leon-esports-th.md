@@ -1,6 +1,6 @@
 ---
 title: "Leon Esports TH MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Leon Esports TH на M8 по Mobile Legends: состав (Jvckkk, Kairo, Xerross, Karnnz, Lrizz), расписание и результаты матчей, любимые герои по линиям, титулы — MSL Thailand Season 2, MLBB Super League Thailand Season 2 - Open Qualifier."
+description: "Leon Esports TH на M8 по Mobile Legends: состав (Jvckkk, Kairo, Xerross, Karnnz, Lrizz), расписание и результаты матчей, любимые герои по линиям, титул — MSL Thailand Season 2."
 canonical: https://boostmlbb.ru/m8/leon-esports-th.html
 language: ru
 ---

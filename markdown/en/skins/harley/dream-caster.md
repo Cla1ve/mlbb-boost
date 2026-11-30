@@ -1,6 +1,6 @@
 ---
 title: "Dream Caster Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Dream Caster skin in Mobile Legends: Exquisite class, Collector series, released October 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Harley Dream Caster skin in Mobile Legends: Exquisite class, Collector series, released in October 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/harley/dream-caster.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 October 2021
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

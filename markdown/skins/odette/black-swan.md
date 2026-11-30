@@ -31,6 +31,8 @@ Black Swan
 
 29 сентября 2017
 
+[![](/images/heroes/odette.webp)Одетта: сборка и контрпики→](https://boostmlbb.ru/heroes/odette.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

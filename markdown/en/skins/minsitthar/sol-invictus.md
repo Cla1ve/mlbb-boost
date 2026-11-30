@@ -1,6 +1,6 @@
 ---
 title: "Sol Invictus Minsitthar skin MLBB: price and how to get | MLBB Boost"
-description: "Minsitthar Sol Invictus skin in Mobile Legends: Exquisite class, Collector series, released March 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Minsitthar Sol Invictus skin in Mobile Legends: Exquisite class, Collector series, released in March 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/minsitthar/sol-invictus.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 March 2024
+
+[![](/images/heroes/minsitthar.webp)Minsitthar build and counters→](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## What the skin changes
 

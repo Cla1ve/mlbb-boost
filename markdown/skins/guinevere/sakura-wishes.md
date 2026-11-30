@@ -31,6 +31,8 @@ Sakura Wishes
 
 31 декабря 2020
 
+[![](/images/heroes/guinevere.webp)Гвиневра: сборка и контрпики→](https://boostmlbb.ru/heroes/guinevere.html)
+
 ## Что меняет облик
 
 -   Новая внешность

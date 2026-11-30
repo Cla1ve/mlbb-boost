@@ -31,6 +31,8 @@ Cyber Ranger
 
 16 апреля 2023
 
+[![](/images/heroes/jawhead.webp)Кусака: сборка и контрпики→](https://boostmlbb.ru/heroes/jawhead.html)
+
 ## Что меняет облик
 
 -   Новая внешность

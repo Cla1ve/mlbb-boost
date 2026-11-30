@@ -1,6 +1,6 @@
 ---
 title: "Sundress Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Sundress skin in Mobile Legends: Exceptional class, Summer series, released February 2019. Sold in the skin shop for 749 diamonds."
+description: "Nana Sundress skin in Mobile Legends: Exceptional class, Summer series, released in February 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/nana/sundress.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 February 2019
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

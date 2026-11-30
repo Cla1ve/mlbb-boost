@@ -1,6 +1,6 @@
 ---
 title: "Teen Pop Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan Teen Pop skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2020. StarLight reward for August 2020."
+description: "Wanwan Teen Pop skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2020. StarLight reward for August 2020."
 canonical: https://boostmlbb.ru/en/skins/wanwan/teen-pop.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2020.
 Released
 
 1 August 2020
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

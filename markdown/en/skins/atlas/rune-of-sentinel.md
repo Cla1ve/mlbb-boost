@@ -1,6 +1,6 @@
 ---
 title: "Rune of Sentinel Atlas skin MLBB: price and how to get | MLBB Boost"
-description: "Atlas Rune of Sentinel skin in Mobile Legends: Deluxe class, MSC 2023 series, released 5 June 2023. Esports skin of MSC 2023: it was released in the tournament event."
+description: "Atlas Rune of Sentinel skin in Mobile Legends: Deluxe class, MSC 2023 series, released on 5 June 2023. Esports skin of MSC 2023: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/atlas/rune-of-sentinel.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MSC 2023: it was released in the tournament event. Limited skins
 Released
 
 5 June 2023
+
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## What the skin changes
 

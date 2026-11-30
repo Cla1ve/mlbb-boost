@@ -1,6 +1,6 @@
 ---
 title: "Divine Goddess Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Divine Goddess skin in Mobile Legends: Supreme class, Legend series, released 18 February 2023. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Lunox Divine Goddess skin in Mobile Legends: Supreme class, Legend series, released on 18 February 2023. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/lunox/divine-goddess.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2023
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

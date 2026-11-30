@@ -1,6 +1,6 @@
 ---
 title: "Badminton Champion Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Badminton Champion skin in Mobile Legends: Exceptional class, Special series, released 2019. Sold in the skin shop for 749 diamonds."
+description: "Clint Badminton Champion skin in Mobile Legends: Exceptional class, Special series, released on 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/clint/badminton-champion.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

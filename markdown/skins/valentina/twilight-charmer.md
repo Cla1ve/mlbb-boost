@@ -1,5 +1,5 @@
 ---
-title: "Сумеречная чаровница (Twilight Charmer) — скин Валентины в MLBB | MLBB Boost"
+title: "Сумеречная чаровница (Twilight Charmer) — скин Валентины в MLBB"
 description: "Скин Валентины «Сумеречная чаровница» (Twilight Charmer) в Mobile Legends: класс обычный, вышел 25 ноября 2021. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/valentina/twilight-charmer.html
 language: ru
@@ -30,6 +30,8 @@ Twilight Charmer
 Вышел
 
 25 ноября 2021
+
+[![](/images/heroes/valentina.webp)Валентина: сборка и контрпики→](https://boostmlbb.ru/heroes/valentina.html)
 
 ## Что меняет облик
 

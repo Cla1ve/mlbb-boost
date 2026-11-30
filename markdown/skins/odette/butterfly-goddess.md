@@ -31,6 +31,8 @@ Butterfly Goddess
 
 2 июня 2018
 
+[![](/images/heroes/odette.webp)Одетта: сборка и контрпики→](https://boostmlbb.ru/heroes/odette.html)
+
 ## Что меняет облик
 
 -   Новая внешность

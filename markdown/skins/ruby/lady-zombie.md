@@ -27,6 +27,8 @@ Lady Zombie
 
 5 ноября 2019
 
+[![](/images/heroes/ruby.webp)Руби: сборка и контрпики→](https://boostmlbb.ru/heroes/ruby.html)
+
 ## Что меняет облик
 
 -   Новая внешность

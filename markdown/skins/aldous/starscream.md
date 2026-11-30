@@ -27,6 +27,8 @@ Starscream
 
 24 мая 2022
 
+[![](/images/heroes/aldous.webp)Алдос: сборка и контрпики→](https://boostmlbb.ru/heroes/aldous.html)
+
 ## Что меняет облик
 
 -   Новая внешность

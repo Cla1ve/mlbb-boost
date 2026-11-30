@@ -1,6 +1,6 @@
 ---
 title: "Glorious General Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Glorious General skin in Mobile Legends: Deluxe class, Epic series, released 2017. Sold in the skin shop for 899 diamonds."
+description: "Zilong Glorious General skin in Mobile Legends: Deluxe class, Epic series, released on 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zilong/glorious-general.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

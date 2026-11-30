@@ -1,6 +1,6 @@
 ---
 title: "Звёздный дозорный (Starbound Sentry) — скин Кимми в MLBB | MLBB Boost"
-description: "Скин Кимми «Звёздный дозорный» (Starbound Sentry) в Mobile Legends, серия «Коллекционный», вышел июнь 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Кимми «Звёздный дозорный» (Starbound Sentry) в Mobile Legends, серия «Коллекционный», вышел в июне 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/kimmy/starbound-sentry.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Starbound Sentry
 Вышел
 
 июнь 2026
+
+[![](/images/heroes/kimmy.webp)Кимми: сборка и контрпики→](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Все скины Кимми [9](https://boostmlbb.ru/skins/kimmy.html)
 

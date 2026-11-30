@@ -31,6 +31,8 @@ P.ACE Cici
 
 16 октября 2025
 
+[![](/images/heroes/cici.webp)Чичи: сборка и контрпики→](https://boostmlbb.ru/heroes/cici.html)
+
 ## Что меняет облик
 
 -   Новая внешность

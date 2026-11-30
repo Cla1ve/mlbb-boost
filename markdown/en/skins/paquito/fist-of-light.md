@@ -1,6 +1,6 @@
 ---
 title: "Fist of Light Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Fist of Light skin in Mobile Legends: Exceptional class, Special series, released 20 December 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Paquito Fist of Light skin in Mobile Legends: Exceptional class, Special series, released on 20 December 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/paquito/fist-of-light.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 20 December 2022
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

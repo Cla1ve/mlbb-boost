@@ -1,6 +1,6 @@
 ---
-title: "Элизийское сияние (Elysian Luminance) — скин Цзэтянь в MLBB | MLBB Boost"
-description: "Скин Цзэтянь «Элизийское сияние» (Elysian Luminance) в Mobile Legends, серия «Звёздный участник», вышел апрель 2026. Облик «Звёздного участника» в апреле 2026: его выдавали за покупку звёздного пропуска в этом месяце."
+title: "Элизийское сияние (Elysian Luminance) — скин Цзэтянь в MLBB"
+description: "Скин Цзэтянь «Элизийское сияние» (Elysian Luminance) в Mobile Legends, серия «Звёздный участник», вышел в апреле 2026. Облик «Звёздного участника» в апреле 2026: его выдавали за покупку звёздного пропуска в этом месяце."
 canonical: https://boostmlbb.ru/skins/zetian/elysian-luminance.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Elysian Luminance
 Вышел
 
 апрель 2026
+
+[![](/images/heroes/zetian.webp)Цзэтянь: сборка и контрпики→](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Все скины Цзэтянь [2](https://boostmlbb.ru/skins/zetian.html)
 

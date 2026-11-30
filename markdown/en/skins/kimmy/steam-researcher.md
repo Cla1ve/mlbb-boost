@@ -1,6 +1,6 @@
 ---
 title: "Steam Researcher Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Steam Researcher skin in Mobile Legends: Common class, released 22 February 2022. Sold in the skin shop for 269 diamonds."
+description: "Kimmy Steam Researcher skin in Mobile Legends: Common class, released on 22 February 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kimmy/steam-researcher.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 February 2022
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Fiend Hunter Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Fiend Hunter skin in Mobile Legends: Grand class, PRIME series, released 3 November 2021. M3 Pass reward."
+description: "Roger Fiend Hunter skin in Mobile Legends: Grand class, PRIME series, released on 3 November 2021. M3 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/roger/fiend-hunter.html
 language: en
 ---
@@ -24,6 +24,8 @@ M3 Pass reward.
 Released
 
 3 November 2021
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

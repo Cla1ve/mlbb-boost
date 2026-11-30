@@ -1,6 +1,6 @@
 ---
 title: "Cosmo Guard Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling Cosmo Guard skin in Mobile Legends: Exceptional class, Special series, released 17 July 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Ling Cosmo Guard skin in Mobile Legends: Exceptional class, Special series, released on 17 July 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ling/cosmo-guard.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 17 July 2024
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

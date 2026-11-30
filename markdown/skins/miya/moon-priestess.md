@@ -1,6 +1,6 @@
 ---
 title: "Лунная жрица (Moon Priestess) — скин Мии в MLBB | MLBB Boost"
-description: "Скин Мии «Лунная жрица» (Moon Priestess) в Mobile Legends: класс исключительный, серия «5 лет MLBB», вышел сентябрь 2021. Выходил в событии «5 лет MLBB». Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Мии «Лунная жрица» (Moon Priestess) в Mobile Legends: класс исключительный, серия «5 лет MLBB», вышел в сентябре 2021. Выходил в событии «5 лет MLBB». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/miya/moon-priestess.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Moon Priestess
 Вышел
 
 сентябрь 2021
+
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
 
 ## Все скины Мии [13](https://boostmlbb.ru/skins/miya.html)
 

@@ -1,5 +1,5 @@
 ---
-title: "Капитан потерянных (Captain of the Lost) — скин Франко в MLBB | MLBB Boost"
+title: "Капитан потерянных (Captain of the Lost) — скин Франко в MLBB"
 description: "Скин Франко «Капитан потерянных» (Captain of the Lost) в Mobile Legends: класс исключительный, серия «Особый», вышел 19 февраля 2026. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/franco/captain-of-the-lost.html
 language: ru
@@ -26,6 +26,8 @@ Captain of the Lost
 Вышел
 
 19 февраля 2026
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

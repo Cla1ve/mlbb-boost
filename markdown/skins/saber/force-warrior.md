@@ -27,6 +27,8 @@ Force Warrior
 
 1 декабря 2016
 
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
+
 ## Что меняет облик
 
 -   Новая внешность

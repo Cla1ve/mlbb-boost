@@ -1,6 +1,6 @@
 ---
 title: "Magitech Wraith Obsidia skin MLBB: price and how to get | MLBB Boost"
-description: "Obsidia Magitech Wraith skin in Mobile Legends, StarLight series, released May 2026. StarLight skin of May 2026: it was given for buying the StarLight pass that month."
+description: "Obsidia Magitech Wraith skin in Mobile Legends, StarLight series, released in May 2026. StarLight skin of May 2026: it was given for buying the StarLight pass that month."
 canonical: https://boostmlbb.ru/en/skins/obsidia/magitech-wraith.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight skin of May 2026: it was given for buying the StarLight pass that mont
 Released
 
 May 2026
+
+[![](/images/heroes/obsidia.webp)Obsidia build and counters→](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ## What the skin changes
 

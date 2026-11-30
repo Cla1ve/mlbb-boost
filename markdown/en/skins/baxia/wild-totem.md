@@ -1,6 +1,6 @@
 ---
 title: "Wild Totem Baxia skin MLBB: price and how to get | MLBB Boost"
-description: "Baxia Wild Totem skin in Mobile Legends: Common class, released 8 October 2019. Sold in the skin shop for 269 diamonds."
+description: "Baxia Wild Totem skin in Mobile Legends: Common class, released on 8 October 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/baxia/wild-totem.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 8 October 2019
+
+[![](/images/heroes/baxia.webp)Baxia build and counters→](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## What the skin changes
 

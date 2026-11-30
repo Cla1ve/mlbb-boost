@@ -1,6 +1,6 @@
 ---
 title: "Phantasmal Revelry Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia Phantasmal Revelry skin in Mobile Legends: Deluxe class, Covenant series, released 3 March 2026. Released in the Covenant event. Limited skins come back in event draws from time to time."
+description: "Lylia Phantasmal Revelry skin in Mobile Legends: Deluxe class, Covenant series, released on 3 March 2026. Released in the Covenant event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lylia/phantasmal-revelry.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Covenant event. Limited skins come back in event draws from time
 Released
 
 3 March 2026
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

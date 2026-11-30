@@ -1,6 +1,6 @@
 ---
-title: "Супер-искатель приключений (Super Adventurer) — скин Циклопа в MLBB | MLBB Boost"
-description: "Скин Циклопа «Супер-искатель приключений» (Super Adventurer) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Супер-искатель приключений (Super Adventurer) — скин Циклопа в MLBB"
+description: "Скин Циклопа «Супер-искатель приключений» (Super Adventurer) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/cyclops/super-adventurer.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Super Adventurer
 Вышел
 
 2017 год
+
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Что меняет облик
 

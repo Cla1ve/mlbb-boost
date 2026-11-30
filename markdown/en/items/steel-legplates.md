@@ -1,6 +1,6 @@
 ---
 title: "Steel Legplates MLBB: 630 gold, recipe and effect | MLBB Boost"
-description: "Steel Legplates in Mobile Legends: +35 Physical Defense. Builds from Leather Jerkin."
+description: "Steel Legplates in Mobile Legends: 630 gold, +35 Physical Defense. Builds from Leather Jerkin. Builds into Blade Armor and Chastise Pauldron."
 canonical: https://boostmlbb.ru/en/items/steel-legplates.html
 language: en
 ---

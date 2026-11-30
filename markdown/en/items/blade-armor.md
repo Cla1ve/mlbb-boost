@@ -1,6 +1,6 @@
 ---
 title: "Blade Armor MLBB: 1,910 gold, recipe and effect | MLBB Boost"
-description: "Blade Armor in Mobile Legends: +20% Crit Damage Reduction, +80 Physical Defense. Unique passive Bladed Armor. Builds from Steel Legplates and Leather Jerkin ×2. Built by Grock, Johnson and Terizla."
+description: "Blade Armor in Mobile Legends: 1,910 gold, +20% Crit Damage Reduction, +80 Physical Defense. Builds from Steel Legplates and Leather Jerkin ×2."
 canonical: https://boostmlbb.ru/en/items/blade-armor.html
 language: en
 ---

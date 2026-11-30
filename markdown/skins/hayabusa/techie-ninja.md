@@ -1,6 +1,6 @@
 ---
 title: "Ниндзя-технарь (Techie Ninja) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Ниндзя-технарь» (Techie Ninja) в Mobile Legends: класс обычный, серия «Элитный», вышел 2022 год. Подарок за первое пополнение в сезоне 27."
+description: "Скин Хаябусы «Ниндзя-технарь» (Techie Ninja) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2022 году. Подарок за первое пополнение в сезоне 27."
 canonical: https://boostmlbb.ru/skins/hayabusa/techie-ninja.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Techie Ninja
 Вышел
 
 2022 год
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

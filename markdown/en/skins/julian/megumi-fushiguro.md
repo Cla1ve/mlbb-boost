@@ -1,6 +1,6 @@
 ---
 title: "Megumi Fushiguro Julian skin MLBB: price and how to get | MLBB Boost"
-description: "Julian Megumi Fushiguro skin in Mobile Legends: Grand class, Jujutsu Kaisen series, released 18 February 2023. Released in the MLBB × Jujutsu Kaisen event."
+description: "Julian Megumi Fushiguro skin in Mobile Legends: Grand class, Jujutsu Kaisen series, released on 18 February 2023. Released in the MLBB × Jujutsu Kaisen event."
 canonical: https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Jujutsu Kaisen event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/julian.webp)Julian build and counters→](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## What the skin changes
 

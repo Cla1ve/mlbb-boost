@@ -1,5 +1,5 @@
 ---
-title: "Агент паранормального (Paranormal Operative) — скин Лейлы в MLBB | MLBB Boost"
+title: "Агент паранормального (Paranormal Operative) — скин Лейлы в MLBB"
 description: "Скин Лейлы «Агент паранормального» (Paranormal Operative) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 9 июля 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/layla/paranormal-operative.html
 language: ru
@@ -26,6 +26,8 @@ Paranormal Operative
 Вышел
 
 9 июля 2024
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

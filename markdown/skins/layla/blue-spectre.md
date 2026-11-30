@@ -1,6 +1,6 @@
 ---
 title: "Синий призрак (Blue Spectre) — скин Лейлы в MLBB | MLBB Boost"
-description: "Скин Лейлы «Синий призрак» (Blue Spectre) в Mobile Legends: класс обычный, вышел 2017 год. Награда глобального LAN-турнира."
+description: "Скин Лейлы «Синий призрак» (Blue Spectre) в Mobile Legends: класс обычный, вышел в 2017 году. Награда глобального LAN-турнира."
 canonical: https://boostmlbb.ru/skins/layla/blue-spectre.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Blue Spectre
 Вышел
 
 2017 год
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Soul Revelation Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Soul Revelation skin in Mobile Legends: Deluxe class, Epic series, released 16 April 2023. Sold in the skin shop for 899 diamonds."
+description: "Gusion Soul Revelation skin in Mobile Legends: Deluxe class, Epic series, released on 16 April 2023. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gusion/soul-revelation.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 April 2023
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

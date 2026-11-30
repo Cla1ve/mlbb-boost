@@ -1,6 +1,6 @@
 ---
 title: "Emberwisp Mystic Zhuxin skin MLBB: price and how to get | MLBB Boost"
-description: "Zhuxin Emberwisp Mystic skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2025. StarLight reward for January 2025."
+description: "Zhuxin Emberwisp Mystic skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2025. StarLight reward for January 2025."
 canonical: https://boostmlbb.ru/en/skins/zhuxin/emberwisp-mystic.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2025.
 Released
 
 1 January 2025
+
+[![](/images/heroes/zhuxin.webp)Zhuxin build and counters→](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## What the skin changes
 

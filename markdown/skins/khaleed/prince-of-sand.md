@@ -31,6 +31,8 @@ Prince of Sand
 
 7 августа 2020
 
+[![](/images/heroes/khaleed.webp)Халид: сборка и контрпики→](https://boostmlbb.ru/heroes/khaleed.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

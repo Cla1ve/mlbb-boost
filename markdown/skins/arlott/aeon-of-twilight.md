@@ -1,6 +1,6 @@
 ---
 title: "Эон сумерек (Aeon of Twilight) — скин Арлотта в MLBB | MLBB Boost"
-description: "Скин Арлотта «Эон сумерек» (Aeon of Twilight) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел август 2025. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Арлотта «Эон сумерек» (Aeon of Twilight) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в августе 2025. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/arlott/aeon-of-twilight.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Aeon of Twilight
 Вышел
 
 август 2025
+
+[![](/images/heroes/arlott.webp)Арлотт: сборка и контрпики→](https://boostmlbb.ru/heroes/arlott.html)
 
 ## Что меняет облик
 

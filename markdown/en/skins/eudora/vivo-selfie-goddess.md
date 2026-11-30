@@ -1,6 +1,6 @@
 ---
-title: "Vivo Selfie Goddess Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Vivo Selfie Goddess skin in Mobile Legends: Exceptional class, Limited series, released 2017. Sold in the skin shop for 749 diamonds."
+title: "Vivo Selfie Goddess Eudora skin MLBB: price and how to get"
+description: "Eudora Vivo Selfie Goddess skin in Mobile Legends: Exceptional class, Limited series, released on 2017. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/eudora/vivo-selfie-goddess.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

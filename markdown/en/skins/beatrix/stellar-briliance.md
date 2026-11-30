@@ -1,6 +1,6 @@
 ---
 title: "Stellar Briliance Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix Stellar Briliance skin in Mobile Legends: Grand class, PRIME series, released 20 December 2022. M4 Pass reward."
+description: "Beatrix Stellar Briliance skin in Mobile Legends: Grand class, PRIME series, released on 20 December 2022. M4 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/beatrix/stellar-briliance.html
 language: en
 ---
@@ -24,6 +24,8 @@ M4 Pass reward.
 Released
 
 20 December 2022
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

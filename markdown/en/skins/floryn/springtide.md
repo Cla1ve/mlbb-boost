@@ -1,6 +1,6 @@
 ---
 title: "Springtide Floryn skin MLBB: price and how to get | MLBB Boost"
-description: "Floryn Springtide skin in Mobile Legends: Common class, released 22 September 2021. Sold in the skin shop for 269 diamonds."
+description: "Floryn Springtide skin in Mobile Legends: Common class, released on 22 September 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/floryn/springtide.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 September 2021
+
+[![](/images/heroes/floryn.webp)Floryn build and counters→](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## What the skin changes
 

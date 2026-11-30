@@ -1,6 +1,6 @@
 ---
 title: "Flask of the Oasis MLBB: 1,850 gold, recipe and effect | MLBB Boost"
-description: "Flask of the Oasis in Mobile Legends: +12% Healing Effect, +60 Magic Power, +300 HP. Unique passive Blessing. Builds from Magic Wand, Book of Sages and Vitality Crystal. Built by Marcel, Minotaur and Estes."
+description: "Flask of the Oasis in Mobile Legends: 1,850 gold, +12% Healing Effect, +60 Magic Power, +300 HP. Builds from Magic Wand, Book of Sages and Vitality Crystal."
 canonical: https://boostmlbb.ru/en/items/flask-of-the-oasis.html
 language: en
 ---

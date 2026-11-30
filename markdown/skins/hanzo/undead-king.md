@@ -31,6 +31,8 @@ Undead King
 
 18 февраля 2023
 
+[![](/images/heroes/hanzo.webp)Ханзо: сборка и контрпики→](https://boostmlbb.ru/heroes/hanzo.html)
+
 ## Что меняет облик
 
 -   Новая внешность

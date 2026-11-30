@@ -1,6 +1,6 @@
 ---
 title: "Pulsar Prodigy Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Pulsar Prodigy skin in Mobile Legends: Exceptional class, Special series, released 18 September 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Harley Pulsar Prodigy skin in Mobile Legends: Exceptional class, Special series, released on 18 September 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/harley/pulsar-prodigy.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 18 September 2023
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

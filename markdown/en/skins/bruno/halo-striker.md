@@ -1,6 +1,6 @@
 ---
 title: "Halo Striker Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno Halo Striker skin in Mobile Legends: Deluxe class, Neymar Jr series, released 2022. Released in the MLBB × Neymar Jr event."
+description: "Bruno Halo Striker skin in Mobile Legends: Deluxe class, Neymar Jr series, released on 2022. Released in the MLBB × Neymar Jr event."
 canonical: https://boostmlbb.ru/en/skins/bruno/halo-striker.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Neymar Jr event.
 Released
 
 2022
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

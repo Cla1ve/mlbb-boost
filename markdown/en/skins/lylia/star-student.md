@@ -1,6 +1,6 @@
 ---
 title: "Star Student Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia Star Student skin in Mobile Legends: Common class, Elite series, released March 2020. Sold in the skin shop for 599 diamonds."
+description: "Lylia Star Student skin in Mobile Legends: Common class, Elite series, released in March 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lylia/star-student.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 March 2020
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

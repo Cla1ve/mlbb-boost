@@ -1,6 +1,6 @@
 ---
 title: "Серебряный клинок (Silver Edge) — скин Сабера в MLBB | MLBB Boost"
-description: "Скин Сабера «Серебряный клинок» (Silver Edge) в Mobile Legends: класс обычный, вышел 2021 год. Подарок за первое пополнение в сезоне 20."
+description: "Скин Сабера «Серебряный клинок» (Silver Edge) в Mobile Legends: класс обычный, вышел в 2021 году. Подарок за первое пополнение в сезоне 20."
 canonical: https://boostmlbb.ru/skins/saber/silver-edge.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Silver Edge
 Вышел
 
 2021 год
+
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
 
 ## Что меняет облик
 

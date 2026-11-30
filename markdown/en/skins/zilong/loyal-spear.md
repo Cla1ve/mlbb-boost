@@ -1,6 +1,6 @@
 ---
 title: "Loyal Spear Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Loyal Spear skin in Mobile Legends: Common class, released 2021. First top-up gift in Season 19."
+description: "Zilong Loyal Spear skin in Mobile Legends: Common class, released on 2021. First top-up gift in Season 19."
 canonical: https://boostmlbb.ru/en/skins/zilong/loyal-spear.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 19.
 Released
 
 2021
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

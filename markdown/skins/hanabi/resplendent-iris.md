@@ -1,5 +1,5 @@
 ---
-title: "Блистательный ирис (Resplendent Iris) — скин Ханаби в MLBB | MLBB Boost"
+title: "Блистательный ирис (Resplendent Iris) — скин Ханаби в MLBB"
 description: "Скин Ханаби «Блистательный ирис» (Resplendent Iris) в Mobile Legends: класс обычный, вышел 17 апреля 2018. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/hanabi/resplendent-iris.html
 language: ru
@@ -30,6 +30,8 @@ Resplendent Iris
 Вышел
 
 17 апреля 2018
+
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Что меняет облик
 

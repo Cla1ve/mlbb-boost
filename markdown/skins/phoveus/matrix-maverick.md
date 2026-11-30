@@ -27,6 +27,8 @@ Matrix Maverick
 
 1 июля 2025
 
+[![](/images/heroes/phoveus.webp)Фовиус: сборка и контрпики→](https://boostmlbb.ru/heroes/phoveus.html)
+
 ## Что меняет облик
 
 -   Новая внешность

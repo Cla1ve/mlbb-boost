@@ -31,6 +31,8 @@ Lord of Wraith
 
 22 февраля 2022
 
+[![](/images/heroes/thamuz.webp)Тамуз: сборка и контрпики→](https://boostmlbb.ru/heroes/thamuz.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

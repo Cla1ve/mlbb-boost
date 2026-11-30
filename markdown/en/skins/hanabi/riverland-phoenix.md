@@ -1,6 +1,6 @@
 ---
 title: "Riverland Phoenix Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Riverland Phoenix skin in Mobile Legends: Exquisite class, Collector series, released 6 January 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Hanabi Riverland Phoenix skin in Mobile Legends: Exquisite class, Collector series, released on 6 January 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hanabi/riverland-phoenix.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 6 January 2022
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

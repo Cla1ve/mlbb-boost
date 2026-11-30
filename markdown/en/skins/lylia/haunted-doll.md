@@ -1,6 +1,6 @@
 ---
 title: "Haunted Doll Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia Haunted Doll skin in Mobile Legends: Exceptional class, Halloween series, released 18 October 2020. Sold in the skin shop for 749 diamonds."
+description: "Lylia Haunted Doll skin in Mobile Legends: Exceptional class, Halloween series, released on 18 October 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lylia/haunted-doll.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 October 2020
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

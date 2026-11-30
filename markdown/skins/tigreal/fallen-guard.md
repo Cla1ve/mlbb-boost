@@ -1,6 +1,6 @@
 ---
 title: "Павший страж (Fallen Guard) — скин Тигрила в MLBB | MLBB Boost"
-description: "Скин Тигрила «Павший страж» (Fallen Guard) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Тигрила «Павший страж» (Fallen Guard) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/tigreal/fallen-guard.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Fallen Guard
 Вышел
 
 2017 год
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Что меняет облик
 

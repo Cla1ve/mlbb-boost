@@ -1,6 +1,6 @@
 ---
-title: "Классическая стрелок Малефик (Classic Malefic Gunner) — скин Лейлы в MLBB | MLBB Boost"
-description: "Скин Лейлы «Классическая стрелок Малефик» (Classic Malefic Gunner) в Mobile Legends: класс обычный, вышел 2017 год. Цена на старте: 51 алмаз. Сейчас в магазине не продаётся, возвращается только в событиях."
+title: "Классическая стрелок Малефик (Classic Malefic Gunner) — скин Лейлы в MLBB"
+description: "Скин Лейлы «Классическая стрелок Малефик» (Classic Malefic Gunner) в Mobile Legends: класс обычный, вышел в 2017 году. Цена на старте: 51 алмаз. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/layla/classic-malefic-gunner.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Classic Malefic Gunner
 Вышел
 
 2017 год
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

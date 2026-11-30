@@ -31,6 +31,8 @@ Desert Owl
 
 12 марта 2019
 
+[![](/images/heroes/khufra.webp)Хуфра: сборка и контрпики→](https://boostmlbb.ru/heroes/khufra.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

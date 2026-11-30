@@ -1,6 +1,6 @@
 ---
-title: "Полуночное правосудие (Midnight Justice) — скин Сильваны в MLBB | MLBB Boost"
-description: "Скин Сильваны «Полуночное правосудие» (Midnight Justice) в Mobile Legends: класс обычный, серия «Элитный», вышел май 2020. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Полуночное правосудие (Midnight Justice) — скин Сильваны в MLBB"
+description: "Скин Сильваны «Полуночное правосудие» (Midnight Justice) в Mobile Legends: класс обычный, серия «Элитный», вышел в мае 2020. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/silvanna/midnight-justice.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Midnight Justice
 Вышел
 
 май 2020
+
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Что меняет облик
 

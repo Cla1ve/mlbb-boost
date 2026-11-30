@@ -1,6 +1,6 @@
 ---
 title: "Lord of the Tundra Hylos skin MLBB: price and how to get | MLBB Boost"
-description: "Hylos Lord of the Tundra skin in Mobile Legends: Deluxe class, Mythic 2025 series, released 18 December 2025. Price at release: 40 Myth Coins. Not sold in the shop now: it comes back only in events."
+description: "Hylos Lord of the Tundra skin in Mobile Legends: Deluxe class, Mythic 2025 series, released on 18 December 2025. Price at release: 40 Myth Coins. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/hylos/lord-of-the-tundra.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 December 2025
+
+[![](/images/heroes/hylos.webp)Hylos build and counters→](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## What the skin changes
 

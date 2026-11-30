@@ -27,6 +27,8 @@ Libra Shiryu
 
 24 октября 2022
 
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
+
 ## Что меняет облик
 
 -   Новая внешность

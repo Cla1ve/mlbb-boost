@@ -1,6 +1,6 @@
 ---
 title: "Wind Fairy Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Wind Fairy skin in Mobile Legends: Exceptional class, MPL series, released 2018. Esports skin of MPL: it was released in the tournament event. Limited skins come back in event draws from time to time."
+description: "Nana Wind Fairy skin in Mobile Legends: Exceptional class, MPL series, released on 2018. Esports skin of MPL: it was released in the tournament event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/nana/wind-fairy.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MPL: it was released in the tournament event. Limited skins come
 Released
 
 2018
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

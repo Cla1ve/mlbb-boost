@@ -27,6 +27,8 @@ Cursed Scroll
 
 17 сентября 2025
 
+[![](/images/heroes/khufra.webp)Хуфра: сборка и контрпики→](https://boostmlbb.ru/heroes/khufra.html)
+
 ## Что меняет облик
 
 -   Новая внешность

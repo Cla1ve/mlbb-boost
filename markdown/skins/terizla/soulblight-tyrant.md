@@ -27,6 +27,8 @@ Soulblight Tyrant
 
 3 февраля 2025
 
+[![](/images/heroes/terizla.webp)Тэризла: сборка и контрпики→](https://boostmlbb.ru/heroes/terizla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

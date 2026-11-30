@@ -1,6 +1,6 @@
 ---
 title: "Death's Shadow Zhask skin MLBB: price and how to get | MLBB Boost"
-description: "Zhask Death's Shadow skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2024. StarLight reward for October 2024."
+description: "Zhask Death's Shadow skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2024. StarLight reward for October 2024."
 canonical: https://boostmlbb.ru/en/skins/zhask/death-s-shadow.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2024.
 Released
 
 1 October 2024
+
+[![](/images/heroes/zhask.webp)Zhask build and counters→](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## What the skin changes
 

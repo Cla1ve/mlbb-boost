@@ -1,6 +1,6 @@
 ---
 title: "School Idol Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia School Idol skin in Mobile Legends: Common class, released 23 July 2019. Sold in the skin shop for 269 diamonds."
+description: "Lylia School Idol skin in Mobile Legends: Common class, released on 23 July 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lylia/school-idol.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 23 July 2019
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

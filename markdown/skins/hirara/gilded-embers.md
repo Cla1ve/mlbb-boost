@@ -31,6 +31,8 @@ Gilded Embers
 
 17 июня 2026
 
+[![](/images/heroes/hirara.webp)Хирара: сборка и контрпики→](https://boostmlbb.ru/heroes/hirara.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

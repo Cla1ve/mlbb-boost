@@ -1,6 +1,6 @@
 ---
 title: "Kula Diamond Aurora skin MLBB: price and how to get | MLBB Boost"
-description: "Aurora Kula Diamond skin in Mobile Legends: Grand class, KOF series, released 20 August 2019. Released in the MLBB × The King of Fighters event."
+description: "Aurora Kula Diamond skin in Mobile Legends: Grand class, KOF series, released on 20 August 2019. Released in the MLBB × The King of Fighters event."
 canonical: https://boostmlbb.ru/en/skins/aurora/kula-diamond.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × The King of Fighters event.
 Released
 
 20 August 2019
+
+[![](/images/heroes/aurora.webp)Aurora build and counters→](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## What the skin changes
 

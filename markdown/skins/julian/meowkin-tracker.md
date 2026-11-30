@@ -1,5 +1,5 @@
 ---
-title: "Следопыт Мяукинов (Meowkin Tracker) — скин Джулиана в MLBB | MLBB Boost"
+title: "Следопыт Мяукинов (Meowkin Tracker) — скин Джулиана в MLBB"
 description: "Скин Джулиана «Следопыт Мяукинов» (Meowkin Tracker) в Mobile Legends: класс делюкс, серия «Мистические коты», вышел 6 августа 2025. Выходил в событии «Мистические коты». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/julian/meowkin-tracker.html
 language: ru
@@ -26,6 +26,8 @@ Meowkin Tracker
 Вышел
 
 6 августа 2025
+
+[![](/images/heroes/julian.webp)Джулиан: сборка и контрпики→](https://boostmlbb.ru/heroes/julian.html)
 
 ## Что меняет облик
 

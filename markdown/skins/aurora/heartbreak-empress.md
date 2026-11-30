@@ -1,5 +1,5 @@
 ---
-title: "Императрица разбитых сердец (Heartbreak Empress) — скин Авроры в MLBB | MLBB Boost"
+title: "Императрица разбитых сердец (Heartbreak Empress) — скин Авроры в MLBB"
 description: "Скин Авроры «Императрица разбитых сердец» (Heartbreak Empress) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 октября 2017. Награда «Звёздного участника» в октябре 2017."
 canonical: https://boostmlbb.ru/skins/aurora/heartbreak-empress.html
 language: ru
@@ -26,6 +26,8 @@ Heartbreak Empress
 Вышел
 
 1 октября 2017
+
+[![](/images/heroes/aurora.webp)Аврора: сборка и контрпики→](https://boostmlbb.ru/heroes/aurora.html)
 
 ## Что меняет облик
 

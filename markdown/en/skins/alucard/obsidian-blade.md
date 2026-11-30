@@ -1,6 +1,6 @@
 ---
 title: "Obsidian Blade Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Obsidian Blade skin in Mobile Legends: Supreme class, Legend series, released 2019. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Alucard Obsidian Blade skin in Mobile Legends: Supreme class, Legend series, released on 2019. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/alucard/obsidian-blade.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

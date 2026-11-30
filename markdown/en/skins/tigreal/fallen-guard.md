@@ -1,6 +1,6 @@
 ---
 title: "Fallen Guard Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Fallen Guard skin in Mobile Legends: Common class, Elite series, released 2017. Sold in the skin shop for 599 diamonds."
+description: "Tigreal Fallen Guard skin in Mobile Legends: Common class, Elite series, released on 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/tigreal/fallen-guard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Fuel Turbine Atlas skin MLBB: price and how to get | MLBB Boost"
-description: "Atlas Fuel Turbine skin in Mobile Legends: Common class, Elite series, released 7 September 2020. Sold in the skin shop for 599 diamonds."
+description: "Atlas Fuel Turbine skin in Mobile Legends: Common class, Elite series, released on 7 September 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/atlas/fuel-turbine.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 September 2020
+
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## What the skin changes
 

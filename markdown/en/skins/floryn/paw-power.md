@@ -1,6 +1,6 @@
 ---
 title: "Paw Power Floryn skin MLBB: price and how to get | MLBB Boost"
-description: "Floryn Paw Power skin in Mobile Legends: Common class, Elite series, released 10 March 2023. Sold in the skin shop for 599 diamonds."
+description: "Floryn Paw Power skin in Mobile Legends: Common class, Elite series, released on 10 March 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/floryn/paw-power.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 10 March 2023
+
+[![](/images/heroes/floryn.webp)Floryn build and counters→](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## What the skin changes
 

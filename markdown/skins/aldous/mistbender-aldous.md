@@ -1,5 +1,5 @@
 ---
-title: "Алдос, заклинатель тумана (Mistbender Aldous) — скин Алдоса в MLBB | MLBB Boost"
+title: "Алдос, заклинатель тумана (Mistbender Aldous) — скин Алдоса в MLBB"
 description: "Скин Алдоса «Алдос, заклинатель тумана» (Mistbender Aldous) в Mobile Legends: класс грандиозный, серия «Заклинатели тумана», вышел 9 декабря 2023. Выходил в событии «Заклинатели тумана». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/aldous/mistbender-aldous.html
 language: ru
@@ -26,6 +26,8 @@ Mistbender Aldous
 Вышел
 
 9 декабря 2023
+
+[![](/images/heroes/aldous.webp)Алдос: сборка и контрпики→](https://boostmlbb.ru/heroes/aldous.html)
 
 ## Что меняет облик
 

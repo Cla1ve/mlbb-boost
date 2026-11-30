@@ -31,6 +31,8 @@ Death
 
 8 января 2019
 
+[![](/images/heroes/aldous.webp)Алдос: сборка и контрпики→](https://boostmlbb.ru/heroes/aldous.html)
+
 ## Что меняет облик
 
 -   Новая внешность

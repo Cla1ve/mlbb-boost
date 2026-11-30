@@ -1,6 +1,6 @@
 ---
 title: "Winter Guard Masha skin MLBB: price and how to get | MLBB Boost"
-description: "Masha Winter Guard skin in Mobile Legends: Common class, released 17 September 2019. Sold in the skin shop for 269 diamonds."
+description: "Masha Winter Guard skin in Mobile Legends: Common class, released on 17 September 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/masha/winter-guard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 September 2019
+
+[![](/images/heroes/masha.webp)Masha build and counters→](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## What the skin changes
 

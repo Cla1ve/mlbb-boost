@@ -1,6 +1,6 @@
 ---
 title: "Cat Girl Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Cat Girl skin in Mobile Legends: Common class, released 11 August 2017. Sold in the skin shop for 269 diamonds."
+description: "Ruby Cat Girl skin in Mobile Legends: Common class, released on 11 August 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/ruby/cat-girl.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

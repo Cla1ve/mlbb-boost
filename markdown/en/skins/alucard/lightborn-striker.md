@@ -1,6 +1,6 @@
 ---
-title: "Lightborn - Striker Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Lightborn - Striker skin in Mobile Legends: Deluxe class, Lightborn series, released 2019. Sold in the skin shop for 1,089 diamonds."
+title: "Lightborn - Striker Alucard skin MLBB: price and how to get"
+description: "Alucard Lightborn - Striker skin in Mobile Legends: Deluxe class, Lightborn series, released on 2019. Sold in the skin shop for 1,089 diamonds."
 canonical: https://boostmlbb.ru/en/skins/alucard/lightborn-striker.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

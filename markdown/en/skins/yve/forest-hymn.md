@@ -1,6 +1,6 @@
 ---
 title: "Forest Hymn Yve skin MLBB: price and how to get | MLBB Boost"
-description: "Yve Forest Hymn skin in Mobile Legends: Common class, released 12 February 2021. Sold in the skin shop for 269 diamonds."
+description: "Yve Forest Hymn skin in Mobile Legends: Common class, released on 12 February 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/yve/forest-hymn.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 February 2021
+
+[![](/images/heroes/yve.webp)Yve build and counters→](https://boostmlbb.ru/en/heroes/yve.html)
 
 ## What the skin changes
 

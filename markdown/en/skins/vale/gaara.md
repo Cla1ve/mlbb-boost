@@ -1,6 +1,6 @@
 ---
 title: "Gaara Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Gaara skin in Mobile Legends: Deluxe class, Naruto series, released 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
+description: "Vale Gaara skin in Mobile Legends: Deluxe class, Naruto series, released on 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vale/gaara.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Naruto collaboration event. Limited skins come back in e
 Released
 
 2 May 2025
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

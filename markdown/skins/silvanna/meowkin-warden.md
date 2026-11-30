@@ -1,5 +1,5 @@
 ---
-title: "Стражница Мяукинов (Meowkin Warden) — скин Сильваны в MLBB | MLBB Boost"
+title: "Стражница Мяукинов (Meowkin Warden) — скин Сильваны в MLBB"
 description: "Скин Сильваны «Стражница Мяукинов» (Meowkin Warden) в Mobile Legends: класс делюкс, серия «Мистические коты», вышел 11 июня 2025. Выходил в событии «Мистические коты». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/silvanna/meowkin-warden.html
 language: ru
@@ -26,6 +26,8 @@ Meowkin Warden
 Вышел
 
 11 июня 2025
+
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Что меняет облик
 

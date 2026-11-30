@@ -1,6 +1,6 @@
 ---
 title: "Divine Owl Alice skin MLBB: price and how to get | MLBB Boost"
-description: "Alice Divine Owl skin in Mobile Legends: Exceptional class, Special series, released 2018. Sold in the skin shop for 749 diamonds."
+description: "Alice Divine Owl skin in Mobile Legends: Exceptional class, Special series, released on 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/alice/divine-owl.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/alice.webp)Alice build and counters→](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## What the skin changes
 

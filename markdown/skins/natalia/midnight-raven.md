@@ -1,6 +1,6 @@
 ---
 title: "Полуночный ворон (Midnight Raven) — скин Натальи в MLBB | MLBB Boost"
-description: "Скин Натальи «Полуночный ворон» (Midnight Raven) в Mobile Legends: класс исключительный, серия «Особый», вышел 2018 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Натальи «Полуночный ворон» (Midnight Raven) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2018 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/natalia/midnight-raven.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Midnight Raven
 Вышел
 
 2018 год
+
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Что меняет облик
 

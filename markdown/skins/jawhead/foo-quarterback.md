@@ -27,6 +27,8 @@ Foo Quarterback
 
 27 июля 2019
 
+[![](/images/heroes/jawhead.webp)Кусака: сборка и контрпики→](https://boostmlbb.ru/heroes/jawhead.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Меха-малышка (Mecha Baby) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Меха-малышка» (Mecha Baby) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2020 год. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Наны «Меха-малышка» (Mecha Baby) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2020 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/nana/mecha-baby.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Mecha Baby
 Вышел
 
 2020 год
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

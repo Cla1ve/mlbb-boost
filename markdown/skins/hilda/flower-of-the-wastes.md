@@ -1,5 +1,5 @@
 ---
-title: "Цветок пустошей (Flower of the Wastes) — скин Хильды в MLBB | MLBB Boost"
+title: "Цветок пустошей (Flower of the Wastes) — скин Хильды в MLBB"
 description: "Скин Хильды «Цветок пустошей» (Flower of the Wastes) в Mobile Legends: класс обычный, серия «Сезон 5», вышел 2 ноября 2017. Награда за рейтинговый сезон 5."
 canonical: https://boostmlbb.ru/skins/hilda/flower-of-the-wastes.html
 language: ru
@@ -26,6 +26,8 @@ Flower of the Wastes
 Вышел
 
 2 ноября 2017
+
+[![](/images/heroes/hilda.webp)Хильда: сборка и контрпики→](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Что меняет облик
 

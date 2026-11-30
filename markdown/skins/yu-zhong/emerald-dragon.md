@@ -1,6 +1,6 @@
 ---
 title: "Изумрудный дракон (Emerald Dragon) — скин Чонга в MLBB | MLBB Boost"
-description: "Скин Чонга «Изумрудный дракон» (Emerald Dragon) в Mobile Legends: класс обычный, вышел май 2020. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Чонга «Изумрудный дракон» (Emerald Dragon) в Mobile Legends: класс обычный, вышел в мае 2020. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/yu-zhong/emerald-dragon.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Emerald Dragon
 Вышел
 
 май 2020
+
+[![](/images/heroes/yu-zhong.webp)Чонг: сборка и контрпики→](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Что меняет облик
 

@@ -1,5 +1,5 @@
 ---
-title: "Магитехнический арсенал (Magitech Arsenal) — скин Лилии в MLBB | MLBB Boost"
+title: "Магитехнический арсенал (Magitech Arsenal) — скин Лилии в MLBB"
 description: "Скин Лилии «Магитехнический арсенал» (Magitech Arsenal) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 апреля 2024. Награда «Звёздного участника» в мае 2024."
 canonical: https://boostmlbb.ru/skins/lylia/magitech-arsenal.html
 language: ru
@@ -26,6 +26,8 @@ Magitech Arsenal
 Вышел
 
 1 апреля 2024
+
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
 
 ## Что меняет облик
 

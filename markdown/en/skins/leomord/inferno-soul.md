@@ -1,6 +1,6 @@
 ---
 title: "Inferno Soul Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Inferno Soul skin in Mobile Legends: Exquisite class, Luckybox series, released 7 September 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Leomord Inferno Soul skin in Mobile Legends: Exquisite class, Luckybox series, released on 7 September 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/leomord/inferno-soul.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 7 September 2019
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

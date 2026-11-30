@@ -1,6 +1,6 @@
 ---
 title: "Sky Piercer MLBB: 1,500 gold, recipe and effect | MLBB Boost"
-description: "Sky Piercer in Mobile Legends: +60 Adaptive Attack, +15 Movement Speed. Unique passive Lethality. Builds from Expert Gloves ×2. Built by Hirara, Obsidia and Paquito."
+description: "Sky Piercer in Mobile Legends: 1,500 gold, +60 Adaptive Attack, +15 Movement Speed. Unique passive Lethality: damaging an enemy hero below 4% HP executes them."
 canonical: https://boostmlbb.ru/en/items/sky-piercer.html
 language: en
 ---

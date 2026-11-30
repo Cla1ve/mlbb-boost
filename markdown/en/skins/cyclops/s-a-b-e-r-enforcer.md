@@ -1,6 +1,6 @@
 ---
-title: "S.A.B.E.R. Enforcer Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops S.A.B.E.R. Enforcer skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released 2018. Sold in the skin shop for 899 diamonds."
+title: "S.A.B.E.R. Enforcer Cyclops skin MLBB: price and how to get"
+description: "Cyclops S.A.B.E.R. Enforcer skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released on 2018. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cyclops/s-a-b-e-r-enforcer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

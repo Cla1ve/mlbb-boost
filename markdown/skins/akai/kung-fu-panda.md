@@ -1,6 +1,6 @@
 ---
 title: "Кунг-фу Панда (Kung Fu Panda) — скин Акая в MLBB | MLBB Boost"
-description: "Скин Акая «Кунг-фу Панда» (Kung Fu Panda) в Mobile Legends: класс грандиозный, серия «Кунг-фу Панда», вышел 2022 год. Выходил в событии коллаборации MLBB × Kung Fu Panda."
+description: "Скин Акая «Кунг-фу Панда» (Kung Fu Panda) в Mobile Legends: класс грандиозный, серия «Кунг-фу Панда», вышел в 2022 году. Выходил в событии коллаборации MLBB × Kung Fu Panda."
 canonical: https://boostmlbb.ru/skins/akai/kung-fu-panda.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Kung Fu Panda
 Вышел
 
 2022 год
+
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
 
 ## Что меняет облик
 

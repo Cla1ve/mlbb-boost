@@ -1,6 +1,6 @@
 ---
 title: "Одинокий герой (Lone Hero) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Одинокий герой» (Lone Hero) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Алукарда «Одинокий герой» (Lone Hero) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/alucard/lone-hero.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Lone Hero
 Вышел
 
 2016 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

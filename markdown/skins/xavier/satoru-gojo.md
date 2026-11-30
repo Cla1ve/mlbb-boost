@@ -27,6 +27,8 @@ Satoru Gojo
 
 18 февраля 2023
 
+[![](/images/heroes/xavier.webp)Ксавьер: сборка и контрпики→](https://boostmlbb.ru/heroes/xavier.html)
+
 ## Что меняет облик
 
 -   Новая внешность

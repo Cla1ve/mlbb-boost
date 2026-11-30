@@ -1,6 +1,6 @@
 ---
 title: "Star Magician Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Star Magician skin in Mobile Legends: Common class, Elite series, released 2024. First top-up gift in Season 32."
+description: "Harley Star Magician skin in Mobile Legends: Common class, Elite series, released on 2024. First top-up gift in Season 32."
 canonical: https://boostmlbb.ru/en/skins/harley/star-magician.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 32.
 Released
 
 2024
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

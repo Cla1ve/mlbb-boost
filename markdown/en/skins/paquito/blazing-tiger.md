@@ -1,6 +1,6 @@
 ---
 title: "Blazing Tiger Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Blazing Tiger skin in Mobile Legends: Exquisite class, Collector series, released July 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Paquito Blazing Tiger skin in Mobile Legends: Exquisite class, Collector series, released in July 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/paquito/blazing-tiger.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 July 2023
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

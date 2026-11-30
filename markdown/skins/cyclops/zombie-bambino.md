@@ -1,6 +1,6 @@
 ---
 title: "Зомби-малыш (Zombie Bambino) — скин Циклопа в MLBB | MLBB Boost"
-description: "Скин Циклопа «Зомби-малыш» (Zombie Bambino) в Mobile Legends: класс обычный, серия «Сезон 17», вышел 2018 год. Награда за рейтинговый сезон 17."
+description: "Скин Циклопа «Зомби-малыш» (Zombie Bambino) в Mobile Legends: класс обычный, серия «Сезон 17», вышел в 2018 году. Награда за рейтинговый сезон 17."
 canonical: https://boostmlbb.ru/skins/cyclops/zombie-bambino.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Zombie Bambino
 Вышел
 
 2018 год
+
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Что меняет облик
 

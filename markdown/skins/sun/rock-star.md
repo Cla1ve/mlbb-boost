@@ -1,6 +1,6 @@
 ---
 title: "Рок-звезда (Rock Star) — скин Сана в MLBB | MLBB Boost"
-description: "Скин Сана «Рок-звезда» (Rock Star) в Mobile Legends: класс исключительный, серия «Особый», вышел 2017 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Сана «Рок-звезда» (Rock Star) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2017 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/sun/rock-star.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Rock Star
 Вышел
 
 2017 год
+
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
 
 ## Что меняет облик
 

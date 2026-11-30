@@ -1,6 +1,6 @@
 ---
 title: "Countess Scarlet Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Countess Scarlet skin in Mobile Legends: Common class, Season 16 series, released 2020. Ranked Season 16 reward."
+description: "Eudora Countess Scarlet skin in Mobile Legends: Common class, Season 16 series, released on 2020. Ranked Season 16 reward."
 canonical: https://boostmlbb.ru/en/skins/eudora/countess-scarlet.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 16 reward.
 Released
 
 2020
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

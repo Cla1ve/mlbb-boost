@@ -1,6 +1,6 @@
 ---
 title: "Graffiti Fashion X.Borg skin MLBB: price and how to get | MLBB Boost"
-description: "X.Borg Graffiti Fashion skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2020. StarLight reward for June 2020."
+description: "X.Borg Graffiti Fashion skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2020. StarLight reward for June 2020."
 canonical: https://boostmlbb.ru/en/skins/x-borg/graffiti-fashion.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2020.
 Released
 
 1 June 2020
+
+[![](/images/heroes/x-borg.webp)X.Borg build and counters→](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## What the skin changes
 

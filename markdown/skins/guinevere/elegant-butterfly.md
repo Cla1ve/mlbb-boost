@@ -1,5 +1,5 @@
 ---
-title: "Изящная бабочка (Elegant Butterfly) — скин Гвиневры в MLBB | MLBB Boost"
+title: "Изящная бабочка (Elegant Butterfly) — скин Гвиневры в MLBB"
 description: "Скин Гвиневры «Изящная бабочка» (Elegant Butterfly) в Mobile Legends: класс обычный, серия «Элитный», вышел 16 марта 2024. Подарок за первое пополнение в сезоне 31."
 canonical: https://boostmlbb.ru/skins/guinevere/elegant-butterfly.html
 language: ru
@@ -26,6 +26,8 @@ Elegant Butterfly
 Вышел
 
 16 марта 2024
+
+[![](/images/heroes/guinevere.webp)Гвиневра: сборка и контрпики→](https://boostmlbb.ru/heroes/guinevere.html)
 
 ## Что меняет облик
 

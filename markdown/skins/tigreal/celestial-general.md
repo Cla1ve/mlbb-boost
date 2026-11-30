@@ -1,6 +1,6 @@
 ---
-title: "Небесный генерал (Celestial General) — скин Тигрила в MLBB | MLBB Boost"
-description: "Скин Тигрила «Небесный генерал» (Celestial General) в Mobile Legends, серия «Коллекционный», вышел март 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+title: "Небесный генерал (Celestial General) — скин Тигрила в MLBB"
+description: "Скин Тигрила «Небесный генерал» (Celestial General) в Mobile Legends, серия «Коллекционный», вышел в марте 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/tigreal/celestial-general.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Celestial General
 Вышел
 
 март 2026
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Все скины Тигрила [9](https://boostmlbb.ru/skins/tigreal.html)
 

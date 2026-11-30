@@ -1,6 +1,6 @@
 ---
-title: "Изгой подземного мира (Underworld Outlaw) — скин Бэйна в MLBB | MLBB Boost"
-description: "Скин Бэйна «Изгой подземного мира» (Underworld Outlaw) в Mobile Legends: класс обычный, серия «Элитный», вышел 2022 год. Подарок за первое пополнение в сезоне 24."
+title: "Изгой подземного мира (Underworld Outlaw) — скин Бэйна в MLBB"
+description: "Скин Бэйна «Изгой подземного мира» (Underworld Outlaw) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2022 году. Подарок за первое пополнение в сезоне 24."
 canonical: https://boostmlbb.ru/skins/bane/underworld-outlaw.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Underworld Outlaw
 Вышел
 
 2022 год
+
+[![](/images/heroes/bane.webp)Бэйн: сборка и контрпики→](https://boostmlbb.ru/heroes/bane.html)
 
 ## Что меняет облик
 

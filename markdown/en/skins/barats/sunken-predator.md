@@ -1,6 +1,6 @@
 ---
 title: "Sunken Predator Barats skin MLBB: price and how to get | MLBB Boost"
-description: "Barats Sunken Predator skin in Mobile Legends: Deluxe class, Epic series, released 10 February 2025. Sold in the skin shop for 899 diamonds."
+description: "Barats Sunken Predator skin in Mobile Legends: Deluxe class, Epic series, released on 10 February 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/barats/sunken-predator.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 10 February 2025
+
+[![](/images/heroes/barats.webp)Barats build and counters→](https://boostmlbb.ru/en/heroes/barats.html)
 
 ## What the skin changes
 

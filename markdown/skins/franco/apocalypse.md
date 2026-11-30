@@ -27,6 +27,8 @@ Apocalypse
 
 1 августа 2017
 
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
+
 ## Что меняет облик
 
 -   Новая внешность

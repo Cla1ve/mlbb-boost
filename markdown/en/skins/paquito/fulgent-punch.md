@@ -1,6 +1,6 @@
 ---
 title: "Fulgent Punch Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Fulgent Punch skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2022. StarLight reward for May 2022."
+description: "Paquito Fulgent Punch skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2022. StarLight reward for May 2022."
 canonical: https://boostmlbb.ru/en/skins/paquito/fulgent-punch.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2022.
 Released
 
 1 May 2022
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

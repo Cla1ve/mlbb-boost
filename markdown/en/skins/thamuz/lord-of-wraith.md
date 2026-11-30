@@ -1,6 +1,6 @@
 ---
 title: "Lord of Wraith Thamuz skin MLBB: price and how to get | MLBB Boost"
-description: "Thamuz Lord of Wraith skin in Mobile Legends: Common class, released 22 February 2022. Sold in the skin shop for 269 diamonds."
+description: "Thamuz Lord of Wraith skin in Mobile Legends: Common class, released on 22 February 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/thamuz/lord-of-wraith.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 February 2022
+
+[![](/images/heroes/thamuz.webp)Thamuz build and counters→](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## What the skin changes
 

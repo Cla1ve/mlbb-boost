@@ -1,5 +1,5 @@
 ---
-title: "Гонщица на Panigale V4S (Panigale V4S Rider) — скин Бенедетты в MLBB | MLBB Boost"
+title: "Гонщица на Panigale V4S (Panigale V4S Rider) — скин Бенедетты в MLBB"
 description: "Скин Бенедетты «Гонщица на Panigale V4S» (Panigale V4S Rider) в Mobile Legends: класс грандиозный, серия «Ducati», вышел 7 октября 2023. Выходил в событии коллаборации MLBB × Ducati. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/benedetta/panigale-v4s-rider.html
 language: ru
@@ -26,6 +26,8 @@ Panigale V4S Rider
 Вышел
 
 7 октября 2023
+
+[![](/images/heroes/benedetta.webp)Бенедетта: сборка и контрпики→](https://boostmlbb.ru/heroes/benedetta.html)
 
 ## Что меняет облик
 

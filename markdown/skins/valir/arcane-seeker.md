@@ -1,6 +1,6 @@
 ---
 title: "Искатель тайн (Arcane Seeker) — скин Валира в MLBB | MLBB Boost"
-description: "Скин Валира «Искатель тайн» (Arcane Seeker) в Mobile Legends: класс обычный, серия «Элитный», вышел август 2018. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Валира «Искатель тайн» (Arcane Seeker) в Mobile Legends: класс обычный, серия «Элитный», вышел в августе 2018. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/valir/arcane-seeker.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Arcane Seeker
 Вышел
 
 август 2018
+
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
 
 ## Что меняет облик
 

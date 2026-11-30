@@ -1,6 +1,6 @@
 ---
 title: "Dragon Boy Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou Dragon Boy skin in Mobile Legends: Exquisite class, Luckybox series, released 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Chou Dragon Boy skin in Mobile Legends: Exquisite class, Luckybox series, released on 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/chou/dragon-boy.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2017
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Thunder Flash Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Thunder Flash skin in Mobile Legends: Exquisite class, Luckybox series, released 4 May 2020. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Selena Thunder Flash skin in Mobile Legends: Exquisite class, Luckybox series, released on 4 May 2020. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/selena/thunder-flash.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 4 May 2020
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Cursed Helmet MLBB: 1,910 gold, recipe and effect | MLBB Boost"
-description: "Cursed Helmet in Mobile Legends: +1200 HP, +20 Magic Defense. Unique passive Burning Soul. Builds from Ares Belt, Molten Essence and Magic Resist Cloak. Built by Carmilla, Gloo and Khufra."
+description: "Cursed Helmet in Mobile Legends: 1,910 gold, +1200 HP, +20 Magic Defense. Builds from Ares Belt, Molten Essence and Magic Resist Cloak."
 canonical: https://boostmlbb.ru/en/items/cursed-helmet.html
 language: en
 ---

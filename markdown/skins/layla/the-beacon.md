@@ -27,6 +27,8 @@ The Beacon
 
 5 ноября 2025
 
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

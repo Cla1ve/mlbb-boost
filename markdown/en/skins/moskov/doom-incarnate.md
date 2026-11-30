@@ -1,6 +1,6 @@
 ---
 title: "Doom Incarnate Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Doom Incarnate skin in Mobile Legends: Grand class, ABYSS series, released 7 October 2023. Released in the ABYSS event. Limited skins come back in event draws from time to time."
+description: "Moskov Doom Incarnate skin in Mobile Legends: Grand class, ABYSS series, released on 7 October 2023. Released in the ABYSS event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/moskov/doom-incarnate.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the ABYSS event. Limited skins come back in event draws from time to
 Released
 
 7 October 2023
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

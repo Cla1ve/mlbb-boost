@@ -1,6 +1,6 @@
 ---
 title: "Phantom Count Cecilion skin MLBB: price and how to get | MLBB Boost"
-description: "Cecilion Phantom Count skin in Mobile Legends: Exceptional class, Valentine series, released 14 February 2021. Sold in the skin shop for 749 diamonds."
+description: "Cecilion Phantom Count skin in Mobile Legends: Exceptional class, Valentine series, released on 14 February 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cecilion/phantom-count.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 14 February 2021
+
+[![](/images/heroes/cecilion.webp)Cecilion build and counters→](https://boostmlbb.ru/en/heroes/cecilion.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Darth Vader Argus skin MLBB: price and how to get | MLBB Boost"
-description: "Argus Darth Vader skin in Mobile Legends: Grand class, Star Wars series, released 10 July 2021. Released in the MLBB × Star Wars collaboration event. Limited skins come back in event draws from time to time."
+description: "Argus Darth Vader skin in Mobile Legends: Grand class, Star Wars series, released on 10 July 2021. Released in the MLBB × Star Wars collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/argus/darth-vader.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Star Wars collaboration event. Limited skins come back i
 Released
 
 10 July 2021
+
+[![](/images/heroes/argus.webp)Argus build and counters→](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## What the skin changes
 

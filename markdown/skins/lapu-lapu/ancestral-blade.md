@@ -31,6 +31,8 @@ Ancestral Blade
 
 11 августа 2017
 
+[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу: сборка и контрпики→](https://boostmlbb.ru/heroes/lapu-lapu.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

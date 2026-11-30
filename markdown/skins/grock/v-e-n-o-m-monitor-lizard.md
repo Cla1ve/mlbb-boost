@@ -1,5 +1,5 @@
 ---
-title: "Варан V.E.N.O.M. (V.E.N.O.M. Monitor Lizard) — скин Грока в MLBB | MLBB Boost"
+title: "Варан V.E.N.O.M. (V.E.N.O.M. Monitor Lizard) — скин Грока в MLBB"
 description: "Скин Грока «Варан V.E.N.O.M.» (V.E.N.O.M. Monitor Lizard) в Mobile Legends: класс делюкс, серия «V.E.N.O.M.», вышел 2 ноября 2019. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/grock/v-e-n-o-m-monitor-lizard.html
 language: ru
@@ -30,6 +30,8 @@ V.E.N.O.M. Monitor Lizard
 Вышел
 
 2 ноября 2019
+
+[![](/images/heroes/grock.webp)Грок: сборка и контрпики→](https://boostmlbb.ru/heroes/grock.html)
 
 ## Что меняет облик
 

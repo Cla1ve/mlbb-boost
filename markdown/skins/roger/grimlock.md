@@ -27,6 +27,8 @@ Grimlock
 
 24 мая 2022
 
+[![](/images/heroes/roger.webp)Роджер: сборка и контрпики→](https://boostmlbb.ru/heroes/roger.html)
+
 ## Что меняет облик
 
 -   Новая внешность

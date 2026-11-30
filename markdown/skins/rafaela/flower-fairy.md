@@ -1,6 +1,6 @@
 ---
 title: "Цветочная фея (Flower Fairy) — скин Рафаэль в MLBB | MLBB Boost"
-description: "Скин Рафаэль «Цветочная фея» (Flower Fairy) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2017 год. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Рафаэль «Цветочная фея» (Flower Fairy) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2017 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/rafaela/flower-fairy.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Flower Fairy
 Вышел
 
 2017 год
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

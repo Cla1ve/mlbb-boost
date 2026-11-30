@@ -27,6 +27,8 @@ Rock and Roll
 
 1 сентября 2017
 
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -29,6 +29,8 @@ language: ru
 
 14 августа 2023
 
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
+
 ## Что меняет облик
 
 -   Новая внешность

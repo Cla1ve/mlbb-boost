@@ -1,6 +1,6 @@
 ---
 title: "Священный молот (Sacred Hammer) — скин Минотавра в MLBB | MLBB Boost"
-description: "Скин Минотавра «Священный молот» (Sacred Hammer) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Минотавра «Священный молот» (Sacred Hammer) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/minotaur/sacred-hammer.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Sacred Hammer
 Вышел
 
 2018 год
+
+[![](/images/heroes/minotaur.webp)Минотавр: сборка и контрпики→](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Что меняет облик
 

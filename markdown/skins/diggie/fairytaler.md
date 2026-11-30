@@ -27,6 +27,8 @@ Fairytaler
 
 9 апреля 2022
 
+[![](/images/heroes/diggie.webp)Дигги: сборка и контрпики→](https://boostmlbb.ru/heroes/diggie.html)
+
 ## Что меняет облик
 
 -   Новая внешность

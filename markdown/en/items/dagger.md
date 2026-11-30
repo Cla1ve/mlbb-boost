@@ -1,6 +1,6 @@
 ---
 title: "Dagger MLBB: 250 gold, recipe and effect | MLBB Boost"
-description: "Dagger in Mobile Legends: +15 Physical Attack."
+description: "Dagger in Mobile Legends: 250 gold, +15 Physical Attack. Builds into Hunter Strike, Haas's Claws, Golden Staff and 5 more."
 canonical: https://boostmlbb.ru/en/items/dagger.html
 language: en
 ---

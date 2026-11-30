@@ -1,6 +1,6 @@
 ---
 title: "Avatar of Time Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Avatar of Time skin in Mobile Legends: Exquisite class, Annual StarLight series, released 16 April 2023. StarLight Fest 2023 event."
+description: "Angela Avatar of Time skin in Mobile Legends: Exquisite class, Annual StarLight series, released on 16 April 2023. StarLight Fest 2023 event."
 canonical: https://boostmlbb.ru/en/skins/angela/avatar-of-time.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2023 event.
 Released
 
 16 April 2023
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

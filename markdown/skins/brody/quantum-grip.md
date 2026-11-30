@@ -31,6 +31,8 @@ Quantum Grip
 
 23 февраля 2023
 
+[![](/images/heroes/brody.webp)Броуди: сборка и контрпики→](https://boostmlbb.ru/heroes/brody.html)
+
 ## Что меняет облик
 
 -   Новая внешность

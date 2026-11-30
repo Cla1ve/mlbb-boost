@@ -1,6 +1,6 @@
 ---
 title: "Kakashi Hatake Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Kakashi Hatake skin in Mobile Legends: Grand class, Naruto series, released 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
+description: "Hayabusa Kakashi Hatake skin in Mobile Legends: Grand class, Naruto series, released on 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/kakashi-hatake.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Naruto collaboration event. Limited skins come back in e
 Released
 
 2 May 2025
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

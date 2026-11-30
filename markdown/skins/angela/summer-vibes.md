@@ -1,6 +1,6 @@
 ---
 title: "Летнее настроение (Summer Vibes) — скин Ангелы в MLBB | MLBB Boost"
-description: "Скин Ангелы «Летнее настроение» (Summer Vibes) в Mobile Legends: класс исключительный, серия «Летний», вышел февраль 2019. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Ангелы «Летнее настроение» (Summer Vibes) в Mobile Legends: класс исключительный, серия «Летний», вышел в феврале 2019. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/angela/summer-vibes.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Summer Vibes
 Вышел
 
 февраль 2019
+
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
 
 ## Что меняет облик
 

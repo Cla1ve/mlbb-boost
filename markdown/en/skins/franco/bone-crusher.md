@@ -1,6 +1,6 @@
 ---
 title: "Bone Crusher Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Bone Crusher skin in Mobile Legends: Common class, released 2021. First top-up gift in Season 21."
+description: "Franco Bone Crusher skin in Mobile Legends: Common class, released on 2021. First top-up gift in Season 21."
 canonical: https://boostmlbb.ru/en/skins/franco/bone-crusher.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 21.
 Released
 
 2021
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Zilong Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released on 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/zilong/christmas-carnival.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2018
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

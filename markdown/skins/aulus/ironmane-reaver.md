@@ -1,5 +1,5 @@
 ---
-title: "Разоритель Железная Грива (Ironmane Reaver) — скин Аулуса в MLBB | MLBB Boost"
+title: "Разоритель Железная Грива (Ironmane Reaver) — скин Аулуса в MLBB"
 description: "Скин Аулуса «Разоритель Железная Грива» (Ironmane Reaver) в Mobile Legends: класс обычный, серия «Сезон 34», вышел 10 сентября 2024. Награда за рейтинговый сезон 34."
 canonical: https://boostmlbb.ru/skins/aulus/ironmane-reaver.html
 language: ru
@@ -26,6 +26,8 @@ Ironmane Reaver
 Вышел
 
 10 сентября 2024
+
+[![](/images/heroes/aulus.webp)Аулус: сборка и контрпики→](https://boostmlbb.ru/heroes/aulus.html)
 
 ## Что меняет облик
 

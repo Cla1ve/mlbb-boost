@@ -1,6 +1,6 @@
 ---
 title: "Reactor Core Atlas skin MLBB: price and how to get | MLBB Boost"
-description: "Atlas Reactor Core skin in Mobile Legends: Common class, released 20 March 2020. Sold in the skin shop for 269 diamonds."
+description: "Atlas Reactor Core skin in Mobile Legends: Common class, released on 20 March 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/atlas/reactor-core.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 20 March 2020
+
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## What the skin changes
 

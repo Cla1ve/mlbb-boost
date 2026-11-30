@@ -31,6 +31,8 @@ Verdant Enchanter
 
 16 апреля 2021
 
+[![](/images/heroes/gloo.webp)Глу: сборка и контрпики→](https://boostmlbb.ru/heroes/gloo.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

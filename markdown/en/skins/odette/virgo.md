@@ -1,6 +1,6 @@
 ---
 title: "Virgo Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Virgo skin in Mobile Legends: Deluxe class, Zodiac series, released 13 February 2019. Drawn in the Zodiac Summon."
+description: "Odette Virgo skin in Mobile Legends: Deluxe class, Zodiac series, released on 13 February 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/odette/virgo.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 13 February 2019
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

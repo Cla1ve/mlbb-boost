@@ -1,6 +1,6 @@
 ---
 title: "Fiery Inferno Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Fiery Inferno skin in Mobile Legends: Common class, Season 2 series, released 2017. Ranked Season 2 reward."
+description: "Alucard Fiery Inferno skin in Mobile Legends: Common class, Season 2 series, released on 2017. Ranked Season 2 reward."
 canonical: https://boostmlbb.ru/en/skins/alucard/fiery-inferno.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 2 reward.
 Released
 
 2017
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

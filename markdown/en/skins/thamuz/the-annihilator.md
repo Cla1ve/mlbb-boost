@@ -1,6 +1,6 @@
 ---
 title: "The Annihilator Thamuz skin MLBB: price and how to get | MLBB Boost"
-description: "Thamuz The Annihilator skin in Mobile Legends: Grand class, Nexus Sea series, released 5 November 2025. Released in the Nexus Sea event. Limited skins come back in event draws from time to time."
+description: "Thamuz The Annihilator skin in Mobile Legends: Grand class, Nexus Sea series, released on 5 November 2025. Released in the Nexus Sea event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/thamuz/the-annihilator.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Nexus Sea event. Limited skins come back in event draws from tim
 Released
 
 5 November 2025
+
+[![](/images/heroes/thamuz.webp)Thamuz build and counters→](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## What the skin changes
 

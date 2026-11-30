@@ -27,6 +27,8 @@ Cosmo Guard
 
 17 июля 2024
 
+[![](/images/heroes/ling.webp)Линг: сборка и контрпики→](https://boostmlbb.ru/heroes/ling.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -27,6 +27,8 @@ Leo
 
 23 июля 2019
 
+[![](/images/heroes/badang.webp)Баданг: сборка и контрпики→](https://boostmlbb.ru/heroes/badang.html)
+
 ## Что меняет облик
 
 -   Новая внешность

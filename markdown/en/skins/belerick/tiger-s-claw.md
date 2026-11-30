@@ -1,6 +1,6 @@
 ---
 title: "Tiger's Claw Belerick skin MLBB: price and how to get | MLBB Boost"
-description: "Belerick Tiger's Claw skin in Mobile Legends: Common class, released 22 February 2022. Sold in the skin shop for 269 diamonds."
+description: "Belerick Tiger's Claw skin in Mobile Legends: Common class, released on 22 February 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/belerick/tiger-s-claw.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 February 2022
+
+[![](/images/heroes/belerick.webp)Belerick build and counters→](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## What the skin changes
 

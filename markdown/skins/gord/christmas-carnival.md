@@ -1,6 +1,6 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Горда в MLBB | MLBB Boost"
-description: "Скин Горда «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел декабрь 2016. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Рождественский карнавал (Christmas Carnival) — скин Горда в MLBB"
+description: "Скин Горда «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел в декабре 2016. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/gord/christmas-carnival.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Christmas Carnival
 Вышел
 
 декабрь 2016
+
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
-title: "Каратель S.A.B.E.R. (S.A.B.E.R. Enforcer) — скин Циклопа в MLBB | MLBB Boost"
-description: "Скин Циклопа «Каратель S.A.B.E.R.» (S.A.B.E.R. Enforcer) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел 2018 год. Продаётся в магазине обликов за 899 алмазов."
+title: "Каратель S.A.B.E.R. (S.A.B.E.R. Enforcer) — скин Циклопа в MLBB"
+description: "Скин Циклопа «Каратель S.A.B.E.R.» (S.A.B.E.R. Enforcer) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел в 2018 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/cyclops/s-a-b-e-r-enforcer.html
 language: ru
 ---
@@ -30,6 +30,8 @@ S.A.B.E.R. Enforcer
 Вышел
 
 2018 год
+
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Что меняет облик
 

@@ -1,5 +1,5 @@
 ---
-title: "Королевский мушкетёр (Royal Musketeer) — скин Лесли в MLBB | MLBB Boost"
+title: "Королевский мушкетёр (Royal Musketeer) — скин Лесли в MLBB"
 description: "Скин Лесли «Королевский мушкетёр» (Royal Musketeer) в Mobile Legends: класс обычный, вышел 6 февраля 2018. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/lesley/royal-musketeer.html
 language: ru
@@ -30,6 +30,8 @@ Royal Musketeer
 Вышел
 
 6 февраля 2018
+
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
 
 ## Что меняет облик
 

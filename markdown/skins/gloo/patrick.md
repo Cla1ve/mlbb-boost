@@ -27,6 +27,8 @@ Patrick
 
 21 декабря 2025
 
+[![](/images/heroes/gloo.webp)Глу: сборка и контрпики→](https://boostmlbb.ru/heroes/gloo.html)
+
 ## Что меняет облик
 
 -   Новая внешность

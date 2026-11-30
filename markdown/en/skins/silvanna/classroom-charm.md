@@ -1,6 +1,6 @@
 ---
 title: "Classroom Charm Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Classroom Charm skin in Mobile Legends: Exceptional class, Special series, released 17 July 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Silvanna Classroom Charm skin in Mobile Legends: Exceptional class, Special series, released on 17 July 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/silvanna/classroom-charm.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 17 July 2024
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

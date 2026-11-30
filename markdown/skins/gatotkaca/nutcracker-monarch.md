@@ -1,5 +1,5 @@
 ---
-title: "Щелкунчик-монарх (Nutcracker Monarch) — скин Гатоткачи в MLBB | MLBB Boost"
+title: "Щелкунчик-монарх (Nutcracker Monarch) — скин Гатоткачи в MLBB"
 description: "Скин Гатоткачи «Щелкунчик-монарх» (Nutcracker Monarch) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 августа 2024. Награда «Звёздного участника» в августе 2024."
 canonical: https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html
 language: ru
@@ -26,6 +26,8 @@ Nutcracker Monarch
 Вышел
 
 1 августа 2024
+
+[![](/images/heroes/gatotkaca.webp)Гатоткача: сборка и контрпики→](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ## Что меняет облик
 

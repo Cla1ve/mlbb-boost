@@ -1,5 +1,5 @@
 ---
-title: "Осьминог V.E.N.O.M. (V.E.N.O.M. Octopus) — скин Харли в MLBB | MLBB Boost"
+title: "Осьминог V.E.N.O.M. (V.E.N.O.M. Octopus) — скин Харли в MLBB"
 description: "Скин Харли «Осьминог V.E.N.O.M.» (V.E.N.O.M. Octopus) в Mobile Legends: класс делюкс, серия «V.E.N.O.M.», вышел 2 апреля 2019. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/harley/v-e-n-o-m-octopus.html
 language: ru
@@ -30,6 +30,8 @@ V.E.N.O.M. Octopus
 Вышел
 
 2 апреля 2019
+
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
 
 ## Что меняет облик
 

@@ -31,6 +31,8 @@ Insidious Tutor
 
 10 августа 2020
 
+[![](/images/heroes/hanzo.webp)Ханзо: сборка и контрпики→](https://boostmlbb.ru/heroes/hanzo.html)
+
 ## Что меняет облик
 
 -   Новая внешность

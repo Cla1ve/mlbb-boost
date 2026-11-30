@@ -1,5 +1,5 @@
 ---
-title: "Императрица Араси (Imperatrix Arashi) — скин Обсидии в MLBB | MLBB Boost"
+title: "Императрица Араси (Imperatrix Arashi) — скин Обсидии в MLBB"
 description: "Скин Обсидии «Императрица Араси» (Imperatrix Arashi) в Mobile Legends: класс грандиозный, серия «Аспиранты», вышел 9 октября 2026. Выходил в событии «Аспиранты». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/obsidia/imperatrix-arashi.html
 language: ru
@@ -26,6 +26,8 @@ Imperatrix Arashi
 Вышел
 
 9 октября 2026
+
+[![](/images/heroes/obsidia.webp)Обсидия: сборка и контрпики→](https://boostmlbb.ru/heroes/obsidia.html)
 
 ## Что меняет облик
 

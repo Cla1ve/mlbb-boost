@@ -1,5 +1,5 @@
 ---
-title: "Квантовая полярность (Quantum Polarity) — скин Люнокс в MLBB | MLBB Boost"
+title: "Квантовая полярность (Quantum Polarity) — скин Люнокс в MLBB"
 description: "Скин Люнокс «Квантовая полярность» (Quantum Polarity) в Mobile Legends: класс исключительный, серия «MPL», вышел 26 сентября 2025. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/lunox/quantum-polarity.html
 language: ru
@@ -30,6 +30,8 @@ Quantum Polarity
 Вышел
 
 26 сентября 2025
+
+[![](/images/heroes/lunox.webp)Люнокс: сборка и контрпики→](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Что меняет облик
 

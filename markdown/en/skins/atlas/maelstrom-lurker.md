@@ -21,6 +21,8 @@ How to get
 
 Released in the skin shop during an event. Limited skins come back in event draws from time to time.
 
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
+
 ## All Atlas skins [7](https://boostmlbb.ru/en/skins/atlas.html)
 
 [![](/images/skins/cards/atlas/sunken-curse.webp)Sunken CurseDeluxe · 2026](https://boostmlbb.ru/en/skins/atlas/sunken-curse.html)[![](/images/skins/cards/atlas/mecha-infernus.webp)Mecha InfernusExquisite · 2024](https://boostmlbb.ru/en/skins/atlas/mecha-infernus.html)[![](/images/skins/cards/atlas/rune-of-sentinel.webp)Rune of SentinelDeluxe · 2023](https://boostmlbb.ru/en/skins/atlas/rune-of-sentinel.html)[![](/images/skins/cards/atlas/space-mech.webp)Space MechExceptional · 2022](https://boostmlbb.ru/en/skins/atlas/space-mech.html)[![](/images/skins/cards/atlas/fuel-turbine.webp)Fuel TurbineCommon · 2020](https://boostmlbb.ru/en/skins/atlas/fuel-turbine.html)[![](/images/skins/cards/atlas/reactor-core.webp)Reactor CoreCommon · 2020](https://boostmlbb.ru/en/skins/atlas/reactor-core.html)[![](/images/skins/cards/atlas/maelstrom-lurker.webp)Maelstrom Lurker](https://boostmlbb.ru/en/skins/atlas/maelstrom-lurker.html)

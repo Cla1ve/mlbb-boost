@@ -1,6 +1,6 @@
 ---
-title: "Весенние благословения (Spring Blessings) — скин Сана в MLBB | MLBB Boost"
-description: "Скин Сана «Весенние благословения» (Spring Blessings) в Mobile Legends: класс делюкс, серия «Лунный фестиваль», вышел 2022 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Весенние благословения (Spring Blessings) — скин Сана в MLBB"
+description: "Скин Сана «Весенние благословения» (Spring Blessings) в Mobile Legends: класс делюкс, серия «Лунный фестиваль», вышел в 2022 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/sun/spring-blessings.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Spring Blessings
 Вышел
 
 2022 год
+
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
 
 ## Что меняет облик
 

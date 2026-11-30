@@ -1,6 +1,6 @@
 ---
 title: "Indigo Aviatrix Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Indigo Aviatrix skin in Mobile Legends: Common class, released 15 March 2019. Released in a limited-time event. Limited skins come back in event draws from time to time."
+description: "Pharsa Indigo Aviatrix skin in Mobile Legends: Common class, released on 15 March 2019. Released in a limited-time event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/pharsa/indigo-aviatrix.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in a limited-time event. Limited skins come back in event draws from ti
 Released
 
 15 March 2019
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Tech Tensai Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Tech Tensai skin in Mobile Legends: Grand class, The Aspirants series, released 5 March 2024. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Chang'e Tech Tensai skin in Mobile Legends: Grand class, The Aspirants series, released on 5 March 2024. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/change/tech-tensai.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 5 March 2024
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

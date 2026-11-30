@@ -1,6 +1,6 @@
 ---
 title: "Manny Pacquiao Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Manny Pacquiao skin in Mobile Legends: Deluxe class, Manny Pacquiao series, released 13 April 2021. Released in the MLBB × Manny Pacquiao collaboration event. Limited skins come back in event draws from time to time."
+description: "Paquito Manny Pacquiao skin in Mobile Legends: Deluxe class, Manny Pacquiao series, released on 13 April 2021. Released in the MLBB × Manny Pacquiao collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/paquito/manny-pacquiao.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Manny Pacquiao collaboration event. Limited skins come b
 Released
 
 13 April 2021
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

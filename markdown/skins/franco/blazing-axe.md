@@ -1,6 +1,6 @@
 ---
 title: "Пылающий топор (Blazing Axe) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Пылающий топор» (Blazing Axe) в Mobile Legends: класс делюкс, серия «Пылающие награды», вышел 2020 год. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Франко «Пылающий топор» (Blazing Axe) в Mobile Legends: класс делюкс, серия «Пылающие награды», вышел в 2020 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/franco/blazing-axe.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Blazing Axe
 Вышел
 
 2020 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

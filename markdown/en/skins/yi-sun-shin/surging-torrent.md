@@ -1,6 +1,6 @@
 ---
-title: "Surging Torrent Yi Sun-shin skin MLBB: price and how to get | MLBB Boost"
-description: "Yi Sun-shin Surging Torrent skin in Mobile Legends: Common class, Season 31 series, released 23 December 2023. Ranked Season 31 reward."
+title: "Surging Torrent Yi Sun-shin skin MLBB: price and how to get"
+description: "Yi Sun-shin Surging Torrent skin in Mobile Legends: Common class, Season 31 series, released on 23 December 2023. Ranked Season 31 reward."
 canonical: https://boostmlbb.ru/en/skins/yi-sun-shin/surging-torrent.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 31 reward.
 Released
 
 23 December 2023
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin build and counters→](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## What the skin changes
 

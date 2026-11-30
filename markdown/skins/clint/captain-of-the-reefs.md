@@ -1,6 +1,6 @@
 ---
 title: "Капитан рифов (Captain of the Reefs) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Капитан рифов» (Captain of the Reefs) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2024 год. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Клинта «Капитан рифов» (Captain of the Reefs) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2024 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/clint/captain-of-the-reefs.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Captain of the Reefs
 Вышел
 
 2024 год
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

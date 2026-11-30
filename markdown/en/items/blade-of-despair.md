@@ -1,6 +1,6 @@
 ---
 title: "Blade of Despair MLBB: 3,010 gold, recipe and effect | MLBB Boost"
-description: "Blade of Despair in Mobile Legends: +160 Physical Attack, +5% Movement Speed. Unique passive Despair. Builds from Legion Sword ×2. Built by Chou, Lesley and Alpha."
+description: "Blade of Despair in Mobile Legends: 3,010 gold, +160 Physical Attack, +5% Movement Speed. Builds from Legion Sword ×2. Built by Chou, Lesley and Alpha."
 canonical: https://boostmlbb.ru/en/items/blade-of-despair.html
 language: en
 ---

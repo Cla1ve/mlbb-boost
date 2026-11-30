@@ -1,6 +1,6 @@
 ---
-title: "Богиня селфи Vivo (Vivo Selfie Goddess) — скин Эйдоры в MLBB | MLBB Boost"
-description: "Скин Эйдоры «Богиня селфи Vivo» (Vivo Selfie Goddess) в Mobile Legends: класс исключительный, серия «Ограниченный», вышел 2017 год. Продаётся в магазине обликов за 749 алмазов."
+title: "Богиня селфи Vivo (Vivo Selfie Goddess) — скин Эйдоры в MLBB"
+description: "Скин Эйдоры «Богиня селфи Vivo» (Vivo Selfie Goddess) в Mobile Legends: класс исключительный, серия «Ограниченный», вышел в 2017 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/eudora/vivo-selfie-goddess.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Vivo Selfie Goddess
 Вышел
 
 2017 год
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

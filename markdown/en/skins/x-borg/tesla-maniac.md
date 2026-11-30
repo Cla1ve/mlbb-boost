@@ -1,6 +1,6 @@
 ---
 title: "Tesla Maniac X.Borg skin MLBB: price and how to get | MLBB Boost"
-description: "X.Borg Tesla Maniac skin in Mobile Legends: Grand class, Double 11 series, released 7 November 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "X.Borg Tesla Maniac skin in Mobile Legends: Grand class, Double 11 series, released on 7 November 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/x-borg/tesla-maniac.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 7 November 2020
+
+[![](/images/heroes/x-borg.webp)X.Borg build and counters→](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## What the skin changes
 

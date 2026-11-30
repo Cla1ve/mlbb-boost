@@ -1,6 +1,6 @@
 ---
 title: "Солнце и песок (Sun n Sand) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Солнце и песок» (Sun n Sand) в Mobile Legends: класс исключительный, серия «Летний», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Клинта «Солнце и песок» (Sun n Sand) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/clint/sun-n-sand.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Sun n Sand
 Вышел
 
 2016 год
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Разрешение броска в MLBB: сборка и эффект | MLBB Boost"
-description: "Разрешение броска (Allow Throw) в Mobile Legends. Пассивка «Доверие»."
+description: "Разрешение броска (Allow Throw) в Mobile Legends — особый предмет для Кусаки. Пассивка «Доверие»: союзный Кусака снова может бросать героя."
 canonical: https://boostmlbb.ru/items/allow-throw.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 Allow Throw
 
-[Передвижение](https://boostmlbb.ru/items/#movement)Особый предмет[Только с героем Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+[Передвижение](https://boostmlbb.ru/items/#movement)Особый предмет[Только для Кусаки](https://boostmlbb.ru/heroes/jawhead.html)
 
 Цена
 
@@ -39,6 +39,6 @@ Allow Throw
 
 ## Частые вопросы
 
-Что даёт «Разрешение броска»?
+Что даёт предмет «Разрешение броска»?
 
 «Доверие»: союзный Кусака снова может бросать героя.

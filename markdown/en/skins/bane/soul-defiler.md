@@ -1,6 +1,6 @@
 ---
 title: "Soul Defiler Bane skin MLBB: price and how to get | MLBB Boost"
-description: "Bane Soul Defiler skin in Mobile Legends: Deluxe class, Epic series, released 19 April 2023. Sold in the skin shop for 899 diamonds."
+description: "Bane Soul Defiler skin in Mobile Legends: Deluxe class, Epic series, released on 19 April 2023. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/bane/soul-defiler.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 19 April 2023
+
+[![](/images/heroes/bane.webp)Bane build and counters→](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## What the skin changes
 

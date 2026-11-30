@@ -1,6 +1,6 @@
 ---
-title: "Tribal Howl Popol and Kupa skin MLBB: price and how to get | MLBB Boost"
-description: "Popol and Kupa Tribal Howl skin in Mobile Legends: Common class, Elite series, released 28 September 2020. Sold in the skin shop for 599 diamonds."
+title: "Tribal Howl Popol and Kupa skin MLBB: price and how to get"
+description: "Popol and Kupa Tribal Howl skin in Mobile Legends: Common class, Elite series, released on 28 September 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa/tribal-howl.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 28 September 2020
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa build and counters→](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## What the skin changes
 

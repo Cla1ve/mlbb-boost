@@ -1,6 +1,6 @@
 ---
-title: "Alluring Mystique Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Alluring Mystique skin in Mobile Legends: Deluxe class, Valentine series, released 13 February 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+title: "Alluring Mystique Silvanna skin MLBB: price and how to get"
+description: "Silvanna Alluring Mystique skin in Mobile Legends: Deluxe class, Valentine series, released on 13 February 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/silvanna/alluring-mystique.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 13 February 2024
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

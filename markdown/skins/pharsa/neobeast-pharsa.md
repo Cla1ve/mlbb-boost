@@ -27,6 +27,8 @@ Neobeast Pharsa
 
 12 апреля 2025
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Гонщик на джипни (Jeepney Racer) — скин Джонсона в MLBB | MLBB Boost"
-description: "Скин Джонсона «Гонщик на джипни» (Jeepney Racer) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Джонсона «Гонщик на джипни» (Jeepney Racer) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/johnson/jeepney-racer.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Jeepney Racer
 Вышел
 
 2018 год
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

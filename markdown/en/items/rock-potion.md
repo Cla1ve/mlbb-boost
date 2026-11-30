@@ -1,6 +1,6 @@
 ---
 title: "Rock Potion MLBB: 1,500 gold, recipe and effect | MLBB Boost"
-description: "Rock Potion in Mobile Legends. Unique passive Increase Power."
+description: "Rock Potion in Mobile Legends: 1,500 gold. Unique passive Increase Power: upon purchase, grants 500 Max HP and 5% Damage Reduction for 120s."
 canonical: https://boostmlbb.ru/en/items/rock-potion.html
 language: en
 ---

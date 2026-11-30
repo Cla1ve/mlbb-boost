@@ -31,6 +31,8 @@ Toy Rex
 
 10 апреля 2021
 
+[![](/images/heroes/barats.webp)Бартс: сборка и контрпики→](https://boostmlbb.ru/heroes/barats.html)
+
 ## Что меняет облик
 
 -   Новая внешность

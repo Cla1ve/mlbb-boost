@@ -1,6 +1,6 @@
 ---
 title: "Demon Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Demon Boots in Mobile Legends: +40 Movement Speed, +10 Mana Regen. Unique passive Mysticism. Builds from Magic Necklace ×2 and Boots."
+description: "Demon Boots in Mobile Legends: 720 gold, +40 Movement Speed, +10 Mana Regen. Builds from Magic Necklace ×2 and Boots."
 canonical: https://boostmlbb.ru/en/items/demon-boots.html
 language: en
 ---

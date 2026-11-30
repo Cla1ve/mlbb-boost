@@ -27,6 +27,8 @@ Hammer Giant
 
 27 октября 2020
 
+[![](/images/heroes/terizla.webp)Тэризла: сборка и контрпики→](https://boostmlbb.ru/heroes/terizla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

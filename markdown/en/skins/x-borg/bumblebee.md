@@ -1,6 +1,6 @@
 ---
 title: "Bumblebee X.Borg skin MLBB: price and how to get | MLBB Boost"
-description: "X.Borg Bumblebee skin in Mobile Legends: Grand class, Transformers series, released 3 April 2025. Released in the MLBB × Transformers collaboration event. Limited skins come back in event draws from time to time."
+description: "X.Borg Bumblebee skin in Mobile Legends: Grand class, Transformers series, released on 3 April 2025. Released in the MLBB × Transformers collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/x-borg/bumblebee.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Transformers collaboration event. Limited skins come bac
 Released
 
 3 April 2025
+
+[![](/images/heroes/x-borg.webp)X.Borg build and counters→](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## What the skin changes
 

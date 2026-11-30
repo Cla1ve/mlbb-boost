@@ -27,6 +27,8 @@ Viscount
 
 1 декабря 2017
 
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
+
 ## Что меняет облик
 
 -   Новая внешность

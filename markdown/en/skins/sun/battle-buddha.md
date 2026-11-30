@@ -1,6 +1,6 @@
 ---
 title: "Battle Buddha Sun skin MLBB: price and how to get | MLBB Boost"
-description: "Sun Battle Buddha skin in Mobile Legends: Common class, Elite series, released 11 August 2017. Sold in the skin shop for 599 diamonds."
+description: "Sun Battle Buddha skin in Mobile Legends: Common class, Elite series, released on 11 August 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/sun/battle-buddha.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/sun.webp)Sun build and counters→](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## What the skin changes
 

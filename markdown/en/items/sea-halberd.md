@@ -1,6 +1,6 @@
 ---
 title: "Sea Halberd MLBB: 2,050 gold, recipe and effect | MLBB Boost"
-description: "Sea Halberd in Mobile Legends: +80 Physical Attack, +20% Attack Speed. Unique passive Lifebane. Builds from Legion Sword and Regular Spear. Built by Paquito, Sun and Arlott."
+description: "Sea Halberd in Mobile Legends: 2,050 gold, +80 Physical Attack, +20% Attack Speed. Builds from Legion Sword and Regular Spear. Built by Paquito, Sun and Arlott."
 canonical: https://boostmlbb.ru/en/items/sea-halberd.html
 language: en
 ---

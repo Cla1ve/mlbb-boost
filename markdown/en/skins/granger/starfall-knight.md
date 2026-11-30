@@ -1,6 +1,6 @@
 ---
 title: "Starfall Knight Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Starfall Knight skin in Mobile Legends: Supreme class, Legend series, released 23 April 2021. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
+description: "Granger Starfall Knight skin in Mobile Legends: Supreme class, Legend series, released on 23 April 2021. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/granger/starfall-knight.html
 language: en
 ---
@@ -24,6 +24,8 @@ Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in ev
 Released
 
 23 April 2021
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

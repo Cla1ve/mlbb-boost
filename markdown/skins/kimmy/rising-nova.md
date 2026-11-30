@@ -27,6 +27,8 @@ Rising Nova
 
 1 февраля 2025
 
+[![](/images/heroes/kimmy.webp)Кимми: сборка и контрпики→](https://boostmlbb.ru/heroes/kimmy.html)
+
 ## Что меняет облик
 
 -   Новая внешность

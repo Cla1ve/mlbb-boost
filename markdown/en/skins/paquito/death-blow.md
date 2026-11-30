@@ -1,6 +1,6 @@
 ---
 title: "Death Blow Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Death Blow skin in Mobile Legends: Common class, released 15 January 2021. Sold in the skin shop for 269 diamonds."
+description: "Paquito Death Blow skin in Mobile Legends: Common class, released on 15 January 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/paquito/death-blow.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 15 January 2021
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

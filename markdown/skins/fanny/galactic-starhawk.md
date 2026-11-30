@@ -1,5 +1,5 @@
 ---
-title: "Галактический звёздный ястреб (Galactic Starhawk) — скин Фанни в MLBB | MLBB Boost"
+title: "Галактический звёздный ястреб (Galactic Starhawk) — скин Фанни в MLBB"
 description: "Скин Фанни «Галактический звёздный ястреб» (Galactic Starhawk) в Mobile Legends, серия «Легендарный». Обменивается на магические кристаллы из Магического колеса. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/fanny/galactic-starhawk.html
 language: ru
@@ -22,6 +22,8 @@ Galactic Starhawk
 Как получить
 
 Обменивается на магические кристаллы из Магического колеса. Ограниченные облики иногда возвращаются в розыгрышах событий.
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Все скины Фанни [13](https://boostmlbb.ru/skins/fanny.html)
 

@@ -1,6 +1,6 @@
 ---
 title: "Concerto of Light Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Concerto of Light skin in Mobile Legends: Exquisite class, Annual StarLight series, released 3 April 2024. StarLight Fest 2024 event."
+description: "Vale Concerto of Light skin in Mobile Legends: Exquisite class, Annual StarLight series, released on 3 April 2024. StarLight Fest 2024 event."
 canonical: https://boostmlbb.ru/en/skins/vale/concerto-of-light.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2024 event.
 Released
 
 3 April 2024
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

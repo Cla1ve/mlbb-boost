@@ -1,6 +1,6 @@
 ---
 title: "Voidwalker Nolan skin MLBB: price and how to get | MLBB Boost"
-description: "Nolan Voidwalker skin in Mobile Legends: Common class, released 29 June 2023. Sold in the skin shop for 269 diamonds."
+description: "Nolan Voidwalker skin in Mobile Legends: Common class, released on 29 June 2023. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/nolan/voidwalker.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 June 2023
+
+[![](/images/heroes/nolan.webp)Nolan build and counters→](https://boostmlbb.ru/en/heroes/nolan.html)
 
 ## What the skin changes
 

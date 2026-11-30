@@ -1,6 +1,6 @@
 ---
 title: "Special Op Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Special Op skin in Mobile Legends: Common class, released 2020. First top-up gift in Season 16."
+description: "Lolita Special Op skin in Mobile Legends: Common class, released on 2020. First top-up gift in Season 16."
 canonical: https://boostmlbb.ru/en/skins/lolita/special-op.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 16.
 Released
 
 2020
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Starborne Matron Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Starborne Matron skin in Mobile Legends: Deluxe class, Create series, released 14 July 2025. Sold in the skin shop for 899 diamonds."
+description: "Luo Yi Starborne Matron skin in Mobile Legends: Deluxe class, Create series, released on 14 July 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/starborne-matron.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 14 July 2025
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

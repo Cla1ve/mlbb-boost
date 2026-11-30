@@ -27,6 +27,8 @@ Moon Artist
 
 5 марта 2022
 
+[![](/images/heroes/change.webp)Чан'Э: сборка и контрпики→](https://boostmlbb.ru/heroes/change.html)
+
 ## Что меняет облик
 
 -   Новая внешность

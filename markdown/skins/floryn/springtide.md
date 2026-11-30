@@ -31,6 +31,8 @@ Springtide
 
 22 сентября 2021
 
+[![](/images/heroes/floryn.webp)Флорин: сборка и контрпики→](https://boostmlbb.ru/heroes/floryn.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -31,6 +31,8 @@ Verdict of Light
 
 22 марта 2022
 
+[![](/images/heroes/xavier.webp)Ксавьер: сборка и контрпики→](https://boostmlbb.ru/heroes/xavier.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

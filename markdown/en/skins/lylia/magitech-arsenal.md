@@ -1,6 +1,6 @@
 ---
 title: "Magitech Arsenal Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia Magitech Arsenal skin in Mobile Legends: Exceptional class, StarLight series, released 1 April 2024. StarLight reward for May 2024."
+description: "Lylia Magitech Arsenal skin in Mobile Legends: Exceptional class, StarLight series, released on 1 April 2024. StarLight reward for May 2024."
 canonical: https://boostmlbb.ru/en/skins/lylia/magitech-arsenal.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2024.
 Released
 
 1 April 2024
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

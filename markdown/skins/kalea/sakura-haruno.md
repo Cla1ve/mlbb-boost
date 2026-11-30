@@ -27,6 +27,8 @@ Sakura Haruno
 
 2 мая 2025
 
+[![](/images/heroes/kalea.webp)Калеа: сборка и контрпики→](https://boostmlbb.ru/heroes/kalea.html)
+
 ## Что меняет облик
 
 -   Новая внешность

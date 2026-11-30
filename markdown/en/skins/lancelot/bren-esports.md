@@ -1,6 +1,6 @@
 ---
 title: "Bren Esports Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Bren Esports skin in Mobile Legends: Deluxe class, Champion series, released 3 November 2020. Esports skin of Champion: it was released in the tournament event."
+description: "Lancelot Bren Esports skin in Mobile Legends: Deluxe class, Champion series, released on 3 November 2020. Esports skin of Champion: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/lancelot/bren-esports.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of Champion: it was released in the tournament event. Limited skins
 Released
 
 3 November 2020
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

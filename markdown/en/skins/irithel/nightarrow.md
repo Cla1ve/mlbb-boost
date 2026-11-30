@@ -1,6 +1,6 @@
 ---
 title: "Nightarrow Irithel skin MLBB: price and how to get | MLBB Boost"
-description: "Irithel Nightarrow skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2018. StarLight reward for March 2018."
+description: "Irithel Nightarrow skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2018. StarLight reward for March 2018."
 canonical: https://boostmlbb.ru/en/skins/irithel/nightarrow.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2018.
 Released
 
 1 March 2018
+
+[![](/images/heroes/irithel.webp)Irithel build and counters→](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ## What the skin changes
 

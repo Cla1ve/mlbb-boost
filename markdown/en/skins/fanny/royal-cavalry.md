@@ -1,6 +1,6 @@
 ---
 title: "Royal Cavalry Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Royal Cavalry skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2018. StarLight reward for December 2018."
+description: "Fanny Royal Cavalry skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2018. StarLight reward for December 2018."
 canonical: https://boostmlbb.ru/en/skins/fanny/royal-cavalry.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2018.
 Released
 
 1 December 2018
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

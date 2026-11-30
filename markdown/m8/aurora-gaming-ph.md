@@ -1,6 +1,6 @@
 ---
-title: "Aurora Gaming PH (Аврора) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Aurora Gaming PH на M8 по Mobile Legends: состав (Nathzz, Koyl, Yue, Domeng, Light), расписание и результаты матчей, любимые герои по линиям, титулы — MPL Philippines Season 18, M7 World Championship."
+title: "Aurora Gaming PH (Аврора) MLBB: состав, матчи на M8 и результаты"
+description: "Aurora Gaming PH на M8 по Mobile Legends: состав (Nathzz, Koyl, Yue, Domeng, Light), расписание и результаты матчей, любимые герои по линиям, титул — M7 World Championship."
 canonical: https://boostmlbb.ru/m8/aurora-gaming-ph.html
 language: ru
 ---

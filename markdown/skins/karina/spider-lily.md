@@ -1,6 +1,6 @@
 ---
 title: "Паучья лилия (Spider Lily) — скин Карины в MLBB | MLBB Boost"
-description: "Скин Карины «Паучья лилия» (Spider Lily) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Карины «Паучья лилия» (Spider Lily) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/karina/spider-lily.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Spider Lily
 Вышел
 
 2018 год
+
+[![](/images/heroes/karina.webp)Карина: сборка и контрпики→](https://boostmlbb.ru/heroes/karina.html)
 
 ## Что меняет облик
 

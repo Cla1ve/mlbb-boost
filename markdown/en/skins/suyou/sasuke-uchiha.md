@@ -1,6 +1,6 @@
 ---
 title: "Sasuke Uchiha Suyou skin MLBB: price and how to get | MLBB Boost"
-description: "Suyou Sasuke Uchiha skin in Mobile Legends: Grand class, Naruto series, released 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
+description: "Suyou Sasuke Uchiha skin in Mobile Legends: Grand class, Naruto series, released on 2 May 2025. Released in the MLBB × Naruto collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Naruto collaboration event. Limited skins come back in e
 Released
 
 2 May 2025
+
+[![](/images/heroes/suyou.webp)Suyou build and counters→](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Steel Arms Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Steel Arms skin in Mobile Legends: Exceptional class, Special series, released 12 December 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Badang Steel Arms skin in Mobile Legends: Exceptional class, Special series, released on 12 December 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/badang/steel-arms.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 12 December 2025
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

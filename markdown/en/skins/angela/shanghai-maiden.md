@@ -1,6 +1,6 @@
 ---
 title: "Shanghai Maiden Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Shanghai Maiden skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2018. StarLight reward for July 2018."
+description: "Angela Shanghai Maiden skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2018. StarLight reward for July 2018."
 canonical: https://boostmlbb.ru/en/skins/angela/shanghai-maiden.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2018.
 Released
 
 1 July 2018
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

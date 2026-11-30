@@ -27,6 +27,8 @@ Ruins Scavenger
 
 1 декабря 2019
 
+[![](/images/heroes/dyrroth.webp)Дариус: сборка и контрпики→](https://boostmlbb.ru/heroes/dyrroth.html)
+
 ## Что меняет облик
 
 -   Новая внешность

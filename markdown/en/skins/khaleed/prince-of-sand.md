@@ -1,6 +1,6 @@
 ---
 title: "Prince of Sand Khaleed skin MLBB: price and how to get | MLBB Boost"
-description: "Khaleed Prince of Sand skin in Mobile Legends: Common class, released 7 August 2020. Sold in the skin shop for 269 diamonds."
+description: "Khaleed Prince of Sand skin in Mobile Legends: Common class, released on 7 August 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/khaleed/prince-of-sand.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 August 2020
+
+[![](/images/heroes/khaleed.webp)Khaleed build and counters→](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## What the skin changes
 

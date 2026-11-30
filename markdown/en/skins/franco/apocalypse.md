@@ -1,6 +1,6 @@
 ---
 title: "Apocalypse Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Apocalypse skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2017. StarLight reward for August 2017."
+description: "Franco Apocalypse skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2017. StarLight reward for August 2017."
 canonical: https://boostmlbb.ru/en/skins/franco/apocalypse.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2017.
 Released
 
 1 August 2017
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

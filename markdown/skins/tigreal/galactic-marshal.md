@@ -1,5 +1,5 @@
 ---
-title: "Галактический маршал (Galactic Marshal) — скин Тигрила в MLBB | MLBB Boost"
+title: "Галактический маршал (Galactic Marshal) — скин Тигрила в MLBB"
 description: "Скин Тигрила «Галактический маршал» (Galactic Marshal) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 июня 2022. Награда «Звёздного участника» в июне 2022."
 canonical: https://boostmlbb.ru/skins/tigreal/galactic-marshal.html
 language: ru
@@ -26,6 +26,8 @@ Galactic Marshal
 Вышел
 
 1 июня 2022
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Что меняет облик
 

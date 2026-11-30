@@ -1,6 +1,6 @@
 ---
 title: "Neobeast Ling Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling Neobeast Ling skin in Mobile Legends: Grand class, Neobeast 2 series, released 12 April 2025. Released in the Neobeast 2 event. Limited skins come back in event draws from time to time."
+description: "Ling Neobeast Ling skin in Mobile Legends: Grand class, Neobeast 2 series, released on 12 April 2025. Released in the Neobeast 2 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ling/neobeast-ling.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Neobeast 2 event. Limited skins come back in event draws from ti
 Released
 
 12 April 2025
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Опасная связь (Dangerous Liaison) — скин Госсена в MLBB | MLBB Boost"
-description: "Скин Госсена «Опасная связь» (Dangerous Liaison) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел февраль 2019. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Госсена «Опасная связь» (Dangerous Liaison) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел в феврале 2019. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/gusion/dangerous-liaison.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Dangerous Liaison
 Вышел
 
 февраль 2019
+
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Что меняет облик
 

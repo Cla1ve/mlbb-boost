@@ -1,6 +1,6 @@
 ---
 title: "General Void Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha General Void skin in Mobile Legends: Grand class, ABYSS series, released 7 October 2023. Released in the ABYSS event. Limited skins come back in event draws from time to time."
+description: "Alpha General Void skin in Mobile Legends: Grand class, ABYSS series, released on 7 October 2023. Released in the ABYSS event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alpha/general-void.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the ABYSS event. Limited skins come back in event draws from time to
 Released
 
 7 October 2023
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

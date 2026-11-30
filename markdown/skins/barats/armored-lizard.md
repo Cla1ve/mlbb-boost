@@ -31,6 +31,8 @@ Armored Lizard
 
 18 сентября 2020
 
+[![](/images/heroes/barats.webp)Бартс: сборка и контрпики→](https://boostmlbb.ru/heroes/barats.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

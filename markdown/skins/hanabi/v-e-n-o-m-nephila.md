@@ -1,5 +1,5 @@
 ---
-title: "Нефила V.E.N.O.M. (V.E.N.O.M. Nephila) — скин Ханаби в MLBB | MLBB Boost"
+title: "Нефила V.E.N.O.M. (V.E.N.O.M. Nephila) — скин Ханаби в MLBB"
 description: "Скин Ханаби «Нефила V.E.N.O.M.» (V.E.N.O.M. Nephila) в Mobile Legends: класс делюкс, серия «V.E.N.O.M.», вышел 27 июля 2019. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/hanabi/v-e-n-o-m-nephila.html
 language: ru
@@ -30,6 +30,8 @@ V.E.N.O.M. Nephila
 Вышел
 
 27 июля 2019
+
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Что меняет облик
 

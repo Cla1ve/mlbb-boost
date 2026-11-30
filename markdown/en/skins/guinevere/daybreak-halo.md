@@ -1,6 +1,6 @@
 ---
 title: "Daybreak Halo Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Daybreak Halo skin in Mobile Legends: Grand class, The Aspirants series, released 3 October 2025. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Guinevere Daybreak Halo skin in Mobile Legends: Grand class, The Aspirants series, released on 3 October 2025. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/guinevere/daybreak-halo.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 3 October 2025
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

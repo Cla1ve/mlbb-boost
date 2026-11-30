@@ -1,6 +1,6 @@
 ---
 title: "Night's Edge Aamon skin MLBB: price and how to get | MLBB Boost"
-description: "Aamon Night's Edge skin in Mobile Legends: Common class, released 25 October 2021. Sold in the skin shop for 269 diamonds."
+description: "Aamon Night's Edge skin in Mobile Legends: Common class, released on 25 October 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aamon/night-s-edge.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 October 2021
+
+[![](/images/heroes/aamon.webp)Aamon build and counters→](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ## What the skin changes
 

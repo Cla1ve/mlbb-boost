@@ -31,6 +31,8 @@ Cat Girl
 
 11 августа 2017
 
+[![](/images/heroes/ruby.webp)Руби: сборка и контрпики→](https://boostmlbb.ru/heroes/ruby.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

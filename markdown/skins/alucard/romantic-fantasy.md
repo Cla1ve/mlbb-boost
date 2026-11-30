@@ -1,5 +1,5 @@
 ---
-title: "Романтическая фантазия (Romantic Fantasy) — скин Алукарда в MLBB | MLBB Boost"
+title: "Романтическая фантазия (Romantic Fantasy) — скин Алукарда в MLBB"
 description: "Скин Алукарда «Романтическая фантазия» (Romantic Fantasy) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел 13 февраля 2018. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alucard/romantic-fantasy.html
 language: ru
@@ -26,6 +26,8 @@ Romantic Fantasy
 Вышел
 
 13 февраля 2018
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

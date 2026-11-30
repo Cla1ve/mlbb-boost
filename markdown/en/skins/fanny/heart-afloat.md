@@ -1,6 +1,6 @@
 ---
 title: "Heart Afloat Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Heart Afloat skin in Mobile Legends: Deluxe class, Valentine series, released February 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Fanny Heart Afloat skin in Mobile Legends: Deluxe class, Valentine series, released in February 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/fanny/heart-afloat.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 February 2022
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

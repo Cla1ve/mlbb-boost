@@ -1,6 +1,6 @@
 ---
 title: "Infernal Wrymlord Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Infernal Wrymlord skin in Mobile Legends: Grand class, ALLSTAR 2024 series, released 6 April 2024. Esports skin of ALLSTAR 2024: it was released in the tournament event."
+description: "Moskov Infernal Wrymlord skin in Mobile Legends: Grand class, ALLSTAR 2024 series, released on 6 April 2024. Esports skin of ALLSTAR 2024: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/moskov/infernal-wrymlord.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of ALLSTAR 2024: it was released in the tournament event. Limited s
 Released
 
 6 April 2024
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

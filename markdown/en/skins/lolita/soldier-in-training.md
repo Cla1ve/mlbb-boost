@@ -1,6 +1,6 @@
 ---
-title: "Soldier in Training Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Soldier in Training skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 399 diamonds."
+title: "Soldier in Training Lolita skin MLBB: price and how to get"
+description: "Lolita Soldier in Training skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lolita/soldier-in-training.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

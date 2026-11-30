@@ -1,6 +1,6 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Одетты в MLBB | MLBB Boost"
-description: "Скин Одетты «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 2018 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Рождественский карнавал (Christmas Carnival) — скин Одетты в MLBB"
+description: "Скин Одетты «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел в 2018 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/odette/christmas-carnival.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Christmas Carnival
 Вышел
 
 2018 год
+
+[![](/images/heroes/odette.webp)Одетта: сборка и контрпики→](https://boostmlbb.ru/heroes/odette.html)
 
 ## Что меняет облик
 

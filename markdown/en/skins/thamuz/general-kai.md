@@ -1,6 +1,6 @@
 ---
 title: "General Kai Thamuz skin MLBB: price and how to get | MLBB Boost"
-description: "Thamuz General Kai skin in Mobile Legends: Grand class, Kung Fu Panda series, released 18 February 2023. Released in the MLBB × Kung Fu Panda event."
+description: "Thamuz General Kai skin in Mobile Legends: Grand class, Kung Fu Panda series, released on 18 February 2023. Released in the MLBB × Kung Fu Panda event."
 canonical: https://boostmlbb.ru/en/skins/thamuz/general-kai.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Kung Fu Panda event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/thamuz.webp)Thamuz build and counters→](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## What the skin changes
 

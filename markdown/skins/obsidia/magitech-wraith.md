@@ -1,6 +1,6 @@
 ---
-title: "Магитехнический призрак (Magitech Wraith) — скин Обсидии в MLBB | MLBB Boost"
-description: "Скин Обсидии «Магитехнический призрак» (Magitech Wraith) в Mobile Legends, серия «Звёздный участник», вышел май 2026. Облик «Звёздного участника» в мае 2026: его выдавали за покупку звёздного пропуска в этом месяце."
+title: "Магитехнический призрак (Magitech Wraith) — скин Обсидии в MLBB"
+description: "Скин Обсидии «Магитехнический призрак» (Magitech Wraith) в Mobile Legends, серия «Звёздный участник», вышел в мае 2026. Облик «Звёздного участника» в мае 2026: его выдавали за покупку звёздного пропуска в этом месяце."
 canonical: https://boostmlbb.ru/skins/obsidia/magitech-wraith.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Magitech Wraith
 Вышел
 
 май 2026
+
+[![](/images/heroes/obsidia.webp)Обсидия: сборка и контрпики→](https://boostmlbb.ru/heroes/obsidia.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Genki Slam Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Genki Slam skin in Mobile Legends: Exceptional class, Special series, released September 2023. Sold in the skin shop for 749 diamonds."
+description: "Lolita Genki Slam skin in Mobile Legends: Exceptional class, Special series, released in September 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lolita/genki-slam.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 September 2023
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ Twinge Weaver
 
 22 февраля 2022
 
+[![](/images/heroes/melissa.webp)Мелисса: сборка и контрпики→](https://boostmlbb.ru/heroes/melissa.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

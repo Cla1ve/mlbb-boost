@@ -1,5 +1,5 @@
 ---
-title: "Нана, заклинательница тумана (Mistbender Nana) — скин Наны в MLBB | MLBB Boost"
+title: "Нана, заклинательница тумана (Mistbender Nana) — скин Наны в MLBB"
 description: "Скин Наны «Нана, заклинательница тумана» (Mistbender Nana) в Mobile Legends: класс грандиозный, серия «Заклинатели тумана», вышел 9 декабря 2023. Выходил в событии «Заклинатели тумана». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/nana/mistbender-nana.html
 language: ru
@@ -26,6 +26,8 @@ Mistbender Nana
 Вышел
 
 9 декабря 2023
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

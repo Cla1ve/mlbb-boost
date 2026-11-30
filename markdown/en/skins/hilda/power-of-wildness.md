@@ -1,6 +1,6 @@
 ---
 title: "Power of Wildness Hilda skin MLBB: price and how to get | MLBB Boost"
-description: "Hilda Power of Wildness skin in Mobile Legends: Common class, released 18 April 2017. Sold in the skin shop for 269 diamonds."
+description: "Hilda Power of Wildness skin in Mobile Legends: Common class, released on 18 April 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hilda/power-of-wildness.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 April 2017
+
+[![](/images/heroes/hilda.webp)Hilda build and counters→](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## What the skin changes
 

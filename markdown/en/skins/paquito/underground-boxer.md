@@ -1,6 +1,6 @@
 ---
 title: "Underground Boxer Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Underground Boxer skin in Mobile Legends: Exceptional class, Special series, released 27 September 2021. Sold in the skin shop for 749 diamonds."
+description: "Paquito Underground Boxer skin in Mobile Legends: Exceptional class, Special series, released on 27 September 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/paquito/underground-boxer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 September 2021
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

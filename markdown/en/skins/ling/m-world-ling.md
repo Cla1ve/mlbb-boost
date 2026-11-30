@@ -1,6 +1,6 @@
 ---
 title: "M-World Ling Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling M-World Ling skin in Mobile Legends: Deluxe class, M-World series, released 23 April 2022. Released in the M-World event. Limited skins come back in event draws from time to time."
+description: "Ling M-World Ling skin in Mobile Legends: Deluxe class, M-World series, released on 23 April 2022. Released in the M-World event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ling/m-world-ling.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the M-World event. Limited skins come back in event draws from time 
 Released
 
 23 April 2022
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

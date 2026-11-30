@@ -1,6 +1,6 @@
 ---
-title: "Бабочка тайной орхидеи (Hidden Orchid Butterfly) — скин Руби в MLBB | MLBB Boost"
-description: "Скин Руби «Бабочка тайной орхидеи» (Hidden Orchid Butterfly) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Бабочка тайной орхидеи (Hidden Orchid Butterfly) — скин Руби в MLBB"
+description: "Скин Руби «Бабочка тайной орхидеи» (Hidden Orchid Butterfly) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/ruby/hidden-orchid-butterfly.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Hidden Orchid Butterfly
 Вышел
 
 2017 год
+
+[![](/images/heroes/ruby.webp)Руби: сборка и контрпики→](https://boostmlbb.ru/heroes/ruby.html)
 
 ## Перекраски
 

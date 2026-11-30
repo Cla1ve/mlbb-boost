@@ -1,5 +1,5 @@
 ---
-title: "Труппа лунного света (Moonglow Troupe) — скин Чан'Э в MLBB | MLBB Boost"
+title: "Труппа лунного света (Moonglow Troupe) — скин Чан'Э в MLBB"
 description: "Скин Чан'Э «Труппа лунного света» (Moonglow Troupe) в Mobile Legends: класс исключительный, серия «Особый», вышел 18 июня 2025. Подарок за первое пополнение в сезоне 37."
 canonical: https://boostmlbb.ru/skins/change/moonglow-troupe.html
 language: ru
@@ -26,6 +26,8 @@ Moonglow Troupe
 Вышел
 
 18 июня 2025
+
+[![](/images/heroes/change.webp)Чан'Э: сборка и контрпики→](https://boostmlbb.ru/heroes/change.html)
 
 ## Что меняет облик
 

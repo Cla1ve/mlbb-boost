@@ -1,6 +1,6 @@
 ---
 title: "Имперский убийца (Imperial Assassin) — скин Акая в MLBB | MLBB Boost"
-description: "Скин Акая «Имперский убийца» (Imperial Assassin) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2018 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Акая «Имперский убийца» (Imperial Assassin) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2018 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/akai/imperial-assassin.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Imperial Assassin
 Вышел
 
 2018 год
+
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
 
 ## Что меняет облик
 

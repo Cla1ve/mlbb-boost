@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released 1 February 2025. Sold in the skin shop for 749 diamonds."
+description: "Harith Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released on 1 February 2025. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/harith/christmas-carnival.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 February 2025
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

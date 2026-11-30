@@ -1,6 +1,6 @@
 ---
-title: "Bloom of Abundance Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Bloom of Abundance skin in Mobile Legends: Deluxe class, Lunar Festival series, released 18 January 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+title: "Bloom of Abundance Rafaela skin MLBB: price and how to get"
+description: "Rafaela Bloom of Abundance skin in Mobile Legends: Deluxe class, Lunar Festival series, released on 18 January 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/rafaela/bloom-of-abundance.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 18 January 2025
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

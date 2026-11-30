@@ -1,6 +1,6 @@
 ---
 title: "Grimlock Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Grimlock skin in Mobile Legends: Grand class, Transformers series, released 24 May 2022. Released in the MLBB × Transformers collaboration event. Limited skins come back in event draws from time to time."
+description: "Roger Grimlock skin in Mobile Legends: Grand class, Transformers series, released on 24 May 2022. Released in the MLBB × Transformers collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/roger/grimlock.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Transformers collaboration event. Limited skins come bac
 Released
 
 24 May 2022
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

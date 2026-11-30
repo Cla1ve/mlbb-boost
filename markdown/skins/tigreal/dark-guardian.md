@@ -1,6 +1,6 @@
 ---
 title: "Тёмный страж (Dark Guardian) — скин Тигрила в MLBB | MLBB Boost"
-description: "Скин Тигрила «Тёмный страж» (Dark Guardian) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Тигрила «Тёмный страж» (Dark Guardian) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/tigreal/dark-guardian.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Dark Guardian
 Вышел
 
 2016 год
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Что меняет облик
 

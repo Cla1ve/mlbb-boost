@@ -1,6 +1,6 @@
 ---
 title: "Dreambound Pixie Mathilda skin MLBB: price and how to get | MLBB Boost"
-description: "Mathilda Dreambound Pixie skin in Mobile Legends: Deluxe class, Epic series, released 3 March 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Mathilda Dreambound Pixie skin in Mobile Legends: Deluxe class, Epic series, released on 3 March 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/mathilda/dreambound-pixie.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 3 March 2025
+
+[![](/images/heroes/mathilda.webp)Mathilda build and counters→](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ## What the skin changes
 

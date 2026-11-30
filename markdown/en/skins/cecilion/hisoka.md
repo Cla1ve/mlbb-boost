@@ -1,6 +1,6 @@
 ---
 title: "Hisoka Cecilion skin MLBB: price and how to get | MLBB Boost"
-description: "Cecilion Hisoka skin in Mobile Legends: Grand class, HUNTER×HUNTER series, released 14 January 2025. Released in the MLBB × HUNTER×HUNTER collaboration event. Limited skins come back in event draws from time to time."
+description: "Cecilion Hisoka skin in Mobile Legends: Grand class, HUNTER×HUNTER series, released on 14 January 2025. Released in the MLBB × HUNTER×HUNTER collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/cecilion/hisoka.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × HUNTER×HUNTER collaboration event. Limited skins come b
 Released
 
 14 January 2025
+
+[![](/images/heroes/cecilion.webp)Cecilion build and counters→](https://boostmlbb.ru/en/heroes/cecilion.html)
 
 ## What the skin changes
 

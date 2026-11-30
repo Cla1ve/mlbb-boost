@@ -1,6 +1,6 @@
 ---
 title: "Sea Gladiator Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Sea Gladiator skin in Mobile Legends: Common class, Season 6 series, released 2018. Ranked Season 6 reward."
+description: "Alpha Sea Gladiator skin in Mobile Legends: Common class, Season 6 series, released on 2018. Ranked Season 6 reward."
 canonical: https://boostmlbb.ru/en/skins/alpha/sea-gladiator.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 6 reward.
 Released
 
 2018
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

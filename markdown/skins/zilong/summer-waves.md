@@ -1,6 +1,6 @@
 ---
 title: "Летние волны (Summer Waves) — скин Зилонга в MLBB | MLBB Boost"
-description: "Скин Зилонга «Летние волны» (Summer Waves) в Mobile Legends: класс исключительный, серия «Летний», вышел 2020 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Зилонга «Летние волны» (Summer Waves) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2020 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/zilong/summer-waves.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Summer Waves
 Вышел
 
 2020 год
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

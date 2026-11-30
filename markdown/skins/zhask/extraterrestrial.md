@@ -31,6 +31,8 @@ Extraterrestrial
 
 11 июня 2020
 
+[![](/images/heroes/zhask.webp)Заск: сборка и контрпики→](https://boostmlbb.ru/heroes/zhask.html)
+
 ## Что меняет облик
 
 -   Новая внешность

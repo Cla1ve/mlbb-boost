@@ -1,6 +1,6 @@
 ---
 title: "Frost Wing Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Frost Wing skin in Mobile Legends: Deluxe class, Dragon Tamer series, released 3 April 2025. Sold in the skin shop for 899 diamonds."
+description: "Kimmy Frost Wing skin in Mobile Legends: Deluxe class, Dragon Tamer series, released on 3 April 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kimmy/frost-wing.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 April 2025
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

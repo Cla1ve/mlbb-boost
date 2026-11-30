@@ -1,5 +1,5 @@
 ---
-title: "Космическое путешествие (Cosmic Voyage) — скин Эйдоры в MLBB | MLBB Boost"
+title: "Космическое путешествие (Cosmic Voyage) — скин Эйдоры в MLBB"
 description: "Скин Эйдоры «Космическое путешествие» (Cosmic Voyage) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 октября 2022. Награда «Звёздного участника» в октябре 2022."
 canonical: https://boostmlbb.ru/skins/eudora/cosmic-voyage.html
 language: ru
@@ -26,6 +26,8 @@ Cosmic Voyage
 Вышел
 
 1 октября 2022
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

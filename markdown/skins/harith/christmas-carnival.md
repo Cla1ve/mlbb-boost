@@ -1,5 +1,5 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Харита в MLBB | MLBB Boost"
+title: "Рождественский карнавал (Christmas Carnival) — скин Харита в MLBB"
 description: "Скин Харита «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 1 февраля 2025. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/harith/christmas-carnival.html
 language: ru
@@ -30,6 +30,8 @@ Christmas Carnival
 Вышел
 
 1 февраля 2025
+
+[![](/images/heroes/harith.webp)Харит: сборка и контрпики→](https://boostmlbb.ru/heroes/harith.html)
 
 ## Что меняет облик
 

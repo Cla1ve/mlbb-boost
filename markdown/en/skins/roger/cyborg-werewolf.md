@@ -1,6 +1,6 @@
 ---
 title: "Cyborg Werewolf Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Cyborg Werewolf skin in Mobile Legends: Deluxe class, Epic series, released 2 January 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Roger Cyborg Werewolf skin in Mobile Legends: Deluxe class, Epic series, released on 2 January 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/roger/cyborg-werewolf.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2 January 2021
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

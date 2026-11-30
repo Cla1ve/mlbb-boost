@@ -1,6 +1,6 @@
 ---
-title: "Имперская воительница (Imperial Warrior) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Имперская воительница» (Imperial Warrior) в Mobile Legends: класс обычный, вышел 2021 год. Подарок за первое пополнение в сезоне 22."
+title: "Имперская воительница (Imperial Warrior) — скин Фанни в MLBB"
+description: "Скин Фанни «Имперская воительница» (Imperial Warrior) в Mobile Legends: класс обычный, вышел в 2021 году. Подарок за первое пополнение в сезоне 22."
 canonical: https://boostmlbb.ru/skins/fanny/imperial-warrior.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Imperial Warrior
 Вышел
 
 2021 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

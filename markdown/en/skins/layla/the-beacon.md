@@ -1,6 +1,6 @@
 ---
 title: "The Beacon Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla The Beacon skin in Mobile Legends: Supreme class, Legend Nexus Sea series, released 5 November 2025. Released in the Legend Nexus Sea event. Limited skins come back in event draws from time to time."
+description: "Layla The Beacon skin in Mobile Legends: Supreme class, Legend Nexus Sea series, released on 5 November 2025. Released in the Legend Nexus Sea event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/layla/the-beacon.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Legend Nexus Sea event. Limited skins come back in event draws f
 Released
 
 5 November 2025
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Gilded Embers Hirara skin MLBB: price and how to get | MLBB Boost"
-description: "Hirara Gilded Embers skin in Mobile Legends: Common class, released 17 June 2026. Sold in the skin shop for 269 diamonds."
+description: "Hirara Gilded Embers skin in Mobile Legends: Common class, released on 17 June 2026. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hirara/gilded-embers.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 June 2026
+
+[![](/images/heroes/hirara.webp)Hirara build and counters→](https://boostmlbb.ru/en/heroes/hirara.html)
 
 ## What the skin changes
 

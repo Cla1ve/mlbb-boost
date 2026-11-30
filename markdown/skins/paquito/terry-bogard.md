@@ -27,6 +27,8 @@ Terry Bogard
 
 24 апреля 2024
 
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
+
 ## Что меняет облик
 
 -   Новая внешность

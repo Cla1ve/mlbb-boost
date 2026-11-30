@@ -1,6 +1,6 @@
 ---
 title: "Уличный футбол (Street Football) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Уличный футбол» (Street Football) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Бруно «Уличный футбол» (Street Football) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/bruno/street-football.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Street Football
 Вышел
 
 2018 год
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

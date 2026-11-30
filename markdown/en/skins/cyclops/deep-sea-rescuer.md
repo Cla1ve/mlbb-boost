@@ -1,6 +1,6 @@
 ---
 title: "Deep Sea Rescuer Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Deep Sea Rescuer skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2018. StarLight reward for September 2018."
+description: "Cyclops Deep Sea Rescuer skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2018. StarLight reward for September 2018."
 canonical: https://boostmlbb.ru/en/skins/cyclops/deep-sea-rescuer.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2018.
 Released
 
 1 September 2018
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Street Punk Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling Street Punk skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2020. StarLight reward for March 2020."
+description: "Ling Street Punk skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2020. StarLight reward for March 2020."
 canonical: https://boostmlbb.ru/en/skins/ling/street-punk.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2020.
 Released
 
 1 March 2020
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

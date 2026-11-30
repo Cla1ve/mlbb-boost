@@ -1,6 +1,6 @@
 ---
 title: "Berserker's Fury MLBB: 2,390 gold, recipe and effect | MLBB Boost"
-description: "Berserker's Fury in Mobile Legends: +40% Crit Damage, +65 Physical Attack, +25% Crit Chance. Unique passive Doom. Builds from Legion Sword and Javelin ×2. Built by Bruno, Melissa and Lesley."
+description: "Berserker's Fury in Mobile Legends: 2,390 gold, +40% Crit Damage, +65 Physical Attack, +25% Crit Chance. Builds from Legion Sword and Javelin ×2."
 canonical: https://boostmlbb.ru/en/items/berserkers-fury.html
 language: en
 ---

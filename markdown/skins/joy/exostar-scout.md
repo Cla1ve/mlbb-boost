@@ -27,6 +27,8 @@ Exostar Scout
 
 1 апреля 2025
 
+[![](/images/heroes/joy.webp)Джой: сборка и контрпики→](https://boostmlbb.ru/heroes/joy.html)
+
 ## Что меняет облик
 
 -   Новая внешность

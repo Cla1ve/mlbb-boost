@@ -1,6 +1,6 @@
 ---
 title: "Expert Gloves MLBB: 500 gold, recipe and effect | MLBB Boost"
-description: "Expert Gloves in Mobile Legends: +30 Adaptive Attack."
+description: "Expert Gloves in Mobile Legends: 500 gold, +30 Adaptive Attack. Builds into Fleeting Time, Winter Crown, Sky Piercer and 1 more."
 canonical: https://boostmlbb.ru/en/items/expert-gloves.html
 language: en
 ---

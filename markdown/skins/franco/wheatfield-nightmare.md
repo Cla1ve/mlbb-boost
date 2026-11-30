@@ -1,6 +1,6 @@
 ---
-title: "Кошмар пшеничного поля (Wheatfield Nightmare) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Кошмар пшеничного поля» (Wheatfield Nightmare) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел 2019 год. Продаётся в магазине обликов за 749 алмазов."
+title: "Кошмар пшеничного поля (Wheatfield Nightmare) — скин Франко в MLBB"
+description: "Скин Франко «Кошмар пшеничного поля» (Wheatfield Nightmare) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел в 2019 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/franco/wheatfield-nightmare.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Wheatfield Nightmare
 Вышел
 
 2019 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

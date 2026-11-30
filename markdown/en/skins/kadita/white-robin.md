@@ -1,6 +1,6 @@
 ---
 title: "White Robin Kadita skin MLBB: price and how to get | MLBB Boost"
-description: "Kadita White Robin skin in Mobile Legends: Exceptional class, Special series, released 11 September 2019. Sold in the skin shop for 749 diamonds."
+description: "Kadita White Robin skin in Mobile Legends: Exceptional class, Special series, released on 11 September 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kadita/white-robin.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 September 2019
+
+[![](/images/heroes/kadita.webp)Kadita build and counters→](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## What the skin changes
 

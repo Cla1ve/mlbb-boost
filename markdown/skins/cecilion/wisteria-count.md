@@ -31,6 +31,8 @@ Wisteria Count
 
 12 февраля 2020
 
+[![](/images/heroes/cecilion.webp)Сесилион: сборка и контрпики→](https://boostmlbb.ru/heroes/cecilion.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

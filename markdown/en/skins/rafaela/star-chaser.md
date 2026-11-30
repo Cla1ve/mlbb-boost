@@ -1,6 +1,6 @@
 ---
 title: "Star Chaser Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Star Chaser skin in Mobile Legends: Common class, Season 18 series, released 2020. Ranked Season 18 reward."
+description: "Rafaela Star Chaser skin in Mobile Legends: Common class, Season 18 series, released on 2020. Ranked Season 18 reward."
 canonical: https://boostmlbb.ru/en/skins/rafaela/star-chaser.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 18 reward.
 Released
 
 2020
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

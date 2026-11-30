@@ -1,6 +1,6 @@
 ---
 title: "Shifting Sand Ixia skin MLBB: price and how to get | MLBB Boost"
-description: "Ixia Shifting Sand skin in Mobile Legends: Common class, released 29 June 2023. Sold in the skin shop for 269 diamonds."
+description: "Ixia Shifting Sand skin in Mobile Legends: Common class, released on 29 June 2023. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/ixia/shifting-sand.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 June 2023
+
+[![](/images/heroes/ixia.webp)Ixia build and counters→](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## What the skin changes
 

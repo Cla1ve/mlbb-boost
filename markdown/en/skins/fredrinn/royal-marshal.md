@@ -1,6 +1,6 @@
 ---
 title: "Royal Marshal Fredrinn skin MLBB: price and how to get | MLBB Boost"
-description: "Fredrinn Royal Marshal skin in Mobile Legends: Exceptional class, StarLight series, released December 2025. StarLight reward for December 2025."
+description: "Fredrinn Royal Marshal skin in Mobile Legends: Exceptional class, StarLight series, released in December 2025. StarLight reward for December 2025."
 canonical: https://boostmlbb.ru/en/skins/fredrinn/royal-marshal.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2025.
 Released
 
 December 2025
+
+[![](/images/heroes/fredrinn.webp)Fredrinn build and counters→](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## What the skin changes
 

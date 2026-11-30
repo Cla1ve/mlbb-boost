@@ -1,6 +1,6 @@
 ---
 title: "Libra Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Libra skin in Mobile Legends: Deluxe class, Zodiac series, released 23 September 2019. Drawn in the Zodiac Summon."
+description: "Lunox Libra skin in Mobile Legends: Deluxe class, Zodiac series, released on 23 September 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/lunox/libra.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 23 September 2019
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

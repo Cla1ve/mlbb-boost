@@ -1,6 +1,6 @@
 ---
-title: "Imperial Champion Lapu-Lapu skin MLBB: price and how to get | MLBB Boost"
-description: "Lapu-Lapu Imperial Champion skin in Mobile Legends: Common class, Elite series, released 2017. Sold in the skin shop for 599 diamonds."
+title: "Imperial Champion Lapu-Lapu skin MLBB: price and how to get"
+description: "Lapu-Lapu Imperial Champion skin in Mobile Legends: Common class, Elite series, released on 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lapu-lapu/imperial-champion.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu build and counters→](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## What the skin changes
 

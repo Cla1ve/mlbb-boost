@@ -31,6 +31,8 @@ Dangerous Love
 
 13 февраля 2019
 
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

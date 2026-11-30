@@ -1,6 +1,6 @@
 ---
 title: "Umbra Bloom Melissa skin MLBB: price and how to get | MLBB Boost"
-description: "Melissa Umbra Bloom skin in Mobile Legends: Exquisite class, Collector series, released 3 April 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Melissa Umbra Bloom skin in Mobile Legends: Exquisite class, Collector series, released on 3 April 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/melissa/umbra-bloom.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 3 April 2025
+
+[![](/images/heroes/melissa.webp)Melissa build and counters→](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ## What the skin changes
 

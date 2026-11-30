@@ -1,6 +1,6 @@
 ---
 title: "Stargazer Cecilion skin MLBB: price and how to get | MLBB Boost"
-description: "Cecilion Stargazer skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2022. StarLight reward for February 2022."
+description: "Cecilion Stargazer skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2022. StarLight reward for February 2022."
 canonical: https://boostmlbb.ru/en/skins/cecilion/stargazer.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2022.
 Released
 
 1 February 2022
+
+[![](/images/heroes/cecilion.webp)Cecilion build and counters→](https://boostmlbb.ru/en/heroes/cecilion.html)
 
 ## What the skin changes
 

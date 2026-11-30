@@ -1,6 +1,6 @@
 ---
 title: "Moto Drifter X.Borg skin MLBB: price and how to get | MLBB Boost"
-description: "X.Borg Moto Drifter skin in Mobile Legends: Common class, Elite series, released 18 February 2023. Sold in the skin shop for 599 diamonds."
+description: "X.Borg Moto Drifter skin in Mobile Legends: Common class, Elite series, released on 18 February 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/x-borg/moto-drifter.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2023
+
+[![](/images/heroes/x-borg.webp)X.Borg build and counters→](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## What the skin changes
 

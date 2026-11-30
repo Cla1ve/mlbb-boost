@@ -1,6 +1,6 @@
 ---
 title: "Celestial Outlaw Sun skin MLBB: price and how to get | MLBB Boost"
-description: "Sun Celestial Outlaw skin in Mobile Legends: Common class, released 2020. First top-up gift in Season 15."
+description: "Sun Celestial Outlaw skin in Mobile Legends: Common class, released on 2020. First top-up gift in Season 15."
 canonical: https://boostmlbb.ru/en/skins/sun/celestial-outlaw.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 15.
 Released
 
 2020
+
+[![](/images/heroes/sun.webp)Sun build and counters→](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## What the skin changes
 

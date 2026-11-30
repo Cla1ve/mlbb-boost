@@ -27,6 +27,8 @@ Starwatcher
 
 5 ноября 2024
 
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
+
 ## Что меняет облик
 
 -   Новая внешность

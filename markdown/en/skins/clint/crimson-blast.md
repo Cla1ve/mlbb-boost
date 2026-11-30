@@ -1,6 +1,6 @@
 ---
 title: "Crimson Blast Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Crimson Blast skin in Mobile Legends: Exquisite class, Collector series, released May 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Clint Crimson Blast skin in Mobile Legends: Exquisite class, Collector series, released in May 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/clint/crimson-blast.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 May 2023
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

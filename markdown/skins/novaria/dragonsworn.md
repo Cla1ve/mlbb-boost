@@ -27,6 +27,8 @@ Dragonsworn
 
 3 сентября 2025
 
+[![](/images/heroes/novaria.webp)Новария: сборка и контрпики→](https://boostmlbb.ru/heroes/novaria.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Избранник Адлау (Adlaw's Chosen) — скин Лапу-Лапу в MLBB | MLBB Boost"
-description: "Скин Лапу-Лапу «Избранник Адлау» (Adlaw's Chosen) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел январь 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Лапу-Лапу «Избранник Адлау» (Adlaw's Chosen) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в январе 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/lapu-lapu/adlaw-s-chosen.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Adlaw's Chosen
 Вышел
 
 январь 2024
+
+[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу: сборка и контрпики→](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## Что меняет облик
 

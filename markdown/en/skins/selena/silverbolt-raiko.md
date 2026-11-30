@@ -1,6 +1,6 @@
 ---
 title: "Silverbolt Raiko Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Silverbolt Raiko skin in Mobile Legends: Grand class, The Aspirants series, released 9 October 2026. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Selena Silverbolt Raiko skin in Mobile Legends: Grand class, The Aspirants series, released on 9 October 2026. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/selena/silverbolt-raiko.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 9 October 2026
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Circus Magician Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Circus Magician skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2022. StarLight reward for December 2022."
+description: "Vexana Circus Magician skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2022. StarLight reward for December 2022."
 canonical: https://boostmlbb.ru/en/skins/vexana/circus-magician.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2022.
 Released
 
 1 December 2022
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

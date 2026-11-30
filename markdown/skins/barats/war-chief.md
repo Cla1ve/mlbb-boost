@@ -27,6 +27,8 @@ War Chief
 
 31 декабря 2022
 
+[![](/images/heroes/barats.webp)Бартс: сборка и контрпики→](https://boostmlbb.ru/heroes/barats.html)
+
 ## Что меняет облик
 
 -   Новая внешность

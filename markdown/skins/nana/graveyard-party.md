@@ -1,6 +1,6 @@
 ---
-title: "Вечеринка на кладбище (Graveyard Party) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Вечеринка на кладбище» (Graveyard Party) в Mobile Legends: класс обычный, серия «Сезон 1», вышел 2016 год. Награда за рейтинговый сезон 1."
+title: "Вечеринка на кладбище (Graveyard Party) — скин Наны в MLBB"
+description: "Скин Наны «Вечеринка на кладбище» (Graveyard Party) в Mobile Legends: класс обычный, серия «Сезон 1», вышел в 2016 году. Награда за рейтинговый сезон 1."
 canonical: https://boostmlbb.ru/skins/nana/graveyard-party.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Graveyard Party
 Вышел
 
 2016 год
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Blitz Attack Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix Blitz Attack skin in Mobile Legends: Common class, Elite series, released 9 September 2021. Sold in the skin shop for 599 diamonds."
+description: "Beatrix Blitz Attack skin in Mobile Legends: Common class, Elite series, released on 9 September 2021. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/beatrix/blitz-attack.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 9 September 2021
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Atomic Pop Eudora Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Atomic Pop Eudora skin in Mobile Legends: Deluxe class, Atomic series, released 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Eudora Atomic Pop Eudora skin in Mobile Legends: Deluxe class, Atomic series, released on 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/eudora/atomic-pop-eudora.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2023
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ Grave Guardian
 
 29 сентября 2017
 
+[![](/images/heroes/grock.webp)Грок: сборка и контрпики→](https://boostmlbb.ru/heroes/grock.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

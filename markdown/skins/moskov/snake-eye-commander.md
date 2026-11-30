@@ -1,5 +1,5 @@
 ---
-title: "Командир Змеиный Глаз (Snake Eye Commander) — скин Москова в MLBB | MLBB Boost"
+title: "Командир Змеиный Глаз (Snake Eye Commander) — скин Москова в MLBB"
 description: "Скин Москова «Командир Змеиный Глаз» (Snake Eye Commander) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 мая 2017. Награда «Звёздного участника» в мае 2017."
 canonical: https://boostmlbb.ru/skins/moskov/snake-eye-commander.html
 language: ru
@@ -26,6 +26,8 @@ Snake Eye Commander
 Вышел
 
 1 мая 2017
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Moon Priestess Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Moon Priestess skin in Mobile Legends: Exceptional class, 5th Anniversary series, released September 2021. Released in the 5th Anniversary event. Limited skins come back in event draws from time to time."
+description: "Miya Moon Priestess skin in Mobile Legends: Exceptional class, 5th Anniversary series, released in September 2021. Released in the 5th Anniversary event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/miya/moon-priestess.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the 5th Anniversary event. Limited skins come back in event draws fr
 Released
 
 September 2021
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

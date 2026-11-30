@@ -1,5 +1,5 @@
 ---
-title: "Сын дикой природы (Son of the Wild) — скин Лапу-Лапу в MLBB | MLBB Boost"
+title: "Сын дикой природы (Son of the Wild) — скин Лапу-Лапу в MLBB"
 description: "Скин Лапу-Лапу «Сын дикой природы» (Son of the Wild) в Mobile Legends: класс обычный, серия «Сезон 28», вышел 31 декабря 2022. Награда за рейтинговый сезон 28."
 canonical: https://boostmlbb.ru/skins/lapu-lapu/son-of-the-wild.html
 language: ru
@@ -26,6 +26,8 @@ Son of the Wild
 Вышел
 
 31 декабря 2022
+
+[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу: сборка и контрпики→](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## Что меняет облик
 

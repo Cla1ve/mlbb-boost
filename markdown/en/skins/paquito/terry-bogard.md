@@ -1,6 +1,6 @@
 ---
 title: "Terry Bogard Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Terry Bogard skin in Mobile Legends: Grand class, KOF series, released 24 April 2024. Released in the MLBB × The King of Fighters event."
+description: "Paquito Terry Bogard skin in Mobile Legends: Grand class, KOF series, released on 24 April 2024. Released in the MLBB × The King of Fighters event."
 canonical: https://boostmlbb.ru/en/skins/paquito/terry-bogard.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × The King of Fighters event.
 Released
 
 24 April 2024
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

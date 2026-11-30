@@ -1,6 +1,6 @@
 ---
 title: "Guns and Roses Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Guns and Roses skin in Mobile Legends: Exceptional class, Valentine series, released 2017. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Clint Guns and Roses skin in Mobile Legends: Exceptional class, Valentine series, released on 2017. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/clint/guns-and-roses.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2017
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
-title: "Twilight Charmer Valentina skin MLBB: price and how to get | MLBB Boost"
-description: "Valentina Twilight Charmer skin in Mobile Legends: Common class, released 25 November 2021. Sold in the skin shop for 269 diamonds."
+title: "Twilight Charmer Valentina skin MLBB: price and how to get"
+description: "Valentina Twilight Charmer skin in Mobile Legends: Common class, released on 25 November 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/valentina/twilight-charmer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 November 2021
+
+[![](/images/heroes/valentina.webp)Valentina build and counters→](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Якша (Yasha) — скин Москова в MLBB | MLBB Boost"
-description: "Скин Москова «Якша» (Yasha) в Mobile Legends: класс обычный, серия «Сезон 7», вышел 2018 год. Награда за рейтинговый сезон 7."
+description: "Скин Москова «Якша» (Yasha) в Mobile Legends: класс обычный, серия «Сезон 7», вышел в 2018 году. Награда за рейтинговый сезон 7."
 canonical: https://boostmlbb.ru/skins/moskov/yasha.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Yasha
 Вышел
 
 2018 год
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

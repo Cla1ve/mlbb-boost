@@ -1,6 +1,6 @@
 ---
 title: "Galaxy Dominator Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes Galaxy Dominator skin in Mobile Legends: Exquisite class, Luckybox series, released . Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Estes Galaxy Dominator skin in Mobile Legends: Exquisite class, Luckybox series, released in . Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/estes/galaxy-dominator.html
 language: en
 ---
@@ -22,6 +22,8 @@ How to get
 Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time.
 
 Released
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Призыватель сикигами (Shikigami Sumonner) — скин Валира в MLBB | MLBB Boost"
+title: "Призыватель сикигами (Shikigami Sumonner) — скин Валира в MLBB"
 description: "Скин Валира «Призыватель сикигами» (Shikigami Sumonner) в Mobile Legends: класс исключительный, серия «Особый», вышел 25 мая 2022. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/valir/shikigami-sumonner.html
 language: ru
@@ -30,6 +30,8 @@ Shikigami Sumonner
 Вышел
 
 25 мая 2022
+
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
 
 ## Что меняет облик
 

@@ -31,6 +31,8 @@ Bass Craze
 
 26 января 2021
 
+[![](/images/heroes/hilda.webp)Хильда: сборка и контрпики→](https://boostmlbb.ru/heroes/hilda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

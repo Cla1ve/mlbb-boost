@@ -1,6 +1,6 @@
 ---
 title: "Sanguine Rose Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Sanguine Rose skin in Mobile Legends: Deluxe class, Epic series, released 29 July 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Vexana Sanguine Rose skin in Mobile Legends: Deluxe class, Epic series, released on 29 July 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vexana/sanguine-rose.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 29 July 2018
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

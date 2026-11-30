@@ -1,6 +1,6 @@
 ---
 title: "Time Wielder Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Time Wielder skin in Mobile Legends: Common class, released 23 July 2021. Sold in the skin shop for 269 diamonds."
+description: "Natan Time Wielder skin in Mobile Legends: Common class, released on 23 July 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natan/time-wielder.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 23 July 2021
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Circus Reverie Cici skin MLBB: price and how to get | MLBB Boost"
-description: "Cici Circus Reverie skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2025. StarLight reward for March 2025."
+description: "Cici Circus Reverie skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2025. StarLight reward for March 2025."
 canonical: https://boostmlbb.ru/en/skins/cici/circus-reverie.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2025.
 Released
 
 1 March 2025
+
+[![](/images/heroes/cici.webp)Cici build and counters→](https://boostmlbb.ru/en/heroes/cici.html)
 
 ## What the skin changes
 

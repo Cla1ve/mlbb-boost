@@ -1,6 +1,6 @@
 ---
 title: "Прорицательница (The Foreseer) — скин Эсмеральды в MLBB | MLBB Boost"
-description: "Скин Эсмеральды «Прорицательница» (The Foreseer) в Mobile Legends: класс грандиозный, серия «Восходящие звёзды», вышел 2023 год. Выходил в событии «Восходящие звёзды». Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Эсмеральды «Прорицательница» (The Foreseer) в Mobile Legends: класс грандиозный, серия «Восходящие звёзды», вышел в 2023 году. Выходил в событии «Восходящие звёзды». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/esmeralda/the-foreseer.html
 language: ru
 ---
@@ -26,6 +26,8 @@ The Foreseer
 Вышел
 
 2023 год
+
+[![](/images/heroes/esmeralda.webp)Эсмеральда: сборка и контрпики→](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ## Что меняет облик
 

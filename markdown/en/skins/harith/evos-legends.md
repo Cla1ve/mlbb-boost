@@ -1,6 +1,6 @@
 ---
 title: "EVOS Legends Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith EVOS Legends skin in Mobile Legends: Deluxe class, Champion series, released 3 April 2025. Esports skin of Champion: it was released in the tournament event."
+description: "Harith EVOS Legends skin in Mobile Legends: Deluxe class, Champion series, released on 3 April 2025. Esports skin of Champion: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/harith/evos-legends.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of Champion: it was released in the tournament event. Limited skins
 Released
 
 3 April 2025
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

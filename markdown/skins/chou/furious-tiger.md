@@ -1,6 +1,6 @@
 ---
 title: "Яростный тигр (Furious Tiger) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Яростный тигр» (Furious Tiger) в Mobile Legends: класс исключительный, серия «Особый», вышел 2018 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Чу «Яростный тигр» (Furious Tiger) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2018 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/chou/furious-tiger.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Furious Tiger
 Вышел
 
 2018 год
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

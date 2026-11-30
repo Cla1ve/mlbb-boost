@@ -1,6 +1,6 @@
 ---
 title: "DianFengYaoGuai MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "DianFengYaoGuai на M8 по Mobile Legends: состав (FishGod, ZERROO, zaoshui, Yione, Loong), расписание и результаты матчей, любимые герои по линиям, титулы — MLBB China Masters 2025 Season 1."
+description: "DianFengYaoGuai на M8 по Mobile Legends: состав (FishGod, ZERROO, zaoshui, Yione, Loong), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/dianfengyaoguai.html
 language: ru
 ---

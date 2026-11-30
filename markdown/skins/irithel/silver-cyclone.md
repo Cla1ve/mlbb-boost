@@ -31,6 +31,8 @@ Silver Cyclone
 
 11 августа 2017
 
+[![](/images/heroes/irithel.webp)Иритель: сборка и контрпики→](https://boostmlbb.ru/heroes/irithel.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

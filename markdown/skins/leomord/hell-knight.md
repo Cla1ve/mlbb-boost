@@ -31,6 +31,8 @@ Hell Knight
 
 22 февраля 2022
 
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

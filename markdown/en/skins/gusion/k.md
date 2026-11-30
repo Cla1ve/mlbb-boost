@@ -1,6 +1,6 @@
 ---
 title: "K' Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion K' skin in Mobile Legends: Grand class, KOF series, released 24 April 2024. Released in the MLBB × KOF collaboration event. Limited skins come back in event draws from time to time."
+description: "Gusion K' skin in Mobile Legends: Grand class, KOF series, released on 24 April 2024. Released in the MLBB × KOF collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gusion/k.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × KOF collaboration event. Limited skins come back in even
 Released
 
 24 April 2024
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

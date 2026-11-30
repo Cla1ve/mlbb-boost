@@ -1,6 +1,6 @@
 ---
 title: "Yasha Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Yasha skin in Mobile Legends: Common class, Season 7 series, released 2018. Ranked Season 7 reward."
+description: "Moskov Yasha skin in Mobile Legends: Common class, Season 7 series, released on 2018. Ranked Season 7 reward."
 canonical: https://boostmlbb.ru/en/skins/moskov/yasha.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 7 reward.
 Released
 
 2018
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

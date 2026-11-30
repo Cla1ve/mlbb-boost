@@ -1,6 +1,6 @@
 ---
 title: "Astral Muse Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Astral Muse skin in Mobile Legends: Exceptional class, AS 2024 series, released 3 April 2025. Esports skin of AS 2024: it was released in the tournament event."
+description: "Esmeralda Astral Muse skin in Mobile Legends: Exceptional class, AS 2024 series, released on 3 April 2025. Esports skin of AS 2024: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/astral-muse.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of AS 2024: it was released in the tournament event. Limited skins 
 Released
 
 3 April 2025
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

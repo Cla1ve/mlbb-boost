@@ -1,6 +1,6 @@
 ---
 title: "Angelic Agent Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Angelic Agent skin in Mobile Legends: Supreme class, Legend series, released 2 November 2019. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
+description: "Lesley Angelic Agent skin in Mobile Legends: Supreme class, Legend series, released on 2 November 2019. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lesley/angelic-agent.html
 language: en
 ---
@@ -24,6 +24,8 @@ Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in ev
 Released
 
 2 November 2019
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

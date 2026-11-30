@@ -1,6 +1,6 @@
 ---
 title: "Demon Hunter Sword MLBB: 2,180 gold, recipe and effect | MLBB Boost"
-description: "Demon Hunter Sword in Mobile Legends: +35 Physical Attack, +20% Attack Speed. Unique passive Engulf. Builds from Regular Spear, Vampire Mallet and Knife. Built by Obsidia, Claude and Sun."
+description: "Demon Hunter Sword in Mobile Legends: 2,180 gold, +35 Physical Attack, +20% Attack Speed. Builds from Regular Spear, Vampire Mallet and Knife."
 canonical: https://boostmlbb.ru/en/items/demon-hunter-sword.html
 language: en
 ---

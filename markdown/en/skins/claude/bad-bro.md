@@ -1,6 +1,6 @@
 ---
 title: "Bad Bro Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Bad Bro skin in Mobile Legends: Grand class, Sanrio series, released 5 March 2020. Released in the MLBB × Sanrio collaboration event. Limited skins come back in event draws from time to time."
+description: "Claude Bad Bro skin in Mobile Legends: Grand class, Sanrio series, released on 5 March 2020. Released in the MLBB × Sanrio collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/claude/bad-bro.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Sanrio collaboration event. Limited skins come back in e
 Released
 
 5 March 2020
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

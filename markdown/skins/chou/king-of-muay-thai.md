@@ -1,6 +1,6 @@
 ---
 title: "Король муай-тай (King of Muay Thai) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Король муай-тай» (King of Muay Thai) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Чу «Король муай-тай» (King of Muay Thai) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/chou/king-of-muay-thai.html
 language: ru
 ---
@@ -30,6 +30,8 @@ King of Muay Thai
 Вышел
 
 2017 год
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

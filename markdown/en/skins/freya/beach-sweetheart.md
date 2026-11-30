@@ -1,6 +1,6 @@
 ---
 title: "Beach Sweetheart Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya Beach Sweetheart skin in Mobile Legends: Exceptional class, Summer series, released 2017. Sold in the skin shop for 749 diamonds."
+description: "Freya Beach Sweetheart skin in Mobile Legends: Exceptional class, Summer series, released on 2017. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/freya/beach-sweetheart.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

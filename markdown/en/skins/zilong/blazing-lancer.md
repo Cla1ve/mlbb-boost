@@ -1,6 +1,6 @@
 ---
 title: "Blazing Lancer Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Blazing Lancer skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Zilong Blazing Lancer skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zilong/blazing-lancer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

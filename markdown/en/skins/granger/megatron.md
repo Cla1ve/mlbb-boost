@@ -1,6 +1,6 @@
 ---
 title: "Megatron Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Megatron skin in Mobile Legends: Grand class, Transformers series, released 18 February 2023. Released in the MLBB × Transformers event."
+description: "Granger Megatron skin in Mobile Legends: Grand class, Transformers series, released on 18 February 2023. Released in the MLBB × Transformers event."
 canonical: https://boostmlbb.ru/en/skins/granger/megatron.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Transformers event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

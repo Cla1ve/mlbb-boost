@@ -31,6 +31,8 @@ Wave Strider
 
 7 мая 2024
 
+[![](/images/heroes/khaleed.webp)Халид: сборка и контрпики→](https://boostmlbb.ru/heroes/khaleed.html)
+
 ## Что меняет облик
 
 -   Новая внешность

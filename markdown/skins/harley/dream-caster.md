@@ -1,6 +1,6 @@
 ---
 title: "Заклинатель снов (Dream Caster) — скин Харли в MLBB | MLBB Boost"
-description: "Скин Харли «Заклинатель снов» (Dream Caster) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел октябрь 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Харли «Заклинатель снов» (Dream Caster) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в октябре 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/harley/dream-caster.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Dream Caster
 Вышел
 
 октябрь 2021
+
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
 
 ## Что меняет облик
 

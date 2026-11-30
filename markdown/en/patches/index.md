@@ -1,5 +1,5 @@
 ---
-title: "MLBB patch 2.2.23: update notes, buffs, nerfs and test server | MLBB Boost"
+title: "MLBB patch 2.2.23: update notes, buffs, nerfs and test server"
 description: "The current Mobile Legends patch is 2.2.23 (November 11, 2026): who was buffed and nerfed, plus what the test server brings next."
 canonical: https://boostmlbb.ru/en/patches/
 language: en

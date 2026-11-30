@@ -1,6 +1,6 @@
 ---
 title: "Steam Glider Alice skin MLBB: price and how to get | MLBB Boost"
-description: "Alice Steam Glider skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2019. StarLight reward for February 2019."
+description: "Alice Steam Glider skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2019. StarLight reward for February 2019."
 canonical: https://boostmlbb.ru/en/skins/alice/steam-glider.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2019.
 Released
 
 1 February 2019
+
+[![](/images/heroes/alice.webp)Alice build and counters→](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## What the skin changes
 

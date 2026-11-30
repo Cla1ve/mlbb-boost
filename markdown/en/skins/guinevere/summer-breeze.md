@@ -1,6 +1,6 @@
 ---
 title: "Summer Breeze Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Summer Breeze skin in Mobile Legends: Exceptional class, Summer series, released 16 March 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Guinevere Summer Breeze skin in Mobile Legends: Exceptional class, Summer series, released on 16 March 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/guinevere/summer-breeze.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 16 March 2024
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

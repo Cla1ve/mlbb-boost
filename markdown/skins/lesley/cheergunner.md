@@ -31,6 +31,8 @@ Cheergunner
 
 2 июня 2018
 
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Eastern Warrior Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Eastern Warrior skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2017. StarLight reward for June 2017."
+description: "Zilong Eastern Warrior skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2017. StarLight reward for June 2017."
 canonical: https://boostmlbb.ru/en/skins/zilong/eastern-warrior.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2017.
 Released
 
 1 June 2017
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

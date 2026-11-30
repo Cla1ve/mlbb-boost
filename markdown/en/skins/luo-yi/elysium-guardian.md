@@ -1,6 +1,6 @@
 ---
 title: "Elysium Guardian Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Elysium Guardian skin in Mobile Legends: Exquisite class, Collector series, released 8 July 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Luo Yi Elysium Guardian skin in Mobile Legends: Exquisite class, Collector series, released on 8 July 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/elysium-guardian.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 8 July 2022
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

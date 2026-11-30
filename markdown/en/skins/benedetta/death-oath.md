@@ -1,6 +1,6 @@
 ---
 title: "Death Oath Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Death Oath skin in Mobile Legends: Exquisite class, Collector series, released 5 July 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Benedetta Death Oath skin in Mobile Legends: Exquisite class, Collector series, released on 5 July 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/benedetta/death-oath.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 5 July 2021
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ Bardic Whisper
 
 23 апреля 2019
 
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

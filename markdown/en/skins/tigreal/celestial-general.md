@@ -1,6 +1,6 @@
 ---
 title: "Celestial General Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Celestial General skin in Mobile Legends, Collector series, released March 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Tigreal Celestial General skin in Mobile Legends, Collector series, released in March 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/tigreal/celestial-general.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 March 2026
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## All Tigreal skins [9](https://boostmlbb.ru/en/skins/tigreal.html)
 

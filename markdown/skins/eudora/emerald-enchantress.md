@@ -1,6 +1,6 @@
 ---
-title: "Изумрудная чародейка (Emerald Enchantress) — скин Эйдоры в MLBB | MLBB Boost"
-description: "Скин Эйдоры «Изумрудная чародейка» (Emerald Enchantress) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2017 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Изумрудная чародейка (Emerald Enchantress) — скин Эйдоры в MLBB"
+description: "Скин Эйдоры «Изумрудная чародейка» (Emerald Enchantress) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2017 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/eudora/emerald-enchantress.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Emerald Enchantress
 Вышел
 
 2017 год
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Новый барон (New Baron) — скин Горда в MLBB | MLBB Boost"
-description: "Скин Горда «Новый барон» (New Baron) в Mobile Legends: класс обычный, серия «Сезон 21», вышел 2021 год. Награда за рейтинговый сезон 21."
+description: "Скин Горда «Новый барон» (New Baron) в Mobile Legends: класс обычный, серия «Сезон 21», вышел в 2021 году. Награда за рейтинговый сезон 21."
 canonical: https://boostmlbb.ru/skins/gord/new-baron.html
 language: ru
 ---
@@ -26,6 +26,8 @@ New Baron
 Вышел
 
 2021 год
+
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
 
 ## Что меняет облик
 

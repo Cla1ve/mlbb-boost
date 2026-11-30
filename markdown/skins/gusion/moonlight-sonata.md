@@ -31,6 +31,8 @@ Moonlight Sonata
 
 17 апреля 2018
 
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

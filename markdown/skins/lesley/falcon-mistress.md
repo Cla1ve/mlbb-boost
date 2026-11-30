@@ -1,6 +1,6 @@
 ---
-title: "Повелительница соколов (Falcon Mistress) — скин Лесли в MLBB | MLBB Boost"
-description: "Скин Лесли «Повелительница соколов» (Falcon Mistress) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел ноябрь 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+title: "Повелительница соколов (Falcon Mistress) — скин Лесли в MLBB"
+description: "Скин Лесли «Повелительница соколов» (Falcon Mistress) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в ноябре 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/lesley/falcon-mistress.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Falcon Mistress
 Вышел
 
 ноябрь 2021
+
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
 
 ## Что меняет облик
 

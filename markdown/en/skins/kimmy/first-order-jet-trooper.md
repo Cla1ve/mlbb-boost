@@ -1,6 +1,6 @@
 ---
-title: "First Order Jet Trooper Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy First Order Jet Trooper skin in Mobile Legends: Grand class, Star Wars series, released 18 February 2023. Released in the MLBB × Star Wars event."
+title: "First Order Jet Trooper Kimmy skin MLBB: price and how to get"
+description: "Kimmy First Order Jet Trooper skin in Mobile Legends: Grand class, Star Wars series, released on 18 February 2023. Released in the MLBB × Star Wars event."
 canonical: https://boostmlbb.ru/en/skins/kimmy/first-order-jet-trooper.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Star Wars event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## What the skin changes
 

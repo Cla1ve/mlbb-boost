@@ -1,6 +1,6 @@
 ---
-title: "Doomsday Terminator Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Doomsday Terminator skin in Mobile Legends: Common class, Elite series, released 3 September 2019. Sold in the skin shop for 599 diamonds."
+title: "Doomsday Terminator Granger skin MLBB: price and how to get"
+description: "Granger Doomsday Terminator skin in Mobile Legends: Common class, Elite series, released on 3 September 2019. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/granger/doomsday-terminator.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 September 2019
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Повелитель демонов (Demonlord) — скин Валира в MLBB | MLBB Boost"
-description: "Скин Валира «Повелитель демонов» (Demonlord) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел январь 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Валира «Повелитель демонов» (Demonlord) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в январе 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/valir/demonlord.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Demonlord
 Вышел
 
 январь 2021
+
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
 
 ## Что меняет облик
 

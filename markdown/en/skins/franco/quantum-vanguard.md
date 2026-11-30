@@ -1,6 +1,6 @@
 ---
 title: "Quantum Vanguard Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Quantum Vanguard skin in Mobile Legends: Exceptional class, MPL series, released 9 August 2024. Sold in the skin shop for 749 diamonds."
+description: "Franco Quantum Vanguard skin in Mobile Legends: Exceptional class, MPL series, released on 9 August 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/franco/quantum-vanguard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 9 August 2024
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ SPARKLE Melissa
 
 16 марта 2024
 
+[![](/images/heroes/melissa.webp)Мелисса: сборка и контрпики→](https://boostmlbb.ru/heroes/melissa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

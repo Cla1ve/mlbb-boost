@@ -1,6 +1,6 @@
 ---
 title: "Jungle Ranger Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Jungle Ranger skin in Mobile Legends: Common class, released 30 September 2020. Price at release: 50 diamonds. Not sold in the shop now: it comes back only in events. First top-up gift in Season 18."
+description: "Miya Jungle Ranger skin in Mobile Legends: Common class, released on 30 September 2020. Price at release: 50 diamonds. Not sold in the shop now: it comes back only in events. First top-up gift in Season 18."
 canonical: https://boostmlbb.ru/en/skins/miya/jungle-ranger.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 30 September 2020
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

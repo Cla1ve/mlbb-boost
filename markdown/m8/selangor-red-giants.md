@@ -1,6 +1,6 @@
 ---
-title: "Selangor Red Giants MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Selangor Red Giants на M8 по Mobile Legends: состав (Kramm, Sekys, Unii, Stormie, Innocent), расписание и результаты матчей, любимые герои по линиям, титулы — MPL Malaysia Season 18, MPL Malaysia Season 17."
+title: "Selangor Red Giants MLBB: состав, матчи на M8 и результаты"
+description: "Selangor Red Giants на M8 по Mobile Legends: состав (Kramm, Sekys, Unii, Stormie, Innocent), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/selangor-red-giants.html
 language: ru
 ---

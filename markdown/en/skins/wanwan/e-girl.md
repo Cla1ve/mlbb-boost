@@ -1,6 +1,6 @@
 ---
 title: "E-girl Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan E-girl skin in Mobile Legends: Exceptional class, MPL series, released 7 July 2021. Sold in the skin shop for 749 diamonds."
+description: "Wanwan E-girl skin in Mobile Legends: Exceptional class, MPL series, released on 7 July 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/wanwan/e-girl.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 July 2021
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

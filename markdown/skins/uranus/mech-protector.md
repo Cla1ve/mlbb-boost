@@ -1,5 +1,5 @@
 ---
-title: "Механический защитник (Mech Protector) — скин Урануса в MLBB | MLBB Boost"
+title: "Механический защитник (Mech Protector) — скин Урануса в MLBB"
 description: "Скин Урануса «Механический защитник» (Mech Protector) в Mobile Legends: класс исключительный, серия «Rising», вышел 1 апреля 2019. Награда турнира MLBB Rising Open."
 canonical: https://boostmlbb.ru/skins/uranus/mech-protector.html
 language: ru
@@ -26,6 +26,8 @@ Mech Protector
 Вышел
 
 1 апреля 2019
+
+[![](/images/heroes/uranus.webp)Уранус: сборка и контрпики→](https://boostmlbb.ru/heroes/uranus.html)
 
 ## Что меняет облик
 

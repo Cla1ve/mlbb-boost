@@ -27,6 +27,8 @@ Dragon's Maw
 
 21 декабря 2024
 
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
+
 ## Что меняет облик
 
 -   Новая внешность

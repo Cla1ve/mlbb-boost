@@ -1,6 +1,6 @@
 ---
 title: "Глаза вечности (Eyes of Eternity) — скин Люнокс в MLBB | MLBB Boost"
-description: "Скин Люнокс «Глаза вечности» (Eyes of Eternity) в Mobile Legends: класс делюкс, серия «Эпический», вышел сентябрь 2019. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Люнокс «Глаза вечности» (Eyes of Eternity) в Mobile Legends: класс делюкс, серия «Эпический», вышел в сентябре 2019. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/lunox/eyes-of-eternity.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Eyes of Eternity
 Вышел
 
 сентябрь 2019
+
+[![](/images/heroes/lunox.webp)Люнокс: сборка и контрпики→](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Что меняет облик
 

@@ -27,6 +27,8 @@ Operator CL
 
 1 января 2022
 
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
+
 ## Что меняет облик
 
 -   Новая внешность

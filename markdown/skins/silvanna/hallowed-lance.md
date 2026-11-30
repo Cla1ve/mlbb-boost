@@ -31,6 +31,8 @@ Hallowed Lance
 
 17 декабря 2019
 
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

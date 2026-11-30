@@ -1,6 +1,6 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 2020 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Рождественский карнавал (Christmas Carnival) — скин Фанни в MLBB"
+description: "Скин Фанни «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел в 2020 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/fanny/christmas-carnival.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Christmas Carnival
 Вышел
 
 2020 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

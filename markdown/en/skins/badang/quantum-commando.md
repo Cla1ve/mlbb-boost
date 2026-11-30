@@ -1,6 +1,6 @@
 ---
 title: "Quantum Commando Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Quantum Commando skin in Mobile Legends: Exceptional class, MPL series, released 6 September 2026. Sold in the skin shop for 749 diamonds."
+description: "Badang Quantum Commando skin in Mobile Legends: Exceptional class, MPL series, released on 6 September 2026. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/badang/quantum-commando.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 September 2026
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

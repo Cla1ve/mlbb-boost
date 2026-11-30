@@ -31,6 +31,8 @@ Elite Warrior
 
 11 августа 2017
 
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

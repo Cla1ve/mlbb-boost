@@ -1,6 +1,6 @@
 ---
 title: "Earth's Mightiest Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Earth's Mightiest skin in Mobile Legends: Exceptional class, MSC 2021 series, released 16 March 2024. Esports skin of MSC 2021: it was released in the tournament event."
+description: "Claude Earth's Mightiest skin in Mobile Legends: Exceptional class, MSC 2021 series, released on 16 March 2024. Esports skin of MSC 2021: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/claude/earth-s-mightiest.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MSC 2021: it was released in the tournament event. Limited skins
 Released
 
 16 March 2024
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

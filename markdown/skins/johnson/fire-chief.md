@@ -1,6 +1,6 @@
 ---
 title: "Начальник пожарных (Fire Chief) — скин Джонсона в MLBB | MLBB Boost"
-description: "Скин Джонсона «Начальник пожарных» (Fire Chief) в Mobile Legends: класс обычный, вышел 2017 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Джонсона «Начальник пожарных» (Fire Chief) в Mobile Legends: класс обычный, вышел в 2017 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/johnson/fire-chief.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Fire Chief
 Вышел
 
 2017 год
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

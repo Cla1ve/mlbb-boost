@@ -1,6 +1,6 @@
 ---
 title: "Twilight Star Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Twilight Star skin in Mobile Legends: Grand class, The Aspirants series, released 3 October 2025. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Vexana Twilight Star skin in Mobile Legends: Grand class, The Aspirants series, released on 3 October 2025. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vexana/twilight-star.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 3 October 2025
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

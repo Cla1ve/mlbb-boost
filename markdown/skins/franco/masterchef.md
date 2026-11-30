@@ -1,6 +1,6 @@
 ---
 title: "Шеф-повар (Masterchef) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Шеф-повар» (Masterchef) в Mobile Legends: класс исключительный, серия «Особый», вышел 2016 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Франко «Шеф-повар» (Masterchef) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2016 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/franco/masterchef.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Masterchef
 Вышел
 
 2016 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

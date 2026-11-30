@@ -27,6 +27,8 @@ Tesla Maniac
 
 7 ноября 2020
 
+[![](/images/heroes/x-borg.webp)Икс.Борг: сборка и контрпики→](https://boostmlbb.ru/heroes/x-borg.html)
+
 ## Что меняет облик
 
 -   Новая внешность

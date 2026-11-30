@@ -1,6 +1,6 @@
 ---
 title: "Dragon Armor Masha skin MLBB: price and how to get | MLBB Boost"
-description: "Masha Dragon Armor skin in Mobile Legends: Deluxe class, Dragon Tamer series, released 21 June 2020. Sold in the skin shop for 899 diamonds."
+description: "Masha Dragon Armor skin in Mobile Legends: Deluxe class, Dragon Tamer series, released on 21 June 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/masha/dragon-armor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 June 2020
+
+[![](/images/heroes/masha.webp)Masha build and counters→](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## What the skin changes
 

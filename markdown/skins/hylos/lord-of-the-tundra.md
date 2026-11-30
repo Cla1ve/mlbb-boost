@@ -31,6 +31,8 @@ Lord of the Tundra
 
 18 декабря 2025
 
+[![](/images/heroes/hylos.webp)Хилос: сборка и контрпики→](https://boostmlbb.ru/heroes/hylos.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -31,6 +31,8 @@ Soul Huntress
 
 17 августа 2025
 
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

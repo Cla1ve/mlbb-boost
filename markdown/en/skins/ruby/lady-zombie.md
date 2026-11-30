@@ -1,6 +1,6 @@
 ---
 title: "Lady Zombie Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Lady Zombie skin in Mobile Legends: Exquisite class, Luckybox series, released 5 November 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Ruby Lady Zombie skin in Mobile Legends: Exquisite class, Luckybox series, released on 5 November 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ruby/lady-zombie.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 5 November 2019
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released 2016. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Eudora Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released on 2016. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/eudora/christmas-carnival.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2016
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

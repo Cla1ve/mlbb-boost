@@ -1,6 +1,6 @@
 ---
 title: "Fist of Glory Paquito skin MLBB: price and how to get | MLBB Boost"
-description: "Paquito Fist of Glory skin in Mobile Legends: Deluxe class, Finals MVP series, released 19 September 2024. Esports skin of Finals MVP: it was released in the tournament event."
+description: "Paquito Fist of Glory skin in Mobile Legends: Deluxe class, Finals MVP series, released on 19 September 2024. Esports skin of Finals MVP: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/paquito/fist-of-glory.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of Finals MVP: it was released in the tournament event. Limited ski
 Released
 
 19 September 2024
+
+[![](/images/heroes/paquito.webp)Paquito build and counters→](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ## What the skin changes
 

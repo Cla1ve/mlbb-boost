@@ -1,6 +1,6 @@
 ---
 title: "Commandment Kaja skin MLBB: price and how to get | MLBB Boost"
-description: "Kaja Commandment skin in Mobile Legends: Common class, released 25 April 2018. Sold in the skin shop for 269 diamonds."
+description: "Kaja Commandment skin in Mobile Legends: Common class, released on 25 April 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kaja/commandment.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 April 2018
+
+[![](/images/heroes/kaja.webp)Kaja build and counters→](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## What the skin changes
 

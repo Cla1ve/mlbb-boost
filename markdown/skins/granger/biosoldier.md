@@ -27,6 +27,8 @@ Biosoldier
 
 1 мая 2020
 
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
+
 ## Что меняет облик
 
 -   Новая внешность

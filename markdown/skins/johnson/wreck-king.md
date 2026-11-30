@@ -1,6 +1,6 @@
 ---
 title: "Король крушения (Wreck King) — скин Джонсона в MLBB | MLBB Boost"
-description: "Скин Джонсона «Король крушения» (Wreck King) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2019 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Джонсона «Король крушения» (Wreck King) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2019 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/johnson/wreck-king.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Wreck King
 Вышел
 
 2019 год
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

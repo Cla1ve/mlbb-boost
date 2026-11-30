@@ -27,6 +27,8 @@ Hawk-eyed Sniper
 
 21 ноября 2021
 
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

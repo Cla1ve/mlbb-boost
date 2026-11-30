@@ -27,6 +27,8 @@ Wavebreaker
 
 18 декабря 2025
 
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син: сборка и контрпики→](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+
 ## Что меняет облик
 
 -   Новая внешность

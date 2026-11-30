@@ -1,6 +1,6 @@
 ---
 title: "Jungle Watcher Hylos skin MLBB: price and how to get | MLBB Boost"
-description: "Hylos Jungle Watcher skin in Mobile Legends: Common class, Season 13 series, released 21 September 2019. Ranked Season 13 reward."
+description: "Hylos Jungle Watcher skin in Mobile Legends: Common class, Season 13 series, released on 21 September 2019. Ranked Season 13 reward."
 canonical: https://boostmlbb.ru/en/skins/hylos/jungle-watcher.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 13 reward.
 Released
 
 21 September 2019
+
+[![](/images/heroes/hylos.webp)Hylos build and counters→](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## What the skin changes
 

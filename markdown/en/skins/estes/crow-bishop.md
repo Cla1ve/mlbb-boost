@@ -1,6 +1,6 @@
 ---
 title: "Crow Bishop Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes Crow Bishop skin in Mobile Legends: Exceptional class, Special series, released January 2020. Sold in the skin shop for 749 diamonds."
+description: "Estes Crow Bishop skin in Mobile Legends: Exceptional class, Special series, released in January 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/estes/crow-bishop.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 January 2020
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

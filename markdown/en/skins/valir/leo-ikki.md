@@ -1,6 +1,6 @@
 ---
 title: "Leo Ikki Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Leo Ikki skin in Mobile Legends: Grand class, Saint Seiya series, released 24 October 2022. Released in the MLBB × Saint Seiya collaboration event. Limited skins come back in event draws from time to time."
+description: "Valir Leo Ikki skin in Mobile Legends: Grand class, Saint Seiya series, released on 24 October 2022. Released in the MLBB × Saint Seiya collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/valir/leo-ikki.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Saint Seiya collaboration event. Limited skins come back
 Released
 
 24 October 2022
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

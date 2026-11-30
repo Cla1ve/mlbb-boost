@@ -1,6 +1,6 @@
 ---
 title: "Страж замка (Castle Guard) — скин Грока в MLBB | MLBB Boost"
-description: "Скин Грока «Страж замка» (Castle Guard) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Грока «Страж замка» (Castle Guard) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/grock/castle-guard.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Castle Guard
 Вышел
 
 2018 год
+
+[![](/images/heroes/grock.webp)Грок: сборка и контрпики→](https://boostmlbb.ru/heroes/grock.html)
 
 ## Что меняет облик
 

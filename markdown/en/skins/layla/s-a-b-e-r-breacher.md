@@ -1,6 +1,6 @@
 ---
 title: "S.A.B.E.R. Breacher Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla S.A.B.E.R. Breacher skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released 2018. Sold in the skin shop for 899 diamonds."
+description: "Layla S.A.B.E.R. Breacher skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released on 2018. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/layla/s-a-b-e-r-breacher.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

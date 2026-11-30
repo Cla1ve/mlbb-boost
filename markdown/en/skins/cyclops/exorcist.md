@@ -1,6 +1,6 @@
 ---
 title: "Exorcist Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Exorcist skin in Mobile Legends: Common class, released 2017. Sold in the skin shop for 269 diamonds."
+description: "Cyclops Exorcist skin in Mobile Legends: Common class, released on 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cyclops/exorcist.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

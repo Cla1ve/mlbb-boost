@@ -1,6 +1,6 @@
 ---
 title: "Boots MLBB: 250 gold, recipe and effect | MLBB Boost"
-description: "Boots in Mobile Legends: +20 Movement Speed."
+description: "Boots in Mobile Legends: 250 gold, +20 Movement Speed. Builds into Demon Boots, Warrior Boots, Rapid Boots and 4 more."
 canonical: https://boostmlbb.ru/en/items/boots.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Cursed Shackle Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Cursed Shackle skin in Mobile Legends: Common class, Season 12 series, released 19 June 2019. Ranked Season 12 reward."
+description: "Vexana Cursed Shackle skin in Mobile Legends: Common class, Season 12 series, released on 19 June 2019. Ranked Season 12 reward."
 canonical: https://boostmlbb.ru/en/skins/vexana/cursed-shackle.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 12 reward.
 Released
 
 19 June 2019
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Ice Queen Wand MLBB: 2,040 gold, recipe and effect | MLBB Boost"
-description: "Ice Queen Wand in Mobile Legends: +60 Magic Power, +10% Spell Vamp, +300 HP. Unique passive Ice Bound. Builds from Exotic Veil, Mystic Container and Mystery Codex. Built by Zhuxin, Valir and Yve."
+description: "Ice Queen Wand in Mobile Legends: 2,040 gold, +60 Magic Power, +10% Spell Vamp, +300 HP. Builds from Exotic Veil, Mystic Container and Mystery Codex."
 canonical: https://boostmlbb.ru/en/items/ice-queen-wand.html
 language: en
 ---

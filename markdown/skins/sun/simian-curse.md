@@ -27,6 +27,8 @@ Simian Curse
 
 1 июля 2021
 
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
+
 ## Что меняет облик
 
 -   Новая внешность

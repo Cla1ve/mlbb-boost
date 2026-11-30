@@ -1,6 +1,6 @@
 ---
 title: "Kaminari Kaja skin MLBB: price and how to get | MLBB Boost"
-description: "Kaja Kaminari skin in Mobile Legends: Exceptional class, StarLight series, released 8 June 2019. StarLight reward for June 2019."
+description: "Kaja Kaminari skin in Mobile Legends: Exceptional class, StarLight series, released on 8 June 2019. StarLight reward for June 2019."
 canonical: https://boostmlbb.ru/en/skins/kaja/kaminari.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2019.
 Released
 
 8 June 2019
+
+[![](/images/heroes/kaja.webp)Kaja build and counters→](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Манящая мистика (Alluring Mystique) — скин Сильваны в MLBB | MLBB Boost"
+title: "Манящая мистика (Alluring Mystique) — скин Сильваны в MLBB"
 description: "Скин Сильваны «Манящая мистика» (Alluring Mystique) в Mobile Legends: класс делюкс, серия «День святого Валентина», вышел 13 февраля 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/silvanna/alluring-mystique.html
 language: ru
@@ -26,6 +26,8 @@ Alluring Mystique
 Вышел
 
 13 февраля 2024
+
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Что меняет облик
 

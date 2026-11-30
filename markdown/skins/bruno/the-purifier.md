@@ -1,6 +1,6 @@
 ---
 title: "Очиститель (The Purifier) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Очиститель» (The Purifier) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел ноябрь 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Бруно «Очиститель» (The Purifier) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в ноябре 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/bruno/the-purifier.html
 language: ru
 ---
@@ -26,6 +26,8 @@ The Purifier
 Вышел
 
 ноябрь 2026
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
-title: "S.A.B.E.R. Automata Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson S.A.B.E.R. Automata skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released 2018. Sold in the skin shop for 899 diamonds."
+title: "S.A.B.E.R. Automata Johnson skin MLBB: price and how to get"
+description: "Johnson S.A.B.E.R. Automata skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released on 2018. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/johnson/s-a-b-e-r-automata.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

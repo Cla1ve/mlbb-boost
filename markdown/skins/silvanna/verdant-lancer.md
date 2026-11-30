@@ -27,6 +27,8 @@ Verdant Lancer
 
 1 июля 2024
 
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
+
 ## Что меняет облик
 
 -   Новая внешность

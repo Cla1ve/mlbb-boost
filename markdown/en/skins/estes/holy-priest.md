@@ -1,6 +1,6 @@
 ---
 title: "Holy Priest Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes Holy Priest skin in Mobile Legends: Common class, released 2017. Sold in the skin shop for 269 diamonds."
+description: "Estes Holy Priest skin in Mobile Legends: Common class, released on 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/estes/holy-priest.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

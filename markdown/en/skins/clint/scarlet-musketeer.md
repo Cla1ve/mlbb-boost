@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Musketeer Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Scarlet Musketeer skin in Mobile Legends: Common class, released 16 September 2026. Sold in the skin shop for 269 diamonds."
+description: "Clint Scarlet Musketeer skin in Mobile Legends: Common class, released on 16 September 2026. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/clint/scarlet-musketeer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 September 2026
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

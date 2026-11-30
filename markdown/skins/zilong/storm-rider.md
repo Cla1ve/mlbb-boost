@@ -1,6 +1,6 @@
 ---
 title: "Всадник бури (Storm Rider) — скин Зилонга в MLBB | MLBB Boost"
-description: "Скин Зилонга «Всадник бури» (Storm Rider) в Mobile Legends: класс исключительный, серия «Фестиваль 5.15», вышел 2022 год. Выходил в событии «Фестиваль 5.15». Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Зилонга «Всадник бури» (Storm Rider) в Mobile Legends: класс исключительный, серия «Фестиваль 5.15», вышел в 2022 году. Выходил в событии «Фестиваль 5.15». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/zilong/storm-rider.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Storm Rider
 Вышел
 
 2022 год
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

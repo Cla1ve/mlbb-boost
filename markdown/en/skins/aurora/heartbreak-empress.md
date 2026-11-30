@@ -1,6 +1,6 @@
 ---
 title: "Heartbreak Empress Aurora skin MLBB: price and how to get | MLBB Boost"
-description: "Aurora Heartbreak Empress skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2017. StarLight reward for October 2017."
+description: "Aurora Heartbreak Empress skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2017. StarLight reward for October 2017."
 canonical: https://boostmlbb.ru/en/skins/aurora/heartbreak-empress.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2017.
 Released
 
 1 October 2017
+
+[![](/images/heroes/aurora.webp)Aurora build and counters→](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## What the skin changes
 

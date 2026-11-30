@@ -1,6 +1,6 @@
 ---
 title: "Grim Strangler Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Grim Strangler skin in Mobile Legends: Exceptional class, Special series, released 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Natalia Grim Strangler skin in Mobile Legends: Exceptional class, Special series, released on 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/natalia/grim-strangler.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2020
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

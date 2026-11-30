@@ -27,6 +27,8 @@ Cursed Shackle
 
 19 июня 2019
 
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
+
 ## Что меняет облик
 
 -   Новая внешность

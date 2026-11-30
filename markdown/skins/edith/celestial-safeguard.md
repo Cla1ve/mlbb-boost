@@ -1,5 +1,5 @@
 ---
-title: "Небесная защитница (Celestial Safeguard) — скин Эдит в MLBB | MLBB Boost"
+title: "Небесная защитница (Celestial Safeguard) — скин Эдит в MLBB"
 description: "Скин Эдит «Небесная защитница» (Celestial Safeguard) в Mobile Legends: класс обычный, вышел 24 декабря 2021. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/edith/celestial-safeguard.html
 language: ru
@@ -30,6 +30,8 @@ Celestial Safeguard
 Вышел
 
 24 декабря 2021
+
+[![](/images/heroes/edith.webp)Эдит: сборка и контрпики→](https://boostmlbb.ru/heroes/edith.html)
 
 ## Что меняет облик
 

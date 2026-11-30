@@ -1,6 +1,6 @@
 ---
 title: "Deathrock Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Deathrock skin in Mobile Legends: Exceptional class, Special series, released 6 January 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Martis Deathrock skin in Mobile Legends: Exceptional class, Special series, released on 6 January 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/martis/deathrock.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 6 January 2022
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

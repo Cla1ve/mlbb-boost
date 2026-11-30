@@ -27,6 +27,8 @@ Spark
 
 7 октября 2019
 
+[![](/images/heroes/gatotkaca.webp)Гатоткача: сборка и контрпики→](https://boostmlbb.ru/heroes/gatotkaca.html)
+
 ## Что меняет облик
 
 -   Новая внешность

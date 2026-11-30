@@ -1,6 +1,6 @@
 ---
 title: "Fiery Moth Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Fiery Moth skin in Mobile Legends: Exceptional class, StarLight series, released 1 April 2019. StarLight reward for April 2019."
+description: "Hanabi Fiery Moth skin in Mobile Legends: Exceptional class, StarLight series, released on 1 April 2019. StarLight reward for April 2019."
 canonical: https://boostmlbb.ru/en/skins/hanabi/fiery-moth.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for April 2019.
 Released
 
 1 April 2019
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

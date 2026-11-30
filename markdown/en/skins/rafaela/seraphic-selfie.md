@@ -1,6 +1,6 @@
 ---
 title: "Seraphic Selfie Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Seraphic Selfie skin in Mobile Legends: Exceptional class, AS series, released 2023. Esports skin of AS: it was released in the tournament event. Limited skins come back in event draws from time to time."
+description: "Rafaela Seraphic Selfie skin in Mobile Legends: Exceptional class, AS series, released on 2023. Esports skin of AS: it was released in the tournament event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/rafaela/seraphic-selfie.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of AS: it was released in the tournament event. Limited skins come 
 Released
 
 2023
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

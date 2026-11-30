@@ -27,6 +27,8 @@ Psion of Tomorrow
 
 25 апреля 2022
 
+[![](/images/heroes/guinevere.webp)Гвиневра: сборка и контрпики→](https://boostmlbb.ru/heroes/guinevere.html)
+
 ## Что меняет облик
 
 -   Новая внешность

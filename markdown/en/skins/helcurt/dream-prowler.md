@@ -1,6 +1,6 @@
 ---
 title: "Dream Prowler Helcurt skin MLBB: price and how to get | MLBB Boost"
-description: "Helcurt Dream Prowler skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2024. StarLight reward for June 2024."
+description: "Helcurt Dream Prowler skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2024. StarLight reward for June 2024."
 canonical: https://boostmlbb.ru/en/skins/helcurt/dream-prowler.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2024.
 Released
 
 1 June 2024
+
+[![](/images/heroes/helcurt.webp)Helcurt build and counters→](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## What the skin changes
 

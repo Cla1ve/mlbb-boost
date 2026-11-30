@@ -1,6 +1,6 @@
 ---
 title: "Hellfire Irithel skin MLBB: price and how to get | MLBB Boost"
-description: "Irithel Hellfire skin in Mobile Legends: Deluxe class, Epic series, released 2 November 2017. Sold in the skin shop for 899 diamonds."
+description: "Irithel Hellfire skin in Mobile Legends: Deluxe class, Epic series, released on 2 November 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/irithel/hellfire.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 November 2017
+
+[![](/images/heroes/irithel.webp)Irithel build and counters→](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ## What the skin changes
 

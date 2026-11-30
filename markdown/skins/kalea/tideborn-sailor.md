@@ -1,6 +1,6 @@
 ---
-title: "Морячка, рождённая приливом (Tideborn Sailor) — скин Калеа в MLBB | MLBB Boost"
-description: "Скин Калеа «Морячка, рождённая приливом» (Tideborn Sailor) в Mobile Legends, серия «Звёздный участник», вышел ноябрь 2026. Облик «Звёздного участника» в ноябре 2026: его выдавали за покупку звёздного пропуска в этом месяце."
+title: "Морячка, рождённая приливом (Tideborn Sailor) — скин Калеа в MLBB"
+description: "Скин Калеа «Морячка, рождённая приливом» (Tideborn Sailor) в Mobile Legends, серия «Звёздный участник», вышел в ноябре 2026. Облик «Звёздного участника» в ноябре 2026: его выдавали за покупку звёздного пропуска в этом месяце."
 canonical: https://boostmlbb.ru/skins/kalea/tideborn-sailor.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Tideborn Sailor
 Вышел
 
 ноябрь 2026
+
+[![](/images/heroes/kalea.webp)Калеа: сборка и контрпики→](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Все скины Калеа [3](https://boostmlbb.ru/skins/kalea.html)
 

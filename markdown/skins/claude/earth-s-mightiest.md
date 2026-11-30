@@ -1,5 +1,5 @@
 ---
-title: "Сильнейший на Земле (Earth's Mightiest) — скин Клауда в MLBB | MLBB Boost"
+title: "Сильнейший на Земле (Earth's Mightiest) — скин Клауда в MLBB"
 description: "Скин Клауда «Сильнейший на Земле» (Earth's Mightiest) в Mobile Legends: класс исключительный, серия «MSC 2021», вышел 16 марта 2024. Киберспортивный облик (MSC 2021): выходил в событии турнира. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/claude/earth-s-mightiest.html
 language: ru
@@ -26,6 +26,8 @@ Earth's Mightiest
 Вышел
 
 16 марта 2024
+
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
 
 ## Что меняет облик
 

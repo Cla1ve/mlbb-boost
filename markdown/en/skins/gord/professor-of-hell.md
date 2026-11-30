@@ -1,6 +1,6 @@
 ---
 title: "Professor of Hell Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord Professor of Hell skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Gord Professor of Hell skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gord/professor-of-hell.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

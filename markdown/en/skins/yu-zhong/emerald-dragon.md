@@ -1,6 +1,6 @@
 ---
 title: "Emerald Dragon Yu Zhong skin MLBB: price and how to get | MLBB Boost"
-description: "Yu Zhong Emerald Dragon skin in Mobile Legends: Common class, released May 2020. Sold in the skin shop for 269 diamonds."
+description: "Yu Zhong Emerald Dragon skin in Mobile Legends: Common class, released in May 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/yu-zhong/emerald-dragon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 May 2020
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong build and counters→](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## What the skin changes
 

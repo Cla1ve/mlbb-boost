@@ -1,6 +1,6 @@
 ---
 title: "Небесный паладин (Empyrean Paladin) — скин Зилонга в MLBB | MLBB Boost"
-description: "Скин Зилонга «Небесный паладин» (Empyrean Paladin) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел февраль 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Зилонга «Небесный паладин» (Empyrean Paladin) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в феврале 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/zilong/empyrean-paladin.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Empyrean Paladin
 Вышел
 
 февраль 2022
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

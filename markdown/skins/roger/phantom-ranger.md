@@ -1,5 +1,5 @@
 ---
-title: "Призрачный рейнджер (Phantom Ranger) — скин Роджера в MLBB | MLBB Boost"
+title: "Призрачный рейнджер (Phantom Ranger) — скин Роджера в MLBB"
 description: "Скин Роджера «Призрачный рейнджер» (Phantom Ranger) в Mobile Legends: класс делюкс, серия «Чемпионат мира M3», вышел 31 декабря 2021. Награда пропуска M3."
 canonical: https://boostmlbb.ru/skins/roger/phantom-ranger.html
 language: ru
@@ -26,6 +26,8 @@ Phantom Ranger
 Вышел
 
 31 декабря 2021
+
+[![](/images/heroes/roger.webp)Роджер: сборка и контрпики→](https://boostmlbb.ru/heroes/roger.html)
 
 ## Что меняет облик
 

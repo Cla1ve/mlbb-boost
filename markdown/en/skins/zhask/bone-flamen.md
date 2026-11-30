@@ -1,6 +1,6 @@
 ---
 title: "Bone Flamen Zhask skin MLBB: price and how to get | MLBB Boost"
-description: "Zhask Bone Flamen skin in Mobile Legends: Exquisite class, Luckybox series, released 24 March 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Zhask Bone Flamen skin in Mobile Legends: Exquisite class, Luckybox series, released on 24 March 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/zhask/bone-flamen.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 24 March 2018
+
+[![](/images/heroes/zhask.webp)Zhask build and counters→](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## What the skin changes
 

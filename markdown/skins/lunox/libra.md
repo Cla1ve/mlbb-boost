@@ -27,6 +27,8 @@ Libra
 
 23 сентября 2019
 
+[![](/images/heroes/lunox.webp)Люнокс: сборка и контрпики→](https://boostmlbb.ru/heroes/lunox.html)
+
 ## Что меняет облик
 
 -   Новая внешность

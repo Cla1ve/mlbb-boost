@@ -1,5 +1,5 @@
 ---
-title: "Квантовый коммандос (Quantum Commando) — скин Баданга в MLBB | MLBB Boost"
+title: "Квантовый коммандос (Quantum Commando) — скин Баданга в MLBB"
 description: "Скин Баданга «Квантовый коммандос» (Quantum Commando) в Mobile Legends: класс исключительный, серия «MPL», вышел 6 сентября 2026. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/badang/quantum-commando.html
 language: ru
@@ -30,6 +30,8 @@ Quantum Commando
 Вышел
 
 6 сентября 2026
+
+[![](/images/heroes/badang.webp)Баданг: сборка и контрпики→](https://boostmlbb.ru/heroes/badang.html)
 
 ## Что меняет облик
 

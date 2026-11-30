@@ -27,6 +27,8 @@ Serene Plume
 
 5 июня 2021
 
+[![](/images/heroes/ling.webp)Линг: сборка и контрпики→](https://boostmlbb.ru/heroes/ling.html)
+
 ## Что меняет облик
 
 -   Новая внешность

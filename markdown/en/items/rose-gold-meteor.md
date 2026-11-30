@@ -1,6 +1,6 @@
 ---
 title: "Rose Gold Meteor MLBB: 2,030 gold, recipe and effect | MLBB Boost"
-description: "Rose Gold Meteor in Mobile Legends: +30 Physical Attack, +20% Attack Speed, +10% Lifesteal. Unique passive Dragon Scale. Builds from Magic Blade and Knife. Built by Freya, Aulus and Fanny."
+description: "Rose Gold Meteor in Mobile Legends: 2,030 gold, +30 Physical Attack, +20% Attack Speed, +10% Lifesteal. Builds from Magic Blade and Knife."
 canonical: https://boostmlbb.ru/en/items/rose-gold-meteor.html
 language: en
 ---

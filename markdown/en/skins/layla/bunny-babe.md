@@ -1,6 +1,6 @@
 ---
 title: "Bunny Babe Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Bunny Babe skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2017. StarLight reward for January 2017."
+description: "Layla Bunny Babe skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2017. StarLight reward for January 2017."
 canonical: https://boostmlbb.ru/en/skins/layla/bunny-babe.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2017.
 Released
 
 1 January 2017
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

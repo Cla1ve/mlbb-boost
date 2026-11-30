@@ -27,6 +27,8 @@ Earthen Relic
 
 16 апреля 2023
 
+[![](/images/heroes/uranus.webp)Уранус: сборка и контрпики→](https://boostmlbb.ru/heroes/uranus.html)
+
 ## Что меняет облик
 
 -   Новая внешность

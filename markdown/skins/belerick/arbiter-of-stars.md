@@ -31,6 +31,8 @@ Arbiter of Stars
 
 3 апреля 2025
 
+[![](/images/heroes/belerick.webp)Белерик: сборка и контрпики→](https://boostmlbb.ru/heroes/belerick.html)
+
 ## Что меняет облик
 
 -   Новая внешность

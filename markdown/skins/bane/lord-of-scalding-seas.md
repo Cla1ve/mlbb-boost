@@ -1,5 +1,5 @@
 ---
-title: "Владыка кипящих морей (Lord of Scalding Seas) — скин Бэйна в MLBB | MLBB Boost"
+title: "Владыка кипящих морей (Lord of Scalding Seas) — скин Бэйна в MLBB"
 description: "Скин Бэйна «Владыка кипящих морей» (Lord of Scalding Seas) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 ноября 2025. Награда «Звёздного участника» в ноябре 2025."
 canonical: https://boostmlbb.ru/skins/bane/lord-of-scalding-seas.html
 language: ru
@@ -26,6 +26,8 @@ Lord of Scalding Seas
 Вышел
 
 1 ноября 2025
+
+[![](/images/heroes/bane.webp)Бэйн: сборка и контрпики→](https://boostmlbb.ru/heroes/bane.html)
 
 ## Что меняет облик
 

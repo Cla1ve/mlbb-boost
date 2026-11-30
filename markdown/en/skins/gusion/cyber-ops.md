@@ -1,6 +1,6 @@
 ---
 title: "Cyber Ops Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Cyber Ops skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2018. StarLight reward for October 2018."
+description: "Gusion Cyber Ops skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2018. StarLight reward for October 2018."
 canonical: https://boostmlbb.ru/en/skins/gusion/cyber-ops.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2018.
 Released
 
 1 October 2018
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

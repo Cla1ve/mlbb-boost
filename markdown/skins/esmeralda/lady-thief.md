@@ -31,6 +31,8 @@ Lady Thief
 
 1 февраля 2020
 
+[![](/images/heroes/esmeralda.webp)Эсмеральда: сборка и контрпики→](https://boostmlbb.ru/heroes/esmeralda.html)
+
 ## Что меняет облик
 
 -   Новая внешность

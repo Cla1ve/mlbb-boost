@@ -27,6 +27,8 @@ Deathrock
 
 6 января 2022
 
+[![](/images/heroes/martis.webp)Мартис: сборка и контрпики→](https://boostmlbb.ru/heroes/martis.html)
+
 ## Что меняет облик
 
 -   Новая внешность

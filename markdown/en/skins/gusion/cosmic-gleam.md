@@ -1,6 +1,6 @@
 ---
 title: "Cosmic Gleam Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Cosmic Gleam skin in Mobile Legends: Supreme class, Legend series, released 6 January 2022. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Gusion Cosmic Gleam skin in Mobile Legends: Supreme class, Legend series, released on 6 January 2022. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/gusion/cosmic-gleam.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 January 2022
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

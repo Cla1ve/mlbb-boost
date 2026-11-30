@@ -1,6 +1,6 @@
 ---
 title: "Nature's Throne Aurora skin MLBB: price and how to get | MLBB Boost"
-description: "Aurora Nature's Throne skin in Mobile Legends: Common class, released 5 May 2017. Sold in the skin shop for 269 diamonds."
+description: "Aurora Nature's Throne skin in Mobile Legends: Common class, released on 5 May 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aurora/nature-s-throne.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 5 May 2017
+
+[![](/images/heroes/aurora.webp)Aurora build and counters→](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## What the skin changes
 

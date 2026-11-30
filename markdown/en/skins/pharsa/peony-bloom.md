@@ -1,6 +1,6 @@
 ---
 title: "Peony Bloom Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Peony Bloom skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2021. StarLight reward for September 2021."
+description: "Pharsa Peony Bloom skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2021. StarLight reward for September 2021."
 canonical: https://boostmlbb.ru/en/skins/pharsa/peony-bloom.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2021.
 Released
 
 1 September 2021
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

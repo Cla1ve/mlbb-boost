@@ -1,6 +1,6 @@
 ---
 title: "Aeon of Twilight Arlott skin MLBB: price and how to get | MLBB Boost"
-description: "Arlott Aeon of Twilight skin in Mobile Legends: Exquisite class, Collector series, released August 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Arlott Aeon of Twilight skin in Mobile Legends: Exquisite class, Collector series, released in August 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/arlott/aeon-of-twilight.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 August 2025
+
+[![](/images/heroes/arlott.webp)Arlott build and counters→](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ## What the skin changes
 

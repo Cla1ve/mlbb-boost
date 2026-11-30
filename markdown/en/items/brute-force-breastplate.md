@@ -1,6 +1,6 @@
 ---
-title: "Brute Force Breastplate MLBB: 2,070 gold, recipe and effect | MLBB Boost"
-description: "Brute Force Breastplate in Mobile Legends: +800 HP, +20 Physical Defense, +10% Cooldown Reduction. Unique passive Brute Force. Builds from Ares Belt, Leather Jerkin and Hero's Ring. Built by Aulus, Alice and Barats."
+title: "Brute Force Breastplate MLBB: 2,070 gold, recipe and effect"
+description: "Brute Force Breastplate in Mobile Legends: 2,070 gold, +800 HP, +20 Physical Defense, +10% Cooldown Reduction. Builds from Ares Belt, Leather Jerkin and Hero's Ring."
 canonical: https://boostmlbb.ru/en/items/brute-force-breastplate.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Ancestral Blade Lapu-Lapu skin MLBB: price and how to get | MLBB Boost"
-description: "Lapu-Lapu Ancestral Blade skin in Mobile Legends: Common class, released 11 August 2017. Sold in the skin shop for 269 diamonds."
+description: "Lapu-Lapu Ancestral Blade skin in Mobile Legends: Common class, released on 11 August 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lapu-lapu/ancestral-blade.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu build and counters→](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## What the skin changes
 

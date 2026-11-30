@@ -27,6 +27,8 @@ Proto Guardian
 
 5 июля 2025
 
+[![](/images/heroes/jawhead.webp)Кусака: сборка и контрпики→](https://boostmlbb.ru/heroes/jawhead.html)
+
 ## Что меняет облик
 
 -   Новая внешность

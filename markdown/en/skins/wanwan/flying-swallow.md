@@ -1,6 +1,6 @@
 ---
 title: "Flying Swallow Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan Flying Swallow skin in Mobile Legends: Grand class, Double 11 series, released 17 July 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Wanwan Flying Swallow skin in Mobile Legends: Grand class, Double 11 series, released on 17 July 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/wanwan/flying-swallow.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 17 July 2024
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

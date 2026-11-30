@@ -1,6 +1,6 @@
 ---
 title: "Graveyard Party Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Graveyard Party skin in Mobile Legends: Common class, Season 1 series, released 2016. Ranked Season 1 reward."
+description: "Nana Graveyard Party skin in Mobile Legends: Common class, Season 1 series, released on 2016. Ranked Season 1 reward."
 canonical: https://boostmlbb.ru/en/skins/nana/graveyard-party.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 1 reward.
 Released
 
 2016
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

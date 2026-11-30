@@ -31,6 +31,8 @@ The Pale Phantom
 
 22 февраля 2022
 
+[![](/images/heroes/hanzo.webp)Ханзо: сборка и контрпики→](https://boostmlbb.ru/heroes/hanzo.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

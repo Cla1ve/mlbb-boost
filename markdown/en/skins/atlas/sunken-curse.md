@@ -1,6 +1,6 @@
 ---
 title: "Sunken Curse Atlas skin MLBB: price and how to get | MLBB Boost"
-description: "Atlas Sunken Curse skin in Mobile Legends: Deluxe class, Epic series, released 9 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Atlas Sunken Curse skin in Mobile Legends: Deluxe class, Epic series, released on 9 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/atlas/sunken-curse.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 9 February 2026
+
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## What the skin changes
 

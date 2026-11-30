@@ -31,6 +31,8 @@ Feline Ranger
 
 18 ноября 2022
 
+[![](/images/heroes/joy.webp)Джой: сборка и контрпики→](https://boostmlbb.ru/heroes/joy.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

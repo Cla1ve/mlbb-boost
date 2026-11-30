@@ -1,6 +1,6 @@
 ---
 title: "Dark Nexus Valentina skin MLBB: price and how to get | MLBB Boost"
-description: "Valentina Dark Nexus skin in Mobile Legends: Deluxe class, MSC 2024 series, released 26 June 2024. Esports skin of MSC 2024: it was released in the tournament event."
+description: "Valentina Dark Nexus skin in Mobile Legends: Deluxe class, MSC 2024 series, released on 26 June 2024. Esports skin of MSC 2024: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/valentina/dark-nexus.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MSC 2024: it was released in the tournament event. Limited skins
 Released
 
 26 June 2024
+
+[![](/images/heroes/valentina.webp)Valentina build and counters→](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## What the skin changes
 

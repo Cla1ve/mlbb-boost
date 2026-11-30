@@ -1,6 +1,6 @@
 ---
 title: "Athena's Shield MLBB: 2,150 gold, recipe and effect | MLBB Boost"
-description: "Athena's Shield in Mobile Legends: +900 HP, +48 Magic Defense, +2 HP Regen. Unique passive Shield. Builds from Silence Robe and Vitality Crystal. Built by Carmilla, Belerick and Minotaur."
+description: "Athena's Shield in Mobile Legends: 2,150 gold, +900 HP, +48 Magic Defense, +2 HP Regen. Builds from Silence Robe and Vitality Crystal."
 canonical: https://boostmlbb.ru/en/items/athenas-shield.html
 language: en
 ---

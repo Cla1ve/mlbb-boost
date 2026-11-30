@@ -1,6 +1,6 @@
 ---
 title: "Phantom Ranger Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Phantom Ranger skin in Mobile Legends: Deluxe class, M3 World Championship series, released 31 December 2021. M3 Pass reward."
+description: "Roger Phantom Ranger skin in Mobile Legends: Deluxe class, M3 World Championship series, released on 31 December 2021. M3 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/roger/phantom-ranger.html
 language: en
 ---
@@ -24,6 +24,8 @@ M3 Pass reward.
 Released
 
 31 December 2021
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

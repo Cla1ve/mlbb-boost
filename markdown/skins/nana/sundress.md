@@ -1,6 +1,6 @@
 ---
 title: "Летнее платье (Sundress) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Летнее платье» (Sundress) в Mobile Legends: класс исключительный, серия «Летний», вышел февраль 2019. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Наны «Летнее платье» (Sundress) в Mobile Legends: класс исключительный, серия «Летний», вышел в феврале 2019. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/nana/sundress.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Sundress
 Вышел
 
 февраль 2019
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
-title: "Beyond the Clouds Xavier Xavier skin MLBB: price and how to get | MLBB Boost"
-description: "Xavier Beyond the Clouds Xavier skin in Mobile Legends: Exquisite class, Clouds series, released 1 December 2024. Released in the Clouds event. Limited skins come back in event draws from time to time."
+title: "Beyond the Clouds Xavier Xavier skin MLBB: price and how to get"
+description: "Xavier Beyond the Clouds Xavier skin in Mobile Legends: Exquisite class, Clouds series, released on 1 December 2024. Released in the Clouds event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/xavier/beyond-the-clouds-xavier.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Clouds event. Limited skins come back in event draws from time t
 Released
 
 1 December 2024
+
+[![](/images/heroes/xavier.webp)Xavier build and counters→](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## What the skin changes
 

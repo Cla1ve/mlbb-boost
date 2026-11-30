@@ -31,6 +31,8 @@ Naughty Joker
 
 11 августа 2017
 
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

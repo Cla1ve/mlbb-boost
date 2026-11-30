@@ -1,6 +1,6 @@
 ---
 title: "Cyclone Clash Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Cyclone Clash skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2022. StarLight reward for July 2022."
+description: "Nana Cyclone Clash skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2022. StarLight reward for July 2022."
 canonical: https://boostmlbb.ru/en/skins/nana/cyclone-clash.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2022.
 Released
 
 1 July 2022
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

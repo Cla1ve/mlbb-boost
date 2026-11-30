@@ -1,6 +1,6 @@
 ---
 title: "Fluffy Dream Floryn skin MLBB: price and how to get | MLBB Boost"
-description: "Floryn Fluffy Dream skin in Mobile Legends: Grand class, Sanrio series, released 5 March 2022. Released in the MLBB × Sanrio collaboration event. Limited skins come back in event draws from time to time."
+description: "Floryn Fluffy Dream skin in Mobile Legends: Grand class, Sanrio series, released on 5 March 2022. Released in the MLBB × Sanrio collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/floryn/fluffy-dream.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Sanrio collaboration event. Limited skins come back in e
 Released
 
 5 March 2022
+
+[![](/images/heroes/floryn.webp)Floryn build and counters→](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## What the skin changes
 

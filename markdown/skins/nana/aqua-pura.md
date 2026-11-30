@@ -1,6 +1,6 @@
 ---
 title: "Аква Пура (Aqua Pura) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Аква Пура» (Aqua Pura) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел декабрь 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Наны «Аква Пура» (Aqua Pura) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в декабре 2021. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/nana/aqua-pura.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Aqua Pura
 Вышел
 
 декабрь 2021
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

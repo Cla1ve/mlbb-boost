@@ -1,6 +1,6 @@
 ---
-title: "Обсидиановый клинок (Obsidian Blade) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Обсидиановый клинок» (Obsidian Blade) в Mobile Legends: класс высший, серия «Легендарный», вышел 2019 год. Обменивается на 200 магических кристаллов из Магического колеса."
+title: "Обсидиановый клинок (Obsidian Blade) — скин Алукарда в MLBB"
+description: "Скин Алукарда «Обсидиановый клинок» (Obsidian Blade) в Mobile Legends: класс высший, серия «Легендарный», вышел в 2019 году. Обменивается на 200 магических кристаллов из Магического колеса."
 canonical: https://boostmlbb.ru/skins/alucard/obsidian-blade.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Obsidian Blade
 Вышел
 
 2019 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

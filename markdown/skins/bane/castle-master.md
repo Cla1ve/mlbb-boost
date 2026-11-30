@@ -1,6 +1,6 @@
 ---
 title: "Хозяин замка (Castle Master) — скин Бэйна в MLBB | MLBB Boost"
-description: "Скин Бэйна «Хозяин замка» (Castle Master) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2016 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Бэйна «Хозяин замка» (Castle Master) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2016 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/bane/castle-master.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Castle Master
 Вышел
 
 2016 год
+
+[![](/images/heroes/bane.webp)Бэйн: сборка и контрпики→](https://boostmlbb.ru/heroes/bane.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Biomedic Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Biomedic skin in Mobile Legends: Exceptional class, MPL series, released 2018. Esports skin of MPL: it was released in the tournament event. Limited skins come back in event draws from time to time."
+description: "Rafaela Biomedic skin in Mobile Legends: Exceptional class, MPL series, released on 2018. Esports skin of MPL: it was released in the tournament event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/rafaela/biomedic.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MPL: it was released in the tournament event. Limited skins come
 Released
 
 2018
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

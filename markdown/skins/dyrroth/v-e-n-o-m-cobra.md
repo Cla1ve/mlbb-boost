@@ -31,6 +31,8 @@ V.E.N.O.M. Cobra
 
 24 марта 2022
 
+[![](/images/heroes/dyrroth.webp)Дариус: сборка и контрпики→](https://boostmlbb.ru/heroes/dyrroth.html)
+
 ## Что меняет облик
 
 -   Новая внешность

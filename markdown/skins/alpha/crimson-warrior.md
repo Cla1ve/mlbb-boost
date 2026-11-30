@@ -1,6 +1,6 @@
 ---
 title: "Багровый воин (Crimson Warrior) — скин Альфы в MLBB | MLBB Boost"
-description: "Скин Альфы «Багровый воин» (Crimson Warrior) в Mobile Legends: класс исключительный, серия «Особый», вышел 2020 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Альфы «Багровый воин» (Crimson Warrior) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2020 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alpha/crimson-warrior.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Crimson Warrior
 Вышел
 
 2020 год
+
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Что меняет облик
 

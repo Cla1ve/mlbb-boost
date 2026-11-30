@@ -1,6 +1,6 @@
 ---
 title: "Пижамная вечеринка (Slumber Party) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Пижамная вечеринка» (Slumber Party) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Наны «Пижамная вечеринка» (Slumber Party) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/nana/slumber-party.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Slumber Party
 Вышел
 
 2017 год
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

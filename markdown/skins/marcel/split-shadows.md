@@ -31,6 +31,8 @@ Split Shadows
 
 21 марта 2026
 
+[![](/images/heroes/marcel.webp)Марсель: сборка и контрпики→](https://boostmlbb.ru/heroes/marcel.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

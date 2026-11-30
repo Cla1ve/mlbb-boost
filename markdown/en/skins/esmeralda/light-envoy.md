@@ -1,6 +1,6 @@
 ---
 title: "Light Envoy Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Light Envoy skin in Mobile Legends: Exquisite class, Collector series, released June 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Esmeralda Light Envoy skin in Mobile Legends: Exquisite class, Collector series, released in June 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/light-envoy.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 June 2022
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

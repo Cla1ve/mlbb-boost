@@ -31,6 +31,8 @@ Light of Dawn
 
 29 сентября 2017
 
+[![](/images/heroes/argus.webp)Аргус: сборка и контрпики→](https://boostmlbb.ru/heroes/argus.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

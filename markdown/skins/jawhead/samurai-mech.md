@@ -1,6 +1,6 @@
 ---
 title: "Самурайский мех (Samurai Mech) — скин Кусаки в MLBB | MLBB Boost"
-description: "Скин Кусаки «Самурайский мех» (Samurai Mech) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел декабрь 2020. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Кусаки «Самурайский мех» (Samurai Mech) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в декабре 2020. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/jawhead/samurai-mech.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Samurai Mech
 Вышел
 
 декабрь 2020
+
+[![](/images/heroes/jawhead.webp)Кусака: сборка и контрпики→](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Что меняет облик
 

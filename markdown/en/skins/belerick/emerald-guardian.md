@@ -1,6 +1,6 @@
 ---
 title: "Emerald Guardian Belerick skin MLBB: price and how to get | MLBB Boost"
-description: "Belerick Emerald Guardian skin in Mobile Legends: Exceptional class, Special series, released 22 November 2018. M3 Pass reward."
+description: "Belerick Emerald Guardian skin in Mobile Legends: Exceptional class, Special series, released on 22 November 2018. M3 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/belerick/emerald-guardian.html
 language: en
 ---
@@ -24,6 +24,8 @@ M3 Pass reward.
 Released
 
 22 November 2018
+
+[![](/images/heroes/belerick.webp)Belerick build and counters→](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## What the skin changes
 

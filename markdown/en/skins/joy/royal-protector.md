@@ -1,6 +1,6 @@
 ---
 title: "Royal Protector Joy skin MLBB: price and how to get | MLBB Boost"
-description: "Joy Royal Protector skin in Mobile Legends: Common class, Elite series, released 2023. Sold in the skin shop for 599 diamonds."
+description: "Joy Royal Protector skin in Mobile Legends: Common class, Elite series, released on 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/joy/royal-protector.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2023
+
+[![](/images/heroes/joy.webp)Joy build and counters→](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Астромолот (Astro Mallet) — скин Лолиты в MLBB | MLBB Boost"
-description: "Скин Лолиты «Астромолот» (Astro Mallet) в Mobile Legends: класс исключительный, серия «Особый», вышел апрель 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Лолиты «Астромолот» (Astro Mallet) в Mobile Legends: класс исключительный, серия «Особый», вышел в апреле 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/lolita/astro-mallet.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Astro Mallet
 Вышел
 
 апрель 2024
+
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Что меняет облик
 

@@ -27,6 +27,8 @@ War Lion
 
 1 марта 2023
 
+[![](/images/heroes/aulus.webp)Аулус: сборка и контрпики→](https://boostmlbb.ru/heroes/aulus.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Eternal Vow Vexana skin MLBB: price and how to get | MLBB Boost"
-description: "Vexana Eternal Vow skin in Mobile Legends: Deluxe class, Epic series, released 6 February 2026. Sold in the skin shop for 899 diamonds."
+description: "Vexana Eternal Vow skin in Mobile Legends: Deluxe class, Epic series, released on 6 February 2026. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/vexana/eternal-vow.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 February 2026
+
+[![](/images/heroes/vexana.webp)Vexana build and counters→](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## What the skin changes
 

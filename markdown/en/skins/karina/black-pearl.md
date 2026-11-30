@@ -1,6 +1,6 @@
 ---
 title: "Black Pearl Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Black Pearl skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2017. StarLight reward for July 2017."
+description: "Karina Black Pearl skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2017. StarLight reward for July 2017."
 canonical: https://boostmlbb.ru/en/skins/karina/black-pearl.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2017.
 Released
 
 1 July 2017
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

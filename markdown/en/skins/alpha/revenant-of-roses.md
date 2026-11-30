@@ -1,6 +1,6 @@
 ---
 title: "Revenant of Roses Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Revenant of Roses skin in Mobile Legends: Supreme class, Legend series, released 22 March 2025. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
+description: "Alpha Revenant of Roses skin in Mobile Legends: Supreme class, Legend series, released on 22 March 2025. Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alpha/revenant-of-roses.html
 language: en
 ---
@@ -24,6 +24,8 @@ Exchanged for Magic Crystals from the Magic Wheel. Limited skins come back in ev
 Released
 
 22 March 2025
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

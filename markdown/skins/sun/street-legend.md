@@ -1,6 +1,6 @@
 ---
 title: "Уличная легенда (Street Legend) — скин Сана в MLBB | MLBB Boost"
-description: "Скин Сана «Уличная легенда» (Street Legend) в Mobile Legends: класс исключительный, серия «Особый», вышел 2018 год. Продаётся в магазине обликов за 40 камней удачи."
+description: "Скин Сана «Уличная легенда» (Street Legend) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2018 году. Продаётся в магазине обликов за 40 камней удачи."
 canonical: https://boostmlbb.ru/skins/sun/street-legend.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Street Legend
 Вышел
 
 2018 год
+
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
 
 ## Что меняет облик
 

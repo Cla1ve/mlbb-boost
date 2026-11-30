@@ -27,6 +27,8 @@ Blood Serpent
 
 5 мая 2021
 
+[![](/images/heroes/yu-zhong.webp)Чонг: сборка и контрпики→](https://boostmlbb.ru/heroes/yu-zhong.html)
+
 ## Что меняет облик
 
 -   Новая внешность

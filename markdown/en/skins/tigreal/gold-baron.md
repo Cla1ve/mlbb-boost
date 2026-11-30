@@ -1,6 +1,6 @@
 ---
 title: "Gold Baron Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Gold Baron skin in Mobile Legends: Exceptional class, Special series, released 2021. Sold in the skin shop for 749 diamonds."
+description: "Tigreal Gold Baron skin in Mobile Legends: Exceptional class, Special series, released on 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/tigreal/gold-baron.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2021
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## What the skin changes
 

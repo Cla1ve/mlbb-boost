@@ -1,5 +1,5 @@
 ---
-title: "Неумирающие останки (Undying Remnants) — скин Обсидии в MLBB | MLBB Boost"
+title: "Неумирающие останки (Undying Remnants) — скин Обсидии в MLBB"
 description: "Скин Обсидии «Неумирающие останки» (Undying Remnants) в Mobile Legends: класс обычный, вышел 17 сентября 2025. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/obsidia/undying-remnants.html
 language: ru
@@ -30,6 +30,8 @@ Undying Remnants
 Вышел
 
 17 сентября 2025
+
+[![](/images/heroes/obsidia.webp)Обсидия: сборка и контрпики→](https://boostmlbb.ru/heroes/obsidia.html)
 
 ## Что меняет облик
 

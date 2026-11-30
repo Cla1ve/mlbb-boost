@@ -1,6 +1,6 @@
 ---
 title: "Apophis Khufra skin MLBB: price and how to get | MLBB Boost"
-description: "Khufra Apophis skin in Mobile Legends: Common class, Elite series, released 18 February 2023. Sold in the skin shop for 599 diamonds."
+description: "Khufra Apophis skin in Mobile Legends: Common class, Elite series, released on 18 February 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/khufra/apophis.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2023
+
+[![](/images/heroes/khufra.webp)Khufra build and counters→](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## What the skin changes
 

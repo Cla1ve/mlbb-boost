@@ -1,6 +1,6 @@
 ---
 title: "Red Mantle Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous Red Mantle skin in Mobile Legends: Common class, released 24 July 2018. Sold in the skin shop for 269 diamonds."
+description: "Aldous Red Mantle skin in Mobile Legends: Common class, released on 24 July 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aldous/red-mantle.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 July 2018
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Optimus Prime
 
 7 октября 2023
 
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Гладиатор (Gladiator) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Гладиатор» (Gladiator) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Фрейи «Гладиатор» (Gladiator) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/freya/gladiator.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Gladiator
 Вышел
 
 2018 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

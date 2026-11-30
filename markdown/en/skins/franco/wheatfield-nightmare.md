@@ -1,6 +1,6 @@
 ---
-title: "Wheatfield Nightmare Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Wheatfield Nightmare skin in Mobile Legends: Exceptional class, Halloween series, released 2019. Sold in the skin shop for 749 diamonds."
+title: "Wheatfield Nightmare Franco skin MLBB: price and how to get"
+description: "Franco Wheatfield Nightmare skin in Mobile Legends: Exceptional class, Halloween series, released on 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/franco/wheatfield-nightmare.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

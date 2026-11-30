@@ -1,6 +1,6 @@
 ---
-title: "Кагура «За облаками» (Beyond the Clouds Kagura) — скин Кагуры в MLBB | MLBB Boost"
-description: "Скин Кагуры «Кагура «За облаками»» (Beyond the Clouds Kagura) в Mobile Legends: класс изысканный, серия «За облаками», вышел 2023 год. Выходил в событии «За облаками». Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Кагура «За облаками» (Beyond the Clouds Kagura) — скин Кагуры в MLBB"
+description: "Скин Кагуры «Кагура «За облаками»» (Beyond the Clouds Kagura) в Mobile Legends: класс изысканный, серия «За облаками», вышел в 2023 году. Выходил в событии «За облаками». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/kagura/beyond-the-clouds-kagura.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Beyond the Clouds Kagura
 Вышел
 
 2023 год
+
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Что меняет облик
 

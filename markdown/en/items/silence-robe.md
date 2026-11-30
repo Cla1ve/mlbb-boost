@@ -1,6 +1,6 @@
 ---
 title: "Silence Robe MLBB: 1,020 gold, recipe and effect | MLBB Boost"
-description: "Silence Robe in Mobile Legends: +540 HP, +23 Magic Defense. Builds from Vitality Crystal and Magic Resist Cloak."
+description: "Silence Robe in Mobile Legends: 1,020 gold, +540 HP, +23 Magic Defense. Builds from Vitality Crystal and Magic Resist Cloak."
 canonical: https://boostmlbb.ru/en/items/silence-robe.html
 language: en
 ---

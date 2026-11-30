@@ -1,6 +1,6 @@
 ---
 title: "Древняя стражница (Ancient Warden) — скин Эдит в MLBB | MLBB Boost"
-description: "Скин Эдит «Древняя стражница» (Ancient Warden) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел апрель 2023. Награда «Звёздного участника» в апреле 2023."
+description: "Скин Эдит «Древняя стражница» (Ancient Warden) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел в апреле 2023. Награда «Звёздного участника» в апреле 2023."
 canonical: https://boostmlbb.ru/skins/edith/ancient-warden.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Ancient Warden
 Вышел
 
 апрель 2023
+
+[![](/images/heroes/edith.webp)Эдит: сборка и контрпики→](https://boostmlbb.ru/heroes/edith.html)
 
 ## Что меняет облик
 

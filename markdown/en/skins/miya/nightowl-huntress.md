@@ -1,6 +1,6 @@
 ---
 title: "Nightowl Huntress Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Nightowl Huntress skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2025. StarLight reward for May 2025."
+description: "Miya Nightowl Huntress skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2025. StarLight reward for May 2025."
 canonical: https://boostmlbb.ru/en/skins/miya/nightowl-huntress.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2025.
 Released
 
 1 May 2025
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

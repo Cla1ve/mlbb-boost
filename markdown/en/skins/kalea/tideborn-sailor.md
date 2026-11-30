@@ -1,6 +1,6 @@
 ---
 title: "Tideborn Sailor Kalea skin MLBB: price and how to get | MLBB Boost"
-description: "Kalea Tideborn Sailor skin in Mobile Legends, StarLight series, released November 2026. StarLight skin of November 2026: it was given for buying the StarLight pass that month."
+description: "Kalea Tideborn Sailor skin in Mobile Legends, StarLight series, released in November 2026. StarLight skin of November 2026: it was given for buying the StarLight pass that month."
 canonical: https://boostmlbb.ru/en/skins/kalea/tideborn-sailor.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight skin of November 2026: it was given for buying the StarLight pass that
 Released
 
 November 2026
+
+[![](/images/heroes/kalea.webp)Kalea build and counters→](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## All Kalea skins [3](https://boostmlbb.ru/en/skins/kalea.html)
 

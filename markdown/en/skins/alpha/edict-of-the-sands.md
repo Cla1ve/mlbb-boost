@@ -21,6 +21,8 @@ How to get
 
 Released in the skin shop during an event.
 
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
+
 ## All Alpha skins [9](https://boostmlbb.ru/en/skins/alpha.html)
 
 [![](/images/skins/cards/alpha/revenant-of-roses.webp)Revenant of RosesSupreme · 2025](https://boostmlbb.ru/en/skins/alpha/revenant-of-roses.html)[![](/images/skins/cards/alpha/mecha-king-perseus.webp)Mecha-King PerseusExquisite · 2024](https://boostmlbb.ru/en/skins/alpha/mecha-king-perseus.html)[![](/images/skins/cards/alpha/general-void.webp)General VoidGrand · 2023](https://boostmlbb.ru/en/skins/alpha/general-void.html)[![](/images/skins/cards/alpha/star-enforcer.webp)Star EnforcerExceptional · 2023](https://boostmlbb.ru/en/skins/alpha/star-enforcer.html)[![](/images/skins/cards/alpha/crimson-warrior.webp)Crimson WarriorExceptional · 2020](https://boostmlbb.ru/en/skins/alpha/crimson-warrior.html)[![](/images/skins/cards/alpha/sea-gladiator.webp)Sea GladiatorCommon · 2018](https://boostmlbb.ru/en/skins/alpha/sea-gladiator.html)[![](/images/skins/cards/alpha/fierce-dragon.webp)Fierce DragonCommon · 2017](https://boostmlbb.ru/en/skins/alpha/fierce-dragon.html)[![](/images/skins/cards/alpha/onimusha-commander.webp)Onimusha CommanderExquisite · 2017](https://boostmlbb.ru/en/skins/alpha/onimusha-commander.html)[![](/images/skins/cards/alpha/edict-of-the-sands.webp)Edict of the Sands](https://boostmlbb.ru/en/skins/alpha/edict-of-the-sands.html)

@@ -1,6 +1,6 @@
 ---
 title: "Great Dragon Spear MLBB: 2,140 gold, recipe and effect | MLBB Boost"
-description: "Great Dragon Spear in Mobile Legends: +70 Physical Attack, +10% Cooldown Reduction, +20% Crit Chance. Unique passive Supreme Warrior. Builds from Legion Sword, Iron Hunting Bow and Javelin. Built by Natalia."
+description: "Great Dragon Spear in Mobile Legends: 2,140 gold, +70 Physical Attack, +10% Cooldown Reduction, +20% Crit Chance. Builds from Legion Sword, Iron Hunting Bow and Javelin."
 canonical: https://boostmlbb.ru/en/items/great-dragon-spear.html
 language: en
 ---

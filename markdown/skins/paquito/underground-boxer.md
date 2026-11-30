@@ -1,5 +1,5 @@
 ---
-title: "Подпольный боксёр (Underground Boxer) — скин Пакито в MLBB | MLBB Boost"
+title: "Подпольный боксёр (Underground Boxer) — скин Пакито в MLBB"
 description: "Скин Пакито «Подпольный боксёр» (Underground Boxer) в Mobile Legends: класс исключительный, серия «Особый», вышел 27 сентября 2021. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/paquito/underground-boxer.html
 language: ru
@@ -30,6 +30,8 @@ Underground Boxer
 Вышел
 
 27 сентября 2021
+
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
 
 ## Что меняет облик
 

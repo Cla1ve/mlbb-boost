@@ -1,6 +1,6 @@
 ---
 title: "Atlantean Princess Kadita skin MLBB: price and how to get | MLBB Boost"
-description: "Kadita Atlantean Princess skin in Mobile Legends: Common class, released 18 December 2018. Sold in the skin shop for 269 diamonds."
+description: "Kadita Atlantean Princess skin in Mobile Legends: Common class, released on 18 December 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 December 2018
+
+[![](/images/heroes/kadita.webp)Kadita build and counters→](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## What the skin changes
 

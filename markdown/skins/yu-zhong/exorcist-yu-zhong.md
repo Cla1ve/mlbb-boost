@@ -27,6 +27,8 @@ Exorcist Yu Zhong
 
 3 октября 2022
 
+[![](/images/heroes/yu-zhong.webp)Чонг: сборка и контрпики→](https://boostmlbb.ru/heroes/yu-zhong.html)
+
 ## Что меняет облик
 
 -   Новая внешность

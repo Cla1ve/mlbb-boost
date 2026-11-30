@@ -1,6 +1,6 @@
 ---
 title: "Крутой роллер (Badass Roller) — скин Баксия в MLBB | MLBB Boost"
-description: "Скин Баксия «Крутой роллер» (Badass Roller) в Mobile Legends: класс обычный, серия «Элитный», вышел июль 2020. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Баксия «Крутой роллер» (Badass Roller) в Mobile Legends: класс обычный, серия «Элитный», вышел в июле 2020. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/baxia/badass-roller.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Badass Roller
 Вышел
 
 июль 2020
+
+[![](/images/heroes/baxia.webp)Баксий: сборка и контрпики→](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Что меняет облик
 

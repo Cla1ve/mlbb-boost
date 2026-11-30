@@ -1,6 +1,6 @@
 ---
 title: "Fury Hammer MLBB: 830 gold, recipe and effect | MLBB Boost"
-description: "Fury Hammer in Mobile Legends: +12 Physical Penetration, +35 Physical Attack. Builds from Dagger."
+description: "Fury Hammer in Mobile Legends: 830 gold, +12 Physical Penetration, +35 Physical Attack. Builds from Dagger."
 canonical: https://boostmlbb.ru/en/items/fury-hammer.html
 language: en
 ---

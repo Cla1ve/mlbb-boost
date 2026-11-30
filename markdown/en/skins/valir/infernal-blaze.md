@@ -1,6 +1,6 @@
 ---
 title: "Infernal Blaze Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Infernal Blaze skin in Mobile Legends: Supreme class, Legend series, released 6 January 2022. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Valir Infernal Blaze skin in Mobile Legends: Supreme class, Legend series, released on 6 January 2022. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/valir/infernal-blaze.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 January 2022
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

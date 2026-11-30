@@ -1,6 +1,6 @@
 ---
 title: "Эксперимент 21 (Experiment 21) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Эксперимент 21» (Experiment 21) в Mobile Legends: класс изысканный, серия «Ежегодный звёздный участник», вышел 2018 год. Событие StarLight Fest 2018."
+description: "Скин Хаябусы «Эксперимент 21» (Experiment 21) в Mobile Legends: класс изысканный, серия «Ежегодный звёздный участник», вышел в 2018 году. Событие StarLight Fest 2018."
 canonical: https://boostmlbb.ru/skins/hayabusa/experiment-21.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Experiment 21
 Вышел
 
 2018 год
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

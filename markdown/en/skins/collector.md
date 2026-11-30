@@ -1,5 +1,5 @@
 ---
-title: "MLBB Collector skins: all 63 by month, price and the next one | MLBB Boost"
+title: "MLBB Collector skins: all 63 by month, price and the next one"
 description: "Every Mobile Legends Collector skin with art and release month, how to get one and what it costs, plus the expected next skin. Latest: The Purifier for Bruno."
 canonical: https://boostmlbb.ru/en/skins/collector.html
 language: en

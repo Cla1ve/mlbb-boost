@@ -1,5 +1,5 @@
 ---
-title: "Почтенная бдительность (Venerated Vigilance) — скин Су Ё в MLBB | MLBB Boost"
+title: "Почтенная бдительность (Venerated Vigilance) — скин Су Ё в MLBB"
 description: "Скин Су Ё «Почтенная бдительность» (Venerated Vigilance) в Mobile Legends: класс обычный, вышел 21 сентября 2024. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/suyou/venerated-vigilance.html
 language: ru
@@ -30,6 +30,8 @@ Venerated Vigilance
 Вышел
 
 21 сентября 2024
+
+[![](/images/heroes/suyou.webp)Су Ё: сборка и контрпики→](https://boostmlbb.ru/heroes/suyou.html)
 
 ## Что меняет облик
 

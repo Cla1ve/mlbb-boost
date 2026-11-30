@@ -31,6 +31,8 @@ X Factor
 
 19 марта 2021
 
+[![](/images/heroes/beatrix.webp)Беатрис: сборка и контрпики→](https://boostmlbb.ru/heroes/beatrix.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

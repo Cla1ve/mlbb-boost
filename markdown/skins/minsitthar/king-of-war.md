@@ -31,6 +31,8 @@ King of War
 
 22 февраля 2022
 
+[![](/images/heroes/minsitthar.webp)Минситтар: сборка и контрпики→](https://boostmlbb.ru/heroes/minsitthar.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -27,6 +27,8 @@ Torch Guardian
 
 1 августа 2019
 
+[![](/images/heroes/belerick.webp)Белерик: сборка и контрпики→](https://boostmlbb.ru/heroes/belerick.html)
+
 ## Что меняет облик
 
 -   Новая внешность

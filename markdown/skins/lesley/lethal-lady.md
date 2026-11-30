@@ -27,6 +27,8 @@ Lethal Lady
 
 1 апреля 2020
 
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

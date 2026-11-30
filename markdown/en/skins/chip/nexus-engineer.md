@@ -1,6 +1,6 @@
 ---
 title: "Nexus Engineer Chip skin MLBB: price and how to get | MLBB Boost"
-description: "Chip Nexus Engineer skin in Mobile Legends: Common class, released 16 March 2024. Sold in the skin shop for 269 diamonds."
+description: "Chip Nexus Engineer skin in Mobile Legends: Common class, released on 16 March 2024. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/chip/nexus-engineer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 March 2024
+
+[![](/images/heroes/chip.webp)Chip build and counters→](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## What the skin changes
 

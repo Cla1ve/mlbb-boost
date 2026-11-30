@@ -1,6 +1,6 @@
 ---
 title: "Crescent Scimitar Khaleed skin MLBB: price and how to get | MLBB Boost"
-description: "Khaleed Crescent Scimitar skin in Mobile Legends: Common class, Elite series, released 12 March 2021. Price at release: 599 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Khaleed Crescent Scimitar skin in Mobile Legends: Common class, Elite series, released on 12 March 2021. Price at release: 599 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/khaleed/crescent-scimitar.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 March 2021
+
+[![](/images/heroes/khaleed.webp)Khaleed build and counters→](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## What the skin changes
 

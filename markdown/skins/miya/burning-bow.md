@@ -1,6 +1,6 @@
 ---
 title: "Пылающий лук (Burning Bow) — скин Мии в MLBB | MLBB Boost"
-description: "Скин Мии «Пылающий лук» (Burning Bow) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Мии «Пылающий лук» (Burning Bow) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/miya/burning-bow.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Burning Bow
 Вышел
 
 2016 год
+
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
 
 ## Перекраски
 

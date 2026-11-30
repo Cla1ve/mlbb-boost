@@ -1,6 +1,6 @@
 ---
-title: "Sovereign of Realms Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson Sovereign of Realms skin in Mobile Legends: Supreme class, Legend series, released 20 January 2025. Exchanged for 200 Magic Crystals from the Magic Wheel."
+title: "Sovereign of Realms Johnson skin MLBB: price and how to get"
+description: "Johnson Sovereign of Realms skin in Mobile Legends: Supreme class, Legend series, released on 20 January 2025. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/johnson/sovereign-of-realms.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 20 January 2025
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

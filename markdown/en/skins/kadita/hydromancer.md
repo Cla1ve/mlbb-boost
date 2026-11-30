@@ -1,6 +1,6 @@
 ---
 title: "Hydromancer Kadita skin MLBB: price and how to get | MLBB Boost"
-description: "Kadita Hydromancer skin in Mobile Legends: Exceptional class, MPL series, released 8 August 2023. Sold in the skin shop for 749 diamonds."
+description: "Kadita Hydromancer skin in Mobile Legends: Exceptional class, MPL series, released on 8 August 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kadita/hydromancer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 8 August 2023
+
+[![](/images/heroes/kadita.webp)Kadita build and counters→](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## What the skin changes
 

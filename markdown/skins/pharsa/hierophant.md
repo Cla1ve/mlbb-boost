@@ -27,6 +27,8 @@ Hierophant
 
 7 июня 2022
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

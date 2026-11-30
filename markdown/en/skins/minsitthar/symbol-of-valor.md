@@ -1,6 +1,6 @@
 ---
-title: "Symbol of Valor Minsitthar skin MLBB: price and how to get | MLBB Boost"
-description: "Minsitthar Symbol of Valor skin in Mobile Legends: Common class, Season 35 series, released 21 December 2024. Ranked Season 35 reward."
+title: "Symbol of Valor Minsitthar skin MLBB: price and how to get"
+description: "Minsitthar Symbol of Valor skin in Mobile Legends: Common class, Season 35 series, released on 21 December 2024. Ranked Season 35 reward."
 canonical: https://boostmlbb.ru/en/skins/minsitthar/symbol-of-valor.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 35 reward.
 Released
 
 21 December 2024
+
+[![](/images/heroes/minsitthar.webp)Minsitthar build and counters→](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## What the skin changes
 

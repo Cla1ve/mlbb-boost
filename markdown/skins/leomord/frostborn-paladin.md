@@ -1,5 +1,5 @@
 ---
-title: "Паладин, рождённый во льдах (Frostborn Paladin) — скин Леоморда в MLBB | MLBB Boost"
+title: "Паладин, рождённый во льдах (Frostborn Paladin) — скин Леоморда в MLBB"
 description: "Скин Леоморда «Паладин, рождённый во льдах» (Frostborn Paladin) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 января 2019. Награда «Звёздного участника» в январе 2019."
 canonical: https://boostmlbb.ru/skins/leomord/frostborn-paladin.html
 language: ru
@@ -26,6 +26,8 @@ Frostborn Paladin
 Вышел
 
 1 января 2019
+
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
 
 ## Что меняет облик
 

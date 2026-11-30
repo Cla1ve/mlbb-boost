@@ -1,6 +1,6 @@
 ---
 title: "White Crane Estes skin MLBB: price and how to get | MLBB Boost"
-description: "Estes White Crane skin in Mobile Legends: Common class, Season 9 series, released 2018. Ranked Season 9 reward."
+description: "Estes White Crane skin in Mobile Legends: Common class, Season 9 series, released on 2018. Ranked Season 9 reward."
 canonical: https://boostmlbb.ru/en/skins/estes/white-crane.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 9 reward.
 Released
 
 2018
+
+[![](/images/heroes/estes.webp)Estes build and counters→](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## What the skin changes
 

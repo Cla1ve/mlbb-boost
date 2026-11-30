@@ -1,6 +1,6 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Эйдоры в MLBB | MLBB Boost"
-description: "Скин Эйдоры «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 2016 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Рождественский карнавал (Christmas Carnival) — скин Эйдоры в MLBB"
+description: "Скин Эйдоры «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел в 2016 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/eudora/christmas-carnival.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Christmas Carnival
 Вышел
 
 2016 год
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

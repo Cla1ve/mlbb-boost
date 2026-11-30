@@ -1,6 +1,6 @@
 ---
 title: "Fathom Terror Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous Fathom Terror skin in Mobile Legends: Exceptional class, Special series, released 15 August 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Aldous Fathom Terror skin in Mobile Legends: Exceptional class, Special series, released on 15 August 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/aldous/fathom-terror.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 15 August 2025
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## What the skin changes
 

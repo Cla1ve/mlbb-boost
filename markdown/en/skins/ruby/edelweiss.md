@@ -1,6 +1,6 @@
 ---
 title: "Edelweiss Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Edelweiss skin in Mobile Legends: Common class, Elite series, released 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Ruby Edelweiss skin in Mobile Legends: Common class, Elite series, released on 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ruby/edelweiss.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2018
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## All Ruby skins [10](https://boostmlbb.ru/en/skins/ruby.html)
 

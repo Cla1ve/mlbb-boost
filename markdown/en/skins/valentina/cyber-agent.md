@@ -1,6 +1,6 @@
 ---
 title: "Cyber Agent Valentina skin MLBB: price and how to get | MLBB Boost"
-description: "Valentina Cyber Agent skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2023. StarLight reward for March 2023."
+description: "Valentina Cyber Agent skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2023. StarLight reward for March 2023."
 canonical: https://boostmlbb.ru/en/skins/valentina/cyber-agent.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2023.
 Released
 
 1 March 2023
+
+[![](/images/heroes/valentina.webp)Valentina build and counters→](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## What the skin changes
 

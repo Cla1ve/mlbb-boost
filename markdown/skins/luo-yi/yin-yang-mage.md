@@ -31,6 +31,8 @@ Yin-yang Mage
 
 16 мая 2020
 
+[![](/images/heroes/luo-yi.webp)Ло Йи: сборка и контрпики→](https://boostmlbb.ru/heroes/luo-yi.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
 title: "Thunder Belt MLBB: 1,820 gold, recipe and effect | MLBB Boost"
-description: "Thunder Belt in Mobile Legends: +600 HP, +15 Physical Defense, +15 Magic Defense. Unique passive Thunderbolt. Builds from Ares Belt, Leather Jerkin and Magic Resist Cloak. Built by Masha, Marcel and Belerick."
+description: "Thunder Belt in Mobile Legends: 1,820 gold, +600 HP, +15 Physical Defense, +15 Magic Defense. Builds from Ares Belt, Leather Jerkin and Magic Resist Cloak."
 canonical: https://boostmlbb.ru/en/items/thunder-belt.html
 language: en
 ---

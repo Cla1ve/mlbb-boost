@@ -1,6 +1,6 @@
 ---
 title: "Cyber Hacker Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord Cyber Hacker skin in Mobile Legends: Deluxe class, Epic series, released 21 August 2024. Sold in the skin shop for 899 diamonds."
+description: "Gord Cyber Hacker skin in Mobile Legends: Deluxe class, Epic series, released on 21 August 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gord/cyber-hacker.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 August 2024
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

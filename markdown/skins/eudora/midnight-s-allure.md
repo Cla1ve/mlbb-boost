@@ -27,6 +27,8 @@ Midnight's Allure
 
 11 февраля 2026
 
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
+
 ## Что меняет облик
 
 -   Новая внешность

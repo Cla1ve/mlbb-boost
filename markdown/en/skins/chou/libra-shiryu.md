@@ -1,6 +1,6 @@
 ---
 title: "Libra Shiryu Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou Libra Shiryu skin in Mobile Legends: Grand class, Saint Seiya series, released 24 October 2022. Released in the MLBB × Saint Seiya event."
+description: "Chou Libra Shiryu skin in Mobile Legends: Grand class, Saint Seiya series, released on 24 October 2022. Released in the MLBB × Saint Seiya event."
 canonical: https://boostmlbb.ru/en/skins/chou/libra-shiryu.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Saint Seiya event.
 Released
 
 24 October 2022
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Proto Hunter
 
 27 июня 2025
 
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа: сборка и контрпики→](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Cosmic Blaze Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Cosmic Blaze skin in Mobile Legends: Grand class, PRIME series, released 16 March 2024. Released in the PRIME event. Limited skins come back in event draws from time to time."
+description: "Claude Cosmic Blaze skin in Mobile Legends: Grand class, PRIME series, released on 16 March 2024. Released in the PRIME event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/claude/cosmic-blaze.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the PRIME event. Limited skins come back in event draws from time to
 Released
 
 16 March 2024
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

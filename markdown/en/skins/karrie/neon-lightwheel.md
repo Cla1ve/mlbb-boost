@@ -1,6 +1,6 @@
 ---
 title: "Neon Lightwheel Karrie skin MLBB: price and how to get | MLBB Boost"
-description: "Karrie Neon Lightwheel skin in Mobile Legends: Exquisite class, Annual StarLight series, released 21 November 2020. StarLight Fest 2020 event."
+description: "Karrie Neon Lightwheel skin in Mobile Legends: Exquisite class, Annual StarLight series, released on 21 November 2020. StarLight Fest 2020 event."
 canonical: https://boostmlbb.ru/en/skins/karrie/neon-lightwheel.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2020 event.
 Released
 
 21 November 2020
+
+[![](/images/heroes/karrie.webp)Karrie build and counters→](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ## What the skin changes
 

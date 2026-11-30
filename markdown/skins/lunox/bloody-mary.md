@@ -31,6 +31,8 @@ Bloody Mary
 
 22 февраля 2022
 
+[![](/images/heroes/lunox.webp)Люнокс: сборка и контрпики→](https://boostmlbb.ru/heroes/lunox.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

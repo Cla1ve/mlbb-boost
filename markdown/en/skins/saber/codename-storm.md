@@ -1,6 +1,6 @@
 ---
 title: "Codename - Storm Saber skin MLBB: price and how to get | MLBB Boost"
-description: "Saber Codename - Storm skin in Mobile Legends: Supreme class, Legend series, released 2017. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Saber Codename - Storm skin in Mobile Legends: Supreme class, Legend series, released on 2017. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/saber/codename-storm.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/saber.webp)Saber build and counters→](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## What the skin changes
 

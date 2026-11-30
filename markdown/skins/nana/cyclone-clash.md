@@ -27,6 +27,8 @@ Cyclone Clash
 
 1 июля 2022
 
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
+
 ## Что меняет облик
 
 -   Новая внешность

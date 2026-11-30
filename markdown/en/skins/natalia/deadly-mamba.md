@@ -1,6 +1,6 @@
 ---
 title: "Deadly Mamba Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Deadly Mamba skin in Mobile Legends: Common class, Elite series, released 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Natalia Deadly Mamba skin in Mobile Legends: Common class, Elite series, released on 2018. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/natalia/deadly-mamba.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2018
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

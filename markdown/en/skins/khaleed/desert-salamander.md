@@ -1,6 +1,6 @@
 ---
 title: "Desert Salamander Khaleed skin MLBB: price and how to get | MLBB Boost"
-description: "Khaleed Desert Salamander skin in Mobile Legends: Common class, Season 36 series, released 19 March 2025. Ranked Season 36 reward."
+description: "Khaleed Desert Salamander skin in Mobile Legends: Common class, Season 36 series, released on 19 March 2025. Ranked Season 36 reward."
 canonical: https://boostmlbb.ru/en/skins/khaleed/desert-salamander.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 36 reward.
 Released
 
 19 March 2025
+
+[![](/images/heroes/khaleed.webp)Khaleed build and counters→](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## What the skin changes
 

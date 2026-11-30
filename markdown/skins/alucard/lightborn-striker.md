@@ -1,6 +1,6 @@
 ---
-title: "Рождённый светом: Ударник (Lightborn - Striker) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Рождённый светом: Ударник» (Lightborn - Striker) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел 2019 год. Продаётся в магазине обликов за 1 089 алмазов."
+title: "Рождённый светом: Ударник (Lightborn - Striker) — скин Алукарда в MLBB"
+description: "Скин Алукарда «Рождённый светом: Ударник» (Lightborn - Striker) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел в 2019 году. Продаётся в магазине обликов за 1 089 алмазов."
 canonical: https://boostmlbb.ru/skins/alucard/lightborn-striker.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Lightborn - Striker
 Вышел
 
 2019 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

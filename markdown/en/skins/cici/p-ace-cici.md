@@ -1,6 +1,6 @@
 ---
 title: "P.ACE Cici Cici skin MLBB: price and how to get | MLBB Boost"
-description: "Cici P.ACE Cici skin in Mobile Legends: Deluxe class, P.ACE series, released 16 October 2025. Sold in the skin shop for 1,089 diamonds."
+description: "Cici P.ACE Cici skin in Mobile Legends: Deluxe class, P.ACE series, released on 16 October 2025. Sold in the skin shop for 1,089 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cici/p-ace-cici.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 October 2025
+
+[![](/images/heroes/cici.webp)Cici build and counters→](https://boostmlbb.ru/en/heroes/cici.html)
 
 ## What the skin changes
 

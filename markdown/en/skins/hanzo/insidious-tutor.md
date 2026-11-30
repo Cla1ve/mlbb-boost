@@ -1,6 +1,6 @@
 ---
 title: "Insidious Tutor Hanzo skin MLBB: price and how to get | MLBB Boost"
-description: "Hanzo Insidious Tutor skin in Mobile Legends: Exceptional class, Special series, released 10 August 2020. Sold in the skin shop for 749 diamonds."
+description: "Hanzo Insidious Tutor skin in Mobile Legends: Exceptional class, Special series, released on 10 August 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hanzo/insidious-tutor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 10 August 2020
+
+[![](/images/heroes/hanzo.webp)Hanzo build and counters→](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## What the skin changes
 

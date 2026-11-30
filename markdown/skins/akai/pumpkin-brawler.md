@@ -1,6 +1,6 @@
 ---
 title: "Тыквенный драчун (Pumpkin Brawler) — скин Акая в MLBB | MLBB Boost"
-description: "Скин Акая «Тыквенный драчун» (Pumpkin Brawler) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел 2023 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Акая «Тыквенный драчун» (Pumpkin Brawler) в Mobile Legends: класс исключительный, серия «Хэллоуин», вышел в 2023 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/akai/pumpkin-brawler.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Pumpkin Brawler
 Вышел
 
 2023 год
+
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Winter Crown MLBB: 1,910 gold, recipe and effect | MLBB Boost"
-description: "Winter Crown in Mobile Legends: +45 Adaptive Attack, +400 HP, +5% Cooldown Reduction. Active Frozen. Builds from Expert Gloves, Vitality Crystal and Hero's Ring. Built by Silvanna, Odette and Franco."
+description: "Winter Crown in Mobile Legends: 1,910 gold, +45 Adaptive Attack, +400 HP, +5% Cooldown Reduction. Builds from Expert Gloves, Vitality Crystal and Hero's Ring."
 canonical: https://boostmlbb.ru/en/items/winter-crown.html
 language: en
 ---

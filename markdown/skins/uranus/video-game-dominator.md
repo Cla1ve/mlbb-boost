@@ -1,5 +1,5 @@
 ---
-title: "Повелитель видеоигр (Video-Game Dominator) — скин Урануса в MLBB | MLBB Boost"
+title: "Повелитель видеоигр (Video-Game Dominator) — скин Урануса в MLBB"
 description: "Скин Урануса «Повелитель видеоигр» (Video-Game Dominator) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 3 января 2020. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/uranus/video-game-dominator.html
 language: ru
@@ -26,6 +26,8 @@ Video-Game Dominator
 Вышел
 
 3 января 2020
+
+[![](/images/heroes/uranus.webp)Уранус: сборка и контрпики→](https://boostmlbb.ru/heroes/uranus.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Blazing Force Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous Blazing Force skin in Mobile Legends: Deluxe class, Blazing Bounties series, released 12 November 2020. Sold in the skin shop for 899 diamonds."
+description: "Aldous Blazing Force skin in Mobile Legends: Deluxe class, Blazing Bounties series, released on 12 November 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aldous/blazing-force.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 November 2020
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## What the skin changes
 

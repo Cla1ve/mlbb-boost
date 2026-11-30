@@ -1,6 +1,6 @@
 ---
-title: "Elegant Butterfly Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Elegant Butterfly skin in Mobile Legends: Common class, Elite series, released 16 March 2024. First top-up gift in Season 31."
+title: "Elegant Butterfly Guinevere skin MLBB: price and how to get"
+description: "Guinevere Elegant Butterfly skin in Mobile Legends: Common class, Elite series, released on 16 March 2024. First top-up gift in Season 31."
 canonical: https://boostmlbb.ru/en/skins/guinevere/elegant-butterfly.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 31.
 Released
 
 16 March 2024
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

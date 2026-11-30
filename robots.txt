@@ -13,6 +13,8 @@ Disallow: /src/
 Disallow: /content/
 Disallow: /news/_preview/
 Disallow: /en/news/_preview/
+# Payment provider domain check file, not a page.
+Disallow: /enot_917731f8.html
 
 # Specific groups do not inherit the wildcard group: repeat its restrictions.
 User-agent: Yandex
@@ -28,6 +30,8 @@ Disallow: /src/
 Disallow: /content/
 Disallow: /news/_preview/
 Disallow: /en/news/_preview/
+# Payment provider domain check file, not a page.
+Disallow: /enot_917731f8.html
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&_openstat&gclid&fbclid&site_entry&offer&type&from&fs&to&ts&view&sort&dir&tab&role&q&lang
 
 Sitemap: https://boostmlbb.ru/sitemap.xml

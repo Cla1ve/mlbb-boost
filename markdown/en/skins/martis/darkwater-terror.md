@@ -1,6 +1,6 @@
 ---
 title: "Darkwater Terror Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Darkwater Terror skin in Mobile Legends: Exceptional class, StarLight series, released 1 November 2024. StarLight reward for November 2024."
+description: "Martis Darkwater Terror skin in Mobile Legends: Exceptional class, StarLight series, released on 1 November 2024. StarLight reward for November 2024."
 canonical: https://boostmlbb.ru/en/skins/martis/darkwater-terror.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2024.
 Released
 
 1 November 2024
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Honor Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Honor skin in Mobile Legends: Common class, Limited series, released 29 September 2017. Sold in the skin shop for 599 diamonds."
+description: "Miya Honor skin in Mobile Legends: Common class, Limited series, released on 29 September 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/miya/honor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 September 2017
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

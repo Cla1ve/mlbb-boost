@@ -27,6 +27,8 @@ Cyber Agent
 
 1 марта 2023
 
+[![](/images/heroes/valentina.webp)Валентина: сборка и контрпики→](https://boostmlbb.ru/heroes/valentina.html)
+
 ## Что меняет облик
 
 -   Новая внешность

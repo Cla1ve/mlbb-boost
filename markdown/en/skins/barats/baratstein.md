@@ -1,6 +1,6 @@
 ---
 title: "Baratstein Barats skin MLBB: price and how to get | MLBB Boost"
-description: "Barats Baratstein skin in Mobile Legends: Exceptional class, Halloween series, released 30 October 2021. Sold in the skin shop for 749 diamonds."
+description: "Barats Baratstein skin in Mobile Legends: Exceptional class, Halloween series, released on 30 October 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/barats/baratstein.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 30 October 2021
+
+[![](/images/heroes/barats.webp)Barats build and counters→](https://boostmlbb.ru/en/heroes/barats.html)
 
 ## What the skin changes
 

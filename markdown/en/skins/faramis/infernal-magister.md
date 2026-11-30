@@ -1,6 +1,6 @@
 ---
 title: "Infernal Magister Faramis skin MLBB: price and how to get | MLBB Boost"
-description: "Faramis Infernal Magister skin in Mobile Legends: Deluxe class, Mythic 2023 series, released 22 November 2018. Price at release: 40 Myth Coins. Not sold in the shop now: it comes back only in events."
+description: "Faramis Infernal Magister skin in Mobile Legends: Deluxe class, Mythic 2023 series, released on 22 November 2018. Price at release: 40 Myth Coins. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/faramis/infernal-magister.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 November 2018
+
+[![](/images/heroes/faramis.webp)Faramis build and counters→](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## What the skin changes
 

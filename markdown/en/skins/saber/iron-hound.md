@@ -1,6 +1,6 @@
 ---
 title: "Iron Hound Saber skin MLBB: price and how to get | MLBB Boost"
-description: "Saber Iron Hound skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2023. StarLight reward for February 2023."
+description: "Saber Iron Hound skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2023. StarLight reward for February 2023."
 canonical: https://boostmlbb.ru/en/skins/saber/iron-hound.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2023.
 Released
 
 1 February 2023
+
+[![](/images/heroes/saber.webp)Saber build and counters→](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## What the skin changes
 

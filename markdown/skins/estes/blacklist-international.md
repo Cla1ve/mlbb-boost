@@ -25,6 +25,8 @@ language: ru
 
 16 марта 2024
 
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
+
 ## Что меняет облик
 
 -   Новая внешность

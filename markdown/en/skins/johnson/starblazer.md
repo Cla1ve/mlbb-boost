@@ -1,6 +1,6 @@
 ---
 title: "Starblazer Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson Starblazer skin in Mobile Legends: Exceptional class, 7th Anniversary series, released September 2023. Released in the 7th Anniversary event. Limited skins come back in event draws from time to time."
+description: "Johnson Starblazer skin in Mobile Legends: Exceptional class, 7th Anniversary series, released in September 2023. Released in the 7th Anniversary event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/johnson/starblazer.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the 7th Anniversary event. Limited skins come back in event draws fr
 Released
 
 September 2023
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

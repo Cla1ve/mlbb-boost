@@ -1,6 +1,6 @@
 ---
 title: "Lady Vengeance Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Lady Vengeance skin in Mobile Legends: Grand class, ABYSS series, released 11 December 2021. Released in the ABYSS event. Limited skins come back in event draws from time to time."
+description: "Selena Lady Vengeance skin in Mobile Legends: Grand class, ABYSS series, released on 11 December 2021. Released in the ABYSS event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/selena/lady-vengeance.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the ABYSS event. Limited skins come back in event draws from time to
 Released
 
 11 December 2021
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

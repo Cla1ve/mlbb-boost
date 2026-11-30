@@ -31,6 +31,8 @@ Dark Star
 
 16 мая 2023
 
+[![](/images/heroes/novaria.webp)Новария: сборка и контрпики→](https://boostmlbb.ru/heroes/novaria.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

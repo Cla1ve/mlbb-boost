@@ -1,6 +1,6 @@
 ---
 title: "Challenger's Spark Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Challenger's Spark skin in Mobile Legends: Deluxe class, M6 World Championship series, released 16 March 2024. M6 Pass reward."
+description: "Claude Challenger's Spark skin in Mobile Legends: Deluxe class, M6 World Championship series, released on 16 March 2024. M6 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/claude/challenger-s-spark.html
 language: en
 ---
@@ -24,6 +24,8 @@ M6 Pass reward.
 Released
 
 16 March 2024
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

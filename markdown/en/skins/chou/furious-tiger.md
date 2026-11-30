@@ -1,6 +1,6 @@
 ---
 title: "Furious Tiger Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou Furious Tiger skin in Mobile Legends: Exceptional class, Special series, released 2018. Sold in the skin shop for 749 diamonds."
+description: "Chou Furious Tiger skin in Mobile Legends: Exceptional class, Special series, released on 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/chou/furious-tiger.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

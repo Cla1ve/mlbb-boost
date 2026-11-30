@@ -27,6 +27,8 @@ Queen Frost
 
 8 марта 2022
 
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
+
 ## Что меняет облик
 
 -   Новая внешность

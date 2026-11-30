@@ -27,6 +27,8 @@ Inferno Soul
 
 7 сентября 2019
 
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
+
 ## Что меняет облик
 
 -   Новая внешность

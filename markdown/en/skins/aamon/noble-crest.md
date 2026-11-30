@@ -1,6 +1,6 @@
 ---
 title: "Noble Crest Aamon skin MLBB: price and how to get | MLBB Boost"
-description: "Aamon Noble Crest skin in Mobile Legends: Common class, Elite series, released 12 July 2022. Sold in the skin shop for 599 diamonds."
+description: "Aamon Noble Crest skin in Mobile Legends: Common class, Elite series, released on 12 July 2022. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aamon/noble-crest.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 July 2022
+
+[![](/images/heroes/aamon.webp)Aamon build and counters→](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ## What the skin changes
 

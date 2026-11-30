@@ -31,6 +31,8 @@ Nameless Stray
 
 16 октября 2020
 
+[![](/images/heroes/brody.webp)Броуди: сборка и контрпики→](https://boostmlbb.ru/heroes/brody.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

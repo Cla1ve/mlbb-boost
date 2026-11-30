@@ -1,6 +1,6 @@
 ---
 title: "Badlands Hiatus Chip skin MLBB: price and how to get | MLBB Boost"
-description: "Chip Badlands Hiatus skin in Mobile Legends: Common class, Elite series, released 2024. Price at release: 599 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Chip Badlands Hiatus skin in Mobile Legends: Common class, Elite series, released on 2024. Price at release: 599 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/chip/badlands-hiatus.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2024
+
+[![](/images/heroes/chip.webp)Chip build and counters→](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## What the skin changes
 

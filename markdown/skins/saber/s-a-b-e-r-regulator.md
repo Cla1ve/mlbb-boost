@@ -1,6 +1,6 @@
 ---
-title: "Регулятор S.A.B.E.R. (S.A.B.E.R. Regulator) — скин Сабера в MLBB | MLBB Boost"
-description: "Скин Сабера «Регулятор S.A.B.E.R.» (S.A.B.E.R. Regulator) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел 2018 год. Продаётся в магазине обликов за 899 алмазов."
+title: "Регулятор S.A.B.E.R. (S.A.B.E.R. Regulator) — скин Сабера в MLBB"
+description: "Скин Сабера «Регулятор S.A.B.E.R.» (S.A.B.E.R. Regulator) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел в 2018 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/saber/s-a-b-e-r-regulator.html
 language: ru
 ---
@@ -30,6 +30,8 @@ S.A.B.E.R. Regulator
 Вышел
 
 2018 год
+
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
 
 ## Что меняет облик
 

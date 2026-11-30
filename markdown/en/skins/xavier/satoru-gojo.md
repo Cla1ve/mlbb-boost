@@ -1,6 +1,6 @@
 ---
 title: "Satoru Gojo Xavier skin MLBB: price and how to get | MLBB Boost"
-description: "Xavier Satoru Gojo skin in Mobile Legends: Grand class, Jujutsu Kaisen series, released 18 February 2023. Released in the MLBB × Jujutsu Kaisen event."
+description: "Xavier Satoru Gojo skin in Mobile Legends: Grand class, Jujutsu Kaisen series, released on 18 February 2023. Released in the MLBB × Jujutsu Kaisen event."
 canonical: https://boostmlbb.ru/en/skins/xavier/satoru-gojo.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Jujutsu Kaisen event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/xavier.webp)Xavier build and counters→](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## What the skin changes
 

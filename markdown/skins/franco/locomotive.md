@@ -1,6 +1,6 @@
 ---
 title: "Локомотив (Locomotive) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Локомотив» (Locomotive) в Mobile Legends: класс обычный, серия «Сезон 9», вышел 2018 год. Награда за рейтинговый сезон 9."
+description: "Скин Франко «Локомотив» (Locomotive) в Mobile Legends: класс обычный, серия «Сезон 9», вышел в 2018 году. Награда за рейтинговый сезон 9."
 canonical: https://boostmlbb.ru/skins/franco/locomotive.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Locomotive
 Вышел
 
 2018 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

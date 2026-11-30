@@ -1,6 +1,6 @@
 ---
 title: "Black Ice Shield MLBB: 780 gold, recipe and effect | MLBB Boost"
-description: "Black Ice Shield in Mobile Legends: +20 Physical Defense, +20 Magic Defense. Unique passive Fortress Shield. Builds from Leather Jerkin and Magic Resist Cloak."
+description: "Black Ice Shield in Mobile Legends: 780 gold, +20 Physical Defense, +20 Magic Defense. Builds from Leather Jerkin and Magic Resist Cloak. Builds into Dominance Ice."
 canonical: https://boostmlbb.ru/en/items/black-ice-shield.html
 language: en
 ---

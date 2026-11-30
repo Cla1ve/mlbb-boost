@@ -1,6 +1,6 @@
 ---
 title: "Imperator Vitalis Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord Imperator Vitalis skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2025. StarLight reward for June 2025."
+description: "Gord Imperator Vitalis skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2025. StarLight reward for June 2025."
 canonical: https://boostmlbb.ru/en/skins/gord/imperator-vitalis.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2025.
 Released
 
 1 June 2025
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

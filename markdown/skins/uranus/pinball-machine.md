@@ -31,6 +31,8 @@ Pinball Machine
 
 25 мая 2022
 
+[![](/images/heroes/uranus.webp)Уранус: сборка и контрпики→](https://boostmlbb.ru/heroes/uranus.html)
+
 ## Что меняет облик
 
 -   Новая внешность

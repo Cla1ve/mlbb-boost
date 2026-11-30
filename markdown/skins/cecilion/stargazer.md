@@ -27,6 +27,8 @@ Stargazer
 
 1 февраля 2022
 
+[![](/images/heroes/cecilion.webp)Сесилион: сборка и контрпики→](https://boostmlbb.ru/heroes/cecilion.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Meowkin Tracker Julian skin MLBB: price and how to get | MLBB Boost"
-description: "Julian Meowkin Tracker skin in Mobile Legends: Deluxe class, Mystic Meow series, released 6 August 2025. Released in the Mystic Meow event. Limited skins come back in event draws from time to time."
+description: "Julian Meowkin Tracker skin in Mobile Legends: Deluxe class, Mystic Meow series, released on 6 August 2025. Released in the Mystic Meow event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Mystic Meow event. Limited skins come back in event draws from t
 Released
 
 6 August 2025
+
+[![](/images/heroes/julian.webp)Julian build and counters→](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## What the skin changes
 

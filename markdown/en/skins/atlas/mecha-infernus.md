@@ -1,6 +1,6 @@
 ---
 title: "Mecha Infernus Atlas skin MLBB: price and how to get | MLBB Boost"
-description: "Atlas Mecha Infernus skin in Mobile Legends: Exquisite class, Collector series, released September 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Atlas Mecha Infernus skin in Mobile Legends: Exquisite class, Collector series, released in September 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/atlas/mecha-infernus.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 September 2024
+
+[![](/images/heroes/atlas.webp)Atlas build and counters→](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Надзиратель преисподней (Nether Overseer) — скин Минотавра в MLBB | MLBB Boost"
+title: "Надзиратель преисподней (Nether Overseer) — скин Минотавра в MLBB"
 description: "Скин Минотавра «Надзиратель преисподней» (Nether Overseer) в Mobile Legends: класс делюкс, серия «Эпический», вышел 8 сентября 2026. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/minotaur/nether-overseer.html
 language: ru
@@ -30,6 +30,8 @@ Nether Overseer
 Вышел
 
 8 сентября 2026
+
+[![](/images/heroes/minotaur.webp)Минотавр: сборка и контрпики→](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Что меняет облик
 

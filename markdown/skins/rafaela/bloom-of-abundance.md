@@ -1,5 +1,5 @@
 ---
-title: "Цветение изобилия (Bloom of Abundance) — скин Рафаэль в MLBB | MLBB Boost"
+title: "Цветение изобилия (Bloom of Abundance) — скин Рафаэль в MLBB"
 description: "Скин Рафаэль «Цветение изобилия» (Bloom of Abundance) в Mobile Legends: класс делюкс, серия «Лунный фестиваль», вышел 18 января 2025. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/rafaela/bloom-of-abundance.html
 language: ru
@@ -26,6 +26,8 @@ Bloom of Abundance
 Вышел
 
 18 января 2025
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

@@ -1,5 +1,5 @@
 ---
-title: "MLBB skins: all 946 hero skins, prices and how to get them | MLBB Boost"
+title: "MLBB skins: all 946 hero skins, prices and how to get them"
 description: "Every Mobile Legends skin by hero: 946 skins with art, class, diamond price, release date and how to get each one. Search by name and filter by role."
 canonical: https://boostmlbb.ru/en/skins/
 language: en

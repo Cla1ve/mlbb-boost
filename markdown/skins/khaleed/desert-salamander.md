@@ -1,5 +1,5 @@
 ---
-title: "Пустынная саламандра (Desert Salamander) — скин Халида в MLBB | MLBB Boost"
+title: "Пустынная саламандра (Desert Salamander) — скин Халида в MLBB"
 description: "Скин Халида «Пустынная саламандра» (Desert Salamander) в Mobile Legends: класс обычный, серия «Сезон 36», вышел 19 марта 2025. Награда за рейтинговый сезон 36."
 canonical: https://boostmlbb.ru/skins/khaleed/desert-salamander.html
 language: ru
@@ -26,6 +26,8 @@ Desert Salamander
 Вышел
 
 19 марта 2025
+
+[![](/images/heroes/khaleed.webp)Халид: сборка и контрпики→](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Что меняет облик
 

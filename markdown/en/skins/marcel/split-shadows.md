@@ -1,6 +1,6 @@
 ---
 title: "Split Shadows Marcel skin MLBB: price and how to get | MLBB Boost"
-description: "Marcel Split Shadows skin in Mobile Legends: Common class, released 21 March 2026. Sold in the skin shop for 269 diamonds."
+description: "Marcel Split Shadows skin in Mobile Legends: Common class, released on 21 March 2026. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/marcel/split-shadows.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 March 2026
+
+[![](/images/heroes/marcel.webp)Marcel build and counters→](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## What the skin changes
 

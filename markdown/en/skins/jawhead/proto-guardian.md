@@ -1,6 +1,6 @@
 ---
 title: "Proto Guardian Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead Proto Guardian skin in Mobile Legends: Deluxe class, Dino Pals series, released 5 July 2025. Released in the Dino Pals event. Limited skins come back in event draws from time to time."
+description: "Jawhead Proto Guardian skin in Mobile Legends: Deluxe class, Dino Pals series, released on 5 July 2025. Released in the Dino Pals event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/jawhead/proto-guardian.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Dino Pals event. Limited skins come back in event draws from tim
 Released
 
 5 July 2025
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

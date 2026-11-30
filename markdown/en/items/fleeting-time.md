@@ -1,6 +1,6 @@
 ---
 title: "Fleeting Time MLBB: 2,050 gold, recipe and effect | MLBB Boost"
-description: "Fleeting Time in Mobile Legends: +30 Adaptive Attack, +600 HP, +15% Cooldown Reduction. Unique passive Timestream. Builds from Expert Gloves and Hero's Ring ×2. Built by Kalea, Atlas and Zetian."
+description: "Fleeting Time in Mobile Legends: 2,050 gold, +30 Adaptive Attack, +600 HP, +15% Cooldown Reduction. Builds from Expert Gloves and Hero's Ring ×2."
 canonical: https://boostmlbb.ru/en/items/fleeting-time.html
 language: en
 ---

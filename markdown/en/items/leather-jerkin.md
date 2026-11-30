@@ -1,6 +1,6 @@
 ---
 title: "Leather Jerkin MLBB: 220 gold, recipe and effect | MLBB Boost"
-description: "Leather Jerkin in Mobile Legends: +14 Physical Defense."
+description: "Leather Jerkin in Mobile Legends: 220 gold, +14 Physical Defense. Builds into Brute Force Breastplate, Immortality, Dominance Ice and 6 more."
 canonical: https://boostmlbb.ru/en/items/leather-jerkin.html
 language: en
 ---

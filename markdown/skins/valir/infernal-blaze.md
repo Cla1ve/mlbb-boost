@@ -31,6 +31,8 @@ Infernal Blaze
 
 6 января 2022
 
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
+
 ## Что меняет облик
 
 -   Новая внешность

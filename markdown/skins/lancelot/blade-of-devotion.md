@@ -1,5 +1,5 @@
 ---
-title: "Клинок преданности (Blade of Devotion) — скин Ланселота в MLBB | MLBB Boost"
+title: "Клинок преданности (Blade of Devotion) — скин Ланселота в MLBB"
 description: "Скин Ланселота «Клинок преданности» (Blade of Devotion) в Mobile Legends: класс изысканный, серия «День святого Валентина 2026», вышел 1 февраля 2026. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/lancelot/blade-of-devotion.html
 language: ru
@@ -26,6 +26,8 @@ Blade of Devotion
 Вышел
 
 1 февраля 2026
+
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Что меняет облик
 

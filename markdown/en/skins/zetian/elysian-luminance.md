@@ -1,6 +1,6 @@
 ---
 title: "Elysian Luminance Zetian skin MLBB: price and how to get | MLBB Boost"
-description: "Zetian Elysian Luminance skin in Mobile Legends, StarLight series, released April 2026. StarLight skin of April 2026: it was given for buying the StarLight pass that month."
+description: "Zetian Elysian Luminance skin in Mobile Legends, StarLight series, released in April 2026. StarLight skin of April 2026: it was given for buying the StarLight pass that month."
 canonical: https://boostmlbb.ru/en/skins/zetian/elysian-luminance.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight skin of April 2026: it was given for buying the StarLight pass that mo
 Released
 
 April 2026
+
+[![](/images/heroes/zetian.webp)Zetian build and counters→](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## All Zetian skins [2](https://boostmlbb.ru/en/skins/zetian.html)
 

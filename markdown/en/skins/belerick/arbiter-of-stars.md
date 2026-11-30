@@ -1,6 +1,6 @@
 ---
 title: "Arbiter of Stars Belerick skin MLBB: price and how to get | MLBB Boost"
-description: "Belerick Arbiter of Stars skin in Mobile Legends: Deluxe class, Epic series, released 3 April 2025. Sold in the skin shop for 899 diamonds."
+description: "Belerick Arbiter of Stars skin in Mobile Legends: Deluxe class, Epic series, released on 3 April 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/belerick/arbiter-of-stars.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 April 2025
+
+[![](/images/heroes/belerick.webp)Belerick build and counters→](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## What the skin changes
 

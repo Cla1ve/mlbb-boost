@@ -1,6 +1,6 @@
 ---
-title: "Огненная преисподняя (Fiery Inferno) — скин Алукарда в MLBB | MLBB Boost"
-description: "Скин Алукарда «Огненная преисподняя» (Fiery Inferno) в Mobile Legends: класс обычный, серия «Сезон 2», вышел 2017 год. Награда за рейтинговый сезон 2."
+title: "Огненная преисподняя (Fiery Inferno) — скин Алукарда в MLBB"
+description: "Скин Алукарда «Огненная преисподняя» (Fiery Inferno) в Mobile Legends: класс обычный, серия «Сезон 2», вышел в 2017 году. Награда за рейтинговый сезон 2."
 canonical: https://boostmlbb.ru/skins/alucard/fiery-inferno.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Fiery Inferno
 Вышел
 
 2017 год
+
+[![](/images/heroes/alucard.webp)Алукард: сборка и контрпики→](https://boostmlbb.ru/heroes/alucard.html)
 
 ## Что меняет облик
 

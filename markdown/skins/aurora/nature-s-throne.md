@@ -31,6 +31,8 @@ Nature's Throne
 
 5 мая 2017
 
+[![](/images/heroes/aurora.webp)Аврора: сборка и контрпики→](https://boostmlbb.ru/heroes/aurora.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

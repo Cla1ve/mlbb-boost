@@ -1,5 +1,5 @@
 ---
-title: "Небесный бастион (Celestial Bastion) — скин Урануса в MLBB | MLBB Boost"
+title: "Небесный бастион (Celestial Bastion) — скин Урануса в MLBB"
 description: "Скин Урануса «Небесный бастион» (Celestial Bastion) в Mobile Legends: класс делюкс, серия «Эпический», вышел 6 января 2022. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/uranus/celestial-bastion.html
 language: ru
@@ -30,6 +30,8 @@ Celestial Bastion
 Вышел
 
 6 января 2022
+
+[![](/images/heroes/uranus.webp)Уранус: сборка и контрпики→](https://boostmlbb.ru/heroes/uranus.html)
 
 ## Что меняет облик
 

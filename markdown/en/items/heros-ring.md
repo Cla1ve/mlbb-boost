@@ -1,6 +1,6 @@
 ---
 title: "Hero's Ring MLBB: 450 gold, recipe and effect | MLBB Boost"
-description: "Hero's Ring in Mobile Legends: +150 HP, +5% Cooldown Reduction."
+description: "Hero's Ring in Mobile Legends: 450 gold, +150 HP, +5% Cooldown Reduction. Builds into War Axe, Fleeting Time, Winter Crown and 4 more."
 canonical: https://boostmlbb.ru/en/items/heros-ring.html
 language: en
 ---

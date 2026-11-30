@@ -1,6 +1,6 @@
 ---
 title: "Leona Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Leona skin in Mobile Legends: Grand class, KOF series, released March 2019. Released in the MLBB × KOF collaboration event. Limited skins come back in event draws from time to time."
+description: "Karina Leona skin in Mobile Legends: Grand class, KOF series, released in March 2019. Released in the MLBB × KOF collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/karina/leona.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × KOF collaboration event. Limited skins come back in even
 Released
 
 March 2019
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

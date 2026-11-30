@@ -1,6 +1,6 @@
 ---
 title: "Страж будущего (Future Enforcer) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Страж будущего» (Future Enforcer) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Хаябусы «Страж будущего» (Future Enforcer) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/hayabusa/future-enforcer.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Future Enforcer
 Вышел
 
 2017 год
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

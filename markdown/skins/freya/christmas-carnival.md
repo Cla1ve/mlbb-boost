@@ -1,6 +1,6 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 2018 год. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
+title: "Рождественский карнавал (Christmas Carnival) — скин Фрейи в MLBB"
+description: "Скин Фрейи «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел в 2018 году. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/freya/christmas-carnival.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Christmas Carnival
 Вышел
 
 2018 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

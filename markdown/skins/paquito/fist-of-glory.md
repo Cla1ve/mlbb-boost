@@ -27,6 +27,8 @@ Fist of Glory
 
 19 сентября 2024
 
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
+
 ## Что меняет облик
 
 -   Новая внешность

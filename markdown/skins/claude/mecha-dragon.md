@@ -27,6 +27,8 @@ Mecha Dragon
 
 3 апреля 2025
 
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Straw Doll Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Straw Doll skin in Mobile Legends: Exceptional class, Halloween series, released 28 October 2021. Sold in the skin shop for 749 diamonds."
+description: "Cyclops Straw Doll skin in Mobile Legends: Exceptional class, Halloween series, released on 28 October 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cyclops/straw-doll.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 28 October 2021
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

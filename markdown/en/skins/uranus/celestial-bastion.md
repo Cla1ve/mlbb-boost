@@ -1,6 +1,6 @@
 ---
 title: "Celestial Bastion Uranus skin MLBB: price and how to get | MLBB Boost"
-description: "Uranus Celestial Bastion skin in Mobile Legends: Deluxe class, Epic series, released 6 January 2022. Sold in the skin shop for 899 diamonds."
+description: "Uranus Celestial Bastion skin in Mobile Legends: Deluxe class, Epic series, released on 6 January 2022. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/uranus/celestial-bastion.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 January 2022
+
+[![](/images/heroes/uranus.webp)Uranus build and counters→](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ## What the skin changes
 

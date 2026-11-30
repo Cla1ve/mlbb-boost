@@ -1,5 +1,5 @@
 ---
-title: "Манящая загадка (Alluring Enigma) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Манящая загадка (Alluring Enigma) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Манящая загадка» (Alluring Enigma) в Mobile Legends: класс делюкс, серия «День святого Валентина», вышел 13 февраля 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/granger/alluring-enigma.html
 language: ru
@@ -26,6 +26,8 @@ Alluring Enigma
 Вышел
 
 13 февраля 2024
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Что меняет облик
 

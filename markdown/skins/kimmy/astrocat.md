@@ -27,6 +27,8 @@ Astrocat
 
 1 марта 2018
 
+[![](/images/heroes/kimmy.webp)Кимми: сборка и контрпики→](https://boostmlbb.ru/heroes/kimmy.html)
+
 ## Что меняет облик
 
 -   Новая внешность

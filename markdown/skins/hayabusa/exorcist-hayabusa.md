@@ -1,6 +1,6 @@
 ---
-title: "Экзорцист Хаябуса (Exorcist Hayabusa) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Экзорцист Хаябуса» (Exorcist Hayabusa) в Mobile Legends: класс грандиозный, серия «Экзорцисты», вышел май 2024. Выходил в событии «Экзорцисты». Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Экзорцист Хаябуса (Exorcist Hayabusa) — скин Хаябусы в MLBB"
+description: "Скин Хаябусы «Экзорцист Хаябуса» (Exorcist Hayabusa) в Mobile Legends: класс грандиозный, серия «Экзорцисты», вышел в мае 2024. Выходил в событии «Экзорцисты». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/hayabusa/exorcist-hayabusa.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Exorcist Hayabusa
 Вышел
 
 май 2024
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

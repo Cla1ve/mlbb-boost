@@ -1,5 +1,5 @@
 ---
-title: "Тлеющая крепость (Smouldering Fortress) — скин Белерика в MLBB | MLBB Boost"
+title: "Тлеющая крепость (Smouldering Fortress) — скин Белерика в MLBB"
 description: "Скин Белерика «Тлеющая крепость» (Smouldering Fortress) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел 1 июля 2026. Награда «Звёздного участника» в июле 2026."
 canonical: https://boostmlbb.ru/skins/belerick/smouldering-fortress.html
 language: ru
@@ -26,6 +26,8 @@ Smouldering Fortress
 Вышел
 
 1 июля 2026
+
+[![](/images/heroes/belerick.webp)Белерик: сборка и контрпики→](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Все скины Белерика [6](https://boostmlbb.ru/skins/belerick.html)
 

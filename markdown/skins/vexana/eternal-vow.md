@@ -31,6 +31,8 @@ Eternal Vow
 
 6 февраля 2026
 
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
+
 ## Что меняет облик
 
 -   Новая внешность

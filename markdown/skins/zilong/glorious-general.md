@@ -1,6 +1,6 @@
 ---
 title: "Славный генерал (Glorious General) — скин Зилонга в MLBB | MLBB Boost"
-description: "Скин Зилонга «Славный генерал» (Glorious General) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2017 год. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Зилонга «Славный генерал» (Glorious General) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2017 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/zilong/glorious-general.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Glorious General
 Вышел
 
 2017 год
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
-title: "Bigetron by Vitality MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Bigetron by Vitality на M8 по Mobile Legends: состав (Shogun, Nnael, Moreno, EMANN, Finn), расписание и результаты матчей, любимые герои по линиям, титулы — MPL Indonesia Season 18, Games of the Future 2026."
+title: "Bigetron by Vitality MLBB: состав, матчи на M8 и результаты"
+description: "Bigetron by Vitality на M8 по Mobile Legends: состав (Shogun, Nnael, Moreno, EMANN, Finn), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/bigetron-by-vitality.html
 language: ru
 ---

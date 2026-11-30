@@ -1,6 +1,6 @@
 ---
 title: "Cosmic Voyage Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Cosmic Voyage skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2022. StarLight reward for October 2022."
+description: "Eudora Cosmic Voyage skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2022. StarLight reward for October 2022."
 canonical: https://boostmlbb.ru/en/skins/eudora/cosmic-voyage.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2022.
 Released
 
 1 October 2022
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

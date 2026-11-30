@@ -1,6 +1,6 @@
 ---
 title: "Fertility Goddess Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Fertility Goddess skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 399 diamonds."
+description: "Rafaela Fertility Goddess skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/rafaela/fertility-goddess.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Владыка Вальгаллы (Valhalla Ruler) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Владыка Вальгаллы» (Valhalla Ruler) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2020 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Франко «Владыка Вальгаллы» (Valhalla Ruler) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2020 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/franco/valhalla-ruler.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Valhalla Ruler
 Вышел
 
 2020 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

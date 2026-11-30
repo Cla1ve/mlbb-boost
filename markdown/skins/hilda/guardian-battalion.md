@@ -1,6 +1,6 @@
 ---
-title: "Батальон стражей (Guardian Battalion) — скин Хильды в MLBB | MLBB Boost"
-description: "Скин Хильды «Батальон стражей» (Guardian Battalion) в Mobile Legends, серия «Звёздный участник», вышел февраль 2026. Облик «Звёздного участника» в феврале 2026: его выдавали за покупку звёздного пропуска в этом месяце."
+title: "Батальон стражей (Guardian Battalion) — скин Хильды в MLBB"
+description: "Скин Хильды «Батальон стражей» (Guardian Battalion) в Mobile Legends, серия «Звёздный участник», вышел в феврале 2026. Облик «Звёздного участника» в феврале 2026: его выдавали за покупку звёздного пропуска в этом месяце."
 canonical: https://boostmlbb.ru/skins/hilda/guardian-battalion.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Guardian Battalion
 Вышел
 
 февраль 2026
+
+[![](/images/heroes/hilda.webp)Хильда: сборка и контрпики→](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Все скины Хильды [6](https://boostmlbb.ru/skins/hilda.html)
 

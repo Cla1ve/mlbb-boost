@@ -1,6 +1,6 @@
 ---
 title: "Street Enforcer Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Street Enforcer skin in Mobile Legends: Common class, Season 19 series, released 2021. Ranked Season 19 reward."
+description: "Akai Street Enforcer skin in Mobile Legends: Common class, Season 19 series, released on 2021. Ranked Season 19 reward."
 canonical: https://boostmlbb.ru/en/skins/akai/street-enforcer.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 19 reward.
 Released
 
 2021
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

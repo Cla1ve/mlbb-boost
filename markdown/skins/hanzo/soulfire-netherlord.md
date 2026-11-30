@@ -1,5 +1,5 @@
 ---
-title: "Владыка преисподней с огнём души (Soulfire Netherlord) — скин Ханзо в MLBB | MLBB Boost"
+title: "Владыка преисподней с огнём души (Soulfire Netherlord) — скин Ханзо в MLBB"
 description: "Скин Ханзо «Владыка преисподней с огнём души» (Soulfire Netherlord) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 3 июля 2025. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/hanzo/soulfire-netherlord.html
 language: ru
@@ -26,6 +26,8 @@ Soulfire Netherlord
 Вышел
 
 3 июля 2025
+
+[![](/images/heroes/hanzo.webp)Ханзо: сборка и контрпики→](https://boostmlbb.ru/heroes/hanzo.html)
 
 ## Что меняет облик
 

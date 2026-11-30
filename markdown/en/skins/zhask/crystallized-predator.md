@@ -1,6 +1,6 @@
 ---
-title: "Crystallized Predator Zhask skin MLBB: price and how to get | MLBB Boost"
-description: "Zhask Crystallized Predator skin in Mobile Legends: Common class, released 29 November 2017. Sold in the skin shop for 269 diamonds."
+title: "Crystallized Predator Zhask skin MLBB: price and how to get"
+description: "Zhask Crystallized Predator skin in Mobile Legends: Common class, released on 29 November 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zhask/crystallized-predator.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 November 2017
+
+[![](/images/heroes/zhask.webp)Zhask build and counters→](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## What the skin changes
 

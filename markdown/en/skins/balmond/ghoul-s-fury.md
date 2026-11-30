@@ -1,6 +1,6 @@
 ---
 title: "Ghoul's Fury Balmond skin MLBB: price and how to get | MLBB Boost"
-description: "Balmond Ghoul's Fury skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 399 diamonds."
+description: "Balmond Ghoul's Fury skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/balmond/ghoul-s-fury.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

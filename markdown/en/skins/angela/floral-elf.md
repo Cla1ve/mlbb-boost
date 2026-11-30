@@ -1,6 +1,6 @@
 ---
 title: "Floral Elf Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Floral Elf skin in Mobile Legends: Exquisite class, Collector series, released April 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Angela Floral Elf skin in Mobile Legends: Exquisite class, Collector series, released in April 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/angela/floral-elf.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 April 2021
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

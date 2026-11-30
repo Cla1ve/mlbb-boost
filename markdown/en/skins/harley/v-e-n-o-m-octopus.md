@@ -1,6 +1,6 @@
 ---
 title: "V.E.N.O.M. Octopus Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley V.E.N.O.M. Octopus skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released 2 April 2019. Sold in the skin shop for 899 diamonds."
+description: "Harley V.E.N.O.M. Octopus skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released on 2 April 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/harley/v-e-n-o-m-octopus.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 April 2019
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

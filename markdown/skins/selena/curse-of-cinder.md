@@ -1,5 +1,5 @@
 ---
-title: "Пепельное проклятие (Curse of Cinder) — скин Селены в MLBB | MLBB Boost"
+title: "Пепельное проклятие (Curse of Cinder) — скин Селены в MLBB"
 description: "Скин Селены «Пепельное проклятие» (Curse of Cinder) в Mobile Legends: класс грандиозный, серия «Zenith», вышел 10 марта 2025. Выходил в событии «Zenith». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/selena/curse-of-cinder.html
 language: ru
@@ -26,6 +26,8 @@ Curse of Cinder
 Вышел
 
 10 марта 2025
+
+[![](/images/heroes/selena.webp)Селена: сборка и контрпики→](https://boostmlbb.ru/heroes/selena.html)
 
 ## Что меняет облик
 

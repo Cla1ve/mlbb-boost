@@ -1,6 +1,6 @@
 ---
 title: "Checkered Knight Irithel skin MLBB: price and how to get | MLBB Boost"
-description: "Irithel Checkered Knight skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2025. StarLight reward for February 2025."
+description: "Irithel Checkered Knight skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2025. StarLight reward for February 2025."
 canonical: https://boostmlbb.ru/en/skins/irithel/checkered-knight.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2025.
 Released
 
 1 February 2025
+
+[![](/images/heroes/irithel.webp)Irithel build and counters→](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ## What the skin changes
 

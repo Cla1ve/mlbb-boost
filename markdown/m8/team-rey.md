@@ -1,6 +1,6 @@
 ---
 title: "Team Rey MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Team Rey на M8 по Mobile Legends: состав (JWen, Sepat, Dolynn, NovaXcobar), расписание и результаты матчей, любимые герои по линиям, титулы — MPL Malaysia Season 14 - Qualifier."
+description: "Team Rey на M8 по Mobile Legends: состав (JWen, Sepat, Dolynn, NovaXcobar), расписание и результаты матчей, любимые герои по линиям, титул — MPL Malaysia Season 14 - Qualifier."
 canonical: https://boostmlbb.ru/m8/team-rey.html
 language: ru
 ---

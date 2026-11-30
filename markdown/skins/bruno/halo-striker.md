@@ -1,6 +1,6 @@
 ---
 title: "Нападающий Halo (Halo Striker) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Нападающий Halo» (Halo Striker) в Mobile Legends: класс делюкс, серия «Неймар-младший», вышел 2022 год. Выходил в событии коллаборации MLBB × Neymar Jr."
+description: "Скин Бруно «Нападающий Halo» (Halo Striker) в Mobile Legends: класс делюкс, серия «Неймар-младший», вышел в 2022 году. Выходил в событии коллаборации MLBB × Neymar Jr."
 canonical: https://boostmlbb.ru/skins/bruno/halo-striker.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Halo Striker
 Вышел
 
 2022 год
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

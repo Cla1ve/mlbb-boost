@@ -1,6 +1,6 @@
 ---
 title: "Cyber Cherubin Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Cyber Cherubin skin in Mobile Legends: Grand class, The Aspirants series, released 3 January 2020. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Angela Cyber Cherubin skin in Mobile Legends: Grand class, The Aspirants series, released on 3 January 2020. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/angela/cyber-cherubin.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 3 January 2020
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

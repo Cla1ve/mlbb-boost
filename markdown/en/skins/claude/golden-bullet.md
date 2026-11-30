@@ -1,6 +1,6 @@
 ---
 title: "Golden Bullet Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Golden Bullet skin in Mobile Legends: Common class, released 22 February 2022. Sold in the skin shop for 269 diamonds."
+description: "Claude Golden Bullet skin in Mobile Legends: Common class, released on 22 February 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/claude/golden-bullet.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 February 2022
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

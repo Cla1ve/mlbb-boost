@@ -1,6 +1,6 @@
 ---
 title: "Phantom Mirage Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Phantom Mirage skin in Mobile Legends: Deluxe class, Covenant series, released 19 March 2025. Released in the Covenant event. Limited skins come back in event draws from time to time."
+description: "Benedetta Phantom Mirage skin in Mobile Legends: Deluxe class, Covenant series, released on 19 March 2025. Released in the Covenant event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/benedetta/phantom-mirage.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Covenant event. Limited skins come back in event draws from time
 Released
 
 19 March 2025
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

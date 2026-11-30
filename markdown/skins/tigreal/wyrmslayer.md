@@ -1,6 +1,6 @@
 ---
 title: "Убийца змиев (Wyrmslayer) — скин Тигрила в MLBB | MLBB Boost"
-description: "Скин Тигрила «Убийца змиев» (Wyrmslayer) в Mobile Legends: класс обычный, серия «Сезон 10», вышел 2018 год. Награда за рейтинговый сезон 10."
+description: "Скин Тигрила «Убийца змиев» (Wyrmslayer) в Mobile Legends: класс обычный, серия «Сезон 10», вышел в 2018 году. Награда за рейтинговый сезон 10."
 canonical: https://boostmlbb.ru/skins/tigreal/wyrmslayer.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Wyrmslayer
 Вышел
 
 2018 год
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Что меняет облик
 

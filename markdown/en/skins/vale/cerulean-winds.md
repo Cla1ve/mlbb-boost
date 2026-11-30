@@ -1,6 +1,6 @@
 ---
 title: "Cerulean Winds Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Cerulean Winds skin in Mobile Legends: Common class, released 29 January 2019. Sold in the skin shop for 269 diamonds."
+description: "Vale Cerulean Winds skin in Mobile Legends: Common class, released on 29 January 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/vale/cerulean-winds.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 January 2019
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

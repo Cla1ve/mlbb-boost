@@ -1,6 +1,6 @@
 ---
 title: "Wisteria Count Cecilion skin MLBB: price and how to get | MLBB Boost"
-description: "Cecilion Wisteria Count skin in Mobile Legends: Common class, released 12 February 2020. Sold in the skin shop for 269 diamonds."
+description: "Cecilion Wisteria Count skin in Mobile Legends: Common class, released on 12 February 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cecilion/wisteria-count.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 February 2020
+
+[![](/images/heroes/cecilion.webp)Cecilion build and counters→](https://boostmlbb.ru/en/heroes/cecilion.html)
 
 ## What the skin changes
 

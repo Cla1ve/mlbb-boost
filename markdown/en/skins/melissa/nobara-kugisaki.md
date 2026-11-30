@@ -1,6 +1,6 @@
 ---
 title: "Nobara Kugisaki Melissa skin MLBB: price and how to get | MLBB Boost"
-description: "Melissa Nobara Kugisaki skin in Mobile Legends: Grand class, Jujutsu Kaisen series, released 18 February 2023. Released in the MLBB × Jujutsu Kaisen event."
+description: "Melissa Nobara Kugisaki skin in Mobile Legends: Grand class, Jujutsu Kaisen series, released on 18 February 2023. Released in the MLBB × Jujutsu Kaisen event."
 canonical: https://boostmlbb.ru/en/skins/melissa/nobara-kugisaki.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Jujutsu Kaisen event.
 Released
 
 18 February 2023
+
+[![](/images/heroes/melissa.webp)Melissa build and counters→](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ## What the skin changes
 

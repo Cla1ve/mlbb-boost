@@ -27,6 +27,8 @@ Phoenix Ikki
 
 3 ноября 2022
 
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
+
 ## Что меняет облик
 
 -   Новая внешность

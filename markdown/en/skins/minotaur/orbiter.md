@@ -1,6 +1,6 @@
 ---
 title: "Orbiter Minotaur skin MLBB: price and how to get | MLBB Boost"
-description: "Minotaur Orbiter skin in Mobile Legends: Common class, Season 4 series, released 2018. Ranked Season 4 reward."
+description: "Minotaur Orbiter skin in Mobile Legends: Common class, Season 4 series, released on 2018. Ranked Season 4 reward."
 canonical: https://boostmlbb.ru/en/skins/minotaur/orbiter.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 4 reward.
 Released
 
 2018
+
+[![](/images/heroes/minotaur.webp)Minotaur build and counters→](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## What the skin changes
 

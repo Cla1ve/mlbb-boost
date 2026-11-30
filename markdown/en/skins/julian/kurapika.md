@@ -1,6 +1,6 @@
 ---
 title: "Kurapika Julian skin MLBB: price and how to get | MLBB Boost"
-description: "Julian Kurapika skin in Mobile Legends: Grand class, HUNTER×HUNTER series, released 7 January 2025. Released in the MLBB × HUNTER×HUNTER event."
+description: "Julian Kurapika skin in Mobile Legends: Grand class, HUNTER×HUNTER series, released on 7 January 2025. Released in the MLBB × HUNTER×HUNTER event."
 canonical: https://boostmlbb.ru/en/skins/julian/kurapika.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × HUNTER×HUNTER event.
 Released
 
 7 January 2025
+
+[![](/images/heroes/julian.webp)Julian build and counters→](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## What the skin changes
 

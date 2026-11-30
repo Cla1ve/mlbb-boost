@@ -31,6 +31,8 @@ Jack-o'-lantern
 
 30 октября 2020
 
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
+
 ## Что меняет облик
 
 -   Новая внешность

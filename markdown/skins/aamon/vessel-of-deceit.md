@@ -27,6 +27,8 @@ Vessel of Deceit
 
 3 декабря 2023
 
+[![](/images/heroes/aamon.webp)Эймон: сборка и контрпики→](https://boostmlbb.ru/heroes/aamon.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
-title: "Эйдора Atomic Pop (Atomic Pop Eudora) — скин Эйдоры в MLBB | MLBB Boost"
-description: "Скин Эйдоры «Эйдора Atomic Pop» (Atomic Pop Eudora) в Mobile Legends: класс делюкс, серия «Atomic Pop», вышел 2023 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Эйдора Atomic Pop (Atomic Pop Eudora) — скин Эйдоры в MLBB"
+description: "Скин Эйдоры «Эйдора Atomic Pop» (Atomic Pop Eudora) в Mobile Legends: класс делюкс, серия «Atomic Pop», вышел в 2023 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/eudora/atomic-pop-eudora.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Atomic Pop Eudora
 Вышел
 
 2023 год
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

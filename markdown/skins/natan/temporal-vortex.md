@@ -31,6 +31,8 @@ Temporal Vortex
 
 24 января 2024
 
+[![](/images/heroes/natan.webp)Натан: сборка и контрпики→](https://boostmlbb.ru/heroes/natan.html)
+
 ## Что меняет облик
 
 -   Новая внешность

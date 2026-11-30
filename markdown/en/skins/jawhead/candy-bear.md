@@ -1,6 +1,6 @@
 ---
 title: "Candy Bear Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead Candy Bear skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2021. StarLight reward for June 2021."
+description: "Jawhead Candy Bear skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2021. StarLight reward for June 2021."
 canonical: https://boostmlbb.ru/en/skins/jawhead/candy-bear.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2021.
 Released
 
 1 June 2021
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

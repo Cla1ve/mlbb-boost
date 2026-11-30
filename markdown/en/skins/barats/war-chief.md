@@ -1,6 +1,6 @@
 ---
 title: "War Chief Barats skin MLBB: price and how to get | MLBB Boost"
-description: "Barats War Chief skin in Mobile Legends: Common class, Season 26 series, released 31 December 2022. Ranked Season 26 reward."
+description: "Barats War Chief skin in Mobile Legends: Common class, Season 26 series, released on 31 December 2022. Ranked Season 26 reward."
 canonical: https://boostmlbb.ru/en/skins/barats/war-chief.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 26 reward.
 Released
 
 31 December 2022
+
+[![](/images/heroes/barats.webp)Barats build and counters→](https://boostmlbb.ru/en/heroes/barats.html)
 
 ## What the skin changes
 

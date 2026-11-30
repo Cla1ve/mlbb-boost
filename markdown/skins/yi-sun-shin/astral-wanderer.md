@@ -1,5 +1,5 @@
 ---
-title: "Астральный странник (Astral Wanderer) — скин Ли Сун-Сина в MLBB | MLBB Boost"
+title: "Астральный странник (Astral Wanderer) — скин Ли Сун-Сина в MLBB"
 description: "Скин Ли Сун-Сина «Астральный странник» (Astral Wanderer) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 5 ноября 2019. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/yi-sun-shin/astral-wanderer.html
 language: ru
@@ -26,6 +26,8 @@ Astral Wanderer
 Вышел
 
 5 ноября 2019
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син: сборка и контрпики→](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Что меняет облик
 

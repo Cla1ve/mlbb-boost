@@ -1,6 +1,6 @@
 ---
 title: "Ангельская соната (Angelic Sonata) — скин Рафаэль в MLBB | MLBB Boost"
-description: "Скин Рафаэль «Ангельская соната» (Angelic Sonata) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 2022 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Рафаэль «Ангельская соната» (Angelic Sonata) в Mobile Legends: класс исключительный, серия «Рождественский», вышел в 2022 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/rafaela/angelic-sonata.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Angelic Sonata
 Вышел
 
 2022 год
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

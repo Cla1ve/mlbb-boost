@@ -27,6 +27,8 @@ Dauntless Shield
 
 18 ноября 2024
 
+[![](/images/heroes/baxia.webp)Баксий: сборка и контрпики→](https://boostmlbb.ru/heroes/baxia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -27,6 +27,8 @@ Warlord King
 
 3 декабря 2025
 
+[![](/images/heroes/martis.webp)Мартис: сборка и контрпики→](https://boostmlbb.ru/heroes/martis.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Yin-yang Mage Luo Yi skin MLBB: price and how to get | MLBB Boost"
-description: "Luo Yi Yin-yang Mage skin in Mobile Legends: Common class, released 16 May 2020. Sold in the skin shop for 269 diamonds."
+description: "Luo Yi Yin-yang Mage skin in Mobile Legends: Common class, released on 16 May 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/luo-yi/yin-yang-mage.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 May 2020
+
+[![](/images/heroes/luo-yi.webp)Luo Yi build and counters→](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Клауда в MLBB | MLBB Boost"
+title: "Рождественский карнавал (Christmas Carnival) — скин Клауда в MLBB"
 description: "Скин Клауда «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 16 марта 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/claude/christmas-carnival.html
 language: ru
@@ -26,6 +26,8 @@ Christmas Carnival
 Вышел
 
 16 марта 2024
+
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
 
 ## Что меняет облик
 

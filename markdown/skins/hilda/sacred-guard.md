@@ -1,6 +1,6 @@
 ---
 title: "Священная стража (Sacred Guard) — скин Хильды в MLBB | MLBB Boost"
-description: "Скин Хильды «Священная стража» (Sacred Guard) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Награда программы наставников."
+description: "Скин Хильды «Священная стража» (Sacred Guard) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Награда программы наставников."
 canonical: https://boostmlbb.ru/skins/hilda/sacred-guard.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Sacred Guard
 Вышел
 
 2018 год
+
+[![](/images/heroes/hilda.webp)Хильда: сборка и контрпики→](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Что меняет облик
 

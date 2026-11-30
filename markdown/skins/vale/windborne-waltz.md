@@ -27,6 +27,8 @@ Windborne Waltz
 
 16 сентября 2026
 
+[![](/images/heroes/vale.webp)Вэйл: сборка и контрпики→](https://boostmlbb.ru/heroes/vale.html)
+
 ## Что меняет облик
 
 -   Новая внешность

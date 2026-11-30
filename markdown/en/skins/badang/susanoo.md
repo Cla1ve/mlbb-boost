@@ -1,6 +1,6 @@
 ---
 title: "Susanoo Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Susanoo skin in Mobile Legends: Exceptional class, Special series, released 1 March 2018. Sold in the skin shop for 749 diamonds."
+description: "Badang Susanoo skin in Mobile Legends: Exceptional class, Special series, released on 1 March 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/badang/susanoo.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 March 2018
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

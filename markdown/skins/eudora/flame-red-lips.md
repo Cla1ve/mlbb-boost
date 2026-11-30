@@ -1,6 +1,6 @@
 ---
 title: "Огненно-алые губы (Flame Red Lips) — скин Эйдоры в MLBB | MLBB Boost"
-description: "Скин Эйдоры «Огненно-алые губы» (Flame Red Lips) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Эйдоры «Огненно-алые губы» (Flame Red Lips) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/eudora/flame-red-lips.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Flame Red Lips
 Вышел
 
 2016 год
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

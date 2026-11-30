@@ -1,6 +1,6 @@
 ---
 title: "Verdict of Light Xavier skin MLBB: price and how to get | MLBB Boost"
-description: "Xavier Verdict of Light skin in Mobile Legends: Common class, released 22 March 2022. Sold in the skin shop for 269 diamonds."
+description: "Xavier Verdict of Light skin in Mobile Legends: Common class, released on 22 March 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/xavier/verdict-of-light.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 March 2022
+
+[![](/images/heroes/xavier.webp)Xavier build and counters→](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## What the skin changes
 

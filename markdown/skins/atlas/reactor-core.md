@@ -31,6 +31,8 @@ Reactor Core
 
 20 марта 2020
 
+[![](/images/heroes/atlas.webp)Атлас: сборка и контрпики→](https://boostmlbb.ru/heroes/atlas.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

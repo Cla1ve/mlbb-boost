@@ -1,6 +1,6 @@
 ---
 title: "Морской гладиатор (Sea Gladiator) — скин Альфы в MLBB | MLBB Boost"
-description: "Скин Альфы «Морской гладиатор» (Sea Gladiator) в Mobile Legends: класс обычный, серия «Сезон 6», вышел 2018 год. Награда за рейтинговый сезон 6."
+description: "Скин Альфы «Морской гладиатор» (Sea Gladiator) в Mobile Legends: класс обычный, серия «Сезон 6», вышел в 2018 году. Награда за рейтинговый сезон 6."
 canonical: https://boostmlbb.ru/skins/alpha/sea-gladiator.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Sea Gladiator
 Вышел
 
 2018 год
+
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Guardian Helmet MLBB: 2,500 gold, recipe and effect | MLBB Boost"
-description: "Guardian Helmet in Mobile Legends: +1800 HP, +20 HP Regen. Unique passive Recovery. Builds from Ares Belt ×2. Built by Masha, Belerick and Diggie."
+description: "Guardian Helmet in Mobile Legends: 2,500 gold, +1800 HP, +20 HP Regen. Unique passive Recovery: after 5s out of combat, recover 2.5% of Total HP per second."
 canonical: https://boostmlbb.ru/en/items/guardian-helmet.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Phantom Countess Carmilla skin MLBB: price and how to get | MLBB Boost"
-description: "Carmilla Phantom Countess skin in Mobile Legends: Exceptional class, Valentine series, released 14 February 2021. Sold in the skin shop for 749 diamonds."
+description: "Carmilla Phantom Countess skin in Mobile Legends: Exceptional class, Valentine series, released on 14 February 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/carmilla/phantom-countess.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 14 February 2021
+
+[![](/images/heroes/carmilla.webp)Carmilla build and counters→](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## What the skin changes
 

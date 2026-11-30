@@ -1,6 +1,6 @@
 ---
 title: "Street Football Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno Street Football skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Bruno Street Football skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/bruno/street-football.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

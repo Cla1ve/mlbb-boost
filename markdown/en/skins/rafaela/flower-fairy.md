@@ -1,6 +1,6 @@
 ---
 title: "Flower Fairy Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela Flower Fairy skin in Mobile Legends: Deluxe class, Epic series, released 2017. Sold in the skin shop for 899 diamonds."
+description: "Rafaela Flower Fairy skin in Mobile Legends: Deluxe class, Epic series, released on 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/rafaela/flower-fairy.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

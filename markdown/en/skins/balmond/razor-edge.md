@@ -1,6 +1,6 @@
 ---
 title: "Razor Edge Balmond skin MLBB: price and how to get | MLBB Boost"
-description: "Balmond Razor Edge skin in Mobile Legends: Exceptional class, Special series, released 6 January 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Balmond Razor Edge skin in Mobile Legends: Exceptional class, Special series, released on 6 January 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/balmond/razor-edge.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 6 January 2025
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

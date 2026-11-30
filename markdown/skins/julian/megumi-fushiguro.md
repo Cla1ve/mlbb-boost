@@ -27,6 +27,8 @@ Megumi Fushiguro
 
 18 февраля 2023
 
+[![](/images/heroes/julian.webp)Джулиан: сборка и контрпики→](https://boostmlbb.ru/heroes/julian.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Naraka Flame Dyrroth skin MLBB: price and how to get | MLBB Boost"
-description: "Dyrroth Naraka Flame skin in Mobile Legends: Exquisite class, Collector series, released January 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Dyrroth Naraka Flame skin in Mobile Legends: Exquisite class, Collector series, released in January 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/dyrroth/naraka-flame.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 January 2023
+
+[![](/images/heroes/dyrroth.webp)Dyrroth build and counters→](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## What the skin changes
 

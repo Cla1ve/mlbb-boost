@@ -1,5 +1,5 @@
 ---
-title: "Фредрин Neobeast (Neobeast Fredrinn) — скин Фредрина в MLBB | MLBB Boost"
+title: "Фредрин Neobeast (Neobeast Fredrinn) — скин Фредрина в MLBB"
 description: "Скин Фредрина «Фредрин Neobeast» (Neobeast Fredrinn) в Mobile Legends: класс грандиозный, серия «Neobeast», вышел 5 сентября 2023. Выходил в событии «Neobeast». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/fredrinn/neobeast-fredrinn.html
 language: ru
@@ -26,6 +26,8 @@ Neobeast Fredrinn
 Вышел
 
 5 сентября 2023
+
+[![](/images/heroes/fredrinn.webp)Фредрин: сборка и контрпики→](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
-title: "Team Yandex (Тим Яндекс) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Team Yandex на M8 по Mobile Legends: состав (Castle, Yustinian, Kodjikk, Black march, A F K), расписание и результаты матчей, любимые герои по линиям, титулы — BetBoom Rise of Legends Season 11, Road to BIG OLIMP."
+title: "Team Yandex (Тим Яндекс) MLBB: состав, матчи на M8 и результаты"
+description: "Team Yandex на M8 по Mobile Legends: состав (Castle, Yustinian, Kodjikk, Black march, A F K), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/team-yandex.html
 language: ru
 ---

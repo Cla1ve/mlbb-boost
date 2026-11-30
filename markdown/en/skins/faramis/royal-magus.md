@@ -1,6 +1,6 @@
 ---
 title: "Royal Magus Faramis skin MLBB: price and how to get | MLBB Boost"
-description: "Faramis Royal Magus skin in Mobile Legends: Common class, Elite series, released 1 March 2018. First top-up gift in Season 27."
+description: "Faramis Royal Magus skin in Mobile Legends: Common class, Elite series, released on 1 March 2018. First top-up gift in Season 27."
 canonical: https://boostmlbb.ru/en/skins/faramis/royal-magus.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 27.
 Released
 
 1 March 2018
+
+[![](/images/heroes/faramis.webp)Faramis build and counters→](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## What the skin changes
 

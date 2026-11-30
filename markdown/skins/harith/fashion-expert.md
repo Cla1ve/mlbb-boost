@@ -27,6 +27,8 @@ Fashion Expert
 
 15 мая 2021
 
+[![](/images/heroes/harith.webp)Харит: сборка и контрпики→](https://boostmlbb.ru/heroes/harith.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Desert Spider Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Desert Spider skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2024. StarLight reward for July 2024."
+description: "Gusion Desert Spider skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2024. StarLight reward for July 2024."
 canonical: https://boostmlbb.ru/en/skins/gusion/desert-spider.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2024.
 Released
 
 1 July 2024
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Tidal Lord Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Tidal Lord skin in Mobile Legends: Exquisite class, Collector series, released 4 March 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Natan Tidal Lord skin in Mobile Legends: Exquisite class, Collector series, released on 4 March 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/natan/tidal-lord.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 4 March 2023
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

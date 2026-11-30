@@ -1,6 +1,6 @@
 ---
 title: "Стилист (Hairstylist) — скин Госсена в MLBB | MLBB Boost"
-description: "Скин Госсена «Стилист» (Hairstylist) в Mobile Legends: класс обычный, серия «Элитный», вышел август 2018. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Госсена «Стилист» (Hairstylist) в Mobile Legends: класс обычный, серия «Элитный», вышел в августе 2018. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/gusion/hairstylist.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Hairstylist
 Вышел
 
 август 2018
+
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Что меняет облик
 

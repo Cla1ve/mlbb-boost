@@ -1,6 +1,6 @@
 ---
 title: "Звёздный гонщик (Starblazer) — скин Джонсона в MLBB | MLBB Boost"
-description: "Скин Джонсона «Звёздный гонщик» (Starblazer) в Mobile Legends: класс исключительный, серия «7 лет MLBB», вышел сентябрь 2023. Выходил в событии «7 лет MLBB». Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Джонсона «Звёздный гонщик» (Starblazer) в Mobile Legends: класс исключительный, серия «7 лет MLBB», вышел в сентябре 2023. Выходил в событии «7 лет MLBB». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/johnson/starblazer.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Starblazer
 Вышел
 
 сентябрь 2023
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

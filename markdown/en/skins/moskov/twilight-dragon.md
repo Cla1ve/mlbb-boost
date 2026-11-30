@@ -1,6 +1,6 @@
 ---
 title: "Twilight Dragon Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Twilight Dragon skin in Mobile Legends: Exquisite class, Luckybox series, released January 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Moskov Twilight Dragon skin in Mobile Legends: Exquisite class, Luckybox series, released in January 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/moskov/twilight-dragon.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 January 2019
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Holy Crystal MLBB: 3,000 gold, recipe and effect | MLBB Boost"
-description: "Holy Crystal in Mobile Legends: +165 Magic Power. Unique passive Mystery. Builds from Magic Wand ×3. Built by Harith, Novaria and Karina."
+description: "Holy Crystal in Mobile Legends: 3,000 gold, +165 Magic Power. Unique passive Mystery: gain 21%–35% extra Magic Power (scales with level). Builds from Magic Wand ×3."
 canonical: https://boostmlbb.ru/en/items/holy-crystal.html
 language: en
 ---

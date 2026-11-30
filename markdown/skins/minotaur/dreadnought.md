@@ -27,6 +27,8 @@ Dreadnought
 
 20 ноября 2023
 
+[![](/images/heroes/minotaur.webp)Минотавр: сборка и контрпики→](https://boostmlbb.ru/heroes/minotaur.html)
+
 ## Что меняет облик
 
 -   Новая внешность

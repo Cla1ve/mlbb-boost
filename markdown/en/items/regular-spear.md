@@ -1,6 +1,6 @@
 ---
 title: "Regular Spear MLBB: 600 gold, recipe and effect | MLBB Boost"
-description: "Regular Spear in Mobile Legends: +20 Physical Attack, +10% Attack Speed. Builds from Knife and Dagger."
+description: "Regular Spear in Mobile Legends: 600 gold, +20 Physical Attack, +10% Attack Speed. Builds from Knife and Dagger."
 canonical: https://boostmlbb.ru/en/items/regular-spear.html
 language: en
 ---

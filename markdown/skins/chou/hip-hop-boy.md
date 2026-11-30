@@ -1,6 +1,6 @@
 ---
 title: "Хип-хоп парень (Hip-hop Boy) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Хип-хоп парень» (Hip-hop Boy) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Чу «Хип-хоп парень» (Hip-hop Boy) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/chou/hip-hop-boy.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Hip-hop Boy
 Вышел
 
 2016 год
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

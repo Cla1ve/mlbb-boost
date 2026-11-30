@@ -1,6 +1,6 @@
 ---
 title: "Dragon Shiryu Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou Dragon Shiryu skin in Mobile Legends: Deluxe class, Saint Seiya series, released 27 October 2022. Released in the MLBB × Saint Seiya event."
+description: "Chou Dragon Shiryu skin in Mobile Legends: Deluxe class, Saint Seiya series, released on 27 October 2022. Released in the MLBB × Saint Seiya event."
 canonical: https://boostmlbb.ru/en/skins/chou/dragon-shiryu.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Saint Seiya event.
 Released
 
 27 October 2022
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

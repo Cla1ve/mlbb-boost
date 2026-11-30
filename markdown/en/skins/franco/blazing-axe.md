@@ -1,6 +1,6 @@
 ---
 title: "Blazing Axe Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Blazing Axe skin in Mobile Legends: Deluxe class, Blazing Bounties series, released 2020. Sold in the skin shop for 899 diamonds."
+description: "Franco Blazing Axe skin in Mobile Legends: Deluxe class, Blazing Bounties series, released on 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/franco/blazing-axe.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2020
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

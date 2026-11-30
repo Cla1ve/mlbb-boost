@@ -1,6 +1,6 @@
 ---
 title: "Abyssal Shaman Hylos skin MLBB: price and how to get | MLBB Boost"
-description: "Hylos Abyssal Shaman skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Hylos Abyssal Shaman skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hylos/abyssal-shaman.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/hylos.webp)Hylos build and counters→](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## What the skin changes
 

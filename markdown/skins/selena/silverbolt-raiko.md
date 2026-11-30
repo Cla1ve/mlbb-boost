@@ -1,5 +1,5 @@
 ---
-title: "Райко Серебряная Молния (Silverbolt Raiko) — скин Селены в MLBB | MLBB Boost"
+title: "Райко Серебряная Молния (Silverbolt Raiko) — скин Селены в MLBB"
 description: "Скин Селены «Райко Серебряная Молния» (Silverbolt Raiko) в Mobile Legends: класс грандиозный, серия «Аспиранты», вышел 9 октября 2026. Выходил в событии «Аспиранты». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/selena/silverbolt-raiko.html
 language: ru
@@ -26,6 +26,8 @@ Silverbolt Raiko
 Вышел
 
 9 октября 2026
+
+[![](/images/heroes/selena.webp)Селена: сборка и контрпики→](https://boostmlbb.ru/heroes/selena.html)
 
 ## Что меняет облик
 

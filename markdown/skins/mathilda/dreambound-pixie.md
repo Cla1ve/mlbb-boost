@@ -1,5 +1,5 @@
 ---
-title: "Пикси сновидений (Dreambound Pixie) — скин Матильды в MLBB | MLBB Boost"
+title: "Пикси сновидений (Dreambound Pixie) — скин Матильды в MLBB"
 description: "Скин Матильды «Пикси сновидений» (Dreambound Pixie) в Mobile Legends: класс делюкс, серия «Эпический», вышел 3 марта 2025. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/mathilda/dreambound-pixie.html
 language: ru
@@ -26,6 +26,8 @@ Dreambound Pixie
 Вышел
 
 3 марта 2025
+
+[![](/images/heroes/mathilda.webp)Матильда: сборка и контрпики→](https://boostmlbb.ru/heroes/mathilda.html)
 
 ## Что меняет облик
 

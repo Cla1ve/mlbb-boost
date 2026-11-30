@@ -1,6 +1,6 @@
 ---
 title: "Шикарный гламур (Chic Glamour) — скин Ханаби в MLBB | MLBB Boost"
-description: "Скин Ханаби «Шикарный гламур» (Chic Glamour) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел сентябрь 2025. Награда «Звёздного участника» в сентябре 2025."
+description: "Скин Ханаби «Шикарный гламур» (Chic Glamour) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел в сентябре 2025. Награда «Звёздного участника» в сентябре 2025."
 canonical: https://boostmlbb.ru/skins/hanabi/chic-glamour.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Chic Glamour
 Вышел
 
 сентябрь 2025
+
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Что меняет облик
 

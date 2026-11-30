@@ -1,6 +1,6 @@
 ---
 title: "Steel Guardian Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Steel Guardian skin in Mobile Legends: Common class, released 14 November 2025. Released in a limited-time event. Limited skins come back in event draws from time to time."
+description: "Tigreal Steel Guardian skin in Mobile Legends: Common class, released on 14 November 2025. Released in a limited-time event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/tigreal/steel-guardian.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in a limited-time event. Limited skins come back in event draws from ti
 Released
 
 14 November 2025
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## All Tigreal skins [9](https://boostmlbb.ru/en/skins/tigreal.html)
 

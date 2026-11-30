@@ -1,6 +1,6 @@
 ---
 title: "Flame Red Lips Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Flame Red Lips skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Eudora Flame Red Lips skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/eudora/flame-red-lips.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

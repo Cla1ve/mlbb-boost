@@ -1,6 +1,6 @@
 ---
 title: "Shura Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Shura skin in Mobile Legends: Grand class, Double 11 series, released November 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Hayabusa Shura skin in Mobile Legends: Grand class, Double 11 series, released in November 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/shura.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 November 2021
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

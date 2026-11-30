@@ -1,6 +1,6 @@
 ---
 title: "Dangerous Love Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Dangerous Love skin in Mobile Legends: Exceptional class, Valentine series, released 13 February 2019. Sold in the skin shop for 749 diamonds."
+description: "Lesley Dangerous Love skin in Mobile Legends: Exceptional class, Valentine series, released on 13 February 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lesley/dangerous-love.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 13 February 2019
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

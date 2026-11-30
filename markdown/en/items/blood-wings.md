@@ -1,6 +1,6 @@
 ---
 title: "Blood Wings MLBB: 2,100 gold, recipe and effect | MLBB Boost"
-description: "Blood Wings in Mobile Legends: +90 Magic Power. Unique passive Guard. Builds from Magic Wand ×2. Built by Eudora, Valentina and Guinevere."
+description: "Blood Wings in Mobile Legends: 2,100 gold, +90 Magic Power. Unique passive Guard: grants an 800 (+100% Total Magic Power) shield that regenerates 20s after taking damage."
 canonical: https://boostmlbb.ru/en/items/blood-wings.html
 language: en
 ---

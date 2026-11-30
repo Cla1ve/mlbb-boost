@@ -1,6 +1,6 @@
 ---
 title: "God of War Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis God of War skin in Mobile Legends: Exquisite class, Luckybox series, released 3 January 2020. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Martis God of War skin in Mobile Legends: Exquisite class, Luckybox series, released on 3 January 2020. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/martis/god-of-war.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 3 January 2020
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Magic Resist Cloak MLBB: 220 gold, recipe and effect | MLBB Boost"
-description: "Magic Resist Cloak in Mobile Legends: +14 Magic Defense."
+description: "Magic Resist Cloak in Mobile Legends: 220 gold, +14 Magic Defense. Builds into Radiant Armor, Dominance Ice, Silence Robe and 4 more."
 canonical: https://boostmlbb.ru/en/items/magic-resist-cloak.html
 language: en
 ---

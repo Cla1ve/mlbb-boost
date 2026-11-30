@@ -1,6 +1,6 @@
 ---
 title: "Summer Vibes Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Summer Vibes skin in Mobile Legends: Exceptional class, Summer series, released February 2019. Sold in the skin shop for 749 diamonds."
+description: "Angela Summer Vibes skin in Mobile Legends: Exceptional class, Summer series, released in February 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/angela/summer-vibes.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 February 2019
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

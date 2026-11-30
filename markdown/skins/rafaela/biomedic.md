@@ -1,6 +1,6 @@
 ---
 title: "Биомедик (Biomedic) — скин Рафаэль в MLBB | MLBB Boost"
-description: "Скин Рафаэль «Биомедик» (Biomedic) в Mobile Legends: класс исключительный, серия «MPL», вышел 2018 год. Киберспортивный облик (MPL): выходил в событии турнира. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Рафаэль «Биомедик» (Biomedic) в Mobile Legends: класс исключительный, серия «MPL», вышел в 2018 году. Киберспортивный облик (MPL): выходил в событии турнира. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/rafaela/biomedic.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Biomedic
 Вышел
 
 2018 год
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Tide Preserver Gatotkaca skin MLBB: price and how to get | MLBB Boost"
-description: "Gatotkaca Tide Preserver skin in Mobile Legends: Deluxe class, Epic series, released 1 January 2024. Sold in the skin shop for 899 diamonds."
+description: "Gatotkaca Tide Preserver skin in Mobile Legends: Deluxe class, Epic series, released on 1 January 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 1 January 2024
+
+[![](/images/heroes/gatotkaca.webp)Gatotkaca build and counters→](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## What the skin changes
 

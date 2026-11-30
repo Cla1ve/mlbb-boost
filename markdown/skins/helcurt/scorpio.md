@@ -27,6 +27,8 @@ Scorpio
 
 24 октября 2019
 
+[![](/images/heroes/helcurt.webp)Хелкарт: сборка и контрпики→](https://boostmlbb.ru/heroes/helcurt.html)
+
 ## Что меняет облик
 
 -   Новая внешность

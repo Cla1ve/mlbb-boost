@@ -1,6 +1,6 @@
 ---
-title: "Proto Hunter Popol and Kupa skin MLBB: price and how to get | MLBB Boost"
-description: "Popol and Kupa Proto Hunter skin in Mobile Legends: Exceptional class, AS 2025 series, released 27 June 2025. Esports skin of AS 2025: it was released in the tournament event."
+title: "Proto Hunter Popol and Kupa skin MLBB: price and how to get"
+description: "Popol and Kupa Proto Hunter skin in Mobile Legends: Exceptional class, AS 2025 series, released on 27 June 2025. Esports skin of AS 2025: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa/proto-hunter.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of AS 2025: it was released in the tournament event. Limited skins 
 Released
 
 27 June 2025
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa build and counters→](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## What the skin changes
 

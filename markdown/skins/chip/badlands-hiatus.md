@@ -1,6 +1,6 @@
 ---
 title: "Привал в пустошах (Badlands Hiatus) — скин Чипа в MLBB | MLBB Boost"
-description: "Скин Чипа «Привал в пустошах» (Badlands Hiatus) в Mobile Legends: класс обычный, серия «Элитный», вышел 2024 год. Цена на старте: 599 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
+description: "Скин Чипа «Привал в пустошах» (Badlands Hiatus) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2024 году. Цена на старте: 599 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/chip/badlands-hiatus.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Badlands Hiatus
 Вышел
 
 2024 год
+
+[![](/images/heroes/chip.webp)Чип: сборка и контрпики→](https://boostmlbb.ru/heroes/chip.html)
 
 ## Что меняет облик
 

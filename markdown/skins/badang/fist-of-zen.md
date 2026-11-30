@@ -1,6 +1,6 @@
 ---
 title: "Кулак дзен (Fist of Zen) — скин Баданга в MLBB | MLBB Boost"
-description: "Скин Баданга «Кулак дзен» (Fist of Zen) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел июль 2020. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Баданга «Кулак дзен» (Fist of Zen) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в июле 2020. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/badang/fist-of-zen.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Fist of Zen
 Вышел
 
 июль 2020
+
+[![](/images/heroes/badang.webp)Баданг: сборка и контрпики→](https://boostmlbb.ru/heroes/badang.html)
 
 ## Что меняет облик
 

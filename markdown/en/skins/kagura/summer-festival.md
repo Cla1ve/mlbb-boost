@@ -1,6 +1,6 @@
 ---
 title: "Summer Festival Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Summer Festival skin in Mobile Legends: Exceptional class, Summer series, released 2019. Sold in the skin shop for 749 diamonds."
+description: "Kagura Summer Festival skin in Mobile Legends: Exceptional class, Summer series, released on 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kagura/summer-festival.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

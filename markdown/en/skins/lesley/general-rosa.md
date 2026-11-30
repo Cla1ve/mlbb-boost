@@ -1,6 +1,6 @@
 ---
 title: "General Rosa Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley General Rosa skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Lesley General Rosa skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lesley/general-rosa.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

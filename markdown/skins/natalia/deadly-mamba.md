@@ -1,6 +1,6 @@
 ---
 title: "Смертоносная мамба (Deadly Mamba) — скин Натальи в MLBB | MLBB Boost"
-description: "Скин Натальи «Смертоносная мамба» (Deadly Mamba) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Натальи «Смертоносная мамба» (Deadly Mamba) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/natalia/deadly-mamba.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Deadly Mamba
 Вышел
 
 2018 год
+
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Что меняет облик
 

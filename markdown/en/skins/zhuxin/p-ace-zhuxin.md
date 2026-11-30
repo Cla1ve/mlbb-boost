@@ -1,6 +1,6 @@
 ---
 title: "P.ACE Zhuxin Zhuxin skin MLBB: price and how to get | MLBB Boost"
-description: "Zhuxin P.ACE Zhuxin skin in Mobile Legends: Deluxe class, P.ACE series, released 9 October 2025. Sold in the skin shop for 1,089 diamonds."
+description: "Zhuxin P.ACE Zhuxin skin in Mobile Legends: Deluxe class, P.ACE series, released on 9 October 2025. Sold in the skin shop for 1,089 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zhuxin/p-ace-zhuxin.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 9 October 2025
+
+[![](/images/heroes/zhuxin.webp)Zhuxin build and counters→](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## What the skin changes
 

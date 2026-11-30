@@ -1,6 +1,6 @@
 ---
-title: "Panigale V4S Rider Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Panigale V4S Rider skin in Mobile Legends: Grand class, Ducati series, released 7 October 2023. Released in the MLBB × Ducati collaboration event. Limited skins come back in event draws from time to time."
+title: "Panigale V4S Rider Benedetta skin MLBB: price and how to get"
+description: "Benedetta Panigale V4S Rider skin in Mobile Legends: Grand class, Ducati series, released on 7 October 2023. Released in the MLBB × Ducati collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/benedetta/panigale-v4s-rider.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Ducati collaboration event. Limited skins come back in e
 Released
 
 7 October 2023
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

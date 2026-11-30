@@ -1,6 +1,6 @@
 ---
 title: "Cosmic Harmony Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Cosmic Harmony skin in Mobile Legends: Common class, Elite series, released 22 January 2019. Sold in the skin shop for 599 diamonds."
+description: "Lunox Cosmic Harmony skin in Mobile Legends: Common class, Elite series, released on 22 January 2019. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lunox/cosmic-harmony.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 January 2019
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

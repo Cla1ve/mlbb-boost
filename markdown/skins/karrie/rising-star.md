@@ -31,6 +31,8 @@ Rising Star
 
 11 августа 2017
 
+[![](/images/heroes/karrie.webp)Кэрри: сборка и контрпики→](https://boostmlbb.ru/heroes/karrie.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
 title: "Scalebore Dyrroth skin MLBB: price and how to get | MLBB Boost"
-description: "Dyrroth Scalebore skin in Mobile Legends: Common class, released 25 June 2019. Sold in the skin shop for 269 diamonds."
+description: "Dyrroth Scalebore skin in Mobile Legends: Common class, released on 25 June 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/dyrroth/scalebore.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 June 2019
+
+[![](/images/heroes/dyrroth.webp)Dyrroth build and counters→](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## What the skin changes
 

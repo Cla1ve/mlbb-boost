@@ -1,6 +1,6 @@
 ---
 title: "Blood Moon Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Blood Moon skin in Mobile Legends: Common class, released 15 June 2020. First top-up gift in Season 17."
+description: "Karina Blood Moon skin in Mobile Legends: Common class, released on 15 June 2020. First top-up gift in Season 17."
 canonical: https://boostmlbb.ru/en/skins/karina/blood-moon.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 17.
 Released
 
 15 June 2020
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ The Deep One
 
 1 марта 2018
 
+[![](/images/heroes/belerick.webp)Белерик: сборка и контрпики→](https://boostmlbb.ru/heroes/belerick.html)
+
 ## Что меняет облик
 
 -   Новая внешность

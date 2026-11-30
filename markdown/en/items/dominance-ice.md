@@ -1,6 +1,6 @@
 ---
 title: "Dominance Ice MLBB: 2,010 gold, recipe and effect | MLBB Boost"
-description: "Dominance Ice in Mobile Legends: +40 Physical Defense, +40 Magic Defense, +5% Movement Speed. Unique passive Fortress Shield. Builds from Black Ice Shield, Leather Jerkin and Magic Resist Cloak. Built by Marcel, Kalea and Atlas."
+description: "Dominance Ice in Mobile Legends: 2,010 gold, +40 Physical Defense, +40 Magic Defense, +5% Movement Speed. Built by Marcel, Kalea and Atlas."
 canonical: https://boostmlbb.ru/en/items/dominance-ice.html
 language: en
 ---

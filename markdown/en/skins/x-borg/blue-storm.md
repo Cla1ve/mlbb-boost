@@ -1,6 +1,6 @@
 ---
 title: "Blue Storm X.Borg skin MLBB: price and how to get | MLBB Boost"
-description: "X.Borg Blue Storm skin in Mobile Legends: Common class, released 9 August 2019. Sold in the skin shop for 269 diamonds."
+description: "X.Borg Blue Storm skin in Mobile Legends: Common class, released on 9 August 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/x-borg/blue-storm.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 9 August 2019
+
+[![](/images/heroes/x-borg.webp)X.Borg build and counters→](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## What the skin changes
 

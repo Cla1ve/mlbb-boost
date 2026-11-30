@@ -1,6 +1,6 @@
 ---
 title: "Heart of the Sea Kadita skin MLBB: price and how to get | MLBB Boost"
-description: "Kadita Heart of the Sea skin in Mobile Legends: Deluxe class, Create series, released 3 July 2024. Sold in the skin shop for 899 diamonds."
+description: "Kadita Heart of the Sea skin in Mobile Legends: Deluxe class, Create series, released on 3 July 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 July 2024
+
+[![](/images/heroes/kadita.webp)Kadita build and counters→](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## What the skin changes
 

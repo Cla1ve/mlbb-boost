@@ -27,6 +27,8 @@ Master Yoda
 
 10 июля 2021
 
+[![](/images/heroes/cyclops.webp)Циклоп: сборка и контрпики→](https://boostmlbb.ru/heroes/cyclops.html)
+
 ## Что меняет облик
 
 -   Новая внешность

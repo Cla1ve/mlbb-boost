@@ -1,6 +1,6 @@
 ---
 title: "Operator CL Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Operator CL skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2022. StarLight reward for January 2022."
+description: "Clint Operator CL skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2022. StarLight reward for January 2022."
 canonical: https://boostmlbb.ru/en/skins/clint/operator-cl.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2022.
 Released
 
 1 January 2022
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

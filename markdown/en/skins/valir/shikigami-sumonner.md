@@ -1,6 +1,6 @@
 ---
 title: "Shikigami Sumonner Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Shikigami Sumonner skin in Mobile Legends: Exceptional class, Special series, released 25 May 2022. Sold in the skin shop for 749 diamonds."
+description: "Valir Shikigami Sumonner skin in Mobile Legends: Exceptional class, Special series, released on 25 May 2022. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/valir/shikigami-sumonner.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 May 2022
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

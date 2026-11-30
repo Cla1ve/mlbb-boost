@@ -27,6 +27,8 @@ Moonlit Ninja
 
 16 апреля 2023
 
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

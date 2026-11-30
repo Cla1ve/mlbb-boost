@@ -1,6 +1,6 @@
 ---
 title: "Healing Necklace MLBB: 140 gold, recipe and effect | MLBB Boost"
-description: "Healing Necklace in Mobile Legends: +4 HP Regen."
+description: "Healing Necklace in Mobile Legends: 140 gold, +4 HP Regen. Builds into Radiant Armor and Rapid Boots."
 canonical: https://boostmlbb.ru/en/items/healing-necklace.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Охотница за звёздами (Star Chaser) — скин Рафаэль в MLBB | MLBB Boost"
-description: "Скин Рафаэль «Охотница за звёздами» (Star Chaser) в Mobile Legends: класс обычный, серия «Сезон 18», вышел 2020 год. Награда за рейтинговый сезон 18."
+description: "Скин Рафаэль «Охотница за звёздами» (Star Chaser) в Mobile Legends: класс обычный, серия «Сезон 18», вышел в 2020 году. Награда за рейтинговый сезон 18."
 canonical: https://boostmlbb.ru/skins/rafaela/star-chaser.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Star Chaser
 Вышел
 
 2020 год
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

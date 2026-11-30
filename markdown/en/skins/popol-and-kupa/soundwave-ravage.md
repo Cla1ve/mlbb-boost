@@ -1,6 +1,6 @@
 ---
-title: "Soundwave & Ravage Popol and Kupa skin MLBB: price and how to get | MLBB Boost"
-description: "Popol and Kupa Soundwave & Ravage skin in Mobile Legends: Grand class, Transformers series, released 24 May 2022. Released in the MLBB × Transformers collaboration event. Limited skins come back in event draws from time to time."
+title: "Soundwave & Ravage Popol and Kupa skin MLBB: price and how to get"
+description: "Popol and Kupa Soundwave & Ravage skin in Mobile Legends: Grand class, Transformers series, released on 24 May 2022. Released in the MLBB × Transformers collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa/soundwave-ravage.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Transformers collaboration event. Limited skins come bac
 Released
 
 24 May 2022
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa build and counters→](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## What the skin changes
 

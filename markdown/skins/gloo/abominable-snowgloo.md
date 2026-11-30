@@ -23,6 +23,8 @@ Abominable Snowgloo
 
 Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий.
 
+[![](/images/heroes/gloo.webp)Глу: сборка и контрпики→](https://boostmlbb.ru/heroes/gloo.html)
+
 ## Все скины Глу [4](https://boostmlbb.ru/skins/gloo.html)
 
 [![](/images/skins/cards/gloo/patrick.webp)ПатрикДелюкс · 2025](https://boostmlbb.ru/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)Желейный человекИсключительный · 2023](https://boostmlbb.ru/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Зелёный чародейОбычный · 2021](https://boostmlbb.ru/skins/gloo/verdant-enchanter.html)[![](/images/skins/cards/gloo/abominable-snowgloo.webp)Снежный Глу](https://boostmlbb.ru/skins/gloo/abominable-snowgloo.html)

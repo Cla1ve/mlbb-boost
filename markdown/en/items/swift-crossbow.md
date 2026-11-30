@@ -1,6 +1,6 @@
 ---
 title: "Swift Crossbow MLBB: 1,000 gold, recipe and effect | MLBB Boost"
-description: "Swift Crossbow in Mobile Legends: +20% Attack Speed. Unique passive Crossbow. Builds from Knife ×2."
+description: "Swift Crossbow in Mobile Legends: 1,000 gold, +20% Attack Speed. Unique passive Crossbow: each Basic Attack deals 40 extra Adaptive Damage. Builds from Knife ×2."
 canonical: https://boostmlbb.ru/en/items/swift-crossbow.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Yatai Waitress Floryn skin MLBB: price and how to get | MLBB Boost"
-description: "Floryn Yatai Waitress skin in Mobile Legends: Exceptional class, Summer series, released 20 July 2024. Sold in the skin shop for 749 diamonds."
+description: "Floryn Yatai Waitress skin in Mobile Legends: Exceptional class, Summer series, released on 20 July 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/floryn/yatai-waitress.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 20 July 2024
+
+[![](/images/heroes/floryn.webp)Floryn build and counters→](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## What the skin changes
 

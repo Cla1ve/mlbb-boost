@@ -1,6 +1,6 @@
 ---
 title: "Doom Duelist Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Doom Duelist skin in Mobile Legends: Exquisite class, Luckybox series, released 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Karina Doom Duelist skin in Mobile Legends: Exquisite class, Luckybox series, released on 2018. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/karina/doom-duelist.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2018
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

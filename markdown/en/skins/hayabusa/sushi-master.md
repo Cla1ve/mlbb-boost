@@ -1,6 +1,6 @@
 ---
 title: "Sushi Master Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Sushi Master skin in Mobile Legends: Exceptional class, Summer series, released 2019. Sold in the skin shop for 749 diamonds."
+description: "Hayabusa Sushi Master skin in Mobile Legends: Exceptional class, Summer series, released on 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/sushi-master.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

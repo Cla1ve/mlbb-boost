@@ -31,6 +31,8 @@ Cyber Hacker
 
 21 августа 2024
 
+[![](/images/heroes/gord.webp)Горд: сборка и контрпики→](https://boostmlbb.ru/heroes/gord.html)
+
 ## Что меняет облик
 
 -   Новая внешность

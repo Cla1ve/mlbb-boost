@@ -1,5 +1,5 @@
 ---
-title: "Дух кисти (Spirit of the Brush) — скин Пополя и Купы в MLBB | MLBB Boost"
+title: "Дух кисти (Spirit of the Brush) — скин Пополя и Купы в MLBB"
 description: "Скин Пополя и Купы «Дух кисти» (Spirit of the Brush) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 10 ноября 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/popol-and-kupa/spirit-of-the-brush.html
 language: ru
@@ -26,6 +26,8 @@ Spirit of the Brush
 Вышел
 
 10 ноября 2023
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа: сборка и контрпики→](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Что меняет облик
 

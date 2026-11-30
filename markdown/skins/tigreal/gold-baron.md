@@ -1,6 +1,6 @@
 ---
 title: "Золотой барон (Gold Baron) — скин Тигрила в MLBB | MLBB Boost"
-description: "Скин Тигрила «Золотой барон» (Gold Baron) в Mobile Legends: класс исключительный, серия «Особый», вышел 2021 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Тигрила «Золотой барон» (Gold Baron) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2021 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/tigreal/gold-baron.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Gold Baron
 Вышел
 
 2021 год
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Что меняет облик
 

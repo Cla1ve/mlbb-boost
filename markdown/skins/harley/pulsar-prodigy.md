@@ -27,6 +27,8 @@ Pulsar Prodigy
 
 18 сентября 2023
 
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

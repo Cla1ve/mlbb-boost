@@ -1,6 +1,6 @@
 ---
 title: "Space Agent Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix Space Agent skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2022. StarLight reward for March 2022."
+description: "Beatrix Space Agent skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2022. StarLight reward for March 2022."
 canonical: https://boostmlbb.ru/en/skins/beatrix/space-agent.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2022.
 Released
 
 1 March 2022
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Vitality Crystal MLBB: 300 gold, recipe and effect | MLBB Boost"
-description: "Vitality Crystal in Mobile Legends: +230 HP."
+description: "Vitality Crystal in Mobile Legends: 300 gold, +230 HP. Builds into Ogre Tomahawk, Winter Crown, Flask of the Oasis and 9 more."
 canonical: https://boostmlbb.ru/en/items/vitality-crystal.html
 language: en
 ---

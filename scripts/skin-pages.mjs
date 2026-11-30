@@ -139,6 +139,12 @@ export function skinGuides(data, ruNames, heroesData, cases = {}, seriesConfig =
     if (lang === 'en') return d ? `${d} ${MONTHS_EN[m - 1]} ${y}` : m ? `${MONTHS_EN[m - 1]} ${y}` : String(y);
     return d ? `${d} ${MONTHS_RU[m - 1]} ${y}` : m ? `${MONTHS_RU_NOM[m - 1]} ${y}` : `${y} год`;
   };
+  // "вышел 17 июня 2026", "вышел в ноябре 2021", "вышел в 2016 году" — the date inside a sentence.
+  const releasedRu = skin => {
+    const [y, m, d] = String(skin.release || '').split('-').map(Number);
+    if (!y) return '';
+    return d ? `вышел ${d} ${MONTHS_RU[m - 1]} ${y}` : m ? `вышел в ${MONTHS_RU_PREP[m - 1]} ${y}` : `вышел в ${y} году`;
+  };
   const tierName = (skin, lang) => skin.tierInfo ? (lang === 'en' ? skin.tier : skin.tierInfo.ru) : '';
   const seriesName = (skin, lang) => skin.series ? (lang === 'en' ? (skin.series.en || skin.series.key) : skin.series.ru) : '';
 
@@ -389,6 +395,7 @@ export function skinGuides(data, ruNames, heroesData, cases = {}, seriesConfig =
             ${en || skin.ru === skin.en ? '' : `<p class="skin-hero__en" lang="en">${esc(skin.en)}</p>`}
             <p class="sheet__tags">${tags}</p>
             <dl class="skin-facts">${facts.map(([dt, dd]) => `<div><dt>${dt}</dt><dd>${esc(dd)}</dd></div>`).join('')}</dl>
+            <a class="mast-btn" href="/heroes/${hero.slug}.html"><img src="/images/heroes/${hero.slug}.webp" width="40" height="40" alt="">${esc(t(`${hero.ru}: сборка и контрпики`, `${hero.en} build and counters`))}<span aria-hidden="true">→</span></a>
           </div>
         </header>`;
       return { h1, html };
@@ -421,8 +428,8 @@ export function skinGuides(data, ruNames, heroesData, cases = {}, seriesConfig =
       const short = how.length > 120 ? how.slice(0, how.indexOf('.', 60) + 1 || 120) : how;
       const ruTitle = skin.ru === skin.en ? `${skin.en} — скин ${gen(hero)} в MLBB | MLBB Boost` : `${skin.ru} (${skin.en}) — скин ${gen(hero)} в MLBB | MLBB Boost`;
       return en
-        ? [`${skin.en} ${hero.en} skin MLBB: price and how to get | MLBB Boost`, `${hero.en} ${skin.en} skin in Mobile Legends${skin.tierInfo ? `: ${skin.tier} class` : ''}${skin.series ? `, ${seriesName(skin, 'en')} series` : ''}${skin.release ? `, released ${releaseText(skin, 'en')}` : ''}. ${short}`]
-        : [ruTitle, `Скин ${gen(hero)} «${skin.ru}» (${skin.en}) в Mobile Legends${skin.tierInfo ? `: класс ${skin.tierInfo.ru.toLowerCase()}` : ''}${skin.series ? `, серия «${seriesName(skin, 'ru')}»` : ''}${skin.release ? `, вышел ${releaseText(skin, 'ru')}` : ''}. ${short}`];
+        ? [`${skin.en} ${hero.en} skin MLBB: price and how to get | MLBB Boost`, `${hero.en} ${skin.en} skin in Mobile Legends${skin.tierInfo ? `: ${skin.tier} class` : ''}${skin.series ? `, ${seriesName(skin, 'en')} series` : ''}${skin.release ? `, released ${/^\d/.test(releaseText(skin, 'en')) ? 'on' : 'in'} ${releaseText(skin, 'en')}` : ''}. ${short}`]
+        : [ruTitle, `Скин ${gen(hero)} «${skin.ru}» (${skin.en}) в Mobile Legends${skin.tierInfo ? `: класс ${skin.tierInfo.ru.toLowerCase()}` : ''}${skin.series ? `, серия «${seriesName(skin, 'ru')}»` : ''}${skin.release ? `, ${releasedRu(skin)}` : ''}. ${short}`];
     };
     const lang = l => [...meta(l), body(l), faq(l), head(l)];
     return { file: `skins/${hero.slug}/${skin.slug}.html`, kind: 'skin', layout: 'landing', published: PUBLISHED, updated: data.updated, noLlms: true, ruOnly: true,

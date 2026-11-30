@@ -1,6 +1,6 @@
 ---
 title: "Castle Guard Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Castle Guard skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Grock Castle Guard skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/grock/castle-guard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

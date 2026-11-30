@@ -1,6 +1,6 @@
 ---
 title: "Venerated Vigilance Suyou skin MLBB: price and how to get | MLBB Boost"
-description: "Suyou Venerated Vigilance skin in Mobile Legends: Common class, released 21 September 2024. Sold in the skin shop for 269 diamonds."
+description: "Suyou Venerated Vigilance skin in Mobile Legends: Common class, released on 21 September 2024. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 September 2024
+
+[![](/images/heroes/suyou.webp)Suyou build and counters→](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ## What the skin changes
 

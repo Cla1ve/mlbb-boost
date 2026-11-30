@@ -1,6 +1,6 @@
 ---
 title: "Special Force Lapu-Lapu skin MLBB: price and how to get | MLBB Boost"
-description: "Lapu-Lapu Special Force skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2021. StarLight reward for February 2021."
+description: "Lapu-Lapu Special Force skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2021. StarLight reward for February 2021."
 canonical: https://boostmlbb.ru/en/skins/lapu-lapu/special-force.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2021.
 Released
 
 1 February 2021
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu build and counters→](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## What the skin changes
 

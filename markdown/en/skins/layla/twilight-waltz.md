@@ -1,6 +1,6 @@
 ---
 title: "Twilight Waltz Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Twilight Waltz skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2023. StarLight reward for October 2023."
+description: "Layla Twilight Waltz skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2023. StarLight reward for October 2023."
 canonical: https://boostmlbb.ru/en/skins/layla/twilight-waltz.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2023.
 Released
 
 1 October 2023
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

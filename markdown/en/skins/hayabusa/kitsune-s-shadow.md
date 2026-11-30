@@ -1,6 +1,6 @@
 ---
 title: "Kitsune's Shadow Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Kitsune's Shadow skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2026. StarLight reward for October 2026."
+description: "Hayabusa Kitsune's Shadow skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2026. StarLight reward for October 2026."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/kitsune-s-shadow.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2026.
 Released
 
 1 October 2026
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## All Hayabusa skins [11](https://boostmlbb.ru/en/skins/hayabusa.html)
 

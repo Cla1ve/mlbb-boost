@@ -1,6 +1,6 @@
 ---
 title: "Роковая дуэлянтка (Doom Duelist) — скин Карины в MLBB | MLBB Boost"
-description: "Скин Карины «Роковая дуэлянтка» (Doom Duelist) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2018 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Карины «Роковая дуэлянтка» (Doom Duelist) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2018 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/karina/doom-duelist.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Doom Duelist
 Вышел
 
 2018 год
+
+[![](/images/heroes/karina.webp)Карина: сборка и контрпики→](https://boostmlbb.ru/heroes/karina.html)
 
 ## Что меняет облик
 

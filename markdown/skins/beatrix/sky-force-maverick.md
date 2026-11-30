@@ -27,6 +27,8 @@ Sky Force Maverick
 
 20 сентября 2025
 
+[![](/images/heroes/beatrix.webp)Беатрис: сборка и контрпики→](https://boostmlbb.ru/heroes/beatrix.html)
+
 ## Что меняет облик
 
 -   Новая внешность

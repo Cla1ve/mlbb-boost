@@ -27,6 +27,8 @@ Twilight Star
 
 3 октября 2025
 
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
+
 ## Что меняет облик
 
 -   Новая внешность

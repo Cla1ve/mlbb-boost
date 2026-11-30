@@ -31,6 +31,8 @@ Peafowl's Dance
 
 22 апреля 2018
 
+[![](/images/heroes/pharsa.webp)Фаша: сборка и контрпики→](https://boostmlbb.ru/heroes/pharsa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

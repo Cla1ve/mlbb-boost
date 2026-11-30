@@ -1,6 +1,6 @@
 ---
 title: "Lethal Fang Brody skin MLBB: price and how to get | MLBB Boost"
-description: "Brody Lethal Fang skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2021. StarLight reward for December 2021."
+description: "Brody Lethal Fang skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2021. StarLight reward for December 2021."
 canonical: https://boostmlbb.ru/en/skins/brody/lethal-fang.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2021.
 Released
 
 1 December 2021
+
+[![](/images/heroes/brody.webp)Brody build and counters→](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## What the skin changes
 

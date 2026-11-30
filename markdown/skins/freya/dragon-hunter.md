@@ -27,6 +27,8 @@ Dragon Hunter
 
 1 марта 2017
 
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
+
 ## Что меняет облик
 
 -   Новая внешность

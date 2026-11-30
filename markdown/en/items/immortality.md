@@ -1,6 +1,6 @@
 ---
 title: "Immortality MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Immortality in Mobile Legends: +850 HP, +15 Physical Defense. Unique passive Immortal. Builds from Ares Belt, Vitality Crystal and Leather Jerkin. Built by X.Borg and Baxia."
+description: "Immortality in Mobile Legends: 2,120 gold, +850 HP, +15 Physical Defense. Builds from Ares Belt, Vitality Crystal and Leather Jerkin. Built by X.Borg and Baxia."
 canonical: https://boostmlbb.ru/en/items/immortality.html
 language: en
 ---

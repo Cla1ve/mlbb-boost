@@ -27,6 +27,8 @@ Gaara
 
 2 мая 2025
 
+[![](/images/heroes/vale.webp)Вэйл: сборка и контрпики→](https://boostmlbb.ru/heroes/vale.html)
+
 ## Что меняет облик
 
 -   Новая внешность

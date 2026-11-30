@@ -1,6 +1,6 @@
 ---
 title: "Peafowl's Dance Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Peafowl's Dance skin in Mobile Legends: Common class, Elite series, released 22 April 2018. Sold in the skin shop for 599 diamonds."
+description: "Pharsa Peafowl's Dance skin in Mobile Legends: Common class, Elite series, released on 22 April 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/pharsa/peafowl-s-dance.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 April 2018
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

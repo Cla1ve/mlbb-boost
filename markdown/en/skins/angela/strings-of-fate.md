@@ -1,6 +1,6 @@
 ---
 title: "Strings of Fate Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Strings of Fate skin in Mobile Legends: Grand class, Kishin Densetsu series, released 7 February 2025. Released in the Kishin Densetsu event. Limited skins come back in event draws from time to time."
+description: "Angela Strings of Fate skin in Mobile Legends: Grand class, Kishin Densetsu series, released on 7 February 2025. Released in the Kishin Densetsu event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/angela/strings-of-fate.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Kishin Densetsu event. Limited skins come back in event draws fr
 Released
 
 7 February 2025
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

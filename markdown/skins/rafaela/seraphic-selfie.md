@@ -1,6 +1,6 @@
 ---
-title: "Серафическое селфи (Seraphic Selfie) — скин Рафаэль в MLBB | MLBB Boost"
-description: "Скин Рафаэль «Серафическое селфи» (Seraphic Selfie) в Mobile Legends: класс исключительный, серия «Матч всех звёзд», вышел 2023 год. Киберспортивный облик (Матч всех звёзд): выходил в событии турнира."
+title: "Серафическое селфи (Seraphic Selfie) — скин Рафаэль в MLBB"
+description: "Скин Рафаэль «Серафическое селфи» (Seraphic Selfie) в Mobile Legends: класс исключительный, серия «Матч всех звёзд», вышел в 2023 году. Киберспортивный облик (Матч всех звёзд): выходил в событии турнира."
 canonical: https://boostmlbb.ru/skins/rafaela/seraphic-selfie.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Seraphic Selfie
 Вышел
 
 2023 год
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

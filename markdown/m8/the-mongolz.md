@@ -1,6 +1,6 @@
 ---
 title: "The MongolZ MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "The MongolZ на M8 по Mobile Legends: состав (Bankai, Zxaura, Mayki, Garou, Kei), расписание и результаты матчей, любимые герои по линиям, титулы — MCT EA 2026 Ulaanbaatar, ESN National Championship League Season 1."
+description: "The MongolZ на M8 по Mobile Legends: состав (Bankai, Zxaura, Mayki, Garou, Kei), расписание и результаты матчей, любимые герои по линиям, титул — MCT EA 2026 Ulaanbaatar."
 canonical: https://boostmlbb.ru/m8/the-mongolz.html
 language: ru
 ---

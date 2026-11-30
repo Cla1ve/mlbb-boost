@@ -1,6 +1,6 @@
 ---
 title: "Contractor Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous Contractor skin in Mobile Legends, released 24 July 2018. Sold in the skin shop for 599 diamonds or 32,000 Battle Points."
+description: "Aldous Contractor skin in Mobile Legends, released on 24 July 2018. Sold in the skin shop for 599 diamonds or 32,000 Battle Points."
 canonical: https://boostmlbb.ru/en/skins/aldous/contractor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 July 2018
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## All Aldous skins [10](https://boostmlbb.ru/en/skins/aldous.html)
 

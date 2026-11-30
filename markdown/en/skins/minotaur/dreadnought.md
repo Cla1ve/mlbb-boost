@@ -1,6 +1,6 @@
 ---
 title: "Dreadnought Minotaur skin MLBB: price and how to get | MLBB Boost"
-description: "Minotaur Dreadnought skin in Mobile Legends: Exceptional class, Special series, released 20 November 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Minotaur Dreadnought skin in Mobile Legends: Exceptional class, Special series, released on 20 November 2023. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/minotaur/dreadnought.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 20 November 2023
+
+[![](/images/heroes/minotaur.webp)Minotaur build and counters→](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## What the skin changes
 

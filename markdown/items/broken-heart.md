@@ -1,6 +1,6 @@
 ---
 title: "Разбитое сердце в MLBB: сборка и эффект | MLBB Boost"
-description: "Разбитое сердце (Broken Heart) в Mobile Legends. Пассивка «Разбитое сердце»."
+description: "Разбитое сердце (Broken Heart) в Mobile Legends — особый предмет для Кармиллы. Пассивка «Разбитое сердце»: есть только у Кармиллы в команде с Сесилионом."
 canonical: https://boostmlbb.ru/items/broken-heart.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 Broken Heart
 
-[Передвижение](https://boostmlbb.ru/items/#movement)Особый предмет[Только с героем Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
+[Передвижение](https://boostmlbb.ru/items/#movement)Особый предмет[Только для Кармиллы](https://boostmlbb.ru/heroes/carmilla.html)
 
 Цена
 
@@ -39,6 +39,6 @@ Broken Heart
 
 ## Частые вопросы
 
-Что даёт «Разбитое сердце»?
+Что даёт предмет «Разбитое сердце»?
 
 «Разбитое сердце»: есть только у Кармиллы в команде с Сесилионом. До конца матча Сесилион не может применить к ней «Лунный вальс».

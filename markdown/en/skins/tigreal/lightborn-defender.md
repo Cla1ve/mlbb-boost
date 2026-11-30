@@ -1,6 +1,6 @@
 ---
-title: "Lightborn - Defender Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Lightborn - Defender skin in Mobile Legends: Deluxe class, Lightborn series, released 2019. Sold in the skin shop for 1,089 diamonds."
+title: "Lightborn - Defender Tigreal skin MLBB: price and how to get"
+description: "Tigreal Lightborn - Defender skin in Mobile Legends: Deluxe class, Lightborn series, released on 2019. Sold in the skin shop for 1,089 diamonds."
 canonical: https://boostmlbb.ru/en/skins/tigreal/lightborn-defender.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2019
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## What the skin changes
 

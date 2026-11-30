@@ -1,6 +1,6 @@
 ---
 title: "Windborne Waltz Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Windborne Waltz skin in Mobile Legends: Exceptional class, Special series, released 16 September 2026. First top-up gift in Season 42."
+description: "Vale Windborne Waltz skin in Mobile Legends: Exceptional class, Special series, released on 16 September 2026. First top-up gift in Season 42."
 canonical: https://boostmlbb.ru/en/skins/vale/windborne-waltz.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 42.
 Released
 
 16 September 2026
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

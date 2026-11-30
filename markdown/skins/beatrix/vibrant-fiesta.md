@@ -31,6 +31,8 @@ Vibrant Fiesta
 
 7 сентября 2023
 
+[![](/images/heroes/beatrix.webp)Беатрис: сборка и контрпики→](https://boostmlbb.ru/heroes/beatrix.html)
+
 ## Что меняет облик
 
 -   Новая внешность

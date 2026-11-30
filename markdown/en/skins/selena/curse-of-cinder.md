@@ -1,6 +1,6 @@
 ---
 title: "Curse of Cinder Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Curse of Cinder skin in Mobile Legends: Grand class, Zenith series, released 10 March 2025. Released in the Zenith event. Limited skins come back in event draws from time to time."
+description: "Selena Curse of Cinder skin in Mobile Legends: Grand class, Zenith series, released on 10 March 2025. Released in the Zenith event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/selena/curse-of-cinder.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Zenith event. Limited skins come back in event draws from time t
 Released
 
 10 March 2025
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

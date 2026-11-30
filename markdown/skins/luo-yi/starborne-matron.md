@@ -31,6 +31,8 @@ Starborne Matron
 
 14 июля 2025
 
+[![](/images/heroes/luo-yi.webp)Ло Йи: сборка и контрпики→](https://boostmlbb.ru/heroes/luo-yi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

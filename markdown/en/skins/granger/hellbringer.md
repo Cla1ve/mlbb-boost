@@ -1,6 +1,6 @@
 ---
 title: "Hellbringer Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Hellbringer skin in Mobile Legends: Exceptional class, Create series, released 18 February 2023. Sold in the skin shop for 749 diamonds."
+description: "Granger Hellbringer skin in Mobile Legends: Exceptional class, Create series, released on 18 February 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/granger/hellbringer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2023
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

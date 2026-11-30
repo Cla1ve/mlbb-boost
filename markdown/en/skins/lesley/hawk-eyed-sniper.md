@@ -1,6 +1,6 @@
 ---
 title: "Hawk-eyed Sniper Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Hawk-eyed Sniper skin in Mobile Legends: Exquisite class, Annual StarLight series, released 21 November 2021. StarLight Fest 2021 event."
+description: "Lesley Hawk-eyed Sniper skin in Mobile Legends: Exquisite class, Annual StarLight series, released on 21 November 2021. StarLight Fest 2021 event."
 canonical: https://boostmlbb.ru/en/skins/lesley/hawk-eyed-sniper.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2021 event.
 Released
 
 21 November 2021
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

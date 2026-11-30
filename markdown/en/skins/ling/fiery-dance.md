@@ -1,6 +1,6 @@
 ---
 title: "Fiery Dance Ling skin MLBB: price and how to get | MLBB Boost"
-description: "Ling Fiery Dance skin in Mobile Legends: Common class, released 24 November 2019. Sold in the skin shop for 269 diamonds."
+description: "Ling Fiery Dance skin in Mobile Legends: Common class, released on 24 November 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/ling/fiery-dance.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 November 2019
+
+[![](/images/heroes/ling.webp)Ling build and counters→](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## What the skin changes
 

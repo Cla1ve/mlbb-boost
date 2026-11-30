@@ -1,6 +1,6 @@
 ---
 title: "Onimusha Commander Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Onimusha Commander skin in Mobile Legends: Exquisite class, Luckybox series, released 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Alpha Onimusha Commander skin in Mobile Legends: Exquisite class, Luckybox series, released on 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alpha/onimusha-commander.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2017
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

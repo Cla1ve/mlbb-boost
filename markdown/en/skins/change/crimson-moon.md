@@ -1,6 +1,6 @@
 ---
 title: "Crimson Moon Chang'e skin MLBB: price and how to get | MLBB Boost"
-description: "Chang'e Crimson Moon skin in Mobile Legends: Common class, Elite series, released 14 August 2019. Sold in the skin shop for 599 diamonds."
+description: "Chang'e Crimson Moon skin in Mobile Legends: Common class, Elite series, released on 14 August 2019. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/change/crimson-moon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 14 August 2019
+
+[![](/images/heroes/change.webp)Chang'e build and counters→](https://boostmlbb.ru/en/heroes/change.html)
 
 ## What the skin changes
 

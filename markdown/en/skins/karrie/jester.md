@@ -1,6 +1,6 @@
 ---
 title: "Jester Karrie skin MLBB: price and how to get | MLBB Boost"
-description: "Karrie Jester skin in Mobile Legends: Exceptional class, Halloween series, released 7 October 2018. Sold in the skin shop for 749 diamonds."
+description: "Karrie Jester skin in Mobile Legends: Exceptional class, Halloween series, released on 7 October 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/karrie/jester.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 October 2018
+
+[![](/images/heroes/karrie.webp)Karrie build and counters→](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ## What the skin changes
 

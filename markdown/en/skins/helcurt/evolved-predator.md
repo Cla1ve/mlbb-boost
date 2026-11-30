@@ -1,6 +1,6 @@
 ---
 title: "Evolved Predator Helcurt skin MLBB: price and how to get | MLBB Boost"
-description: "Helcurt Evolved Predator skin in Mobile Legends: Exceptional class, Special series, released 2 June 2018. Sold in the skin shop for 749 diamonds."
+description: "Helcurt Evolved Predator skin in Mobile Legends: Exceptional class, Special series, released on 2 June 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/helcurt/evolved-predator.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 June 2018
+
+[![](/images/heroes/helcurt.webp)Helcurt build and counters→](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## What the skin changes
 

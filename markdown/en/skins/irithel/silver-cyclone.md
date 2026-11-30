@@ -1,6 +1,6 @@
 ---
 title: "Silver Cyclone Irithel skin MLBB: price and how to get | MLBB Boost"
-description: "Irithel Silver Cyclone skin in Mobile Legends: Common class, released 11 August 2017. Sold in the skin shop for 269 diamonds."
+description: "Irithel Silver Cyclone skin in Mobile Legends: Common class, released on 11 August 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/irithel/silver-cyclone.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/irithel.webp)Irithel build and counters→](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ## What the skin changes
 

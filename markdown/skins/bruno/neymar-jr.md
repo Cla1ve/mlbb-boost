@@ -1,6 +1,6 @@
 ---
 title: "Неймар-младший (Neymar Jr) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Неймар-младший» (Neymar Jr) в Mobile Legends: класс исключительный, серия «Неймар-младший», вышел 2022 год. Выходил в событии коллаборации MLBB × Neymar Jr."
+description: "Скин Бруно «Неймар-младший» (Neymar Jr) в Mobile Legends: класс исключительный, серия «Неймар-младший», вышел в 2022 году. Выходил в событии коллаборации MLBB × Neymar Jr."
 canonical: https://boostmlbb.ru/skins/bruno/neymar-jr.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Neymar Jr
 Вышел
 
 2022 год
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

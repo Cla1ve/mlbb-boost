@@ -1,6 +1,6 @@
 ---
-title: "Знаток драгоценностей (Jewel Connoisseur) — скин Фредрина в MLBB | MLBB Boost"
-description: "Скин Фредрина «Знаток драгоценностей» (Jewel Connoisseur) в Mobile Legends: класс обычный, серия «Элитный», вышел 2023 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Знаток драгоценностей (Jewel Connoisseur) — скин Фредрина в MLBB"
+description: "Скин Фредрина «Знаток драгоценностей» (Jewel Connoisseur) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2023 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/fredrinn/jewel-connoisseur.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Jewel Connoisseur
 Вышел
 
 2023 год
+
+[![](/images/heroes/fredrinn.webp)Фредрин: сборка и контрпики→](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Что меняет облик
 

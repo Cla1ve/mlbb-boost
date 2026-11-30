@@ -31,6 +31,8 @@ Pasha of Justice
 
 29 октября 2024
 
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Звёздный фокусник (Star Magician) — скин Харли в MLBB | MLBB Boost"
-description: "Скин Харли «Звёздный фокусник» (Star Magician) в Mobile Legends: класс обычный, серия «Элитный», вышел 2024 год. Подарок за первое пополнение в сезоне 32."
+description: "Скин Харли «Звёздный фокусник» (Star Magician) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2024 году. Подарок за первое пополнение в сезоне 32."
 canonical: https://boostmlbb.ru/skins/harley/star-magician.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Star Magician
 Вышел
 
 2024 год
+
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
 
 ## Что меняет облик
 

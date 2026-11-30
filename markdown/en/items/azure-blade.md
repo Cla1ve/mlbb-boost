@@ -1,6 +1,6 @@
 ---
 title: "Azure Blade MLBB: 600 gold, recipe and effect | MLBB Boost"
-description: "Azure Blade in Mobile Legends: +5 Mana Regen, +5% Cooldown Reduction. Unique passive Judgement. Builds from Magic Necklace ×2."
+description: "Azure Blade in Mobile Legends: 600 gold, +5 Mana Regen, +5% Cooldown Reduction. Builds from Magic Necklace ×2. Builds into Endless Battle and Starlium Scythe."
 canonical: https://boostmlbb.ru/en/items/azure-blade.html
 language: en
 ---

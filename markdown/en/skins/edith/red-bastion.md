@@ -1,6 +1,6 @@
 ---
 title: "Red Bastion Edith skin MLBB: price and how to get | MLBB Boost"
-description: "Edith Red Bastion skin in Mobile Legends: Exquisite class, Collector series, released April 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Edith Red Bastion skin in Mobile Legends: Exquisite class, Collector series, released in April 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/edith/red-bastion.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 April 2024
+
+[![](/images/heroes/edith.webp)Edith build and counters→](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## What the skin changes
 

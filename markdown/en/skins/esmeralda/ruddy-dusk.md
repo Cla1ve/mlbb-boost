@@ -1,6 +1,6 @@
 ---
 title: "Ruddy Dusk Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Ruddy Dusk skin in Mobile Legends: Common class, released 3 April 2019. Sold in the skin shop for 269 diamonds."
+description: "Esmeralda Ruddy Dusk skin in Mobile Legends: Common class, released on 3 April 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/ruddy-dusk.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 April 2019
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

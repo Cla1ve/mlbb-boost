@@ -1,6 +1,6 @@
 ---
 title: "Shadow Knight Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Shadow Knight skin in Mobile Legends: Grand class, ABYSS series, released 18 February 2023. Released in the ABYSS event. Limited skins come back in event draws from time to time."
+description: "Leomord Shadow Knight skin in Mobile Legends: Grand class, ABYSS series, released on 18 February 2023. Released in the ABYSS event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/leomord/shadow-knight.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the ABYSS event. Limited skins come back in event draws from time to
 Released
 
 18 February 2023
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

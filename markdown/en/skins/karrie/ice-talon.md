@@ -1,6 +1,6 @@
 ---
 title: "Ice Talon Karrie skin MLBB: price and how to get | MLBB Boost"
-description: "Karrie Ice Talon skin in Mobile Legends: Deluxe class, Epic series, released 2 August 2023. Sold in the skin shop for 899 diamonds."
+description: "Karrie Ice Talon skin in Mobile Legends: Deluxe class, Epic series, released on 2 August 2023. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/karrie/ice-talon.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 August 2023
+
+[![](/images/heroes/karrie.webp)Karrie build and counters→](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ## What the skin changes
 

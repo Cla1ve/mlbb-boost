@@ -1,6 +1,6 @@
 ---
 title: "King of Supremacy Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous King of Supremacy skin in Mobile Legends: Deluxe class, M1 World Championship series, released 15 October 2019. Esports skin of M1 World Championship: it was released in the tournament event."
+description: "Aldous King of Supremacy skin in Mobile Legends: Deluxe class, M1 World Championship series, released on 15 October 2019. Esports skin of M1 World Championship: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/aldous/king-of-supremacy.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of M1 World Championship: it was released in the tournament event. 
 Released
 
 15 October 2019
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## What the skin changes
 

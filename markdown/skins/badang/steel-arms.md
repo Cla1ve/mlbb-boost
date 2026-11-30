@@ -27,6 +27,8 @@ Steel Arms
 
 12 декабря 2025
 
+[![](/images/heroes/badang.webp)Баданг: сборка и контрпики→](https://boostmlbb.ru/heroes/badang.html)
+
 ## Что меняет облик
 
 -   Новая внешность

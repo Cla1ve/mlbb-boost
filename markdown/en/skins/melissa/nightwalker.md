@@ -1,6 +1,6 @@
 ---
 title: "Nightwalker Melissa skin MLBB: price and how to get | MLBB Boost"
-description: "Melissa Nightwalker skin in Mobile Legends: Exceptional class, StarLight series, released 1 November 2023. StarLight reward for November 2023."
+description: "Melissa Nightwalker skin in Mobile Legends: Exceptional class, StarLight series, released on 1 November 2023. StarLight reward for November 2023."
 canonical: https://boostmlbb.ru/en/skins/melissa/nightwalker.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2023.
 Released
 
 1 November 2023
+
+[![](/images/heroes/melissa.webp)Melissa build and counters→](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ## What the skin changes
 

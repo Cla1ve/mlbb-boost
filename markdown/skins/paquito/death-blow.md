@@ -31,6 +31,8 @@ Death Blow
 
 15 января 2021
 
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

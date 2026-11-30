@@ -27,6 +27,8 @@ Dragon Queen
 
 1 января 2018
 
+[![](/images/heroes/karrie.webp)Кэрри: сборка и контрпики→](https://boostmlbb.ru/heroes/karrie.html)
+
 ## Что меняет облик
 
 -   Новая внешность

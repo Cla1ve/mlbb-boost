@@ -1,6 +1,6 @@
 ---
-title: "Рождённый светом: Защитник (Lightborn - Defender) — скин Тигрила в MLBB | MLBB Boost"
-description: "Скин Тигрила «Рождённый светом: Защитник» (Lightborn - Defender) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел 2019 год. Продаётся в магазине обликов за 1 089 алмазов."
+title: "Рождённый светом: Защитник (Lightborn - Defender) — скин Тигрила в MLBB"
+description: "Скин Тигрила «Рождённый светом: Защитник» (Lightborn - Defender) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел в 2019 году. Продаётся в магазине обликов за 1 089 алмазов."
 canonical: https://boostmlbb.ru/skins/tigreal/lightborn-defender.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Lightborn - Defender
 Вышел
 
 2019 год
+
+[![](/images/heroes/tigreal.webp)Тигрил: сборка и контрпики→](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Что меняет облик
 

@@ -31,6 +31,8 @@ Mighty Guardian
 
 11 августа 2017
 
+[![](/images/heroes/gatotkaca.webp)Гатоткача: сборка и контрпики→](https://boostmlbb.ru/heroes/gatotkaca.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

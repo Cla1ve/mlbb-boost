@@ -27,6 +27,8 @@ Angelic Fan
 
 17 октября 2025
 
+[![](/images/heroes/lolita.webp)Лолита: сборка и контрпики→](https://boostmlbb.ru/heroes/lolita.html)
+
 ## Что меняет облик
 
 -   Новая внешность

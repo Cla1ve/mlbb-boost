@@ -27,6 +27,8 @@ Naruto Uzumaki
 
 2 мая 2025
 
+[![](/images/heroes/lukas.webp)Лукас: сборка и контрпики→](https://boostmlbb.ru/heroes/lukas.html)
+
 ## Что меняет облик
 
 -   Новая внешность

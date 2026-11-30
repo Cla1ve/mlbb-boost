@@ -1,6 +1,6 @@
 ---
 title: "Wasp Queen Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena Wasp Queen skin in Mobile Legends: Common class, released 24 July 2018. Sold in the skin shop for 269 diamonds."
+description: "Selena Wasp Queen skin in Mobile Legends: Common class, released on 24 July 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/selena/wasp-queen.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 July 2018
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

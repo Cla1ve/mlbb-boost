@@ -1,5 +1,5 @@
 ---
-title: "Ксавьер «За облаками» (Beyond the Clouds Xavier) — скин Ксавьера в MLBB | MLBB Boost"
+title: "Ксавьер «За облаками» (Beyond the Clouds Xavier) — скин Ксавьера в MLBB"
 description: "Скин Ксавьера «Ксавьер «За облаками»» (Beyond the Clouds Xavier) в Mobile Legends: класс изысканный, серия «За облаками», вышел 1 декабря 2024. Выходил в событии «За облаками». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/xavier/beyond-the-clouds-xavier.html
 language: ru
@@ -26,6 +26,8 @@ Beyond the Clouds Xavier
 Вышел
 
 1 декабря 2024
+
+[![](/images/heroes/xavier.webp)Ксавьер: сборка и контрпики→](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Что меняет облик
 

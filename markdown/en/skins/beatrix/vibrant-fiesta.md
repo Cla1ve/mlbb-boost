@@ -1,6 +1,6 @@
 ---
 title: "Vibrant Fiesta Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix Vibrant Fiesta skin in Mobile Legends: Exceptional class, Special series, released 7 September 2023. Sold in the skin shop for 749 diamonds."
+description: "Beatrix Vibrant Fiesta skin in Mobile Legends: Exceptional class, Special series, released on 7 September 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/beatrix/vibrant-fiesta.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 September 2023
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

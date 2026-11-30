@@ -1,6 +1,6 @@
 ---
 title: "Запрет броска в MLBB: сборка и эффект | MLBB Boost"
-description: "Запрет броска (Throw Forbidden) в Mobile Legends. Пассивка «Тяжёлая гора»."
+description: "Запрет броска (Throw Forbidden) в Mobile Legends — особый предмет для Кусаки. Пассивка «Тяжёлая гора»: до конца матча союзный Кусака не может подхватить и бросить героя."
 canonical: https://boostmlbb.ru/items/throw-forbidden.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 Throw Forbidden
 
-[Передвижение](https://boostmlbb.ru/items/#movement)Особый предмет[Только с героем Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+[Передвижение](https://boostmlbb.ru/items/#movement)Особый предмет[Только для Кусаки](https://boostmlbb.ru/heroes/jawhead.html)
 
 Цена
 
@@ -39,6 +39,6 @@ Throw Forbidden
 
 ## Частые вопросы
 
-Что даёт «Запрет броска»?
+Что даёт предмет «Запрет броска»?
 
 «Тяжёлая гора»: до конца матча союзный Кусака не может подхватить и бросить героя.

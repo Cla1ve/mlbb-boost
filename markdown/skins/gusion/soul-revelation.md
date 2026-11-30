@@ -31,6 +31,8 @@ Soul Revelation
 
 16 апреля 2023
 
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
+
 ## Что меняет облик
 
 -   Новая внешность

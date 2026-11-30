@@ -27,6 +27,8 @@ Sentinel
 
 5 декабря 2018
 
+[![](/images/heroes/gatotkaca.webp)Гатоткача: сборка и контрпики→](https://boostmlbb.ru/heroes/gatotkaca.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,5 +1,5 @@
 ---
-title: "Призрачное веселье (Phantasmal Revelry) — скин Лилии в MLBB | MLBB Boost"
+title: "Призрачное веселье (Phantasmal Revelry) — скин Лилии в MLBB"
 description: "Скин Лилии «Призрачное веселье» (Phantasmal Revelry) в Mobile Legends: класс делюкс, серия «Завет», вышел 3 марта 2026. Выходил в событии «Завет». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/lylia/phantasmal-revelry.html
 language: ru
@@ -26,6 +26,8 @@ Phantasmal Revelry
 Вышел
 
 3 марта 2026
+
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
 
 ## Что меняет облик
 

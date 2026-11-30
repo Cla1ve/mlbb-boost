@@ -1,6 +1,6 @@
 ---
-title: "Emerald Enchantress Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Emerald Enchantress skin in Mobile Legends: Exquisite class, Luckybox series, released 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+title: "Emerald Enchantress Eudora skin MLBB: price and how to get"
+description: "Eudora Emerald Enchantress skin in Mobile Legends: Exquisite class, Luckybox series, released on 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/eudora/emerald-enchantress.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2017
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

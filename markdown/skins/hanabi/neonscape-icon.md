@@ -1,5 +1,5 @@
 ---
-title: "Икона неонового города (Neonscape Icon) — скин Ханаби в MLBB | MLBB Boost"
+title: "Икона неонового города (Neonscape Icon) — скин Ханаби в MLBB"
 description: "Скин Ханаби «Икона неонового города» (Neonscape Icon) в Mobile Legends: класс исключительный, серия «Золотой месяц 2026», вышел 17 февраля 2026. Выходил в событии «Золотой месяц 2026». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/hanabi/neonscape-icon.html
 language: ru
@@ -26,6 +26,8 @@ Neonscape Icon
 Вышел
 
 17 февраля 2026
+
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Что меняет облик
 

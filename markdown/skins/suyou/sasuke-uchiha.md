@@ -27,6 +27,8 @@ Sasuke Uchiha
 
 2 мая 2025
 
+[![](/images/heroes/suyou.webp)Су Ё: сборка и контрпики→](https://boostmlbb.ru/heroes/suyou.html)
+
 ## Что меняет облик
 
 -   Новая внешность

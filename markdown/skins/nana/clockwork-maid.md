@@ -1,6 +1,6 @@
 ---
 title: "Заводная горничная (Clockwork Maid) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Заводная горничная» (Clockwork Maid) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Наны «Заводная горничная» (Clockwork Maid) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/nana/clockwork-maid.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Clockwork Maid
 Вышел
 
 2016 год
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

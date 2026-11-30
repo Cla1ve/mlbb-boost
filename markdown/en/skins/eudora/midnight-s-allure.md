@@ -1,6 +1,6 @@
 ---
 title: "Midnight's Allure Eudora skin MLBB: price and how to get | MLBB Boost"
-description: "Eudora Midnight's Allure skin in Mobile Legends: Deluxe class, Covenant series, released 11 February 2026. Released in the Covenant event. Limited skins come back in event draws from time to time."
+description: "Eudora Midnight's Allure skin in Mobile Legends: Deluxe class, Covenant series, released on 11 February 2026. Released in the Covenant event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/eudora/midnight-s-allure.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Covenant event. Limited skins come back in event draws from time
 Released
 
 11 February 2026
+
+[![](/images/heroes/eudora.webp)Eudora build and counters→](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## What the skin changes
 

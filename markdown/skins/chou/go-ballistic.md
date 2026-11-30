@@ -27,6 +27,8 @@ Go Ballistic
 
 1 августа 2019
 
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
+
 ## Что меняет облик
 
 -   Новая внешность

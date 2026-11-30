@@ -31,6 +31,8 @@ Monolith Watcher
 
 11 мая 2021
 
+[![](/images/heroes/phoveus.webp)Фовиус: сборка и контрпики→](https://boostmlbb.ru/heroes/phoveus.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
 title: "Raiden Maru Argus skin MLBB: price and how to get | MLBB Boost"
-description: "Argus Raiden Maru skin in Mobile Legends: Exquisite class, Collector Titans series, released 1 September 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Argus Raiden Maru skin in Mobile Legends: Exquisite class, Collector Titans series, released on 1 September 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/argus/raiden-maru.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 1 September 2026
+
+[![](/images/heroes/argus.webp)Argus build and counters→](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## What the skin changes
 

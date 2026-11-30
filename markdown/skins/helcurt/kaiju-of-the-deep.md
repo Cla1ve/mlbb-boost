@@ -1,6 +1,6 @@
 ---
 title: "Кайдзю глубин (Kaiju of the Deep) — скин Хелкарта в MLBB | MLBB Boost"
-description: "Скин Хелкарта «Кайдзю глубин» (Kaiju of the Deep) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел июль 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Хелкарта «Кайдзю глубин» (Kaiju of the Deep) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в июле 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/helcurt/kaiju-of-the-deep.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Kaiju of the Deep
 Вышел
 
 июль 2026
+
+[![](/images/heroes/helcurt.webp)Хелкарт: сборка и контрпики→](https://boostmlbb.ru/heroes/helcurt.html)
 
 ## Что меняет облик
 

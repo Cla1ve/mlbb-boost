@@ -1,6 +1,6 @@
 ---
 title: "S.A.B.E.R. Savior Rafaela skin MLBB: price and how to get | MLBB Boost"
-description: "Rafaela S.A.B.E.R. Savior skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released 2 November 2017. Sold in the skin shop for 899 diamonds."
+description: "Rafaela S.A.B.E.R. Savior skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released on 2 November 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/rafaela/s-a-b-e-r-savior.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 November 2017
+
+[![](/images/heroes/rafaela.webp)Rafaela build and counters→](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "The Pale Phantom Hanzo skin MLBB: price and how to get | MLBB Boost"
-description: "Hanzo The Pale Phantom skin in Mobile Legends: Common class, released 22 February 2022. Sold in the skin shop for 269 diamonds."
+description: "Hanzo The Pale Phantom skin in Mobile Legends: Common class, released on 22 February 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hanzo/the-pale-phantom.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 22 February 2022
+
+[![](/images/heroes/hanzo.webp)Hanzo build and counters→](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## What the skin changes
 

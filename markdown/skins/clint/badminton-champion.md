@@ -1,6 +1,6 @@
 ---
-title: "Чемпион по бадминтону (Badminton Champion) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Чемпион по бадминтону» (Badminton Champion) в Mobile Legends: класс исключительный, серия «Особый», вышел 2019 год. Продаётся в магазине обликов за 749 алмазов."
+title: "Чемпион по бадминтону (Badminton Champion) — скин Клинта в MLBB"
+description: "Скин Клинта «Чемпион по бадминтону» (Badminton Champion) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2019 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/clint/badminton-champion.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Badminton Champion
 Вышел
 
 2019 год
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Locomotive Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Locomotive skin in Mobile Legends: Common class, Season 9 series, released 2018. Ranked Season 9 reward."
+description: "Franco Locomotive skin in Mobile Legends: Common class, Season 9 series, released on 2018. Ranked Season 9 reward."
 canonical: https://boostmlbb.ru/en/skins/franco/locomotive.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 9 reward.
 Released
 
 2018
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

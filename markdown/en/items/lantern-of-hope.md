@@ -1,6 +1,6 @@
 ---
 title: "Lantern of Hope MLBB: recipe and effect | MLBB Boost"
-description: "Lantern of Hope in Mobile Legends. Unique passive Lantern of Hope. Built by Floryn."
+description: "Lantern of Hope in Mobile Legends is a special item for Floryn. Unique passive Lantern of Hope: floryn’s default item, takes a slot. Built by Floryn."
 canonical: https://boostmlbb.ru/en/items/lantern-of-hope.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Lantern of Hope
 
-[Magic](https://boostmlbb.ru/en/items/#magic)Special item[Hero Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[Magic](https://boostmlbb.ru/en/items/#magic)Special item[Floryn only](https://boostmlbb.ru/en/heroes/floryn.html)
 
 Price
 

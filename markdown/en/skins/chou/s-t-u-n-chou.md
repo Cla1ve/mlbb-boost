@@ -1,6 +1,6 @@
 ---
 title: "S.T.U.N. Chou Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou S.T.U.N. Chou skin in Mobile Legends: Deluxe class, S.T.U.N. series, released April 2021. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Chou S.T.U.N. Chou skin in Mobile Legends: Deluxe class, S.T.U.N. series, released in April 2021. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/chou/s-t-u-n-chou.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 April 2021
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

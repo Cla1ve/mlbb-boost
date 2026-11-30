@@ -1,6 +1,6 @@
 ---
 title: "King of Hell Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco King of Hell skin in Mobile Legends: Supreme class, Legend series, released 2023. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Franco King of Hell skin in Mobile Legends: Supreme class, Legend series, released on 2023. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/franco/king-of-hell.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2023
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

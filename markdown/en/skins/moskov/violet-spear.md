@@ -1,6 +1,6 @@
 ---
 title: "Violet Spear Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Violet Spear skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2023. StarLight reward for May 2023."
+description: "Moskov Violet Spear skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2023. StarLight reward for May 2023."
 canonical: https://boostmlbb.ru/en/skins/moskov/violet-spear.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2023.
 Released
 
 1 May 2023
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

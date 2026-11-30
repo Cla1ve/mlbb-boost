@@ -1,6 +1,6 @@
 ---
-title: "Marques of Blades Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Marques of Blades skin in Mobile Legends: Common class, Elite series, released 2024. First top-up gift in Season 30."
+title: "Marques of Blades Lancelot skin MLBB: price and how to get"
+description: "Lancelot Marques of Blades skin in Mobile Legends: Common class, Elite series, released on 2024. First top-up gift in Season 30."
 canonical: https://boostmlbb.ru/en/skins/lancelot/marques-of-blades.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 30.
 Released
 
 2024
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

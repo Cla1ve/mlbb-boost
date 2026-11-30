@@ -1,6 +1,6 @@
 ---
 title: "Pirate Parrot Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Pirate Parrot skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2021. StarLight reward for October 2021."
+description: "Ruby Pirate Parrot skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2021. StarLight reward for October 2021."
 canonical: https://boostmlbb.ru/en/skins/ruby/pirate-parrot.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2021.
 Released
 
 1 October 2021
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

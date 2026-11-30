@@ -1,6 +1,6 @@
 ---
 title: "Wave Strider Khaleed skin MLBB: price and how to get | MLBB Boost"
-description: "Khaleed Wave Strider skin in Mobile Legends: Deluxe class, Epic series, released 7 May 2024. Sold in the skin shop for 899 diamonds."
+description: "Khaleed Wave Strider skin in Mobile Legends: Deluxe class, Epic series, released on 7 May 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/khaleed/wave-strider.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 May 2024
+
+[![](/images/heroes/khaleed.webp)Khaleed build and counters→](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## What the skin changes
 

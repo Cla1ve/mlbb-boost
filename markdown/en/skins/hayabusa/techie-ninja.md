@@ -1,6 +1,6 @@
 ---
 title: "Techie Ninja Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Techie Ninja skin in Mobile Legends: Common class, Elite series, released 2022. First top-up gift in Season 27."
+description: "Hayabusa Techie Ninja skin in Mobile Legends: Common class, Elite series, released on 2022. First top-up gift in Season 27."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/techie-ninja.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 27.
 Released
 
 2022
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

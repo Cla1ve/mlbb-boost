@@ -1,6 +1,6 @@
 ---
-title: "S.A.B.E.R. Manhunter Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya S.A.B.E.R. Manhunter skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released 2022. Sold in the skin shop for 899 diamonds."
+title: "S.A.B.E.R. Manhunter Freya skin MLBB: price and how to get"
+description: "Freya S.A.B.E.R. Manhunter skin in Mobile Legends: Deluxe class, S.A.B.E.R. series, released on 2022. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/freya/s-a-b-e-r-manhunter.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2022
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

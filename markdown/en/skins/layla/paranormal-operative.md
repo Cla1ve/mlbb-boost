@@ -1,6 +1,6 @@
 ---
-title: "Paranormal Operative Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Paranormal Operative skin in Mobile Legends: Exquisite class, Collector series, released 9 July 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+title: "Paranormal Operative Layla skin MLBB: price and how to get"
+description: "Layla Paranormal Operative skin in Mobile Legends: Exquisite class, Collector series, released on 9 July 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/layla/paranormal-operative.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 9 July 2024
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

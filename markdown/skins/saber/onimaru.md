@@ -1,6 +1,6 @@
 ---
 title: "Онимару (Onimaru) — скин Сабера в MLBB | MLBB Boost"
-description: "Скин Сабера «Онимару» (Onimaru) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел март 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Сабера «Онимару» (Onimaru) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в марте 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/saber/onimaru.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Onimaru
 Вышел
 
 март 2019
+
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
 
 ## Что меняет облик
 

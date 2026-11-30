@@ -31,6 +31,8 @@ Ruin Protectress
 
 11 января 2022
 
+[![](/images/heroes/yve.webp)Ив: сборка и контрпики→](https://boostmlbb.ru/heroes/yve.html)
+
 ## Что меняет облик
 
 -   Новая внешность

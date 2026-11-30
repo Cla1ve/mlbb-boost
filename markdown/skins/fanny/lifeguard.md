@@ -1,6 +1,6 @@
 ---
 title: "Спасательница (Lifeguard) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Спасательница» (Lifeguard) в Mobile Legends: класс исключительный, серия «Летний», вышел 2019 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Фанни «Спасательница» (Lifeguard) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2019 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/fanny/lifeguard.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Lifeguard
 Вышел
 
 2019 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

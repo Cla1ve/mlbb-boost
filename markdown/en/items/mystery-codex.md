@@ -1,6 +1,6 @@
 ---
 title: "Mystery Codex MLBB: 300 gold, recipe and effect | MLBB Boost"
-description: "Mystery Codex in Mobile Legends: +15 Magic Power."
+description: "Mystery Codex in Mobile Legends: 300 gold, +15 Magic Power. Builds into Glowing Wand, Ice Queen Wand, Exotic Veil and 3 more."
 canonical: https://boostmlbb.ru/en/items/mystery-codex.html
 language: en
 ---

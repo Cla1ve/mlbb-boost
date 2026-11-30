@@ -27,6 +27,8 @@ Cyber Cherubin
 
 3 января 2020
 
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
+
 ## Что меняет облик
 
 -   Новая внешность

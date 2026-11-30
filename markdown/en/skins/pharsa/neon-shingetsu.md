@@ -1,6 +1,6 @@
 ---
 title: "Neon Shingetsu Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Neon Shingetsu skin in Mobile Legends: Deluxe class, Epic series, released 16 October 2023. Sold in the skin shop for 899 diamonds."
+description: "Pharsa Neon Shingetsu skin in Mobile Legends: Deluxe class, Epic series, released on 16 October 2023. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/pharsa/neon-shingetsu.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 October 2023
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

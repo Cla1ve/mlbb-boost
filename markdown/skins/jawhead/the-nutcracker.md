@@ -1,6 +1,6 @@
 ---
 title: "Щелкунчик (The Nutcracker) — скин Кусаки в MLBB | MLBB Boost"
-description: "Скин Кусаки «Щелкунчик» (The Nutcracker) в Mobile Legends: класс исключительный, серия «Особый», вышел февраль 2019. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Кусаки «Щелкунчик» (The Nutcracker) в Mobile Legends: класс исключительный, серия «Особый», вышел в феврале 2019. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/jawhead/the-nutcracker.html
 language: ru
 ---
@@ -30,6 +30,8 @@ The Nutcracker
 Вышел
 
 февраль 2019
+
+[![](/images/heroes/jawhead.webp)Кусака: сборка и контрпики→](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Что меняет облик
 

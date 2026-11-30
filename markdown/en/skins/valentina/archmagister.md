@@ -1,6 +1,6 @@
 ---
 title: "Archmagister Valentina skin MLBB: price and how to get | MLBB Boost"
-description: "Valentina Archmagister skin in Mobile Legends: Common class, Elite series, released 17 September 2022. Sold in the skin shop for 599 diamonds."
+description: "Valentina Archmagister skin in Mobile Legends: Common class, Elite series, released on 17 September 2022. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/valentina/archmagister.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 September 2022
+
+[![](/images/heroes/valentina.webp)Valentina build and counters→](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## What the skin changes
 

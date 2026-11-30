@@ -1,6 +1,6 @@
 ---
 title: "Crow Magician Kaja skin MLBB: price and how to get | MLBB Boost"
-description: "Kaja Crow Magician skin in Mobile Legends: Common class, Season 20 series, released 19 June 2020. Ranked Season 20 reward."
+description: "Kaja Crow Magician skin in Mobile Legends: Common class, Season 20 series, released on 19 June 2020. Ranked Season 20 reward."
 canonical: https://boostmlbb.ru/en/skins/kaja/crow-magician.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 20 reward.
 Released
 
 19 June 2020
+
+[![](/images/heroes/kaja.webp)Kaja build and counters→](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## What the skin changes
 

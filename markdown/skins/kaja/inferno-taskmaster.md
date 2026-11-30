@@ -1,5 +1,5 @@
 ---
-title: "Адский надсмотрщик (Inferno Taskmaster) — скин Кайи в MLBB | MLBB Boost"
+title: "Адский надсмотрщик (Inferno Taskmaster) — скин Кайи в MLBB"
 description: "Скин Кайи «Адский надсмотрщик» (Inferno Taskmaster) в Mobile Legends: класс делюкс, серия «Эпический», вышел 28 сентября 2023. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/kaja/inferno-taskmaster.html
 language: ru
@@ -26,6 +26,8 @@ Inferno Taskmaster
 Вышел
 
 28 сентября 2023
+
+[![](/images/heroes/kaja.webp)Кайя: сборка и контрпики→](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Что меняет облик
 

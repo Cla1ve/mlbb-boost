@@ -27,6 +27,8 @@ M-World Yin
 
 30 апреля 2022
 
+[![](/images/heroes/yin.webp)Инь: сборка и контрпики→](https://boostmlbb.ru/heroes/yin.html)
+
 ## Что меняет облик
 
 -   Новая внешность

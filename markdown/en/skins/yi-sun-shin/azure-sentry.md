@@ -1,6 +1,6 @@
 ---
 title: "Azure Sentry Yi Sun-shin skin MLBB: price and how to get | MLBB Boost"
-description: "Yi Sun-shin Azure Sentry skin in Mobile Legends: Exceptional class, StarLight series, released May 2021. StarLight reward for May 2021."
+description: "Yi Sun-shin Azure Sentry skin in Mobile Legends: Exceptional class, StarLight series, released in May 2021. StarLight reward for May 2021."
 canonical: https://boostmlbb.ru/en/skins/yi-sun-shin/azure-sentry.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2021.
 Released
 
 May 2021
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin build and counters→](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## What the skin changes
 

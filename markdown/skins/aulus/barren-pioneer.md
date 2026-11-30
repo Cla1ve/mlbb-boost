@@ -1,5 +1,5 @@
 ---
-title: "Первопроходец пустошей (Barren Pioneer) — скин Аулуса в MLBB | MLBB Boost"
+title: "Первопроходец пустошей (Barren Pioneer) — скин Аулуса в MLBB"
 description: "Скин Аулуса «Первопроходец пустошей» (Barren Pioneer) в Mobile Legends: класс обычный, серия «Элитный», вышел 12 сентября 2022. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/aulus/barren-pioneer.html
 language: ru
@@ -30,6 +30,8 @@ Barren Pioneer
 Вышел
 
 12 сентября 2022
+
+[![](/images/heroes/aulus.webp)Аулус: сборка и контрпики→](https://boostmlbb.ru/heroes/aulus.html)
 
 ## Что меняет облик
 

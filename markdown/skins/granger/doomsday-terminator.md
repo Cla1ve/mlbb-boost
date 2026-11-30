@@ -1,5 +1,5 @@
 ---
-title: "Терминатор судного дня (Doomsday Terminator) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Терминатор судного дня (Doomsday Terminator) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Терминатор судного дня» (Doomsday Terminator) в Mobile Legends: класс обычный, серия «Элитный», вышел 3 сентября 2019. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/granger/doomsday-terminator.html
 language: ru
@@ -30,6 +30,8 @@ Doomsday Terminator
 Вышел
 
 3 сентября 2019
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Что меняет облик
 

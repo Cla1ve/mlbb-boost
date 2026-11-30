@@ -31,6 +31,8 @@ Golden Bullet
 
 22 февраля 2022
 
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

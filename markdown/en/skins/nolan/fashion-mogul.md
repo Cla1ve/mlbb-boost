@@ -1,6 +1,6 @@
 ---
 title: "Fashion Mogul Nolan skin MLBB: price and how to get | MLBB Boost"
-description: "Nolan Fashion Mogul skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2024. StarLight reward for May 2024."
+description: "Nolan Fashion Mogul skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2024. StarLight reward for May 2024."
 canonical: https://boostmlbb.ru/en/skins/nolan/fashion-mogul.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2024.
 Released
 
 1 May 2024
+
+[![](/images/heroes/nolan.webp)Nolan build and counters→](https://boostmlbb.ru/en/heroes/nolan.html)
 
 ## What the skin changes
 

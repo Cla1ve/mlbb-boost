@@ -1,6 +1,6 @@
 ---
 title: "Fleet Warden Yi Sun-shin skin MLBB: price and how to get | MLBB Boost"
-description: "Yi Sun-shin Fleet Warden skin in Mobile Legends: Deluxe class, Epic series, released 2 November 2017. Sold in the skin shop for 899 diamonds."
+description: "Yi Sun-shin Fleet Warden skin in Mobile Legends: Deluxe class, Epic series, released on 2 November 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/yi-sun-shin/fleet-warden.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 November 2017
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin build and counters→](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## What the skin changes
 

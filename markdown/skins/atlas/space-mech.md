@@ -27,6 +27,8 @@ Space Mech
 
 1 сентября 2022
 
+[![](/images/heroes/atlas.webp)Атлас: сборка и контрпики→](https://boostmlbb.ru/heroes/atlas.html)
+
 ## Что меняет облик
 
 -   Новая внешность

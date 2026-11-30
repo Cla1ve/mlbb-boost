@@ -1,6 +1,6 @@
 ---
 title: "Sugar Glaze Novaria skin MLBB: price and how to get | MLBB Boost"
-description: "Novaria Sugar Glaze skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2024. StarLight reward for February 2024."
+description: "Novaria Sugar Glaze skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2024. StarLight reward for February 2024."
 canonical: https://boostmlbb.ru/en/skins/novaria/sugar-glaze.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2024.
 Released
 
 1 February 2024
+
+[![](/images/heroes/novaria.webp)Novaria build and counters→](https://boostmlbb.ru/en/heroes/novaria.html)
 
 ## What the skin changes
 

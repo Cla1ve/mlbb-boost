@@ -1,6 +1,6 @@
 ---
 title: "The Illusionist Cecilion skin MLBB: price and how to get | MLBB Boost"
-description: "Cecilion The Illusionist skin in Mobile Legends: Common class, Elite series, released August 2020. Sold in the skin shop for 599 diamonds."
+description: "Cecilion The Illusionist skin in Mobile Legends: Common class, Elite series, released in August 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cecilion/the-illusionist.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 August 2020
+
+[![](/images/heroes/cecilion.webp)Cecilion build and counters→](https://boostmlbb.ru/en/heroes/cecilion.html)
 
 ## What the skin changes
 

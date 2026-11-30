@@ -1,6 +1,6 @@
 ---
 title: "Archon of Knowledge Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Archon of Knowledge skin in Mobile Legends: Deluxe class, MSC 2025 series, released 18 July 2025. Esports skin of MSC 2025: it was released in the tournament event."
+description: "Natan Archon of Knowledge skin in Mobile Legends: Deluxe class, MSC 2025 series, released on 18 July 2025. Esports skin of MSC 2025: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/natan/archon-of-knowledge.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MSC 2025: it was released in the tournament event. Limited skins
 Released
 
 18 July 2025
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

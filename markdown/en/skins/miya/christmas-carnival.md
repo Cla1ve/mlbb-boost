@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Christmas Carnival skin in Mobile Legends: Exquisite class, Luckybox series, released 11 December 2016. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Miya Christmas Carnival skin in Mobile Legends: Exquisite class, Luckybox series, released on 11 December 2016. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/miya/christmas-carnival.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 11 December 2016
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

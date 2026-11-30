@@ -1,6 +1,6 @@
 ---
 title: "Гадюка (Viper) — скин Ханаби в MLBB | MLBB Boost"
-description: "Скин Ханаби «Гадюка» (Viper) в Mobile Legends: класс обычный, серия «Элитный», вышел август 2018. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Ханаби «Гадюка» (Viper) в Mobile Legends: класс обычный, серия «Элитный», вышел в августе 2018. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/hanabi/viper.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Viper
 Вышел
 
 август 2018
+
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Что меняет облик
 

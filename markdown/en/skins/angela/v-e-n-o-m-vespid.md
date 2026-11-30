@@ -1,6 +1,6 @@
 ---
 title: "V.E.N.O.M. Vespid Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela V.E.N.O.M. Vespid skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released 27 July 2019. Sold in the skin shop for 899 diamonds."
+description: "Angela V.E.N.O.M. Vespid skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released on 27 July 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/angela/v-e-n-o-m-vespid.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 July 2019
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

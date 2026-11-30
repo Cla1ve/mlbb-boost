@@ -1,5 +1,5 @@
 ---
-title: "Саундвейв и Рэвидж (Soundwave & Ravage) — скин Пополя и Купы в MLBB | MLBB Boost"
+title: "Саундвейв и Рэвидж (Soundwave & Ravage) — скин Пополя и Купы в MLBB"
 description: "Скин Пополя и Купы «Саундвейв и Рэвидж» (Soundwave & Ravage) в Mobile Legends: класс грандиозный, серия «Трансформеры», вышел 24 мая 2022. Выходил в событии коллаборации MLBB × Трансформеры. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/popol-and-kupa/soundwave-ravage.html
 language: ru
@@ -26,6 +26,8 @@ Soundwave & Ravage
 Вышел
 
 24 мая 2022
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа: сборка и контрпики→](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Что меняет облик
 

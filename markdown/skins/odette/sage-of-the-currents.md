@@ -1,5 +1,5 @@
 ---
-title: "Мудрица течений (Sage of the Currents) — скин Одетты в MLBB | MLBB Boost"
+title: "Мудрица течений (Sage of the Currents) — скин Одетты в MLBB"
 description: "Скин Одетты «Мудрица течений» (Sage of the Currents) в Mobile Legends: класс делюкс, серия «Конкурс обликов», вышел 3 ноября 2020. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/odette/sage-of-the-currents.html
 language: ru
@@ -30,6 +30,8 @@ Sage of the Currents
 Вышел
 
 3 ноября 2020
+
+[![](/images/heroes/odette.webp)Одетта: сборка и контрпики→](https://boostmlbb.ru/heroes/odette.html)
 
 ## Что меняет облик
 

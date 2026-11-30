@@ -1,6 +1,6 @@
 ---
 title: "Tough Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Tough Boots in Mobile Legends: +40 Movement Speed, +18 Magic Defense. Unique passive Fortitude. Builds from Boots and Magic Resist Cloak."
+description: "Tough Boots in Mobile Legends: 720 gold, +40 Movement Speed, +18 Magic Defense. Unique passive Fortitude: crowd control and slow duration reduced by 25%."
 canonical: https://boostmlbb.ru/en/items/tough-boots.html
 language: en
 ---

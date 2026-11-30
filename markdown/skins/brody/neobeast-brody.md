@@ -27,6 +27,8 @@ Neobeast Brody
 
 12 апреля 2025
 
+[![](/images/heroes/brody.webp)Броуди: сборка и контрпики→](https://boostmlbb.ru/heroes/brody.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Blade of Kibou Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Blade of Kibou skin in Mobile Legends: Grand class, The Aspirants series, released 22 January 2022. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Fanny Blade of Kibou skin in Mobile Legends: Grand class, The Aspirants series, released on 22 January 2022. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/fanny/blade-of-kibou.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 22 January 2022
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

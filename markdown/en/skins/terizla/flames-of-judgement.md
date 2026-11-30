@@ -1,6 +1,6 @@
 ---
-title: "Flames of Judgement Terizla skin MLBB: price and how to get | MLBB Boost"
-description: "Terizla Flames of Judgement skin in Mobile Legends: Deluxe class, Epic series, released 16 March 2024. Sold in the skin shop for 899 diamonds."
+title: "Flames of Judgement Terizla skin MLBB: price and how to get"
+description: "Terizla Flames of Judgement skin in Mobile Legends: Deluxe class, Epic series, released on 16 March 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/terizla/flames-of-judgement.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 March 2024
+
+[![](/images/heroes/terizla.webp)Terizla build and counters→](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## What the skin changes
 

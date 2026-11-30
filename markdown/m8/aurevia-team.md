@@ -1,5 +1,5 @@
 ---
-title: "Aurevia Team (Ауревия) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
+title: "Aurevia Team (Ауревия) MLBB: состав, матчи на M8 и результаты"
 description: "Aurevia Team на M8 по Mobile Legends: состав (BadKot, Magistor, Bober, Super Egorka, Fangor), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/aurevia-team.html
 language: ru

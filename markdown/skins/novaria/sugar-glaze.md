@@ -27,6 +27,8 @@ Sugar Glaze
 
 1 февраля 2024
 
+[![](/images/heroes/novaria.webp)Новария: сборка и контрпики→](https://boostmlbb.ru/heroes/novaria.html)
+
 ## Что меняет облик
 
 -   Новая внешность

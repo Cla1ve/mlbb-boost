@@ -1,6 +1,6 @@
 ---
 title: "Mecha Maiden Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Mecha Maiden skin in Mobile Legends: Grand class, The Aspirants series, released 7 October 2023. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Ruby Mecha Maiden skin in Mobile Legends: Grand class, The Aspirants series, released on 7 October 2023. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ruby/mecha-maiden.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 7 October 2023
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

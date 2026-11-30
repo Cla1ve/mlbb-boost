@@ -1,6 +1,6 @@
 ---
-title: "Меха-король Персей (Mecha-King Perseus) — скин Альфы в MLBB | MLBB Boost"
-description: "Скин Альфы «Меха-король Персей» (Mecha-King Perseus) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел май 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+title: "Меха-король Персей (Mecha-King Perseus) — скин Альфы в MLBB"
+description: "Скин Альфы «Меха-король Персей» (Mecha-King Perseus) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в мае 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/alpha/mecha-king-perseus.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Mecha-King Perseus
 Вышел
 
 май 2024
+
+[![](/images/heroes/alpha.webp)Альфа: сборка и контрпики→](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Что меняет облик
 

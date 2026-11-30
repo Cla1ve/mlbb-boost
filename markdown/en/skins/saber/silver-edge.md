@@ -1,6 +1,6 @@
 ---
 title: "Silver Edge Saber skin MLBB: price and how to get | MLBB Boost"
-description: "Saber Silver Edge skin in Mobile Legends: Common class, released 2021. First top-up gift in Season 20."
+description: "Saber Silver Edge skin in Mobile Legends: Common class, released on 2021. First top-up gift in Season 20."
 canonical: https://boostmlbb.ru/en/skins/saber/silver-edge.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 20.
 Released
 
 2021
+
+[![](/images/heroes/saber.webp)Saber build and counters→](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## What the skin changes
 

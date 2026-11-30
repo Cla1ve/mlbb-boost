@@ -1,6 +1,6 @@
 ---
 title: "Шаман бездны (Abyssal Shaman) — скин Хилоса в MLBB | MLBB Boost"
-description: "Скин Хилоса «Шаман бездны» (Abyssal Shaman) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Хилоса «Шаман бездны» (Abyssal Shaman) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/hylos/abyssal-shaman.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Abyssal Shaman
 Вышел
 
 2018 год
+
+[![](/images/heroes/hylos.webp)Хилос: сборка и контрпики→](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Что меняет облик
 

@@ -1,5 +1,5 @@
 ---
-title: "Рождённый светом: Вдохновитель (Lightborn - Inspirer) — скин Харита в MLBB | MLBB Boost"
+title: "Рождённый светом: Вдохновитель (Lightborn - Inspirer) — скин Харита в MLBB"
 description: "Скин Харита «Рождённый светом: Вдохновитель» (Lightborn - Inspirer) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел 22 ноября 2018. Продаётся в магазине обликов за 1 080 алмазов."
 canonical: https://boostmlbb.ru/skins/harith/lightborn-inspirer.html
 language: ru
@@ -30,6 +30,8 @@ Lightborn - Inspirer
 Вышел
 
 22 ноября 2018
+
+[![](/images/heroes/harith.webp)Харит: сборка и контрпики→](https://boostmlbb.ru/heroes/harith.html)
 
 ## Что меняет облик
 

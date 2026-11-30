@@ -1,5 +1,5 @@
 ---
-title: "Король превосходства (King of Supremacy) — скин Алдоса в MLBB | MLBB Boost"
+title: "Король превосходства (King of Supremacy) — скин Алдоса в MLBB"
 description: "Скин Алдоса «Король превосходства» (King of Supremacy) в Mobile Legends: класс делюкс, серия «Чемпионат мира M1», вышел 15 октября 2019. Киберспортивный облик (Чемпионат мира M1): выходил в событии турнира."
 canonical: https://boostmlbb.ru/skins/aldous/king-of-supremacy.html
 language: ru
@@ -26,6 +26,8 @@ King of Supremacy
 Вышел
 
 15 октября 2019
+
+[![](/images/heroes/aldous.webp)Алдос: сборка и контрпики→](https://boostmlbb.ru/heroes/aldous.html)
 
 ## Что меняет облик
 

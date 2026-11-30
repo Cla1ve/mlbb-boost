@@ -1,5 +1,5 @@
 ---
-title: "Призматическая часовая (Prismatic Sentinel) — скин Эдит в MLBB | MLBB Boost"
+title: "Призматическая часовая (Prismatic Sentinel) — скин Эдит в MLBB"
 description: "Скин Эдит «Призматическая часовая» (Prismatic Sentinel) в Mobile Legends: класс исключительный, серия «MPL», вышел 3 апреля 2025. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/edith/prismatic-sentinel.html
 language: ru
@@ -30,6 +30,8 @@ Prismatic Sentinel
 Вышел
 
 3 апреля 2025
+
+[![](/images/heroes/edith.webp)Эдит: сборка и контрпики→](https://boostmlbb.ru/heroes/edith.html)
 
 ## Что меняет облик
 

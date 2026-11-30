@@ -27,6 +27,8 @@ Razor Edge
 
 6 января 2025
 
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
+
 ## Что меняет облик
 
 -   Новая внешность

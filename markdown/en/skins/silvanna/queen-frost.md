@@ -1,6 +1,6 @@
 ---
 title: "Queen Frost Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Queen Frost skin in Mobile Legends: Exquisite class, Collector series, released 8 March 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Silvanna Queen Frost skin in Mobile Legends: Exquisite class, Collector series, released on 8 March 2022. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/silvanna/queen-frost.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 8 March 2022
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Мия Atomic Pop (Atomic Pop Miya) — скин Мии в MLBB | MLBB Boost"
-description: "Скин Мии «Мия Atomic Pop» (Atomic Pop Miya) в Mobile Legends: класс делюкс, серия «Atomic Pop», вышел 2023 год. Цена на старте: 899 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
+description: "Скин Мии «Мия Atomic Pop» (Atomic Pop Miya) в Mobile Legends: класс делюкс, серия «Atomic Pop», вышел в 2023 году. Цена на старте: 899 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/miya/atomic-pop-miya.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Atomic Pop Miya
 Вышел
 
 2023 год
+
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
 
 ## Все скины Мии [13](https://boostmlbb.ru/skins/miya.html)
 

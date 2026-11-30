@@ -1,6 +1,6 @@
 ---
 title: "Пушка и розы (Cannon and Roses) — скин Лейлы в MLBB | MLBB Boost"
-description: "Скин Лейлы «Пушка и розы» (Cannon and Roses) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел 2017 год. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
+description: "Скин Лейлы «Пушка и розы» (Cannon and Roses) в Mobile Legends: класс исключительный, серия «День святого Валентина», вышел в 2017 году. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/layla/cannon-and-roses.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Cannon and Roses
 Вышел
 
 2017 год
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

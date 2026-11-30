@@ -1,5 +1,5 @@
 ---
-title: "Повелитель миров (Sovereign of Realms) — скин Джонсона в MLBB | MLBB Boost"
+title: "Повелитель миров (Sovereign of Realms) — скин Джонсона в MLBB"
 description: "Скин Джонсона «Повелитель миров» (Sovereign of Realms) в Mobile Legends: класс высший, серия «Легендарный», вышел 20 января 2025. Обменивается на 200 магических кристаллов из Магического колеса."
 canonical: https://boostmlbb.ru/skins/johnson/sovereign-of-realms.html
 language: ru
@@ -30,6 +30,8 @@ Sovereign of Realms
 Вышел
 
 20 января 2025
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

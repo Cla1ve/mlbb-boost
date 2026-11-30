@@ -1,6 +1,6 @@
 ---
 title: "Cheergunner Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Cheergunner skin in Mobile Legends: Exceptional class, Special series, released 2 June 2018. Sold in the skin shop for 749 diamonds."
+description: "Lesley Cheergunner skin in Mobile Legends: Exceptional class, Special series, released on 2 June 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lesley/cheergunner.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 June 2018
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

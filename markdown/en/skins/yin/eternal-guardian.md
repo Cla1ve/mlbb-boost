@@ -1,6 +1,6 @@
 ---
 title: "Eternal Guardian Yin skin MLBB: price and how to get | MLBB Boost"
-description: "Yin Eternal Guardian skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2023. StarLight reward for August 2023."
+description: "Yin Eternal Guardian skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2023. StarLight reward for August 2023."
 canonical: https://boostmlbb.ru/en/skins/yin/eternal-guardian.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2023.
 Released
 
 1 August 2023
+
+[![](/images/heroes/yin.webp)Yin build and counters→](https://boostmlbb.ru/en/heroes/yin.html)
 
 ## What the skin changes
 

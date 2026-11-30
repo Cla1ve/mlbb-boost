@@ -32,6 +32,10 @@ const KIND = { final: ['Готовый предмет', 'Finished item'], part: 
 const EFFECT = { passive: ['Уникальный пассивный', 'Unique passive'], active: ['Активный', 'Active'], attr: ['Уникальный атрибут', 'Unique attribute'] };
 // Who can get the special items: shown on their pages and in the catalog.
 const SPECIAL_HERO = { 'lantern-of-hope': 'floryn', 'flower-of-hope': 'floryn', 'allow-throw': 'jawhead', 'throw-forbidden': 'jawhead', 'broken-heart': 'carmilla' };
+// Genitive for "Только для …".
+const SPECIAL_GEN = { floryn: 'Флорин', jawhead: 'Кусаки', carmilla: 'Кармиллы' };
+// Meta descriptions: whole sentences while they fit, so the snippet never ends mid-word.
+const fitSentences = (sentences, max = 170) => sentences.filter(Boolean).reduce((text, sentence, index) => index === 0 || (text + ' ' + sentence).length <= max ? (index ? `${text} ${sentence}` : sentence) : text, '');
 
 // The blessings are not shop items with prices: two pages, one per tab. Texts follow the game: owner's screenshots of
 // 25.11.2026 for all three Retributions and all four roam blessings, the Academy for the hunter boots.
@@ -94,7 +98,7 @@ export function itemGuides(itemsData, heroesData, academy, { patches = null } = 
   const pct1 = (value, lang) => `${lang === 'en' ? value.toFixed(1) : value.toFixed(1).replace('.', ',')}%`;
   const statValue = ([, value, unit]) => `+${String(value).replace('.', ',')}${unit}`;
   const statLabel = (stat, lang) => STATS[stat[0]][lang === 'en' ? 1 : 0];
-  const statLine = (stat, lang) => `${lang === 'en' ? statValue(stat).replace(',', '.') : statValue(stat)} ${lang === 'en' ? statLabel(stat, lang) : statLabel(stat, lang).toLowerCase()}`;
+  const statLine = (stat, lang) => `${lang === 'en' ? statValue(stat).replace(',', '.') : statValue(stat)} ${lang === 'en' ? statLabel(stat, lang) : statLabel(stat, lang).replace(/^[А-ЯЁ](?=[а-яё])/, c => c.toLowerCase())}`;
   const url = item => `/items/${item.slug}.html`;
   // Two identical parts read as one entry: «Нож» ×2.
   const grouped = parts => parts.reduce((list, part) => { const row = list.find(entry => entry.item === part); if (row) row.count++; else list.push({ item: part, count: 1 }); return list; }, []);
@@ -219,7 +223,7 @@ export function itemGuides(itemsData, heroesData, academy, { patches = null } = 
     const head = lang => {
       const en = lang === 'en';
       const t = (ru, english) => en ? english : ru;
-      const tags = [...item.cats.map(cat => `<a class="sheet__tag" href="/items/#${cat}">${tabName(cat, lang)}</a>`), `<span class="sheet__tag">${KIND[item.kind][en ? 1 : 0]}</span>`, specialHero ? `<a class="sheet__tag" href="/heroes/${specialHero.slug}.html">${t('Только с героем', 'Hero')} ${esc(en ? specialHero.en : specialHero.ru)}</a>` : ''].join('');
+      const tags = [...item.cats.map(cat => `<a class="sheet__tag" href="/items/#${cat}">${tabName(cat, lang)}</a>`), `<span class="sheet__tag">${KIND[item.kind][en ? 1 : 0]}</span>`, specialHero ? `<a class="sheet__tag" href="/heroes/${specialHero.slug}.html">${en ? `${esc(specialHero.en)} only` : `Только для ${esc(SPECIAL_GEN[specialHero.slug] || specialHero.ru)}`}</a>` : ''].join('');
       const stats = item.stats.length ? `<ul class="relic__stats">${item.stats.map(stat => `<li><b>${en ? statValue(stat).replace(',', '.') : statValue(stat)}</b><span>${statLabel(stat, lang)}</span></li>`).join('')}</ul>` : '';
       const html = `<header class="relic">
         <img class="relic__icon" src="/images/mlbb/items/${item.id}.webp" width="100" height="100" alt="${esc(t(`Иконка предмета ${item.ru}`, `${item.en} item icon`))}" fetchpriority="high">
@@ -235,7 +239,7 @@ export function itemGuides(itemsData, heroesData, academy, { patches = null } = 
     };
     const faq = lang => {
       const en = lang === 'en';
-      const q = quoted(item, lang);
+      const q = lang === 'en' ? item.en : `предмет «${item.ru}»`;
       const rows = [];
       if (parts.length) {
         const partText = grouped(parts).map(({ item: part, count }) => `${en ? part.en : `«${part.ru}»`}${count > 1 ? ` ×${count}` : ''} (${count > 1 ? (en ? `${num(part.cost, lang)} each` : `по ${num(part.cost, lang)}`) : num(part.cost, lang)})`);
@@ -261,9 +265,14 @@ export function itemGuides(itemsData, heroesData, academy, { patches = null } = 
       const title = en
         ? `${item.en} MLBB: ${item.cost ? `${num(item.cost, 'en')} gold, ` : ''}recipe and effect | MLBB Boost`
         : `${item.ru} в MLBB: ${item.cost ? `цена ${item.cost}, ` : ''}сборка и эффект | MLBB Boost`;
+      const firstSentence = text => { const match = String(text || '').match(/^.*?[.!?](?=\s|$)/); return match ? match[0] : String(text || ''); };
+      const effectText = effect ? firstSentence(effect.text[lang]) : '';
+      const intoNames = into.slice(0, 3).map(other => en ? other.en : other.ru);
+      const intoText = into.length ? (en ? `Builds into ${into.length > 3 ? `${intoNames.join(', ')} and ${into.length - 3} more` : join(intoNames, 'en')}.` : `Входит в ${into.length > 3 ? `${intoNames.map(n => `«${n}»`).join(', ')} и ещё ${into.length - 3}` : join(intoNames.map(n => `«${n}»`), 'ru')}.`) : '';
+      const priceText = item.cost ? (en ? `${num(item.cost, 'en')} gold` : `${num(item.cost, 'ru')} золота`) : (en ? 'free' : 'бесплатно');
       const description = en
-        ? `${item.en} in Mobile Legends${statsText ? `: ${statsText}` : ''}.${effect ? ` ${EFFECT[effect.kind][1]} ${effect.name.en}.` : ''}${partsText}${heroNames.length ? ` Built by ${join(heroNames, 'en')}.` : ''}`
-        : `${item.ru} (${item.en}) в Mobile Legends${statsText ? `: ${statsText}` : ''}.${effect ? ` ${effect.kind === 'active' ? 'Активный эффект' : 'Пассивка'} «${effect.name.ru}».` : ''}${partsText}${heroNames.length ? ` Собирают ${join(heroNames, 'ru')}.` : ''}`;
+        ? fitSentences([specialHero ? `${item.en} in Mobile Legends is a special item for ${specialHero.en}.` : `${item.en} in Mobile Legends: ${priceText}${statsText ? `, ${statsText}` : ''}.`, effect ? `${EFFECT[effect.kind][1]} ${effect.name.en}: ${effectText.charAt(0).toLowerCase()}${effectText.slice(1)}` : '', partsText.trim(), intoText, heroNames.length ? `Built by ${join(heroNames, 'en')}.` : ''])
+        : fitSentences([specialHero ? `${item.ru} (${item.en}) в Mobile Legends — особый предмет для ${SPECIAL_GEN[specialHero.slug] || specialHero.ru}.` : `${item.ru} (${item.en}) в Mobile Legends: ${priceText}${statsText ? `, ${statsText}` : ''}.`, effect ? `${effect.kind === 'active' ? 'Активный эффект' : 'Пассивка'} «${effect.name.ru}»: ${effectText.charAt(0).toLowerCase()}${effectText.slice(1)}` : '', partsText.trim(), intoText, heroNames.length ? `Собирают ${join(heroNames, 'ru')}.` : '']);
       return [title, description];
     };
     const lang = l => [...meta(l), body(l), faq(l), head(l)];

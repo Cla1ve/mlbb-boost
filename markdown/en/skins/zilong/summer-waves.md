@@ -1,6 +1,6 @@
 ---
 title: "Summer Waves Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Summer Waves skin in Mobile Legends: Exceptional class, Summer series, released 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Zilong Summer Waves skin in Mobile Legends: Exceptional class, Summer series, released on 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/zilong/summer-waves.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2020
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

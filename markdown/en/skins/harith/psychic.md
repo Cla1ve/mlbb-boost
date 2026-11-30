@@ -1,6 +1,6 @@
 ---
 title: "Psychic Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith Psychic skin in Mobile Legends: Exquisite class, Collector series, released June 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Harith Psychic skin in Mobile Legends: Exquisite class, Collector series, released in June 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/harith/psychic.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 June 2024
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

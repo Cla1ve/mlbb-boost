@@ -1,6 +1,6 @@
 ---
 title: "Endless Battle MLBB: 2,330 gold, recipe and effect | MLBB Boost"
-description: "Endless Battle in Mobile Legends: +60 Physical Attack, +250 HP, +10% Cooldown Reduction. Unique passive Divine Justice. Builds from Ogre Tomahawk, Iron Hunting Bow and Azure Blade. Built by Freya, Chou and Clint."
+description: "Endless Battle in Mobile Legends: 2,330 gold, +60 Physical Attack, +250 HP, +10% Cooldown Reduction. Builds from Ogre Tomahawk, Iron Hunting Bow and Azure Blade."
 canonical: https://boostmlbb.ru/en/items/endless-battle.html
 language: en
 ---

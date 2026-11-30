@@ -1,6 +1,6 @@
 ---
 title: "Crimson Warrior Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Crimson Warrior skin in Mobile Legends: Exceptional class, Special series, released 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Alpha Crimson Warrior skin in Mobile Legends: Exceptional class, Special series, released on 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alpha/crimson-warrior.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2020
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

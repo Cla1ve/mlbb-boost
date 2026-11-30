@@ -1,6 +1,6 @@
 ---
 title: "Starbound Sentry Kimmy skin MLBB: price and how to get | MLBB Boost"
-description: "Kimmy Starbound Sentry skin in Mobile Legends, Collector series, released June 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Kimmy Starbound Sentry skin in Mobile Legends, Collector series, released in June 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kimmy/starbound-sentry.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 June 2026
+
+[![](/images/heroes/kimmy.webp)Kimmy build and counters→](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## All Kimmy skins [9](https://boostmlbb.ru/en/skins/kimmy.html)
 

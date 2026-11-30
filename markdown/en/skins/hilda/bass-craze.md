@@ -1,6 +1,6 @@
 ---
 title: "Bass Craze Hilda skin MLBB: price and how to get | MLBB Boost"
-description: "Hilda Bass Craze skin in Mobile Legends: Exceptional class, Special series, released 26 January 2021. Sold in the skin shop for 749 diamonds."
+description: "Hilda Bass Craze skin in Mobile Legends: Exceptional class, Special series, released on 26 January 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hilda/bass-craze.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 26 January 2021
+
+[![](/images/heroes/hilda.webp)Hilda build and counters→](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Lion Dance Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Lion Dance skin in Mobile Legends: Exceptional class, Lunar Festival series, released February 2019. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Lolita Lion Dance skin in Mobile Legends: Exceptional class, Lunar Festival series, released in February 2019. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/lolita/lion-dance.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 February 2019
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

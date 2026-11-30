@@ -1,6 +1,6 @@
 ---
 title: "Captain Chrono Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Captain Chrono skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2022. StarLight reward for August 2022."
+description: "Natan Captain Chrono skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2022. StarLight reward for August 2022."
 canonical: https://boostmlbb.ru/en/skins/natan/captain-chrono.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2022.
 Released
 
 1 August 2022
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

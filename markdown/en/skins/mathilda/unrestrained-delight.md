@@ -1,6 +1,6 @@
 ---
-title: "Unrestrained Delight Mathilda skin MLBB: price and how to get | MLBB Boost"
-description: "Mathilda Unrestrained Delight skin in Mobile Legends: Common class, released 12 December 2020. Sold in the skin shop for 269 diamonds."
+title: "Unrestrained Delight Mathilda skin MLBB: price and how to get"
+description: "Mathilda Unrestrained Delight skin in Mobile Legends: Common class, released on 12 December 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/mathilda/unrestrained-delight.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 December 2020
+
+[![](/images/heroes/mathilda.webp)Mathilda build and counters→](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ## What the skin changes
 

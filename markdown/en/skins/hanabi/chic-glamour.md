@@ -1,6 +1,6 @@
 ---
 title: "Chic Glamour Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Chic Glamour skin in Mobile Legends: Exceptional class, StarLight series, released September 2025. StarLight reward for September 2025."
+description: "Hanabi Chic Glamour skin in Mobile Legends: Exceptional class, StarLight series, released in September 2025. StarLight reward for September 2025."
 canonical: https://boostmlbb.ru/en/skins/hanabi/chic-glamour.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2025.
 Released
 
 September 2025
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

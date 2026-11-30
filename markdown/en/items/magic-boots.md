@@ -1,6 +1,6 @@
 ---
 title: "Magic Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Magic Boots in Mobile Legends: +40 Movement Speed, +10% Cooldown Reduction, +150 HP. Builds from Boots and Hero's Ring."
+description: "Magic Boots in Mobile Legends: 720 gold, +40 Movement Speed, +10% Cooldown Reduction, +150 HP. Builds from Boots and Hero's Ring."
 canonical: https://boostmlbb.ru/en/items/magic-boots.html
 language: en
 ---

@@ -31,6 +31,8 @@ Forest Hymn
 
 12 февраля 2021
 
+[![](/images/heroes/yve.webp)Ив: сборка и контрпики→](https://boostmlbb.ru/heroes/yve.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

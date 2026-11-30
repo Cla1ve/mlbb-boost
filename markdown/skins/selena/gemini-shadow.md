@@ -27,6 +27,8 @@ Gemini - Shadow
 
 21 мая 2019
 
+[![](/images/heroes/selena.webp)Селена: сборка и контрпики→](https://boostmlbb.ru/heroes/selena.html)
+
 ## Что меняет облик
 
 -   Новая внешность

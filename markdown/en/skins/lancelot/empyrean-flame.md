@@ -1,6 +1,6 @@
 ---
 title: "Empyrean Flame Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Empyrean Flame skin in Mobile Legends: Deluxe class, Dragon Tamer series, released 21 November 2021. Sold in the skin shop for 899 diamonds."
+description: "Lancelot Empyrean Flame skin in Mobile Legends: Deluxe class, Dragon Tamer series, released on 21 November 2021. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lancelot/empyrean-flame.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 November 2021
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

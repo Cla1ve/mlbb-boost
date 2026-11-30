@@ -1,6 +1,6 @@
 ---
 title: "Дрожь глубин (Tremor of the Deep) — скин Грока в MLBB | MLBB Boost"
-description: "Скин Грока «Дрожь глубин» (Tremor of the Deep) в Mobile Legends, серия «Коллекционный», вышел апрель 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Грока «Дрожь глубин» (Tremor of the Deep) в Mobile Legends, серия «Коллекционный», вышел в апреле 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/grock/tremor-of-the-deep.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Tremor of the Deep
 Вышел
 
 апрель 2026
+
+[![](/images/heroes/grock.webp)Грок: сборка и контрпики→](https://boostmlbb.ru/heroes/grock.html)
 
 ## Все скины Грока [8](https://boostmlbb.ru/skins/grock.html)
 

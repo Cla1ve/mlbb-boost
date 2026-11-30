@@ -1,6 +1,6 @@
 ---
 title: "Lotus Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Lotus skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2019. StarLight reward for September 2019."
+description: "Guinevere Lotus skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2019. StarLight reward for September 2019."
 canonical: https://boostmlbb.ru/en/skins/guinevere/lotus.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2019.
 Released
 
 1 September 2019
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

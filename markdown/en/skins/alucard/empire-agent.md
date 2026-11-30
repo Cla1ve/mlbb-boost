@@ -1,6 +1,6 @@
 ---
 title: "Empire Agent Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Empire Agent skin in Mobile Legends: Common class, released 2019. Released in a limited-time event. Limited skins come back in event draws from time to time."
+description: "Alucard Empire Agent skin in Mobile Legends: Common class, released on 2019. Released in a limited-time event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alucard/empire-agent.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in a limited-time event. Limited skins come back in event draws from ti
 Released
 
 2019
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

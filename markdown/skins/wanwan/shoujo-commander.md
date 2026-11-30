@@ -1,6 +1,6 @@
 ---
 title: "Командир сёдзё (Shoujo Commander) — скин Ванван в MLBB | MLBB Boost"
-description: "Скин Ванван «Командир сёдзё» (Shoujo Commander) в Mobile Legends: класс обычный, серия «Элитный», вышел март 2020. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Ванван «Командир сёдзё» (Shoujo Commander) в Mobile Legends: класс обычный, серия «Элитный», вышел в марте 2020. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/wanwan/shoujo-commander.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Shoujo Commander
 Вышел
 
 март 2020
+
+[![](/images/heroes/wanwan.webp)Ванван: сборка и контрпики→](https://boostmlbb.ru/heroes/wanwan.html)
 
 ## Что меняет облик
 

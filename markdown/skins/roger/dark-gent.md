@@ -31,6 +31,8 @@ Dark Gent
 
 11 августа 2017
 
+[![](/images/heroes/roger.webp)Роджер: сборка и контрпики→](https://boostmlbb.ru/heroes/roger.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -31,6 +31,8 @@ Future Star
 
 7 мая 2020
 
+[![](/images/heroes/lylia.webp)Лилия: сборка и контрпики→](https://boostmlbb.ru/heroes/lylia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

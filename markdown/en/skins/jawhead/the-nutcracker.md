@@ -1,6 +1,6 @@
 ---
 title: "The Nutcracker Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead The Nutcracker skin in Mobile Legends: Exceptional class, Special series, released February 2019. Sold in the skin shop for 749 diamonds."
+description: "Jawhead The Nutcracker skin in Mobile Legends: Exceptional class, Special series, released in February 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/jawhead/the-nutcracker.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 February 2019
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

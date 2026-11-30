@@ -1,6 +1,6 @@
 ---
 title: "Cyber Spectre Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Cyber Spectre skin in Mobile Legends: Exceptional class, Create series, released 2020. Sold in the skin shop for 749 diamonds."
+description: "Natalia Cyber Spectre skin in Mobile Legends: Exceptional class, Create series, released on 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natalia/cyber-spectre.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2020
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

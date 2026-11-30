@@ -1,6 +1,6 @@
 ---
 title: "Burning Bow Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Burning Bow skin in Mobile Legends: Common class, Elite series, released 2016. Sold in the skin shop for 599 diamonds."
+description: "Miya Burning Bow skin in Mobile Legends: Common class, Elite series, released on 2016. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/miya/burning-bow.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Painted versions
 

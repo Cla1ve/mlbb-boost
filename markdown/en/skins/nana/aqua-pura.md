@@ -1,6 +1,6 @@
 ---
 title: "Aqua Pura Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Aqua Pura skin in Mobile Legends: Exquisite class, Collector series, released December 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Nana Aqua Pura skin in Mobile Legends: Exquisite class, Collector series, released in December 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/nana/aqua-pura.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 December 2021
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

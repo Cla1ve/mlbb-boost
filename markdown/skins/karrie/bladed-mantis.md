@@ -1,6 +1,6 @@
 ---
 title: "Богомол с клинками (Bladed Mantis) — скин Кэрри в MLBB | MLBB Boost"
-description: "Скин Кэрри «Богомол с клинками» (Bladed Mantis) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Кэрри «Богомол с клинками» (Bladed Mantis) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/karrie/bladed-mantis.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Bladed Mantis
 Вышел
 
 2017 год
+
+[![](/images/heroes/karrie.webp)Кэрри: сборка и контрпики→](https://boostmlbb.ru/heroes/karrie.html)
 
 ## Что меняет облик
 

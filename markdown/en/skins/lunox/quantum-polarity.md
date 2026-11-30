@@ -1,6 +1,6 @@
 ---
 title: "Quantum Polarity Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Quantum Polarity skin in Mobile Legends: Exceptional class, MPL series, released 26 September 2025. Sold in the skin shop for 749 diamonds."
+description: "Lunox Quantum Polarity skin in Mobile Legends: Exceptional class, MPL series, released on 26 September 2025. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lunox/quantum-polarity.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 26 September 2025
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

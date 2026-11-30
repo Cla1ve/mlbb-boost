@@ -1,6 +1,6 @@
 ---
 title: "Midnight Justice Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Midnight Justice skin in Mobile Legends: Common class, Elite series, released May 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Silvanna Midnight Justice skin in Mobile Legends: Common class, Elite series, released in May 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/silvanna/midnight-justice.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 May 2020
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

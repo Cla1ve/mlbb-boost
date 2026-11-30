@@ -1,6 +1,6 @@
 ---
 title: "Kaiju of the Deep Helcurt skin MLBB: price and how to get | MLBB Boost"
-description: "Helcurt Kaiju of the Deep skin in Mobile Legends: Exquisite class, Collector series, released July 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Helcurt Kaiju of the Deep skin in Mobile Legends: Exquisite class, Collector series, released in July 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/helcurt/kaiju-of-the-deep.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 July 2026
+
+[![](/images/heroes/helcurt.webp)Helcurt build and counters→](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## What the skin changes
 

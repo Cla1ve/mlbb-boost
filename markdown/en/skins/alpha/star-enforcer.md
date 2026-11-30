@@ -1,6 +1,6 @@
 ---
 title: "Star Enforcer Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Star Enforcer skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2023. StarLight reward for September 2023."
+description: "Alpha Star Enforcer skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2023. StarLight reward for September 2023."
 canonical: https://boostmlbb.ru/en/skins/alpha/star-enforcer.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2023.
 Released
 
 1 September 2023
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

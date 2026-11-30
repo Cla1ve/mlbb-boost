@@ -1,6 +1,6 @@
 ---
 title: "Spirited Gauntlet Masha skin MLBB: price and how to get | MLBB Boost"
-description: "Masha Spirited Gauntlet skin in Mobile Legends: Common class, Season 23 series, released 21 June 2020. Ranked Season 23 reward."
+description: "Masha Spirited Gauntlet skin in Mobile Legends: Common class, Season 23 series, released on 21 June 2020. Ranked Season 23 reward."
 canonical: https://boostmlbb.ru/en/skins/masha/spirited-gauntlet.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 23 reward.
 Released
 
 21 June 2020
+
+[![](/images/heroes/masha.webp)Masha build and counters→](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## What the skin changes
 

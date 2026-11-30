@@ -1,6 +1,6 @@
 ---
 title: "Pure Heroine Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Pure Heroine skin in Mobile Legends: Exceptional class, StarLight series, released 1 October 2020. StarLight reward for October 2020."
+description: "Silvanna Pure Heroine skin in Mobile Legends: Exceptional class, StarLight series, released on 1 October 2020. StarLight reward for October 2020."
 canonical: https://boostmlbb.ru/en/skins/silvanna/pure-heroine.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for October 2020.
 Released
 
 1 October 2020
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

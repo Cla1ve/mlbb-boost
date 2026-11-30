@@ -31,6 +31,8 @@ Circus Clown
 
 9 октября 2021
 
+[![](/images/heroes/diggie.webp)Дигги: сборка и контрпики→](https://boostmlbb.ru/heroes/diggie.html)
+
 ## Что меняет облик
 
 -   Новая внешность

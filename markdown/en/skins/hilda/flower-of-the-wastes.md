@@ -1,6 +1,6 @@
 ---
-title: "Flower of the Wastes Hilda skin MLBB: price and how to get | MLBB Boost"
-description: "Hilda Flower of the Wastes skin in Mobile Legends: Common class, Season 5 series, released 2 November 2017. Ranked Season 5 reward."
+title: "Flower of the Wastes Hilda skin MLBB: price and how to get"
+description: "Hilda Flower of the Wastes skin in Mobile Legends: Common class, Season 5 series, released on 2 November 2017. Ranked Season 5 reward."
 canonical: https://boostmlbb.ru/en/skins/hilda/flower-of-the-wastes.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 5 reward.
 Released
 
 2 November 2017
+
+[![](/images/heroes/hilda.webp)Hilda build and counters→](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## What the skin changes
 

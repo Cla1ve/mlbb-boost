@@ -1,6 +1,6 @@
 ---
 title: "Undead King Hanzo skin MLBB: price and how to get | MLBB Boost"
-description: "Hanzo Undead King skin in Mobile Legends: Common class, Elite series, released 18 February 2023. Sold in the skin shop for 599 diamonds."
+description: "Hanzo Undead King skin in Mobile Legends: Common class, Elite series, released on 18 February 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hanzo/undead-king.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 February 2023
+
+[![](/images/heroes/hanzo.webp)Hanzo build and counters→](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## What the skin changes
 

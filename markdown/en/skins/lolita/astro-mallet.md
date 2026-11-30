@@ -1,6 +1,6 @@
 ---
 title: "Astro Mallet Lolita skin MLBB: price and how to get | MLBB Boost"
-description: "Lolita Astro Mallet skin in Mobile Legends: Exceptional class, Special series, released April 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Lolita Astro Mallet skin in Mobile Legends: Exceptional class, Special series, released in April 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lolita/astro-mallet.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 April 2024
+
+[![](/images/heroes/lolita.webp)Lolita build and counters→](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## What the skin changes
 

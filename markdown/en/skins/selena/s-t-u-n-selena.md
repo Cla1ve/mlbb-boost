@@ -1,6 +1,6 @@
 ---
 title: "S.T.U.N. Selena Selena skin MLBB: price and how to get | MLBB Boost"
-description: "Selena S.T.U.N. Selena skin in Mobile Legends: Deluxe class, S.T.U.N. series, released 15 May 2021. Released in the S.T.U.N. event. Limited skins come back in event draws from time to time."
+description: "Selena S.T.U.N. Selena skin in Mobile Legends: Deluxe class, S.T.U.N. series, released on 15 May 2021. Released in the S.T.U.N. event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/selena/s-t-u-n-selena.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the S.T.U.N. event. Limited skins come back in event draws from time
 Released
 
 15 May 2021
+
+[![](/images/heroes/selena.webp)Selena build and counters→](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## What the skin changes
 

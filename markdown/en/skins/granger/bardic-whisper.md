@@ -1,6 +1,6 @@
 ---
 title: "Bardic Whisper Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Bardic Whisper skin in Mobile Legends: Common class, released 23 April 2019. Sold in the skin shop for 269 diamonds."
+description: "Granger Bardic Whisper skin in Mobile Legends: Common class, released on 23 April 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/granger/bardic-whisper.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 23 April 2019
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

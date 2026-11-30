@@ -1,6 +1,6 @@
 ---
 title: "Power Crystal MLBB: 220 gold, recipe and effect | MLBB Boost"
-description: "Power Crystal in Mobile Legends: +280 Mana."
+description: "Power Crystal in Mobile Legends: 220 gold, +280 Mana. Builds into Lightning Truncheon, Wishing Lantern and Elegant Gem."
 canonical: https://boostmlbb.ru/en/items/power-crystal.html
 language: en
 ---

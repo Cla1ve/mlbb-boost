@@ -1,6 +1,6 @@
 ---
 title: "Soul Reaver Aamon skin MLBB: price and how to get | MLBB Boost"
-description: "Aamon Soul Reaver skin in Mobile Legends: Exquisite class, Collector series, released 6 October 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Aamon Soul Reaver skin in Mobile Legends: Exquisite class, Collector series, released on 6 October 2025. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/aamon/soul-reaver.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 6 October 2025
+
+[![](/images/heroes/aamon.webp)Aamon build and counters→](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ## What the skin changes
 

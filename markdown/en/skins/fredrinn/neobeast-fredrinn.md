@@ -1,6 +1,6 @@
 ---
-title: "Neobeast Fredrinn Fredrinn skin MLBB: price and how to get | MLBB Boost"
-description: "Fredrinn Neobeast Fredrinn skin in Mobile Legends: Grand class, Neobeast series, released 5 September 2023. Released in the Neobeast event. Limited skins come back in event draws from time to time."
+title: "Neobeast Fredrinn Fredrinn skin MLBB: price and how to get"
+description: "Fredrinn Neobeast Fredrinn skin in Mobile Legends: Grand class, Neobeast series, released on 5 September 2023. Released in the Neobeast event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/fredrinn/neobeast-fredrinn.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Neobeast event. Limited skins come back in event draws from time
 Released
 
 5 September 2023
+
+[![](/images/heroes/fredrinn.webp)Fredrinn build and counters→](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## What the skin changes
 

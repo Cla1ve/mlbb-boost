@@ -27,6 +27,8 @@ Special Force
 
 1 февраля 2021
 
+[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу: сборка и контрпики→](https://boostmlbb.ru/heroes/lapu-lapu.html)
+
 ## Что меняет облик
 
 -   Новая внешность

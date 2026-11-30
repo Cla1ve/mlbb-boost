@@ -1,6 +1,6 @@
 ---
 title: "Принцесса-панк (Punk Princess) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Принцесса-панк» (Punk Princess) в Mobile Legends: класс обычный, серия «Сезон 3», вышел 2017 год. Награда за рейтинговый сезон 3."
+description: "Скин Фанни «Принцесса-панк» (Punk Princess) в Mobile Legends: класс обычный, серия «Сезон 3», вышел в 2017 году. Награда за рейтинговый сезон 3."
 canonical: https://boostmlbb.ru/skins/fanny/punk-princess.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Punk Princess
 Вышел
 
 2017 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

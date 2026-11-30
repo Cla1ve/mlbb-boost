@@ -1,6 +1,6 @@
 ---
 title: "Pumpkin Brawler Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Pumpkin Brawler skin in Mobile Legends: Exceptional class, Halloween series, released 2023. Sold in the skin shop for 749 diamonds."
+description: "Akai Pumpkin Brawler skin in Mobile Legends: Exceptional class, Halloween series, released on 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/akai/pumpkin-brawler.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2023
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

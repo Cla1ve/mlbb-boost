@@ -1,6 +1,6 @@
 ---
 title: "Экстрасенс (Psychic) — скин Харита в MLBB | MLBB Boost"
-description: "Скин Харита «Экстрасенс» (Psychic) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел июнь 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Харита «Экстрасенс» (Psychic) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в июне 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/harith/psychic.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Psychic
 Вышел
 
 июнь 2024
+
+[![](/images/heroes/harith.webp)Харит: сборка и контрпики→](https://boostmlbb.ru/heroes/harith.html)
 
 ## Что меняет облик
 

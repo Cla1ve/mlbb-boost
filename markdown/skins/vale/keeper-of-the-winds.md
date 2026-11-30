@@ -1,5 +1,5 @@
 ---
-title: "Хранитель ветров (Keeper of the Winds) — скин Вэйла в MLBB | MLBB Boost"
+title: "Хранитель ветров (Keeper of the Winds) — скин Вэйла в MLBB"
 description: "Скин Вэйла «Хранитель ветров» (Keeper of the Winds) в Mobile Legends: класс делюкс, серия «Эпический», вышел 3 апреля 2025. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/vale/keeper-of-the-winds.html
 language: ru
@@ -30,6 +30,8 @@ Keeper of the Winds
 Вышел
 
 3 апреля 2025
+
+[![](/images/heroes/vale.webp)Вэйл: сборка и контрпики→](https://boostmlbb.ru/heroes/vale.html)
 
 ## Что меняет облик
 

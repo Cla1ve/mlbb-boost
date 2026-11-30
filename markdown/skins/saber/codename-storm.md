@@ -1,6 +1,6 @@
 ---
-title: "Кодовое имя: Шторм (Codename - Storm) — скин Сабера в MLBB | MLBB Boost"
-description: "Скин Сабера «Кодовое имя: Шторм» (Codename - Storm) в Mobile Legends: класс высший, серия «Легендарный», вышел 2017 год. Обменивается на 200 магических кристаллов из Магического колеса."
+title: "Кодовое имя: Шторм (Codename - Storm) — скин Сабера в MLBB"
+description: "Скин Сабера «Кодовое имя: Шторм» (Codename - Storm) в Mobile Legends: класс высший, серия «Легендарный», вышел в 2017 году. Обменивается на 200 магических кристаллов из Магического колеса."
 canonical: https://boostmlbb.ru/skins/saber/codename-storm.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Codename - Storm
 Вышел
 
 2017 год
+
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
 
 ## Что меняет облик
 

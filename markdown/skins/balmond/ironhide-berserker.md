@@ -1,5 +1,5 @@
 ---
-title: "Железношкурый берсерк (Ironhide Berserker) — скин Бальмонда в MLBB | MLBB Boost"
+title: "Железношкурый берсерк (Ironhide Berserker) — скин Бальмонда в MLBB"
 description: "Скин Бальмонда «Железношкурый берсерк» (Ironhide Berserker) в Mobile Legends: класс обычный, серия «Сезон 39». Награда за рейтинговый сезон 39."
 canonical: https://boostmlbb.ru/skins/balmond/ironhide-berserker.html
 language: ru
@@ -22,6 +22,8 @@ Ironhide Berserker
 Как получить
 
 Награда за рейтинговый сезон 39.
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

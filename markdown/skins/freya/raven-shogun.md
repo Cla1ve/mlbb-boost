@@ -1,6 +1,6 @@
 ---
 title: "Сёгун-ворон (Raven Shogun) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Сёгун-ворон» (Raven Shogun) в Mobile Legends: класс делюкс, серия «Эпический», вышел 2020 год. Продаётся в магазине обликов за 899 алмазов."
+description: "Скин Фрейи «Сёгун-ворон» (Raven Shogun) в Mobile Legends: класс делюкс, серия «Эпический», вышел в 2020 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/freya/raven-shogun.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Raven Shogun
 Вышел
 
 2020 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

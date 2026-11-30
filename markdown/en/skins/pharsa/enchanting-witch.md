@@ -1,6 +1,6 @@
 ---
 title: "Enchanting Witch Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Enchanting Witch skin in Mobile Legends: Common class, Season 14 series, released 20 December 2019. Ranked Season 14 reward."
+description: "Pharsa Enchanting Witch skin in Mobile Legends: Common class, Season 14 series, released on 20 December 2019. Ranked Season 14 reward."
 canonical: https://boostmlbb.ru/en/skins/pharsa/enchanting-witch.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 14 reward.
 Released
 
 20 December 2019
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

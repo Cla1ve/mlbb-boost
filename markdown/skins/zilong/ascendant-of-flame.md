@@ -1,5 +1,5 @@
 ---
-title: "Восходящий пламени (Ascendant of Flame) — скин Зилонга в MLBB | MLBB Boost"
+title: "Восходящий пламени (Ascendant of Flame) — скин Зилонга в MLBB"
 description: "Скин Зилонга «Восходящий пламени» (Ascendant of Flame) в Mobile Legends: класс делюкс, серия «Конкурс обликов», вышел 16 октября 2026. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/zilong/ascendant-of-flame.html
 language: ru
@@ -30,6 +30,8 @@ Ascendant of Flame
 Вышел
 
 16 октября 2026
+
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Что меняет облик
 

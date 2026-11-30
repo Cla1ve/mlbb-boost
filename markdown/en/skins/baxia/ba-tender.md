@@ -1,6 +1,6 @@
 ---
 title: "Ba-tender Baxia skin MLBB: price and how to get | MLBB Boost"
-description: "Baxia Ba-tender skin in Mobile Legends: Exceptional class, Special series, released 24 May 2021. Sold in the skin shop for 749 diamonds."
+description: "Baxia Ba-tender skin in Mobile Legends: Exceptional class, Special series, released on 24 May 2021. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/baxia/ba-tender.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 May 2021
+
+[![](/images/heroes/baxia.webp)Baxia build and counters→](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## What the skin changes
 

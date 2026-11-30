@@ -1,6 +1,6 @@
 ---
 title: "Wasteland Psycho Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Wasteland Psycho skin in Mobile Legends: Exceptional class, Special series, released 2 June 2018. Sold in the skin shop for 40 Lucky Gems."
+description: "Grock Wasteland Psycho skin in Mobile Legends: Exceptional class, Special series, released on 2 June 2018. Sold in the skin shop for 40 Lucky Gems."
 canonical: https://boostmlbb.ru/en/skins/grock/wasteland-psycho.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 June 2018
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Water Lily Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Water Lily skin in Mobile Legends: Exquisite class, Annual StarLight series, released November 2021. StarLight Fest 2021 event."
+description: "Kagura Water Lily skin in Mobile Legends: Exquisite class, Annual StarLight series, released in November 2021. StarLight Fest 2021 event."
 canonical: https://boostmlbb.ru/en/skins/kagura/water-lily.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2021 event.
 Released
 
 November 2021
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

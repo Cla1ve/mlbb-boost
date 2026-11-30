@@ -1,6 +1,6 @@
 ---
 title: "Triumph - Eagle Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Triumph - Eagle skin in Mobile Legends: Exceptional class, MSC 2019 series, released 16 March 2024. Esports skin of MSC 2019: it was released in the tournament event."
+description: "Leomord Triumph - Eagle skin in Mobile Legends: Exceptional class, MSC 2019 series, released on 16 March 2024. Esports skin of MSC 2019: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/leomord/triumph-eagle.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MSC 2019: it was released in the tournament event. Limited skins
 Released
 
 16 March 2024
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Dark Nexus
 
 26 июня 2024
 
+[![](/images/heroes/valentina.webp)Валентина: сборка и контрпики→](https://boostmlbb.ru/heroes/valentina.html)
+
 ## Что меняет облик
 
 -   Новая внешность

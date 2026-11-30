@@ -1,6 +1,6 @@
 ---
-title: "Beyond the Clouds Kagura Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Beyond the Clouds Kagura skin in Mobile Legends: Exquisite class, Clouds series, released 2023. Released in the Clouds event. Limited skins come back in event draws from time to time."
+title: "Beyond the Clouds Kagura Kagura skin MLBB: price and how to get"
+description: "Kagura Beyond the Clouds Kagura skin in Mobile Legends: Exquisite class, Clouds series, released on 2023. Released in the Clouds event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kagura/beyond-the-clouds-kagura.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Clouds event. Limited skins come back in event draws from time t
 Released
 
 2023
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

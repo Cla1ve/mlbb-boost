@@ -1,6 +1,6 @@
 ---
-title: "Aurora Gaming (Аврора) MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Aurora Gaming на M8 по Mobile Legends: состав (Lunar, Tienzy, Rosa, Sigibum, Pagu), расписание и результаты матчей, любимые герои по линиям, титулы — MTC Turkiye Championship Season 8, MTC Turkiye Championship Season 7."
+title: "Aurora Gaming (Аврора) MLBB: состав, матчи на M8 и результаты"
+description: "Aurora Gaming на M8 по Mobile Legends: состав (Lunar, Tienzy, Rosa, Sigibum, Pagu), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/aurora-gaming.html
 language: ru
 ---

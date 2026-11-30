@@ -1,6 +1,6 @@
 ---
 title: "Cyber Ranger Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead Cyber Ranger skin in Mobile Legends: Exceptional class, MPL series, released 16 April 2023. Sold in the skin shop for 749 diamonds."
+description: "Jawhead Cyber Ranger skin in Mobile Legends: Exceptional class, MPL series, released on 16 April 2023. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/jawhead/cyber-ranger.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 April 2023
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

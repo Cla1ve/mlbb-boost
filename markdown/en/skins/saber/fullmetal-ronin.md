@@ -1,6 +1,6 @@
 ---
 title: "Fullmetal Ronin Saber skin MLBB: price and how to get | MLBB Boost"
-description: "Saber Fullmetal Ronin skin in Mobile Legends: Common class, Elite series, released 2018. Sold in the skin shop for 599 diamonds."
+description: "Saber Fullmetal Ronin skin in Mobile Legends: Common class, Elite series, released on 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/saber/fullmetal-ronin.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/saber.webp)Saber build and counters→](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## What the skin changes
 

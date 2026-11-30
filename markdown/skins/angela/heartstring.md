@@ -27,6 +27,8 @@ Heartstring
 
 5 марта 2022
 
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
+
 ## Что меняет облик
 
 -   Новая внешность

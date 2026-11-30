@@ -1,6 +1,6 @@
 ---
 title: "Ash Blossom Lunox skin MLBB: price and how to get | MLBB Boost"
-description: "Lunox Ash Blossom skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2019. StarLight reward for May 2019."
+description: "Lunox Ash Blossom skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2019. StarLight reward for May 2019."
 canonical: https://boostmlbb.ru/en/skins/lunox/ash-blossom.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2019.
 Released
 
 1 May 2019
+
+[![](/images/heroes/lunox.webp)Lunox build and counters→](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Song of Devotion Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Song of Devotion skin in Mobile Legends: Exquisite class, Valentine 2026 series, released 1 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Odette Song of Devotion skin in Mobile Legends: Exquisite class, Valentine 2026 series, released on 1 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/odette/song-of-devotion.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 1 February 2026
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

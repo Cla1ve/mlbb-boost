@@ -1,5 +1,5 @@
 ---
-title: "Рождённый светом: Подавитель (Lightborn - Overrider) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Рождённый светом: Подавитель (Lightborn - Overrider) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Рождённый светом: Подавитель» (Lightborn - Overrider) в Mobile Legends: класс делюкс, серия «Рождённые светом», вышел 16 марта 2024. Продаётся в магазине обликов за 1 080 алмазов."
 canonical: https://boostmlbb.ru/skins/granger/lightborn-overrider.html
 language: ru
@@ -30,6 +30,8 @@ Lightborn - Overrider
 Вышел
 
 16 марта 2024
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Что меняет облик
 

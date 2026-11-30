@@ -1,6 +1,6 @@
 ---
 title: "Cleopatra Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda Cleopatra skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2020. StarLight reward for September 2020."
+description: "Esmeralda Cleopatra skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2020. StarLight reward for September 2020."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/cleopatra.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2020.
 Released
 
 1 September 2020
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

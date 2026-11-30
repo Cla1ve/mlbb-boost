@@ -1,6 +1,6 @@
 ---
 title: "Fairytaler Diggie skin MLBB: price and how to get | MLBB Boost"
-description: "Diggie Fairytaler skin in Mobile Legends: Deluxe class, Epic series, released 9 April 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Diggie Fairytaler skin in Mobile Legends: Deluxe class, Epic series, released on 9 April 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/diggie/fairytaler.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 9 April 2022
+
+[![](/images/heroes/diggie.webp)Diggie build and counters→](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## What the skin changes
 

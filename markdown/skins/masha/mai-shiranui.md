@@ -27,6 +27,8 @@ Mai Shiranui
 
 24 апреля 2024
 
+[![](/images/heroes/masha.webp)Маша: сборка и контрпики→](https://boostmlbb.ru/heroes/masha.html)
+
 ## Что меняет облик
 
 -   Новая внешность

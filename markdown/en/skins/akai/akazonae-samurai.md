@@ -1,6 +1,6 @@
 ---
 title: "Akazonae Samurai Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Akazonae Samurai skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2018. StarLight reward for June 2018."
+description: "Akai Akazonae Samurai skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2018. StarLight reward for June 2018."
 canonical: https://boostmlbb.ru/en/skins/akai/akazonae-samurai.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2018.
 Released
 
 1 June 2018
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

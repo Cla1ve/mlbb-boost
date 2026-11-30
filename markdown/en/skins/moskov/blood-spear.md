@@ -1,6 +1,6 @@
 ---
 title: "Blood Spear Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Blood Spear skin in Mobile Legends: Deluxe class, Epic series, released 2 November 2017. Sold in the skin shop for 899 diamonds."
+description: "Moskov Blood Spear skin in Mobile Legends: Deluxe class, Epic series, released on 2 November 2017. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/moskov/blood-spear.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 November 2017
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

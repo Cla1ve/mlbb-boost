@@ -1,6 +1,6 @@
 ---
 title: "Mecha-King Perseus Alpha skin MLBB: price and how to get | MLBB Boost"
-description: "Alpha Mecha-King Perseus skin in Mobile Legends: Exquisite class, Collector series, released May 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Alpha Mecha-King Perseus skin in Mobile Legends: Exquisite class, Collector series, released in May 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alpha/mecha-king-perseus.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 May 2024
+
+[![](/images/heroes/alpha.webp)Alpha build and counters→](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## What the skin changes
 

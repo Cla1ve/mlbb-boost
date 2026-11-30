@@ -1,6 +1,6 @@
 ---
-title: "Dragon of Prosperity Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Dragon of Prosperity skin in Mobile Legends: Deluxe class, Lunar Festival series, released 9 February 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+title: "Dragon of Prosperity Zilong skin MLBB: price and how to get"
+description: "Zilong Dragon of Prosperity skin in Mobile Legends: Deluxe class, Lunar Festival series, released on 9 February 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/zilong/dragon-of-prosperity.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 9 February 2024
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Искра претендента (Challenger's Spark) — скин Клауда в MLBB | MLBB Boost"
+title: "Искра претендента (Challenger's Spark) — скин Клауда в MLBB"
 description: "Скин Клауда «Искра претендента» (Challenger's Spark) в Mobile Legends: класс делюкс, серия «Чемпионат мира M6», вышел 16 марта 2024. Награда пропуска M6."
 canonical: https://boostmlbb.ru/skins/claude/challenger-s-spark.html
 language: ru
@@ -26,6 +26,8 @@ Challenger's Spark
 Вышел
 
 16 марта 2024
+
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
 
 ## Что меняет облик
 

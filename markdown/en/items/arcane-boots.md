@@ -1,6 +1,6 @@
 ---
 title: "Arcane Boots MLBB: 720 gold, recipe and effect | MLBB Boost"
-description: "Arcane Boots in Mobile Legends: +40 Movement Speed, +15 Magic Power, +10 Magic Penetration. Builds from Mystery Codex and Boots."
+description: "Arcane Boots in Mobile Legends: 720 gold, +40 Movement Speed, +15 Magic Power, +10 Magic Penetration. Builds from Mystery Codex and Boots."
 canonical: https://boostmlbb.ru/en/items/arcane-boots.html
 language: en
 ---

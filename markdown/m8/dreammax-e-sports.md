@@ -1,6 +1,6 @@
 ---
 title: "DreamMax e-Sports MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "DreamMax e-Sports на M8 по Mobile Legends: состав (9Norvas, Akashi, Kiing, Chaykite, Gustalagusta), расписание и результаты матчей, любимые герои по линиям, титулы — MCT AMER 2026 Split 2, Brazil National Championship 2020."
+description: "DreamMax e-Sports на M8 по Mobile Legends: состав (9Norvas, Akashi, Kiing, Chaykite, Gustalagusta), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/dreammax-e-sports.html
 language: ru
 ---

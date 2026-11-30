@@ -1,5 +1,5 @@
 ---
-title: "Гонщик на Diavel V4 (Diavel V4 Rider) — скин Леоморда в MLBB | MLBB Boost"
+title: "Гонщик на Diavel V4 (Diavel V4 Rider) — скин Леоморда в MLBB"
 description: "Скин Леоморда «Гонщик на Diavel V4» (Diavel V4 Rider) в Mobile Legends: класс грандиозный, серия «Ducati», вышел 18 февраля 2023. Выходил в событии коллаборации MLBB × DUCATI."
 canonical: https://boostmlbb.ru/skins/leomord/diavel-v4-rider.html
 language: ru
@@ -26,6 +26,8 @@ Diavel V4 Rider
 Вышел
 
 18 февраля 2023
+
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
 
 ## Что меняет облик
 

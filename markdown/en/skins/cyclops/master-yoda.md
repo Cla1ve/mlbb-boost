@@ -1,6 +1,6 @@
 ---
 title: "Master Yoda Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Master Yoda skin in Mobile Legends: Grand class, Star Wars series, released 10 July 2021. Released in the MLBB × Star Wars collaboration event. Limited skins come back in event draws from time to time."
+description: "Cyclops Master Yoda skin in Mobile Legends: Grand class, Star Wars series, released on 10 July 2021. Released in the MLBB × Star Wars collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/cyclops/master-yoda.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Star Wars collaboration event. Limited skins come back i
 Released
 
 10 July 2021
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

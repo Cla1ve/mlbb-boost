@@ -1,6 +1,6 @@
 ---
 title: "Punk Princess Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Punk Princess skin in Mobile Legends: Common class, Season 3 series, released 2017. Ranked Season 3 reward."
+description: "Fanny Punk Princess skin in Mobile Legends: Common class, Season 3 series, released on 2017. Ranked Season 3 reward."
 canonical: https://boostmlbb.ru/en/skins/fanny/punk-princess.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 3 reward.
 Released
 
 2017
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

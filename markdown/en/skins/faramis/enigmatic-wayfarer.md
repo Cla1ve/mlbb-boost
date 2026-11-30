@@ -1,6 +1,6 @@
 ---
-title: "Enigmatic Wayfarer Faramis skin MLBB: price and how to get | MLBB Boost"
-description: "Faramis Enigmatic Wayfarer skin in Mobile Legends: Common class, Season 37 series, released 18 June 2025. Ranked Season 37 reward."
+title: "Enigmatic Wayfarer Faramis skin MLBB: price and how to get"
+description: "Faramis Enigmatic Wayfarer skin in Mobile Legends: Common class, Season 37 series, released on 18 June 2025. Ranked Season 37 reward."
 canonical: https://boostmlbb.ru/en/skins/faramis/enigmatic-wayfarer.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 37 reward.
 Released
 
 18 June 2025
+
+[![](/images/heroes/faramis.webp)Faramis build and counters→](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## What the skin changes
 

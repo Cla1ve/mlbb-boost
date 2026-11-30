@@ -1,6 +1,6 @@
 ---
 title: "Taurus Minotaur skin MLBB: price and how to get | MLBB Boost"
-description: "Minotaur Taurus skin in Mobile Legends: Deluxe class, Zodiac series, released 20 April 2019. Drawn in the Zodiac Summon."
+description: "Minotaur Taurus skin in Mobile Legends: Deluxe class, Zodiac series, released on 20 April 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/minotaur/taurus.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 20 April 2019
+
+[![](/images/heroes/minotaur.webp)Minotaur build and counters→](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## What the skin changes
 

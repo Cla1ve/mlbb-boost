@@ -1,6 +1,6 @@
 ---
 title: "Skyblocker Kaja skin MLBB: price and how to get | MLBB Boost"
-description: "Kaja Skyblocker skin in Mobile Legends: Exquisite class, Luckybox series, released 14 December 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Kaja Skyblocker skin in Mobile Legends: Exquisite class, Luckybox series, released on 14 December 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/kaja/skyblocker.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 14 December 2019
+
+[![](/images/heroes/kaja.webp)Kaja build and counters→](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## What the skin changes
 

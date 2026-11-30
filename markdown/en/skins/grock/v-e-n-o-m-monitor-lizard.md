@@ -1,6 +1,6 @@
 ---
-title: "V.E.N.O.M. Monitor Lizard Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock V.E.N.O.M. Monitor Lizard skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released 2 November 2019. Sold in the skin shop for 899 diamonds."
+title: "V.E.N.O.M. Monitor Lizard Grock skin MLBB: price and how to get"
+description: "Grock V.E.N.O.M. Monitor Lizard skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released on 2 November 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/grock/v-e-n-o-m-monitor-lizard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2 November 2019
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

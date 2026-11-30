@@ -27,6 +27,8 @@ Mecha Maiden
 
 7 октября 2023
 
+[![](/images/heroes/ruby.webp)Руби: сборка и контрпики→](https://boostmlbb.ru/heroes/ruby.html)
+
 ## Что меняет облик
 
 -   Новая внешность

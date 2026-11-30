@@ -1,6 +1,6 @@
 ---
 title: "Dreaming Monarch Alice skin MLBB: price and how to get | MLBB Boost"
-description: "Alice Dreaming Monarch skin in Mobile Legends, Collector series, released May 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Alice Dreaming Monarch skin in Mobile Legends, Collector series, released in May 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/alice/dreaming-monarch.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 May 2026
+
+[![](/images/heroes/alice.webp)Alice build and counters→](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## All Alice skins [7](https://boostmlbb.ru/en/skins/alice.html)
 

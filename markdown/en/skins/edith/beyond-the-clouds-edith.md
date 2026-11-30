@@ -1,6 +1,6 @@
 ---
-title: "Beyond the Clouds Edith Edith skin MLBB: price and how to get | MLBB Boost"
-description: "Edith Beyond the Clouds Edith skin in Mobile Legends: Exquisite class, Clouds series, released 16 March 2024. Released in the Clouds event. Limited skins come back in event draws from time to time."
+title: "Beyond the Clouds Edith Edith skin MLBB: price and how to get"
+description: "Edith Beyond the Clouds Edith skin in Mobile Legends: Exquisite class, Clouds series, released on 16 March 2024. Released in the Clouds event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/edith/beyond-the-clouds-edith.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Clouds event. Limited skins come back in event draws from time t
 Released
 
 16 March 2024
+
+[![](/images/heroes/edith.webp)Edith build and counters→](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## What the skin changes
 

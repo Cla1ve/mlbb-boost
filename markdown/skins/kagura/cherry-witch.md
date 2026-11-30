@@ -1,6 +1,6 @@
 ---
 title: "Вишнёвая ведьма (Cherry Witch) — скин Кагуры в MLBB | MLBB Boost"
-description: "Скин Кагуры «Вишнёвая ведьма» (Cherry Witch) в Mobile Legends: класс исключительный, серия «Особый», вышел 2017 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Кагуры «Вишнёвая ведьма» (Cherry Witch) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2017 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/kagura/cherry-witch.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Cherry Witch
 Вышел
 
 2017 год
+
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Что меняет облик
 

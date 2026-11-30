@@ -1,6 +1,6 @@
 ---
 title: "Летний фестиваль (Summer Festival) — скин Кагуры в MLBB | MLBB Boost"
-description: "Скин Кагуры «Летний фестиваль» (Summer Festival) в Mobile Legends: класс исключительный, серия «Летний», вышел 2019 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Кагуры «Летний фестиваль» (Summer Festival) в Mobile Legends: класс исключительный, серия «Летний», вышел в 2019 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/kagura/summer-festival.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Summer Festival
 Вышел
 
 2019 год
+
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Что меняет облик
 

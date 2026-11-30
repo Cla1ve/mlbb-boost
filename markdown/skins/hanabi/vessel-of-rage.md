@@ -27,6 +27,8 @@ Vessel of Rage
 
 9 декабря 2023
 
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

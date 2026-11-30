@@ -27,6 +27,8 @@ Desert Spider
 
 1 июля 2024
 
+[![](/images/heroes/gusion.webp)Госсен: сборка и контрпики→](https://boostmlbb.ru/heroes/gusion.html)
+
 ## Что меняет облик
 
 -   Новая внешность

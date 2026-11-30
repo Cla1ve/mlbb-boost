@@ -1,6 +1,6 @@
 ---
 title: "Glass Blade Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Glass Blade skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Natalia Glass Blade skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natalia/glass-blade.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

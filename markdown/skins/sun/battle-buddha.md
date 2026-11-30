@@ -31,6 +31,8 @@ Battle Buddha
 
 11 августа 2017
 
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

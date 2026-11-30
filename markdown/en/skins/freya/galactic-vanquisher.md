@@ -1,6 +1,6 @@
 ---
 title: "Galactic Vanquisher Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya Galactic Vanquisher skin in Mobile Legends: Supreme class, Legend series, released 6 January 2024. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Freya Galactic Vanquisher skin in Mobile Legends: Supreme class, Legend series, released on 6 January 2024. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/freya/galactic-vanquisher.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 January 2024
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

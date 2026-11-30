@@ -1,6 +1,6 @@
 ---
 title: "Rock Star Sun skin MLBB: price and how to get | MLBB Boost"
-description: "Sun Rock Star skin in Mobile Legends: Exceptional class, Special series, released 2017. Sold in the skin shop for 749 diamonds."
+description: "Sun Rock Star skin in Mobile Legends: Exceptional class, Special series, released on 2017. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/sun/rock-star.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/sun.webp)Sun build and counters→](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## What the skin changes
 

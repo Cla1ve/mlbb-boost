@@ -1,6 +1,6 @@
 ---
 title: "Vessel of Deceit Aamon skin MLBB: price and how to get | MLBB Boost"
-description: "Aamon Vessel of Deceit skin in Mobile Legends: Grand class, Soul Vessels series, released 3 December 2023. Released in the Soul Vessels event. Limited skins come back in event draws from time to time."
+description: "Aamon Vessel of Deceit skin in Mobile Legends: Grand class, Soul Vessels series, released on 3 December 2023. Released in the Soul Vessels event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/aamon/vessel-of-deceit.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Soul Vessels event. Limited skins come back in event draws from 
 Released
 
 3 December 2023
+
+[![](/images/heroes/aamon.webp)Aamon build and counters→](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ## What the skin changes
 

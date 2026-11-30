@@ -21,6 +21,8 @@ How to get
 
 Released in the Naruto Shippuden event. Limited skins come back in event draws from time to time.
 
+[![](/images/heroes/julian.webp)Julian build and counters→](https://boostmlbb.ru/en/heroes/julian.html)
+
 ## All Julian skins [5](https://boostmlbb.ru/en/skins/julian.html)
 
 [![](/images/skins/cards/julian/meowkin-tracker.webp)Meowkin TrackerDeluxe · 2025](https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)KurapikaGrand · 2025](https://boostmlbb.ru/en/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Megumi FushiguroGrand · 2023](https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Silent EdgeCommon · 2022](https://boostmlbb.ru/en/skins/julian/silent-edge.html)[![](/images/skins/cards/julian/itachi-uchiha.webp)Itachi Uchiha](https://boostmlbb.ru/en/skins/julian/itachi-uchiha.html)

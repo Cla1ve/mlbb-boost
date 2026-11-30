@@ -1,6 +1,6 @@
 ---
 title: "Exorcist Granger Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Exorcist Granger skin in Mobile Legends: Grand class, The Exorcists series, released 18 February 2023. Released in the The Exorcists event. Limited skins come back in event draws from time to time."
+description: "Granger Exorcist Granger skin in Mobile Legends: Grand class, The Exorcists series, released on 18 February 2023. Released in the The Exorcists event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/granger/exorcist-granger.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Exorcists event. Limited skins come back in event draws from
 Released
 
 18 February 2023
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

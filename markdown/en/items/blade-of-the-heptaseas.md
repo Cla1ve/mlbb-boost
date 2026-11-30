@@ -1,6 +1,6 @@
 ---
-title: "Blade of the Heptaseas MLBB: 1,950 gold, recipe and effect | MLBB Boost"
-description: "Blade of the Heptaseas in Mobile Legends: +15 Physical Penetration, +70 Physical Attack, +250 HP. Unique passive Ambush. Builds from Fury Hammer and Ogre Tomahawk. Built by Nolan, Fanny and Brody."
+title: "Blade of the Heptaseas MLBB: 1,950 gold, recipe and effect"
+description: "Blade of the Heptaseas in Mobile Legends: 1,950 gold, +15 Physical Penetration, +70 Physical Attack, +250 HP. Builds from Fury Hammer and Ogre Tomahawk."
 canonical: https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html
 language: en
 ---

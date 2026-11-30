@@ -1,5 +1,5 @@
 ---
-title: "Yi Sun-shin skins MLBB: all 8 skins, prices and how to get | MLBB Boost"
+title: "Yi Sun-shin skins MLBB: all 8 skins, prices and how to get"
 description: "Every Yi Sun-shin skin in Mobile Legends: Wavebreaker, Surging Torrent, Azure Sentry and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/yi-sun-shin.html
 language: en

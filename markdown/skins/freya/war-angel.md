@@ -1,6 +1,6 @@
 ---
 title: "Ангел войны (War Angel) — скин Фрейи в MLBB | MLBB Boost"
-description: "Скин Фрейи «Ангел войны» (War Angel) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2017 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Фрейи «Ангел войны» (War Angel) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2017 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/freya/war-angel.html
 language: ru
 ---
@@ -26,6 +26,8 @@ War Angel
 Вышел
 
 2017 год
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

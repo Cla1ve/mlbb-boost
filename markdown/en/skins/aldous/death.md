@@ -1,6 +1,6 @@
 ---
 title: "Death Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous Death skin in Mobile Legends: Common class, Elite series, released 8 January 2019. Sold in the skin shop for 599 diamonds."
+description: "Aldous Death skin in Mobile Legends: Common class, Elite series, released on 8 January 2019. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/aldous/death.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 8 January 2019
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## What the skin changes
 

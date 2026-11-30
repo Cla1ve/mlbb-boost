@@ -1,6 +1,6 @@
 ---
 title: "Naughty Joker Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Naughty Joker skin in Mobile Legends: Common class, released 11 August 2017. Sold in the skin shop for 269 diamonds."
+description: "Harley Naughty Joker skin in Mobile Legends: Common class, released on 11 August 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/harley/naughty-joker.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

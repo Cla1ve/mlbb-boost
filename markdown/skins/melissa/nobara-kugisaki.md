@@ -27,6 +27,8 @@ Nobara Kugisaki
 
 18 февраля 2023
 
+[![](/images/heroes/melissa.webp)Мелисса: сборка и контрпики→](https://boostmlbb.ru/heroes/melissa.html)
+
 ## Что меняет облик
 
 -   Новая внешность

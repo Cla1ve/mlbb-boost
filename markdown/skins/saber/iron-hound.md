@@ -27,6 +27,8 @@ Iron Hound
 
 1 февраля 2023
 
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
+
 ## Что меняет облик
 
 -   Новая внешность

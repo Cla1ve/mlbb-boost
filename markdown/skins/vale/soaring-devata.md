@@ -27,6 +27,8 @@ Soaring Devata
 
 1 ноября 2021
 
+[![](/images/heroes/vale.webp)Вэйл: сборка и контрпики→](https://boostmlbb.ru/heroes/vale.html)
+
 ## Что меняет облик
 
 -   Новая внешность

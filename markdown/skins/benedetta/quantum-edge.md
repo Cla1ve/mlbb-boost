@@ -31,6 +31,8 @@ Quantum Edge
 
 13 марта 2024
 
+[![](/images/heroes/benedetta.webp)Бенедетта: сборка и контрпики→](https://boostmlbb.ru/heroes/benedetta.html)
+
 ## Что меняет облик
 
 -   Новая внешность

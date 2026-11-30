@@ -1,6 +1,6 @@
 ---
 title: "Hammer Giant Terizla skin MLBB: price and how to get | MLBB Boost"
-description: "Terizla Hammer Giant skin in Mobile Legends: Exceptional class, Special series, released 27 October 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Terizla Hammer Giant skin in Mobile Legends: Exceptional class, Special series, released on 27 October 2020. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/terizla/hammer-giant.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 27 October 2020
+
+[![](/images/heroes/terizla.webp)Terizla build and counters→](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Dark Earl Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Dark Earl skin in Mobile Legends: Exceptional class, StarLight series, released 1 August 2018. StarLight reward for August 2018."
+description: "Lancelot Dark Earl skin in Mobile Legends: Exceptional class, StarLight series, released on 1 August 2018. StarLight reward for August 2018."
 canonical: https://boostmlbb.ru/en/skins/lancelot/dark-earl.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for August 2018.
 Released
 
 1 August 2018
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

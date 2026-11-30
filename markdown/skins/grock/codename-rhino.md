@@ -1,5 +1,5 @@
 ---
-title: "Кодовое имя: Носорог (Codename: Rhino) — скин Грока в MLBB | MLBB Boost"
+title: "Кодовое имя: Носорог (Codename: Rhino) — скин Грока в MLBB"
 description: "Скин Грока «Кодовое имя: Носорог» (Codename: Rhino) в Mobile Legends: класс делюкс, серия «Эпический», вышел 3 ноября 2020. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/grock/codename-rhino.html
 language: ru
@@ -30,6 +30,8 @@ Codename: Rhino
 Вышел
 
 3 ноября 2020
+
+[![](/images/heroes/grock.webp)Грок: сборка и контрпики→](https://boostmlbb.ru/heroes/grock.html)
 
 ## Что меняет облик
 

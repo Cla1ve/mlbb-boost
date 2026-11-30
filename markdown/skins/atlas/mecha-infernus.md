@@ -1,6 +1,6 @@
 ---
 title: "Меха-Инфернус (Mecha Infernus) — скин Атласа в MLBB | MLBB Boost"
-description: "Скин Атласа «Меха-Инфернус» (Mecha Infernus) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел сентябрь 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Атласа «Меха-Инфернус» (Mecha Infernus) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в сентябре 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/atlas/mecha-infernus.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Mecha Infernus
 Вышел
 
 сентябрь 2024
+
+[![](/images/heroes/atlas.webp)Атлас: сборка и контрпики→](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Что меняет облик
 

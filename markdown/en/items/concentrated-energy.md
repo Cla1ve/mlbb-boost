@@ -1,6 +1,6 @@
 ---
 title: "Concentrated Energy MLBB: 2,020 gold, recipe and effect | MLBB Boost"
-description: "Concentrated Energy in Mobile Legends: +20% Hybrid Lifesteal, +75 Magic Power, +400 HP. Unique passive Recharge. Builds from Magic Wand, Mystic Container and Vitality Crystal. Built by Kimmy, Alice and Harley."
+description: "Concentrated Energy in Mobile Legends: 2,020 gold, +20% Hybrid Lifesteal, +75 Magic Power, +400 HP. Builds from Magic Wand, Mystic Container and Vitality Crystal."
 canonical: https://boostmlbb.ru/en/items/concentrated-energy.html
 language: en
 ---

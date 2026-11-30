@@ -31,6 +31,8 @@ Blazing Gun
 
 20 ноября 2020
 
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

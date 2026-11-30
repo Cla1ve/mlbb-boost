@@ -27,6 +27,8 @@ Lady Vengeance
 
 11 декабря 2021
 
+[![](/images/heroes/selena.webp)Селена: сборка и контрпики→](https://boostmlbb.ru/heroes/selena.html)
+
 ## Что меняет облик
 
 -   Новая внешность

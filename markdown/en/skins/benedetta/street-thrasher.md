@@ -1,6 +1,6 @@
 ---
 title: "Street Thrasher Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Street Thrasher skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2021. StarLight reward for January 2021."
+description: "Benedetta Street Thrasher skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2021. StarLight reward for January 2021."
 canonical: https://boostmlbb.ru/en/skins/benedetta/street-thrasher.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2021.
 Released
 
 1 January 2021
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

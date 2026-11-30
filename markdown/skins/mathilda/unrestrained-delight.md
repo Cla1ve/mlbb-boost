@@ -1,5 +1,5 @@
 ---
-title: "Безудержный восторг (Unrestrained Delight) — скин Матильды в MLBB | MLBB Boost"
+title: "Безудержный восторг (Unrestrained Delight) — скин Матильды в MLBB"
 description: "Скин Матильды «Безудержный восторг» (Unrestrained Delight) в Mobile Legends: класс обычный, вышел 12 декабря 2020. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/mathilda/unrestrained-delight.html
 language: ru
@@ -30,6 +30,8 @@ Unrestrained Delight
 Вышел
 
 12 декабря 2020
+
+[![](/images/heroes/mathilda.webp)Матильда: сборка и контрпики→](https://boostmlbb.ru/heroes/mathilda.html)
 
 ## Что меняет облик
 

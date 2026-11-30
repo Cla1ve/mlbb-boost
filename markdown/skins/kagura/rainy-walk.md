@@ -27,6 +27,8 @@ Rainy Walk
 
 1 апреля 2021
 
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
+
 ## Что меняет облик
 
 -   Новая внешность

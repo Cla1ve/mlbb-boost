@@ -27,6 +27,8 @@ Eastern Warrior
 
 1 июня 2017
 
+[![](/images/heroes/zilong.webp)Зилонг: сборка и контрпики→](https://boostmlbb.ru/heroes/zilong.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Azure Cloud Sora skin MLBB: price and how to get | MLBB Boost"
-description: "Sora Azure Cloud skin in Mobile Legends: Common class, released 18 December 2025. Sold in the skin shop for 269 diamonds."
+description: "Sora Azure Cloud skin in Mobile Legends: Common class, released on 18 December 2025. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/sora/azure-cloud.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 December 2025
+
+[![](/images/heroes/sora.webp)Sora build and counters→](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## What the skin changes
 

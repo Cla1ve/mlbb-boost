@@ -1,6 +1,6 @@
 ---
 title: "Phoenix Ikki Valir skin MLBB: price and how to get | MLBB Boost"
-description: "Valir Phoenix Ikki skin in Mobile Legends: Deluxe class, Saint Seiya series, released 3 November 2022. Released in the MLBB × Saint Seiya collaboration event. Limited skins come back in event draws from time to time."
+description: "Valir Phoenix Ikki skin in Mobile Legends: Deluxe class, Saint Seiya series, released on 3 November 2022. Released in the MLBB × Saint Seiya collaboration event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/valir/phoenix-ikki.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Saint Seiya collaboration event. Limited skins come back
 Released
 
 3 November 2022
+
+[![](/images/heroes/valir.webp)Valir build and counters→](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## What the skin changes
 

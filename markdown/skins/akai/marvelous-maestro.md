@@ -27,6 +27,8 @@ Marvelous Maestro
 
 27 сентября 2024
 
+[![](/images/heroes/akai.webp)Акай: сборка и контрпики→](https://boostmlbb.ru/heroes/akai.html)
+
 ## Что меняет облик
 
 -   Новая внешность

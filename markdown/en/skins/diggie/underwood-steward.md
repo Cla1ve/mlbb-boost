@@ -1,6 +1,6 @@
 ---
 title: "Underwood Steward Diggie skin MLBB: price and how to get | MLBB Boost"
-description: "Diggie Underwood Steward skin in Mobile Legends: Common class, Season 32 series, released 1 October 2024. Ranked Season 32 reward."
+description: "Diggie Underwood Steward skin in Mobile Legends: Common class, Season 32 series, released on 1 October 2024. Ranked Season 32 reward."
 canonical: https://boostmlbb.ru/en/skins/diggie/underwood-steward.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 32 reward.
 Released
 
 1 October 2024
+
+[![](/images/heroes/diggie.webp)Diggie build and counters→](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## What the skin changes
 

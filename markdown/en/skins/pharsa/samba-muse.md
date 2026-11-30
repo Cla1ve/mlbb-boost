@@ -1,6 +1,6 @@
 ---
 title: "Samba Muse Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Samba Muse skin in Mobile Legends: Exceptional class, Special series, released 23 April 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Pharsa Samba Muse skin in Mobile Legends: Exceptional class, Special series, released on 23 April 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/pharsa/samba-muse.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 23 April 2022
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

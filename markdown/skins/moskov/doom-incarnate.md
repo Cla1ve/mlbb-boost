@@ -27,6 +27,8 @@ Doom Incarnate
 
 7 октября 2023
 
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Wreck King Johnson skin MLBB: price and how to get | MLBB Boost"
-description: "Johnson Wreck King skin in Mobile Legends: Exquisite class, Luckybox series, released 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Johnson Wreck King skin in Mobile Legends: Exquisite class, Luckybox series, released on 2019. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/johnson/wreck-king.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2019
+
+[![](/images/heroes/johnson.webp)Johnson build and counters→](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## What the skin changes
 

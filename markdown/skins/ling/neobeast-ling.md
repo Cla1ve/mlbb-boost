@@ -27,6 +27,8 @@ Neobeast Ling
 
 12 апреля 2025
 
+[![](/images/heroes/ling.webp)Линг: сборка и контрпики→](https://boostmlbb.ru/heroes/ling.html)
+
 ## Что меняет облик
 
 -   Новая внешность

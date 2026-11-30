@@ -1,6 +1,6 @@
 ---
 title: "Night Owl Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Night Owl skin in Mobile Legends: Exquisite class, Collector series, released March 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Gusion Night Owl skin in Mobile Legends: Exquisite class, Collector series, released in March 2021. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/gusion/night-owl.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 March 2021
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Biohazard
 
 1 декабря 2020
 
+[![](/images/heroes/yu-zhong.webp)Чонг: сборка и контрпики→](https://boostmlbb.ru/heroes/yu-zhong.html)
+
 ## Что меняет облик
 
 -   Новая внешность

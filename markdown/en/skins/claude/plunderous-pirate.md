@@ -1,6 +1,6 @@
 ---
 title: "Plunderous Pirate Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Plunderous Pirate skin in Mobile Legends: Exceptional class, StarLight series, released 1 November 2018. StarLight reward for November 2018."
+description: "Claude Plunderous Pirate skin in Mobile Legends: Exceptional class, StarLight series, released on 1 November 2018. StarLight reward for November 2018."
 canonical: https://boostmlbb.ru/en/skins/claude/plunderous-pirate.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2018.
 Released
 
 1 November 2018
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Arrow of Springs Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Arrow of Springs skin in Mobile Legends: Grand class, SEASONS series, released 20 February 2026. Released in the SEASONS event. Limited skins come back in event draws from time to time."
+description: "Miya Arrow of Springs skin in Mobile Legends: Grand class, SEASONS series, released on 20 February 2026. Released in the SEASONS event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/miya/arrow-of-springs.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the SEASONS event. Limited skins come back in event draws from time 
 Released
 
 20 February 2026
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## What the skin changes
 

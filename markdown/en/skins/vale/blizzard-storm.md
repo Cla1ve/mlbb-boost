@@ -1,6 +1,6 @@
 ---
 title: "Blizzard Storm Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Blizzard Storm skin in Mobile Legends: Grand class, Dawning Stars series, released 18 February 2023. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
+description: "Vale Blizzard Storm skin in Mobile Legends: Grand class, Dawning Stars series, released on 18 February 2023. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/vale/blizzard-storm.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Dawning Stars event. Limited skins come back in event draws from
 Released
 
 18 February 2023
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

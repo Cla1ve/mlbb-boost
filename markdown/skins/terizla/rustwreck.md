@@ -27,6 +27,8 @@ Rustwreck
 
 1 ноября 2023
 
+[![](/images/heroes/terizla.webp)Тэризла: сборка и контрпики→](https://boostmlbb.ru/heroes/terizla.html)
+
 ## Что меняет облик
 
 -   Новая внешность

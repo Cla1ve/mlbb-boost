@@ -1,6 +1,6 @@
 ---
 title: "Студентка (Campus Youth) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Студентка» (Campus Youth) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Фанни «Студентка» (Campus Youth) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/fanny/campus-youth.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Campus Youth
 Вышел
 
 2016 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

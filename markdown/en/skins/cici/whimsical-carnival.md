@@ -1,6 +1,6 @@
 ---
 title: "Whimsical Carnival Cici skin MLBB: price and how to get | MLBB Boost"
-description: "Cici Whimsical Carnival skin in Mobile Legends: Common class, released 27 December 2023. Sold in the skin shop for 269 diamonds."
+description: "Cici Whimsical Carnival skin in Mobile Legends: Common class, released on 27 December 2023. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/cici/whimsical-carnival.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 December 2023
+
+[![](/images/heroes/cici.webp)Cici build and counters→](https://boostmlbb.ru/en/heroes/cici.html)
 
 ## What the skin changes
 

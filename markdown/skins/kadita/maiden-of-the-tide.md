@@ -27,6 +27,8 @@ Maiden of the Tide
 
 1 августа 2025
 
+[![](/images/heroes/kadita.webp)Кадита: сборка и контрпики→](https://boostmlbb.ru/heroes/kadita.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,5 +1,5 @@
 ---
-title: "Паровая исследовательница (Steam Researcher) — скин Кимми в MLBB | MLBB Boost"
+title: "Паровая исследовательница (Steam Researcher) — скин Кимми в MLBB"
 description: "Скин Кимми «Паровая исследовательница» (Steam Researcher) в Mobile Legends: класс обычный, вышел 22 февраля 2022. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/kimmy/steam-researcher.html
 language: ru
@@ -30,6 +30,8 @@ Steam Researcher
 Вышел
 
 22 февраля 2022
+
+[![](/images/heroes/kimmy.webp)Кимми: сборка и контрпики→](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Что меняет облик
 

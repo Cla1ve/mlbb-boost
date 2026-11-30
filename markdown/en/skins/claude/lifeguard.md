@@ -1,6 +1,6 @@
 ---
 title: "Lifeguard Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Lifeguard skin in Mobile Legends: Exceptional class, Summer series, released 16 March 2024. Sold in the skin shop for 749 diamonds."
+description: "Claude Lifeguard skin in Mobile Legends: Exceptional class, Summer series, released on 16 March 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/claude/lifeguard.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 March 2024
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

@@ -31,6 +31,8 @@ Fists of Valor
 
 18 января 2022
 
+[![](/images/heroes/yin.webp)Инь: сборка и контрпики→](https://boostmlbb.ru/heroes/yin.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

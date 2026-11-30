@@ -31,6 +31,8 @@ Tenko
 
 27 октября 2020
 
+[![](/images/heroes/luo-yi.webp)Ло Йи: сборка и контрпики→](https://boostmlbb.ru/heroes/luo-yi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

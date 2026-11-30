@@ -1,5 +1,5 @@
 ---
-title: "Скины «Зодиак» MLBB: все 13 по месяцам, цена и как получить | MLBB Boost"
+title: "Скины «Зодиак» MLBB: все 13 по месяцам, цена и как получить"
 description: "Скины «Зодиак» Mobile Legends: все 13 обликов с артами и месяцем выхода, как получить и сколько стоит. Последний — «Козерог» на Мартиса."
 canonical: https://boostmlbb.ru/skins/zodiac.html
 language: ru

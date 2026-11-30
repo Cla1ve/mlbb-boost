@@ -1,6 +1,6 @@
 ---
 title: "Сокол (The Falcon) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Сокол» (The Falcon) в Mobile Legends: класс исключительный, серия «Особый», вышел 2020 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Бруно «Сокол» (The Falcon) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2020 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/bruno/the-falcon.html
 language: ru
 ---
@@ -30,6 +30,8 @@ The Falcon
 Вышел
 
 2020 год
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Masterchef Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Masterchef skin in Mobile Legends: Exceptional class, Special series, released 2016. Sold in the skin shop for 749 diamonds."
+description: "Franco Masterchef skin in Mobile Legends: Exceptional class, Special series, released on 2016. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/franco/masterchef.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

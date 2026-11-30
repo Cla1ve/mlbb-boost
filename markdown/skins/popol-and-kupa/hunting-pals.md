@@ -1,5 +1,5 @@
 ---
-title: "Друзья-охотники (Hunting Pals) — скин Пополя и Купы в MLBB | MLBB Boost"
+title: "Друзья-охотники (Hunting Pals) — скин Пополя и Купы в MLBB"
 description: "Скин Пополя и Купы «Друзья-охотники» (Hunting Pals) в Mobile Legends: класс обычный, вышел 21 апреля 2020. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/popol-and-kupa/hunting-pals.html
 language: ru
@@ -30,6 +30,8 @@ Hunting Pals
 Вышел
 
 21 апреля 2020
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа: сборка и контрпики→](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Что меняет облик
 

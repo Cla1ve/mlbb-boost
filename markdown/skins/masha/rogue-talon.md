@@ -27,6 +27,8 @@ Rogue Talon
 
 28 ноября 2022
 
+[![](/images/heroes/masha.webp)Маша: сборка и контрпики→](https://boostmlbb.ru/heroes/masha.html)
+
 ## Что меняет облик
 
 -   Новая внешность

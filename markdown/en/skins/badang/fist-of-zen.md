@@ -1,6 +1,6 @@
 ---
 title: "Fist of Zen Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Fist of Zen skin in Mobile Legends: Exquisite class, Collector series, released July 2020. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Badang Fist of Zen skin in Mobile Legends: Exquisite class, Collector series, released in July 2020. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/badang/fist-of-zen.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 July 2020
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

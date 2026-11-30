@@ -31,6 +31,8 @@ Wild Totem
 
 8 октября 2019
 
+[![](/images/heroes/baxia.webp)Баксий: сборка и контрпики→](https://boostmlbb.ru/heroes/baxia.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

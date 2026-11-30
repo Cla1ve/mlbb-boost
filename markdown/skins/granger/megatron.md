@@ -27,6 +27,8 @@ Megatron
 
 18 февраля 2023
 
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
+
 ## Что меняет облик
 
 -   Новая внешность

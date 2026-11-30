@@ -1,6 +1,6 @@
 ---
 title: "Future Star Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia Future Star skin in Mobile Legends: Exceptional class, Special series, released 7 May 2020. Sold in the skin shop for 749 diamonds."
+description: "Lylia Future Star skin in Mobile Legends: Exceptional class, Special series, released on 7 May 2020. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/lylia/future-star.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 May 2020
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

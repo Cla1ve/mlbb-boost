@@ -1,6 +1,6 @@
 ---
 title: "Marvelous Maestro Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Marvelous Maestro skin in Mobile Legends: Deluxe class, 8th Anniversary series, released 27 September 2024. Released in the 8th Anniversary event. Limited skins come back in event draws from time to time."
+description: "Akai Marvelous Maestro skin in Mobile Legends: Deluxe class, 8th Anniversary series, released on 27 September 2024. Released in the 8th Anniversary event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/akai/marvelous-maestro.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the 8th Anniversary event. Limited skins come back in event draws fr
 Released
 
 27 September 2024
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

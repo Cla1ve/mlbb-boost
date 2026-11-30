@@ -1,6 +1,6 @@
 ---
 title: "Dr. Beast Roger skin MLBB: price and how to get | MLBB Boost"
-description: "Roger Dr. Beast skin in Mobile Legends: Exquisite class, Luckybox series, released 2 October 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Roger Dr. Beast skin in Mobile Legends: Exquisite class, Luckybox series, released on 2 October 2017. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/roger/dr-beast.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 2 October 2017
+
+[![](/images/heroes/roger.webp)Roger build and counters→](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## What the skin changes
 

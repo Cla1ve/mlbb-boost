@@ -1,6 +1,6 @@
 ---
 title: "Soul Huntress Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Soul Huntress skin in Mobile Legends: Deluxe class, Epic series, released 17 August 2025. Sold in the skin shop for 899 diamonds."
+description: "Natalia Soul Huntress skin in Mobile Legends: Deluxe class, Epic series, released on 17 August 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natalia/soul-huntress.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 August 2025
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

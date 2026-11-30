@@ -1,6 +1,6 @@
 ---
 title: "Darting Star Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan Darting Star skin in Mobile Legends: Common class, released 26 November 2019. Sold in the skin shop for 269 diamonds."
+description: "Wanwan Darting Star skin in Mobile Legends: Common class, released on 26 November 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/wanwan/darting-star.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 26 November 2019
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

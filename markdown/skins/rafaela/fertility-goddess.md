@@ -1,6 +1,6 @@
 ---
-title: "Богиня плодородия (Fertility Goddess) — скин Рафаэль в MLBB | MLBB Boost"
-description: "Скин Рафаэль «Богиня плодородия» (Fertility Goddess) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+title: "Богиня плодородия (Fertility Goddess) — скин Рафаэль в MLBB"
+description: "Скин Рафаэль «Богиня плодородия» (Fertility Goddess) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/rafaela/fertility-goddess.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Fertility Goddess
 Вышел
 
 2016 год
+
+[![](/images/heroes/rafaela.webp)Рафаэль: сборка и контрпики→](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Что меняет облик
 

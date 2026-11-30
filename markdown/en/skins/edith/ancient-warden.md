@@ -1,6 +1,6 @@
 ---
 title: "Ancient Warden Edith skin MLBB: price and how to get | MLBB Boost"
-description: "Edith Ancient Warden skin in Mobile Legends: Exceptional class, StarLight series, released April 2023. StarLight reward for April 2023."
+description: "Edith Ancient Warden skin in Mobile Legends: Exceptional class, StarLight series, released in April 2023. StarLight reward for April 2023."
 canonical: https://boostmlbb.ru/en/skins/edith/ancient-warden.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for April 2023.
 Released
 
 April 2023
+
+[![](/images/heroes/edith.webp)Edith build and counters→](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## What the skin changes
 

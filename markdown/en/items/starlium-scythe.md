@@ -1,6 +1,6 @@
 ---
 title: "Starlium Scythe MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Starlium Scythe in Mobile Legends: +75 Magic Power, +10% Cooldown Reduction, +8% Hybrid Lifesteal. Unique passive Crisis. Builds from Azure Blade, Magic Wand and Book of Sages. Built by Selena, Harith and Karina."
+description: "Starlium Scythe in Mobile Legends: 2,120 gold, +75 Magic Power, +10% Cooldown Reduction, +8% Hybrid Lifesteal. Builds from Azure Blade, Magic Wand and Book of Sages."
 canonical: https://boostmlbb.ru/en/items/starlium-scythe.html
 language: en
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Королевская защитница (Royal Protector) — скин Джой в MLBB | MLBB Boost"
-description: "Скин Джой «Королевская защитница» (Royal Protector) в Mobile Legends: класс обычный, серия «Элитный», вышел 2023 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Королевская защитница (Royal Protector) — скин Джой в MLBB"
+description: "Скин Джой «Королевская защитница» (Royal Protector) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2023 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/joy/royal-protector.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Royal Protector
 Вышел
 
 2023 год
+
+[![](/images/heroes/joy.webp)Джой: сборка и контрпики→](https://boostmlbb.ru/heroes/joy.html)
 
 ## Что меняет облик
 

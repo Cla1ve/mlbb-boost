@@ -1,6 +1,6 @@
 ---
 title: "Temporal Vortex Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Temporal Vortex skin in Mobile Legends: Exceptional class, Special series, released 24 January 2024. Sold in the skin shop for 749 diamonds."
+description: "Natan Temporal Vortex skin in Mobile Legends: Exceptional class, Special series, released on 24 January 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natan/temporal-vortex.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 January 2024
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

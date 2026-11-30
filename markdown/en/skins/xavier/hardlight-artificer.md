@@ -1,6 +1,6 @@
 ---
-title: "Hardlight Artificer Xavier skin MLBB: price and how to get | MLBB Boost"
-description: "Xavier Hardlight Artificer skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2024. StarLight reward for December 2024."
+title: "Hardlight Artificer Xavier skin MLBB: price and how to get"
+description: "Xavier Hardlight Artificer skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2024. StarLight reward for December 2024."
 canonical: https://boostmlbb.ru/en/skins/xavier/hardlight-artificer.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2024.
 Released
 
 1 December 2024
+
+[![](/images/heroes/xavier.webp)Xavier build and counters→](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Neobeast Pharsa Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Neobeast Pharsa skin in Mobile Legends: Grand class, Neobeast 2 series, released 12 April 2025. Released in the Neobeast 2 event. Limited skins come back in event draws from time to time."
+description: "Pharsa Neobeast Pharsa skin in Mobile Legends: Grand class, Neobeast 2 series, released on 12 April 2025. Released in the Neobeast 2 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/pharsa/neobeast-pharsa.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Neobeast 2 event. Limited skins come back in event draws from ti
 Released
 
 12 April 2025
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

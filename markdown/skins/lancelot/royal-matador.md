@@ -1,5 +1,5 @@
 ---
-title: "Королевский матадор (Royal Matador) — скин Ланселота в MLBB | MLBB Boost"
+title: "Королевский матадор (Royal Matador) — скин Ланселота в MLBB"
 description: "Скин Ланселота «Королевский матадор» (Royal Matador) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 24 августа 2018. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/lancelot/royal-matador.html
 language: ru
@@ -26,6 +26,8 @@ Royal Matador
 Вышел
 
 24 августа 2018
+
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Колесо правосудия (Wheel of Justice) — скин Кэрри в MLBB | MLBB Boost"
-description: "Скин Кэрри «Колесо правосудия» (Wheel of Justice) в Mobile Legends: класс обычный, серия «Элитный», вышел 2021 год. Подарок за первое пополнение в сезоне 23."
+description: "Скин Кэрри «Колесо правосудия» (Wheel of Justice) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2021 году. Подарок за первое пополнение в сезоне 23."
 canonical: https://boostmlbb.ru/skins/karrie/wheel-of-justice.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Wheel of Justice
 Вышел
 
 2021 год
+
+[![](/images/heroes/karrie.webp)Кэрри: сборка и контрпики→](https://boostmlbb.ru/heroes/karrie.html)
 
 ## Что меняет облик
 

@@ -27,6 +27,8 @@ Darth Vader
 
 10 июля 2021
 
+[![](/images/heroes/argus.webp)Аргус: сборка и контрпики→](https://boostmlbb.ru/heroes/argus.html)
+
 ## Что меняет облик
 
 -   Новая внешность

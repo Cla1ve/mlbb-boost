@@ -1,6 +1,6 @@
 ---
 title: "Dangerous Liaison Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Dangerous Liaison skin in Mobile Legends: Exceptional class, Valentine series, released February 2019. Sold in the skin shop for 749 diamonds."
+description: "Gusion Dangerous Liaison skin in Mobile Legends: Exceptional class, Valentine series, released in February 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gusion/dangerous-liaison.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 February 2019
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

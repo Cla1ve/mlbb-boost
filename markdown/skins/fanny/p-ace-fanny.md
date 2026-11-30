@@ -27,6 +27,8 @@ P.ACE Fanny
 
 9 октября 2025
 
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
+
 ## Что меняет облик
 
 -   Новая внешность

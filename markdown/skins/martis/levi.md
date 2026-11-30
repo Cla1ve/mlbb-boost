@@ -27,6 +27,8 @@ Levi
 
 21 января 2024
 
+[![](/images/heroes/martis.webp)Мартис: сборка и контрпики→](https://boostmlbb.ru/heroes/martis.html)
+
 ## Что меняет облик
 
 -   Новая внешность

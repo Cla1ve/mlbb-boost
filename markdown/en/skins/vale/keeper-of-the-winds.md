@@ -1,6 +1,6 @@
 ---
 title: "Keeper of the Winds Vale skin MLBB: price and how to get | MLBB Boost"
-description: "Vale Keeper of the Winds skin in Mobile Legends: Deluxe class, Epic series, released 3 April 2025. Sold in the skin shop for 899 diamonds."
+description: "Vale Keeper of the Winds skin in Mobile Legends: Deluxe class, Epic series, released on 3 April 2025. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/vale/keeper-of-the-winds.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 April 2025
+
+[![](/images/heroes/vale.webp)Vale build and counters→](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Darkwater Terror
 
 1 ноября 2024
 
+[![](/images/heroes/martis.webp)Мартис: сборка и контрпики→](https://boostmlbb.ru/heroes/martis.html)
+
 ## Что меняет облик
 
 -   Новая внешность

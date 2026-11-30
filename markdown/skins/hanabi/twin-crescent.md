@@ -27,6 +27,8 @@ Twin Crescent
 
 17 февраля 2026
 
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Experiment 21 Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Experiment 21 skin in Mobile Legends: Exquisite class, Annual StarLight series, released 2018. StarLight Fest 2018 event."
+description: "Hayabusa Experiment 21 skin in Mobile Legends: Exquisite class, Annual StarLight series, released on 2018. StarLight Fest 2018 event."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/experiment-21.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2018 event.
 Released
 
 2018
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

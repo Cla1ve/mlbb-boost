@@ -1,6 +1,6 @@
 ---
 title: "Keyforged Champion Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Keyforged Champion skin in Mobile Legends: Common class, MCGG series, released 19 November 2025. Released in the MCGG event. Limited skins come back in event draws from time to time."
+description: "Karina Keyforged Champion skin in Mobile Legends: Common class, MCGG series, released on 19 November 2025. Released in the MCGG event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/karina/keyforged-champion.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MCGG event. Limited skins come back in event draws from time to 
 Released
 
 19 November 2025
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

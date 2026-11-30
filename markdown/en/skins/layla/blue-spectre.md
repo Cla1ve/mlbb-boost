@@ -1,6 +1,6 @@
 ---
 title: "Blue Spectre Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Blue Spectre skin in Mobile Legends: Common class, released 2017. Global LAN event reward."
+description: "Layla Blue Spectre skin in Mobile Legends: Common class, released on 2017. Global LAN event reward."
 canonical: https://boostmlbb.ru/en/skins/layla/blue-spectre.html
 language: en
 ---
@@ -24,6 +24,8 @@ Global LAN event reward.
 Released
 
 2017
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

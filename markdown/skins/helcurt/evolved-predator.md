@@ -1,5 +1,5 @@
 ---
-title: "Эволюционировавший хищник (Evolved Predator) — скин Хелкарта в MLBB | MLBB Boost"
+title: "Эволюционировавший хищник (Evolved Predator) — скин Хелкарта в MLBB"
 description: "Скин Хелкарта «Эволюционировавший хищник» (Evolved Predator) в Mobile Legends: класс исключительный, серия «Особый», вышел 2 июня 2018. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/helcurt/evolved-predator.html
 language: ru
@@ -30,6 +30,8 @@ Evolved Predator
 Вышел
 
 2 июня 2018
+
+[![](/images/heroes/helcurt.webp)Хелкарт: сборка и контрпики→](https://boostmlbb.ru/heroes/helcurt.html)
 
 ## Что меняет облик
 

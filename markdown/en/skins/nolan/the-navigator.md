@@ -1,6 +1,6 @@
 ---
 title: "The Navigator Nolan skin MLBB: price and how to get | MLBB Boost"
-description: "Nolan The Navigator skin in Mobile Legends: Grand class, Double 11 series, released November 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Nolan The Navigator skin in Mobile Legends: Grand class, Double 11 series, released in November 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/nolan/the-navigator.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 November 2024
+
+[![](/images/heroes/nolan.webp)Nolan build and counters→](https://boostmlbb.ru/en/heroes/nolan.html)
 
 ## What the skin changes
 

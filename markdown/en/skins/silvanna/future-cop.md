@@ -1,6 +1,6 @@
 ---
 title: "Future Cop Silvanna skin MLBB: price and how to get | MLBB Boost"
-description: "Silvanna Future Cop skin in Mobile Legends: Common class, Elite series, released 2021. Credit score task reward."
+description: "Silvanna Future Cop skin in Mobile Legends: Common class, Elite series, released on 2021. Credit score task reward."
 canonical: https://boostmlbb.ru/en/skins/silvanna/future-cop.html
 language: en
 ---
@@ -24,6 +24,8 @@ Credit score task reward.
 Released
 
 2021
+
+[![](/images/heroes/silvanna.webp)Silvanna build and counters→](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## What the skin changes
 

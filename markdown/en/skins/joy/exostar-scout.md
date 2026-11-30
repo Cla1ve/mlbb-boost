@@ -1,6 +1,6 @@
 ---
 title: "Exostar Scout Joy skin MLBB: price and how to get | MLBB Boost"
-description: "Joy Exostar Scout skin in Mobile Legends: Exceptional class, StarLight series, released 1 April 2025. StarLight reward for April 2025."
+description: "Joy Exostar Scout skin in Mobile Legends: Exceptional class, StarLight series, released on 1 April 2025. StarLight reward for April 2025."
 canonical: https://boostmlbb.ru/en/skins/joy/exostar-scout.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for April 2025.
 Released
 
 1 April 2025
+
+[![](/images/heroes/joy.webp)Joy build and counters→](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Swordmaster Lancelot skin MLBB: price and how to get | MLBB Boost"
-description: "Lancelot Swordmaster skin in Mobile Legends: Grand class, Dawning Stars series, released 5 March 2024. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
+description: "Lancelot Swordmaster skin in Mobile Legends: Grand class, Dawning Stars series, released on 5 March 2024. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lancelot/swordmaster.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Dawning Stars event. Limited skins come back in event draws from
 Released
 
 5 March 2024
+
+[![](/images/heroes/lancelot.webp)Lancelot build and counters→](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## What the skin changes
 

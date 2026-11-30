@@ -1,6 +1,6 @@
 ---
 title: "Suzuhime Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Suzuhime skin in Mobile Legends: Exceptional class, Special series, released August 2018. Twilight Pass reward."
+description: "Miya Suzuhime skin in Mobile Legends: Exceptional class, Special series, released in August 2018. Twilight Pass reward."
 canonical: https://boostmlbb.ru/en/skins/miya/suzuhime.html
 language: en
 ---
@@ -24,6 +24,8 @@ Twilight Pass reward.
 Released
 
 August 2018
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

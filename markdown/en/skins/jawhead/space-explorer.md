@@ -1,6 +1,6 @@
 ---
 title: "Space Explorer Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead Space Explorer skin in Mobile Legends: Exceptional class, MSC 2018 series, released 1 July 2018. StarLight reward for July 2018."
+description: "Jawhead Space Explorer skin in Mobile Legends: Exceptional class, MSC 2018 series, released on 1 July 2018. StarLight reward for July 2018."
 canonical: https://boostmlbb.ru/en/skins/jawhead/space-explorer.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2018.
 Released
 
 1 July 2018
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

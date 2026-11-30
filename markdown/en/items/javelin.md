@@ -1,6 +1,6 @@
 ---
 title: "Javelin MLBB: 320 gold, recipe and effect | MLBB Boost"
-description: "Javelin in Mobile Legends: +8% Crit Chance."
+description: "Javelin in Mobile Legends: 320 gold, +8% Crit Chance. Builds into Berserker's Fury, Rogue Meteor and Great Dragon Spear."
 canonical: https://boostmlbb.ru/en/items/javelin.html
 language: en
 ---

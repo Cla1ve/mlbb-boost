@@ -1,6 +1,6 @@
 ---
 title: "Dragon Hunter Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya Dragon Hunter skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2017. StarLight reward for March 2017."
+description: "Freya Dragon Hunter skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2017. StarLight reward for March 2017."
 canonical: https://boostmlbb.ru/en/skins/freya/dragon-hunter.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2017.
 Released
 
 1 March 2017
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

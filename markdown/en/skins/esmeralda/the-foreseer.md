@@ -1,6 +1,6 @@
 ---
 title: "The Foreseer Esmeralda skin MLBB: price and how to get | MLBB Boost"
-description: "Esmeralda The Foreseer skin in Mobile Legends: Grand class, Dawning Stars series, released 2023. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
+description: "Esmeralda The Foreseer skin in Mobile Legends: Grand class, Dawning Stars series, released on 2023. Released in the Dawning Stars event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/esmeralda/the-foreseer.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Dawning Stars event. Limited skins come back in event draws from
 Released
 
 2023
+
+[![](/images/heroes/esmeralda.webp)Esmeralda build and counters→](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## What the skin changes
 

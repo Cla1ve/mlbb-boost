@@ -1,6 +1,6 @@
 ---
 title: "Иори Ягами (Iori Yagami) — скин Чу в MLBB | MLBB Boost"
-description: "Скин Чу «Иори Ягами» (Iori Yagami) в Mobile Legends: класс грандиозный, серия «The King of Fighters», вышел март 2019. Выходил в событии коллаборации MLBB × The King of Fighters. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Чу «Иори Ягами» (Iori Yagami) в Mobile Legends: класс грандиозный, серия «The King of Fighters», вышел в марте 2019. Выходил в событии коллаборации MLBB × The King of Fighters. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/chou/iori-yagami.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Iori Yagami
 Вышел
 
 март 2019
+
+[![](/images/heroes/chou.webp)Чу: сборка и контрпики→](https://boostmlbb.ru/heroes/chou.html)
 
 ## Что меняет облик
 

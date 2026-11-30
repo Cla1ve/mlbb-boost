@@ -1,6 +1,6 @@
 ---
 title: "Summer Splash Wanwan skin MLBB: price and how to get | MLBB Boost"
-description: "Wanwan Summer Splash skin in Mobile Legends: Exceptional class, Summer series, released 7 July 2025. Sold in the skin shop for 749 diamonds."
+description: "Wanwan Summer Splash skin in Mobile Legends: Exceptional class, Summer series, released on 7 July 2025. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/wanwan/summer-splash.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 July 2025
+
+[![](/images/heroes/wanwan.webp)Wanwan build and counters→](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## What the skin changes
 

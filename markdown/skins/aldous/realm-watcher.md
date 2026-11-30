@@ -27,6 +27,8 @@ Realm Watcher
 
 3 сентября 2021
 
+[![](/images/heroes/aldous.webp)Алдос: сборка и контрпики→](https://boostmlbb.ru/heroes/aldous.html)
+
 ## Что меняет облик
 
 -   Новая внешность

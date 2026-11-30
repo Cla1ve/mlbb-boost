@@ -1,5 +1,5 @@
 ---
-title: "Хранительница Элизиума (Elysium Guardian) — скин Ло Йи в MLBB | MLBB Boost"
+title: "Хранительница Элизиума (Elysium Guardian) — скин Ло Йи в MLBB"
 description: "Скин Ло Йи «Хранительница Элизиума» (Elysium Guardian) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 8 июля 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/luo-yi/elysium-guardian.html
 language: ru
@@ -26,6 +26,8 @@ Elysium Guardian
 Вышел
 
 8 июля 2022
+
+[![](/images/heroes/luo-yi.webp)Ло Йи: сборка и контрпики→](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ## Что меняет облик
 

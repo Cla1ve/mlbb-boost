@@ -31,6 +31,8 @@ Constellation
 
 7 мая 2019
 
+[![](/images/heroes/diggie.webp)Дигги: сборка и контрпики→](https://boostmlbb.ru/heroes/diggie.html)
+
 ## Что меняет облик
 
 -   Новая внешность

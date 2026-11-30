@@ -1,6 +1,6 @@
 ---
 title: "Mecha Dragon Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Mecha Dragon skin in Mobile Legends: Exquisite class, Luckybox series, released 3 April 2025. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Claude Mecha Dragon skin in Mobile Legends: Exquisite class, Luckybox series, released on 3 April 2025. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/claude/mecha-dragon.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 3 April 2025
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

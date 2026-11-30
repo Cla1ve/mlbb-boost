@@ -1,6 +1,6 @@
 ---
 title: "Dark Star Novaria skin MLBB: price and how to get | MLBB Boost"
-description: "Novaria Dark Star skin in Mobile Legends: Common class, released 16 May 2023. Sold in the skin shop for 269 diamonds."
+description: "Novaria Dark Star skin in Mobile Legends: Common class, released on 16 May 2023. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/novaria/dark-star.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 May 2023
+
+[![](/images/heroes/novaria.webp)Novaria build and counters→](https://boostmlbb.ru/en/heroes/novaria.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Shadow Omen Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Shadow Omen skin in Mobile Legends: Deluxe class, M2 World Championship series, released 2020. M2 Pass reward."
+description: "Clint Shadow Omen skin in Mobile Legends: Deluxe class, M2 World Championship series, released on 2020. M2 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/clint/shadow-omen.html
 language: en
 ---
@@ -24,6 +24,8 @@ M2 Pass reward.
 Released
 
 2020
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

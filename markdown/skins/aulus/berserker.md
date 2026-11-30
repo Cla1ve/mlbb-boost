@@ -31,6 +31,8 @@ Berserker
 
 31 августа 2021
 
+[![](/images/heroes/aulus.webp)Аулус: сборка и контрпики→](https://boostmlbb.ru/heroes/aulus.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

@@ -1,6 +1,6 @@
 ---
 title: "Stream Recluse Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Stream Recluse skin in Mobile Legends: Common class, Elite series, released 2020. First top-up gift in Season 14."
+description: "Akai Stream Recluse skin in Mobile Legends: Common class, Elite series, released on 2020. First top-up gift in Season 14."
 canonical: https://boostmlbb.ru/en/skins/akai/stream-recluse.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 14.
 Released
 
 2020
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

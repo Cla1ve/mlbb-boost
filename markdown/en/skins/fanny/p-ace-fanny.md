@@ -1,6 +1,6 @@
 ---
 title: "P.ACE Fanny Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny P.ACE Fanny skin in Mobile Legends: Deluxe class, P.ACE series, released 9 October 2025. Released in the P.ACE event. Limited skins come back in event draws from time to time."
+description: "Fanny P.ACE Fanny skin in Mobile Legends: Deluxe class, P.ACE series, released on 9 October 2025. Released in the P.ACE event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/fanny/p-ace-fanny.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the P.ACE event. Limited skins come back in event draws from time to
 Released
 
 9 October 2025
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

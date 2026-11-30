@@ -1,6 +1,6 @@
 ---
 title: "Hierophant Pharsa skin MLBB: price and how to get | MLBB Boost"
-description: "Pharsa Hierophant skin in Mobile Legends: Deluxe class, MSC 2022 series, released 7 June 2022. Esports skin of MSC 2022: it was released in the tournament event."
+description: "Pharsa Hierophant skin in Mobile Legends: Deluxe class, MSC 2022 series, released on 7 June 2022. Esports skin of MSC 2022: it was released in the tournament event."
 canonical: https://boostmlbb.ru/en/skins/pharsa/hierophant.html
 language: en
 ---
@@ -24,6 +24,8 @@ Esports skin of MSC 2022: it was released in the tournament event. Limited skins
 Released
 
 7 June 2022
+
+[![](/images/heroes/pharsa.webp)Pharsa build and counters→](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ## What the skin changes
 

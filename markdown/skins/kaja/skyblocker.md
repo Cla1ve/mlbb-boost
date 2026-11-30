@@ -27,6 +27,8 @@ Skyblocker
 
 14 декабря 2019
 
+[![](/images/heroes/kaja.webp)Кайя: сборка и контрпики→](https://boostmlbb.ru/heroes/kaja.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Twin Crescent Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Twin Crescent skin in Mobile Legends: Exceptional class, Golden Month series, released 17 February 2026. Released in the Golden Month event. Limited skins come back in event draws from time to time."
+description: "Hanabi Twin Crescent skin in Mobile Legends: Exceptional class, Golden Month series, released on 17 February 2026. Released in the Golden Month event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hanabi/twin-crescent.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Golden Month event. Limited skins come back in event draws from 
 Released
 
 17 February 2026
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

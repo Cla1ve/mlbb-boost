@@ -1,6 +1,6 @@
 ---
 title: "Lethal Lady Lesley skin MLBB: price and how to get | MLBB Boost"
-description: "Lesley Lethal Lady skin in Mobile Legends: Exceptional class, StarLight series, released 1 April 2020. StarLight reward for April 2020."
+description: "Lesley Lethal Lady skin in Mobile Legends: Exceptional class, StarLight series, released on 1 April 2020. StarLight reward for April 2020."
 canonical: https://boostmlbb.ru/en/skins/lesley/lethal-lady.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for April 2020.
 Released
 
 1 April 2020
+
+[![](/images/heroes/lesley.webp)Lesley build and counters→](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## What the skin changes
 

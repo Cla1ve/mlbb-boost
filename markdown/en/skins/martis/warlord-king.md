@@ -1,6 +1,6 @@
 ---
 title: "Warlord King Martis skin MLBB: price and how to get | MLBB Boost"
-description: "Martis Warlord King skin in Mobile Legends: Common class, Elite series, released 3 December 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Martis Warlord King skin in Mobile Legends: Common class, Elite series, released on 3 December 2025. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/martis/warlord-king.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 3 December 2025
+
+[![](/images/heroes/martis.webp)Martis build and counters→](https://boostmlbb.ru/en/heroes/martis.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Biosoldier Granger skin MLBB: price and how to get | MLBB Boost"
-description: "Granger Biosoldier skin in Mobile Legends: Exceptional class, StarLight series, released 1 May 2020. StarLight reward for May 2020."
+description: "Granger Biosoldier skin in Mobile Legends: Exceptional class, StarLight series, released on 1 May 2020. StarLight reward for May 2020."
 canonical: https://boostmlbb.ru/en/skins/granger/biosoldier.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for May 2020.
 Released
 
 1 May 2020
+
+[![](/images/heroes/granger.webp)Granger build and counters→](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## What the skin changes
 

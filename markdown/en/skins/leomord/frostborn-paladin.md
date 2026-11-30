@@ -1,6 +1,6 @@
 ---
 title: "Frostborn Paladin Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Frostborn Paladin skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2019. StarLight reward for January 2019."
+description: "Leomord Frostborn Paladin skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2019. StarLight reward for January 2019."
 canonical: https://boostmlbb.ru/en/skins/leomord/frostborn-paladin.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2019.
 Released
 
 1 January 2019
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Yokai Warlock Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Yokai Warlock skin in Mobile Legends: Exquisite class, Collector series, released 10 April 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Cyclops Yokai Warlock skin in Mobile Legends: Exquisite class, Collector series, released on 10 April 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/cyclops/yokai-warlock.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 10 April 2023
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

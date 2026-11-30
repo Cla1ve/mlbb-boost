@@ -1,6 +1,6 @@
 ---
 title: "Silent Edge Julian skin MLBB: price and how to get | MLBB Boost"
-description: "Julian Silent Edge skin in Mobile Legends: Common class, released 25 May 2022. Sold in the skin shop for 269 diamonds."
+description: "Julian Silent Edge skin in Mobile Legends: Common class, released on 25 May 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/julian/silent-edge.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 25 May 2022
+
+[![](/images/heroes/julian.webp)Julian build and counters→](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## What the skin changes
 

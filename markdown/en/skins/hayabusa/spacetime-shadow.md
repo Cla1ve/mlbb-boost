@@ -1,6 +1,6 @@
 ---
 title: "Spacetime Shadow Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Spacetime Shadow skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Hayabusa Spacetime Shadow skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/spacetime-shadow.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

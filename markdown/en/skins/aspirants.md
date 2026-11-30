@@ -1,5 +1,5 @@
 ---
-title: "MLBB The Aspirants skins: all 10 by month, price and how to get | MLBB Boost"
+title: "MLBB The Aspirants skins: all 10 by month, price and how to get"
 description: "Every Mobile Legends The Aspirants skin with art and release month, how to get one and what it costs. Latest: Silverbolt Raiko for Selena."
 canonical: https://boostmlbb.ru/en/skins/aspirants.html
 language: en

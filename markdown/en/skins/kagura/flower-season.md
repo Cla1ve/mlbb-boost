@@ -1,6 +1,6 @@
 ---
 title: "Flower Season Kagura skin MLBB: price and how to get | MLBB Boost"
-description: "Kagura Flower Season skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Kagura Flower Season skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/kagura/flower-season.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/kagura.webp)Kagura build and counters→](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## What the skin changes
 

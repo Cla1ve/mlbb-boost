@@ -1,6 +1,6 @@
 ---
 title: "Codename: Rhino Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Codename: Rhino skin in Mobile Legends: Deluxe class, Epic series, released 3 November 2020. Sold in the skin shop for 899 diamonds."
+description: "Grock Codename: Rhino skin in Mobile Legends: Deluxe class, Epic series, released on 3 November 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/grock/codename-rhino.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 November 2020
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## What the skin changes
 

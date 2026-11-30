@@ -27,6 +27,8 @@ Royal Magister
 
 1 апреля 2018
 
+[![](/images/heroes/harley.webp)Харли: сборка и контрпики→](https://boostmlbb.ru/heroes/harley.html)
+
 ## Что меняет облик
 
 -   Новая внешность

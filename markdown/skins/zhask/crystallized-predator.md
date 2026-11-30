@@ -1,5 +1,5 @@
 ---
-title: "Кристальный хищник (Crystallized Predator) — скин Заска в MLBB | MLBB Boost"
+title: "Кристальный хищник (Crystallized Predator) — скин Заска в MLBB"
 description: "Скин Заска «Кристальный хищник» (Crystallized Predator) в Mobile Legends: класс обычный, вышел 29 ноября 2017. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/zhask/crystallized-predator.html
 language: ru
@@ -30,6 +30,8 @@ Crystallized Predator
 Вышел
 
 29 ноября 2017
+
+[![](/images/heroes/zhask.webp)Заск: сборка и контрпики→](https://boostmlbb.ru/heroes/zhask.html)
 
 ## Что меняет облик
 

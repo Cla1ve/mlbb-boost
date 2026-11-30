@@ -1,5 +1,5 @@
 ---
-title: "Titan Esports Club AR MLBB: состав, матчи на M8 и результаты | MLBB Boost"
+title: "Titan Esports Club AR MLBB: состав, матчи на M8 и результаты"
 description: "Titan Esports Club AR на M8 по Mobile Legends: состав (Alpho, Throwboy, Sanz, Quanok, Venox), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/titan-esports-club-ar.html
 language: ru

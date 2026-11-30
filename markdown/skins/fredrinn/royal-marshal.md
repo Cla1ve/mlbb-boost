@@ -1,6 +1,6 @@
 ---
 title: "Королевский маршал (Royal Marshal) — скин Фредрина в MLBB | MLBB Boost"
-description: "Скин Фредрина «Королевский маршал» (Royal Marshal) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел декабрь 2025. Награда «Звёздного участника» в декабре 2025."
+description: "Скин Фредрина «Королевский маршал» (Royal Marshal) в Mobile Legends: класс исключительный, серия «Звёздный участник», вышел в декабре 2025. Награда «Звёздного участника» в декабре 2025."
 canonical: https://boostmlbb.ru/skins/fredrinn/royal-marshal.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Royal Marshal
 Вышел
 
 декабрь 2025
+
+[![](/images/heroes/fredrinn.webp)Фредрин: сборка и контрпики→](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Что меняет облик
 

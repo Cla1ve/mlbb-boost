@@ -1,6 +1,6 @@
 ---
 title: "Girl Scout Jawhead skin MLBB: price and how to get | MLBB Boost"
-description: "Jawhead Girl Scout skin in Mobile Legends: Common class, released 6 February 2018. Sold in the skin shop for 269 diamonds."
+description: "Jawhead Girl Scout skin in Mobile Legends: Common class, released on 6 February 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/jawhead/girl-scout.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 6 February 2018
+
+[![](/images/heroes/jawhead.webp)Jawhead build and counters→](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## What the skin changes
 

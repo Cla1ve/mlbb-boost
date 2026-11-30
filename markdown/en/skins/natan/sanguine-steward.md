@@ -1,6 +1,6 @@
 ---
 title: "Sanguine Steward Natan skin MLBB: price and how to get | MLBB Boost"
-description: "Natan Sanguine Steward skin in Mobile Legends: Deluxe class, Covenant series, released 24 February 2026. Released in the Covenant event. Limited skins come back in event draws from time to time."
+description: "Natan Sanguine Steward skin in Mobile Legends: Deluxe class, Covenant series, released on 24 February 2026. Released in the Covenant event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/natan/sanguine-steward.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Covenant event. Limited skins come back in event draws from time
 Released
 
 24 February 2026
+
+[![](/images/heroes/natan.webp)Natan build and counters→](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Костолом (Bone Crusher) — скин Франко в MLBB | MLBB Boost"
-description: "Скин Франко «Костолом» (Bone Crusher) в Mobile Legends: класс обычный, вышел 2021 год. Подарок за первое пополнение в сезоне 21."
+description: "Скин Франко «Костолом» (Bone Crusher) в Mobile Legends: класс обычный, вышел в 2021 году. Подарок за первое пополнение в сезоне 21."
 canonical: https://boostmlbb.ru/skins/franco/bone-crusher.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Bone Crusher
 Вышел
 
 2021 год
+
+[![](/images/heroes/franco.webp)Франко: сборка и контрпики→](https://boostmlbb.ru/heroes/franco.html)
 
 ## Что меняет облик
 

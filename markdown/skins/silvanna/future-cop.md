@@ -1,6 +1,6 @@
 ---
 title: "Полицейская будущего (Future Cop) — скин Сильваны в MLBB | MLBB Boost"
-description: "Скин Сильваны «Полицейская будущего» (Future Cop) в Mobile Legends: класс обычный, серия «Элитный», вышел 2021 год. Награда за задания по сохранению рейтинга доверия."
+description: "Скин Сильваны «Полицейская будущего» (Future Cop) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2021 году. Награда за задания по сохранению рейтинга доверия."
 canonical: https://boostmlbb.ru/skins/silvanna/future-cop.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Future Cop
 Вышел
 
 2021 год
+
+[![](/images/heroes/silvanna.webp)Сильвана: сборка и контрпики→](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Что меняет облик
 

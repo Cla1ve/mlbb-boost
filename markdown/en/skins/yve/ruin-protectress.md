@@ -1,6 +1,6 @@
 ---
 title: "Ruin Protectress Yve skin MLBB: price and how to get | MLBB Boost"
-description: "Yve Ruin Protectress skin in Mobile Legends: Common class, Elite series, released 11 January 2022. Sold in the skin shop for 599 diamonds."
+description: "Yve Ruin Protectress skin in Mobile Legends: Common class, Elite series, released on 11 January 2022. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/yve/ruin-protectress.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 January 2022
+
+[![](/images/heroes/yve.webp)Yve build and counters→](https://boostmlbb.ru/en/heroes/yve.html)
 
 ## What the skin changes
 

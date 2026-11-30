@@ -1,6 +1,6 @@
 ---
 title: "Imperial Warrior Fanny skin MLBB: price and how to get | MLBB Boost"
-description: "Fanny Imperial Warrior skin in Mobile Legends: Common class, released 2021. First top-up gift in Season 22."
+description: "Fanny Imperial Warrior skin in Mobile Legends: Common class, released on 2021. First top-up gift in Season 22."
 canonical: https://boostmlbb.ru/en/skins/fanny/imperial-warrior.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 22.
 Released
 
 2021
+
+[![](/images/heroes/fanny.webp)Fanny build and counters→](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## What the skin changes
 

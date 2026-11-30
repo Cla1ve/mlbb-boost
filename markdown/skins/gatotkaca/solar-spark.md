@@ -23,6 +23,8 @@ Solar Spark
 
 Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий.
 
+[![](/images/heroes/gatotkaca.webp)Гатоткача: сборка и контрпики→](https://boostmlbb.ru/heroes/gatotkaca.html)
+
 ## Все скины Гатоткачи [7](https://boostmlbb.ru/skins/gatotkaca.html)
 
 [![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Щелкунчик-монархИсключительный · 2024](https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Хранитель приливовДелюкс · 2024](https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)ИскраОбычный · 2019](https://boostmlbb.ru/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)ЧасовойИзысканный · 2018](https://boostmlbb.ru/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Король архатовОбычный · 2018](https://boostmlbb.ru/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Могучий стражОбычный · 2017](https://boostmlbb.ru/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Солнечная искра](https://boostmlbb.ru/skins/gatotkaca/solar-spark.html)

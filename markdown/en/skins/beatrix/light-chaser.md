@@ -1,6 +1,6 @@
 ---
 title: "Light Chaser Beatrix skin MLBB: price and how to get | MLBB Boost"
-description: "Beatrix Light Chaser skin in Mobile Legends: Deluxe class, M4 World Championship series, released 20 June 2022. M4 Pass reward."
+description: "Beatrix Light Chaser skin in Mobile Legends: Deluxe class, M4 World Championship series, released on 20 June 2022. M4 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/beatrix/light-chaser.html
 language: en
 ---
@@ -24,6 +24,8 @@ M4 Pass reward.
 Released
 
 20 June 2022
+
+[![](/images/heroes/beatrix.webp)Beatrix build and counters→](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## What the skin changes
 

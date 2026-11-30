@@ -1,5 +1,5 @@
 ---
-title: "Кадет открытого моря (High Seas Cadet) — скин Кимми в MLBB | MLBB Boost"
+title: "Кадет открытого моря (High Seas Cadet) — скин Кимми в MLBB"
 description: "Скин Кимми «Кадет открытого моря» (High Seas Cadet) в Mobile Legends: класс обычный, серия «Элитный», вышел 21 декабря 2024. Подарок за первое пополнение в сезоне 35."
 canonical: https://boostmlbb.ru/skins/kimmy/high-seas-cadet.html
 language: ru
@@ -26,6 +26,8 @@ High Seas Cadet
 Вышел
 
 21 декабря 2024
+
+[![](/images/heroes/kimmy.webp)Кимми: сборка и контрпики→](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Что меняет облик
 

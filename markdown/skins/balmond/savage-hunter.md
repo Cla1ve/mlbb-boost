@@ -1,6 +1,6 @@
 ---
 title: "Дикий охотник (Savage Hunter) — скин Бальмонда в MLBB | MLBB Boost"
-description: "Скин Бальмонда «Дикий охотник» (Savage Hunter) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Бальмонда «Дикий охотник» (Savage Hunter) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/balmond/savage-hunter.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Savage Hunter
 Вышел
 
 2017 год
+
+[![](/images/heroes/balmond.webp)Бальмонд: сборка и контрпики→](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Что меняет облик
 

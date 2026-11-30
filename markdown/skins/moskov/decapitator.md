@@ -1,6 +1,6 @@
 ---
 title: "Обезглавливатель (Decapitator) — скин Москова в MLBB | MLBB Boost"
-description: "Скин Москова «Обезглавливатель» (Decapitator) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Москова «Обезглавливатель» (Decapitator) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/moskov/decapitator.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Decapitator
 Вышел
 
 2018 год
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

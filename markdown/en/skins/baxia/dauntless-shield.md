@@ -1,6 +1,6 @@
 ---
 title: "Dauntless Shield Baxia skin MLBB: price and how to get | MLBB Boost"
-description: "Baxia Dauntless Shield skin in Mobile Legends: Exceptional class, Special series, released 18 November 2024. M6 Pass reward."
+description: "Baxia Dauntless Shield skin in Mobile Legends: Exceptional class, Special series, released on 18 November 2024. M6 Pass reward."
 canonical: https://boostmlbb.ru/en/skins/baxia/dauntless-shield.html
 language: en
 ---
@@ -24,6 +24,8 @@ M6 Pass reward.
 Released
 
 18 November 2024
+
+[![](/images/heroes/baxia.webp)Baxia build and counters→](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## What the skin changes
 

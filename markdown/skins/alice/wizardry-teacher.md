@@ -1,6 +1,6 @@
 ---
 title: "Учительница магии (Wizardry Teacher) — скин Алисы в MLBB | MLBB Boost"
-description: "Скин Алисы «Учительница магии» (Wizardry Teacher) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2017 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Алисы «Учительница магии» (Wizardry Teacher) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2017 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/alice/wizardry-teacher.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Wizardry Teacher
 Вышел
 
 2017 год
+
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
 
 ## Что меняет облик
 

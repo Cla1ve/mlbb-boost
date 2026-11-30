@@ -27,6 +27,8 @@ Ancient Golem
 
 2 ноября 2019
 
+[![](/images/heroes/grock.webp)Грок: сборка и контрпики→](https://boostmlbb.ru/heroes/grock.html)
+
 ## Что меняет облик
 
 -   Новая внешность

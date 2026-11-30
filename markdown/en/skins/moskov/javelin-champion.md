@@ -1,6 +1,6 @@
 ---
 title: "Javelin Champion Moskov skin MLBB: price and how to get | MLBB Boost"
-description: "Moskov Javelin Champion skin in Mobile Legends: Exceptional class, Special series, released 2018. Sold in the skin shop for 749 diamonds."
+description: "Moskov Javelin Champion skin in Mobile Legends: Exceptional class, Special series, released on 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/moskov/javelin-champion.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/moskov.webp)Moskov build and counters→](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## What the skin changes
 

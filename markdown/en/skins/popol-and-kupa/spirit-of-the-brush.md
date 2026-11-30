@@ -1,6 +1,6 @@
 ---
-title: "Spirit of the Brush Popol and Kupa skin MLBB: price and how to get | MLBB Boost"
-description: "Popol and Kupa Spirit of the Brush skin in Mobile Legends: Exquisite class, Collector series, released 10 November 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+title: "Spirit of the Brush Popol and Kupa skin MLBB: price and how to get"
+description: "Popol and Kupa Spirit of the Brush skin in Mobile Legends: Exquisite class, Collector series, released on 10 November 2023. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa/spirit-of-the-brush.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 10 November 2023
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa build and counters→](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## What the skin changes
 

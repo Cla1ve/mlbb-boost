@@ -1,6 +1,6 @@
 ---
 title: "Verdant Enchanter Gloo skin MLBB: price and how to get | MLBB Boost"
-description: "Gloo Verdant Enchanter skin in Mobile Legends: Common class, released 16 April 2021. Sold in the skin shop for 269 diamonds."
+description: "Gloo Verdant Enchanter skin in Mobile Legends: Common class, released on 16 April 2021. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gloo/verdant-enchanter.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 April 2021
+
+[![](/images/heroes/gloo.webp)Gloo build and counters→](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## What the skin changes
 

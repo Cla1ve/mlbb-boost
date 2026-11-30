@@ -1,6 +1,6 @@
 ---
 title: "Белый журавль (White Crane) — скин Эстеса в MLBB | MLBB Boost"
-description: "Скин Эстеса «Белый журавль» (White Crane) в Mobile Legends: класс обычный, серия «Сезон 9», вышел 2018 год. Награда за рейтинговый сезон 9."
+description: "Скин Эстеса «Белый журавль» (White Crane) в Mobile Legends: класс обычный, серия «Сезон 9», вышел в 2018 году. Награда за рейтинговый сезон 9."
 canonical: https://boostmlbb.ru/skins/estes/white-crane.html
 language: ru
 ---
@@ -26,6 +26,8 @@ White Crane
 Вышел
 
 2018 год
+
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
 
 ## Что меняет облик
 

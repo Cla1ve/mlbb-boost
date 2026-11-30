@@ -1,6 +1,6 @@
 ---
 title: "Дух-покровительница (Spirit Woman) — скин Алисы в MLBB | MLBB Boost"
-description: "Скин Алисы «Дух-покровительница» (Spirit Woman) в Mobile Legends: класс обычный, серия «Элитный», вышел 2016 год. Продаётся в магазине обликов за 399 алмазов."
+description: "Скин Алисы «Дух-покровительница» (Spirit Woman) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2016 году. Продаётся в магазине обликов за 399 алмазов."
 canonical: https://boostmlbb.ru/skins/alice/spirit-woman.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Spirit Woman
 Вышел
 
 2016 год
+
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Book of Sages MLBB: 450 gold, recipe and effect | MLBB Boost"
-description: "Book of Sages in Mobile Legends: +8 Magic Power, +5% Cooldown Reduction."
+description: "Book of Sages in Mobile Legends: 450 gold, +8 Magic Power, +5% Cooldown Reduction. Builds into Lightning Truncheon, Flask of the Oasis, Starlium Scythe and 4 more."
 canonical: https://boostmlbb.ru/en/items/book-of-sages.html
 language: en
 ---

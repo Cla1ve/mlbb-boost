@@ -1,6 +1,6 @@
 ---
 title: "Magician Girl Carmilla skin MLBB: price and how to get | MLBB Boost"
-description: "Carmilla Magician Girl skin in Mobile Legends: Common class, Elite series, released 23 August 2020. Sold in the skin shop for 599 diamonds."
+description: "Carmilla Magician Girl skin in Mobile Legends: Common class, Elite series, released on 23 August 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/carmilla/magician-girl.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 23 August 2020
+
+[![](/images/heroes/carmilla.webp)Carmilla build and counters→](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## What the skin changes
 

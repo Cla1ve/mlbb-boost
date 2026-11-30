@@ -1,6 +1,6 @@
 ---
-title: "Агент апокалипсиса (Apocalypse Agent) — скин Ли Сун-Сина в MLBB | MLBB Boost"
-description: "Скин Ли Сун-Сина «Агент апокалипсиса» (Apocalypse Agent) в Mobile Legends: класс обычный, серия «Элитный», вышел 2017 год. Продаётся в магазине обликов за 599 алмазов."
+title: "Агент апокалипсиса (Apocalypse Agent) — скин Ли Сун-Сина в MLBB"
+description: "Скин Ли Сун-Сина «Агент апокалипсиса» (Apocalypse Agent) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2017 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/yi-sun-shin/apocalypse-agent.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Apocalypse Agent
 Вышел
 
 2017 год
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син: сборка и контрпики→](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Что меняет облик
 

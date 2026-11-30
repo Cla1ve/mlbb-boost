@@ -1,6 +1,6 @@
 ---
 title: "Malefic Gun MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Malefic Gun in Mobile Legends: +40 Physical Attack, +20% Attack Speed. Unique passive Armor Buster. Builds from Fury Hammer and Knife ×2. Built by Bruno, Brody and Clint."
+description: "Malefic Gun in Mobile Legends: 2,120 gold, +40 Physical Attack, +20% Attack Speed. Unique passive Armor Buster: increases Physical Penetration by 30%."
 canonical: https://boostmlbb.ru/en/items/malefic-gun.html
 language: en
 ---

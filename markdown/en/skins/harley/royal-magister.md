@@ -1,6 +1,6 @@
 ---
 title: "Royal Magister Harley skin MLBB: price and how to get | MLBB Boost"
-description: "Harley Royal Magister skin in Mobile Legends: Exceptional class, StarLight series, released 1 April 2018. StarLight reward for April 2018."
+description: "Harley Royal Magister skin in Mobile Legends: Exceptional class, StarLight series, released on 1 April 2018. StarLight reward for April 2018."
 canonical: https://boostmlbb.ru/en/skins/harley/royal-magister.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for April 2018.
 Released
 
 1 April 2018
+
+[![](/images/heroes/harley.webp)Harley build and counters→](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## What the skin changes
 

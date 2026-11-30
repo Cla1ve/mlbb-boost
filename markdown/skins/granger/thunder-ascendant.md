@@ -1,5 +1,5 @@
 ---
-title: "Восходящий гром (Thunder Ascendant) — скин Грейнджера в MLBB | MLBB Boost"
+title: "Восходящий гром (Thunder Ascendant) — скин Грейнджера в MLBB"
 description: "Скин Грейнджера «Восходящий гром» (Thunder Ascendant) в Mobile Legends, серия «Чемпионат мира M7». Киберспортивный облик (Чемпионат мира M7): выходил в событии турнира."
 canonical: https://boostmlbb.ru/skins/granger/thunder-ascendant.html
 language: ru
@@ -22,6 +22,8 @@ Thunder Ascendant
 Как получить
 
 Киберспортивный облик (Чемпионат мира M7): выходил в событии турнира. Ограниченные облики иногда возвращаются в розыгрышах событий.
+
+[![](/images/heroes/granger.webp)Грейнджер: сборка и контрпики→](https://boostmlbb.ru/heroes/granger.html)
 
 ## Все скины Грейнджера [12](https://boostmlbb.ru/skins/granger.html)
 

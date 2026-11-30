@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Freya skin MLBB: price and how to get | MLBB Boost"
-description: "Freya Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released 2018. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Freya Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released on 2018. Price at release: 749 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/freya/christmas-carnival.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/freya.webp)Freya build and counters→](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## What the skin changes
 

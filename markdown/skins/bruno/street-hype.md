@@ -27,6 +27,8 @@ Street Hype
 
 1 января 2024
 
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
-title: "Повелитель галактики (Galaxy Dominator) — скин Эстеса в MLBB | MLBB Boost"
-description: "Скин Эстеса «Повелитель галактики» (Galaxy Dominator) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел . Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Повелитель галактики (Galaxy Dominator) — скин Эстеса в MLBB"
+description: "Скин Эстеса «Повелитель галактики» (Galaxy Dominator) в Mobile Legends: класс изысканный, серия «Ящик удачи», . Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/estes/galaxy-dominator.html
 language: ru
 ---
@@ -24,6 +24,8 @@ Galaxy Dominator
 Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий.
 
 Вышел
+
+[![](/images/heroes/estes.webp)Эстес: сборка и контрпики→](https://boostmlbb.ru/heroes/estes.html)
 
 ## Что меняет облик
 

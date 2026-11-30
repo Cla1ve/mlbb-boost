@@ -1,6 +1,6 @@
 ---
 title: "Viscount Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Viscount skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2017. StarLight reward for December 2017."
+description: "Alucard Viscount skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2017. StarLight reward for December 2017."
 canonical: https://boostmlbb.ru/en/skins/alucard/viscount.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2017.
 Released
 
 1 December 2017
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

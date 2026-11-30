@@ -1,6 +1,6 @@
 ---
 title: "Судзухимэ (Suzuhime) — скин Мии в MLBB | MLBB Boost"
-description: "Скин Мии «Судзухимэ» (Suzuhime) в Mobile Legends: класс исключительный, серия «Особый», вышел август 2018. Награда сумеречного пропуска (Twilight Pass)."
+description: "Скин Мии «Судзухимэ» (Suzuhime) в Mobile Legends: класс исключительный, серия «Особый», вышел в августе 2018. Награда сумеречного пропуска (Twilight Pass)."
 canonical: https://boostmlbb.ru/skins/miya/suzuhime.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Suzuhime
 Вышел
 
 август 2018
+
+[![](/images/heroes/miya.webp)Мия: сборка и контрпики→](https://boostmlbb.ru/heroes/miya.html)
 
 ## Все скины Мии [13](https://boostmlbb.ru/skins/miya.html)
 

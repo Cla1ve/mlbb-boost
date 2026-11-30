@@ -1,6 +1,6 @@
 ---
-title: "Captain of the Lost Franco skin MLBB: price and how to get | MLBB Boost"
-description: "Franco Captain of the Lost skin in Mobile Legends: Exceptional class, Special series, released 19 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+title: "Captain of the Lost Franco skin MLBB: price and how to get"
+description: "Franco Captain of the Lost skin in Mobile Legends: Exceptional class, Special series, released on 19 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/franco/captain-of-the-lost.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 19 February 2026
+
+[![](/images/heroes/franco.webp)Franco build and counters→](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## What the skin changes
 

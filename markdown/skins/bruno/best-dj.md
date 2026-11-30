@@ -1,6 +1,6 @@
 ---
 title: "Лучший диджей (Best DJ) — скин Бруно в MLBB | MLBB Boost"
-description: "Скин Бруно «Лучший диджей» (Best DJ) в Mobile Legends: класс исключительный, серия «Особый», вышел 2016 год. Продаётся в магазине обликов за 749 алмазов."
+description: "Скин Бруно «Лучший диджей» (Best DJ) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2016 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/bruno/best-dj.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Best DJ
 Вышел
 
 2016 год
+
+[![](/images/heroes/bruno.webp)Бруно: сборка и контрпики→](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Что меняет облик
 

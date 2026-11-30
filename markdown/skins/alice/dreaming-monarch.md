@@ -1,6 +1,6 @@
 ---
 title: "Монархиня грёз (Dreaming Monarch) — скин Алисы в MLBB | MLBB Boost"
-description: "Скин Алисы «Монархиня грёз» (Dreaming Monarch) в Mobile Legends, серия «Коллекционный», вышел май 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Алисы «Монархиня грёз» (Dreaming Monarch) в Mobile Legends, серия «Коллекционный», вышел в мае 2026. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/alice/dreaming-monarch.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Dreaming Monarch
 Вышел
 
 май 2026
+
+[![](/images/heroes/alice.webp)Алиса: сборка и контрпики→](https://boostmlbb.ru/heroes/alice.html)
 
 ## Все скины Алисы [7](https://boostmlbb.ru/skins/alice.html)
 

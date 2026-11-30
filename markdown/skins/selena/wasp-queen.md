@@ -31,6 +31,8 @@ Wasp Queen
 
 24 июля 2018
 
+[![](/images/heroes/selena.webp)Селена: сборка и контрпики→](https://boostmlbb.ru/heroes/selena.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

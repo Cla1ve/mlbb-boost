@@ -1,6 +1,6 @@
 ---
 title: "Bloodhoof Marauder Hylos skin MLBB: price and how to get | MLBB Boost"
-description: "Hylos Bloodhoof Marauder skin in Mobile Legends: Common class, Elite series, released 29 June 2024. First top-up gift in Season 34."
+description: "Hylos Bloodhoof Marauder skin in Mobile Legends: Common class, Elite series, released on 29 June 2024. First top-up gift in Season 34."
 canonical: https://boostmlbb.ru/en/skins/hylos/bloodhoof-marauder.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 34.
 Released
 
 29 June 2024
+
+[![](/images/heroes/hylos.webp)Hylos build and counters→](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## What the skin changes
 

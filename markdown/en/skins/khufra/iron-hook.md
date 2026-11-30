@@ -1,6 +1,6 @@
 ---
 title: "Iron Hook Khufra skin MLBB: price and how to get | MLBB Boost"
-description: "Khufra Iron Hook skin in Mobile Legends: Common class, Elite series, released 1 November 2023. First top-up gift in Season 28."
+description: "Khufra Iron Hook skin in Mobile Legends: Common class, Elite series, released on 1 November 2023. First top-up gift in Season 28."
 canonical: https://boostmlbb.ru/en/skins/khufra/iron-hook.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 28.
 Released
 
 1 November 2023
+
+[![](/images/heroes/khufra.webp)Khufra build and counters→](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## What the skin changes
 

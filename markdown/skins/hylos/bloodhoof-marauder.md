@@ -1,5 +1,5 @@
 ---
-title: "Мародёр Кровавое Копыто (Bloodhoof Marauder) — скин Хилоса в MLBB | MLBB Boost"
+title: "Мародёр Кровавое Копыто (Bloodhoof Marauder) — скин Хилоса в MLBB"
 description: "Скин Хилоса «Мародёр Кровавое Копыто» (Bloodhoof Marauder) в Mobile Legends: класс обычный, серия «Элитный», вышел 29 июня 2024. Подарок за первое пополнение в сезоне 34."
 canonical: https://boostmlbb.ru/skins/hylos/bloodhoof-marauder.html
 language: ru
@@ -26,6 +26,8 @@ Bloodhoof Marauder
 Вышел
 
 29 июня 2024
+
+[![](/images/heroes/hylos.webp)Хилос: сборка и контрпики→](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Что меняет облик
 

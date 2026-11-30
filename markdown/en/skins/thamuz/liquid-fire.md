@@ -1,6 +1,6 @@
 ---
 title: "Liquid Fire Thamuz skin MLBB: price and how to get | MLBB Boost"
-description: "Thamuz Liquid Fire skin in Mobile Legends: Common class, Elite series, released 7 August 2019. Sold in the skin shop for 599 diamonds."
+description: "Thamuz Liquid Fire skin in Mobile Legends: Common class, Elite series, released on 7 August 2019. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/thamuz/liquid-fire.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 7 August 2019
+
+[![](/images/heroes/thamuz.webp)Thamuz build and counters→](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## What the skin changes
 

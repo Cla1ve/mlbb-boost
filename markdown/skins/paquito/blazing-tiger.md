@@ -1,6 +1,6 @@
 ---
 title: "Пылающий тигр (Blazing Tiger) — скин Пакито в MLBB | MLBB Boost"
-description: "Скин Пакито «Пылающий тигр» (Blazing Tiger) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел июль 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Пакито «Пылающий тигр» (Blazing Tiger) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в июле 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/paquito/blazing-tiger.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Blazing Tiger
 Вышел
 
 июль 2023
+
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
 
 ## Что меняет облик
 

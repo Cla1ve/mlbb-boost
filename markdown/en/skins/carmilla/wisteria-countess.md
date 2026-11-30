@@ -1,6 +1,6 @@
 ---
-title: "Wisteria Countess Carmilla skin MLBB: price and how to get | MLBB Boost"
-description: "Carmilla Wisteria Countess skin in Mobile Legends: Common class, released 17 January 2020. Sold in the skin shop for 269 diamonds."
+title: "Wisteria Countess Carmilla skin MLBB: price and how to get"
+description: "Carmilla Wisteria Countess skin in Mobile Legends: Common class, released on 17 January 2020. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/carmilla/wisteria-countess.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 17 January 2020
+
+[![](/images/heroes/carmilla.webp)Carmilla build and counters→](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## What the skin changes
 

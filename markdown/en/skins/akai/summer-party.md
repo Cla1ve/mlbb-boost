@@ -1,6 +1,6 @@
 ---
 title: "Summer Party Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Summer Party skin in Mobile Legends: Exceptional class, Summer series, released 2016. Sold in the skin shop for 599 diamonds."
+description: "Akai Summer Party skin in Mobile Legends: Exceptional class, Summer series, released on 2016. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/akai/summer-party.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

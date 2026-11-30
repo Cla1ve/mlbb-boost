@@ -1,6 +1,6 @@
 ---
 title: "Scorpio Helcurt skin MLBB: price and how to get | MLBB Boost"
-description: "Helcurt Scorpio skin in Mobile Legends: Deluxe class, Zodiac series, released 24 October 2019. Drawn in the Zodiac Summon."
+description: "Helcurt Scorpio skin in Mobile Legends: Deluxe class, Zodiac series, released on 24 October 2019. Drawn in the Zodiac Summon."
 canonical: https://boostmlbb.ru/en/skins/helcurt/scorpio.html
 language: en
 ---
@@ -24,6 +24,8 @@ Drawn in the Zodiac Summon.
 Released
 
 24 October 2019
+
+[![](/images/heroes/helcurt.webp)Helcurt build and counters→](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## What the skin changes
 

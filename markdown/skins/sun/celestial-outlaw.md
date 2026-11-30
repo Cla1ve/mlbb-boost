@@ -1,6 +1,6 @@
 ---
 title: "Небесный изгой (Celestial Outlaw) — скин Сана в MLBB | MLBB Boost"
-description: "Скин Сана «Небесный изгой» (Celestial Outlaw) в Mobile Legends: класс обычный, вышел 2020 год. Подарок за первое пополнение в сезоне 15."
+description: "Скин Сана «Небесный изгой» (Celestial Outlaw) в Mobile Legends: класс обычный, вышел в 2020 году. Подарок за первое пополнение в сезоне 15."
 canonical: https://boostmlbb.ru/skins/sun/celestial-outlaw.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Celestial Outlaw
 Вышел
 
 2020 год
+
+[![](/images/heroes/sun.webp)Сан: сборка и контрпики→](https://boostmlbb.ru/heroes/sun.html)
 
 ## Что меняет облик
 

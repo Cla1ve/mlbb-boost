@@ -1,6 +1,6 @@
 ---
 title: "Стеклянный клинок (Glass Blade) — скин Натальи в MLBB | MLBB Boost"
-description: "Скин Натальи «Стеклянный клинок» (Glass Blade) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Натальи «Стеклянный клинок» (Glass Blade) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/natalia/glass-blade.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Glass Blade
 Вышел
 
 2016 год
+
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Что меняет облик
 

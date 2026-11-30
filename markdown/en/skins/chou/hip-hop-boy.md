@@ -1,6 +1,6 @@
 ---
 title: "Hip-hop Boy Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou Hip-hop Boy skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Chou Hip-hop Boy skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/chou/hip-hop-boy.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

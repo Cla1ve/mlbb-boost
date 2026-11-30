@@ -1,6 +1,6 @@
 ---
 title: "Herald of Autumn Floryn skin MLBB: price and how to get | MLBB Boost"
-description: "Floryn Herald of Autumn skin in Mobile Legends: Grand class, SEASONS series, released 20 February 2026. Released in the SEASONS event. Limited skins come back in event draws from time to time."
+description: "Floryn Herald of Autumn skin in Mobile Legends: Grand class, SEASONS series, released on 20 February 2026. Released in the SEASONS event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/floryn/herald-of-autumn.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the SEASONS event. Limited skins come back in event draws from time 
 Released
 
 20 February 2026
+
+[![](/images/heroes/floryn.webp)Floryn build and counters→](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## What the skin changes
 

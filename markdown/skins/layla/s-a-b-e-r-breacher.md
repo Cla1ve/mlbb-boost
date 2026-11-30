@@ -1,6 +1,6 @@
 ---
-title: "Штурмовик S.A.B.E.R. (S.A.B.E.R. Breacher) — скин Лейлы в MLBB | MLBB Boost"
-description: "Скин Лейлы «Штурмовик S.A.B.E.R.» (S.A.B.E.R. Breacher) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел 2018 год. Продаётся в магазине обликов за 899 алмазов."
+title: "Штурмовик S.A.B.E.R. (S.A.B.E.R. Breacher) — скин Лейлы в MLBB"
+description: "Скин Лейлы «Штурмовик S.A.B.E.R.» (S.A.B.E.R. Breacher) в Mobile Legends: класс делюкс, серия «S.A.B.E.R.», вышел в 2018 году. Продаётся в магазине обликов за 899 алмазов."
 canonical: https://boostmlbb.ru/skins/layla/s-a-b-e-r-breacher.html
 language: ru
 ---
@@ -30,6 +30,8 @@ S.A.B.E.R. Breacher
 Вышел
 
 2018 год
+
+[![](/images/heroes/layla.webp)Лейла: сборка и контрпики→](https://boostmlbb.ru/heroes/layla.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
-title: "Hidden Orchid Butterfly Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Hidden Orchid Butterfly skin in Mobile Legends: Common class, Elite series, released 2017. Sold in the skin shop for 599 diamonds."
+title: "Hidden Orchid Butterfly Ruby skin MLBB: price and how to get"
+description: "Ruby Hidden Orchid Butterfly skin in Mobile Legends: Common class, Elite series, released on 2017. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/ruby/hidden-orchid-butterfly.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2017
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## Painted versions
 

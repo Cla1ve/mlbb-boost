@@ -1,6 +1,6 @@
 ---
 title: "Сезон цветов (Flower Season) — скин Кагуры в MLBB | MLBB Boost"
-description: "Скин Кагуры «Сезон цветов» (Flower Season) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Кагуры «Сезон цветов» (Flower Season) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/kagura/flower-season.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Flower Season
 Вышел
 
 2016 год
+
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Что меняет облик
 

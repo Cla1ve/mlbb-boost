@@ -1,6 +1,6 @@
 ---
 title: "Сумеречный дракон (Twilight Dragon) — скин Москова в MLBB | MLBB Boost"
-description: "Скин Москова «Сумеречный дракон» (Twilight Dragon) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел январь 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Москова «Сумеречный дракон» (Twilight Dragon) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в январе 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/moskov/twilight-dragon.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Twilight Dragon
 Вышел
 
 январь 2019
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Moonblade Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Moonblade skin in Mobile Legends: Exceptional class, Special series, released 4 May 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Benedetta Moonblade skin in Mobile Legends: Exceptional class, Special series, released on 4 May 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/benedetta/moonblade.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 4 May 2022
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

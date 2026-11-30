@@ -1,6 +1,6 @@
 ---
-title: "V.E.N.O.M. Emperor Scorpion Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion V.E.N.O.M. Emperor Scorpion skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released 27 July 2019. Sold in the skin shop for 899 diamonds."
+title: "V.E.N.O.M. Emperor Scorpion Gusion skin MLBB: price and how to get"
+description: "Gusion V.E.N.O.M. Emperor Scorpion skin in Mobile Legends: Deluxe class, V.E.N.O.M. series, released on 27 July 2019. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gusion/v-e-n-o-m-emperor-scorpion.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 July 2019
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

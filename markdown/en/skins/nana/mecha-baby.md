@@ -1,6 +1,6 @@
 ---
 title: "Mecha Baby Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Mecha Baby skin in Mobile Legends: Deluxe class, Epic series, released 2020. Sold in the skin shop for 899 diamonds."
+description: "Nana Mecha Baby skin in Mobile Legends: Deluxe class, Epic series, released on 2020. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/nana/mecha-baby.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2020
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

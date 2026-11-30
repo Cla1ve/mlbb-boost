@@ -31,6 +31,8 @@ Jade Blossom
 
 18 октября 2024
 
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
+
 ## Что меняет облик
 
 -   Новая внешность

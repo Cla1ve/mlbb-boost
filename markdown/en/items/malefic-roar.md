@@ -1,6 +1,6 @@
 ---
 title: "Malefic Roar MLBB: 2,060 gold, recipe and effect | MLBB Boost"
-description: "Malefic Roar in Mobile Legends: +60 Physical Attack. Unique passive Armor Buster. Builds from Legion Sword. Built by Nolan, Aulus and Paquito."
+description: "Malefic Roar in Mobile Legends: 2,060 gold, +60 Physical Attack. Unique passive Armor Buster: increases Physical Penetration by 30%. Builds from Legion Sword."
 canonical: https://boostmlbb.ru/en/items/malefic-roar.html
 language: en
 ---

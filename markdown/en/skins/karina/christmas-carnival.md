@@ -1,6 +1,6 @@
 ---
 title: "Christmas Carnival Karina skin MLBB: price and how to get | MLBB Boost"
-description: "Karina Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released 2016. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Karina Christmas Carnival skin in Mobile Legends: Exceptional class, Christmas series, released on 2016. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/karina/christmas-carnival.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2016
+
+[![](/images/heroes/karina.webp)Karina build and counters→](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## What the skin changes
 

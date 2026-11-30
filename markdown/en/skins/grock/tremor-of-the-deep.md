@@ -1,6 +1,6 @@
 ---
 title: "Tremor of the Deep Grock skin MLBB: price and how to get | MLBB Boost"
-description: "Grock Tremor of the Deep skin in Mobile Legends, Collector series, released April 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+description: "Grock Tremor of the Deep skin in Mobile Legends, Collector series, released in April 2026. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/grock/tremor-of-the-deep.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 April 2026
+
+[![](/images/heroes/grock.webp)Grock build and counters→](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## All Grock skins [8](https://boostmlbb.ru/en/skins/grock.html)
 

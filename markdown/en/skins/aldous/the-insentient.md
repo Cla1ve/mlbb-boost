@@ -1,6 +1,6 @@
 ---
 title: "The Insentient Aldous skin MLBB: price and how to get | MLBB Boost"
-description: "Aldous The Insentient skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2019. StarLight reward for July 2019."
+description: "Aldous The Insentient skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2019. StarLight reward for July 2019."
 canonical: https://boostmlbb.ru/en/skins/aldous/the-insentient.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2019.
 Released
 
 1 July 2019
+
+[![](/images/heroes/aldous.webp)Aldous build and counters→](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## What the skin changes
 

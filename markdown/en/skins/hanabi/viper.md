@@ -1,6 +1,6 @@
 ---
 title: "Viper Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Viper skin in Mobile Legends: Common class, Elite series, released August 2018. Sold in the skin shop for 599 diamonds."
+description: "Hanabi Viper skin in Mobile Legends: Common class, Elite series, released in August 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/hanabi/viper.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 August 2018
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

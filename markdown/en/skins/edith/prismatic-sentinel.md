@@ -1,6 +1,6 @@
 ---
 title: "Prismatic Sentinel Edith skin MLBB: price and how to get | MLBB Boost"
-description: "Edith Prismatic Sentinel skin in Mobile Legends: Exceptional class, MPL series, released 3 April 2025. Sold in the skin shop for 749 diamonds."
+description: "Edith Prismatic Sentinel skin in Mobile Legends: Exceptional class, MPL series, released on 3 April 2025. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/edith/prismatic-sentinel.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 3 April 2025
+
+[![](/images/heroes/edith.webp)Edith build and counters→](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Neobeast Lylia Lylia skin MLBB: price and how to get | MLBB Boost"
-description: "Lylia Neobeast Lylia skin in Mobile Legends: Grand class, Neobeast series, released 5 September 2023. Released in the Neobeast event. Limited skins come back in event draws from time to time."
+description: "Lylia Neobeast Lylia skin in Mobile Legends: Grand class, Neobeast series, released on 5 September 2023. Released in the Neobeast event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/lylia/neobeast-lylia.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Neobeast event. Limited skins come back in event draws from time
 Released
 
 5 September 2023
+
+[![](/images/heroes/lylia.webp)Lylia build and counters→](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## What the skin changes
 

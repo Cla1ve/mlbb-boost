@@ -1,6 +1,6 @@
 ---
 title: "Killua Harith skin MLBB: price and how to get | MLBB Boost"
-description: "Harith Killua skin in Mobile Legends: Grand class, HUNTER×HUNTER series, released 14 January 2025. Released in the MLBB × HUNTER×HUNTER event."
+description: "Harith Killua skin in Mobile Legends: Grand class, HUNTER×HUNTER series, released on 14 January 2025. Released in the MLBB × HUNTER×HUNTER event."
 canonical: https://boostmlbb.ru/en/skins/harith/killua.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × HUNTER×HUNTER event.
 Released
 
 14 January 2025
+
+[![](/images/heroes/harith.webp)Harith build and counters→](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## What the skin changes
 

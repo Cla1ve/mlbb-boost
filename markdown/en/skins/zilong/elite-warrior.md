@@ -1,6 +1,6 @@
 ---
 title: "Elite Warrior Zilong skin MLBB: price and how to get | MLBB Boost"
-description: "Zilong Elite Warrior skin in Mobile Legends: Common class, Elite series, released 11 August 2017. Sold in the skin shop for 399 diamonds."
+description: "Zilong Elite Warrior skin in Mobile Legends: Common class, Elite series, released on 11 August 2017. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zilong/elite-warrior.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/zilong.webp)Zilong build and counters→](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## What the skin changes
 

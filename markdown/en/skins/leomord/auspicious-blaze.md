@@ -1,6 +1,6 @@
 ---
 title: "Auspicious Blaze Leomord skin MLBB: price and how to get | MLBB Boost"
-description: "Leomord Auspicious Blaze skin in Mobile Legends: Deluxe class, Lunar Festival series, released 13 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Leomord Auspicious Blaze skin in Mobile Legends: Deluxe class, Lunar Festival series, released on 13 February 2026. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/leomord/auspicious-blaze.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 13 February 2026
+
+[![](/images/heroes/leomord.webp)Leomord build and counters→](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ## What the skin changes
 

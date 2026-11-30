@@ -1,6 +1,6 @@
 ---
 title: "Divine Glaive MLBB: 1,970 gold, recipe and effect | MLBB Boost"
-description: "Divine Glaive in Mobile Legends: +40% Magic Penetration, +60 Magic Power. Unique passive Spellbreaker. Builds from Magic Wand. Built by Kimmy, Selena and Zetian."
+description: "Divine Glaive in Mobile Legends: 1,970 gold, +40% Magic Penetration, +60 Magic Power. Builds from Magic Wand. Built by Kimmy, Selena and Zetian."
 canonical: https://boostmlbb.ru/en/items/divine-glaive.html
 language: en
 ---

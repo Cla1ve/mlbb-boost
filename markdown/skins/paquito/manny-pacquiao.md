@@ -27,6 +27,8 @@ Manny Pacquiao
 
 13 апреля 2021
 
+[![](/images/heroes/paquito.webp)Пакито: сборка и контрпики→](https://boostmlbb.ru/heroes/paquito.html)
+
 ## Что меняет облик
 
 -   Новая внешность

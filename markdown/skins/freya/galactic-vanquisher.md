@@ -1,5 +1,5 @@
 ---
-title: "Галактическая победительница (Galactic Vanquisher) — скин Фрейи в MLBB | MLBB Boost"
+title: "Галактическая победительница (Galactic Vanquisher) — скин Фрейи в MLBB"
 description: "Скин Фрейи «Галактическая победительница» (Galactic Vanquisher) в Mobile Legends: класс высший, серия «Легендарный», вышел 6 января 2024. Обменивается на 200 магических кристаллов из Магического колеса."
 canonical: https://boostmlbb.ru/skins/freya/galactic-vanquisher.html
 language: ru
@@ -30,6 +30,8 @@ Galactic Vanquisher
 Вышел
 
 6 января 2024
+
+[![](/images/heroes/freya.webp)Фрейя: сборка и контрпики→](https://boostmlbb.ru/heroes/freya.html)
 
 ## Что меняет облик
 

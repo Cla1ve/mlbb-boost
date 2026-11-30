@@ -1,5 +1,5 @@
 ---
-title: "Хранитель подлеска (Underwood Steward) — скин Дигги в MLBB | MLBB Boost"
+title: "Хранитель подлеска (Underwood Steward) — скин Дигги в MLBB"
 description: "Скин Дигги «Хранитель подлеска» (Underwood Steward) в Mobile Legends: класс обычный, серия «Сезон 32», вышел 1 октября 2024. Награда за рейтинговый сезон 32."
 canonical: https://boostmlbb.ru/skins/diggie/underwood-steward.html
 language: ru
@@ -26,6 +26,8 @@ Underwood Steward
 Вышел
 
 1 октября 2024
+
+[![](/images/heroes/diggie.webp)Дигги: сборка и контрпики→](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Что меняет облик
 

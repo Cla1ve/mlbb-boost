@@ -1,6 +1,6 @@
 ---
 title: "Best DJ Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno Best DJ skin in Mobile Legends: Exceptional class, Special series, released 2016. Sold in the skin shop for 749 diamonds."
+description: "Bruno Best DJ skin in Mobile Legends: Exceptional class, Special series, released on 2016. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/bruno/best-dj.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

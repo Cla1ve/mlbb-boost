@@ -1,5 +1,5 @@
 ---
-title: "Графиня глицинии (Wisteria Countess) — скин Кармиллы в MLBB | MLBB Boost"
+title: "Графиня глицинии (Wisteria Countess) — скин Кармиллы в MLBB"
 description: "Скин Кармиллы «Графиня глицинии» (Wisteria Countess) в Mobile Legends: класс обычный, вышел 17 января 2020. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/carmilla/wisteria-countess.html
 language: ru
@@ -30,6 +30,8 @@ Wisteria Countess
 Вышел
 
 17 января 2020
+
+[![](/images/heroes/carmilla.webp)Кармилла: сборка и контрпики→](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Что меняет облик
 

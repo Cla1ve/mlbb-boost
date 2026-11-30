@@ -1,6 +1,6 @@
 ---
 title: "Wheel of Justice Karrie skin MLBB: price and how to get | MLBB Boost"
-description: "Karrie Wheel of Justice skin in Mobile Legends: Common class, Elite series, released 2021. First top-up gift in Season 23."
+description: "Karrie Wheel of Justice skin in Mobile Legends: Common class, Elite series, released on 2021. First top-up gift in Season 23."
 canonical: https://boostmlbb.ru/en/skins/karrie/wheel-of-justice.html
 language: en
 ---
@@ -24,6 +24,8 @@ First top-up gift in Season 23.
 Released
 
 2021
+
+[![](/images/heroes/karrie.webp)Karrie build and counters→](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ## What the skin changes
 

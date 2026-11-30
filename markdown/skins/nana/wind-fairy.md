@@ -1,6 +1,6 @@
 ---
 title: "Фея ветра (Wind Fairy) — скин Наны в MLBB | MLBB Boost"
-description: "Скин Наны «Фея ветра» (Wind Fairy) в Mobile Legends: класс исключительный, серия «MPL», вышел 2018 год. Киберспортивный облик (MPL): выходил в событии турнира. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Наны «Фея ветра» (Wind Fairy) в Mobile Legends: класс исключительный, серия «MPL», вышел в 2018 году. Киберспортивный облик (MPL): выходил в событии турнира. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/nana/wind-fairy.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Wind Fairy
 Вышел
 
 2018 год
+
+[![](/images/heroes/nana.webp)Нана: сборка и контрпики→](https://boostmlbb.ru/heroes/nana.html)
 
 ## Что меняет облик
 

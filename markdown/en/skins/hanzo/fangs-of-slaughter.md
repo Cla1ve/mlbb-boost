@@ -1,6 +1,6 @@
 ---
 title: "Fangs of Slaughter Hanzo skin MLBB: price and how to get | MLBB Boost"
-description: "Hanzo Fangs of Slaughter skin in Mobile Legends: Exceptional class, StarLight series, released 1 September 2026. StarLight reward for September 2026."
+description: "Hanzo Fangs of Slaughter skin in Mobile Legends: Exceptional class, StarLight series, released on 1 September 2026. StarLight reward for September 2026."
 canonical: https://boostmlbb.ru/en/skins/hanzo/fangs-of-slaughter.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for September 2026.
 Released
 
 1 September 2026
+
+[![](/images/heroes/hanzo.webp)Hanzo build and counters→](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## What the skin changes
 

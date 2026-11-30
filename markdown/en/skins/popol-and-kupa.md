@@ -1,5 +1,5 @@
 ---
-title: "Popol and Kupa skins MLBB: all 6 skins, prices and how to get | MLBB Boost"
+title: "Popol and Kupa skins MLBB: all 6 skins, prices and how to get"
 description: "Every Popol and Kupa skin in Mobile Legends: Proto Hunter, Spirit of the Brush, Trouble Makers and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa.html
 language: en

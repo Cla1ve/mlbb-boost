@@ -1,6 +1,6 @@
 ---
 title: "Astral Arcana Carmilla skin MLBB: price and how to get | MLBB Boost"
-description: "Carmilla Astral Arcana skin in Mobile Legends: Deluxe class, Epic series, released 26 July 2024. Sold in the skin shop for 899 diamonds."
+description: "Carmilla Astral Arcana skin in Mobile Legends: Deluxe class, Epic series, released on 26 July 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/carmilla/astral-arcana.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 26 July 2024
+
+[![](/images/heroes/carmilla.webp)Carmilla build and counters→](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## What the skin changes
 

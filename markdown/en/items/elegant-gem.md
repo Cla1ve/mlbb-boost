@@ -1,6 +1,6 @@
 ---
 title: "Elegant Gem MLBB: 700 gold, recipe and effect | MLBB Boost"
-description: "Elegant Gem in Mobile Legends: +300 HP, +380 Mana. Unique passive Gift. Builds from Power Crystal and Vitality Crystal."
+description: "Elegant Gem in Mobile Legends: 700 gold, +300 HP, +380 Mana. Builds from Power Crystal and Vitality Crystal. Builds into Clock of Destiny."
 canonical: https://boostmlbb.ru/en/items/elegant-gem.html
 language: en
 ---

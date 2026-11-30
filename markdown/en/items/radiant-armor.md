@@ -1,6 +1,6 @@
 ---
 title: "Radiant Armor MLBB: 1,880 gold, recipe and effect | MLBB Boost"
-description: "Radiant Armor in Mobile Legends: +950 HP, +40 Magic Defense, +12 HP Regen. Unique passive Holy Blessing. Builds from Silence Robe, Magic Resist Cloak and Healing Necklace. Built by Atlas, Uranus and Gatotkaca."
+description: "Radiant Armor in Mobile Legends: 1,880 gold, +950 HP, +40 Magic Defense, +12 HP Regen. Builds from Silence Robe, Magic Resist Cloak and Healing Necklace."
 canonical: https://boostmlbb.ru/en/items/radiant-armor.html
 language: en
 ---

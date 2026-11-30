@@ -1,5 +1,5 @@
 ---
-title: "Небесное великолепие (Heavenly Splendor) — скин Цзэтянь в MLBB | MLBB Boost"
+title: "Небесное великолепие (Heavenly Splendor) — скин Цзэтянь в MLBB"
 description: "Скин Цзэтянь «Небесное великолепие» (Heavenly Splendor) в Mobile Legends: класс обычный, вышел 18 июня 2025. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/zetian/heavenly-splendor.html
 language: ru
@@ -30,6 +30,8 @@ Heavenly Splendor
 Вышел
 
 18 июня 2025
+
+[![](/images/heroes/zetian.webp)Цзэтянь: сборка и контрпики→](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Что меняет облик
 

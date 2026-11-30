@@ -1,6 +1,6 @@
 ---
 title: "Навигатор (The Navigator) — скин Нолана в MLBB | MLBB Boost"
-description: "Скин Нолана «Навигатор» (The Navigator) в Mobile Legends: класс грандиозный, серия «Распродажа 11.11», вышел ноябрь 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Нолана «Навигатор» (The Navigator) в Mobile Legends: класс грандиозный, серия «Распродажа 11.11», вышел в ноябре 2024. Выходил в магазине обликов во время события. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/nolan/the-navigator.html
 language: ru
 ---
@@ -26,6 +26,8 @@ The Navigator
 Вышел
 
 ноябрь 2024
+
+[![](/images/heroes/nolan.webp)Нолан: сборка и контрпики→](https://boostmlbb.ru/heroes/nolan.html)
 
 ## Что меняет облик
 

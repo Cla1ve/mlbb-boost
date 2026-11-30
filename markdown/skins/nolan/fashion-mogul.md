@@ -27,6 +27,8 @@ Fashion Mogul
 
 1 мая 2024
 
+[![](/images/heroes/nolan.webp)Нолан: сборка и контрпики→](https://boostmlbb.ru/heroes/nolan.html)
+
 ## Что меняет облик
 
 -   Новая внешность

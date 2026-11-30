@@ -1,6 +1,6 @@
 ---
 title: "Flower of Hope MLBB: recipe and effect | MLBB Boost"
-description: "Flower of Hope in Mobile Legends. Unique passive Flower of Hope."
+description: "Flower of Hope in Mobile Legends is a special item for Floryn. Unique passive Flower of Hope: floryn shares it with allies; it takes no slot."
 canonical: https://boostmlbb.ru/en/items/flower-of-hope.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Flower of Hope
 
-[Magic](https://boostmlbb.ru/en/items/#magic)Special item[Hero Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[Magic](https://boostmlbb.ru/en/items/#magic)Special item[Floryn only](https://boostmlbb.ru/en/heroes/floryn.html)
 
 Price
 

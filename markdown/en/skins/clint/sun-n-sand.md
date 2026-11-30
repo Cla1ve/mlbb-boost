@@ -1,6 +1,6 @@
 ---
 title: "Sun n Sand Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Sun n Sand skin in Mobile Legends: Exceptional class, Summer series, released 2016. Sold in the skin shop for 399 diamonds."
+description: "Clint Sun n Sand skin in Mobile Legends: Exceptional class, Summer series, released on 2016. Sold in the skin shop for 399 diamonds."
 canonical: https://boostmlbb.ru/en/skins/clint/sun-n-sand.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

@@ -1,5 +1,5 @@
 ---
-title: "Феникс речных земель (Riverland Phoenix) — скин Ханаби в MLBB | MLBB Boost"
+title: "Феникс речных земель (Riverland Phoenix) — скин Ханаби в MLBB"
 description: "Скин Ханаби «Феникс речных земель» (Riverland Phoenix) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 6 января 2022. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/hanabi/riverland-phoenix.html
 language: ru
@@ -26,6 +26,8 @@ Riverland Phoenix
 Вышел
 
 6 января 2022
+
+[![](/images/heroes/hanabi.webp)Ханаби: сборка и контрпики→](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Что меняет облик
 

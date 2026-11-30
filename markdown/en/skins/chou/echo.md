@@ -1,6 +1,6 @@
 ---
 title: "ECHO Chou skin MLBB: price and how to get | MLBB Boost"
-description: "Chou ECHO skin in Mobile Legends: Deluxe class, Champion series, released 14 August 2023. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
+description: "Chou ECHO skin in Mobile Legends: Deluxe class, Champion series, released on 14 August 2023. Price at release: 899 diamonds. Not sold in the shop now: it comes back only in events."
 canonical: https://boostmlbb.ru/en/skins/chou/echo.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 14 August 2023
+
+[![](/images/heroes/chou.webp)Chou build and counters→](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## What the skin changes
 

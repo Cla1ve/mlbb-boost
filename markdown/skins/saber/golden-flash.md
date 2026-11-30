@@ -1,6 +1,6 @@
 ---
 title: "Золотая вспышка (Golden Flash) — скин Сабера в MLBB | MLBB Boost"
-description: "Скин Сабера «Золотая вспышка» (Golden Flash) в Mobile Legends: класс обычный, вышел 2016 год. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Сабера «Золотая вспышка» (Golden Flash) в Mobile Legends: класс обычный, вышел в 2016 году. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/saber/golden-flash.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Golden Flash
 Вышел
 
 2016 год
+
+[![](/images/heroes/saber.webp)Сабер: сборка и контрпики→](https://boostmlbb.ru/heroes/saber.html)
 
 ## Что меняет облик
 

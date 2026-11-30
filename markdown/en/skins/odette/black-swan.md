@@ -1,6 +1,6 @@
 ---
 title: "Black Swan Odette skin MLBB: price and how to get | MLBB Boost"
-description: "Odette Black Swan skin in Mobile Legends: Common class, released 29 September 2017. Sold in the skin shop for 269 diamonds."
+description: "Odette Black Swan skin in Mobile Legends: Common class, released on 29 September 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/odette/black-swan.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 29 September 2017
+
+[![](/images/heroes/odette.webp)Odette build and counters→](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## What the skin changes
 

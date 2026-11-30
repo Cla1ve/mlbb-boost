@@ -1,6 +1,6 @@
 ---
 title: "Oracle MLBB: 1,860 gold, recipe and effect | MLBB Boost"
-description: "Oracle in Mobile Legends: +850 HP, +20 Physical Defense, +20 Magic Defense. Unique passive Bless. Builds from Vitality Crystal and Hero's Ring ×2. Built by Kalea, Esmeralda and Alice."
+description: "Oracle in Mobile Legends: 1,860 gold, +850 HP, +20 Physical Defense, +20 Magic Defense. Unique passive Bless: shields and HP Regen received are increased by 25%."
 canonical: https://boostmlbb.ru/en/items/oracle.html
 language: en
 ---

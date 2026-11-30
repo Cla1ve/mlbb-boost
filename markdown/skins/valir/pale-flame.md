@@ -31,6 +31,8 @@ Pale Flame
 
 17 апреля 2018
 
+[![](/images/heroes/valir.webp)Валир: сборка и контрпики→](https://boostmlbb.ru/heroes/valir.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

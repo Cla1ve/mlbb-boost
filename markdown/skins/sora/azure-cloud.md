@@ -31,6 +31,8 @@ Azure Cloud
 
 18 декабря 2025
 
+[![](/images/heroes/sora.webp)Сора: сборка и контрпики→](https://boostmlbb.ru/heroes/sora.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

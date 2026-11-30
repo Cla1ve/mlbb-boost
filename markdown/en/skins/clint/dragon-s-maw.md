@@ -1,6 +1,6 @@
 ---
 title: "Dragon's Maw Clint skin MLBB: price and how to get | MLBB Boost"
-description: "Clint Dragon's Maw skin in Mobile Legends: Deluxe class, Mythic 2024 series, released 21 December 2024. Released in the Mythic 2024 event. Limited skins come back in event draws from time to time."
+description: "Clint Dragon's Maw skin in Mobile Legends: Deluxe class, Mythic 2024 series, released on 21 December 2024. Released in the Mythic 2024 event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/clint/dragon-s-maw.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Mythic 2024 event. Limited skins come back in event draws from t
 Released
 
 21 December 2024
+
+[![](/images/heroes/clint.webp)Clint build and counters→](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## What the skin changes
 

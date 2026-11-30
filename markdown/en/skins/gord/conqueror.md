@@ -1,6 +1,6 @@
 ---
 title: "Conqueror Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord Conqueror skin in Mobile Legends: Supreme class, Legend series, released 2018. Exchanged for 200 Magic Crystals from the Magic Wheel."
+description: "Gord Conqueror skin in Mobile Legends: Supreme class, Legend series, released on 2018. Exchanged for 200 Magic Crystals from the Magic Wheel."
 canonical: https://boostmlbb.ru/en/skins/gord/conqueror.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

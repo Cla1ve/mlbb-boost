@@ -1,6 +1,6 @@
 ---
 title: "Призматическое перо (Prismatic Plume) — скин Руби в MLBB | MLBB Boost"
-description: "Скин Руби «Призматическое перо» (Prismatic Plume) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел сентябрь 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Руби «Призматическое перо» (Prismatic Plume) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в сентябре 2023. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/ruby/prismatic-plume.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Prismatic Plume
 Вышел
 
 сентябрь 2023
+
+[![](/images/heroes/ruby.webp)Руби: сборка и контрпики→](https://boostmlbb.ru/heroes/ruby.html)
 
 ## Что меняет облик
 

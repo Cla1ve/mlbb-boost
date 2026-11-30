@@ -1,6 +1,6 @@
 ---
 title: "Miss Hikari Layla skin MLBB: price and how to get | MLBB Boost"
-description: "Layla Miss Hikari skin in Mobile Legends: Grand class, The Aspirants series, released 22 January 2022. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
+description: "Layla Miss Hikari skin in Mobile Legends: Grand class, The Aspirants series, released on 22 January 2022. Released in the The Aspirants event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/layla/miss-hikari.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the The Aspirants event. Limited skins come back in event draws from
 Released
 
 22 January 2022
+
+[![](/images/heroes/layla.webp)Layla build and counters→](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## What the skin changes
 

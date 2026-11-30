@@ -1,6 +1,6 @@
 ---
 title: "Deep Sea Monster Bane skin MLBB: price and how to get | MLBB Boost"
-description: "Bane Deep Sea Monster skin in Mobile Legends: Common class, released 2018. Sold in the skin shop for 269 diamonds."
+description: "Bane Deep Sea Monster skin in Mobile Legends: Common class, released on 2018. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/bane/deep-sea-monster.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/bane.webp)Bane build and counters→](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## What the skin changes
 

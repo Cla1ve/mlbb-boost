@@ -1,6 +1,6 @@
 ---
 title: "Neon Edge Ruby skin MLBB: price and how to get | MLBB Boost"
-description: "Ruby Neon Edge skin in Mobile Legends: Exceptional class, Golden Month series, released 28 February 2025. Released in the Golden Month event. Limited skins come back in event draws from time to time."
+description: "Ruby Neon Edge skin in Mobile Legends: Exceptional class, Golden Month series, released on 28 February 2025. Released in the Golden Month event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/ruby/neon-edge.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Golden Month event. Limited skins come back in event draws from 
 Released
 
 28 February 2025
+
+[![](/images/heroes/ruby.webp)Ruby build and counters→](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ## What the skin changes
 

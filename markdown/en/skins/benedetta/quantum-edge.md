@@ -1,6 +1,6 @@
 ---
 title: "Quantum Edge Benedetta skin MLBB: price and how to get | MLBB Boost"
-description: "Benedetta Quantum Edge skin in Mobile Legends: Exceptional class, MPL series, released 13 March 2024. Sold in the skin shop for 749 diamonds."
+description: "Benedetta Quantum Edge skin in Mobile Legends: Exceptional class, MPL series, released on 13 March 2024. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/benedetta/quantum-edge.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 13 March 2024
+
+[![](/images/heroes/benedetta.webp)Benedetta build and counters→](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## What the skin changes
 

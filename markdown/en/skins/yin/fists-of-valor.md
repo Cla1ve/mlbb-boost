@@ -1,6 +1,6 @@
 ---
 title: "Fists of Valor Yin skin MLBB: price and how to get | MLBB Boost"
-description: "Yin Fists of Valor skin in Mobile Legends: Common class, released 18 January 2022. Sold in the skin shop for 269 diamonds."
+description: "Yin Fists of Valor skin in Mobile Legends: Common class, released on 18 January 2022. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/yin/fists-of-valor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 January 2022
+
+[![](/images/heroes/yin.webp)Yin build and counters→](https://boostmlbb.ru/en/heroes/yin.html)
 
 ## What the skin changes
 

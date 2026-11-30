@@ -1,6 +1,6 @@
 ---
 title: "Жаворонок (Skylark) — скин Фанни в MLBB | MLBB Boost"
-description: "Скин Фанни «Жаворонок» (Skylark) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2018 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Фанни «Жаворонок» (Skylark) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2018 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/fanny/skylark.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Skylark
 Вышел
 
 2018 год
+
+[![](/images/heroes/fanny.webp)Фанни: сборка и контрпики→](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Что меняет облик
 

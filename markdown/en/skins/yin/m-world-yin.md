@@ -1,6 +1,6 @@
 ---
 title: "M-World Yin Yin skin MLBB: price and how to get | MLBB Boost"
-description: "Yin M-World Yin skin in Mobile Legends: Deluxe class, M-World series, released 30 April 2022. Released in the M-World event. Limited skins come back in event draws from time to time."
+description: "Yin M-World Yin skin in Mobile Legends: Deluxe class, M-World series, released on 30 April 2022. Released in the M-World event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/yin/m-world-yin.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the M-World event. Limited skins come back in event draws from time 
 Released
 
 30 April 2022
+
+[![](/images/heroes/yin.webp)Yin build and counters→](https://boostmlbb.ru/en/heroes/yin.html)
 
 ## What the skin changes
 

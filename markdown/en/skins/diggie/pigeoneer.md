@@ -1,6 +1,6 @@
 ---
 title: "Pigeoneer Diggie skin MLBB: price and how to get | MLBB Boost"
-description: "Diggie Pigeoneer skin in Mobile Legends: Common class, released 27 October 2017. Sold in the skin shop for 269 diamonds."
+description: "Diggie Pigeoneer skin in Mobile Legends: Common class, released on 27 October 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/diggie/pigeoneer.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 27 October 2017
+
+[![](/images/heroes/diggie.webp)Diggie build and counters→](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## What the skin changes
 

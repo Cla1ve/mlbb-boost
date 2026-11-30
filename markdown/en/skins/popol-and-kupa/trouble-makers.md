@@ -1,6 +1,6 @@
 ---
-title: "Trouble Makers Popol and Kupa skin MLBB: price and how to get | MLBB Boost"
-description: "Popol and Kupa Trouble Makers skin in Mobile Legends: Exceptional class, StarLight series, released November 2022. StarLight reward for November 2022."
+title: "Trouble Makers Popol and Kupa skin MLBB: price and how to get"
+description: "Popol and Kupa Trouble Makers skin in Mobile Legends: Exceptional class, StarLight series, released in November 2022. StarLight reward for November 2022."
 canonical: https://boostmlbb.ru/en/skins/popol-and-kupa/trouble-makers.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for November 2022.
 Released
 
 November 2022
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa build and counters→](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## What the skin changes
 

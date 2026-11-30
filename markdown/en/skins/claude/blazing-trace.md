@@ -1,6 +1,6 @@
 ---
 title: "Blazing Trace Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Blazing Trace skin in Mobile Legends: Deluxe class, Blazing Bounties series, released 16 March 2024. Sold in the skin shop for 899 diamonds."
+description: "Claude Blazing Trace skin in Mobile Legends: Deluxe class, Blazing Bounties series, released on 16 March 2024. Sold in the skin shop for 899 diamonds."
 canonical: https://boostmlbb.ru/en/skins/claude/blazing-trace.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 16 March 2024
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
-title: "Тень безвестности (Shadow of Obscurity) — скин Хаябусы в MLBB | MLBB Boost"
-description: "Скин Хаябусы «Тень безвестности» (Shadow of Obscurity) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел октябрь 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+title: "Тень безвестности (Shadow of Obscurity) — скин Хаябусы в MLBB"
+description: "Скин Хаябусы «Тень безвестности» (Shadow of Obscurity) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в октябре 2019. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/hayabusa/shadow-of-obscurity.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Shadow of Obscurity
 Вышел
 
 октябрь 2019
+
+[![](/images/heroes/hayabusa.webp)Хаябуса: сборка и контрпики→](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Что меняет облик
 

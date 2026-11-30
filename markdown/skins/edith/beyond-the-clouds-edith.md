@@ -1,5 +1,5 @@
 ---
-title: "Эдит «За облаками» (Beyond the Clouds Edith) — скин Эдит в MLBB | MLBB Boost"
+title: "Эдит «За облаками» (Beyond the Clouds Edith) — скин Эдит в MLBB"
 description: "Скин Эдит «Эдит «За облаками»» (Beyond the Clouds Edith) в Mobile Legends: класс изысканный, серия «За облаками», вышел 16 марта 2024. Выходил в событии «За облаками». Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/edith/beyond-the-clouds-edith.html
 language: ru
@@ -26,6 +26,8 @@ Beyond the Clouds Edith
 Вышел
 
 16 марта 2024
+
+[![](/images/heroes/edith.webp)Эдит: сборка и контрпики→](https://boostmlbb.ru/heroes/edith.html)
 
 ## Что меняет облик
 

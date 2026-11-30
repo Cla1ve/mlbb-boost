@@ -1,6 +1,6 @@
 ---
 title: "Lone Hero Alucard skin MLBB: price and how to get | MLBB Boost"
-description: "Alucard Lone Hero skin in Mobile Legends: Common class, released 2016. Sold in the skin shop for 269 diamonds."
+description: "Alucard Lone Hero skin in Mobile Legends: Common class, released on 2016. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/alucard/lone-hero.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2016
+
+[![](/images/heroes/alucard.webp)Alucard build and counters→](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## What the skin changes
 

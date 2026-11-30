@@ -1,6 +1,6 @@
 ---
 title: "Zombie Bambino Cyclops skin MLBB: price and how to get | MLBB Boost"
-description: "Cyclops Zombie Bambino skin in Mobile Legends: Common class, Season 17 series, released 2018. Ranked Season 17 reward."
+description: "Cyclops Zombie Bambino skin in Mobile Legends: Common class, Season 17 series, released on 2018. Ranked Season 17 reward."
 canonical: https://boostmlbb.ru/en/skins/cyclops/zombie-bambino.html
 language: en
 ---
@@ -24,6 +24,8 @@ Ranked Season 17 reward.
 Released
 
 2018
+
+[![](/images/heroes/cyclops.webp)Cyclops build and counters→](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## What the skin changes
 

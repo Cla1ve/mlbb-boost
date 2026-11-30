@@ -1,6 +1,6 @@
 ---
-title: "Чемпион по метанию копья (Javelin Champion) — скин Москова в MLBB | MLBB Boost"
-description: "Скин Москова «Чемпион по метанию копья» (Javelin Champion) в Mobile Legends: класс исключительный, серия «Особый», вышел 2018 год. Продаётся в магазине обликов за 749 алмазов."
+title: "Чемпион по метанию копья (Javelin Champion) — скин Москова в MLBB"
+description: "Скин Москова «Чемпион по метанию копья» (Javelin Champion) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2018 году. Продаётся в магазине обликов за 749 алмазов."
 canonical: https://boostmlbb.ru/skins/moskov/javelin-champion.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Javelin Champion
 Вышел
 
 2018 год
+
+[![](/images/heroes/moskov.webp)Москов: сборка и контрпики→](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Что меняет облик
 

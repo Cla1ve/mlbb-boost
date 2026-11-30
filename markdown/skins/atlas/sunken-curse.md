@@ -27,6 +27,8 @@ Sunken Curse
 
 9 февраля 2026
 
+[![](/images/heroes/atlas.webp)Атлас: сборка и контрпики→](https://boostmlbb.ru/heroes/atlas.html)
+
 ## Что меняет облик
 
 -   Новая внешность

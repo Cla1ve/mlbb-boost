@@ -27,6 +27,8 @@ Plunderous Pirate
 
 1 ноября 2018
 
+[![](/images/heroes/claude.webp)Клауд: сборка и контрпики→](https://boostmlbb.ru/heroes/claude.html)
+
 ## Что меняет облик
 
 -   Новая внешность

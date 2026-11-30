@@ -27,6 +27,8 @@ Pixel Blast
 
 5 февраля 2021
 
+[![](/images/heroes/wanwan.webp)Ванван: сборка и контрпики→](https://boostmlbb.ru/heroes/wanwan.html)
+
 ## Что меняет облик
 
 -   Новая внешность

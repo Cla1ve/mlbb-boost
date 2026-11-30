@@ -1,6 +1,6 @@
 ---
 title: "Kung Fu Panda Akai skin MLBB: price and how to get | MLBB Boost"
-description: "Akai Kung Fu Panda skin in Mobile Legends: Grand class, Kung Fu Panda series, released 2022. Released in the MLBB × Kung Fu Panda event."
+description: "Akai Kung Fu Panda skin in Mobile Legends: Grand class, Kung Fu Panda series, released on 2022. Released in the MLBB × Kung Fu Panda event."
 canonical: https://boostmlbb.ru/en/skins/akai/kung-fu-panda.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Kung Fu Panda event.
 Released
 
 2022
+
+[![](/images/heroes/akai.webp)Akai build and counters→](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## What the skin changes
 

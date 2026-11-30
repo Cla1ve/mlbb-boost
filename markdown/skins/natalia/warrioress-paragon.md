@@ -1,5 +1,5 @@
 ---
-title: "Образцовая воительница (Warrioress Paragon) — скин Натальи в MLBB | MLBB Boost"
+title: "Образцовая воительница (Warrioress Paragon) — скин Натальи в MLBB"
 description: "Скин Натальи «Образцовая воительница» (Warrioress Paragon) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел 31 июля 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/natalia/warrioress-paragon.html
 language: ru
@@ -26,6 +26,8 @@ Warrioress Paragon
 Вышел
 
 31 июля 2024
+
+[![](/images/heroes/natalia.webp)Наталья: сборка и контрпики→](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Что меняет облик
 

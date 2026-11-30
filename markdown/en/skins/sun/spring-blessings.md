@@ -1,6 +1,6 @@
 ---
 title: "Spring Blessings Sun skin MLBB: price and how to get | MLBB Boost"
-description: "Sun Spring Blessings skin in Mobile Legends: Deluxe class, Lunar Festival series, released 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Sun Spring Blessings skin in Mobile Legends: Deluxe class, Lunar Festival series, released on 2022. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/sun/spring-blessings.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 2022
+
+[![](/images/heroes/sun.webp)Sun build and counters→](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## What the skin changes
 

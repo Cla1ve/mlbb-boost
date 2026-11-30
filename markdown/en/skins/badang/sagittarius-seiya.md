@@ -1,6 +1,6 @@
 ---
 title: "Sagittarius Seiya Badang skin MLBB: price and how to get | MLBB Boost"
-description: "Badang Sagittarius Seiya skin in Mobile Legends: Grand class, Saint Seiya series, released 24 October 2022. Released in the MLBB × Saint Seiya event."
+description: "Badang Sagittarius Seiya skin in Mobile Legends: Grand class, Saint Seiya series, released on 24 October 2022. Released in the MLBB × Saint Seiya event."
 canonical: https://boostmlbb.ru/en/skins/badang/sagittarius-seiya.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the MLBB × Saint Seiya event.
 Released
 
 24 October 2022
+
+[![](/images/heroes/badang.webp)Badang build and counters→](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## What the skin changes
 

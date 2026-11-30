@@ -1,5 +1,5 @@
 ---
-title: "Рождественский карнавал (Christmas Carnival) — скин Ланселота в MLBB | MLBB Boost"
+title: "Рождественский карнавал (Christmas Carnival) — скин Ланселота в MLBB"
 description: "Скин Ланселота «Рождественский карнавал» (Christmas Carnival) в Mobile Legends: класс исключительный, серия «Рождественский», вышел 2 июня 2018. Цена на старте: 749 алмазов. Сейчас в магазине не продаётся, возвращается только в событиях."
 canonical: https://boostmlbb.ru/skins/lancelot/christmas-carnival.html
 language: ru
@@ -30,6 +30,8 @@ Christmas Carnival
 Вышел
 
 2 июня 2018
+
+[![](/images/heroes/lancelot.webp)Ланселот: сборка и контрпики→](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Что меняет облик
 

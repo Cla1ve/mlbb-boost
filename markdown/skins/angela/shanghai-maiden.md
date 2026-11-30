@@ -27,6 +27,8 @@ Shanghai Maiden
 
 1 июля 2018
 
+[![](/images/heroes/angela.webp)Ангела: сборка и контрпики→](https://boostmlbb.ru/heroes/angela.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Corrosion Scythe MLBB: 2,050 gold, recipe and effect | MLBB Boost"
-description: "Corrosion Scythe in Mobile Legends: +30 Physical Attack, +5% Movement Speed, +30% Attack Speed. Unique passive Corrosion. Builds from Regular Spear and Swift Crossbow. Built by Masha, Freya and Obsidia."
+description: "Corrosion Scythe in Mobile Legends: 2,050 gold, +30 Physical Attack, +5% Movement Speed, +30% Attack Speed. Builds from Regular Spear and Swift Crossbow."
 canonical: https://boostmlbb.ru/en/items/corrosion-scythe.html
 language: en
 ---

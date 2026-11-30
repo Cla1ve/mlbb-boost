@@ -1,6 +1,6 @@
 ---
 title: "Captain Thorns Miya skin MLBB: price and how to get | MLBB Boost"
-description: "Miya Captain Thorns skin in Mobile Legends: Exceptional class, StarLight series, released 1 February 2017. StarLight reward for February 2017."
+description: "Miya Captain Thorns skin in Mobile Legends: Exceptional class, StarLight series, released on 1 February 2017. StarLight reward for February 2017."
 canonical: https://boostmlbb.ru/en/skins/miya/captain-thorns.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for February 2017.
 Released
 
 1 February 2017
+
+[![](/images/heroes/miya.webp)Miya build and counters→](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## All Miya skins [13](https://boostmlbb.ru/en/skins/miya.html)
 

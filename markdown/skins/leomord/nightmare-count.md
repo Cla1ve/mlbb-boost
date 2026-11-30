@@ -31,6 +31,8 @@ Nightmare Count
 
 3 июня 2025
 
+[![](/images/heroes/leomord.webp)Леоморд: сборка и контрпики→](https://boostmlbb.ru/heroes/leomord.html)
+
 ## Что меняет облик
 
 -   Новая внешность

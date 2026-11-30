@@ -1,6 +1,6 @@
 ---
 title: "Galactic Marshal Tigreal skin MLBB: price and how to get | MLBB Boost"
-description: "Tigreal Galactic Marshal skin in Mobile Legends: Exceptional class, StarLight series, released 1 June 2022. StarLight reward for June 2022."
+description: "Tigreal Galactic Marshal skin in Mobile Legends: Exceptional class, StarLight series, released on 1 June 2022. StarLight reward for June 2022."
 canonical: https://boostmlbb.ru/en/skins/tigreal/galactic-marshal.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for June 2022.
 Released
 
 1 June 2022
+
+[![](/images/heroes/tigreal.webp)Tigreal build and counters→](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## What the skin changes
 

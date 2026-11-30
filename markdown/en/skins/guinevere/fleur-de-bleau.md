@@ -1,6 +1,6 @@
 ---
 title: "Fleur de Bleau Guinevere skin MLBB: price and how to get | MLBB Boost"
-description: "Guinevere Fleur de Bleau skin in Mobile Legends: Common class, released 21 February 2019. Sold in the skin shop for 269 diamonds."
+description: "Guinevere Fleur de Bleau skin in Mobile Legends: Common class, released on 21 February 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/guinevere/fleur-de-bleau.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 21 February 2019
+
+[![](/images/heroes/guinevere.webp)Guinevere build and counters→](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## What the skin changes
 

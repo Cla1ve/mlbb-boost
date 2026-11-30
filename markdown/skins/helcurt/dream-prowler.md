@@ -27,6 +27,8 @@ Dream Prowler
 
 1 июня 2024
 
+[![](/images/heroes/helcurt.webp)Хелкарт: сборка и контрпики→](https://boostmlbb.ru/heroes/helcurt.html)
+
 ## Что меняет облик
 
 -   Новая внешность

@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Streak Ixia skin MLBB: price and how to get | MLBB Boost"
-description: "Ixia Dynamic Streak skin in Mobile Legends: Exceptional class, StarLight series, released 1 March 2024. StarLight reward for March 2024."
+description: "Ixia Dynamic Streak skin in Mobile Legends: Exceptional class, StarLight series, released on 1 March 2024. StarLight reward for March 2024."
 canonical: https://boostmlbb.ru/en/skins/ixia/dynamic-streak.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for March 2024.
 Released
 
 1 March 2024
+
+[![](/images/heroes/ixia.webp)Ixia build and counters→](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## What the skin changes
 

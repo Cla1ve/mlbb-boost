@@ -1,6 +1,6 @@
 ---
 title: "Rakshesha Hanabi skin MLBB: price and how to get | MLBB Boost"
-description: "Hanabi Rakshesha skin in Mobile Legends: Exquisite class, Luckybox series, released 3 January 2020. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
+description: "Hanabi Rakshesha skin in Mobile Legends: Exquisite class, Luckybox series, released on 3 January 2020. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hanabi/rakshesha.html
 language: en
 ---
@@ -24,6 +24,8 @@ Came out of Lucky Boxes in events. Limited skins come back in event draws from t
 Released
 
 3 January 2020
+
+[![](/images/heroes/hanabi.webp)Hanabi build and counters→](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## What the skin changes
 

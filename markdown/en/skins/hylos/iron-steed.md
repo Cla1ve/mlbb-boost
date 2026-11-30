@@ -1,6 +1,6 @@
 ---
 title: "Iron Steed Hylos skin MLBB: price and how to get | MLBB Boost"
-description: "Hylos Iron Steed skin in Mobile Legends: Deluxe class, Epic series, released 9 October 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Hylos Iron Steed skin in Mobile Legends: Deluxe class, Epic series, released on 9 October 2021. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/hylos/iron-steed.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 9 October 2021
+
+[![](/images/heroes/hylos.webp)Hylos build and counters→](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## What the skin changes
 

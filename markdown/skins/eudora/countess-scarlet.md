@@ -1,6 +1,6 @@
 ---
 title: "Графиня Скарлет (Countess Scarlet) — скин Эйдоры в MLBB | MLBB Boost"
-description: "Скин Эйдоры «Графиня Скарлет» (Countess Scarlet) в Mobile Legends: класс обычный, серия «Сезон 16», вышел 2020 год. Награда за рейтинговый сезон 16."
+description: "Скин Эйдоры «Графиня Скарлет» (Countess Scarlet) в Mobile Legends: класс обычный, серия «Сезон 16», вышел в 2020 году. Награда за рейтинговый сезон 16."
 canonical: https://boostmlbb.ru/skins/eudora/countess-scarlet.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Countess Scarlet
 Вышел
 
 2020 год
+
+[![](/images/heroes/eudora.webp)Эйдора: сборка и контрпики→](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Что меняет облик
 

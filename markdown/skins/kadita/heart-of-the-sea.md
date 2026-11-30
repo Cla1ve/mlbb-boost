@@ -31,6 +31,8 @@ Heart of the Sea
 
 3 июля 2024
 
+[![](/images/heroes/kadita.webp)Кадита: сборка и контрпики→](https://boostmlbb.ru/heroes/kadita.html)
+
 ## Что меняет облик
 
 -   Новая внешность

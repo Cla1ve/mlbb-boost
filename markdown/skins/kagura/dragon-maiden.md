@@ -1,6 +1,6 @@
 ---
 title: "Дева дракона (Dragon Maiden) — скин Кагуры в MLBB | MLBB Boost"
-description: "Скин Кагуры «Дева дракона» (Dragon Maiden) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел 2018 год. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
+description: "Скин Кагуры «Дева дракона» (Dragon Maiden) в Mobile Legends: класс изысканный, серия «Ящик удачи», вышел в 2018 году. Выпадал из ящиков удачи в событиях. Ограниченные облики иногда возвращаются в розыгрышах событий."
 canonical: https://boostmlbb.ru/skins/kagura/dragon-maiden.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Dragon Maiden
 Вышел
 
 2018 год
+
+[![](/images/heroes/kagura.webp)Кагура: сборка и контрпики→](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Что меняет облик
 

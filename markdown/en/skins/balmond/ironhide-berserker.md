@@ -1,5 +1,5 @@
 ---
-title: "Ironhide Berserker Balmond skin MLBB: price and how to get | MLBB Boost"
+title: "Ironhide Berserker Balmond skin MLBB: price and how to get"
 description: "Balmond Ironhide Berserker skin in Mobile Legends: Common class, Season 39 series. Ranked Season 39 reward."
 canonical: https://boostmlbb.ru/en/skins/balmond/ironhide-berserker.html
 language: en
@@ -20,6 +20,8 @@ CommonSeason 39Limited
 How to get
 
 Ranked Season 39 reward.
+
+[![](/images/heroes/balmond.webp)Balmond build and counters→](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Street Hype Bruno skin MLBB: price and how to get | MLBB Boost"
-description: "Bruno Street Hype skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2024. StarLight reward for January 2024."
+description: "Bruno Street Hype skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2024. StarLight reward for January 2024."
 canonical: https://boostmlbb.ru/en/skins/bruno/street-hype.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2024.
 Released
 
 1 January 2024
+
+[![](/images/heroes/bruno.webp)Bruno build and counters→](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ## What the skin changes
 

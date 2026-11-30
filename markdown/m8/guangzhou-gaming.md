@@ -1,6 +1,6 @@
 ---
 title: "Guangzhou Gaming MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Guangzhou Gaming на M8 по Mobile Legends: состав (Modi, ReCall, Wolf, Canoneo, xYing), расписание и результаты матчей, любимые герои по линиям, титулы — MCT EA x ACL 2026, MLBB China Masters Season 2."
+description: "Guangzhou Gaming на M8 по Mobile Legends: состав (Modi, ReCall, Wolf, Canoneo, xYing), расписание и результаты матчей, любимые герои по линиям, титул — MCT EA x ACL 2026."
 canonical: https://boostmlbb.ru/m8/guangzhou-gaming.html
 language: ru
 ---

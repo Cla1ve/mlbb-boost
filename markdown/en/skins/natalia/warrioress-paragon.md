@@ -1,6 +1,6 @@
 ---
-title: "Warrioress Paragon Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Warrioress Paragon skin in Mobile Legends: Exquisite class, Collector series, released 31 July 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
+title: "Warrioress Paragon Natalia skin MLBB: price and how to get"
+description: "Natalia Warrioress Paragon skin in Mobile Legends: Exquisite class, Collector series, released on 31 July 2024. The top prize of a Collector event draw, paid with diamonds. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/natalia/warrioress-paragon.html
 language: en
 ---
@@ -24,6 +24,8 @@ The top prize of a Collector event draw, paid with diamonds. Limited skins come 
 Released
 
 31 July 2024
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

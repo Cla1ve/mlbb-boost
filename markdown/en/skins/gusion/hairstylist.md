@@ -1,6 +1,6 @@
 ---
 title: "Hairstylist Gusion skin MLBB: price and how to get | MLBB Boost"
-description: "Gusion Hairstylist skin in Mobile Legends: Common class, Elite series, released August 2018. Sold in the skin shop for 599 diamonds."
+description: "Gusion Hairstylist skin in Mobile Legends: Common class, Elite series, released in August 2018. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gusion/hairstylist.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 August 2018
+
+[![](/images/heroes/gusion.webp)Gusion build and counters→](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## What the skin changes
 

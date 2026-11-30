@@ -1,6 +1,6 @@
 ---
 title: "Dragon Queen Karrie skin MLBB: price and how to get | MLBB Boost"
-description: "Karrie Dragon Queen skin in Mobile Legends: Exceptional class, StarLight series, released 1 January 2018. StarLight reward for January 2018."
+description: "Karrie Dragon Queen skin in Mobile Legends: Exceptional class, StarLight series, released on 1 January 2018. StarLight reward for January 2018."
 canonical: https://boostmlbb.ru/en/skins/karrie/dragon-queen.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for January 2018.
 Released
 
 1 January 2018
+
+[![](/images/heroes/karrie.webp)Karrie build and counters→](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ## What the skin changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Mistbender Nana Nana skin MLBB: price and how to get | MLBB Boost"
-description: "Nana Mistbender Nana skin in Mobile Legends: Grand class, Mistbenders series, released 9 December 2023. Released in the Mistbenders event. Limited skins come back in event draws from time to time."
+description: "Nana Mistbender Nana skin in Mobile Legends: Grand class, Mistbenders series, released on 9 December 2023. Released in the Mistbenders event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/nana/mistbender-nana.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the Mistbenders event. Limited skins come back in event draws from t
 Released
 
 9 December 2023
+
+[![](/images/heroes/nana.webp)Nana build and counters→](https://boostmlbb.ru/en/heroes/nana.html)
 
 ## What the skin changes
 

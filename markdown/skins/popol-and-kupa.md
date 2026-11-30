@@ -1,5 +1,5 @@
 ---
-title: "Скины Пополя и Купы MLBB: все 6 скинов, цены и как получить | MLBB Boost"
+title: "Скины Пополя и Купы MLBB: все 6 скинов, цены и как получить"
 description: "Все скины Пополя и Купы (Popol and Kupa) в Mobile Legends: Протоохотник (Proto Hunter), Дух кисти (Spirit of the Brush), Возмутители спокойствия (Trouble Makers) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/popol-and-kupa.html
 language: ru

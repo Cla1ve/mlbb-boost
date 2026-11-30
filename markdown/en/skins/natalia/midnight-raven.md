@@ -1,6 +1,6 @@
 ---
 title: "Midnight Raven Natalia skin MLBB: price and how to get | MLBB Boost"
-description: "Natalia Midnight Raven skin in Mobile Legends: Exceptional class, Special series, released 2018. Sold in the skin shop for 749 diamonds."
+description: "Natalia Midnight Raven skin in Mobile Legends: Exceptional class, Special series, released on 2018. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/natalia/midnight-raven.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2018
+
+[![](/images/heroes/natalia.webp)Natalia build and counters→](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## What the skin changes
 

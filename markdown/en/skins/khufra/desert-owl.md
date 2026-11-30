@@ -1,6 +1,6 @@
 ---
 title: "Desert Owl Khufra skin MLBB: price and how to get | MLBB Boost"
-description: "Khufra Desert Owl skin in Mobile Legends: Common class, released 12 March 2019. Sold in the skin shop for 269 diamonds."
+description: "Khufra Desert Owl skin in Mobile Legends: Common class, released on 12 March 2019. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/khufra/desert-owl.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 12 March 2019
+
+[![](/images/heroes/khufra.webp)Khufra build and counters→](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## What the skin changes
 

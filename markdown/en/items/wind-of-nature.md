@@ -1,6 +1,6 @@
 ---
 title: "Wind of Nature MLBB: 1,910 gold, recipe and effect | MLBB Boost"
-description: "Wind of Nature in Mobile Legends: +30 Physical Attack, +20% Attack Speed, +10% Lifesteal. Active Wind Chant. Builds from Regular Spear and Vampire Mallet. Built by Wanwan."
+description: "Wind of Nature in Mobile Legends: 1,910 gold, +30 Physical Attack, +20% Attack Speed, +10% Lifesteal. Builds from Regular Spear and Vampire Mallet. Built by Wanwan."
 canonical: https://boostmlbb.ru/en/items/wind-of-nature.html
 language: en
 ---

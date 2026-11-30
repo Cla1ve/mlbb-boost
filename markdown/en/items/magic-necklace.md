@@ -1,6 +1,6 @@
 ---
 title: "Magic Necklace MLBB: 120 gold, recipe and effect | MLBB Boost"
-description: "Magic Necklace in Mobile Legends: +2 Mana Regen."
+description: "Magic Necklace in Mobile Legends: 120 gold, +2 Mana Regen. Builds into Enchanted Talisman, Azure Blade, Tome of Evil and 1 more."
 canonical: https://boostmlbb.ru/en/items/magic-necklace.html
 language: en
 ---

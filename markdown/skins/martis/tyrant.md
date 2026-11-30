@@ -1,6 +1,6 @@
 ---
 title: "Тиран (Tyrant) — скин Мартиса в MLBB | MLBB Boost"
-description: "Скин Мартиса «Тиран» (Tyrant) в Mobile Legends: класс обычный, вышел февраль 2018. Продаётся в магазине обликов за 269 алмазов."
+description: "Скин Мартиса «Тиран» (Tyrant) в Mobile Legends: класс обычный, вышел в феврале 2018. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/martis/tyrant.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Tyrant
 Вышел
 
 февраль 2018
+
+[![](/images/heroes/martis.webp)Мартис: сборка и контрпики→](https://boostmlbb.ru/heroes/martis.html)
 
 ## Что меняет облик
 

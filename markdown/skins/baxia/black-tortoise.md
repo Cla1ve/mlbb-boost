@@ -27,6 +27,8 @@ Black Tortoise
 
 23 сентября 2023
 
+[![](/images/heroes/baxia.webp)Баксий: сборка и контрпики→](https://boostmlbb.ru/heroes/baxia.html)
+
 ## Что меняет облик
 
 -   Новая внешность

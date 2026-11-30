@@ -27,6 +27,8 @@ Abyssal Reaper
 
 3 апреля 2025
 
+[![](/images/heroes/thamuz.webp)Тамуз: сборка и контрпики→](https://boostmlbb.ru/heroes/thamuz.html)
+
 ## Что меняет облик
 
 -   Новая внешность

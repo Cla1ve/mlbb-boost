@@ -31,6 +31,8 @@ Lucent Beacon
 
 31 мая 2017
 
+[![](/images/heroes/vexana.webp)Вексана: сборка и контрпики→](https://boostmlbb.ru/heroes/vexana.html)
+
 ## Что меняет облик
 
 -   Бонус к характеристикам

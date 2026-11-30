@@ -27,6 +27,8 @@ Combat Maiden
 
 1 февраля 2020
 
+[![](/images/heroes/masha.webp)Маша: сборка и контрпики→](https://boostmlbb.ru/heroes/masha.html)
+
 ## Что меняет облик
 
 -   Новая внешность

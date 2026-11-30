@@ -1,6 +1,6 @@
 ---
 title: "Генерал Роза (General Rosa) — скин Лесли в MLBB | MLBB Boost"
-description: "Скин Лесли «Генерал Роза» (General Rosa) в Mobile Legends: класс обычный, серия «Элитный», вышел 2018 год. Продаётся в магазине обликов за 599 алмазов."
+description: "Скин Лесли «Генерал Роза» (General Rosa) в Mobile Legends: класс обычный, серия «Элитный», вышел в 2018 году. Продаётся в магазине обликов за 599 алмазов."
 canonical: https://boostmlbb.ru/skins/lesley/general-rosa.html
 language: ru
 ---
@@ -30,6 +30,8 @@ General Rosa
 Вышел
 
 2018 год
+
+[![](/images/heroes/lesley.webp)Лесли: сборка и контрпики→](https://boostmlbb.ru/heroes/lesley.html)
 
 ## Что меняет облик
 

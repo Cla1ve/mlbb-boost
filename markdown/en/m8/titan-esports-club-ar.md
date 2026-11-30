@@ -1,5 +1,5 @@
 ---
-title: "Titan Esports Club AR MLBB: roster, M8 matches and results | MLBB Boost"
+title: "Titan Esports Club AR MLBB: roster, M8 matches and results"
 description: "Titan Esports Club AR at M8, the Mobile Legends world championship: roster (Alpho, Throwboy, Sanz, Quanok, Venox), match schedule and results, most picked heroes by lane."
 canonical: https://boostmlbb.ru/en/m8/titan-esports-club-ar.html
 language: en

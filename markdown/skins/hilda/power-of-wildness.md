@@ -1,5 +1,5 @@
 ---
-title: "Сила дикой природы (Power of Wildness) — скин Хильды в MLBB | MLBB Boost"
+title: "Сила дикой природы (Power of Wildness) — скин Хильды в MLBB"
 description: "Скин Хильды «Сила дикой природы» (Power of Wildness) в Mobile Legends: класс обычный, вышел 18 апреля 2017. Продаётся в магазине обликов за 269 алмазов."
 canonical: https://boostmlbb.ru/skins/hilda/power-of-wildness.html
 language: ru
@@ -30,6 +30,8 @@ Power of Wildness
 Вышел
 
 18 апреля 2017
+
+[![](/images/heroes/hilda.webp)Хильда: сборка и контрпики→](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Что меняет облик
 

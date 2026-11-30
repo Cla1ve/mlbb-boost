@@ -1,6 +1,6 @@
 ---
 title: "Теневое знамение (Shadow Omen) — скин Клинта в MLBB | MLBB Boost"
-description: "Скин Клинта «Теневое знамение» (Shadow Omen) в Mobile Legends: класс делюкс, серия «Чемпионат мира M2», вышел 2020 год. Награда пропуска M2."
+description: "Скин Клинта «Теневое знамение» (Shadow Omen) в Mobile Legends: класс делюкс, серия «Чемпионат мира M2», вышел в 2020 году. Награда пропуска M2."
 canonical: https://boostmlbb.ru/skins/clint/shadow-omen.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Shadow Omen
 Вышел
 
 2020 год
+
+[![](/images/heroes/clint.webp)Клинт: сборка и контрпики→](https://boostmlbb.ru/heroes/clint.html)
 
 ## Что меняет облик
 

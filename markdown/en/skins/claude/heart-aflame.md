@@ -1,6 +1,6 @@
 ---
 title: "Heart Aflame Claude skin MLBB: price and how to get | MLBB Boost"
-description: "Claude Heart Aflame skin in Mobile Legends: Deluxe class, Valentine series, released 16 March 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
+description: "Claude Heart Aflame skin in Mobile Legends: Deluxe class, Valentine series, released on 16 March 2024. Released in the skin shop during an event. Limited skins come back in event draws from time to time."
 canonical: https://boostmlbb.ru/en/skins/claude/heart-aflame.html
 language: en
 ---
@@ -24,6 +24,8 @@ Released in the skin shop during an event. Limited skins come back in event draw
 Released
 
 16 March 2024
+
+[![](/images/heroes/claude.webp)Claude build and counters→](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## What the skin changes
 

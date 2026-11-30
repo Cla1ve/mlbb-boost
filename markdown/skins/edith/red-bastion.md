@@ -1,6 +1,6 @@
 ---
 title: "Красный бастион (Red Bastion) — скин Эдит в MLBB | MLBB Boost"
-description: "Скин Эдит «Красный бастион» (Red Bastion) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел апрель 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
+description: "Скин Эдит «Красный бастион» (Red Bastion) в Mobile Legends: класс изысканный, серия «Коллекционный», вышел в апреле 2024. Главный приз розыгрыша в коллекционном событии, попытки покупаются за алмазы."
 canonical: https://boostmlbb.ru/skins/edith/red-bastion.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Red Bastion
 Вышел
 
 апрель 2024
+
+[![](/images/heroes/edith.webp)Эдит: сборка и контрпики→](https://boostmlbb.ru/heroes/edith.html)
 
 ## Что меняет облик
 

@@ -1,6 +1,6 @@
 ---
 title: "Dream Groove Mathilda skin MLBB: price and how to get | MLBB Boost"
-description: "Mathilda Dream Groove skin in Mobile Legends: Exceptional class, MPL series, released 24 February 2022. Sold in the skin shop for 749 diamonds."
+description: "Mathilda Dream Groove skin in Mobile Legends: Exceptional class, MPL series, released on 24 February 2022. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/mathilda/dream-groove.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 24 February 2022
+
+[![](/images/heroes/mathilda.webp)Mathilda build and counters→](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ## What the skin changes
 

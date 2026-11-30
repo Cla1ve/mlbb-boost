@@ -1,6 +1,6 @@
 ---
 title: "Смертельная поездка (Death Ride) — скин Джонсона в MLBB | MLBB Boost"
-description: "Скин Джонсона «Смертельная поездка» (Death Ride) в Mobile Legends: класс исключительный, серия «Особый», вышел 2021 год. Продаётся в магазине обликов за 40 камней удачи."
+description: "Скин Джонсона «Смертельная поездка» (Death Ride) в Mobile Legends: класс исключительный, серия «Особый», вышел в 2021 году. Продаётся в магазине обликов за 40 камней удачи."
 canonical: https://boostmlbb.ru/skins/johnson/death-ride.html
 language: ru
 ---
@@ -30,6 +30,8 @@ Death Ride
 Вышел
 
 2021 год
+
+[![](/images/heroes/johnson.webp)Джонсон: сборка и контрпики→](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Что меняет облик
 

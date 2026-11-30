@@ -1,6 +1,6 @@
 ---
-title: "Jewel Connoisseur Fredrinn skin MLBB: price and how to get | MLBB Boost"
-description: "Fredrinn Jewel Connoisseur skin in Mobile Legends: Common class, Elite series, released 2023. Sold in the skin shop for 599 diamonds."
+title: "Jewel Connoisseur Fredrinn skin MLBB: price and how to get"
+description: "Fredrinn Jewel Connoisseur skin in Mobile Legends: Common class, Elite series, released on 2023. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/fredrinn/jewel-connoisseur.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 2023
+
+[![](/images/heroes/fredrinn.webp)Fredrinn build and counters→](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## What the skin changes
 

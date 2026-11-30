@@ -1,6 +1,6 @@
 ---
-title: "Biological Weapon Hayabusa skin MLBB: price and how to get | MLBB Boost"
-description: "Hayabusa Biological Weapon skin in Mobile Legends: Exceptional class, StarLight series, released 1 July 2020. StarLight reward for July 2020."
+title: "Biological Weapon Hayabusa skin MLBB: price and how to get"
+description: "Hayabusa Biological Weapon skin in Mobile Legends: Exceptional class, StarLight series, released on 1 July 2020. StarLight reward for July 2020."
 canonical: https://boostmlbb.ru/en/skins/hayabusa/biological-weapon.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for July 2020.
 Released
 
 1 July 2020
+
+[![](/images/heroes/hayabusa.webp)Hayabusa build and counters→](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## What the skin changes
 

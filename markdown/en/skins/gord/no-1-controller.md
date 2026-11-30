@@ -1,6 +1,6 @@
 ---
 title: "No.1 Controller Gord skin MLBB: price and how to get | MLBB Boost"
-description: "Gord No.1 Controller skin in Mobile Legends: Exquisite class, Annual StarLight series, released 2019. StarLight Fest 2019 event."
+description: "Gord No.1 Controller skin in Mobile Legends: Exquisite class, Annual StarLight series, released on 2019. StarLight Fest 2019 event."
 canonical: https://boostmlbb.ru/en/skins/gord/no-1-controller.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight Fest 2019 event.
 Released
 
 2019
+
+[![](/images/heroes/gord.webp)Gord build and counters→](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## What the skin changes
 

@@ -27,6 +27,8 @@ Cosmic Dragon
 
 20 ноября 2023
 
+[![](/images/heroes/yu-zhong.webp)Чонг: сборка и контрпики→](https://boostmlbb.ru/heroes/yu-zhong.html)
+
 ## Что меняет облик
 
 -   Новая внешность

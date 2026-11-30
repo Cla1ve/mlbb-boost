@@ -1,6 +1,6 @@
 ---
 title: "Broken Heart MLBB: recipe and effect | MLBB Boost"
-description: "Broken Heart in Mobile Legends. Unique passive Heart Broken."
+description: "Broken Heart in Mobile Legends is a special item for Carmilla."
 canonical: https://boostmlbb.ru/en/items/broken-heart.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Broken Heart
 
-[Movement](https://boostmlbb.ru/en/items/#movement)Special item[Hero Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
+[Movement](https://boostmlbb.ru/en/items/#movement)Special item[Carmilla only](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 Price
 

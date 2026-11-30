@@ -1,6 +1,6 @@
 ---
 title: "Ruins Scavenger Dyrroth skin MLBB: price and how to get | MLBB Boost"
-description: "Dyrroth Ruins Scavenger skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2019. StarLight reward for December 2019."
+description: "Dyrroth Ruins Scavenger skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2019. StarLight reward for December 2019."
 canonical: https://boostmlbb.ru/en/skins/dyrroth/ruins-scavenger.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2019.
 Released
 
 1 December 2019
+
+[![](/images/heroes/dyrroth.webp)Dyrroth build and counters→](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## What the skin changes
 

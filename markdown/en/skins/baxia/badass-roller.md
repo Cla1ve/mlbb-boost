@@ -1,6 +1,6 @@
 ---
 title: "Badass Roller Baxia skin MLBB: price and how to get | MLBB Boost"
-description: "Baxia Badass Roller skin in Mobile Legends: Common class, Elite series, released July 2020. Sold in the skin shop for 599 diamonds."
+description: "Baxia Badass Roller skin in Mobile Legends: Common class, Elite series, released in July 2020. Sold in the skin shop for 599 diamonds."
 canonical: https://boostmlbb.ru/en/skins/baxia/badass-roller.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 July 2020
+
+[![](/images/heroes/baxia.webp)Baxia build and counters→](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## What the skin changes
 

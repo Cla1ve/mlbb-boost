@@ -27,6 +27,8 @@ Lady Crane
 
 3 апреля 2025
 
+[![](/images/heroes/guinevere.webp)Гвиневра: сборка и контрпики→](https://boostmlbb.ru/heroes/guinevere.html)
+
 ## Что меняет облик
 
 -   Новая внешность

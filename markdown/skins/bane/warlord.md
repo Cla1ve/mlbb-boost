@@ -1,6 +1,6 @@
 ---
 title: "Военачальник (Warlord) — скин Бэйна в MLBB | MLBB Boost"
-description: "Скин Бэйна «Военачальник» (Warlord) в Mobile Legends: класс обычный, серия «Сезон 11», вышел 2019 год. Награда за рейтинговый сезон 11."
+description: "Скин Бэйна «Военачальник» (Warlord) в Mobile Legends: класс обычный, серия «Сезон 11», вышел в 2019 году. Награда за рейтинговый сезон 11."
 canonical: https://boostmlbb.ru/skins/bane/warlord.html
 language: ru
 ---
@@ -26,6 +26,8 @@ Warlord
 Вышел
 
 2019 год
+
+[![](/images/heroes/bane.webp)Бэйн: сборка и контрпики→](https://boostmlbb.ru/heroes/bane.html)
 
 ## Что меняет облик
 

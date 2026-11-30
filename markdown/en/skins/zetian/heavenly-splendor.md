@@ -1,6 +1,6 @@
 ---
 title: "Heavenly Splendor Zetian skin MLBB: price and how to get | MLBB Boost"
-description: "Zetian Heavenly Splendor skin in Mobile Legends: Common class, released 18 June 2025. Sold in the skin shop for 269 diamonds."
+description: "Zetian Heavenly Splendor skin in Mobile Legends: Common class, released on 18 June 2025. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/zetian/heavenly-splendor.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 18 June 2025
+
+[![](/images/heroes/zetian.webp)Zetian build and counters→](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## What the skin changes
 

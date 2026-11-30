@@ -1,6 +1,6 @@
 ---
 title: "Mech Protector Uranus skin MLBB: price and how to get | MLBB Boost"
-description: "Uranus Mech Protector skin in Mobile Legends: Exceptional class, Rising series, released 1 April 2019. MLBB Rising Open reward."
+description: "Uranus Mech Protector skin in Mobile Legends: Exceptional class, Rising series, released on 1 April 2019. MLBB Rising Open reward."
 canonical: https://boostmlbb.ru/en/skins/uranus/mech-protector.html
 language: en
 ---
@@ -24,6 +24,8 @@ MLBB Rising Open reward.
 Released
 
 1 April 2019
+
+[![](/images/heroes/uranus.webp)Uranus build and counters→](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ## What the skin changes
 

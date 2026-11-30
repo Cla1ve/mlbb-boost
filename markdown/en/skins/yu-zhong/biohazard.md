@@ -1,6 +1,6 @@
 ---
 title: "Biohazard Yu Zhong skin MLBB: price and how to get | MLBB Boost"
-description: "Yu Zhong Biohazard skin in Mobile Legends: Exceptional class, StarLight series, released 1 December 2020. StarLight reward for December 2020."
+description: "Yu Zhong Biohazard skin in Mobile Legends: Exceptional class, StarLight series, released on 1 December 2020. StarLight reward for December 2020."
 canonical: https://boostmlbb.ru/en/skins/yu-zhong/biohazard.html
 language: en
 ---
@@ -24,6 +24,8 @@ StarLight reward for December 2020.
 Released
 
 1 December 2020
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong build and counters→](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## What the skin changes
 

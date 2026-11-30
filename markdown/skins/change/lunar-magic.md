@@ -27,6 +27,8 @@ Lunar Magic
 
 5 июня 2020
 
+[![](/images/heroes/change.webp)Чан'Э: сборка и контрпики→](https://boostmlbb.ru/heroes/change.html)
+
 ## Что меняет облик
 
 -   Новая внешность

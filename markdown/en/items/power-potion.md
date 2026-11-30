@@ -1,6 +1,6 @@
 ---
 title: "Power Potion MLBB: 1,500 gold, recipe and effect | MLBB Boost"
-description: "Power Potion in Mobile Legends. Unique passive Increase Power."
+description: "Power Potion in Mobile Legends: 1,500 gold. Unique passive Increase Power: upon purchase, grants 30 Physical Attack and 15% Lifesteal for 120s."
 canonical: https://boostmlbb.ru/en/items/power-potion.html
 language: en
 ---

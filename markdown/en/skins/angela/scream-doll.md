@@ -1,6 +1,6 @@
 ---
 title: "Scream Doll Angela skin MLBB: price and how to get | MLBB Boost"
-description: "Angela Scream Doll skin in Mobile Legends: Exceptional class, Halloween series, released October 2019. Sold in the skin shop for 749 diamonds."
+description: "Angela Scream Doll skin in Mobile Legends: Exceptional class, Halloween series, released in October 2019. Sold in the skin shop for 749 diamonds."
 canonical: https://boostmlbb.ru/en/skins/angela/scream-doll.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 October 2019
+
+[![](/images/heroes/angela.webp)Angela build and counters→](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## What the skin changes
 

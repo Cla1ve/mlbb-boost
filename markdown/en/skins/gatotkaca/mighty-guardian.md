@@ -1,6 +1,6 @@
 ---
 title: "Mighty Guardian Gatotkaca skin MLBB: price and how to get | MLBB Boost"
-description: "Gatotkaca Mighty Guardian skin in Mobile Legends: Common class, released 11 August 2017. Sold in the skin shop for 269 diamonds."
+description: "Gatotkaca Mighty Guardian skin in Mobile Legends: Common class, released on 11 August 2017. Sold in the skin shop for 269 diamonds."
 canonical: https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html
 language: en
 ---
@@ -28,6 +28,8 @@ Price
 Released
 
 11 August 2017
+
+[![](/images/heroes/gatotkaca.webp)Gatotkaca build and counters→](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## What the skin changes
 
