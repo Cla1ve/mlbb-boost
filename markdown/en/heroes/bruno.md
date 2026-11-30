@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.59% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.64% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#23**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#17**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Bruno build
 
@@ -393,7 +393,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Bruno
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Who Bruno counters
 
@@ -403,9 +403,9 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.0%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Harith+3.1%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.2%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/fanny.webp)Fanny+1.8%](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## Bruno skins
@@ -494,7 +494,7 @@ Bruno is no longer traveling these days, but he has never strayed from the path 
 
 Who counters Bruno in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Masha and Benedetta.
+Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Benedetta and Masha.
 
 How do you play Bruno?
 
@@ -502,7 +502,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-54.59% at Mythical Glory over the last 7 days and 53.88% across all ranks over 30 days, as of 28 November 2026.
+54.64% at Mythical Glory over the last 7 days and 53.89% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Bruno play?
 
@@ -510,11 +510,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #23 of 133 heroes and #3 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.6% of matches, 54.6% win rate. In professional games over the last month the hero is drafted in 37.0% of them.
+Tier A, #17 of 133 heroes and #2 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.6% of matches, 54.6% win rate. In professional games over the last month the hero is drafted in 50.4% of them.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.61% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.51% of matches.
 
 When was Bruno last changed?
 

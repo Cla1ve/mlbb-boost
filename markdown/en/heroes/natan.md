@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.38% win rate, tier C."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.37% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#94**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Natan build
 
@@ -326,10 +326,10 @@ Decreased the hero's mid-to-late game damage potential.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+4.6%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Diggie+4.5%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/baxia.webp)Baxia+2.6%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/fanny.webp)Fanny+2.0%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/faramis.webp)Faramis+1.8%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/fanny.webp)Fanny+1.9%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.7%](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## Natan skins
 
@@ -417,7 +417,7 @@ Level "Superposition" first and take the ultimate whenever it is available. Stro
 
 What is Natan’s win rate right now?
 
-51.38% at Mythical Glory over the last 7 days and 51.38% across all ranks over 30 days, as of 28 November 2026.
+51.37% at Mythical Glory over the last 7 days and 51.38% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Natan play?
 
@@ -425,11 +425,11 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier C, #93 of 133 heroes and #19 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 51.4% win rate. In professional games over the last month the hero is drafted in 1.0% of them.
+Tier C, #94 of 133 heroes and #19 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 51.4% win rate. In professional games over the last month the hero is drafted in 0.7% of them.
 
 What is the best build for Natan?
 
-A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 54.18% of matches.
+A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 54.05% of matches.
 
 When was Natan last changed?
 

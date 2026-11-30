@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 48,04% побед, тир B."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 48,00% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Арлотт
 
-B
+C
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -25,13 +25,13 @@ B
 
 Баны
 
-0,9%
+1,0%
 
 Мифическая слава, 7 дней
 
--   [**№63**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№18**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№72**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№16**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ B
 -   Рывок
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
@@ -80,7 +72,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Арлотта
 
@@ -390,14 +382,14 @@ B
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+5,1%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Бэйн+2,4%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/chip.webp)Чип+4,8%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,3%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/aulus.webp)Аулус+2,3%](https://boostmlbb.ru/heroes/aulus.html)
 -   [![](/images/heroes/alice.webp)Алиса+1,9%](https://boostmlbb.ru/heroes/alice.html)
 
@@ -501,7 +493,7 @@ B
 
 Какой процент побед у Арлотта сейчас?
 
-48,04% в Мифической славе за последние 7 дней и 47,46% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,00% в Мифической славе за последние 7 дней и 47,46% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -509,11 +501,11 @@ B
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир B, 63-е место из 133 героев и 18-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,9% матчей, 48,0% побед. В профессиональных матчах за месяц героя драфтуют в 12,5% катков.
+Тир C, 72-е место из 133 героев и 21-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 48,0% побед. В профессиональных матчах за месяц героя драфтуют в 6,9% катков.
 
 Какая сборка на Арлотта лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 56,05% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 56,08% матчей.
 
 Когда последний раз меняли Арлотта?
 

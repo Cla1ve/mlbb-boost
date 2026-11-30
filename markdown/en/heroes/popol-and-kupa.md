@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.02% win rate, tier C."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.15% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.0%
+49.1%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#112**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Control
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **54.0%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
-3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Popol and Kupa build
 
@@ -291,7 +283,7 @@ Cooldown **38 Mana Cost: 100 s**
 
 Popol and Kupa enter the Enraged state for 9s.
 
-During this time, Kupa turns into Alpha Wolf Form, immediately recovering full HP and gaining extra Max HP, while enhancing its other skills.
+During this time, Kupa turns into Alpha Wolf Form.
 
 ## Popol and Kupa patch history
 
@@ -393,10 +385,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/layla.webp)Layla+2.7%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Layla+2.5%](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.5%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/wanwan.webp)Wanwan+2.3%](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/granger.webp)Granger+2.3%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan+2.1%](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## Popol and Kupa skins
 
@@ -460,7 +452,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. St
 
 What is Popol and Kupa’s win rate right now?
 
-49.02% at Mythical Glory over the last 7 days and 51.38% across all ranks over 30 days, as of 28 November 2026.
+49.15% at Mythical Glory over the last 7 days and 51.25% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -468,11 +460,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier C, #111 of 133 heroes and #21 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.6% of matches, 49.0% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #112 of 133 heroes and #21 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 49.1% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Sea Halberd, Windtalker and Blade of Despair first win 52.91% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Sea Halberd, Windtalker and Blade of Despair first win 54.84% of matches.
 
 When was Popol and Kupa last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.18% win rate, tier B."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.20% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -30,9 +30,9 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#62**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#16**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#14**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#15**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#13**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.8%**![](/images/ranks/Epic.webp)Epic
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
 
@@ -315,8 +315,8 @@ Adjusted the hero to align with Mage Attributes adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+1.8%](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/angela.webp)Angela+1.7%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+1.7%](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+1.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Kadita skins
@@ -415,7 +415,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-51.18% at Mythical Glory over the last 7 days and 51.15% across all ranks over 30 days, as of 28 November 2026.
+51.20% at Mythical Glory over the last 7 days and 51.11% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Kadita play?
 
@@ -423,11 +423,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier B, #62 of 133 heroes and #12 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.9% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier B, #62 of 133 heroes and #13 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.9% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Kadita?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.56% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.53% of matches.
 
 When was Kadita last changed?
 

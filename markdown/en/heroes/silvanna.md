@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.34% win rate, tier C."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-50.3%
+50.4%
 
 Pick rate
 
-0.6%
+0.7%
 
 Ban rate
 
-0.7%
+0.8%
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#79**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -57,14 +57,6 @@ Mythical Glory, 7 days
 -   Initiator
 -   Magic Damage
 
-### Win rate by rank, 30 days
-
-1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.4%**![](/images/ranks/Legend.webp)Legend
-3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Silvanna[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Silvanna build
 
@@ -309,10 +301,10 @@ Silvanna has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hilda.webp)Hilda+2.7%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.6%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.1%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/hylos.webp)Hylos+2.1%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/johnson.webp)Johnson+2.0%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+2.0%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Silvanna skins
 
@@ -356,7 +348,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-50.34% at Mythical Glory over the last 7 days and 51.41% across all ranks over 30 days, as of 28 November 2026.
+50.39% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Silvanna play?
 
@@ -364,11 +356,11 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier C, #81 of 133 heroes and #23 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 50.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #79 of 133 heroes and #24 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.8% of matches, 50.4% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Silvanna?
 
-A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Feather of Heaven and Concentrated Energy first win 56.85% of matches.
+A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Feather of Heaven and Concentrated Energy first win 56.93% of matches.
 
 When was Silvanna last changed?
 

@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#15**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#2**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#3**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#1**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#20**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#5**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#3**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,14 +59,6 @@ Mythical Glory, 7 days
 -   Damage
 -   Magic Damage
 
-### Win rate by rank, 30 days
-
-1.  **48.7%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Kimmy[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
@@ -81,7 +73,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## Kimmy build
 
@@ -370,9 +362,9 @@ Adjusted the hero to align with Mage Attributes adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/estes.webp)Estes+2.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.1%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/ixia.webp)Ixia+1.7%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Kimmy skins
 
@@ -432,7 +424,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.11% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 28 November 2026.
+48.11% at Mythical Glory over the last 7 days and 48.48% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Kimmy play?
 
@@ -440,11 +432,11 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier A, #15 of 133 heroes and #3 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 48.1% win rate. In professional games over the last month the hero is drafted in 73.1% of them.
+Tier A, #20 of 133 heroes and #5 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 48.1% win rate. In professional games over the last month the hero is drafted in 61.5% of them.
 
 What is the best build for Kimmy?
 
-A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 53.78% of matches.
+A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 53.72% of matches.
 
 When was Kimmy last changed?
 

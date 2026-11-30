@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.77% win rate, tier C."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.81% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#127**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#126**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#44**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#27**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Chase
 -   Damage
 
-### Win rate by rank, 30 days
-
-1.  **47.2%**![](/images/ranks/Epic.webp)Epic
-2.  **46.8%**![](/images/ranks/Legend.webp)Legend
-3.  **46.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Zilong[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Zilong build
 
@@ -341,15 +333,15 @@ Improved Zilong's early and mid game combat ability.
 
 ### Who Zilong counters
 
-[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Zilong
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gloo.webp)Gloo+2.9%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/hilda.webp)Hilda+2.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.1%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.9%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Zilong skins
@@ -402,7 +394,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-44.77% at Mythical Glory over the last 7 days and 46.26% across all ranks over 30 days, as of 28 November 2026.
+44.81% at Mythical Glory over the last 7 days and 46.26% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Zilong play?
 
@@ -410,7 +402,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier C, #127 of 133 heroes and #44 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.3% of matches, 44.8% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #126 of 133 heroes and #44 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.3% of matches, 44.8% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Zilong?
 

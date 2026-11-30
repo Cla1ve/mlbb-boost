@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.62% win rate, tier B."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.66% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-47.6%
+47.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#38**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#10**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#8**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#34**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#7**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Push
 -   Damage
 
-### Win rate by rank, 30 days
-
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Lylia[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ## Lylia build
 
@@ -369,17 +361,13 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 [![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
-### Who Lylia counters
-
-[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
-
 ### Best teammates for Lylia
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+4.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+3.4%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+3.0%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Harley+2.4%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Lylia skins
@@ -428,7 +416,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.62% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 28 November 2026.
+47.66% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Lylia play?
 
@@ -436,11 +424,11 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier B, #38 of 133 heroes and #10 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 47.6% win rate. In professional games over the last month the hero is drafted in 37.3% of them.
+Tier B, #34 of 133 heroes and #9 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 47.7% win rate. In professional games over the last month the hero is drafted in 41.5% of them.
 
 What is the best build for Lylia?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.36% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.21% of matches.
 
 When was Lylia last changed?
 

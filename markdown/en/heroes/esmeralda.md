@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.66% win rate, tier A."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.71% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Regen
 -   Mixed Damage
 
-### Win rate by rank, 30 days
-
-1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
-3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.3%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Esmeralda[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## Esmeralda build
 
@@ -392,10 +384,10 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/nolan.webp)Nolan+1.3%](https://boostmlbb.ru/en/heroes/nolan.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.2%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/julian.webp)Julian+1.1%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/nolan.webp)Nolan+1.4%](https://boostmlbb.ru/en/heroes/nolan.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/julian.webp)Julian+1.2%](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## Esmeralda skins
 
@@ -431,7 +423,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.66% at Mythical Glory over the last 7 days and 47.07% across all ranks over 30 days, as of 28 November 2026.
+46.71% at Mythical Glory over the last 7 days and 47.08% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Esmeralda play?
 
@@ -439,11 +431,11 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier A, #13 of 133 heroes and #5 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.4% of matches, 46.7% win rate. In professional games over the last month the hero is drafted in 76.4% of them.
+Tier A, #13 of 133 heroes and #5 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.4% of matches, 46.7% win rate. In professional games over the last month the hero is drafted in 84.2% of them.
 
 What is the best build for Esmeralda?
 
-A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.42% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.35% of matches.
 
 When was Esmeralda last changed?
 

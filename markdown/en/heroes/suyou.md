@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.37% win rate, tier B."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.34% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.4%
+49.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-2.0%
+2.1%
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#8**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#29**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 
 -   Chase
 -   Burst
-
-### Win rate by rank, 30 days
-
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Suyou[All counters](https://boostmlbb.ru/#draft)
 
@@ -355,10 +347,10 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/harith.webp)Harith+1.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/granger.webp)Granger+1.1%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/harith.webp)Harith+1.1%](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## Suyou skins
 
@@ -420,7 +412,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.37% at Mythical Glory over the last 7 days and 49.67% across all ranks over 30 days, as of 28 November 2026.
+49.34% at Mythical Glory over the last 7 days and 49.66% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Suyou play?
 
@@ -428,11 +420,11 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier B, #27 of 133 heroes and #8 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.0% of matches, 49.4% win rate. In professional games over the last month the hero is drafted in 25.3% of them.
+Tier B, #29 of 133 heroes and #9 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.1% of matches, 49.3% win rate. In professional games over the last month the hero is drafted in 24.1% of them.
 
 What is the best build for Suyou?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Queen's Wings, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.46% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Queen's Wings, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.45% of matches.
 
 When was Suyou last changed?
 

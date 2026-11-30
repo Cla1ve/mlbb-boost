@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,08% побед, тир B."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,09% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№47**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -57,14 +57,6 @@ B
 -   Добивание
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Клинта[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
@@ -79,7 +71,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Клинта
 
@@ -440,10 +432,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+5,2%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Харит+5,3%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,3%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,4%](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Клинта
 
@@ -505,7 +497,7 @@ B
 
 Какой процент побед у Клинта сейчас?
 
-50,08% в Мифической славе за последние 7 дней и 50,23% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,09% в Мифической славе за последние 7 дней и 50,20% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -513,11 +505,11 @@ B
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир B, 41-е место из 133 героев и 5-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,4% матчей, 50,1% побед. В профессиональных матчах за месяц героя драфтуют в 22,1% катков.
+Тир B, 47-е место из 133 героев и 7-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,4% матчей, 50,1% побед. В профессиональных матчах за месяц героя драфтуют в 18,6% катков.
 
 Какая сборка на Клинта лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Бесконечная битва» и «Губительный пулемет» выигрывают 51,77% матчей.
+Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Бесконечная битва» и «Губительный пулемет» выигрывают 51,81% матчей.
 
 Когда последний раз меняли Клинта?
 

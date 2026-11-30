@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1332 Reviews
+1336 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1332 published reviews with screenshots
+1336 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,113 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1332 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1336 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+D
+
+Booster
+
+Dere
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+StartМифическая слава, 62⭐
+
+TargetМифическая слава, 72⭐
+
+спасибо 🫶🫶🫶
+
+HeroКагура
+
+Time4ч 51м после оплаты
+
+30 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2317)
+
+Z
+
+Booster
+
+Zwihsk
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+StartМифический бессмертный, 170⭐
+
+TargetМифический бессмертный, 285⭐
+
+Я очень доволен бустеров выполнил свою работу, сделал самый большой старик за все время моих заказов чему я благодарен, всем советую
+
+Time12д 14ч 20м после оплаты
+
+29 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2316)
+
+Z
+
+Booster
+
+zxc чикинтос
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+StartМифическая слава, 62⭐
+
+TargetМифический бессмертный, 100⭐
+
+все четко и быстро сделано
+
+Time23ч 57м после оплаты
+
+29 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2315)
+
+T
+
+Booster
+
+tomioka
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+StartМифический бессмертный, 125⭐
+
+TargetМифический бессмертный, 131⭐
+
+Спасибо за интересные игры в команде профессионалов против сильных соперников 😎
+
+Time2ч 43м после оплаты
+
+29 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2314)
 
 E
 
@@ -1534,109 +1640,3 @@ Time4ч 57м после оплаты
 2 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2172)
-
-Я
-
-Booster
-
-Ясик
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-StartМифическая слава, 84⭐
-
-TargetМифическая слава, 90⭐
-
-Все четко, спасибо Профи, знает свое дело Советую
-
-Time2ч 18м после оплаты
-
-2 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2171)
-
-M
-
-Booster
-
-Mitsu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-StartЛегенда V, 2⭐
-
-TargetЛегенда III, 1⭐
-
-спасибо, все супер + буду обращаться еще
-
-Heroджулик
-
-Time1ч 55м после оплаты
-
-1 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2169)
-
-T
-
-Booster
-
-tomioka
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-StartМифический бессмертный, 151⭐
-
-TargetМифический бессмертный, 157⭐
-
-Все сделали очень быстро и в приятной атмосфере
-
-Time2ч 21м после оплаты
-
-1 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2168)
-
-V
-
-Booster
-
-valetace
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-StartМифик, 13⭐
-
-TargetМифическая честь, 25⭐
-
-Качественно и быстро
-
-Time5ч 23м после оплаты
-
-1 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2167)

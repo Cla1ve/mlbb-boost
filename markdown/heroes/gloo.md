@@ -1,6 +1,6 @@
 ---
 title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,09% побед, тир A."
+description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,18% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
 ---
@@ -17,15 +17,15 @@ A
 
 Победы
 
-50,1%
+50,2%
 
 Выбор
 
-0,7%
+0,8%
 
 Баны
 
-34,8%
+34,6%
 
 Мифическая слава, 7 дней
 
@@ -58,21 +58,13 @@ A
 -   Регенерация
 -   Контроль
 
-### Победы по рангам, 30 дней
-
-1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Глу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
--   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ## Сборка на Глу
 
@@ -403,20 +395,20 @@ A
 
 ### Кто контрит Глу
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
 ### Кого контрит Глу
 
-[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### С кем Глу выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zilong.webp)Зилонг+2,9%](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,7%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+2,7%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,6%](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/aldous.webp)Алдос+2,5%](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/saber.webp)Сабер+2,3%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,3%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Глу
 
@@ -488,7 +480,7 @@ A
 
 Кто контрит Глу в MLBB?
 
-За последние 30 дней Глу чаще всего обыгрывают Эймон, Джонсон, Кусака, Чан'Э и Нана.
+За последние 30 дней Глу чаще всего обыгрывают Эймон, Джонсон, Кусака, Нана и Чан'Э.
 
 Как играть за Глу?
 
@@ -496,7 +488,7 @@ A
 
 Какой процент побед у Глу сейчас?
 
-50,09% в Мифической славе за последние 7 дней и 52,89% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,18% в Мифической славе за последние 7 дней и 52,79% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Глу?
 
@@ -504,7 +496,7 @@ A
 
 Стоит ли брать Глу в текущей мете?
 
-Тир A, 18-е место из 133 героев и 7-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 34,8% матчей, 50,1% побед. В профессиональных матчах за месяц героя драфтуют в 26,6% катков.
+Тир A, 18-е место из 133 героев и 7-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 34,6% матчей, 50,2% побед. В профессиональных матчах за месяц героя драфтуют в 22,1% катков.
 
 Какая сборка на Глу лучшая?
 

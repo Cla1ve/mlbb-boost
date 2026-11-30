@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.30% win rate, tier C."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.32% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -57,14 +57,6 @@ Mythical Glory, 7 days
 -   Finisher
 -   Damage
 
-### Win rate by rank, 30 days
-
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Layla[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Layla build
 
@@ -311,16 +303,16 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 ### Who Layla counters
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Layla
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Roger+2.2%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/harith.webp)Harith+1.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/franco.webp)Franco+1.5%](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+2.3%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Harith+1.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Layla skins
 
@@ -388,7 +380,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.30% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 28 November 2026.
+48.32% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Layla play?
 
@@ -400,7 +392,7 @@ Tier C, #80 of 133 heroes and #16 among marksmen. The tier counts how often the 
 
 What is the best build for Layla?
 
-A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Roar and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.85% of matches.
+A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Roar and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.74% of matches.
 
 When was Layla last changed?
 

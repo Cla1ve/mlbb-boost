@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.58% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.60% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.8%**![](/images/ranks/Epic.webp)Epic
+1.  **53.9%**![](/images/ranks/Epic.webp)Epic
 2.  **55.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Lolita build
 
@@ -306,16 +306,16 @@ To balance this, we've reduced the shield effect granted to allies.
 
 ### Who Lolita counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
 
 ### Best teammates for Lolita
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.2%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.0%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+1.9%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+2.0%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/kalea.webp)Kalea+1.9%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Lolita skins
 
@@ -419,7 +419,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Even 
 
 What is Lolita’s win rate right now?
 
-52.58% at Mythical Glory over the last 7 days and 53.32% across all ranks over 30 days, as of 28 November 2026.
+52.60% at Mythical Glory over the last 7 days and 53.33% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Lolita play?
 
@@ -431,7 +431,7 @@ Tier D, #122 of 133 heroes and #22 among tanks. The tier counts how often the he
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Chastise Pauldron and Guardian Helmet first win 58.35% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Chastise Pauldron and Guardian Helmet first win 58.55% of matches.
 
 When was Lolita last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 48,98% побед, тир B."
+description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 48,85% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-49,0%
+48,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ B
 
 Баны
 
-5,3%
+5,5%
 
 Мифическая слава, 7 дней
 
--   [**№64**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№61**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№15**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,21 +58,13 @@ B
 -   Добивание
 -   Магический урон
 
-### Победы по рангам, 30 дней
-
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Карину[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Карину
 
@@ -297,7 +289,7 @@ B
 
 ### Кто контрит Карину
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Кого контрит Карина
 
@@ -307,8 +299,8 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+1,9%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/joy.webp)Джой+1,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+1,9%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/chip.webp)Чип+1,8%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта+1,4%](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+1,1%](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -372,7 +364,7 @@ B
 
 Кто контрит Карину в MLBB?
 
-За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Линг, Марсель и Хелкарт.
+За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Линг, Хелкарт и Марсель.
 
 Как играть за Карину?
 
@@ -380,7 +372,7 @@ B
 
 Какой процент побед у Карины сейчас?
 
-48,98% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,85% в Мифической славе за последние 7 дней и 48,88% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -388,11 +380,11 @@ B
 
 Стоит ли брать Карину в текущей мете?
 
-Тир B, 64-е место из 133 героев и 14-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,3% матчей, 49,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 61-е место из 133 героев и 12-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,5% матчей, 48,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Карину лучшая?
 
-Полная сборка: «Прочные сапоги», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Крылья королевы» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,50% матчей.
+Полная сборка: «Прочные сапоги», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Крылья королевы» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,22% матчей.
 
 Когда последний раз меняли Карину?
 

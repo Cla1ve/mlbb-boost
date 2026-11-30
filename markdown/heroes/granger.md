@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 43,99% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,01% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -57,14 +57,6 @@ C
 -   Разрушительный урон
 -   Добивание
 
-### Победы по рангам, 30 дней
-
-1.  **43,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **41,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **41,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **41,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,4%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
@@ -79,7 +71,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Грейнджера
 
@@ -289,10 +281,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/baxia.webp)Баксий+8,7%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/floryn.webp)Флорин+5,8%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+3,4%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Баксий+8,6%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Флорин+5,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+4,8%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+3,3%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Скины Грейнджера
 
@@ -374,7 +366,7 @@ C
 
 Какой процент побед у Грейнджера сейчас?
 
-43,99% в Мифической славе за последние 7 дней и 42,92% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+44,01% в Мифической славе за последние 7 дней и 42,92% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -382,11 +374,11 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 91-е место из 133 героев и 18-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 44,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,6% катков.
+Тир C, 91-е место из 133 героев и 18-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 44,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,4% катков.
 
 Какая сборка на Грейнджера лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 46,25% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 46,50% матчей.
 
 Когда последний раз меняли Грейнджера?
 

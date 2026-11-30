@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 43.00% win rate, tier B."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 43.05% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#46**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#12**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#32**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,32 +58,24 @@ Mythical Glory, 7 days
 -   Chase
 -   Finisher
 
-### Win rate by rank, 30 days
-
-1.  **45.0%**![](/images/ranks/Epic.webp)Epic
-2.  **43.3%**![](/images/ranks/Legend.webp)Legend
-3.  **41.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/joy.webp)Joy+2.9%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/natan.webp)Natan+2.0%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/joy.webp)Joy+3.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/bruno.webp)Bruno+1.8%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Fanny build
 
@@ -375,7 +367,7 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who counters Fanny
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Who Fanny counters
 
@@ -385,8 +377,8 @@ Fanny has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.9%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/natan.webp)Natan+2.0%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/joy.webp)Joy+3.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/bruno.webp)Bruno+1.8%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 
@@ -428,7 +420,7 @@ Travelers on the Land of Dawn, if you see a person flying by in the mountains an
 
 Who counters Fanny in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Yve, Gloo, Atlas and Clint.
+Over the last 30 days the toughest opponents are Granger, Gloo, Yve, Atlas and Clint.
 
 How do you play Fanny?
 
@@ -436,7 +428,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-43.00% at Mythical Glory over the last 7 days and 42.78% across all ranks over 30 days, as of 28 November 2026.
+43.05% at Mythical Glory over the last 7 days and 42.79% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Fanny play?
 
@@ -444,8 +436,8 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier B, #46 of 133 heroes and #10 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.6% of matches, 43.0% win rate. In professional games over the last month the hero is drafted in 32.2% of them.
+Tier B, #32 of 133 heroes and #6 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.6% of matches, 43.0% win rate. In professional games over the last month the hero is drafted in 46.6% of them.
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 47.94% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 47.97% of matches.

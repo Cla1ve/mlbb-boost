@@ -1,6 +1,6 @@
 ---
 title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,64% побед, тир B."
+description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,63% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
 ---
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№47**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№52**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№15**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№16**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,21 +58,13 @@ B
 -   Преследование
 -   Контроль
 
-### Победы по рангам, 30 дней
-
-1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Чу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Чу
 
@@ -364,16 +356,16 @@ B
 
 ### Кто контрит Чу
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### С кем Чу выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/minotaur.webp)Минотавр+1,7%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,8%](https://boostmlbb.ru/heroes/minotaur.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,5%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/belerick.webp)Белерик+1,4%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/grock.webp)Грок+1,5%](https://boostmlbb.ru/heroes/grock.html)
 
 ## Скины Чу
 
@@ -399,7 +391,7 @@ B
 
 Кто контрит Чу в MLBB?
 
-За последние 30 дней Чу чаще всего обыгрывают Икс.Борг, Фанни, Беатрис, Иксия и Наталья.
+За последние 30 дней Чу чаще всего обыгрывают Икс.Борг, Фанни, Беатрис, Иксия и Бенедетта.
 
 Как играть за Чу?
 
@@ -407,7 +399,7 @@ B
 
 Какой процент побед у Чу сейчас?
 
-44,64% в Мифической славе за последние 7 дней и 45,06% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+44,63% в Мифической славе за последние 7 дней и 45,05% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Чу?
 
@@ -415,11 +407,11 @@ B
 
 Стоит ли брать Чу в текущей мете?
 
-Тир B, 47-е место из 133 героев и 14-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 44,6% побед. В профессиональных матчах за месяц героя драфтуют в 24,4% катков.
+Тир B, 52-е место из 133 героев и 14-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 44,6% побед. В профессиональных матчах за месяц героя драфтуют в 20,5% катков.
 
 Какая сборка на Чу лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Мастер-убийца», «Трепет» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Клинок отчаяния» и «Злобный рык» выигрывают 51,17% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Мастер-убийца», «Трепет» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Клинок отчаяния» и «Злобный рык» выигрывают 51,16% матчей.
 
 Когда последний раз меняли Чу?
 

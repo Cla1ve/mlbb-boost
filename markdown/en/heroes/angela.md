@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.56% win rate, tier B."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.52% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.6%
+49.5%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#36**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#37**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -56,14 +56,6 @@ Mythical Glory, 7 days
 
 -   Guard
 -   Support
-
-### Win rate by rank, 30 days
-
-1.  **51.7%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
 
@@ -398,9 +390,9 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/uranus.webp)Uranus+3.7%](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.7%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/akai.webp)Akai+3.4%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/lancelot.webp)Lancelot+3.2%](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/lancelot.webp)Lancelot+3.3%](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## Angela skins
 
@@ -436,7 +428,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.56% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 28 November 2026.
+49.52% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Angela play?
 
@@ -444,11 +436,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier B, #36 of 133 heroes and #9 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 11.2% of matches, 49.6% win rate. In professional games over the last month the hero is drafted in 0.3% of them.
+Tier B, #37 of 133 heroes and #8 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 11.2% of matches, 49.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.70% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.72% of matches.
 
 When was Angela last changed?
 

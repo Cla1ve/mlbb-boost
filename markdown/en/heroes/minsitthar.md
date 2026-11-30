@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.06% win rate, tier B."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.02% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.1%
+52.0%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#69**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.7%**![](/images/ranks/Epic.webp)Epic
+1.  **53.8%**![](/images/ranks/Epic.webp)Epic
 2.  **52.9%**![](/images/ranks/Legend.webp)Legend
 3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Minsitthar build
 
@@ -363,10 +363,10 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.4%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.5%](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## Minsitthar skins
 
@@ -460,7 +460,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-52.06% at Mythical Glory over the last 7 days and 52.23% across all ranks over 30 days, as of 28 November 2026.
+52.02% at Mythical Glory over the last 7 days and 52.26% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Minsitthar play?
 
@@ -468,11 +468,11 @@ Fighter, played in the EXP Lane.
 
 Is Minsitthar strong in the current meta?
 
-Tier B, #69 of 133 heroes and #20 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.8% of matches, 52.1% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier B, #65 of 133 heroes and #18 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.8% of matches, 52.0% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Minsitthar?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.92% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.79% of matches.
 
 When was Minsitthar last changed?
 

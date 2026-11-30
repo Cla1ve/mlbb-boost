@@ -1,6 +1,6 @@
 ---
 title: "Кармилла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,19% побед, тир S."
+description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,21% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/carmilla.html
 language: ru
 ---
@@ -64,14 +64,14 @@ S
 2.  **54,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кармиллу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Кармиллу
 
@@ -339,7 +339,7 @@ S
 
 ### Кто контрит Кармиллу
 
-[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кармилла
 
@@ -349,10 +349,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+6,3%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/diggie.webp)Дигги+5,9%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/chip.webp)Чип+4,6%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/estes.webp)Эстес+3,8%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Дигги+6,2%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/chip.webp)Чип+4,8%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/estes.webp)Эстес+4,0%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Кармиллы
 
@@ -396,7 +396,7 @@ S
 
 Кто контрит Кармиллу в MLBB?
 
-За последние 30 дней Кармиллу чаще всего обыгрывают Пополь и Купа, Чип, Хильда, Джонсон и Глу.
+За последние 30 дней Кармиллу чаще всего обыгрывают Пополь и Купа, Чип, Джонсон, Хильда и Глу.
 
 Как играть за Кармиллу?
 
@@ -404,7 +404,7 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-52,19% в Мифической славе за последние 7 дней и 53,12% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,21% в Мифической славе за последние 7 дней и 53,10% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Кармиллы?
 
@@ -412,11 +412,11 @@ S
 
 Стоит ли брать Кармиллу в текущей мете?
 
-Тир S, 8-е место из 133 героев и 2-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 37,3% матчей, 52,2% побед. В профессиональных матчах за месяц героя драфтуют в 54,1% катков.
+Тир S, 8-е место из 133 героев и 2-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 37,3% матчей, 52,2% побед. В профессиональных матчах за месяц героя драфтуют в 55,1% катков.
 
 Какая сборка на Кармиллу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Наплечник наказания», «Господство льда», «Древняя кираса», «Сияющая броня» и «Проклятый шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Проклятый шлем», «Господство льда» и «Древняя кираса» выигрывают 57,42% матчей.
+Полная сборка: «Сапоги-скороходы», «Наплечник наказания», «Господство льда», «Древняя кираса», «Сияющая броня» и «Проклятый шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Проклятый шлем», «Господство льда» и «Древняя кираса» выигрывают 57,28% матчей.
 
 Когда последний раз меняли Кармиллу?
 

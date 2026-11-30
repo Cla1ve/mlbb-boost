@@ -25,7 +25,7 @@ B
 
 Баны
 
-30,3%
+29,9%
 
 Мифическая слава, 7 дней
 
@@ -57,21 +57,13 @@ B
 -   Инициатор
 -   Рывок
 
-### Победы по рангам, 30 дней
-
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Кайю[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +71,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Кайю
 
@@ -352,7 +344,7 @@ B
 
 ### Кто контрит Кайю
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Кого контрит Кайя
 
@@ -362,10 +354,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+4,6%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,7%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Чип+3,5%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+2,8%](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/aurora.webp)Аврора+2,8%](https://boostmlbb.ru/heroes/aurora.html)
--   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/faramis.webp)Фарамис+2,5%](https://boostmlbb.ru/heroes/faramis.html)
 
 ## Скины Кайи
 
@@ -439,7 +431,7 @@ B
 
 Кто контрит Кайю в MLBB?
 
-За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Глу и Баксий.
+За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Беатрис.
 
 Как играть за Кайю?
 
@@ -447,7 +439,7 @@ B
 
 Какой процент побед у Кайи сейчас?
 
-49,60% в Мифической славе за последние 7 дней и 49,70% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+49,60% в Мифической славе за последние 7 дней и 49,69% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -455,11 +447,11 @@ B
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир B, 30-е место из 133 героев и 6-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 30,3% матчей, 49,6% побед. В профессиональных матчах за месяц героя драфтуют в 0,7% катков.
+Тир B, 30-е место из 133 героев и 6-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 29,9% матчей, 49,6% побед. В профессиональных матчах за месяц героя драфтуют в 0,5% катков.
 
 Какая сборка на Кайю лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Господство льда» выигрывают 55,79% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Господство льда» выигрывают 55,72% матчей.
 
 Когда последний раз меняли Кайю?
 

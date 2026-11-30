@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№60**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№48**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Мелиссу
 
@@ -437,16 +437,16 @@ B
 
 ### Кого контрит Мелисса
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Мелисса выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+3,3%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/joy.webp)Джой+1,9%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/lolita.webp)Лолита+1,6%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/harith.webp)Харит+3,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/joy.webp)Джой+1,8%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Фанни+1,5%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,5%](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Скины Мелиссы
 
@@ -532,7 +532,7 @@ B
 
 Какой процент побед у Мелиссы сейчас?
 
-52,41% в Мифической славе за последние 7 дней и 50,53% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,41% в Мифической славе за последние 7 дней и 50,60% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -540,11 +540,11 @@ B
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир B, 60-е место из 133 героев и 11-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 52,4% побед. В профессиональных матчах за месяц героя драфтуют в 11,0% катков.
+Тир B, 48-е место из 133 героев и 8-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 52,4% побед. В профессиональных матчах за месяц героя драфтуют в 21,7% катков.
 
 Какая сборка на Мелиссу лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 61,59% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 61,54% матчей.
 
 Когда последний раз меняли Мелиссу?
 

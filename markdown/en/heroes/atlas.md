@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 48.95% win rate, tier A."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 48.99% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-7.9%
+7.8%
 
 Mythical Glory, 7 days
 
--   [**#12**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#11**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#5**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Crowd Control
 -   Initiator
 
-### Win rate by rank, 30 days
-
-1.  **55.2%**![](/images/ranks/Epic.webp)Epic
-2.  **54.3%**![](/images/ranks/Legend.webp)Legend
-3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Atlas build
 
@@ -382,16 +374,16 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who Atlas counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Best teammates for Atlas
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+7.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+5.3%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/diggie.webp)Diggie+3.7%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+3.5%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/estes.webp)Estes+5.2%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+3.9%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+3.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Atlas skins
 
@@ -439,7 +431,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Even th
 
 What is Atlas’s win rate right now?
 
-48.95% at Mythical Glory over the last 7 days and 51.01% across all ranks over 30 days, as of 28 November 2026.
+48.99% at Mythical Glory over the last 7 days and 50.94% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Atlas play?
 
@@ -447,11 +439,11 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier A, #12 of 133 heroes and #4 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 7.9% of matches, 49.0% win rate. In professional games over the last month the hero is drafted in 75.1% of them.
+Tier A, #11 of 133 heroes and #4 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 7.8% of matches, 49.0% win rate. In professional games over the last month the hero is drafted in 76.8% of them.
 
 What is the best build for Atlas?
 
-A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.78% of matches.
+A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.84% of matches.
 
 When was Atlas last changed?
 

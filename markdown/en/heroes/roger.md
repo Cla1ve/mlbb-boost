@@ -1,6 +1,6 @@
 ---
 title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.44% win rate, tier D."
+description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.4%
+46.5%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#35**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#124**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#34**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#43**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#42**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,32 +59,24 @@ Mythical Glory, 7 days
 -   Finisher
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **50.7%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.1%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Roger[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Best teammates for Roger
 
--   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Layla+2.3%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.1%](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/ixia.webp)Ixia+2.0%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Roger build
 
@@ -294,16 +286,16 @@ Roger has not changed on the live server since November 4, 2025.
 
 ### Who counters Roger
 
-[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Best teammates for Roger
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Layla+2.3%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.1%](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/ixia.webp)Ixia+2.0%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Roger skins
 
@@ -345,7 +337,7 @@ The time soon arrived. When the gleam of the full moon illuminated the vast mead
 
 Who counters Roger in MLBB?
 
-Over the last 30 days the toughest opponents are Harley, Gusion, Silvanna, Helcurt and Yin.
+Over the last 30 days the toughest opponents are Harley, Gusion, Silvanna, Yin and Helcurt.
 
 How do you play Roger?
 
@@ -353,7 +345,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.44% at Mythical Glory over the last 7 days and 48.26% across all ranks over 30 days, as of 28 November 2026.
+46.52% at Mythical Glory over the last 7 days and 48.25% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Roger play?
 
@@ -361,8 +353,8 @@ Fighter and marksman, played in the jungle.
 
 Is Roger strong in the current meta?
 
-Tier D, #125 of 133 heroes and #43 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 46.4% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier D, #124 of 133 heroes and #42 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 46.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Roger?
 
-A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.26% of matches.
+A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.25% of matches.

@@ -1,6 +1,6 @@
 ---
 title: "Иритель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 53,29% побед, тир C."
+description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 53,28% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/irithel.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№76**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№75**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ C
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Иритель
 
@@ -313,10 +313,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+2,8%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Харит+2,5%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/angela.webp)Ангела+1,3%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/roger.webp)Роджер+1,0%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+0,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,2%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+0,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Скины Иритель
 
@@ -404,7 +404,7 @@ C
 
 Какой процент побед у Иритель сейчас?
 
-53,29% в Мифической славе за последние 7 дней и 52,86% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+53,28% в Мифической славе за последние 7 дней и 52,88% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Иритель?
 
@@ -412,11 +412,11 @@ C
 
 Стоит ли брать Иритель в текущей мете?
 
-Тир C, 76-е место из 133 героев и 15-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 53,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 75-е место из 133 героев и 15-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 53,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Иритель лучшая?
 
-Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Говорящий с ветром», «Губительный пулемет» и «Копье Великого дракона»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Спринт». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 58,86% матчей.
+Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Говорящий с ветром», «Губительный пулемет» и «Копье Великого дракона»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Спринт». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 58,79% матчей.
 
 Когда последний раз меняли Иритель?
 

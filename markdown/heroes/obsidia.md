@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,49% побед, тир S."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,46% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-66,1%
+66,3%
 
 Мифическая слава, 7 дней
 
@@ -60,10 +60,10 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Обсидию[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ S
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Обсидию
 
@@ -424,9 +424,9 @@ S
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/harith.webp)Харит+3,4%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/fanny.webp)Фанни+0,8%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/aurora.webp)Аврора+0,7%](https://boostmlbb.ru/heroes/aurora.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/fanny.webp)Фанни+0,7%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/odette.webp)Одетта+0,7%](https://boostmlbb.ru/heroes/odette.html)
 
 ## Скины Обсидии
 
@@ -506,7 +506,7 @@ S
 
 Какой процент побед у Обсидии сейчас?
 
-52,49% в Мифической славе за последние 7 дней и 53,07% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,46% в Мифической славе за последние 7 дней и 53,05% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -514,11 +514,11 @@ S
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 7-е место из 133 героев и 1-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 66,1% матчей, 52,5% побед. В профессиональных матчах за месяц героя драфтуют в 44,8% катков.
+Тир S, 7-е место из 133 героев и 1-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 66,3% матчей, 52,5% побед. В профессиональных матчах за месяц героя драфтуют в 35,2% катков.
 
 Какая сборка на Обсидию лучшая?
 
-Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Трезубец»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Пронзающий небеса» выигрывают 55,14% матчей.
+Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Трезубец»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Пронзающий небеса» выигрывают 55,13% матчей.
 
 Когда последний раз меняли Обсидию?
 

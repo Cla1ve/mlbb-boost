@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,74% побед, тир B."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,73% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№61**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№59**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№14**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№11**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -64,7 +64,7 @@ B
 2.  **53,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Линга[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Линга
 
@@ -331,9 +331,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/joy.webp)Джой+1,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+1,8%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/odette.webp)Одетта+1,1%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/pharsa.webp)Фаша+0,8%](https://boostmlbb.ru/heroes/pharsa.html)
+-   [![](/images/heroes/lesley.webp)Лесли+0,8%](https://boostmlbb.ru/heroes/lesley.html)
 
 ## Скины Линга
 
@@ -379,7 +379,7 @@ B
 
 Какой процент побед у Линга сейчас?
 
-51,74% в Мифической славе за последние 7 дней и 52,45% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,73% в Мифической славе за последние 7 дней и 52,44% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -387,11 +387,11 @@ B
 
 Стоит ли брать Линга в текущей мете?
 
-Тир B, 61-е место из 133 героев и 11-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 59-е место из 133 героев и 11-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Линга лучшая?
 
-Полная сборка: «Прочные сапоги», «Пронзающий небеса», «Ярость берсерка», «Когти Хааса», «Бесконечная битва» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,78% матчей.
+Полная сборка: «Прочные сапоги», «Пронзающий небеса», «Ярость берсерка», «Когти Хааса», «Бесконечная битва» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,68% матчей.
 
 Когда последний раз меняли Линга?
 

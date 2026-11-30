@@ -47,12 +47,12 @@ Wishing Lantern
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/valir.webp)Валир59,4%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Селена53,2%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Лилия52,4%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион55,4%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/gord.webp)Горд55,9%](https://boostmlbb.ru/heroes/gord.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,4%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия52,2%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/gord.webp)Горд55,8%](https://boostmlbb.ru/heroes/gord.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
--   [![](/images/heroes/aurora.webp)Аврора54,0%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора53,9%](https://boostmlbb.ru/heroes/aurora.html#build)
 
 ## История
 

@@ -1,6 +1,6 @@
 ---
 title: "Ксавьер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 53,17% побед, тир B."
+description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 53,06% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/xavier.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,2%
+53,1%
 
 Выбор
 
@@ -25,13 +25,13 @@ B
 
 Баны
 
-1,5%
+1,6%
 
 Мифическая слава, 7 дней
 
 -   [**№35**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№7**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№10**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№8**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Сборка на Ксавьера
 
@@ -355,9 +355,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/zhuxin.webp)Чжусинь+3,7%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,7%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Валентина+3,0%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/masha.webp)Маша+2,0%](https://boostmlbb.ru/heroes/masha.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,9%](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Скины Ксавьера
 
@@ -433,7 +433,7 @@ B
 
 Какой процент побед у Ксавьера сейчас?
 
-53,17% в Мифической славе за последние 7 дней и 52,14% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+53,06% в Мифической славе за последние 7 дней и 52,19% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Ксавьера?
 
@@ -441,11 +441,11 @@ B
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир B, 35-е место из 133 героев и 9-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,5% матчей, 53,2% побед. В профессиональных матчах за месяц героя драфтуют в 1,0% катков.
+Тир B, 35-е место из 133 героев и 10-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,6% матчей, 53,1% побед. В профессиональных матчах за месяц героя драфтуют в 4,0% катков.
 
 Какая сборка на Ксавьера лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Жезл молний» выигрывают 59,38% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Жезл молний» выигрывают 59,47% матчей.
 
 Когда последний раз меняли Ксавьера?
 

@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,33% побед, тир C."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,36% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,3%
+48,4%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№94**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№92**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№23**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -58,14 +58,6 @@ C
 -   Преследование
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Тамуза[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
@@ -80,7 +72,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Тамуза
 
@@ -373,15 +365,15 @@ C
 
 ### Кого контрит Тамуз
 
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### С кем Тамуз выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,7%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,8%](https://boostmlbb.ru/heroes/lapu-lapu.html)
 -   [![](/images/heroes/yu-zhong.webp)Чонг+2,5%](https://boostmlbb.ru/heroes/yu-zhong.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,9%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра+1,7%](https://boostmlbb.ru/heroes/guinevere.html)
 
 ## Скины Тамуза
@@ -438,7 +430,7 @@ C
 
 Какой процент побед у Тамуза сейчас?
 
-48,33% в Мифической славе за последние 7 дней и 48,90% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,36% в Мифической славе за последние 7 дней и 48,90% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -446,11 +438,11 @@ C
 
 Стоит ли брать Тамуза в текущей мете?
 
-Тир C, 94-е место из 133 героев и 29-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 48,3% побед. В профессиональных матчах за месяц героя драфтуют в 1,7% катков.
+Тир C, 92-е место из 133 героев и 29-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 48,4% побед. В профессиональных матчах за месяц героя драфтуют в 2,2% катков.
 
 Какая сборка на Тамуза лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,67% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,53% матчей.
 
 Когда последний раз меняли Тамуза?
 

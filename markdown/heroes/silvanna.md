@@ -1,6 +1,6 @@
 ---
 title: "Сильвана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 50,34% побед, тир C."
+description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 50,39% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/silvanna.html
 language: ru
 ---
@@ -17,20 +17,20 @@ C
 
 Победы
 
-50,3%
+50,4%
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
-0,7%
+0,8%
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№79**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -57,14 +57,6 @@ C
 -   Инициатор
 -   Магический урон
 
-### Победы по рангам, 30 дней
-
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Сильвану[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
@@ -79,7 +71,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Сильвану
 
@@ -309,10 +301,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hilda.webp)Хильда+2,7%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/hilda.webp)Хильда+2,6%](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/belerick.webp)Белерик+2,1%](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/hylos.webp)Хилос+2,1%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/johnson.webp)Джонсон+2,0%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/khaleed.webp)Халид+2,0%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Скины Сильваны
 
@@ -358,7 +350,7 @@ C
 
 Какой процент побед у Сильваны сейчас?
 
-50,34% в Мифической славе за последние 7 дней и 51,41% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,39% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Сильваны?
 
@@ -366,11 +358,11 @@ C
 
 Стоит ли брать Сильвану в текущей мете?
 
-Тир C, 81-е место из 133 героев и 23-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,7% матчей, 50,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 79-е место из 133 героев и 24-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,8% матчей, 50,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Сильвану лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Палочка гения», «Райское перо» и «Концентрированная энергия» выигрывают 56,85% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Палочка гения», «Райское перо» и «Концентрированная энергия» выигрывают 56,93% матчей.
 
 Когда последний раз меняли Сильвану?
 

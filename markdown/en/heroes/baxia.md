@@ -1,6 +1,6 @@
 ---
 title: "Baxia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.95% win rate, tier D."
+description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/baxia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.0%
+45.9%
 
 Pick rate
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 
 -   Support
 -   Damage
-
-### Win rate by rank, 30 days
-
-1.  **48.7%**![](/images/ranks/Epic.webp)Epic
-2.  **47.0%**![](/images/ranks/Legend.webp)Legend
-3.  **45.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
 
@@ -302,10 +294,10 @@ Reduced Baxia's damage output and jungling speed.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+11.7%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Granger+8.7%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Floryn+7.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/ixia.webp)Ixia+3.9%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+11.5%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Granger+8.6%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Ixia+3.8%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Baxia skins
 
@@ -343,7 +335,7 @@ Level "Shield of Spirit" first and take the ultimate whenever it is available. E
 
 What is Baxia’s win rate right now?
 
-45.95% at Mythical Glory over the last 7 days and 45.84% across all ranks over 30 days, as of 28 November 2026.
+45.93% at Mythical Glory over the last 7 days and 45.83% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Baxia play?
 
@@ -351,11 +343,11 @@ Tank, played in the jungle or on roam.
 
 Is Baxia strong in the current meta?
 
-Tier D, #133 of 133 heroes and #25 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 46.0% win rate. In professional games over the last month the hero is drafted in 1.3% of them.
+Tier D, #133 of 133 heroes and #25 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 45.9% win rate. In professional games over the last month the hero is drafted in 0.9% of them.
 
 What is the best build for Baxia?
 
-A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Antique Cuirass, Radiant Armor and Immortality first win 51.76% of matches.
+A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Cursed Helmet, Chastise Pauldron and Radiant Armor first win 54.52% of matches.
 
 When was Baxia last changed?
 

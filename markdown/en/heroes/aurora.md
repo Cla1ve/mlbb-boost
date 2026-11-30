@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.58% win rate, tier C."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.52% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.6%
+48.5%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#23**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#106**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#24**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,21 +58,13 @@ Mythical Glory, 7 days
 -   Crowd Control
 -   Poke
 
-### Win rate by rank, 30 days
-
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Aurora[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Aurora build
 
@@ -338,16 +330,16 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 ### Who counters Aurora
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Best teammates for Aurora
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/kaja.webp)Kaja+2.8%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/roger.webp)Roger+1.2%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## Aurora skins
 
@@ -495,7 +487,7 @@ She shall grant you snow, ice and warmth, in Her embrace, your essence shall res
 
 Who counters Aurora in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Odette, Eudora, Fredrinn and Estes.
+Over the last 30 days the toughest opponents are Lolita, Odette, Eudora, Estes and Saber.
 
 How do you play Aurora?
 
@@ -503,7 +495,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. St
 
 What is Aurora’s win rate right now?
 
-48.58% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 28 November 2026.
+48.52% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Aurora play?
 
@@ -511,11 +503,11 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier C, #102 of 133 heroes and #26 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.6% win rate. In professional games over the last month the hero is drafted in 0.3% of them.
+Tier C, #106 of 133 heroes and #27 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.5% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Aurora?
 
-A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.99% of matches.
+A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.88% of matches.
 
 When was Aurora last changed?
 

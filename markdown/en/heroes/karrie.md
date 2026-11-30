@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.31% win rate, tier C."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.43% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.3%
+49.4%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#86**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#83**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -57,14 +57,6 @@ Mythical Glory, 7 days
 -   Finisher
 -   Damage
 
-### Win rate by rank, 30 days
-
-1.  **48.7%**![](/images/ranks/Epic.webp)Epic
-2.  **48.3%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Karrie[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Karrie build
 
@@ -404,10 +396,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/alice.webp)Alice+1.1%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/gord.webp)Gord+0.9%](https://boostmlbb.ru/en/heroes/gord.html)
+-   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.0%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/alice.webp)Alice+1.0%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Karrie skins
 
@@ -441,7 +433,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.31% at Mythical Glory over the last 7 days and 48.96% across all ranks over 30 days, as of 28 November 2026.
+49.43% at Mythical Glory over the last 7 days and 49.00% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Karrie play?
 
@@ -449,11 +441,11 @@ Marksman, played in the Gold Lane.
 
 Is Karrie strong in the current meta?
 
-Tier C, #86 of 133 heroes and #17 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.6% of matches, 49.3% win rate. In professional games over the last month the hero is drafted in 1.1% of them.
+Tier C, #83 of 133 heroes and #17 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.6% of matches, 49.4% win rate. In professional games over the last month the hero is drafted in 2.3% of them.
 
 What is the best build for Karrie?
 
-A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 55.90% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 55.99% of matches.
 
 When was Karrie last changed?
 

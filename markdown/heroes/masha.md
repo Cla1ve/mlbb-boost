@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 58,91% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 58,94% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-66,1%
+65,7%
 
 Мифическая слава, 7 дней
 
@@ -60,19 +60,19 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **57,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **59,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **57,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **58,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **60,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **60,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **60,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
--   [![](/images/heroes/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+-   [![](/images/heroes/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ## Сборка на Машу
 
@@ -429,7 +429,7 @@ S
 
 ### Кто контрит Машу
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
 
 ### Кого контрит Маша
 
@@ -440,9 +440,9 @@ S
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/xavier.webp)Ксавьер+2,0%](https://boostmlbb.ru/heroes/xavier.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+1,9%](https://boostmlbb.ru/heroes/guinevere.html)
 -   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,6%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,9%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,8%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Маши
 
@@ -472,7 +472,7 @@ S
 
 Кто контрит Машу в MLBB?
 
-За последние 30 дней Машу чаще всего обыгрывают Глу, Лесли, Эйдора, Броуди и Эймон.
+За последние 30 дней Машу чаще всего обыгрывают Глу, Лесли, Эйдора, Эймон и Броуди.
 
 Как играть за Машу?
 
@@ -480,7 +480,7 @@ S
 
 Какой процент побед у Маши сейчас?
 
-58,91% в Мифической славе за последние 7 дней и 59,95% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+58,94% в Мифической славе за последние 7 дней и 59,85% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Маши?
 
@@ -488,11 +488,11 @@ S
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 1-е место из 133 героев и 1-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 66,1% матчей, 58,9% побед. В профессиональных матчах за месяц героя драфтуют в 100,0% катков.
+Тир S, 1-е место из 133 героев и 1-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 65,7% матчей, 58,9% побед. В профессиональных матчах за месяц героя драфтуют в 100,0% катков.
 
 Какая сборка на Машу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Меч охотника на демонов» и «Золотой посох»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 63,05% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Меч охотника на демонов» и «Золотой посох»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Окаменение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 63,12% матчей.
 
 Когда последний раз меняли Машу?
 

@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 48.93% win rate, tier C."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 48.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.9%
+49.0%
 
 Pick rate
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Burst
 -   Crowd Control
 
-### Win rate by rank, 30 days
-
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Vale[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Vale build
 
@@ -299,15 +291,15 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 
 ### Who Vale counters
 
-[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Best teammates for Vale
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.5%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.4%](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Vale skins
@@ -344,7 +336,7 @@ Level "Wind Blade" first and take the ultimate whenever it is available. Stronge
 
 What is Vale’s win rate right now?
 
-48.93% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 28 November 2026.
+48.96% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Vale play?
 
@@ -352,11 +344,11 @@ Mage, played in the Mid Lane.
 
 Is Vale strong in the current meta?
 
-Tier C, #114 of 133 heroes and #28 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 48.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #114 of 133 heroes and #28 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 49.0% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Vale?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 54.96% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.05% of matches.
 
 When was Vale last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 53.95% win rate, tier B."
+description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 53.94% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-54.0%
+53.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-14.3%
+14.5%
 
 Mythical Glory, 7 days
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Floryn build
 
@@ -306,10 +306,10 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+7.5%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+7.8%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/chip.webp)Chip+7.2%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/atlas.webp)Atlas+7.0%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+6.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/kalea.webp)Kalea+6.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+6.5%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Floryn skins
 
@@ -387,7 +387,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-53.95% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 28 November 2026.
+53.94% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Floryn play?
 
@@ -395,11 +395,11 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier B, #31 of 133 heroes and #7 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 14.3% of matches, 54.0% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier B, #31 of 133 heroes and #7 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 14.5% of matches, 53.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Floryn?
 
-A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.86% of matches.
+A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.88% of matches.
 
 When was Floryn last changed?
 

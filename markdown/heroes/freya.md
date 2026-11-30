@@ -1,6 +1,6 @@
 ---
 title: "Фрейя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,04% побед, тир S."
+description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,08% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/freya.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-52,0%
+52,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-11,9%
+12,1%
 
 Мифическая слава, 7 дней
 
@@ -60,10 +60,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Фрейю
 
@@ -423,16 +423,16 @@ S
 
 ### Кого контрит Фрейя
 
-[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Фрейя выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+3,0%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Ив+2,7%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/harith.webp)Харит+2,1%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/chip.webp)Чип+2,0%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+3,2%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив+3,1%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/chip.webp)Чип+2,3%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/harith.webp)Харит+2,2%](https://boostmlbb.ru/heroes/harith.html)
 
 ## Скины Фрейи
 
@@ -486,7 +486,7 @@ S
 
 Какой процент побед у Фрейи сейчас?
 
-52,04% в Мифической славе за последние 7 дней и 49,76% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,08% в Мифической славе за последние 7 дней и 49,84% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Фрейи?
 
@@ -494,11 +494,11 @@ S
 
 Стоит ли брать Фрейю в текущей мете?
 
-Тир S, 5-е место из 133 героев и 2-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 11,9% матчей, 52,0% побед. В профессиональных матчах за месяц героя драфтуют в 98,4% катков.
+Тир S, 5-е место из 133 героев и 2-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 12,1% матчей, 52,1% побед. В профессиональных матчах за месяц героя драфтуют в 98,8% катков.
 
 Какая сборка на Фрейю лучшая?
 
-Полная сборка: «Прочные сапоги», «Золотой посох», «Топор войны», «Крылья королевы», «Оракул» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Месть». В рейтинге с ключевыми предметами «Золотой посох», «Топор войны» и «Бесконечная битва» выигрывают 60,00% матчей.
+Полная сборка: «Прочные сапоги», «Золотой посох», «Топор войны», «Крылья королевы», «Оракул» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Месть». В рейтинге с ключевыми предметами «Золотой посох», «Топор войны» и «Бесконечная битва» выигрывают 59,86% матчей.
 
 Когда последний раз меняли Фрейю?
 

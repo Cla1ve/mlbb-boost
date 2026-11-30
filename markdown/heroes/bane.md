@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,56% побед, тир C."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,52% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -17,11 +17,11 @@ C
 
 Победы
 
-51,6%
+51,5%
 
 Выбор
 
-0,3%
+0,4%
 
 Баны
 
@@ -81,7 +81,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Бэйна
 
@@ -312,9 +312,9 @@ C
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/sora.webp)Сора+2,5%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/arlott.webp)Арлотт+2,4%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+2,3%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/uranus.webp)Уранус+2,3%](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/yu-zhong.webp)Чонг+2,3%](https://boostmlbb.ru/heroes/yu-zhong.html)
--   [![](/images/heroes/khaleed.webp)Халид+2,0%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Скины Бэйна
 
@@ -372,7 +372,7 @@ C
 
 Какой процент побед у Бэйна сейчас?
 
-51,56% в Мифической славе за последние 7 дней и 51,61% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,52% в Мифической славе за последние 7 дней и 51,60% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Бэйна?
 
@@ -380,11 +380,11 @@ C
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир C, 97-е место из 133 героев и 31-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,6% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 97-е место из 133 героев и 31-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,5% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Бэйна лучшая?
 
-Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Трезубец» выигрывают 50,46% матчей.
+Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Трезубец» выигрывают 50,67% матчей.
 
 Когда последний раз меняли Бэйна?
 

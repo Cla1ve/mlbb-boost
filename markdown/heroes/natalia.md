@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,31% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,32% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№103**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№27**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№23**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -59,14 +59,6 @@ D
 -   Преследование
 -   Добивание
 
-### Победы по рангам, 30 дней
-
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Наталью[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
@@ -81,7 +73,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Наталью
 
@@ -344,7 +336,7 @@ D
 
 ### Кого контрит Наталья
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### С кем Наталья выигрывает чаще
 
@@ -352,8 +344,8 @@ D
 
 -   [![](/images/heroes/floryn.webp)Флорин+3,4%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+3,1%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/hylos.webp)Хилос+3,0%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Акай+3,0%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/akai.webp)Акай+3,1%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/hylos.webp)Хилос+2,8%](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Скины Натальи
 
@@ -385,7 +377,7 @@ D
 
 Какой процент побед у Натальи сейчас?
 
-50,31% в Мифической славе за последние 7 дней и 51,14% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,32% в Мифической славе за последние 7 дней и 51,14% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -397,7 +389,7 @@ D
 
 Какая сборка на Наталью лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 60,65% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 60,53% матчей.
 
 Когда последний раз меняли Наталью?
 

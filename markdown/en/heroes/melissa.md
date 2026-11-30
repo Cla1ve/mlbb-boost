@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#60**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Melissa build
 
@@ -437,16 +437,16 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who Melissa counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Melissa
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.3%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.6%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/harith.webp)Harith+3.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Fanny+1.5%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.5%](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## Melissa skins
 
@@ -532,7 +532,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-52.41% at Mythical Glory over the last 7 days and 50.53% across all ranks over 30 days, as of 28 November 2026.
+52.41% at Mythical Glory over the last 7 days and 50.60% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Melissa play?
 
@@ -540,11 +540,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier B, #60 of 133 heroes and #11 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 52.4% win rate. In professional games over the last month the hero is drafted in 11.0% of them.
+Tier B, #48 of 133 heroes and #8 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 52.4% win rate. In professional games over the last month the hero is drafted in 21.7% of them.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.59% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.54% of matches.
 
 When was Melissa last changed?
 

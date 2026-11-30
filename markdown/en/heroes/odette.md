@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.16% win rate, tier C."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.20% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#96**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#23**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#21**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#95**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#20**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Odette build
 
@@ -317,16 +317,16 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 ### Who Odette counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 ### Best teammates for Odette
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+9.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Chip+4.7%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.6%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+2.6%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+9.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+4.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+3.0%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.3%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Odette skins
 
@@ -392,7 +392,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-51.16% at Mythical Glory over the last 7 days and 49.79% across all ranks over 30 days, as of 28 November 2026.
+51.20% at Mythical Glory over the last 7 days and 49.80% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Odette play?
 
@@ -400,11 +400,11 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier C, #96 of 133 heroes and #23 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #95 of 133 heroes and #22 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Odette?
 
-A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.33% of matches.
+A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.30% of matches.
 
 When was Odette last changed?
 

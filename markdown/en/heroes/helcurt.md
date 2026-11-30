@@ -1,6 +1,6 @@
 ---
 title: "Helcurt MLBB guide: build, combos and counters | MLBB Boost"
-description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 46.78% win rate, tier C."
+description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 46.81% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/helcurt.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.4%
+0.5%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#22**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -59,14 +59,6 @@ Mythical Glory, 7 days
 -   Push
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Helcurt[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
@@ -78,13 +70,13 @@ Mythical Glory, 7 days
 ### Best teammates for Helcurt
 
 -   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.6%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.6%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Helcurt build
 
@@ -296,16 +288,16 @@ Helcurt has not changed on the live server since November 4, 2025.
 
 ### Who Helcurt counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Best teammates for Helcurt
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.6%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.6%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Helcurt skins
 
@@ -389,7 +381,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.78% at Mythical Glory over the last 7 days and 47.75% across all ranks over 30 days, as of 28 November 2026.
+46.81% at Mythical Glory over the last 7 days and 47.76% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Helcurt play?
 
@@ -397,8 +389,8 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier C, #100 of 133 heroes and #22 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.4% of matches, 46.8% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #101 of 133 heroes and #22 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 2.4% of matches, 46.8% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Helcurt?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Demon Hunter Sword first win 51.94% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Demon Hunter Sword first win 51.95% of matches.

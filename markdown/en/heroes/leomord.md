@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 49.97% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 49.99% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#105**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Chase
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Leomord[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Leomord build
 
@@ -335,10 +327,10 @@ To balance this, we've removed the shield granted in skill 1.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+4.1%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+4.2%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+1.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/angela.webp)Angela+1.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Leomord skins
 
@@ -440,7 +432,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Even thro
 
 What is Leomord’s win rate right now?
 
-49.97% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 28 November 2026.
+49.99% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Leomord play?
 
@@ -448,11 +440,11 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #105 of 133 heroes and #33 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 50.0% win rate. In professional games over the last month the hero is drafted in 1.0% of them.
+Tier C, #98 of 133 heroes and #32 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 50.0% win rate. In professional games over the last month the hero is drafted in 3.8% of them.
 
 What is the best build for Leomord?
 
-A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.38% of matches.
+A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.32% of matches.
 
 When was Leomord last changed?
 

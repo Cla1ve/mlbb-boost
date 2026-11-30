@@ -1,6 +1,6 @@
 ---
 title: "Флорин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 53,95% побед, тир B."
+description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 53,94% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/floryn.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-54,0%
+53,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-14,3%
+14,5%
 
 Мифическая слава, 7 дней
 
@@ -79,7 +79,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Флорин
 
@@ -306,10 +306,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/baxia.webp)Баксий+7,5%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/baxia.webp)Баксий+7,8%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/chip.webp)Чип+7,2%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/atlas.webp)Атлас+7,0%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+6,3%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/kalea.webp)Калеа+6,1%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+6,5%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Скины Флорин
 
@@ -387,7 +387,7 @@ B
 
 Какой процент побед у Флорин сейчас?
 
-53,95% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+53,94% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Флорин?
 
@@ -395,11 +395,11 @@ B
 
 Стоит ли брать Флорин в текущей мете?
 
-Тир B, 31-е место из 133 героев и 7-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,3% матчей, 54,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 31-е место из 133 героев и 7-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,5% матчей, 53,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Флорин лучшая?
 
-Полная сборка: «Фонарь надежды», «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фонарь надежды», «Фляга Оазиса» и «Мимолетное время» выигрывают 53,86% матчей.
+Полная сборка: «Фонарь надежды», «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фонарь надежды», «Фляга Оазиса» и «Мимолетное время» выигрывают 53,88% матчей.
 
 Когда последний раз меняли Флорин?
 

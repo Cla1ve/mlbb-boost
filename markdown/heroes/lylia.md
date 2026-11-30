@@ -1,6 +1,6 @@
 ---
 title: "Лилия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,62% побед, тир B."
+description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,66% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lylia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-47,6%
+47,7%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№38**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№8**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№34**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№7**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ B
 -   Пуш
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Лилию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
@@ -80,7 +72,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ## Сборка на Лилию
 
@@ -369,17 +361,13 @@ B
 
 [![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
-### Кого контрит Лилия
-
-[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
 ### С кем Лилия выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,4%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+3,4%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/harley.webp)Харли+2,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,3%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+3,0%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Харли+2,4%](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/natalia.webp)Наталья+1,5%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Лилии
@@ -428,7 +416,7 @@ B
 
 Какой процент побед у Лилии сейчас?
 
-47,62% в Мифической славе за последние 7 дней и 49,14% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+47,66% в Мифической славе за последние 7 дней и 49,11% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -436,11 +424,11 @@ B
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир B, 38-е место из 133 героев и 10-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 47,6% побед. В профессиональных матчах за месяц героя драфтуют в 37,3% катков.
+Тир B, 34-е место из 133 героев и 9-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 47,7% побед. В профессиональных матчах за месяц героя драфтуют в 41,5% катков.
 
 Какая сборка на Лилию лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,36% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,21% матчей.
 
 Когда последний раз меняли Лилию?
 

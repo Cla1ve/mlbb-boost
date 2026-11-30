@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.48% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.49% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#10**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#9**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#4**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Crowd Control
 -   Regen
 
-### Win rate by rank, 30 days
-
-1.  **55.9%**![](/images/ranks/Epic.webp)Epic
-2.  **54.6%**![](/images/ranks/Legend.webp)Legend
-3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Belerick[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Belerick build
 
@@ -338,10 +330,10 @@ Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+2.8%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/zilong.webp)Zilong+2.8%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/saber.webp)Saber+2.8%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.6%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Belerick skins
 
@@ -393,7 +385,7 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-50.48% at Mythical Glory over the last 7 days and 51.85% across all ranks over 30 days, as of 28 November 2026.
+50.49% at Mythical Glory over the last 7 days and 51.87% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Belerick play?
 
@@ -401,11 +393,11 @@ Tank, played on roam.
 
 Is Belerick strong in the current meta?
 
-Tier S, #10 of 133 heroes and #3 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 57.0% of matches, 50.5% win rate. In professional games over the last month the hero is drafted in 38.0% of them.
+Tier S, #9 of 133 heroes and #3 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 57.0% of matches, 50.5% win rate. In professional games over the last month the hero is drafted in 45.5% of them.
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 61.37% of matches.
+A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 61.14% of matches.
 
 When was Belerick last changed?
 

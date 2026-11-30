@@ -45,12 +45,12 @@ Parts cost 1,490, assembly adds 760 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/valir.webp)Valir59.4%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Selena53.2%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Lylia52.4%](https://boostmlbb.ru/en/heroes/lylia.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion55.4%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/gord.webp)Gord55.9%](https://boostmlbb.ru/en/heroes/gord.html#build)
+-   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Lylia52.2%](https://boostmlbb.ru/en/heroes/lylia.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/gord.webp)Gord55.8%](https://boostmlbb.ru/en/heroes/gord.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
--   [![](/images/heroes/aurora.webp)Aurora54.0%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora53.9%](https://boostmlbb.ru/en/heroes/aurora.html#build)
 
 ## Story
 

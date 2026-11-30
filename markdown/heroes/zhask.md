@@ -1,6 +1,6 @@
 ---
 title: "Заск MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,70% побед, тир C."
+description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,75% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/zhask.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,7%
+51,8%
 
 Выбор
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№107**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№27**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№24**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№104**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№23**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,7%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Заска
 
@@ -329,10 +329,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harley.webp)Харли+2,6%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,4%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,9%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,8%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/harley.webp)Харли+2,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,3%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Заска
 
@@ -396,7 +396,7 @@ C
 
 Какой процент побед у Заска сейчас?
 
-51,70% в Мифической славе за последние 7 дней и 52,55% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,75% в Мифической славе за последние 7 дней и 52,56% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Заска?
 
@@ -404,11 +404,11 @@ C
 
 Стоит ли брать Заска в текущей мете?
 
-Тир C, 107-е место из 133 героев и 27-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 104-е место из 133 героев и 26-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,8% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Заска лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Палочка гения», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Палочка гения» и «Священный кристалл» выигрывают 58,57% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Палочка гения», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Палочка гения» и «Священный кристалл» выигрывают 58,64% матчей.
 
 Когда последний раз меняли Заска?
 

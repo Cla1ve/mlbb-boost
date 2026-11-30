@@ -1,6 +1,6 @@
 ---
 title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.28% win rate, tier C."
+description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.21% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.3%
+53.2%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#84**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#82**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,16 +59,16 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.4%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
-3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+2.  **52.6%**![](/images/ranks/Legend.webp)Legend
+3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Aldous build
 
@@ -331,7 +331,7 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 ### Who counters Aldous
 
-[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Who Aldous counters
 
@@ -341,10 +341,10 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/x-borg.webp)X.Borg+2.8%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/gloo.webp)Gloo+2.5%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+2.2%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+2.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/alice.webp)Alice+2.1%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Aldous skins
 
@@ -372,7 +372,7 @@ When Aldous awoke from his daze, he found his people's kingdom all gone and the 
 
 Who counters Aldous in MLBB?
 
-Over the last 30 days the toughest opponents are Uranus, Xavier, Helcurt, X.Borg and Hanzo.
+Over the last 30 days the toughest opponents are Xavier, Uranus, Helcurt, X.Borg and Hanzo.
 
 How do you play Aldous?
 
@@ -380,7 +380,7 @@ Level "Contract: Soul Steal" first and take the ultimate whenever it is availabl
 
 What is Aldous’s win rate right now?
 
-53.28% at Mythical Glory over the last 7 days and 52.48% across all ranks over 30 days, as of 28 November 2026.
+53.21% at Mythical Glory over the last 7 days and 52.57% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Aldous play?
 
@@ -388,11 +388,11 @@ Fighter, played in the EXP Lane.
 
 Is Aldous strong in the current meta?
 
-Tier C, #84 of 133 heroes and #25 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.3% of matches, 53.3% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #82 of 133 heroes and #25 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.4% of matches, 53.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Aldous?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 59.24% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 59.17% of matches.
 
 When was Aldous last changed?
 

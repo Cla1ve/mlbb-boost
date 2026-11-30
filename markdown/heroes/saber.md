@@ -25,13 +25,13 @@ B
 
 Баны
 
-14,3%
+14,6%
 
 Мифическая слава, 7 дней
 
--   [**№32**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№33**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№11**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Сабера
 
@@ -399,16 +399,16 @@ B
 
 ### Кого контрит Сабер
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### С кем Сабер выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+6,7%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Марсель+4,4%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Эстес+3,6%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/minotaur.webp)Минотавр+3,3%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,0%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Марсель+4,3%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Эстес+3,7%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+3,2%](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Скины Сабера
 
@@ -472,7 +472,7 @@ B
 
 Какой процент побед у Сабера сейчас?
 
-53,66% в Мифической славе за последние 7 дней и 51,33% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+53,66% в Мифической славе за последние 7 дней и 51,34% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -480,11 +480,11 @@ B
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир B, 32-е место из 133 героев и 6-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,3% матчей, 53,7% побед. В профессиональных матчах за месяц героя драфтуют в 5,2% катков.
+Тир B, 33-е место из 133 героев и 7-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,6% матчей, 53,7% побед. В профессиональных матчах за месяц героя драфтуют в 3,4% катков.
 
 Какая сборка на Сабера лучшая?
 
-Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Злобный рык», «Бесконечная битва» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,75% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Злобный рык», «Бесконечная битва» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,66% матчей.
 
 Когда последний раз меняли Сабера?
 

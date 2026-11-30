@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-14.3%
+14.6%
 
 Mythical Glory, 7 days
 
--   [**#32**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#10**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#33**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#11**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Saber build
 
@@ -399,16 +399,16 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 ### Who Saber counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ### Best teammates for Saber
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+6.7%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Marcel+4.4%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Estes+3.6%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+3.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.0%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Marcel+4.3%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Estes+3.7%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+3.2%](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Saber skins
 
@@ -472,7 +472,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.66% at Mythical Glory over the last 7 days and 51.33% across all ranks over 30 days, as of 28 November 2026.
+53.66% at Mythical Glory over the last 7 days and 51.34% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Saber play?
 
@@ -480,11 +480,11 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier B, #32 of 133 heroes and #6 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 14.3% of matches, 53.7% win rate. In professional games over the last month the hero is drafted in 5.2% of them.
+Tier B, #33 of 133 heroes and #7 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 14.6% of matches, 53.7% win rate. In professional games over the last month the hero is drafted in 3.4% of them.
 
 What is the best build for Saber?
 
-A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.75% of matches.
+A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.66% of matches.
 
 When was Saber last changed?
 

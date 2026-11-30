@@ -57,19 +57,11 @@ Mythical Glory, 7 days
 -   Chase
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.2%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Lapu-Lapu[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Lapu-Lapu build
 
@@ -339,7 +331,7 @@ New: Damage Dealt -6%
 
 ### Who counters Lapu-Lapu
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Who Lapu-Lapu counters
 
@@ -349,10 +341,10 @@ New: Damage Dealt -6%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+2.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.8%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/bane.webp)Bane+1.4%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/alucard.webp)Alucard+1.3%](https://boostmlbb.ru/en/heroes/alucard.html)
+-   [![](/images/heroes/bane.webp)Bane+1.5%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Lapu-Lapu skins
 
@@ -408,7 +400,7 @@ After this battle, the Moniyan invaders, who had lost their leader, were unable 
 
 Who counters Lapu-Lapu in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Popol and Kupa, Hanabi, Argus and Vale.
+Over the last 30 days the toughest opponents are Silvanna, Hanabi, Popol and Kupa, Argus and Vale.
 
 How do you play Lapu-Lapu?
 
@@ -416,7 +408,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.08% at Mythical Glory over the last 7 days and 47.97% across all ranks over 30 days, as of 28 November 2026.
+47.08% at Mythical Glory over the last 7 days and 47.95% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -424,11 +416,11 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier C, #113 of 133 heroes and #38 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.1% win rate. In professional games over the last month the hero is drafted in 1.7% of them.
+Tier C, #113 of 133 heroes and #38 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.1% win rate. In professional games over the last month the hero is drafted in 1.2% of them.
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.65% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.75% of matches.
 
 When was Lapu-Lapu last changed?
 

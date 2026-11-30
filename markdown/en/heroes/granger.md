@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 43.99% win rate, tier C."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.01% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -57,14 +57,6 @@ Mythical Glory, 7 days
 -   Burst
 -   Finisher
 
-### Win rate by rank, 30 days
-
-1.  **43.2%**![](/images/ranks/Epic.webp)Epic
-2.  **41.7%**![](/images/ranks/Legend.webp)Legend
-3.  **41.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.4%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Granger build
 
@@ -289,10 +281,10 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+8.7%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/floryn.webp)Floryn+5.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Harith+4.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+3.4%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Baxia+8.6%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.9%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+4.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+3.3%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Granger skins
 
@@ -374,7 +366,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-43.99% at Mythical Glory over the last 7 days and 42.92% across all ranks over 30 days, as of 28 November 2026.
+44.01% at Mythical Glory over the last 7 days and 42.92% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Granger play?
 
@@ -382,11 +374,11 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier C, #91 of 133 heroes and #18 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.0% of matches, 44.0% win rate. In professional games over the last month the hero is drafted in 0.6% of them.
+Tier C, #91 of 133 heroes and #18 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.0% of matches, 44.0% win rate. In professional games over the last month the hero is drafted in 0.4% of them.
 
 What is the best build for Granger?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.25% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.50% of matches.
 
 When was Granger last changed?
 

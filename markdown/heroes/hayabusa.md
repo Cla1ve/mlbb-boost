@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 48,40% побед, тир C."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 48,39% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -21,7 +21,7 @@ C
 
 Выбор
 
-0,7%
+0,8%
 
 Баны
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№79**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ C
 -   Преследование
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Хаябусу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
@@ -80,7 +72,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Хаябусу
 
@@ -393,10 +385,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+3,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+4,7%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,3%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/edith.webp)Эдит+0,9%](https://boostmlbb.ru/heroes/edith.html)
--   [![](/images/heroes/masha.webp)Маша+0,8%](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/edith.webp)Эдит+1,0%](https://boostmlbb.ru/heroes/edith.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда+0,9%](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ## Скины Хаябусы
 
@@ -468,7 +460,7 @@ C
 
 Какой процент побед у Хаябусы сейчас?
 
-48,40% в Мифической славе за последние 7 дней и 48,19% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,39% в Мифической славе за последние 7 дней и 48,19% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -476,11 +468,11 @@ C
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир C, 79-е место из 133 героев и 17-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,6% матчей, 48,4% побед. В профессиональных матчах за месяц героя драфтуют в 3,1% катков.
+Тир C, 84-е место из 133 героев и 18-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,6% матчей, 48,4% побед. В профессиональных матчах за месяц героя драфтуют в 2,2% катков.
 
 Какая сборка на Хаябусу лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Трезубец» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,40% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Трезубец» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,36% матчей.
 
 Когда последний раз меняли Хаябусу?
 

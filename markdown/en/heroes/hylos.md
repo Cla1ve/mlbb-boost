@@ -1,6 +1,6 @@
 ---
 title: "Hylos MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 46.97% win rate, tier C."
+description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 46.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hylos.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#117**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#26**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#121**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#29**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,21 +58,13 @@ Mythical Glory, 7 days
 -   Guard
 -   Initiator
 
-### Win rate by rank, 30 days
-
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Hylos[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
--   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Hylos build
 
@@ -322,20 +314,20 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 ### Who counters Hylos
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Who Hylos counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Hylos
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.0%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.9%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+2.1%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Hylos skins
 
@@ -361,7 +353,7 @@ However, as time went on, the centaurs became tired and attrition soon took hold
 
 Who counters Hylos in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Yin, Nana and Silvanna.
+Over the last 30 days the toughest opponents are Layla, Yin, Zilong, Nana and Vale.
 
 How do you play Hylos?
 
@@ -369,7 +361,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-46.97% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 28 November 2026.
+46.96% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Hylos play?
 
@@ -377,11 +369,11 @@ Tank, played on roam.
 
 Is Hylos strong in the current meta?
 
-Tier C, #117 of 133 heroes and #20 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.0% win rate. In professional games over the last month the hero is drafted in 2.5% of them.
+Tier C, #121 of 133 heroes and #21 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.0% win rate. In professional games over the last month the hero is drafted in 1.2% of them.
 
 What is the best build for Hylos?
 
-A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 54.90% of matches.
+A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 54.87% of matches.
 
 When was Hylos last changed?
 

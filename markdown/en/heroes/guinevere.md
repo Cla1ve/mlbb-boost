@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.24% win rate, tier B."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.22% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#54**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Guinevere build
 
@@ -321,15 +321,15 @@ Guinevere has not changed on the live server since November 4, 2025.
 
 ### Who Guinevere counters
 
-[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Best teammates for Guinevere
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/masha.webp)Masha+1.9%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/masha.webp)Masha+1.7%](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz+1.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/aulus.webp)Aulus+1.6%](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## Guinevere skins
@@ -366,7 +366,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.24% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 28 November 2026.
+51.22% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Guinevere play?
 
@@ -374,11 +374,11 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier B, #53 of 133 heroes and #16 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.3% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 3.4% of them.
+Tier B, #54 of 133 heroes and #16 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.3% of matches, 51.2% win rate. In professional games over the last month the hero is drafted in 2.2% of them.
 
 What is the best build for Guinevere?
 
-A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Brute Force Breastplate and Queen's Wings first win 57.26% of matches.
+A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 54.93% of matches.
 
 When was Guinevere last changed?
 

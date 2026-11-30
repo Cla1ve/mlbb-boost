@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,06% побед, тир B."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,02% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,1%
+52,0%
 
 Выбор
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№69**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№18**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Минситтара
 
@@ -363,10 +363,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/balmond.webp)Бальмонд+1,4%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,5%](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Скины Минситтара
 
@@ -460,7 +460,7 @@ B
 
 Какой процент побед у Минситтара сейчас?
 
-52,06% в Мифической славе за последние 7 дней и 52,23% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,02% в Мифической славе за последние 7 дней и 52,26% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -468,11 +468,11 @@ B
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир B, 69-е место из 133 героев и 20-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 2,8% матчей, 52,1% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 65-е место из 133 героев и 18-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 2,8% матчей, 52,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Минситтара лучшая?
 
-Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 58,92% матчей.
+Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 58,79% матчей.
 
 Когда последний раз меняли Минситтара?
 

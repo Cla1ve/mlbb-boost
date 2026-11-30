@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.58% win rate, tier C."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.61% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#121**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#120**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#41**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#29**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#28**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Charge
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **47.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.3%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.3%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Jawhead[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Jawhead build
 
@@ -307,10 +299,10 @@ Jawhead has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/belerick.webp)Belerick+1.9%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/change.webp)Chang'e+1.7%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.7%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.8%](https://boostmlbb.ru/en/heroes/change.html)
 
 ## Jawhead skins
 
@@ -346,7 +338,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.58% at Mythical Glory over the last 7 days and 47.91% across all ranks over 30 days, as of 28 November 2026.
+47.61% at Mythical Glory over the last 7 days and 47.92% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Jawhead play?
 
@@ -354,11 +346,11 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier C, #121 of 133 heroes and #41 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.6% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #120 of 133 heroes and #41 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 47.6% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Jawhead?
 
-A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 57.15% of matches.
+A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 57.02% of matches.
 
 When was Jawhead last changed?
 

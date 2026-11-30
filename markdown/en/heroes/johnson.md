@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.11% win rate, tier C."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.18% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.1%
+48.2%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#21**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -58,21 +58,13 @@ Mythical Glory, 7 days
 -   Support
 -   Crowd Control
 
-### Win rate by rank, 30 days
-
-1.  **52.9%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.2%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Johnson build
 
@@ -297,7 +289,7 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 ### Who Johnson counters
 
@@ -307,10 +299,10 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/silvanna.webp)Silvanna+2.0%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.9%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.7%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/change.webp)Chang'e+1.6%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.9%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.8%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Johnson skins
 
@@ -384,7 +376,7 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Dyrroth and Valentina.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Franco.
 
 How do you play Johnson?
 
@@ -392,7 +384,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-48.11% at Mythical Glory over the last 7 days and 49.48% across all ranks over 30 days, as of 28 November 2026.
+48.18% at Mythical Glory over the last 7 days and 49.53% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Johnson play?
 
@@ -400,11 +392,11 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier C, #99 of 133 heroes and #16 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 48.1% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #100 of 133 heroes and #16 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 48.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Johnson?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 55.93% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.00% of matches.
 
 When was Johnson last changed?
 

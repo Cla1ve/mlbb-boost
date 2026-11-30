@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№112**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№111**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -58,14 +58,6 @@ C
 -   Добивание
 -   Рывок
 
-### Победы по рангам, 30 дней
-
-1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,4%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Мартиса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
@@ -80,7 +72,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Мартиса
 
@@ -301,10 +293,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+1,8%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Джой+1,3%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,9%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Джой+1,6%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/estes.webp)Эстес+1,3%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Сан+1,2%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/kaja.webp)Кайя+1,2%](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Скины Мартиса
 
@@ -338,7 +330,7 @@ C
 
 Какой процент побед у Мартиса сейчас?
 
-47,44% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+47,44% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -346,11 +338,11 @@ C
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир C, 112-е место из 133 героев и 37-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 47,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 111-е место из 133 героев и 37-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 47,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Мартиса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 56,98% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 56,94% матчей.
 
 Когда последний раз меняли Мартиса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Grock MLBB guide: build, combos and counters | MLBB Boost"
-description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 45.92% win rate, tier C."
+description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 45.95% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/grock.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-45.9%
+46.0%
 
 Pick rate
 
@@ -31,8 +31,8 @@ Mythical Glory, 7 days
 
 -   [**#119**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#28**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#27**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,21 +59,13 @@ Mythical Glory, 7 days
 -   Crowd Control
 -   Initiator
 
-### Win rate by rank, 30 days
-
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.9%**![](/images/ranks/Legend.webp)Legend
-3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.5%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Grock[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -81,7 +73,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Grock build
 
@@ -292,7 +284,7 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 
 ### Who counters Grock
 
-[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### Who Grock counters
 
@@ -302,9 +294,9 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+2.1%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Saber+2.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+1.7%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Grock skins
@@ -349,7 +341,7 @@ Even though Grock did not fully understand, it did not forget its teacher's sayi
 
 Who counters Grock in MLBB?
 
-Over the last 30 days the toughest opponents are Johnson, Lolita, Yin, Odette and Diggie.
+Over the last 30 days the toughest opponents are Johnson, Lolita, Yin, Odette and Layla.
 
 How do you play Grock?
 
@@ -357,7 +349,7 @@ Level "Mighty Swing" first and take the ultimate whenever it is available. Stron
 
 What is Grock’s win rate right now?
 
-45.92% at Mythical Glory over the last 7 days and 46.63% across all ranks over 30 days, as of 28 November 2026.
+45.95% at Mythical Glory over the last 7 days and 46.64% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Grock play?
 
@@ -365,11 +357,11 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier C, #119 of 133 heroes and #21 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 45.9% win rate. In professional games over the last month the hero is drafted in 1.3% of them.
+Tier C, #119 of 133 heroes and #20 among tanks. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 46.0% win rate. In professional games over the last month the hero is drafted in 0.9% of them.
 
 What is the best build for Grock?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Radiant Armor, Guardian Helmet and Chastise Pauldron, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast. Ranked players who build Thunder Belt, Radiant Armor and Chastise Pauldron first win 51.00% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Radiant Armor, Guardian Helmet and Chastise Pauldron, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast. Ranked players who build Thunder Belt, Radiant Armor and Chastise Pauldron first win 51.02% of matches.
 
 When was Grock last changed?
 

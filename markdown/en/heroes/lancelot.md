@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.19% win rate, tier C."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.21% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#132**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#131**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#36**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#29**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#28**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Chase
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **45.4%**![](/images/ranks/Epic.webp)Epic
-2.  **44.1%**![](/images/ranks/Legend.webp)Legend
-3.  **43.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.3%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Lancelot build
 
@@ -310,10 +302,10 @@ Lancelot has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Joy+2.1%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/argus.webp)Argus+1.0%](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/angela.webp)Angela+3.3%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Joy+2.7%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/argus.webp)Argus+0.9%](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## Lancelot skins
 
@@ -391,7 +383,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-42.19% at Mythical Glory over the last 7 days and 43.03% across all ranks over 30 days, as of 28 November 2026.
+42.21% at Mythical Glory over the last 7 days and 43.02% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Lancelot play?
 
@@ -399,11 +391,11 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier C, #132 of 133 heroes and #29 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 42.2% win rate. In professional games over the last month the hero is drafted in 0.7% of them.
+Tier C, #131 of 133 heroes and #28 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 42.2% win rate. In professional games over the last month the hero is drafted in 0.5% of them.
 
 What is the best build for Lancelot?
 
-A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Endless Battle and Brute Force Breastplate first win 49.90% of matches.
+A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Brute Force Breastplate first win 44.19% of matches.
 
 When was Lancelot last changed?
 

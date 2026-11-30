@@ -1,6 +1,6 @@
 ---
 title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 53,18% побед, тир S."
+description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 53,21% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
 ---
@@ -25,11 +25,11 @@ S
 
 Баны
 
-16,3%
+15,2%
 
 Мифическая слава, 7 дней
 
--   [**№9**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -61,7 +61,7 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Аулуса
 
@@ -448,16 +448,16 @@ S
 
 ### Кто контрит Аулуса
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### С кем Аулус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/arlott.webp)Арлотт+2,3%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,6%](https://boostmlbb.ru/heroes/dyrroth.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра+1,6%](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,4%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,5%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/chip.webp)Чип+1,5%](https://boostmlbb.ru/heroes/chip.html)
 
 ## Скины Аулуса
 
@@ -513,7 +513,7 @@ S
 
 Кто контрит Аулуса в MLBB?
 
-За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Тигрил, Наталья и Лолита.
+За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Тигрил, Наталья и Сан.
 
 Как играть за Аулуса?
 
@@ -521,7 +521,7 @@ S
 
 Какой процент побед у Аулуса сейчас?
 
-53,18% в Мифической славе за последние 7 дней и 53,34% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+53,21% в Мифической славе за последние 7 дней и 53,31% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Аулуса?
 
@@ -529,11 +529,11 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 9-е место из 133 героев и 4-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 16,3% матчей, 53,2% побед. В профессиональных матчах за месяц героя драфтуют в 77,8% катков.
+Тир S, 10-е место из 133 героев и 4-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 15,2% матчей, 53,2% побед. В профессиональных матчах за месяц героя драфтуют в 74,3% катков.
 
 Какая сборка на Аулуса лучшая?
 
-Полная сборка: «Магические ботинки», «Топор войны», «Кираса грубой силы», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 52,74% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Кираса грубой силы», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 52,85% матчей.
 
 Когда последний раз меняли Аулуса?
 

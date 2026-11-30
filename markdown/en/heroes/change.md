@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.08% win rate, tier C."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.19% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-46.1%
+46.2%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#120**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#118**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#30**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#27**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Poke
 -   Burst
 
-### Win rate by rank, 30 days
-
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
-3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Chang'e[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Chang'e build
 
@@ -328,10 +320,10 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harley.webp)Harley+1.8%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+1.7%](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/franco.webp)Franco+1.7%](https://boostmlbb.ru/en/heroes/franco.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/harley.webp)Harley+1.9%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/franco.webp)Franco+1.6%](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Chang'e skins
 
@@ -373,7 +365,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.08% at Mythical Glory over the last 7 days and 48.21% across all ranks over 30 days, as of 28 November 2026.
+46.19% at Mythical Glory over the last 7 days and 48.21% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Chang'e play?
 
@@ -381,11 +373,11 @@ Mage, played in the Mid Lane.
 
 Is Chang'e strong in the current meta?
 
-Tier C, #120 of 133 heroes and #30 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 46.1% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #118 of 133 heroes and #30 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.1% of matches, 46.2% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Chang'e?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.27% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.35% of matches.
 
 When was Chang'e last changed?
 

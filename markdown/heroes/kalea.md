@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 51,87% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 51,91% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -376,16 +376,16 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Калеа выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+7,1%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Флорин+6,1%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/marcel.webp)Марсель+6,0%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Эстес+4,8%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,5%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,4%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/marcel.webp)Марсель+6,2%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/kaja.webp)Кайя+4,7%](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Скины Калеа
 
@@ -455,7 +455,7 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Халид, Хелкарт и Хуфра.
+За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Халид, Хелкарт и Лолита.
 
 Как играть за Калеа?
 
@@ -463,7 +463,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-51,87% в Мифической славе за последние 7 дней и 50,60% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,91% в Мифической славе за последние 7 дней и 50,62% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -471,11 +471,11 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 6-е место из 133 героев и 3-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,5% матчей, 51,9% побед. В профессиональных матчах за месяц героя драфтуют в 99,7% катков.
+Тир S, 6-е место из 133 героев и 3-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 14,5% матчей, 51,9% побед. В профессиональных матчах за месяц героя драфтуют в 99,8% катков.
 
 Какая сборка на Калеа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Оракул» выигрывают 51,38% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Оракул» выигрывают 51,47% матчей.
 
 Когда последний раз меняли Калеа?
 

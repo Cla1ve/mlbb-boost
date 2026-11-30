@@ -51,9 +51,9 @@ Parts cost 1,150, assembly adds 880 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/alice.webp)Alice57.8%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.5%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion55.4%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin56.7%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/hylos.webp)Hylos54.9%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 
 ## Story

@@ -1,6 +1,6 @@
 ---
 title: "Бессмертие в MLBB: цена 2120, сборка и эффект | MLBB Boost"
-description: "Бессмертие (Immortality) в Mobile Legends: +850 оз, +15 физическая защита. Пассивка «Бессмертный». Собирается из: Пояс Ареса, Кристалл здоровья и Кожаная броня. Собирают Белерик, Икс.Борг и Баксий."
+description: "Бессмертие (Immortality) в Mobile Legends: +850 оз, +15 физическая защита. Пассивка «Бессмертный». Собирается из: Пояс Ареса, Кристалл здоровья и Кожаная броня. Собирают Икс.Борг и Баксий."
 canonical: https://boostmlbb.ru/items/immortality.html
 language: ru
 ---
@@ -45,9 +45,8 @@ Immortality
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/belerick.webp)Белерик56,2%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/x-borg.webp)Икс.Борг52,0%](https://boostmlbb.ru/heroes/x-borg.html#build)
--   [![](/images/heroes/baxia.webp)Баксий51,8%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг51,9%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий52,0%](https://boostmlbb.ru/heroes/baxia.html#build)
 
 ## История
 
@@ -77,4 +76,4 @@ Immortality
 
 Каким героям собирать «Бессмертие»?
 
-Предмет есть в популярных сборках 3 героев в рейтинге, среди них Белерик, Икс.Борг и Баксий.
+Предмет есть в популярных сборках 2 героев в рейтинге, среди них Икс.Борг и Баксий.

@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 48.02% win rate, tier C."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#21**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Charge
 -   Damage
 
-### Win rate by rank, 30 days
-
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.0%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Alpha[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Alpha build
 
@@ -381,9 +373,9 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/khaleed.webp)Khaleed+1.9%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.7%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/terizla.webp)Terizla+1.5%](https://boostmlbb.ru/en/heroes/terizla.html)
--   [![](/images/heroes/uranus.webp)Uranus+1.5%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/terizla.webp)Terizla+1.4%](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## Alpha skins
 
@@ -465,7 +457,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-48.02% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 28 November 2026.
+47.96% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Alpha play?
 
@@ -473,11 +465,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier C, #87 of 133 heroes and #26 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 48.0% win rate. In professional games over the last month the hero is drafted in 1.3% of them.
+Tier C, #90 of 133 heroes and #28 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 48.0% win rate. In professional games over the last month the hero is drafted in 0.7% of them.
 
 What is the best build for Alpha?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 55.01% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 54.98% of matches.
 
 When was Alpha last changed?
 

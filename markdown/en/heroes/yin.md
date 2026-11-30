@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.89% win rate, tier C."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.91% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#104**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#105**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,14 +59,6 @@ Mythical Glory, 7 days
 -   Burst
 -   Control
 
-### Win rate by rank, 30 days
-
-1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Yin[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
@@ -81,7 +73,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Yin build
 
@@ -314,8 +306,8 @@ We're optimizing Yin's Ultimate experience by enhancing interaction within his d
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.6%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.8%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.2%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Yin skins
@@ -420,7 +412,7 @@ Level "Charged Punch" first and take the ultimate whenever it is available. Stro
 
 What is Yin’s win rate right now?
 
-49.89% at Mythical Glory over the last 7 days and 49.69% across all ranks over 30 days, as of 28 November 2026.
+49.91% at Mythical Glory over the last 7 days and 49.70% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Yin play?
 
@@ -428,11 +420,11 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Yin strong in the current meta?
 
-Tier C, #104 of 133 heroes and #32 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #105 of 133 heroes and #33 among fighters. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.5% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Yin?
 
-A full build: Rapid Boots, War Axe, Hunter Strike, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sea Halberd and War Axe first win 53.33% of matches.
+A full build: Rapid Boots, War Axe, Hunter Strike, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Sea Halberd first win 53.71% of matches.
 
 When was Yin last changed?
 

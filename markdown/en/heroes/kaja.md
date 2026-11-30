@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-30.3%
+29.9%
 
 Mythical Glory, 7 days
 
@@ -57,21 +57,13 @@ Mythical Glory, 7 days
 -   Initiator
 -   Charge
 
-### Win rate by rank, 30 days
-
-1.  **48.4%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Kaja[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
--   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Kaja build
 
@@ -352,7 +344,7 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 ### Who counters Kaja
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Who Kaja counters
 
@@ -362,10 +354,10 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Chip+3.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/faramis.webp)Faramis+2.8%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/aurora.webp)Aurora+2.8%](https://boostmlbb.ru/en/heroes/aurora.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/faramis.webp)Faramis+2.5%](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## Kaja skins
 
@@ -439,7 +431,7 @@ Then, like a bolt of lightning tearing across the sky, Kaja began his new journe
 
 Who counters Kaja in MLBB?
 
-Over the last 30 days the toughest opponents are Valir, Akai, Grock, Gloo and Baxia.
+Over the last 30 days the toughest opponents are Valir, Akai, Grock, Baxia and Beatrix.
 
 How do you play Kaja?
 
@@ -447,7 +439,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.60% at Mythical Glory over the last 7 days and 49.70% across all ranks over 30 days, as of 28 November 2026.
+49.60% at Mythical Glory over the last 7 days and 49.69% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Kaja play?
 
@@ -455,11 +447,11 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier B, #30 of 133 heroes and #6 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 30.3% of matches, 49.6% win rate. In professional games over the last month the hero is drafted in 0.7% of them.
+Tier B, #30 of 133 heroes and #6 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 29.9% of matches, 49.6% win rate. In professional games over the last month the hero is drafted in 0.5% of them.
 
 What is the best build for Kaja?
 
-A full build: Rapid Boots, Fleeting Time, Dominance Ice, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.79% of matches.
+A full build: Rapid Boots, Fleeting Time, Dominance Ice, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.72% of matches.
 
 When was Kaja last changed?
 

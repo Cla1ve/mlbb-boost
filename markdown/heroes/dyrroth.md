@@ -1,6 +1,6 @@
 ---
 title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,35% побед, тир B."
+description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,31% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-51,4%
+51,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№51**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№53**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -60,7 +60,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **47,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Дариуса
 
@@ -365,7 +365,7 @@ B
 
 ### Кого контрит Дариус
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### С кем Дариус выигрывает чаще
 
@@ -373,8 +373,8 @@ B
 
 -   [![](/images/heroes/ling.webp)Линг+1,9%](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/minotaur.webp)Минотавр+1,9%](https://boostmlbb.ru/heroes/minotaur.html)
--   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/lolita.webp)Лолита+1,9%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Дариуса
 
@@ -440,7 +440,7 @@ B
 
 Какой процент побед у Дариуса сейчас?
 
-51,35% в Мифической славе за последние 7 дней и 49,35% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,31% в Мифической славе за последние 7 дней и 49,35% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Дариуса?
 
@@ -448,7 +448,7 @@ B
 
 Стоит ли брать Дариуса в текущей мете?
 
-Тир B, 51-е место из 133 героев и 15-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 51,4% побед. В профессиональных матчах за месяц героя драфтуют в 5,2% катков.
+Тир B, 53-е место из 133 героев и 15-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,0% матчей, 51,3% побед. В профессиональных матчах за месяц героя драфтуют в 3,8% катков.
 
 Какая сборка на Дариуса лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,38% побед, тир C."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,37% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№94**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Натана
 
@@ -326,10 +326,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+4,6%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Дигги+4,5%](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/baxia.webp)Баксий+2,6%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/fanny.webp)Фанни+2,0%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/faramis.webp)Фарамис+1,8%](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/fanny.webp)Фанни+1,9%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+1,7%](https://boostmlbb.ru/heroes/faramis.html)
 
 ## Скины Натана
 
@@ -417,7 +417,7 @@ C
 
 Какой процент побед у Натана сейчас?
 
-51,38% в Мифической славе за последние 7 дней и 51,38% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,37% в Мифической славе за последние 7 дней и 51,38% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -425,11 +425,11 @@ C
 
 Стоит ли брать Натана в текущей мете?
 
-Тир C, 93-е место из 133 героев и 19-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,4% побед. В профессиональных матчах за месяц героя драфтуют в 1,0% катков.
+Тир C, 94-е место из 133 героев и 19-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,4% побед. В профессиональных матчах за месяц героя драфтуют в 0,7% катков.
 
 Какая сборка на Натана лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,18% матчей.
+Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,05% матчей.
 
 Когда последний раз меняли Натана?
 

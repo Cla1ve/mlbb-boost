@@ -1,6 +1,6 @@
 ---
 title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,58% побед, тир D."
+description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,60% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ## Сборка на Лолиту
 
@@ -306,16 +306,16 @@ D
 
 ### Кого контрит Лолита
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
 
 ### С кем Лолита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/saber.webp)Сабер+2,9%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,2%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,0%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/silvanna.webp)Сильвана+1,9%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,0%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/jawhead.webp)Кусака+2,0%](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/kalea.webp)Калеа+1,9%](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Скины Лолиты
 
@@ -419,7 +419,7 @@ D
 
 Какой процент побед у Лолиты сейчас?
 
-52,58% в Мифической славе за последние 7 дней и 53,32% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,60% в Мифической славе за последние 7 дней и 53,33% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Лолиты?
 
@@ -431,7 +431,7 @@ D
 
 Какая сборка на Лолиту лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,35% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,55% матчей.
 
 Когда последний раз меняли Лолиту?
 

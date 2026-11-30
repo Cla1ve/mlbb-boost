@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,332**reviews on Telegram
+**1,336**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,32 +140,6 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-E
-
-Booster
-
-Elleana
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-StartМифический бессмертный, 363⭐
-
-TargetМифический бессмертный, 370⭐
-
-Все круто, даже не заметил что все
-
-Time5м после оплаты
-
-29 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2313)
-
 D
 
 Booster
@@ -180,19 +154,45 @@ Client rating
 
 On a hero
 
-StartМифическая слава, 58⭐
+StartМифическая слава, 62⭐
 
-TargetМифическая слава, 74⭐
+TargetМифическая слава, 72⭐
 
-быстро, качественно, все супер🫶
+спасибо 🫶🫶🫶
 
-HeroКсавьер, Сесилион, Новария
+HeroКагура
 
-Time6ч 15м после оплаты
+Time4ч 51м после оплаты
 
-28 November 2026
+30 November 2026
 
-[Open review](https://t.me/Cla1ve_boost/2311)
+[Open review](https://t.me/Cla1ve_boost/2317)
+
+Z
+
+Booster
+
+Zwihsk
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+StartМифический бессмертный, 170⭐
+
+TargetМифический бессмертный, 285⭐
+
+Я очень доволен бустеров выполнил свою работу, сделал самый большой старик за все время моих заказов чему я благодарен, всем советую
+
+Time12д 14ч 20м после оплаты
+
+29 November 2026
+
+[Open review](https://t.me/Cla1ve_boost/2316)
 
 K
 

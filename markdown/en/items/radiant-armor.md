@@ -45,14 +45,14 @@ Parts cost 1,380, assembly adds 500 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/atlas.webp)Atlas52.0%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/uranus.webp)Uranus57.1%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/atlas.webp)Atlas52.2%](https://boostmlbb.ru/en/heroes/atlas.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus57.0%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/tigreal.webp)Tigreal49.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca50.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/edith.webp)Edith60.9%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca50.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/edith.webp)Edith60.5%](https://boostmlbb.ru/en/heroes/edith.html#build)
 -   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/lolita.webp)Lolita60.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
--   [![](/images/heroes/baxia.webp)Baxia51.8%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita60.5%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia54.5%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 
 ## Story
 

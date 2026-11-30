@@ -45,7 +45,7 @@ Parts cost 1,680, assembly adds 460 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/natalia.webp)Natalia60.7%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia60.8%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 
 ## Story
 

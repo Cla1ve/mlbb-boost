@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.07% win rate, tier C."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.04% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.1%
+51.0%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#72**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#18**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#70**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among mid lanersof 29](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -58,14 +58,6 @@ Mythical Glory, 7 days
 -   Damage
 -   Control
 
-### Win rate by rank, 30 days
-
-1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Cyclops[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
@@ -80,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Cyclops build
 
@@ -306,10 +298,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/novaria.webp)Novaria+2.7%](https://boostmlbb.ru/en/heroes/novaria.html)
--   [![](/images/heroes/nana.webp)Nana+2.7%](https://boostmlbb.ru/en/heroes/nana.html)
+-   [![](/images/heroes/novaria.webp)Novaria+2.9%](https://boostmlbb.ru/en/heroes/novaria.html)
+-   [![](/images/heroes/nana.webp)Nana+2.6%](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/kagura.webp)Kagura+2.5%](https://boostmlbb.ru/en/heroes/kagura.html)
--   [![](/images/heroes/zhask.webp)Zhask+2.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/vale.webp)Vale+2.5%](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## Cyclops skins
 
@@ -343,7 +335,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.07% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 28 November 2026.
+51.04% at Mythical Glory over the last 7 days and 51.74% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Cyclops play?
 
@@ -351,11 +343,11 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier C, #72 of 133 heroes and #18 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 51.1% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
+Tier C, #70 of 133 heroes and #17 among mages. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.7% of matches, 51.0% win rate. In professional games over the last month the hero is drafted in 0.0% of them.
 
 What is the best build for Cyclops?
 
-A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.88% of matches.
+A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.79% of matches.
 
 When was Cyclops last changed?
 

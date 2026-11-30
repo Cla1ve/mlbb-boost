@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,01% побед, тир B."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 49,98% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№54**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№56**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -57,14 +57,6 @@ B
 -   Добивание
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Мию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
@@ -79,7 +71,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Мию
 
@@ -474,8 +466,8 @@ B
 
 -   [![](/images/heroes/gloo.webp)Глу+2,1%](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/roger.webp)Роджер+1,6%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/belerick.webp)Белерик+1,4%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,4%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Скины Мии
 
@@ -565,7 +557,7 @@ B
 
 Какой процент побед у Мии сейчас?
 
-50,01% в Мифической славе за последние 7 дней и 49,67% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+49,98% в Мифической славе за последние 7 дней и 49,66% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -573,11 +565,11 @@ B
 
 Стоит ли брать Мию в текущей мете?
 
-Тир B, 54-е место из 133 героев и 10-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,7% матчей, 50,0% побед. В профессиональных матчах за месяц героя драфтуют в 1,4% катков.
+Тир B, 56-е место из 133 героев и 11-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,7% матчей, 50,0% побед. В профессиональных матчах за месяц героя драфтуют в 1,0% катков.
 
 Какая сборка на Мию лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 55,75% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 55,84% матчей.
 
 Когда последний раз меняли Мию?
 

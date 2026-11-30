@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,62% побед, тир A."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,65% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№26**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№27**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№8**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ A
 
 1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **55,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **53,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Минотавра
 
@@ -372,9 +372,9 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+3,3%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,8%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,1%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Сабер+3,2%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+3,0%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,0%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ## Скины Минотавра
@@ -443,7 +443,7 @@ A
 
 Какой процент побед у Минотавра сейчас?
 
-53,62% в Мифической славе за последние 7 дней и 53,79% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+53,65% в Мифической славе за последние 7 дней и 53,81% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Минотавра?
 
@@ -451,11 +451,11 @@ A
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир A, 26-е место из 133 героев и 9-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 10,4% матчей, 53,6% побед. В профессиональных матчах за месяц героя драфтуют в 11,3% катков.
+Тир A, 27-е место из 133 героев и 10-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 10,4% матчей, 53,6% побед. В профессиональных матчах за месяц героя драфтуют в 11,1% катков.
 
 Какая сборка на Минотавра лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Прочность», «Второе дыхание» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,54% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Прочность», «Второе дыхание» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,61% матчей.
 
 Когда последний раз меняли Минотавра?
 

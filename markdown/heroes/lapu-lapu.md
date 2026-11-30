@@ -57,19 +57,11 @@ C
 -   Преследование
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,2%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Лапу-Лапу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
@@ -79,7 +71,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Лапу-Лапу
 
@@ -339,7 +331,7 @@ C
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -349,10 +341,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/thamuz.webp)Тамуз+2,7%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,8%](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,4%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/alucard.webp)Алукард+1,3%](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,5%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/masha.webp)Маша+1,3%](https://boostmlbb.ru/heroes/masha.html)
 
 ## Скины Лапу-Лапу
 
@@ -408,7 +400,7 @@ C
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Пополь и Купа, Ханаби, Аргус и Вэйл.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Пополь и Купа, Аргус и Вэйл.
 
 Как играть за Лапу-Лапу?
 
@@ -416,7 +408,7 @@ C
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,08% в Мифической славе за последние 7 дней и 47,97% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+47,08% в Мифической славе за последние 7 дней и 47,95% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -424,11 +416,11 @@ C
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир C, 113-е место из 133 героев и 38-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 47,1% побед. В профессиональных матчах за месяц героя драфтуют в 1,7% катков.
+Тир C, 113-е место из 133 героев и 38-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 47,1% побед. В профессиональных матчах за месяц героя драфтуют в 1,2% катков.
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Опытный охотник» и «Отвага»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,65% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Опытный охотник» и «Отвага»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,75% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

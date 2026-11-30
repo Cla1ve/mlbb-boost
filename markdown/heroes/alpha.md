@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,02% побед, тир C."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 47,96% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№87**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№21**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,14 +58,6 @@ C
 -   Рывок
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Альфу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
@@ -80,7 +72,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Альфу
 
@@ -381,9 +373,9 @@ C
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/khaleed.webp)Халид+1,9%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача+1,7%](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/terizla.webp)Тэризла+1,5%](https://boostmlbb.ru/heroes/terizla.html)
--   [![](/images/heroes/uranus.webp)Уранус+1,5%](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+1,8%](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/terizla.webp)Тэризла+1,4%](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Скины Альфы
 
@@ -465,7 +457,7 @@ C
 
 Какой процент побед у Альфы сейчас?
 
-48,02% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+47,96% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Альфы?
 
@@ -473,11 +465,11 @@ C
 
 Стоит ли брать Альфу в текущей мете?
 
-Тир C, 87-е место из 133 героев и 26-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 48,0% побед. В профессиональных матчах за месяц героя драфтуют в 1,3% катков.
+Тир C, 90-е место из 133 героев и 28-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,2% матчей, 48,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,7% катков.
 
 Какая сборка на Альфу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 55,01% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 54,98% матчей.
 
 Когда последний раз меняли Альфу?
 

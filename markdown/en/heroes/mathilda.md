@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 43.96% win rate, tier D."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.00% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#128**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#31**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#132**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#33**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -57,14 +57,6 @@ Mythical Glory, 7 days
 
 -   Initiator
 -   Guard
-
-### Win rate by rank, 30 days
-
-1.  **47.0%**![](/images/ranks/Epic.webp)Epic
-2.  **45.4%**![](/images/ranks/Legend.webp)Legend
-3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **43.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -332,10 +324,10 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.6%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Atlas+3.5%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/odette.webp)Odette+2.6%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Atlas+3.9%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.1%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Odette+3.0%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Mathilda skins
 
@@ -399,7 +391,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-43.96% at Mythical Glory over the last 7 days and 44.45% across all ranks over 30 days, as of 28 November 2026.
+44.00% at Mythical Glory over the last 7 days and 44.44% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Mathilda play?
 
@@ -407,11 +399,11 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier D, #128 of 133 heroes and #28 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 44.0% win rate. In professional games over the last month the hero is drafted in 2.3% of them.
+Tier D, #132 of 133 heroes and #29 among assassins. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 0.2% of matches, 44.0% win rate. In professional games over the last month the hero is drafted in 0.9% of them.
 
 What is the best build for Mathilda?
 
-A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.44% of matches.
+A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.34% of matches.
 
 When was Mathilda last changed?
 

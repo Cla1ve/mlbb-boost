@@ -209,19 +209,19 @@ Client rating
 
 On a hero
 
-StartМифическая слава, 58⭐
+StartМифическая слава, 62⭐
 
-TargetМифическая слава, 74⭐
+TargetМифическая слава, 72⭐
 
-быстро, качественно, все супер🫶
+спасибо 🫶🫶🫶
 
-HeroКсавьер, Сесилион, Новария
+HeroКагура
 
-Time6ч 15м после оплаты
+Time4ч 51м после оплаты
 
-28 November 2026
+30 November 2026
 
-[Open review](https://t.me/Cla1ve_boost/2311)
+[Open review](https://t.me/Cla1ve_boost/2317)
 
 V
 

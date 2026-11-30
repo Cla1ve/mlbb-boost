@@ -1,6 +1,6 @@
 ---
 title: "Лесли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,72% побед, тир B."
+description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,69% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lesley.html
 language: ru
 ---
@@ -21,16 +21,16 @@ B
 
 Выбор
 
-2,0%
+2,1%
 
 Баны
 
-5,7%
+5,8%
 
 Мифическая слава, 7 дней
 
--   [**№37**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№4**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№41**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -57,14 +57,6 @@ B
 
 -   Добивание
 -   Разрушительный урон
-
-### Победы по рангам, 30 дней
-
-1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лесли[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -336,7 +328,7 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+3,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Харит+3,4%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/roger.webp)Роджер+2,1%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/xavier.webp)Ксавьер+1,3%](https://boostmlbb.ru/heroes/xavier.html)
@@ -375,7 +367,7 @@ B
 
 Какой процент побед у Лесли сейчас?
 
-48,72% в Мифической славе за последние 7 дней и 48,34% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,69% в Мифической славе за последние 7 дней и 48,35% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Лесли?
 
@@ -383,7 +375,7 @@ B
 
 Стоит ли брать Лесли в текущей мете?
 
-Тир B, 37-е место из 133 героев и 8-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,7% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 6,8% катков.
+Тир B, 41-е место из 133 героев и 8-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,8% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 4,6% катков.
 
 Какая сборка на Лесли лучшая?
 

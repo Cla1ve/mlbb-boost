@@ -57,14 +57,6 @@ Mythical Glory, 7 days
 -   Burst
 -   Finisher
 
-### Win rate by rank, 30 days
-
-1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
-
 ### Who counters Brody[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
@@ -79,7 +71,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Brody build
 
@@ -401,10 +393,10 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+5.1%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+4.9%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## Brody skins
 
@@ -498,7 +490,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-49.91% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 28 November 2026.
+49.91% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Brody play?
 
@@ -506,11 +498,11 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #42 of 133 heroes and #6 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.0% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 15.1% of them.
+Tier B, #42 of 133 heroes and #6 among marksmen. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 1.0% of matches, 49.9% win rate. In professional games over the last month the hero is drafted in 19.5% of them.
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 53.34% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 53.33% of matches.
 
 When was Brody last changed?
 

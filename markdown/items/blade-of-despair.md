@@ -49,11 +49,11 @@ Blade of Despair
 
 -   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/chou.webp)Чу51,2%](https://boostmlbb.ru/heroes/chou.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис51,5%](https://boostmlbb.ru/heroes/beatrix.html#build)
--   [![](/images/heroes/benedetta.webp)Бенедетта57,5%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис51,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
+-   [![](/images/heroes/benedetta.webp)Бенедетта57,9%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/alpha.webp)Альфа60,0%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 
 ## История
 

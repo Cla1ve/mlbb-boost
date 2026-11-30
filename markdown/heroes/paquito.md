@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,16% побед, тир A."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,15% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-50,2%
+50,1%
 
 Выбор
 
@@ -25,11 +25,11 @@ A
 
 Баны
 
-10,2%
+10,0%
 
 Мифическая слава, 7 дней
 
--   [**№11**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№5**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
@@ -59,21 +59,13 @@ A
 -   Преследование
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Пакито[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -81,7 +73,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
 ## Сборка на Пакито
 
@@ -369,16 +361,16 @@ A
 
 ### Кто контрит Пакито
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### С кем Пакито выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+1,2%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,2%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/sun.webp)Сан+1,0%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,3%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,1%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/yve.webp)Ив+0,9%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/harith.webp)Харит+0,9%](https://boostmlbb.ru/heroes/harith.html)
 
 ## Скины Пакито
 
@@ -430,7 +422,7 @@ A
 
 Кто контрит Пакито в MLBB?
 
-За последние 30 дней Пакито чаще всего обыгрывают Наталья, Икс.Борг, Карина, Бенедетта и Ванван.
+За последние 30 дней Пакито чаще всего обыгрывают Наталья, Икс.Борг, Карина, Бенедетта и Хелкарт.
 
 Как играть за Пакито?
 
@@ -438,7 +430,7 @@ A
 
 Какой процент побед у Пакито сейчас?
 
-50,16% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,15% в Мифической славе за последние 7 дней и 49,98% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Пакито?
 
@@ -446,11 +438,11 @@ A
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир A, 11-е место из 133 героев и 5-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 10,2% матчей, 50,2% побед. В профессиональных матчах за месяц героя драфтуют в 69,3% катков.
+Тир A, 12-е место из 133 героев и 5-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 10,0% матчей, 50,1% побед. В профессиональных матчах за месяц героя драфтуют в 66,2% катков.
 
 Какая сборка на Пакито лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Злобный рык» выигрывают 53,54% матчей.
+Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Злобный рык» выигрывают 53,37% матчей.
 
 Когда последний раз меняли Пакито?
 

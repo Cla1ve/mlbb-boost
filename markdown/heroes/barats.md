@@ -1,6 +1,6 @@
 ---
 title: "Бартс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 51,64% побед, тир A."
+description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 51,71% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/barats.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-51,6%
+51,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-2,9%
+2,8%
 
 Мифическая слава, 7 дней
 
@@ -80,7 +80,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ## Сборка на Бартса
 
@@ -336,10 +336,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Эстес+2,1%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,0%](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль+1,6%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Сан+1,6%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Бартса
 
@@ -405,7 +405,7 @@ A
 
 Какой процент побед у Бартса сейчас?
 
-51,64% в Мифической славе за последние 7 дней и 51,64% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,71% в Мифической славе за последние 7 дней и 51,64% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Бартса?
 
@@ -413,11 +413,11 @@ A
 
 Стоит ли брать Бартса в текущей мете?
 
-Тир A, 24-е место из 133 героев и 8-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 2,9% матчей, 51,6% побед. В профессиональных матчах за месяц героя драфтуют в 42,2% катков.
+Тир A, 24-е место из 133 героев и 8-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 2,8% матчей, 51,7% побед. В профессиональных матчах за месяц героя драфтуют в 45,5% катков.
 
 Какая сборка на Бартса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Кираса грубой силы» выигрывают 59,35% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Кираса грубой силы» выигрывают 59,22% матчей.
 
 Когда последний раз меняли Бартса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,30% побед, тир C."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,32% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -57,14 +57,6 @@ C
 -   Добивание
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Лейлу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
@@ -79,7 +71,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Лейлу
 
@@ -311,16 +303,16 @@ C
 
 ### Кого контрит Лейла
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Лейла выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Роджер+2,2%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/harith.webp)Харит+1,6%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/franco.webp)Франко+1,5%](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,3%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Харит+1,7%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,5%](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Скины Лейлы
 
@@ -388,7 +380,7 @@ C
 
 Какой процент побед у Лейлы сейчас?
 
-48,30% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,32% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -400,7 +392,7 @@ C
 
 Какая сборка на Лейлу лучшая?
 
-Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,85% матчей.
+Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,74% матчей.
 
 Когда последний раз меняли Лейлу?
 

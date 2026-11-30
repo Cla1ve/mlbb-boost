@@ -1,6 +1,6 @@
 ---
 title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,75% побед, тир B."
+description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,80% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
 ---
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№40**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -56,14 +56,6 @@ B
 
 -   Регенерация
 -   Урон
-
-### Победы по рангам, 30 дней
-
-1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чонга[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -340,8 +332,8 @@ B
 
 -   [![](/images/heroes/thamuz.webp)Тамуз+2,5%](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/bane.webp)Бэйн+2,3%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/sun.webp)Сан+2,2%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/alice.webp)Алиса+1,5%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/sun.webp)Сан+2,1%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/harith.webp)Харит+1,5%](https://boostmlbb.ru/heroes/harith.html)
 
 ## Скины Чонга
 
@@ -403,7 +395,7 @@ B
 
 Какой процент побед у Чонга сейчас?
 
-48,75% в Мифической славе за последние 7 дней и 48,88% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,80% в Мифической славе за последние 7 дней и 48,88% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -411,7 +403,7 @@ B
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир B, 39-е место из 133 героев и 12-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,3% матчей, 48,8% побед. В профессиональных матчах за месяц героя драфтуют в 27,9% катков.
+Тир B, 40-е место из 133 героев и 11-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,3% матчей, 48,8% побед. В профессиональных матчах за месяц героя драфтуют в 27,4% катков.
 
 Какая сборка на Чонга лучшая?
 

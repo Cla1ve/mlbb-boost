@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB assassins
 
-29 heroes · Updated 28 November
+29 heroes · Updated 29 November
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Nolan, Hirara and Paquito lead the assassins right now. Nolan wins 50.5% of Mythical Glory games over 7 days and is banned in 42.3% of them. The list has 29 heroes, 4 of them in tier S or A.
+Nolan, Hirara and Paquito lead the assassins right now. Nolan wins 50.6% of Mythical Glory games over 7 days and is banned in 43.1% of them. The list has 29 heroes, 4 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,15 +27,15 @@ S
 
 Win rate
 
-50.5%
+50.6%
 
 Pick rate
 
-2.4%
+2.3%
 
 Ban rate
 
-42.3%
+43.1%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-84.3%
+84.2%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-50.2%
+50.1%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-10.2%
+10.0%
 
 [
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-50.5%
+50.6%
 
-2.4%
+2.3%
 
-42.3%
+43.1%
 
-82.8%
+77.7%
 
 2
 
@@ -221,9 +221,9 @@ S
 
 0.8%
 
-84.3%
+84.2%
 
-65.0%
+60.1%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 A
 
-50.2%
+50.1%
 
 1.4%
 
-10.2%
+10.0%
 
-69.3%
+66.2%
 
 4
 
@@ -249,9 +249,9 @@ A
 
 1.4%
 
-3.4%
+3.3%
 
-32.9%
+35.9%
 
 5
 
@@ -259,71 +259,15 @@ A
 
 B
 
-49.4%
+49.3%
 
 1.7%
 
-2.0%
+2.1%
 
-25.3%
+24.1%
 
 6
-
-[![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
-
-B
-
-53.7%
-
-0.9%
-
-14.3%
-
-5.2%
-
-7
-
-[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
-
-B
-
-49.5%
-
-0.9%
-
-3.1%
-
-23.7%
-
-8
-
-[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
-
-B
-
-48.7%
-
-2.0%
-
-5.7%
-
-6.8%
-
-9
-
-[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
-
-B
-
-48.8%
-
-0.7%
-
-0.8%
-
-22.9%
-
-10
 
 [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
@@ -335,7 +279,63 @@ B
 
 1.6%
 
-32.2%
+46.6%
+
+7
+
+[![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+
+B
+
+53.7%
+
+0.9%
+
+14.6%
+
+3.4%
+
+8
+
+[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+
+B
+
+48.7%
+
+2.1%
+
+5.8%
+
+4.6%
+
+9
+
+[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+
+B
+
+49.5%
+
+0.9%
+
+3.1%
+
+17.4%
+
+10
+
+[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+
+B
+
+48.7%
+
+0.7%
+
+0.8%
+
+26.5%
 
 11
 
@@ -353,6 +353,20 @@ B
 
 12
 
+[![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+
+B
+
+48.9%
+
+0.9%
+
+5.5%
+
+—
+
+13
+
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 B
@@ -365,49 +379,7 @@ B
 
 —
 
-13
-
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
-
-B
-
-48.0%
-
-0.7%
-
-0.9%
-
-12.5%
-
 14
-
-[![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
-
-B
-
-49.0%
-
-0.9%
-
-5.3%
-
-—
-
-15
-
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
-
-B
-
-48.5%
-
-1.1%
-
-1.4%
-
-2.5%
-
-16
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
@@ -421,7 +393,49 @@ B
 
 —
 
+15
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
+C
+
+48.5%
+
+1.1%
+
+1.4%
+
+1.5%
+
+16
+
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+
+C
+
+48.0%
+
+0.7%
+
+1.0%
+
+6.9%
+
 17
+
+[![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+
+C
+
+49.2%
+
+0.8%
+
+1.1%
+
+—
+
+18
 
 [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
@@ -429,13 +443,13 @@ C
 
 48.4%
 
-0.7%
+0.8%
 
 0.6%
 
-3.1%
+2.2%
 
-18
+19
 
 [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
@@ -447,21 +461,7 @@ C
 
 0.3%
 
-1.4%
-
-19
-
-[![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
-
-C
-
-49.3%
-
-0.7%
-
-1.0%
-
-—
+0.8%
 
 20
 
@@ -499,7 +499,7 @@ C
 
 46.8%
 
-0.4%
+0.5%
 
 2.4%
 
@@ -559,7 +559,7 @@ D
 
 0.2%
 
-1.3%
+0.9%
 
 27
 
@@ -577,20 +577,6 @@ C
 
 28
 
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
-
-D
-
-44.0%
-
-0.2%
-
-0.2%
-
-2.3%
-
-29
-
 [![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 C
@@ -601,15 +587,29 @@ C
 
 0.2%
 
-0.7%
+0.5%
+
+29
+
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+
+D
+
+44.0%
+
+0.2%
+
+0.2%
+
+0.9%
 
 ## What they build most
 
 -   [![](/images/mlbb/items/3009.webp)Hunter Strike10 of 29](https://boostmlbb.ru/en/items/hunter-strike.html)
--   [![](/images/mlbb/items/2013.webp)War Axe8 of 29](https://boostmlbb.ru/en/items/war-axe.html)
--   [![](/images/mlbb/items/3001.webp)Malefic Roar7 of 29](https://boostmlbb.ru/en/items/malefic-roar.html)
--   [![](/images/mlbb/items/3004.webp)Endless Battle5 of 29](https://boostmlbb.ru/en/items/endless-battle.html)
--   [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas5 of 29](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+-   [![](/images/mlbb/items/3001.webp)Malefic Roar8 of 29](https://boostmlbb.ru/en/items/malefic-roar.html)
+-   [![](/images/mlbb/items/2013.webp)War Axe6 of 29](https://boostmlbb.ru/en/items/war-axe.html)
+-   [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas6 of 29](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer5 of 29](https://boostmlbb.ru/en/items/sky-piercer.html)
 -   [![](/images/mlbb/items/3102.webp)Holy Crystal5 of 29](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 The three core items of every hero’s most common build. Spell: Retribution on 16 and Petrify on 5. Assassin on 17, Mage on 7.
@@ -623,7 +623,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 3.  [![](/images/heroes/natalia.webp)Natalia52.0%](https://boostmlbb.ru/en/heroes/natalia.html)
 4.  [![](/images/heroes/hanzo.webp)Hanzo50.7%](https://boostmlbb.ru/en/heroes/hanzo.html)
 5.  [![](/images/heroes/saber.webp)Saber50.5%](https://boostmlbb.ru/en/heroes/saber.html)
-6.  [![](/images/heroes/kadita.webp)Kadita50.4%](https://boostmlbb.ru/en/heroes/kadita.html)
+6.  [![](/images/heroes/kadita.webp)Kadita50.3%](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## Who beats assassins
 
@@ -633,8 +633,8 @@ How many heroes of this list it beats, by official counters.
 2.  [![](/images/heroes/natalia.webp)Natalia7 of 29](https://boostmlbb.ru/en/heroes/natalia.html)
 3.  [![](/images/heroes/yve.webp)Yve6 of 29](https://boostmlbb.ru/en/heroes/yve.html)
 4.  [![](/images/heroes/atlas.webp)Atlas5 of 29](https://boostmlbb.ru/en/heroes/atlas.html)
-5.  [![](/images/heroes/ixia.webp)Ixia5 of 29](https://boostmlbb.ru/en/heroes/ixia.html)
-6.  [![](/images/heroes/benedetta.webp)Benedetta4 of 29](https://boostmlbb.ru/en/heroes/benedetta.html)
+5.  [![](/images/heroes/diggie.webp)Diggie5 of 29](https://boostmlbb.ru/en/heroes/diggie.html)
+6.  [![](/images/heroes/ixia.webp)Ixia5 of 29](https://boostmlbb.ru/en/heroes/ixia.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -644,7 +644,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Nolan: tier S, 50.5% win rate, banned in 42.3% of Mythical Glory games over 7 days. Hirara and Paquito follow. Data as of 28 November 2026.
+Nolan: tier S, 50.6% win rate, banned in 43.1% of Mythical Glory games over 7 days. Hirara and Paquito follow. Data as of 29 November 2026.
 
 Which of the assassins should a beginner pick?
 
@@ -652,12 +652,12 @@ Zilong, Saber and Alucard are the easiest to play: their difficulty on the in-ga
 
 Which assassins get banned most?
 
-Hirara (84.3%), Nolan (42.3%) and Saber (14.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (84.2%), Nolan (43.1%) and Saber (14.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many assassins are there in Mobile Legends?
 
-29 of 133 heroes as of 28 November 2026. The list has every hero with the Assassin role.
+29 of 133 heroes as of 29 November 2026. The list has every hero with the Assassin role.
 
 Which items do assassins build most often?
 
-The most common builds most often include Hunter Strike (10 of 29), War Axe (8 of 29) and Malefic Roar (7 of 29). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Hunter Strike (10 of 29), Malefic Roar (8 of 29) and War Axe (6 of 29). Every hero’s full build is on its page, in the Build tab.

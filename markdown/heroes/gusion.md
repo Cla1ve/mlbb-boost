@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,93% побед, тир B."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,92% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -29,10 +29,10 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№68**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№16**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№15**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№64**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№14**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,19 +59,11 @@ B
 -   Разрушительный урон
 -   Магический урон
 
-### Победы по рангам, 30 дней
-
-1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Госсена[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
--   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
@@ -80,11 +72,11 @@ B
 -   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/lylia.webp)Лилия+1,4%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+1,3%](https://boostmlbb.ru/heroes/zetian.html)
--   [![](/images/heroes/zhask.webp)Заск+1,2%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,2%](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ## Сборка на Госсена
 
@@ -327,7 +319,7 @@ B
 
 ### Кто контрит Госсена
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Кого контрит Госсен
 
@@ -340,7 +332,7 @@ B
 -   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/lylia.webp)Лилия+1,4%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+1,3%](https://boostmlbb.ru/heroes/zetian.html)
--   [![](/images/heroes/zhask.webp)Заск+1,2%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,2%](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Госсена
 
@@ -408,7 +400,7 @@ B
 
 Кто контрит Госсена в MLBB?
 
-За последние 30 дней Госсена чаще всего обыгрывают Эймон, Валир, Ив, Икс.Борг и Наталья.
+За последние 30 дней Госсена чаще всего обыгрывают Эймон, Ив, Валир, Икс.Борг и Наталья.
 
 Как играть за Госсена?
 
@@ -416,7 +408,7 @@ B
 
 Какой процент побед у Госсена сейчас?
 
-48,93% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,92% в Мифической славе за последние 7 дней и 48,66% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -424,8 +416,8 @@ B
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир B, 68-е место из 133 героев и 16-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 48,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир B, 64-е место из 133 героев и 14-е среди убийц. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,9% матчей, 48,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Госсена лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 55,54% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 55,58% матчей.

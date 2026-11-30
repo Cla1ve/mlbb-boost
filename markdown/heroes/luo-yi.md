@@ -1,6 +1,6 @@
 ---
 title: "Ло Йи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,24% побед, тир D."
+description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,28% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/luo-yi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,2%
+46,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№131**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№129**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№32**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№29**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -58,21 +58,13 @@ D
 -   Поддержка
 -   Массовый контроль
 
-### Победы по рангам, 30 дней
-
-1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,5%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Ло Йи[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Ло Йи
 
@@ -309,7 +301,7 @@ D
 
 ### Кто контрит Ло Йи
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Ло Йи
 
@@ -319,10 +311,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/atlas.webp)Атлас+1,4%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/thamuz.webp)Тамуз+1,3%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,2%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,1%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,4%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,7%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,4%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,3%](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Скины Ло Йи
 
@@ -380,7 +372,7 @@ D
 
 Кто контрит Ло Йи в MLBB?
 
-За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Баксий, Фарамис, Фредрин и Уранус.
+За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Фарамис, Баксий, Уранус и Фредрин.
 
 Как играть за Ло Йи?
 
@@ -388,7 +380,7 @@ D
 
 Какой процент побед у Ло Йи сейчас?
 
-46,24% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+46,28% в Мифической славе за последние 7 дней и 47,17% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Ло Йи?
 
@@ -396,11 +388,11 @@ D
 
 Стоит ли брать Ло Йи в текущей мете?
 
-Тир D, 131-е место из 133 героев и 32-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,0% матчей, 46,2% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир D, 129-е место из 133 героев и 32-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,0% матчей, 46,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Ло Йи лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Зачарованный талисман», «Палочка гения», «Пронзающий небеса», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Пронзающий небеса», «Зачарованный талисман» и «Пылающий жезл» выигрывают 49,01% матчей.
+Полная сборка: «Сапоги заклинателя», «Зачарованный талисман», «Палочка гения», «Пронзающий небеса», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Пронзающий небеса», «Зачарованный талисман» и «Пылающий жезл» выигрывают 49,12% матчей.
 
 Когда последний раз меняли Ло Йи?
 

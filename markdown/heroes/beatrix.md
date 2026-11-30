@@ -1,6 +1,6 @@
 ---
 title: "Беатрис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 50,45% побед, тир C."
+description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 50,42% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/beatrix.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,5%
+50,4%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№70**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№68**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -57,20 +57,12 @@ C
 -   Добивание
 -   Урон
 
-### Победы по рангам, 30 дней
-
-1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Беатрис[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -79,7 +71,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Беатрис
 
@@ -351,20 +343,20 @@ C
 
 ### Кто контрит Беатрис
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ### Кого контрит Беатрис
 
-[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
 ### С кем Беатрис выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+5,8%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/diggie.webp)Дигги+4,7%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Баксий+3,1%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+2,5%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/harith.webp)Харит+6,4%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/diggie.webp)Дигги+4,8%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Баксий+3,5%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+2,4%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Скины Беатрис
 
@@ -418,7 +410,7 @@ C
 
 Кто контрит Беатрис в MLBB?
 
-За последние 30 дней Беатрис чаще всего обыгрывают Эстес, Ханаби, Белерик, Эдит и Минотавр.
+За последние 30 дней Беатрис чаще всего обыгрывают Эстес, Ханаби, Эдит, Белерик и Минотавр.
 
 Как играть за Беатрис?
 
@@ -426,7 +418,7 @@ C
 
 Какой процент побед у Беатрис сейчас?
 
-50,45% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,42% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Беатрис?
 
@@ -434,11 +426,11 @@ C
 
 Стоит ли брать Беатрис в текущей мете?
 
-Тир C, 70-е место из 133 героев и 13-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,4% матчей, 50,5% побед. В профессиональных матчах за месяц героя драфтуют в 2,1% катков.
+Тир C, 68-е место из 133 героев и 13-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,4% матчей, 50,4% побед. В профессиональных матчах за месяц героя драфтуют в 1,5% катков.
 
 Какая сборка на Беатрис лучшая?
 
-Полная сборка: «Сапоги спешки», «Клинок отчаяния», «Губительный пулемет», «Трезубец», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Мастер оружий» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок отчаяния», «Губительный пулемет» и «Трезубец» выигрывают 51,55% матчей.
+Полная сборка: «Сапоги спешки», «Клинок отчаяния», «Губительный пулемет», «Трезубец», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Мастер оружий» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок отчаяния», «Губительный пулемет» и «Трезубец» выигрывают 51,61% матчей.
 
 Когда последний раз меняли Беатрис?
 

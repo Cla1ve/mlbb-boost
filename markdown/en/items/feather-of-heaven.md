@@ -1,6 +1,6 @@
 ---
 title: "Feather of Heaven MLBB: 2,030 gold, recipe and effect | MLBB Boost"
-description: "Feather of Heaven in Mobile Legends: +60 Magic Power, +20% Attack Speed, +10% Lifesteal. Unique passive Affliction. Builds from Swift Crossbow and Book of Sages. Built by Kimmy, Harith and Silvanna."
+description: "Feather of Heaven in Mobile Legends: +60 Magic Power, +20% Attack Speed, +10% Lifesteal. Unique passive Affliction. Builds from Swift Crossbow and Book of Sages. Built by Kimmy, Silvanna and Aamon."
 canonical: https://boostmlbb.ru/en/items/feather-of-heaven.html
 language: en
 ---
@@ -51,13 +51,13 @@ Parts cost 1,450, assembly adds 580 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/kimmy.webp)Kimmy53.8%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/harith.webp)Harith55.4%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/kimmy.webp)Kimmy53.7%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/aamon.webp)Aamon57.1%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
--   [![](/images/heroes/julian.webp)Julian52.8%](https://boostmlbb.ru/en/heroes/julian.html#build)
--   [![](/images/heroes/edith.webp)Edith60.9%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/aamon.webp)Aamon56.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
+-   [![](/images/heroes/harith.webp)Harith55.3%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.7%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.0%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/edith.webp)Edith60.5%](https://boostmlbb.ru/en/heroes/edith.html#build)
 
 ## Patch changes
 
@@ -97,4 +97,4 @@ What does Feather of Heaven give?
 
 Which heroes build Feather of Heaven?
 
-It is in the popular ranked builds of 7 heroes, among them Kimmy, Harith, Silvanna, Aamon, Natan and Julian.
+It is in the popular ranked builds of 7 heroes, among them Kimmy, Silvanna, Aamon, Harith, Julian and Natan.

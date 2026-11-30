@@ -25,11 +25,11 @@ A
 
 Баны
 
-33,1%
+33,3%
 
 Мифическая слава, 7 дней
 
--   [**№22**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№21**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№7**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ A
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Эстеса
 
@@ -347,10 +347,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/atlas.webp)Атлас+5,3%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/kalea.webp)Калеа+4,8%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+3,8%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/saber.webp)Сабер+3,6%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/atlas.webp)Атлас+5,2%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,7%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+4,0%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/saber.webp)Сабер+3,7%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Эстеса
 
@@ -386,7 +386,7 @@ A
 
 Какой процент побед у Эстеса сейчас?
 
-52,65% в Мифической славе за последние 7 дней и 52,76% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+52,65% в Мифической славе за последние 7 дней и 52,76% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Эстеса?
 
@@ -394,11 +394,11 @@ A
 
 Стоит ли брать Эстеса в текущей мете?
 
-Тир A, 22-е место из 133 героев и 4-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 33,1% матчей, 52,6% побед. В профессиональных матчах за месяц героя драфтуют в 14,9% катков.
+Тир A, 21-е место из 133 героев и 4-е среди героев поддержки. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 33,3% матчей, 52,6% побед. В профессиональных матчах за месяц героя драфтуют в 12,6% катков.
 
 Какая сборка на Эстеса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Господство льда», «Зачарованный талисман», «Мимолетное время» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 58,94% матчей.
+Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Господство льда», «Зачарованный талисман», «Мимолетное время» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 58,88% матчей.
 
 Когда последний раз меняли Эстеса?
 

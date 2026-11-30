@@ -1,6 +1,6 @@
 ---
 title: "Баданг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 49,96% побед, тир B."
+description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 49,97% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/badang.html
 language: ru
 ---
@@ -25,11 +25,11 @@ B
 
 Баны
 
-5,3%
+5,4%
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№46**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№14**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -58,14 +58,6 @@ B
 -   Рывок
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Баданга[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
@@ -80,7 +72,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Баданга
 
@@ -279,9 +271,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/saber.webp)Сабер+1,6%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/phoveus.webp)Фовиус+1,4%](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус+1,5%](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана+1,3%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,3%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Баданга
 
@@ -347,7 +339,7 @@ B
 
 Какой процент побед у Баданга сейчас?
 
-49,96% в Мифической славе за последние 7 дней и 50,18% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+49,97% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Баданга?
 
@@ -355,11 +347,11 @@ B
 
 Стоит ли брать Баданга в текущей мете?
 
-Тир B, 43-е место из 133 героев и 13-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,3% матчей, 50,0% побед. В профессиональных матчах за месяц героя драфтуют в 2,7% катков.
+Тир B, 46-е место из 133 героев и 13-е среди бойцов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 5,4% матчей, 50,0% побед. В профессиональных матчах за месяц героя драфтуют в 4,9% катков.
 
 Какая сборка на Баданга лучшая?
 
-Полная сборка: «Сапоги воина», «Трезубец», «Меч охотника на демонов», «Коса коррозии», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 57,45% матчей.
+Полная сборка: «Сапоги воина», «Трезубец», «Меч охотника на демонов», «Коса коррозии», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 57,28% матчей.
 
 Когда последний раз меняли Баданга?
 

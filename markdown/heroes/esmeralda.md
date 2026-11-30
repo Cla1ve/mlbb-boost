@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,66% побед, тир A."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,71% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -58,14 +58,6 @@ A
 -   Регенерация
 -   Смешанный урон
 
-### Победы по рангам, 30 дней
-
-1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,3%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Эсмеральду[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
@@ -80,7 +72,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ## Сборка на Эсмеральду
 
@@ -392,10 +384,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/nolan.webp)Нолан+1,3%](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+1,2%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,1%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,0%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/nolan.webp)Нолан+1,4%](https://boostmlbb.ru/heroes/nolan.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+1,3%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/julian.webp)Джулиан+1,2%](https://boostmlbb.ru/heroes/julian.html)
 
 ## Скины Эсмеральды
 
@@ -431,7 +423,7 @@ A
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,66% в Мифической славе за последние 7 дней и 47,07% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+46,71% в Мифической славе за последние 7 дней и 47,08% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -439,11 +431,11 @@ A
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир A, 13-е место из 133 героев и 5-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,4% матчей, 46,7% побед. В профессиональных матчах за месяц героя драфтуют в 76,4% катков.
+Тир A, 13-е место из 133 героев и 5-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 1,4% матчей, 46,7% побед. В профессиональных матчах за месяц героя драфтуют в 84,2% катков.
 
 Какая сборка на Эсмеральду лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Оракул», «Господство льда», «Кровавые крылья» и «Кираса грубой силы»; эмблема поддержки с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Оракул» и «Господство льда» выигрывают 55,42% матчей.
+Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Оракул», «Господство льда», «Кровавые крылья» и «Кираса грубой силы»; эмблема поддержки с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Оракул» и «Господство льда» выигрывают 55,35% матчей.
 
 Когда последний раз меняли Эсмеральду?
 

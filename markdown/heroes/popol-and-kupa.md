@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 49,02% побед, тир C."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 49,15% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-49,0%
+49,1%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-0,6%
+0,5%
 
 Мифическая слава, 7 дней
 
--   [**№111**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№112**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -58,14 +58,6 @@ C
 -   Контроль
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
@@ -80,7 +72,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Пополя и Купу
 
@@ -291,7 +283,7 @@ C
 
 Пополь и Купа переходят в состояние "Ярости" на 9 сек.
 
-В это время Купа принимает форму альфа-волка, сразу полностью восстанавливая ОЗ и получая доп. макс. ОЗ, а также усиливая другие свои навыки.
+В это время Купа принимает форму альфа-волка. макс. ОЗ, а также усиливая другие свои навыки.
 
 ## Изменения Пополя и Купы в патчах
 
@@ -393,10 +385,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/layla.webp)Лейла+2,7%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Лейла+2,5%](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/lesley.webp)Лесли+2,5%](https://boostmlbb.ru/heroes/lesley.html)
--   [![](/images/heroes/wanwan.webp)Ванван+2,3%](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/granger.webp)Грейнджер+2,3%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/wanwan.webp)Ванван+2,1%](https://boostmlbb.ru/heroes/wanwan.html)
 
 ## Скины Пополя и Купы
 
@@ -460,7 +452,7 @@ C
 
 Какой процент побед у Пополя и Купы сейчас?
 
-49,02% в Мифической славе за последние 7 дней и 51,38% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+49,15% в Мифической славе за последние 7 дней и 51,25% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -468,11 +460,11 @@ C
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир C, 111-е место из 133 героев и 21-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,6% матчей, 49,0% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 112-е место из 133 героев и 21-е среди стрелков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,5% матчей, 49,1% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Пополя и Купу лучшая?
 
-Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Трезубец», «Золотой метеор», «Клинок отчаяния» и «Копье Великого дракона»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Трезубец», «Говорящий с ветром» и «Клинок отчаяния» выигрывают 52,91% матчей.
+Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Трезубец», «Золотой метеор», «Клинок отчаяния» и «Копье Великого дракона»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Трезубец», «Говорящий с ветром» и «Клинок отчаяния» выигрывают 54,84% матчей.
 
 Когда последний раз меняли Пополя и Купу?
 

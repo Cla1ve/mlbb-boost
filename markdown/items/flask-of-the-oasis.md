@@ -47,15 +47,15 @@ Flask of the Oasis
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/marcel.webp)Марсель64,5%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель64,4%](https://boostmlbb.ru/heroes/marcel.html#build)
 -   [![](/images/heroes/estes.webp)Эстес58,9%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/minotaur.webp)Минотавр60,5%](https://boostmlbb.ru/heroes/minotaur.html#build)
+-   [![](/images/heroes/minotaur.webp)Минотавр60,6%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин53,9%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль57,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,2%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/lolita.webp)Лолита58,4%](https://boostmlbb.ru/heroes/lolita.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда52,4%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,4%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита58,5%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
 
 ## История
 
@@ -85,4 +85,4 @@ Flask of the Oasis
 
 Каким героям собирать «Фляга Оазиса»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Марсель, Эстес, Минотавр, Флорин, Рафаэль и Ангела.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Марсель, Эстес, Минотавр, Флорин, Ангела и Рафаэль.

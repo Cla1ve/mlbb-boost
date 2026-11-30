@@ -47,7 +47,7 @@ Great Dragon Spear
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/natalia.webp)Наталья60,7%](https://boostmlbb.ru/heroes/natalia.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья60,8%](https://boostmlbb.ru/heroes/natalia.html#build)
 
 ## История
 

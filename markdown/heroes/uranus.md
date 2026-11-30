@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 48,67% побед, тир B."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 48,67% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Уранус
 
-B
+A
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№40**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№26**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -56,14 +56,6 @@ B
 
 -   Регенерация
 
-### Победы по рангам, 30 дней
-
-1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
@@ -78,7 +70,7 @@ B
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ## Сборка на Урануса
 
@@ -341,9 +333,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+3,7%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+1,5%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,3%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+1,6%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,3%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Урануса
 
@@ -375,7 +367,7 @@ B
 
 Какой процент побед у Урануса сейчас?
 
-48,67% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+48,67% в Мифической славе за последние 7 дней и 49,41% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -383,11 +375,11 @@ B
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир B, 40-е место из 133 героев и 10-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 39,0% катков.
+Тир A, 26-е место из 133 героев и 9-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 48,7% побед. В профессиональных матчах за месяц героя драфтуют в 57,2% катков.
 
 Какая сборка на Урануса лучшая?
 
-Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Штормовой пояс», «Оракул» и «Господство льда» выигрывают 58,63% матчей.
+Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Восстановление». В рейтинге с ключевыми предметами «Штормовой пояс», «Оракул» и «Господство льда» выигрывают 58,74% матчей.
 
 Когда последний раз меняли Урануса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,86% побед, тир C."
+description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,83% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,9%
+51,8%
 
 Выбор
 
@@ -30,8 +30,8 @@ C
 Мифическая слава, 7 дней
 
 -   [**№88**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№22**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№20**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№21**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№19**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,17 +60,17 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Горда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Горда
 
@@ -312,7 +312,7 @@ C
 
 ### Кто контрит Горда
 
-[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Горд
 
@@ -322,9 +322,9 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/roger.webp)Роджер+1,3%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,1%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/hylos.webp)Хилос+1,1%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,1%](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/harley.webp)Харли+1,1%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Горда
@@ -351,7 +351,7 @@ C
 
 Кто контрит Горда в MLBB?
 
-За последние 30 дней Горда чаще всего обыгрывают Бартс, Лолита, Фредрин, Фовиус и Алиса.
+За последние 30 дней Горда чаще всего обыгрывают Бартс, Фредрин, Лолита, Фовиус и Алиса.
 
 Как играть за Горда?
 
@@ -359,7 +359,7 @@ C
 
 Какой процент побед у Горда сейчас?
 
-51,86% в Мифической славе за последние 7 дней и 52,50% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+51,83% в Мифической славе за последние 7 дней и 52,48% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Горда?
 
@@ -367,11 +367,11 @@ C
 
 Стоит ли брать Горда в текущей мете?
 
-Тир C, 88-е место из 133 героев и 22-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,9% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 88-е место из 133 героев и 21-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,1% матчей, 51,8% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Горда лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Фонарь желаний», «Пронзающий небеса», «Палочка гения» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Пронзающий небеса» и «Фонарь желаний» выигрывают 55,85% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Фонарь желаний», «Пронзающий небеса», «Палочка гения» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Пронзающий небеса» и «Фонарь желаний» выигрывают 55,78% матчей.
 
 Когда последний раз меняли Горда?
 

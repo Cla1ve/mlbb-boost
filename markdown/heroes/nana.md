@@ -1,6 +1,6 @@
 ---
 title: "Нана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,23% побед, тир C."
+description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,27% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/nana.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-45,2%
+45,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№25**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№22**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -58,21 +58,13 @@ C
 -   Поук
 -   Разрушительный урон
 
-### Победы по рангам, 30 дней
-
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Нану[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +72,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Нану
 
@@ -314,7 +306,7 @@ C
 
 ### Кто контрит Нану
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
 ### Кого контрит Нана
 
@@ -324,10 +316,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,7%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,6%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,5%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/zilong.webp)Зилонг+1,4%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+1,5%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Наны
 
@@ -391,7 +383,7 @@ C
 
 Кто контрит Нану в MLBB?
 
-За последние 30 дней Нану чаще всего обыгрывают Одетта, Лолита, Сабер, Дариус и Мелисса.
+За последние 30 дней Нану чаще всего обыгрывают Одетта, Сабер, Лолита, Дариус и Фрейя.
 
 Как играть за Нану?
 
@@ -399,7 +391,7 @@ C
 
 Какой процент побед у Наны сейчас?
 
-45,23% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+45,27% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Наны?
 
@@ -407,7 +399,7 @@ C
 
 Стоит ли брать Нану в текущей мете?
 
-Тир C, 98-е место из 133 героев и 25-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,9% матчей, 45,2% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
+Тир C, 99-е место из 133 героев и 25-е среди магов. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 0,9% матчей, 45,3% побед. В профессиональных матчах за месяц героя драфтуют в 0,0% катков.
 
 Какая сборка на Нану лучшая?
 

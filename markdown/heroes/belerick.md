@@ -1,6 +1,6 @@
 ---
 title: "Белерик MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 50,48% побед, тир S."
+description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 50,49% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/belerick.html
 language: ru
 ---
@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№10**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№3**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№4**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -58,14 +58,6 @@ S
 -   Массовый контроль
 -   Регенерация
 
-### Победы по рангам, 30 дней
-
-1.  **55,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
-
 ### Кто контрит Белерика[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
@@ -80,7 +72,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Белерика
 
@@ -338,10 +330,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+2,8%](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/zilong.webp)Зилонг+2,8%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,8%](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+2,7%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,5%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,6%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Белерика
 
@@ -395,7 +387,7 @@ S
 
 Какой процент побед у Белерика сейчас?
 
-50,48% в Мифической славе за последние 7 дней и 51,85% на всех рангах за 30 дней, данные на 28 ноября 2026 года.
+50,49% в Мифической славе за последние 7 дней и 51,87% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
 
 Какая роль и линия у Белерика?
 
@@ -403,11 +395,11 @@ S
 
 Стоит ли брать Белерика в текущей мете?
 
-Тир S, 10-е место из 133 героев и 3-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 57,0% матчей, 50,5% побед. В профессиональных матчах за месяц героя драфтуют в 38,0% катков.
+Тир S, 9-е место из 133 героев и 3-е среди танков. Тир учитывает, как часто героя берут и банят и как он выигрывает в Мифической славе за 7 дней: бан в 57,0% матчей, 50,5% побед. В профессиональных матчах за месяц героя драфтуют в 45,5% катков.
 
 Какая сборка на Белерика лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Шипованная броня», «Наплечник наказания», «Защитный шлем» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Защитный шлем» выигрывают 61,37% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Шипованная броня», «Наплечник наказания», «Защитный шлем» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Защитный шлем» выигрывают 61,14% матчей.
 
 Когда последний раз меняли Белерика?
 

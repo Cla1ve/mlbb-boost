@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-33.1%
+33.3%
 
 Mythical Glory, 7 days
 
--   [**#22**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#21**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Estes build
 
@@ -347,10 +347,10 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/atlas.webp)Atlas+5.3%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/kalea.webp)Kalea+4.8%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.8%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/saber.webp)Saber+3.6%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/atlas.webp)Atlas+5.2%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+4.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/saber.webp)Saber+3.7%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Estes skins
 
@@ -386,7 +386,7 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.65% at Mythical Glory over the last 7 days and 52.76% across all ranks over 30 days, as of 28 November 2026.
+52.65% at Mythical Glory over the last 7 days and 52.76% across all ranks over 30 days, as of 29 November 2026.
 
 What role and lane does Estes play?
 
@@ -394,11 +394,11 @@ Support, played on roam.
 
 Is Estes strong in the current meta?
 
-Tier A, #22 of 133 heroes and #4 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 33.1% of matches, 52.6% win rate. In professional games over the last month the hero is drafted in 14.9% of them.
+Tier A, #21 of 133 heroes and #4 among supports. The tier counts how often the hero is picked and banned and how well it wins at Mythical Glory over 7 days: banned in 33.3% of matches, 52.6% win rate. In professional games over the last month the hero is drafted in 12.6% of them.
 
 What is the best build for Estes?
 
-A full build: Rapid Boots, Flask of the Oasis, Dominance Ice, Enchanted Talisman, Fleeting Time and Immortality, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.94% of matches.
+A full build: Rapid Boots, Flask of the Oasis, Dominance Ice, Enchanted Talisman, Fleeting Time and Immortality, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.88% of matches.
 
 When was Estes last changed?
 
