@@ -12,7 +12,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,8 +20,15 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Validate committed site and calculator behavior
-        run: npm run site:validate && npm test
+      - name: Validate committed site
+        timeout-minutes: 8
+        run: node scripts/validate-site.mjs
+      - name: Validate news
+        timeout-minutes: 4
+        run: npm run news:validate
+      - name: Calculator, attribution and parser tests
+        timeout-minutes: 4
+        run: npm test
       - name: Ensure generated content is reproducible
         run: |
           npm run site:build
