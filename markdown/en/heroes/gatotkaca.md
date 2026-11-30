@@ -340,8 +340,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Warrior from the Arcadhem universe
 
-The son of Bima and Arimbi from the Arcadhem Universe. When he was a child, he became a champion of the gods, fighting against enemies in his hometown.
-
 Gatotkaca the "Mighty Legend" was the son of Bima and Arimbi from the Arcapada universe. Since his childhood, he's been a champion of Gods and fought against the wicked enemies of his homeland.
 
 Gatotkaca once lost in battle and was beaten near death, but he rose again as a mighty warrior of the Pandava clan, and obtained supernatural power after training within Candradimuka, the cauldron of heaven. With his Antakusuma armor and Braiamusti-Braiadenta gauntlets, he can fly across the skies like lightning and hunt down his sworn enemies, the wrathful Asuras.

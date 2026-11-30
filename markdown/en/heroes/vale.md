@@ -320,11 +320,9 @@ Win rate gain with this hero on the team, 30 days.
 
 > Heir to Wind Fort, wind mage
 
-The heir to Wind Fort, a wind mage.
-
 A magician of Wind Fort and the only genius in the entire family who can change the form of wind magic at will. Once a close friend of Valir of Fire Throat. After the changes in the Land of Fire and Valir left his hometown, Vale has always adhered to the agreement he made with him, waiting for his return.
 
-\[“\]Valir, my beloved brother. You lost everything the day we made The pact. I'll see to it that the Fire Kingdom restores everything to the way it once was. Even if you still wish to avenge your cruel father, I do not blame you as long as you can cast away the storm within your heart. Nothing is as important as your happiness, not even my life.\[”\] Vale fell into deep contemplation as he wrote his letter to Valir. Those first few lines brought Vale back to the days of his youth, when he and Valir were the closest of friends.
+“Valir, my beloved brother. You lost everything the day we made The pact. I'll see to it that the Fire Kingdom restores everything to the way it once was. Even if you still wish to avenge your cruel father, I do not blame you as long as you can cast away the storm within your heart. Nothing is as important as your happiness, not even my life.” Vale fell into deep contemplation as he wrote his letter to Valir. Those first few lines brought Vale back to the days of his youth, when he and Valir were the closest of friends.
 
 As Vale fell further into nostalgia, he remembered the day they met at a royal party. Ever since then, they both felt a strong affinity towards each other's magic. For a long time, Vale and Valir were inseparable. Together they left many memories in the Valley of the Winds, the Fire Kingdom and many other exotic lands. When unrest flooded the Fire Kingdom, Valir quickly made his leave. Only Vale knows exactly how much Valir sacrificed that day.
 

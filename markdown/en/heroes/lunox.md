@@ -401,8 +401,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Miraculous creatures born in Twilight Orb
 
-A miraculous creature born in Twilight Orb.
-
 Lunox was born with magical powers, and her dreamworld reflects and changes the real world. With this power, she uses her dreamworld to temporarily maintain the balance of energy between order and chaos. But as the power of order and the power of chaos rushed into her dreams, Lunox fell into a long sleep and turned into one of the "Twilight Orbs."
 
 As the final battle started, the Twilight Orb devoured the energies within the Mage and opened, from which stepped out a girl, who was surrounded by the power of Chaos and Order. Her eyes are deep as the ancient lake.

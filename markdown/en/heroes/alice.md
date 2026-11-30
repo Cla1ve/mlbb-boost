@@ -364,8 +364,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > The Queen of the Abyss who ruined lives of others.
 
-Queen of the Blood Demons and one of the two dominant powers in the Abyss.
-
 Love was once everything to Alice - her maiden dreams, the measure of her worth, and the faith that drove her to protect her family even while imprisoned by the Monastery of Light. In the end, love became the very shackles that bound her to her family. When the lies were finally exposed, Alice saw with clarity that power and authority were the only truths in this world. She paved a path of bones to become the Abyss's Queen of Blood. Alice would never allow herself to be a pawn again - from her new throne, she would be the one who moved the pieces.
 
 Upon her throne in the Sanguine Lair, with blood staining the hem of her dress, Alice looked down at those who knelt before her and asked with a slight smile, "What is love?"

@@ -317,8 +317,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > The nightmare of the Abyss who is willing to betray anyone in order to survive.
 
-The nightmare of the Abyss who's willing to betray anyone in order to survive.
-
 Born into the Styx Clan of the Abyss, Helcurt bore the stigma of his clan's betrayal against the Sovereign of the Abyss. Yet he joined the Tribunal, executing traitors for the very same Sovereign—even his own kin. The Styx Clan had betrayed their master, but in order to survive, Helcurt would even betray his own people. And when the clans of the Abyss rose against the Sovereign, it was Helcurt who struck the fatal blow... Indeed, he was born in darkness and walked among darkness. A traitor by birth, however, even a traitor has the right to live. He will survive, and no one will stop him.
 
 They were traitors the moment they were born.

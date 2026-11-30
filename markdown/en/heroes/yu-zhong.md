@@ -359,7 +359,7 @@ In the Oriental world, full of life, the ancient and powerful Great Dragon shelt
 
 In the starry night, a meteorite streaks across the sky, and the Great Dragon in the Dragons Altar suddenly feels uneasy.
 
-“The Black Dragon wanted to destroy the Dragon Altar and dominate the Cadia Riverlands” The alternation of years has brought the avenger in the prophecy, and Cadia Riverlands will face an unprecedented disaster.
+“The Black Dragon wanted to destroy the Dragon Altar and dominate the Cadia Riverlands.” The alternation of years has brought the avenger in the prophecy, and Cadia Riverlands will face an unprecedented disaster.
 
 In the remote Forbidden Area of Dragon Soul, the reverse scale sealed for thousands of years has finally attracted the Lord of Reincarnation. The memory of the past life and the fate of this life is just like a dream, which keeps running through Yu Zhong’s mind, and an awesome amount of power starts flowing through his body. Then, Yu Zhong opened his eyes slowly. He has already recalled his previous life and begins to take back his own strength gradually.
 

@@ -409,8 +409,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > They call me a hero,because I saved my nation from falling apart.
 
-Leader of the City of the Dragon Fleet.
-
 The City of the Dragon is located in the northeast Cadia Riverlands, connecting the Frozen Sea and the Sea of Hope. It is the only passage for all ships sailing from the Northern Vale to Cadia Riverlands and further south. The geological advantage allowed the city to develop foreign trade business, making it a prosperous harbor and a booming city.
 
 But this bustling city never had one day of peace ever since its establishment. Pirates from the Frozen Sea and the Sea of Hope had been invading this city, raiding the harbor and plundering the merchant ships. After years of battle against the pirates, the people of the city built a mighty navy, the Paenlong Fleet, to fight back the pirates and protect their homeland and trading routes.

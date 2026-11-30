@@ -382,8 +382,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > A mysterious young woman who guides the amber butterflies using her Lantern of Spirits.
 
-A mysterious young woman who guides the ember butterflies using her Lantern of Spirits.
-
 Zhuxin is an enigmatic young woman from the city of Zhu'an, nestled in the mountains of the Cadia Riverlands. Using her Lantern of Spirits, she guides the Ember butterflies and walks between life and death. She's able to hear the desires of mortal hearts, and those who can pass her trials will have their wishes granted. For nearly a thousand years, she has wandered in search of the purest wishes to fulfill, hoping to one day find her own.
 
 The city of Zhu'an, a dreamlike place where the supernatural can be found in every nook and cranny.

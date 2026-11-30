@@ -407,6 +407,8 @@ Win rate gain with this hero on the team, 30 days.
 
 > Mysterious astrologer
 
+A mysterious astrologer.
+
 Born into a family of Agelta astrologers, she is the greatest astrologers on the Land of Dawn. Through the treasure star-moon box, she learned the fact that the tyrant Khufra was about to wake up. The re-sealing of Khufra became her new mission as an astrologer.
 
 The astrologers, who have constantly been observing astrospace, possess the occult abilities to explain and predict everything in the world, including both about their processes and results. To become an astrologer, candidates should pass rigorous assessments, which will test both their willpower and astrological abilities. Going down the generations, the elders finally select Esmeralda, a young girl living in the Western Desert, to be a new successor in the Land of Dawn.

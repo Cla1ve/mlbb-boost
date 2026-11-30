@@ -329,8 +329,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Beautiful and powerful mermaid queen
 
-The Ocean Goddess who wields the Trident of the Seas to cleanse the seas.
-
 The waters of the ancient Vonetis Sea are unforgiving and unpredictable, yet the islanders who navigate them do so without fear. Ask them why, and they will answer: because Kadita, the Ocean Goddess, watches over them. Despite the moments of doubt, suffering, and despair, this young protector still chose to wield the Trident of the Seas. Baptized by the tides and commanded by the waves, the legend of the "Ocean Goddess" flows with the currents, reaching every shore beneath the stars.
 
 Kadita's life was once like the gentle sea breeze—serene and beautiful.

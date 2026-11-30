@@ -395,8 +395,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Test, Alpha is online.
 
-A pure cyborg made by Laboratory 1718.
-
 The birth of human life is usually a matter that marks hope. Yet to the artificial life created by Laboratory 1718, what lay behind their inception was little more than evil conspiracy and murder, with no blessings nor joy. And the pure cyborg Alpha is the extreme form of that blasphemy to life forged by Laboratory 1718.
 
 Fifty years ago, as a result of his divergence in ideas regarding human experimentation, the great scientist Dr. Baker split off from Eruditio. Fueled by dreams of human augmentation as a means to advance the human race, he founded Laboratory 1718 upon an island.

@@ -366,8 +366,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Heir of Fire Throat, fire mage.
 
-Heir to Fire Throat, fire mage.
-
 In his hometown of Agelta, he showed an amazing talent for arcane energy manipulation when he first arrived at the Magic Academy, so he was valued by his mentor Gord. But Gord got very angry when he discovered that he had incorporated the spells of his hometown into the arcane, thinking that he had defiled the arcane. After a battle between the master and the disciple, Valir left the Magic Academy.
 
 In the southwest of the Land of Dawn lies an active volcano that brought deadly peril to all who dared approach. "Inferno of Fire", was what people called this place. It was also known as the place of trial for Mages eager to master flame spells. After leaving the magic academy, Valir dwelled himself there for five years while carrying a ten-year promise with Vale. He hoped that day would come more quickly, but at the same time, he also hoped that day would never come. One day, Valir cast his arcane flame magic towardsthe volcano but the result was not to his expectation.

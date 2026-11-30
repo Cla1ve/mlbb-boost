@@ -353,8 +353,6 @@ Win rate gain with this hero on the team, 30 days.
 
 > Kind and fraternal elemental creatures
 
-A kind and fraternal elemental creature.
-
 Many a race has risen and fallen throughout the expansive history of the Land of Dawn. Belerick is one of the few who have borne witness to all this throughout the mists of time. When the world was first formed, the mysterious Ancient Ones aided the Forefathers as they created all things in this universe. Together they constructed the grand and massive Celestial Palace and the myriad elemental creatures, who would live as successors to their bloodlines.
 
 When Belerick was but a young sapling, he was chosen by the Ancient Ones and given the essence of life and Mother Nature; this bestowed upon him the powers of intelligent thought, deep wisdom, and the wondrous ability of reincarnation. Under the Ancient Ones' protection he lived together with the elemental creatures within the Lantis Mountain ranges, a place flourishing with life and vitality.

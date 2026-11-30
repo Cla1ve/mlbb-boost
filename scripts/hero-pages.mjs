@@ -388,8 +388,10 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       const story = lore?.[lang]?.[hero.slug];
       const quote = story?.quote ? `<blockquote class="lore__quote">${esc(story.quote)}</blockquote>` : '';
       // The short line often repeats the quote or the opening of the story word for word: then it is left out.
-      const bare = text => String(text || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-      const repeats = story && [story.quote, story.paragraphs[0]].some(text => bare(text) && (bare(text).includes(bare(short)) || bare(short).includes(bare(text))));
+      // Compared by word stems, so a spelling difference ("Нуо" / "Но") does not keep a near-copy.
+      const stems = text => String(text || '').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.map(word => word.slice(0, 5)) || [];
+      const covered = (part, whole) => { const pool = new Set(stems(whole)); const own = stems(part); return own.length >= 4 && own.filter(word => pool.has(word)).length / own.length >= 0.75; };
+      const repeats = story && [story.quote, story.paragraphs[0]].some(text => stems(text).length && (covered(short, text) || covered(text, short)));
       const lead = short && !repeats ? `<p class="lore__lead">${esc(short)}</p>` : '';
       if (short || story) add('lore', t(`История ${gen(hero)}`, `${hero.en} story`), `<article class="lore">${quote}${lead}${story ? story.paragraphs.map(text => `<p>${esc(text)}</p>`).join('') : ''}</article>`, t('История', 'Story'));
       const heroName = en ? hero.en : `«${hero.ru}»`;
