@@ -80,7 +80,10 @@ for (const pathname of paths) {
   }
   if (markdown) assert((await read(filename(new URL(markdown.href, canonical).pathname))).includes(`canonical: ${canonical}`));
   if (pathname.includes('404.html')) assert(document.querySelector('meta[name="robots"]').content.includes('noindex'));
-  pages.set(canonical, { document, targets });
+  // Keep the parsed document only for the pages checked again below (home, prices, reviews, English service pages,
+  // landings). Holding ~1 400 parsed catalog pages at once made newer Node versions crawl through garbage collection.
+  const keepDocument = !/^\/(?:en\/)?(?:heroes|items|skins|patches|m8|news|nickname-generator)\//.test(pathname);
+  pages.set(canonical, { document: keepDocument ? document : null, targets });
 }
 for (const [url, page] of pages) {
   for (const target of [page.targets.ru, page.targets.en].filter(Boolean)) {
