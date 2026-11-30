@@ -1,5 +1,6 @@
 import { renderNickTool } from './nickname-page.mjs';
 import { gameMenu } from './game-menu.mjs';
+import { BACK_SCRIPT } from './page-back.mjs';
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
@@ -303,7 +304,6 @@ function uiArt(kind, lang) {
 // The switch between the reference sections; news-pipeline.mjs draws the same one on the news pages.
 // The way back to a section's list from its pages (hero profiles and rankings, items).
 const BACK_ARROW = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const BACK_SCRIPT = `<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-back]');if(!a)return;try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname===new URL(a.href,location.href).pathname&&history.length>1){e.preventDefault();history.back();}}catch(x){}});</script>`;
 const backLink = (href, ru, en, lang) => `<a class="page-back" href="${localized(href, lang)}" data-back>${BACK_ARROW}<span>${lang === 'en' ? en : ru}</span></a>${BACK_SCRIPT}`;
 function guideArticle(guide, lang) {
   const en = lang === 'en';

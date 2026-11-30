@@ -400,7 +400,7 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       return `<nav class="atlas-nav" aria-label="${t('Разделы профиля', 'Profile sections')}">${sections.map(({ id, tab }, i) => `<a href="#${id}"${i === 0 ? ' aria-current="location"' : ''}>${tab}</a>`).join('')}</nav>
         <div class="atlas-chapters">${sections.map(({ id, title, inner }) => section(id, title, inner)).join('')}</div>
         <aside class="hero-cta"><div><strong>${t(`Сколько стоит буст на герое ${heroName}?`, `How much is a boost on ${hero.en}?`)}</strong><span>${t('Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.', "A booster can raise the hero's rating for the server top. The calculator shows the price.")}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>
-        <script src="/js/hero-profile.js?v=6" defer></script>`;
+        <script src="/js/hero-profile.js?v=7" defer></script>`;
     };
     const buildFaq = lang => {
       const en = lang === 'en';

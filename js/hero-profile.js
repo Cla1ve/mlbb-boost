@@ -26,7 +26,9 @@
       tab.tabIndex = active ? 0 : -1;
       panels[i].hidden = !active;
     }
-    if (updateUrl && location.hash !== chosen.hash) history.pushState(history.state, '', chosen.hash);
+    // The tab goes into the address (a shared link opens it) without a new history step:
+    // the browser's and the page's "back" lead to the previous page, not to the previous tab.
+    if (updateUrl && location.hash !== chosen.hash) history.replaceState(history.state, '', chosen.hash);
     if (focus) chosen.focus({ preventScroll: true });
     centerTab(chosen);
     if (keep) keepPlace();
