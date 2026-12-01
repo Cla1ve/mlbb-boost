@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№46**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№11**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -433,7 +433,7 @@ C
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир C, 46-е место из 133 героев и 13-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 11,1% игр; в Мифической славе за 7 дней герой попадает в драфт 11,3% матчей (бан 2,0%) и выигрывает 51,9%.
+Тир C, 45-е место из 133 героев и 12-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 13,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,3% матчей (бан 2,0%) и выигрывает 51,9%.
 
 Какая сборка на Люнокс лучшая?
 

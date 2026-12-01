@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№25**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,7 +71,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Чичи
 
@@ -548,7 +548,7 @@ A
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир A, 25-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 36,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,7% матчей (бан 0,7%) и выигрывает 48,3%.
+Тир A, 28-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,7% матчей (бан 0,7%) и выигрывает 48,3%.
 
 Какая сборка на Чичи лучшая?
 

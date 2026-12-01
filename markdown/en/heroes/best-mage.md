@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB mages: ranking for November 2026 | MLBB Boost"
-description: "Ranking of mages in Mobile Legends for November 2026: win, pick and ban rates, pro drafts, common builds and counters. Esmeralda, Zhuxin and Kimmy lead."
+description: "Ranking of mages in Mobile Legends for November 2026: win, pick and ban rates, pro drafts, common builds and counters. Esmeralda, Zhuxin and Alice lead."
 canonical: https://boostmlbb.ru/en/heroes/best-mage.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Kimmy lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.4% of them. The list has 32 heroes, 9 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.4% of them. The list has 32 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -125,43 +125,43 @@ Common
 
 Flicker
 
-[![](/images/heroes/art/kimmy.webp)](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/alice.webp)](https://boostmlbb.ru/en/heroes/alice.html)
 
 3
 
-### [Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+### [Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
 A
 
 Win rate
 
-48.1%
+50.3%
 
 Pick rate
 
-0.8%
+0.9%
 
 Ban rate
 
-0.5%
+8.2%
 
 [
 
-![](/images/mlbb/items/2108.webp)
+![](/images/mlbb/items/3208.webp)
 
-Feather of Heaven
-
-
-
-](https://boostmlbb.ru/en/items/feather-of-heaven.html)[
-
-![](/images/mlbb/items/2014.webp)
-
-Sky Piercer
+Brute Force Breastplate
 
 
 
-](https://boostmlbb.ru/en/items/sky-piercer.html)[
+](https://boostmlbb.ru/en/items/brute-force-breastplate.html)[
+
+![](/images/mlbb/items/3204.webp)
+
+Oracle
+
+
+
+](https://boostmlbb.ru/en/items/oracle.html)[
 
 ![](/images/mlbb/items/3103.webp)
 
@@ -171,13 +171,13 @@ Concentrated Energy
 
 ](https://boostmlbb.ru/en/items/concentrated-energy.html)
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Mage
+Tank
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20050.webp)
 
-Purify
+Revitalize
 
 ## All mages ranked
 
@@ -209,7 +209,7 @@ S
 
 1.4%
 
-75.6%
+75.0%
 
 2
 
@@ -223,23 +223,9 @@ A
 
 0.5%
 
-72.4%
+68.5%
 
 3
-
-[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
-
-A
-
-48.1%
-
-0.8%
-
-0.5%
-
-57.4%
-
-4
 
 [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
@@ -251,7 +237,21 @@ A
 
 8.2%
 
-59.2%
+57.1%
+
+4
+
+[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+
+A
+
+48.1%
+
+0.8%
+
+0.5%
+
+57.1%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 32.6%
 
-34.2%
+35.6%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 3.3%
 
-34.4%
+36.2%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 3.2%
 
-29.2%
+30.0%
 
 8
 
@@ -307,13 +307,13 @@ A
 
 0.2%
 
-34.2%
+34.3%
 
 9
 
 [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
-A
+B
 
 53.4%
 
@@ -321,7 +321,7 @@ A
 
 4.5%
 
-26.1%
+27.6%
 
 10
 
@@ -335,7 +335,7 @@ B
 
 0.1%
 
-31.8%
+29.9%
 
 11
 
@@ -349,9 +349,23 @@ B
 
 0.8%
 
-17.3%
+18.4%
 
 12
+
+[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+
+C
+
+51.9%
+
+0.9%
+
+2.0%
+
+13.8%
+
+13
 
 [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
@@ -365,35 +379,7 @@ B
 
 10.3%
 
-13
-
-[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
-
-C
-
-51.9%
-
-0.9%
-
-2.0%
-
-11.1%
-
 14
-
-[![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
-
-C
-
-48.6%
-
-0.2%
-
-0.0%
-
-11.2%
-
-15
 
 [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
@@ -405,23 +391,23 @@ C
 
 1.6%
 
-3.8%
+4.8%
 
-16
+15
 
-[![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
+[![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 C
 
-50.6%
+48.6%
 
-0.7%
+0.2%
 
-0.1%
+0.0%
 
-6.3%
+11.8%
 
-17
+16
 
 [![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
@@ -433,23 +419,23 @@ C
 
 2.0%
 
-4.1%
+5.2%
+
+17
+
+[![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
+
+C
+
+50.6%
+
+0.7%
+
+0.1%
+
+5.9%
 
 18
-
-[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
-
-D
-
-50.5%
-
-1.1%
-
-1.5%
-
-0.3%
-
-19
 
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
@@ -461,7 +447,21 @@ D
 
 1.9%
 
-0.7%
+0.8%
+
+19
+
+[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+
+D
+
+50.5%
+
+1.1%
+
+1.5%
+
+0.2%
 
 20
 
@@ -475,7 +475,7 @@ D
 
 0.4%
 
-0.5%
+0.4%
 
 21
 
@@ -489,7 +489,7 @@ D
 
 0.7%
 
-0.1%
+0.0%
 
 22
 
@@ -503,7 +503,7 @@ D
 
 0.1%
 
-1.2%
+1.3%
 
 23
 
@@ -517,7 +517,7 @@ D
 
 0.1%
 
-0.5%
+0.6%
 
 24
 
@@ -531,7 +531,7 @@ D
 
 0.1%
 
-0.3%
+0.2%
 
 25
 
@@ -559,7 +559,7 @@ D
 
 0.1%
 
-0.1%
+0.0%
 
 27
 
@@ -573,7 +573,7 @@ D
 
 0.4%
 
-0.8%
+0.6%
 
 28
 
@@ -643,7 +643,7 @@ D
 
 0.9%
 
-—
+0.0%
 
 ## What they build most
 
@@ -686,7 +686,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.7% win rate, banned in 1.4% of Mythical Glory games over 7 days. Zhuxin and Kimmy follow. Data as of 29 November 2026.
+Esmeralda: tier S, 46.7% win rate, banned in 1.4% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 29 November 2026.
 
 Which of the mages should a beginner pick?
 

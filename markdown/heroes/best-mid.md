@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди мидеров сейчас лидируют Чжусинь, Кимми и Эйдора. Чжусинь: 49,6% побед и бан в 0,5% матчей Мифической славы за 7 дней. В списке 31 герой, из них 7 в тире S или A.
+Среди мидеров сейчас лидируют Чжусинь, Кимми и Эйдора. Чжусинь: 49,6% побед и бан в 0,5% матчей Мифической славы за 7 дней. В списке 31 герой, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -209,7 +209,7 @@ A
 
 0,5%
 
-72,4%
+68,5%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0,5%
 
-57,4%
+57,1%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 32,6%
 
-34,2%
+35,6%
 
 4
 
@@ -251,7 +251,7 @@ A
 
 3,3%
 
-34,4%
+36,2%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 3,2%
 
-29,2%
+30,0%
 
 6
 
@@ -279,13 +279,13 @@ A
 
 0,2%
 
-34,2%
+34,3%
 
 7
 
 [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
-A
+B
 
 53,4%
 
@@ -293,7 +293,7 @@ A
 
 4,5%
 
-26,1%
+27,6%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 0,1%
 
-31,8%
+29,9%
 
 9
 
@@ -321,9 +321,37 @@ B
 
 33,3%
 
-9,7%
+9,3%
 
 10
+
+[![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+
+B
+
+53,5%
+
+0,8%
+
+8,5%
+
+14,7%
+
+11
+
+[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+
+C
+
+51,9%
+
+0,9%
+
+2,0%
+
+13,8%
+
+12
 
 [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
@@ -337,34 +365,6 @@ B
 
 10,3%
 
-11
-
-[![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
-
-C
-
-53,5%
-
-0,8%
-
-8,5%
-
-10,2%
-
-12
-
-[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
-
-C
-
-51,9%
-
-0,9%
-
-2,0%
-
-11,1%
-
 13
 
 [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
@@ -377,7 +377,7 @@ C
 
 11,2%
 
-2,5%
+3,1%
 
 14
 
@@ -391,23 +391,9 @@ C
 
 1,6%
 
-3,8%
+4,8%
 
 15
-
-[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
-
-C
-
-50,6%
-
-0,7%
-
-0,1%
-
-6,3%
-
-16
 
 [![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
@@ -419,7 +405,21 @@ C
 
 2,0%
 
-4,1%
+5,2%
+
+16
+
+[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
+
+C
+
+50,6%
+
+0,7%
+
+0,1%
+
+5,9%
 
 17
 
@@ -437,20 +437,6 @@ D
 
 18
 
-[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
-
-D
-
-50,5%
-
-1,1%
-
-1,5%
-
-0,3%
-
-19
-
 [![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 D
@@ -461,7 +447,21 @@ D
 
 1,9%
 
-0,7%
+0,8%
+
+19
+
+[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+
+D
+
+50,5%
+
+1,1%
+
+1,5%
+
+0,2%
 
 20
 
@@ -475,7 +475,7 @@ D
 
 0,4%
 
-0,5%
+0,4%
 
 21
 
@@ -489,7 +489,7 @@ D
 
 0,7%
 
-0,1%
+0,0%
 
 22
 
@@ -503,7 +503,7 @@ D
 
 0,1%
 
-1,2%
+1,3%
 
 23
 
@@ -517,7 +517,7 @@ D
 
 0,1%
 
-0,5%
+0,6%
 
 24
 
@@ -531,7 +531,7 @@ D
 
 0,1%
 
-0,3%
+0,2%
 
 25
 
@@ -559,7 +559,7 @@ D
 
 0,4%
 
-0,8%
+0,6%
 
 27
 
@@ -629,7 +629,7 @@ D
 
 0,9%
 
-—
+0,0%
 
 ## Что собирают чаще всего
 

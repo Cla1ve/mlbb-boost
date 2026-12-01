@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№15**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№17**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№2**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№3**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№4**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№2**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -73,7 +73,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ## Сборка на Кимми
 
@@ -432,7 +432,7 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 15-е место из 133 героев и 3-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 0,5%) и выигрывает 48,1%.
+Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 0,5%) и выигрывает 48,1%.
 
 Какая сборка на Кимми лучшая?
 

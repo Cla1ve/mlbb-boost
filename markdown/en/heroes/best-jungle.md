@@ -209,7 +209,7 @@ S
 
 84.2%
 
-68.4%
+71.2%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 43.1%
 
-78.7%
+76.3%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 15.2%
 
-73.4%
+72.4%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 10.0%
 
-67.3%
+67.6%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 8.2%
 
-59.2%
+57.1%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 1.6%
 
-44.2%
+43.1%
 
 7
 
@@ -293,7 +293,7 @@ B
 
 2.1%
 
-27.4%
+28.4%
 
 8
 
@@ -321,7 +321,7 @@ B
 
 0.8%
 
-17.3%
+18.4%
 
 10
 
@@ -335,7 +335,7 @@ C
 
 26.3%
 
-10.8%
+7.9%
 
 11
 
@@ -353,6 +353,34 @@ C
 
 12
 
+[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+C
+
+50.0%
+
+0.3%
+
+0.2%
+
+4.3%
+
+13
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
+C
+
+48.5%
+
+1.1%
+
+1.4%
+
+3.5%
+
+14
+
 [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 C
@@ -365,11 +393,11 @@ C
 
 3.8%
 
-13
+15
 
 [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
-C
+D
 
 51.2%
 
@@ -377,23 +405,9 @@ C
 
 1.3%
 
-2.0%
+2.6%
 
-14
-
-[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
-
-D
-
-50.0%
-
-0.3%
-
-0.2%
-
-4.3%
-
-15
+16
 
 [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
@@ -407,21 +421,21 @@ D
 
 0.1%
 
-16
-
-[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
-
-D
-
-48.0%
-
-0.8%
-
-0.2%
-
-1.9%
-
 17
+
+[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+
+C
+
+51.3%
+
+1.1%
+
+1.0%
+
+6.7%
+
+18
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
@@ -435,21 +449,21 @@ D
 
 0.1%
 
-18
+19
 
-[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 D
 
-51.3%
+48.0%
 
-1.1%
+0.8%
 
-1.0%
+0.2%
 
-7.4%
+1.4%
 
-19
+20
 
 [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
@@ -461,9 +475,9 @@ D
 
 0.7%
 
-0.2%
+0.3%
 
-20
+21
 
 [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 
@@ -475,9 +489,9 @@ D
 
 0.5%
 
-1.3%
+1.2%
 
-21
+22
 
 [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
@@ -491,7 +505,7 @@ D
 
 —
 
-22
+23
 
 [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
@@ -503,9 +517,9 @@ D
 
 1.2%
 
-0.2%
+0.3%
 
-23
+24
 
 [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
@@ -519,7 +533,7 @@ D
 
 0.1%
 
-24
+25
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
@@ -532,20 +546,6 @@ D
 2.4%
 
 —
-
-25
-
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
-
-D
-
-48.5%
-
-1.1%
-
-1.4%
-
-3.5%
 
 26
 
@@ -563,20 +563,6 @@ D
 
 27
 
-[![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
-
-D
-
-47.4%
-
-0.5%
-
-0.2%
-
-—
-
-28
-
 [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 D
@@ -588,6 +574,20 @@ D
 0.2%
 
 0.8%
+
+28
+
+[![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+
+D
+
+47.4%
+
+0.5%
+
+0.2%
+
+—
 
 29
 
@@ -601,9 +601,23 @@ D
 
 0.1%
 
-0.1%
+0.0%
 
 30
+
+[![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+
+D
+
+49.4%
+
+0.4%
+
+0.1%
+
+0.0%
+
+31
 
 [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
@@ -617,21 +631,21 @@ D
 
 —
 
-31
+32
 
-[![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+[![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 D
 
-49.4%
-
-0.4%
+45.9%
 
 0.1%
 
-—
+0.1%
 
-32
+1.0%
+
+33
 
 [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
@@ -644,20 +658,6 @@ D
 1.2%
 
 —
-
-33
-
-[![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
-
-D
-
-45.9%
-
-0.1%
-
-0.1%
-
-0.9%
 
 34
 
@@ -713,7 +713,7 @@ D
 
 0.2%
 
-0.2%
+0.3%
 
 ## What they build most
 

@@ -30,8 +30,8 @@ D
 Мифическая слава, 7 дней
 
 -   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№16**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№24**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№23**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,7 +71,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Сборка на Тигрила
 
@@ -371,7 +371,7 @@ D
 
 Стоит ли брать Тигрила в текущей мете?
 
-Тир D, 99-е место из 133 героев и 16-е среди танков. В турнирах за последний месяц Тигрила берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 22,0% матчей (бан 5,2%) и выигрывает 45,2%.
+Тир D, 99-е место из 133 героев и 17-е среди танков. В турнирах за последний месяц Тигрила берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 22,0% матчей (бан 5,2%) и выигрывает 45,2%.
 
 Какая сборка на Тигрила лучшая?
 

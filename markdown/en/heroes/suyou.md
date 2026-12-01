@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#28**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#24**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -420,7 +420,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier B, #28 of 133 heroes and #8 among fighters. In professional games over the last month Suyou is picked or banned in 27.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.9% of matches (banned in 2.1%) and wins 49.3%.
+Tier B, #24 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.9% of matches (banned in 2.1%) and wins 49.3%.
 
 What is the best build for Suyou?
 

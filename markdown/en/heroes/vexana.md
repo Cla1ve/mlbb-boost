@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#74**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#79**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Vexana build
 
@@ -460,7 +460,7 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #74 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 0.4%) and wins 48.5%.
+Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 0.4%) and wins 48.5%.
 
 What is the best build for Vexana?
 

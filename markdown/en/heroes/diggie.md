@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#68**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#70**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -351,7 +351,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #68 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 5.6%) and wins 56.0%.
+Tier D, #70 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 5.6%) and wins 56.0%.
 
 What is the best build for Diggie?
 

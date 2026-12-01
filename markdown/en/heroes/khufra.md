@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#61**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#17**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Khufra build
 
@@ -391,7 +391,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #61 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 4.3%) and wins 55.0%.
+Tier C, #65 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 4.3%) and wins 55.0%.
 
 What is the best build for Khufra?
 

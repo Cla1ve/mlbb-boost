@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№122**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№124**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№30**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№29**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Чан'Э
 
@@ -373,7 +373,7 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 122-е место из 133 героев и 30-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,1%) и выигрывает 46,2%.
+Тир D, 124-е место из 133 героев и 30-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,1%) и выигрывает 46,2%.
 
 Какая сборка на Чан'Э лучшая?
 

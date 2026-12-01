@@ -209,7 +209,7 @@ S
 
 84.2%
 
-68.4%
+71.2%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 43.1%
 
-78.7%
+76.3%
 
 3
 
@@ -237,23 +237,9 @@ S
 
 10.0%
 
-67.3%
+67.6%
 
 4
-
-[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
-
-A
-
-43.0%
-
-0.8%
-
-1.6%
-
-44.2%
-
-5
 
 [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 
@@ -265,7 +251,21 @@ A
 
 3.3%
 
-34.4%
+36.2%
+
+5
+
+[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+
+A
+
+43.0%
+
+0.8%
+
+1.6%
+
+43.1%
 
 6
 
@@ -279,23 +279,9 @@ B
 
 2.1%
 
-27.4%
+28.4%
 
 7
-
-[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
-
-B
-
-48.7%
-
-0.7%
-
-0.8%
-
-17.3%
-
-8
 
 [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
@@ -307,7 +293,21 @@ B
 
 3.1%
 
-18.1%
+19.4%
+
+8
+
+[![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+
+B
+
+48.7%
+
+0.7%
+
+0.8%
+
+18.4%
 
 9
 
@@ -325,20 +325,6 @@ C
 
 10
 
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
-
-C
-
-48.0%
-
-0.7%
-
-1.0%
-
-8.0%
-
-11
-
 [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 
 C
@@ -349,9 +335,37 @@ C
 
 5.8%
 
-2.5%
+2.1%
+
+11
+
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+
+C
+
+48.0%
+
+0.7%
+
+1.0%
+
+7.1%
 
 12
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
+C
+
+48.5%
+
+1.1%
+
+1.4%
+
+3.5%
+
+13
 
 [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
@@ -365,7 +379,7 @@ C
 
 3.8%
 
-13
+14
 
 [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
@@ -379,7 +393,7 @@ D
 
 0.1%
 
-14
+15
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
@@ -393,7 +407,7 @@ D
 
 0.1%
 
-15
+16
 
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
@@ -405,21 +419,7 @@ D
 
 1.9%
 
-0.7%
-
-16
-
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
-
-D
-
-44.0%
-
-0.2%
-
-0.2%
-
-3.5%
+0.8%
 
 17
 
@@ -433,7 +433,7 @@ D
 
 0.7%
 
-0.2%
+0.3%
 
 18
 
@@ -461,7 +461,7 @@ D
 
 0.3%
 
-0.8%
+0.6%
 
 20
 
@@ -493,20 +493,6 @@ D
 
 22
 
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
-
-D
-
-48.5%
-
-1.1%
-
-1.4%
-
-3.5%
-
-23
-
 [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
 D
@@ -519,7 +505,7 @@ D
 
 0.0%
 
-24
+23
 
 [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
@@ -533,21 +519,21 @@ D
 
 0.8%
 
-25
+24
 
-[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 D
 
-49.9%
+44.0%
 
-0.3%
+0.2%
 
-0.5%
+0.2%
 
-—
+3.9%
 
-26
+25
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -558,6 +544,20 @@ D
 0.4%
 
 0.1%
+
+0.0%
+
+26
+
+[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+D
+
+49.9%
+
+0.3%
+
+0.5%
 
 —
 

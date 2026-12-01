@@ -79,7 +79,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Фрейю
 
@@ -493,7 +493,7 @@ S
 
 Стоит ли брать Фрейю в текущей мете?
 
-Тир S, 5-е место из 133 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 91,8% игр; в Мифической славе за 7 дней герой попадает в драфт 25,3% матчей (бан 12,1%) и выигрывает 52,1%.
+Тир S, 5-е место из 133 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,1% игр; в Мифической славе за 7 дней герой попадает в драфт 25,3% матчей (бан 12,1%) и выигрывает 52,1%.
 
 Какая сборка на Фрейю лучшая?
 

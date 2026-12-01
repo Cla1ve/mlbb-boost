@@ -485,11 +485,11 @@ What is Masha’s win rate right now?
 
 What role and lane does Masha play?
 
-Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (83%) of the hero's picks over 60 days.
+Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (84%) of the hero's picks over 60 days.
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 99.8% of them; at Mythical Glory over 7 days the hero is in the draft of 72.1% of matches (banned in 65.7%) and wins 58.9%.
+Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 72.1% of matches (banned in 65.7%) and wins 58.9%.
 
 What is the best build for Masha?
 

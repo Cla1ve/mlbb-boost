@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 49.99% win rate, tier D."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 49.99% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Leomord
 
-D
+C
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#14**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#21**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#61**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -440,7 +440,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier D, #66 of 133 heroes and #21 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.2%) and wins 50.0%.
+Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.2%) and wins 50.0%.
 
 What is the best build for Leomord?
 

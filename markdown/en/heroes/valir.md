@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.43% win rate, tier A."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.43% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Valir
 
-A
+B
 
 ![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#30**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#29**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ## Valir build
 
@@ -410,7 +410,7 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier A, #30 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 26.1% of them; at Mythical Glory over 7 days the hero is in the draft of 17.9% of matches (banned in 4.5%) and wins 53.4%.
+Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 17.9% of matches (banned in 4.5%) and wins 53.4%.
 
 What is the best build for Valir?
 

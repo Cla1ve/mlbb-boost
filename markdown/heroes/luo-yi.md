@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№125**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№127**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№31**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№30**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -72,7 +72,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Ло Йи
 
@@ -388,7 +388,7 @@ D
 
 Стоит ли брать Ло Йи в текущей мете?
 
-Тир D, 125-е место из 133 героев и 31-е среди магов. В турнирах за последний месяц Ло Йи берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 46,3%.
+Тир D, 127-е место из 133 героев и 31-е среди магов. В турнирах за последний месяц Ло Йи берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 46,3%.
 
 Какая сборка на Ло Йи лучшая?
 

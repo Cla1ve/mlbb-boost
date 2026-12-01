@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№53**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,7 +71,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Москова
 
@@ -457,7 +457,7 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 65-е место из 133 героев и 11-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 0,2%) и выигрывает 51,3%.
+Тир C, 53-е место из 133 героев и 9-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 0,2%) и выигрывает 51,3%.
 
 Какая сборка на Москова лучшая?
 

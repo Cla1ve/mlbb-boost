@@ -49,23 +49,23 @@ Hunter Strike
 -   [![](/images/heroes/hirara.webp)Хирара56,2%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/nolan.webp)Нолан52,1%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/paquito.webp)Пакито53,4%](https://boostmlbb.ru/heroes/paquito.html#build)
--   [![](/images/heroes/cici.webp)Чичи58,2%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё53,5%](https://boostmlbb.ru/heroes/suyou.html#build)
--   [![](/images/heroes/lukas.webp)Лукас54,8%](https://boostmlbb.ru/heroes/lukas.html#build)
+-   [![](/images/heroes/cici.webp)Чичи58,2%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Чонг55,1%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
 -   [![](/images/heroes/clint.webp)Клинт51,8%](https://boostmlbb.ru/heroes/clint.html#build)
+-   [![](/images/heroes/lukas.webp)Лукас54,8%](https://boostmlbb.ru/heroes/lukas.html#build)
 -   [![](/images/heroes/saber.webp)Сабер59,7%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус55,9%](https://boostmlbb.ru/heroes/dyrroth.html#build)
+-   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син53,9%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/granger.webp)Грейнджер46,5%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса51,4%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,8%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта54,0%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт52,0%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син53,9%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн50,7%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/yin.webp)Инь53,2%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/alucard.webp)Алукард58,9%](https://boostmlbb.ru/heroes/alucard.html#build)
+-   [![](/images/heroes/yin.webp)Инь53,2%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака57,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
--   [![](/images/heroes/granger.webp)Грейнджер46,5%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот44,2%](https://boostmlbb.ru/heroes/lancelot.html#build)
 
 ## История
@@ -96,4 +96,4 @@ Hunter Strike
 
 Каким героям собирать предмет «Удар охотника»?
 
-Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Нолан, Пакито, Чичи, Су Ё и Лукас.
+Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Нолан, Пакито, Су Ё, Чичи и Чонг.

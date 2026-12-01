@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№77**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№16**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№20**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№26**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -399,7 +399,7 @@ D
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 77-е место из 133 героев и 16-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,2%) и выигрывает 44,0%.
+Тир D, 109-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,2%) и выигрывает 44,0%.
 
 Какая сборка на Матильду лучшая?
 

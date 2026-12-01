@@ -62,8 +62,8 @@ Enchanted Talisman
 -   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/xavier.webp)Ксавьер59,5%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи49,1%](https://boostmlbb.ru/heroes/luo-yi.html#build)
 
 ## Изменения в патчах

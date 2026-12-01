@@ -9,31 +9,37 @@ language: en
 
 ### How long does the boost take?
 
-Timing depends on the route, boost type, player availability and account requirements. The calculator estimate is preliminary. Confirm the start time and expected timing with support before paying.
+The timing is shown in the [calculator](https://boostmlbb.ru/en/order.html) next to the price and depends on the route and format. On average a booster gains about 25 stars a day. You agree on the start time with the booster before paying.
 
 ### Who carries out the boost?
 
-The player is assigned for your route and format. Before paying, ask about their game experience and confirm terms with support.
+Only selected players who passed our checks: 1,000+ stars on their account, or active pro players who compete in tournaments.
 
 ### Can I follow the process?
 
-Yes, you can watch the process through the stream option in MLBB by logging in beforehand on your second account.
+Yes. The bot shows boost progress in real time. You can also watch the games live: log in from a second account and spectate the match. On request, the booster will turn on a live stream.
 
 ### Is email access required?
 
-Under the service rules, account boosting does not require email access. Sharing game account access still carries risks. With party play you play yourself without sharing access with the assigned player.
+Not for a party boost: you play yourself and no account details are needed.
+
+A boost with login needs only the login: your Moonton account, or the email if you sign in with it. No password is needed. When signing in, the booster will ask for the code from the email; it is used only to log in. You get the security rules when you place the order.
+
+We vet our boosters and watch over every order.
 
 ### How are orders placed and paid for?
 
-Orders are arranged through Telegram. First confirm the route, player, price and timing, then read the offer and payment terms. Confirm full or partial prepayment terms before transferring funds.
+Orders are placed in the Telegram bot. A free booster takes the order, and you discuss the terms and the plan with them. If everything suits you, the booster requests payment: you pay the full amount using their details, and the boost begins.
+
+Payment is made in full upfront, so the service knows the work will be paid for. Before paying, you can check us through our [reviews](https://boostmlbb.ru/en/reviews.html) and [public offer](https://boostmlbb.ru/en/offer.html).
 
 ### Can the booster be replaced?
 
-Contact support if you have concerns about your order. Player replacement and next steps are handled under the service terms.
+Yes. If you have questions about how the order is going, contact [support](https://t.me/Cla1ve) and the booster will be replaced.
 
 ### Can I get banned for boosting?
 
-Account sharing and game services may conflict with the game’s rules. Absence of sanctions is not guaranteed. Read the disclaimer and security terms before ordering.
+Since 2020, across more than 2,000 completed orders, not a single client account has been banned. Moonton currently does not ban accounts for boosting.
 
 ### Still have questions?
 

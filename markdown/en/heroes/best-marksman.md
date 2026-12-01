@@ -209,7 +209,7 @@ S
 
 66.3%
 
-48.0%
+45.0%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0.5%
 
-57.4%
+57.1%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 0.6%
 
-36.1%
+39.1%
 
 4
 
@@ -251,23 +251,9 @@ B
 
 0.1%
 
-26.0%
+27.2%
 
 5
-
-[![](/images/heroes/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
-
-B
-
-49.9%
-
-1.0%
-
-1.0%
-
-17.6%
-
-6
 
 [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
@@ -279,7 +265,21 @@ B
 
 0.4%
 
-15.1%
+18.1%
+
+6
+
+[![](/images/heroes/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
+
+B
+
+49.9%
+
+1.0%
+
+1.0%
+
+18.0%
 
 7
 
@@ -293,23 +293,9 @@ C
 
 0.5%
 
-14.7%
+18.2%
 
 8
-
-[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
-
-C
-
-48.7%
-
-2.1%
-
-5.8%
-
-2.5%
-
-9
 
 [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
@@ -321,23 +307,9 @@ C
 
 1.7%
 
-5.2%
+5.8%
 
-10
-
-[![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
-
-C
-
-50.0%
-
-1.4%
-
-1.7%
-
-3.7%
-
-11
+9
 
 [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
@@ -349,9 +321,65 @@ C
 
 0.2%
 
-7.9%
+7.8%
+
+10
+
+[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+
+C
+
+48.7%
+
+2.1%
+
+5.8%
+
+2.1%
+
+11
+
+[![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+
+C
+
+50.0%
+
+1.4%
+
+1.7%
+
+4.2%
 
 12
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
+C
+
+48.5%
+
+1.1%
+
+1.4%
+
+3.5%
+
+13
+
+[![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+
+D
+
+44.0%
+
+1.4%
+
+1.0%
+
+1.0%
+
+14
 
 [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
@@ -363,9 +391,9 @@ D
 
 0.6%
 
-1.7%
+1.9%
 
-13
+15
 
 [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
@@ -377,9 +405,9 @@ D
 
 0.4%
 
-1.0%
+1.1%
 
-14
+16
 
 [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
@@ -393,7 +421,7 @@ D
 
 —
 
-15
+17
 
 [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
@@ -405,23 +433,9 @@ D
 
 0.5%
 
-0.4%
+0.3%
 
-16
-
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
-
-D
-
-48.5%
-
-1.1%
-
-1.4%
-
-3.5%
-
-17
+18
 
 [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
@@ -435,7 +449,7 @@ D
 
 0.1%
 
-18
+19
 
 [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
@@ -447,9 +461,9 @@ D
 
 0.1%
 
-0.3%
+0.5%
 
-19
+20
 
 [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
@@ -461,9 +475,9 @@ D
 
 0.1%
 
-0.7%
+0.6%
 
-20
+21
 
 [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
@@ -477,7 +491,7 @@ D
 
 —
 
-21
+22
 
 [![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
@@ -489,9 +503,9 @@ D
 
 0.1%
 
-—
+0.0%
 
-22
+23
 
 [![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
@@ -504,20 +518,6 @@ D
 0.1%
 
 —
-
-23
-
-[![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
-
-D
-
-44.0%
-
-1.4%
-
-1.0%
-
-0.7%
 
 ## What they build most
 

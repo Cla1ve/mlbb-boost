@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#46**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#45**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -433,7 +433,7 @@ Mage, played in the Mid Lane.
 
 Is Lunox strong in the current meta?
 
-Tier C, #46 of 133 heroes and #13 among mages. In professional games over the last month Lunox is picked or banned in 11.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.3% of matches (banned in 2.0%) and wins 51.9%.
+Tier C, #45 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.3% of matches (banned in 2.0%) and wins 51.9%.
 
 What is the best build for Lunox?
 

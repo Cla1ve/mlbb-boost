@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№120**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№22**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№122**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№23**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -506,7 +506,7 @@ D
 
 Стоит ли брать Эдит в текущей мете?
 
-Тир D, 120-е место из 133 героев и 22-е среди танков. В турнирах за последний месяц Эдит берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,1%) и выигрывает 52,3%.
+Тир D, 122-е место из 133 героев и 23-е среди танков. В турнирах за последний месяц Эдит берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,1%) и выигрывает 52,3%.
 
 Какая сборка на Эдит лучшая?
 

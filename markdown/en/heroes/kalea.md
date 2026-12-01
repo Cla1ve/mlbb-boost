@@ -471,7 +471,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 85.3% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 14.5%) and wins 51.9%.
+Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 14.5%) and wins 51.9%.
 
 What is the best build for Kalea?
 

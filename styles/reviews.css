@@ -96,12 +96,16 @@
   z-index: 1;
 }
 
+/* Equal cards: the widest label ("Положительных оценок") no longer makes its card wider than the other two. */
 .stat-card {
+  flex: 1 1 0;
+  max-width: 240px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
-  padding: 1.5rem 2.5rem;
+  padding: 1.5rem 1.25rem;
   background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(10px);
   border-radius: 18px;
@@ -593,24 +597,8 @@
     font-size: 1.85rem;
   }
   
-  .stats-grid {
-    flex-direction: column;
-  }
-  
-  .stat-card {
-    flex-direction: row;
-    justify-content: center;
-    padding: 1rem 1.5rem;
-  }
-  
-  .stat-info {
-    align-items: flex-start;
-    width: auto;
-    text-align: left;
-  }
+  /* Phones keep the three numbers in one row (ui.css); every line of a card stays centred. */
 
-  .stat-info .stat-value, .stat-info .stat-label { text-align: left; }
-  
   .review-header {
     flex-direction: column;
     gap: 0.75rem;

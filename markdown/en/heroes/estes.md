@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#36**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#9**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#34**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#9**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -395,7 +395,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #36 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.7% of them; at Mythical Glory over 7 days the hero is in the draft of 39.5% of matches (banned in 33.3%) and wins 52.6%.
+Tier B, #34 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 39.5% of matches (banned in 33.3%) and wins 52.6%.
 
 What is the best build for Estes?
 

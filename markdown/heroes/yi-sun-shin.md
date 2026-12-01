@@ -1,6 +1,6 @@
 ---
 title: "Ли Сун-Син MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,47% побед, тир D."
+description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,47% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yi-sun-shin.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Ли Сун-Син
 
-D
+C
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№95**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№64**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№13**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№12**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -455,7 +455,7 @@ D
 
 Стоит ли брать Ли Сун-Сина в текущей мете?
 
-Тир D, 95-е место из 133 героев и 22-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,4%) и выигрывает 48,5%.
+Тир C, 64-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,4%) и выигрывает 48,5%.
 
 Какая сборка на Ли Сун-Сина лучшая?
 

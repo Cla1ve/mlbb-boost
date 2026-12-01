@@ -1,6 +1,6 @@
 ---
 title: "Палочка гения в MLBB: цена 2000, сборка и эффект | MLBB Boost"
-description: "Палочка гения (Genius Wand) в Mobile Legends: 2 000 золота, +10 магическое проникновение, +75 магическая сила, +5% скорость передвижения. Собирают Эйдора, Харли и Ив."
+description: "Палочка гения (Genius Wand) в Mobile Legends: 2 000 золота, +10 магическое проникновение, +75 магическая сила, +5% скорость передвижения. Собирают Эйдора, Харли и Люнокс."
 canonical: https://boostmlbb.ru/items/genius-wand.html
 language: ru
 ---
@@ -48,11 +48,11 @@ Genius Wand
 
 -   [![](/images/heroes/eudora.webp)Эйдора54,1%](https://boostmlbb.ru/heroes/eudora.html#build)
 -   [![](/images/heroes/harley.webp)Харли49,3%](https://boostmlbb.ru/heroes/harley.html#build)
--   [![](/images/heroes/yve.webp)Ив52,3%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс54,0%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/yve.webp)Ив52,3%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,6%](https://boostmlbb.ru/heroes/gusion.html#build)
--   [![](/images/heroes/kagura.webp)Кагура55,0%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита56,5%](https://boostmlbb.ru/heroes/kadita.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура55,0%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон53,9%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана56,9%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/joy.webp)Джой54,5%](https://boostmlbb.ru/heroes/joy.html#build)
@@ -91,4 +91,4 @@ Genius Wand
 
 Каким героям собирать предмет «Палочка гения»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Харли, Ив, Люнокс, Госсен и Кагура.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Харли, Люнокс, Ив, Госсен и Кадита.

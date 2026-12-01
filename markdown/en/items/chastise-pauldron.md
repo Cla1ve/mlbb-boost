@@ -1,6 +1,6 @@
 ---
 title: "Chastise Pauldron MLBB: 2,100 gold, recipe and effect | MLBB Boost"
-description: "Chastise Pauldron in Mobile Legends: 2,100 gold, +900 HP, +40 Physical Defense. Builds from Ares Belt and Steel Legplates. Built by Atlas, Carmilla and Belerick."
+description: "Chastise Pauldron in Mobile Legends: 2,100 gold, +900 HP, +40 Physical Defense. Builds from Ares Belt and Steel Legplates. Built by Carmilla, Atlas and Belerick."
 canonical: https://boostmlbb.ru/en/items/chastise-pauldron.html
 language: en
 ---
@@ -49,8 +49,8 @@ Parts cost 1,330, assembly adds 770 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
 -   [![](/images/heroes/carmilla.webp)Carmilla58.3%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
 -   [![](/images/heroes/belerick.webp)Belerick61.3%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus57.5%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur63.3%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
@@ -105,4 +105,4 @@ What does Chastise Pauldron give?
 
 Which heroes build Chastise Pauldron?
 
-It is in the popular ranked builds of 17 heroes, among them Atlas, Carmilla, Belerick, Uranus, Minotaur and Sora.
+It is in the popular ranked builds of 17 heroes, among them Carmilla, Atlas, Belerick, Uranus, Minotaur and Sora.

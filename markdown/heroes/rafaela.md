@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,49% побед, тир C."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,49% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Рафаэль
 
-C
+B
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/mid.webp)Средняя линияв турнирах
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№11**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№40**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№10**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -457,7 +457,7 @@ C
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир C, 45-е место из 133 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 10,2% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 8,5%) и выигрывает 53,5%.
+Тир B, 40-е место из 133 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 14,7% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 8,5%) и выигрывает 53,5%.
 
 Какая сборка на Рафаэль лучшая?
 

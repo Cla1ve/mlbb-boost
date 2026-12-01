@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№16**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№15**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№5**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№4**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№3**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -422,7 +422,7 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 16-е место из 133 героев и 6-е среди танков. В турнирах за последний месяц Алису берут или банят в 59,2% игр; в Мифической славе за 7 дней герой попадает в драфт 17,4% матчей (бан 8,2%) и выигрывает 50,3%.
+Тир A, 15-е место из 133 героев и 6-е среди танков. В турнирах за последний месяц Алису берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 17,4% матчей (бан 8,2%) и выигрывает 50,3%.
 
 Какая сборка на Алису лучшая?
 

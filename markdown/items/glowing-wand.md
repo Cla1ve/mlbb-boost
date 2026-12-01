@@ -1,6 +1,6 @@
 ---
 title: "Пылающий жезл в MLBB: цена 2050, сборка и эффект | MLBB Boost"
-description: "Пылающий жезл (Glowing Wand) в Mobile Legends: 2 050 золота, +60 магическая сила, +300 ОЗ, +5% скорость передвижения. Собирают Чжусинь, Эйдора и Глу."
+description: "Пылающий жезл (Glowing Wand) в Mobile Legends: 2 050 золота, +60 магическая сила, +300 ОЗ, +5% скорость передвижения. Собирают Чжусинь, Эйдора и Селена."
 canonical: https://boostmlbb.ru/items/glowing-wand.html
 language: ru
 ---
@@ -54,19 +54,19 @@ Glowing Wand
 
 -   [![](/images/heroes/zhuxin.webp)Чжусинь56,7%](https://boostmlbb.ru/heroes/zhuxin.html#build)
 -   [![](/images/heroes/eudora.webp)Эйдора55,2%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/selena.webp)Селена53,4%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь56,9%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия52,2%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/valir.webp)Валир59,4%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина50,8%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/harley.webp)Харли49,3%](https://boostmlbb.ru/heroes/harley.html#build)
--   [![](/images/heroes/yve.webp)Ив52,3%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс55,4%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/yve.webp)Ив52,3%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/xavier.webp)Ксавьер59,5%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
 -   [![](/images/heroes/novaria.webp)Новария56,2%](https://boostmlbb.ru/heroes/novaria.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита55,4%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана55,0%](https://boostmlbb.ru/heroes/vexana.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
@@ -124,4 +124,4 @@ Glowing Wand
 
 Каким героям собирать предмет «Пылающий жезл»?
 
-Предмет есть в популярных сборках 28 героев в рейтинге, среди них Чжусинь, Эйдора, Глу, Селена, Цзэтянь и Лилия.
+Предмет есть в популярных сборках 28 героев в рейтинге, среди них Чжусинь, Эйдора, Селена, Цзэтянь, Лилия и Глу.

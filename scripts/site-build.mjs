@@ -47,7 +47,7 @@ const HOME_NEWS_SLUG = 'msc-2026-playoff-schedule';
 const HOME_PIN = {
   href: '/m8/', cover: 'm8-istanbul-world-road',
   // Own covers per language (images/news/m8-istanbul-world-road[-en]-*.webp): Granger's M7 skin art, M8 dates and the CIS teams.
-  ru: { title: 'M8 по MLBB: расписание, сетка и результаты', excerpt: 'Чемпионат мира с 17 декабря по 23 января, призовой фонд $1 000 000. Team Spirit, Team Yandex и Aurevia Team — время матчей по Москве.', action: 'Открыть раздел', alt: 'Грейнджер в облике «Восходящий гром» из серии M7, надпись M8, даты 17 декабря — 23 января, призовой фонд $1 000 000 и команды Team Spirit, Team Yandex, Aurevia Team' },
+  ru: { title: 'M8 по MLBB: расписание, сетка и результаты', excerpt: 'Чемпионат мира с 17 декабря по 23 января, призовой фонд $1 000 000. Team Spirit, Team Yandex и Aurevia Team — время матчей по Москве.', action: 'Открыть раздел', alt: 'Грейнджер в облике «Восходящий гром» из серии M7, надпись M8, даты 17 декабря — 23 января, призовой фонд $1 000 000 и команды Team Spirit, Team Yandex, Aurevia Team' },
   en: { title: 'M8 MLBB: schedule, bracket and results', excerpt: 'The world championship runs from December 17 to January 23 with a $1,000,000 prize pool. Groups, Swiss stage, playoffs and team rosters.', action: 'Open the section', alt: 'Granger in the M7 Thunder Ascendant skin, the M8 title, December 17 to January 23, a $1,000,000 prize pool and Team Spirit, Team Yandex, Aurevia Team' }
 };
 const newsPosts = JSON.parse(await read('content/news/posts.json')).posts.filter(post => post.status === 'published');
@@ -429,6 +429,14 @@ function schema(document, file, lang, title, description, url) {
   if (guide?.ld) graph.push(...guide.ld(lang).filter(Boolean));
   if (guide?.kind === 'service') graph.push({ '@type': 'Service', '@id': `${url}#service`, name: heading, serviceType: 'Mobile Legends: Bang Bang rank boosting', provider: { '@id': org['@id'] }, areaServed: lang === 'en' ? 'Worldwide' : 'RU', url, offers: { '@type': 'AggregateOffer', priceCurrency: 'RUB', lowPrice: Math.min(...data.prices.filter(r => guide.priceCategories?.includes(r.category) ?? true).map(r => r.prices.find(p => p.type === (guide.priceType || 'standard')).price)), offerCount: data.prices.length } });
   if (guide?.[lang][3]?.length) graph.push({ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: guide[lang][3].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: fillTokens(a, lang).replace(/<[^>]+>/g, '') } })) });
+  if (file === 'faq.html') {
+    // The FAQ page is hand-written HTML: its markup is read from the visible questions (already translated on /en/), so the two never differ.
+    const clean = node => node?.textContent.replace(/\s+/g, ' ').trim();
+    // The closing "Still have questions?" card (question-circle icon) is an invitation, not an answer.
+    const entries = [...document.querySelectorAll('main .faq-item')].filter(item => !item.querySelector('summary .fa-question-circle'))
+      .map(item => [clean(item.querySelector('summary h3')), clean(item.querySelector('.faq-answer'))]).filter(([q, a]) => q && a);
+    if (entries.length) graph.push({ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: entries.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+  }
   if (guide?.tool) graph.push({ '@type': 'WebApplication', '@id': `${url}#tool`, name: guide.tool[lang], url, applicationCategory: 'GameApplication', operatingSystem: 'Web browser', offers: { '@type': 'Offer', price: 0, priceCurrency: 'RUB' } });
   if (file !== 'index.html' && file !== '404.html') {
     const steps = [{ name: lang === 'en' ? 'Home' : 'Главная', item: origin + localized('/', lang) }];
@@ -485,7 +493,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
         const coverName = lang === 'en' ? `${HOME_PIN.cover}-en` : HOME_PIN.cover;
         if (source) { source.setAttribute('srcset', [768, 1200, 1600].map(w => `/images/news/${coverName}-${w}.webp ${w}w`).join(', ')); source.removeAttribute('data-news-en-srcset'); }
         const img = card.querySelector('img');
-        if (img) { img.setAttribute('src', `/images/news/${coverName}.jpg`); img.setAttribute('alt', copy.alt); img.setAttribute('style', `object-position: ${coverPost.hero.focalPoint || '50% 50%'}`); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
+        if (img) { img.setAttribute('src', `/images/news/${coverName}.jpg`); img.setAttribute('alt', copy.alt); img.removeAttribute('style'); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
         const title = card.querySelector('h2'); if (title) { title.textContent = copy.title; title.setAttribute('data-i18n-skip', ''); }
         const text = card.querySelector('.home-news-card__content p'); if (text) { text.textContent = copy.excerpt; text.setAttribute('data-i18n-skip', ''); }
         const action = card.querySelector('.home-news-card__action'); if (action) { action.innerHTML = `${copy.action} <i class="fas fa-arrow-right" aria-hidden="true"></i>`; action.setAttribute('data-i18n-skip', ''); }
@@ -497,7 +505,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
         const source = card.querySelector('source');
         if (source) { source.setAttribute('srcset', post.hero.webpSrcset); source.removeAttribute('data-news-en-srcset'); }
         const img = card.querySelector('img');
-        if (img) { img.setAttribute('src', post.hero.src); img.setAttribute('width', String(post.hero.width)); img.setAttribute('height', String(post.hero.height)); img.setAttribute('alt', post.hero.alt); img.setAttribute('style', `object-position: ${post.hero.focalPoint || '50% 50%'}`); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
+        if (img) { img.setAttribute('src', post.hero.src); img.setAttribute('width', String(post.hero.width)); img.setAttribute('height', String(post.hero.height)); img.setAttribute('alt', post.hero.alt); if (post.hero.focalPoint && post.hero.focalPoint !== '50% 50%') img.setAttribute('style', `object-position: ${post.hero.focalPoint}`); else img.removeAttribute('style'); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
         const title = card.querySelector('h2'); if (title) { title.textContent = post.title; title.setAttribute('data-i18n-skip', ''); }
         const text = card.querySelector('.home-news-card__content p'); if (text) { text.textContent = post.excerpt; text.setAttribute('data-i18n-skip', ''); }
       }
@@ -624,7 +632,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.querySelector('link[rel="stylesheet"]')?.before(font);
     }
     document.querySelector('link[href*="/styles/ui.css"]')?.remove();
-    const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=39'; document.head.append(interfaceStyle);
+    const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=40'; document.head.append(interfaceStyle);
     document.querySelector('script[src*="/js/ui.js"]')?.remove();
     if (['prices.html', 'reviews.html'].includes(file)) {
       const interfaceScript = document.createElement('script'); interfaceScript.src = '/js/ui.js?v=30'; interfaceScript.setAttribute('defer', ''); document.head.append(interfaceScript);

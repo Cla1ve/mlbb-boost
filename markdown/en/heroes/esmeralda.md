@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#11**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#4**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -431,7 +431,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #11 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 1.4%) and wins 46.7%.
+Tier S, #10 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 1.4%) and wins 46.7%.
 
 What is the best build for Esmeralda?
 

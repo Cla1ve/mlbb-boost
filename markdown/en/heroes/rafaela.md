@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.49% win rate, tier C."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.49% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Rafaela
 
-C
+B
 
 ![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/mid.webp)Mid Lanepro
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#45**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#12**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#40**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -457,7 +457,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Rafaela strong in the current meta?
 
-Tier C, #45 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 10.2% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 8.5%) and wins 53.5%.
+Tier B, #40 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 8.5%) and wins 53.5%.
 
 What is the best build for Rafaela?
 

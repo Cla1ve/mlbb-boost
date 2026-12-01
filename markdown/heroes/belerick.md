@@ -72,7 +72,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Белерика
 
@@ -391,11 +391,11 @@ S
 
 Какая роль и линия у Белерика?
 
-Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (36%) — доля от всех выходов героя за 60 дней.
+Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (35%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Белерика в текущей мете?
 
-Тир S, 13-е место из 133 героев и 5-е среди танков. В турнирах за последний месяц Белерика берут или банят в 43,6% игр; в Мифической славе за 7 дней герой попадает в драфт 74,1% матчей (бан 57,0%) и выигрывает 50,5%.
+Тир S, 13-е место из 133 героев и 5-е среди танков. В турнирах за последний месяц Белерика берут или банят в 46,0% игр; в Мифической славе за 7 дней герой попадает в драфт 74,1% матчей (бан 57,0%) и выигрывает 50,5%.
 
 Какая сборка на Белерика лучшая?
 

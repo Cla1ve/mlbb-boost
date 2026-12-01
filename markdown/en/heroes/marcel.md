@@ -546,7 +546,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 85.2% of them; at Mythical Glory over 7 days the hero is in the draft of 73.2% of matches (banned in 69.7%) and wins 56.9%.
+Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 73.2% of matches (banned in 69.7%) and wins 56.9%.
 
 What is the best build for Marcel?
 

@@ -46,11 +46,11 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/eudora.webp)Eudora54.1%](https://boostmlbb.ru/en/heroes/eudora.html#build)
 -   [![](/images/heroes/harley.webp)Harley49.3%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/yve.webp)Yve52.3%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox54.0%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/yve.webp)Yve52.3%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.6%](https://boostmlbb.ru/en/heroes/gusion.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.0%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita56.5%](https://boostmlbb.ru/en/heroes/kadita.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.0%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
 -   [![](/images/heroes/joy.webp)Joy54.5%](https://boostmlbb.ru/en/heroes/joy.html#build)
@@ -89,4 +89,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 16 heroes, among them Eudora, Harley, Yve, Lunox, Gusion and Kagura.
+It is in the popular ranked builds of 16 heroes, among them Eudora, Harley, Lunox, Yve, Gusion and Kadita.

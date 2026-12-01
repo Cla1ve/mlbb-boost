@@ -271,6 +271,23 @@
   font-size: 0.95rem;
 }
 
+/* Several paragraphs in one answer read as one block; links keep the site's mint accent. */
+.faq-answer p:not(:last-child) {
+  padding-bottom: 0.7rem;
+}
+
+.faq-answer a {
+  color: var(--accent-green);
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 255, 157, 0.4);
+  text-underline-offset: 3px;
+}
+
+.faq-answer a:hover,
+.faq-answer a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
 .faq-item[open] .faq-answer {
   max-height: none;
   opacity: 1;

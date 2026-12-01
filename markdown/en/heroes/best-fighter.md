@@ -209,7 +209,7 @@ S
 
 65.7%
 
-99.8%
+98.6%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 12.1%
 
-91.8%
+90.1%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 14.5%
 
-85.3%
+79.6%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 15.2%
 
-73.4%
+72.4%
 
 5
 
@@ -265,7 +265,7 @@ S
 
 10.0%
 
-67.3%
+67.6%
 
 6
 
@@ -279,23 +279,9 @@ A
 
 2.8%
 
-38.7%
+42.7%
 
 7
-
-[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
-
-A
-
-48.3%
-
-0.7%
-
-0.7%
-
-36.8%
-
-8
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
@@ -307,7 +293,21 @@ B
 
 2.1%
 
-27.4%
+28.4%
+
+8
+
+[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+
+A
+
+48.3%
+
+0.7%
+
+0.7%
+
+31.4%
 
 9
 
@@ -325,17 +325,17 @@ B
 
 10
 
-[![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+[![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 B
 
-50.8%
+44.3%
 
-0.9%
+0.3%
 
-26.3%
+0.1%
 
-10.8%
+23.7%
 
 11
 
@@ -349,7 +349,7 @@ B
 
 3.1%
 
-18.1%
+19.4%
 
 12
 
@@ -363,7 +363,7 @@ B
 
 0.3%
 
-18.6%
+19.3%
 
 13
 
@@ -377,9 +377,23 @@ B
 
 0.5%
 
-19.0%
+18.5%
 
 14
+
+[![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+
+B
+
+50.8%
+
+0.9%
+
+26.3%
+
+7.9%
+
+15
 
 [![](/images/heroes/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
@@ -391,21 +405,7 @@ B
 
 1.9%
 
-16.3%
-
-15
-
-[![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
-
-C
-
-44.3%
-
-0.3%
-
-0.1%
-
-22.8%
+16.1%
 
 16
 
@@ -419,23 +419,9 @@ C
 
 5.4%
 
-5.3%
+4.8%
 
 17
-
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
-
-C
-
-48.0%
-
-0.7%
-
-1.0%
-
-8.0%
-
-18
 
 [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
@@ -447,9 +433,37 @@ C
 
 1.0%
 
-7.4%
+6.7%
+
+18
+
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+
+C
+
+48.0%
+
+0.7%
+
+1.0%
+
+7.1%
 
 19
+
+[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+C
+
+50.0%
+
+0.3%
+
+0.2%
+
+4.3%
+
+20
 
 [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
@@ -461,9 +475,9 @@ C
 
 0.7%
 
-0.4%
+0.3%
 
-20
+21
 
 [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
@@ -475,37 +489,9 @@ C
 
 1.3%
 
-2.0%
-
-21
-
-[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
-
-D
-
-50.0%
-
-0.3%
-
-0.2%
-
-4.3%
+2.6%
 
 22
-
-[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
-
-D
-
-48.0%
-
-0.8%
-
-0.2%
-
-1.9%
-
-23
 
 [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -517,7 +503,21 @@ C
 
 4.4%
 
-1.7%
+1.5%
+
+23
+
+[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+
+D
+
+48.0%
+
+0.8%
+
+0.2%
+
+1.4%
 
 24
 
@@ -531,7 +531,7 @@ D
 
 1.0%
 
-1.4%
+1.3%
 
 25
 
@@ -545,9 +545,37 @@ D
 
 0.5%
 
-1.3%
+1.2%
 
 26
+
+[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+
+D
+
+46.0%
+
+0.3%
+
+0.5%
+
+2.2%
+
+27
+
+[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+
+D
+
+47.1%
+
+0.4%
+
+0.1%
+
+1.5%
+
+28
 
 [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
@@ -561,21 +589,7 @@ D
 
 —
 
-27
-
-[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
-
-D
-
-46.0%
-
-0.3%
-
-0.5%
-
-1.8%
-
-28
+29
 
 [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
@@ -589,35 +603,7 @@ D
 
 1.6%
 
-29
-
-[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
-
-D
-
-47.1%
-
-0.4%
-
-0.1%
-
-1.4%
-
 30
-
-[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
-
-D
-
-51.7%
-
-0.5%
-
-0.3%
-
-0.8%
-
-31
 
 [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
@@ -629,7 +615,21 @@ D
 
 1.2%
 
-0.2%
+0.3%
+
+31
+
+[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+
+D
+
+51.7%
+
+0.5%
+
+0.3%
+
+0.6%
 
 32
 
@@ -647,20 +647,6 @@ D
 
 33
 
-[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
-
-D
-
-49.1%
-
-0.1%
-
-0.1%
-
-1.7%
-
-34
-
 [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
 D
@@ -672,6 +658,20 @@ D
 0.3%
 
 0.0%
+
+34
+
+[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+
+D
+
+49.1%
+
+0.1%
+
+0.1%
+
+1.4%
 
 35
 
@@ -727,23 +727,9 @@ D
 
 0.1%
 
-0.1%
+0.0%
 
 39
-
-[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
-
-D
-
-49.9%
-
-0.3%
-
-0.5%
-
-—
-
-40
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -754,6 +740,20 @@ D
 0.4%
 
 0.1%
+
+0.0%
+
+40
+
+[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+D
+
+49.9%
+
+0.3%
+
+0.5%
 
 —
 
@@ -797,7 +797,7 @@ D
 
 0.2%
 
-0.2%
+0.3%
 
 44
 
@@ -858,7 +858,7 @@ Masha: tier S, 58.9% win rate, banned in 65.7% of Mythical Glory games over 7 da
 
 Which of the fighters should a beginner pick?
 
-Alpha, Hilda and Zilong are the easiest to play: their difficulty on the in-game hero card is 10, 10 and 10 out of 100. Easy heroes of every role are on a [separate page](https://boostmlbb.ru/en/heroes/for-beginners.html).
+Hilda, Alpha and Zilong are the easiest to play: their difficulty on the in-game hero card is 10, 10 and 10 out of 100. Easy heroes of every role are on a [separate page](https://boostmlbb.ru/en/heroes/for-beginners.html).
 
 Which fighters get banned most?
 

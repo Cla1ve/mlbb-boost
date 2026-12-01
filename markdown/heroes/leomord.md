@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 49,99% побед, тир D."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 49,99% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Леоморд
 
-D
+C
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№66**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№14**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№61**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -440,7 +440,7 @@ D
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир D, 66-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,2%) и выигрывает 50,0%.
+Тир C, 61-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,2%) и выигрывает 50,0%.
 
 Какая сборка на Леоморда лучшая?
 

@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -420,7 +420,7 @@ B
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир B, 28-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 27,4% игр; в Мифической славе за 7 дней герой попадает в драфт 18,9% матчей (бан 2,1%) и выигрывает 49,3%.
+Тир B, 24-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 18,9% матчей (бан 2,1%) и выигрывает 49,3%.
 
 Какая сборка на Су Ё лучшая?
 
