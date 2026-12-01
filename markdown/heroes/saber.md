@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,66% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,65% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,7%
+53,6%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-14,6%
+14,8%
 
 Мифическая слава, 7 дней
 
@@ -63,7 +63,7 @@ C
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сабера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -394,7 +394,7 @@ C
 
 ### Кто контрит Сабера
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Сабер
 
@@ -463,7 +463,7 @@ C
 
 Кто контрит Сабера в MLBB?
 
-За последние 30 дней Сабера чаще всего обыгрывают Линг, Нолан, Наталья, Люнокс и Ив.
+За последние 30 дней Сабера чаще всего обыгрывают Линг, Нолан, Наталья, Люнокс и Валентина.
 
 Как играть за Сабера?
 
@@ -471,7 +471,7 @@ C
 
 Какой процент побед у Сабера сейчас?
 
-53,66% в Мифической славе за последние 7 дней и 51,34% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+53,65% в Мифической славе за последние 7 дней и 51,37% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -479,7 +479,7 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 54-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 23,5% матчей (бан 14,6%) и выигрывает 53,7%.
+Тир C, 54-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 23,9% матчей (бан 14,8%) и выигрывает 53,6%.
 
 Какая сборка на Сабера лучшая?
 

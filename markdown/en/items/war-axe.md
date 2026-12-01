@@ -69,8 +69,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/terizla.webp)Terizla57.2%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 -   [![](/images/heroes/martis.webp)Martis56.9%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/bane.webp)Bane50.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Alucard59.6%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/yin.webp)Yin53.2%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard59.6%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot44.2%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond53.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 

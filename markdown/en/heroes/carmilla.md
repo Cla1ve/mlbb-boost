@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.21% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.24% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-37.3%
+37.1%
 
 Mythical Glory, 7 days
 
@@ -60,18 +60,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.1%**![](/images/ranks/Epic.webp)Epic
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
 2.  **54.5%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Carmilla[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -339,7 +339,7 @@ Greatly increased Carmilla's threat when closing in on enemies in the early game
 
 ### Who counters Carmilla
 
-[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Who Carmilla counters
 
@@ -396,7 +396,7 @@ After that day, the people of Castle Aberleen never saw Cecilion or Carmilla aga
 
 Who counters Carmilla in MLBB?
 
-Over the last 30 days the toughest opponents are Popol and Kupa, Chip, Johnson, Hilda and Gloo.
+Over the last 30 days the toughest opponents are Popol and Kupa, Chip, Hilda, Johnson and Gloo.
 
 How do you play Carmilla?
 
@@ -404,7 +404,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.21% at Mythical Glory over the last 7 days and 53.10% across all ranks over 30 days, as of 29 November 2026.
+52.24% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -412,7 +412,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 53.4% of matches (banned in 37.3%) and wins 52.2%.
+Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 53.2% of matches (banned in 37.1%) and wins 52.2%.
 
 What is the best build for Carmilla?
 

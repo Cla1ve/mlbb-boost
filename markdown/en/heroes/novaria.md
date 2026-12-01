@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.34% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.37% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -17,11 +17,11 @@ C
 
 Win rate
 
-48.3%
+48.4%
 
 Pick rate
 
-1.1%
+1.2%
 
 Ban rate
 
@@ -58,13 +58,21 @@ Mythical Glory, 7 days
 -   Burst
 -   Poke
 
+### Win rate by rank, 30 days
+
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Novaria[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
--   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -366,7 +374,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Novaria
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Novaria
 
@@ -451,7 +459,7 @@ Novaria shook off the star fragments and walked towards the dawn.
 
 Who counters Novaria in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Valir, Hanabi, Luo Yi and Bane.
+Over the last 30 days the toughest opponents are Diggie, Valir, Bane, Hanabi and Luo Yi.
 
 How do you play Novaria?
 
@@ -459,7 +467,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-48.34% at Mythical Glory over the last 7 days and 49.30% across all ranks over 30 days, as of 29 November 2026.
+48.37% at Mythical Glory over the last 7 days and 49.24% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Novaria play?
 
@@ -467,7 +475,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.5% of matches (banned in 2.0%) and wins 48.3%.
+Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.6% of matches (banned in 2.0%) and wins 48.4%.
 
 What is the best build for Novaria?
 

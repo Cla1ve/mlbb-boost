@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,20% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,16% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Одетту[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -317,7 +317,7 @@ D
 
 ### Кого контрит Одетта
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Одетта выигрывает чаще
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-51,20% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+51,16% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 

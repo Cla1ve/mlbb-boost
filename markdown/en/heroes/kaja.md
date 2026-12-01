@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.60% win rate, tier C."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.62% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-29.9%
+29.6%
 
 Mythical Glory, 7 days
 
@@ -57,13 +57,21 @@ Mythical Glory, 7 days
 -   Initiator
 -   Charge
 
+### Win rate by rank, 30 days
+
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Kaja[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -344,7 +352,7 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 ### Who counters Kaja
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Who Kaja counters
 
@@ -431,7 +439,7 @@ Then, like a bolt of lightning tearing across the sky, Kaja began his new journe
 
 Who counters Kaja in MLBB?
 
-Over the last 30 days the toughest opponents are Valir, Akai, Grock, Baxia and Beatrix.
+Over the last 30 days the toughest opponents are Valir, Akai, Grock, Beatrix and Baxia.
 
 How do you play Kaja?
 
@@ -439,7 +447,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.60% at Mythical Glory over the last 7 days and 49.69% across all ranks over 30 days, as of 29 November 2026.
+49.62% at Mythical Glory over the last 7 days and 49.66% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Kaja play?
 
@@ -447,7 +455,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 38.6% of matches (banned in 29.9%) and wins 49.6%.
+Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 38.2% of matches (banned in 29.6%) and wins 49.6%.
 
 What is the best build for Kaja?
 

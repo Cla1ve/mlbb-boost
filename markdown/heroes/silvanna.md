@@ -1,6 +1,6 @@
 ---
 title: "Сильвана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 50,39% побед, тир D."
+description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 50,37% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/silvanna.html
 language: ru
 ---
@@ -57,12 +57,20 @@ D
 -   Инициатор
 -   Магический урон
 
+### Победы по рангам, 30 дней
+
+1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Сильвану[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -291,7 +299,7 @@ D
 
 ### Кто контрит Сильвану
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Сильвана
 
@@ -342,7 +350,7 @@ D
 
 Кто контрит Сильвану в MLBB?
 
-За последние 30 дней Сильвану чаще всего обыгрывают Эймон, Флорин, Ангела, Валентина и Рафаэль.
+За последние 30 дней Сильвану чаще всего обыгрывают Эймон, Флорин, Валентина, Ангела и Рафаэль.
 
 Как играть за Сильвану?
 
@@ -350,7 +358,7 @@ D
 
 Какой процент побед у Сильваны сейчас?
 
-50,39% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+50,37% в Мифической славе за последние 7 дней и 51,44% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Сильваны?
 

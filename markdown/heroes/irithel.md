@@ -1,6 +1,6 @@
 ---
 title: "Иритель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 53,28% побед, тир D."
+description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 53,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/irithel.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№100**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,16 +59,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Иритель[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
@@ -303,7 +303,7 @@ D
 
 ### Кто контрит Иритель
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Иритель
 
@@ -396,7 +396,7 @@ D
 
 Кто контрит Иритель в MLBB?
 
-За последние 30 дней Иритель чаще всего обыгрывают Инь, Ванван, Беатрис, Бенедетта и Икс.Борг.
+За последние 30 дней Иритель чаще всего обыгрывают Ванван, Инь, Беатрис, Бенедетта и Икс.Борг.
 
 Как играть за Иритель?
 
@@ -404,7 +404,7 @@ D
 
 Какой процент побед у Иритель сейчас?
 
-53,28% в Мифической славе за последние 7 дней и 52,88% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+53,30% в Мифической славе за последние 7 дней и 52,90% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Иритель?
 
@@ -412,7 +412,7 @@ D
 
 Стоит ли брать Иритель в текущей мете?
 
-Тир D, 100-е место из 133 героев и 18-е среди стрелков. В турнирах за последний месяц Иритель берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,1%) и выигрывает 53,3%.
+Тир D, 99-е место из 133 героев и 18-е среди стрелков. В турнирах за последний месяц Иритель берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,1%) и выигрывает 53,3%.
 
 Какая сборка на Иритель лучшая?
 

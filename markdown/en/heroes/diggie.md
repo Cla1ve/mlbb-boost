@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.04% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.06% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-56.0%
+56.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.6%
+5.7%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.5%**![](/images/ranks/Legend.webp)Legend
-3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **55.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **55.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
 
@@ -300,7 +300,7 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who Diggie counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Best teammates for Diggie
 
@@ -343,7 +343,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-56.04% at Mythical Glory over the last 7 days and 54.53% across all ranks over 30 days, as of 29 November 2026.
+56.06% at Mythical Glory over the last 7 days and 54.59% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Diggie play?
 
@@ -351,7 +351,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #70 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 5.6%) and wins 56.0%.
+Tier D, #70 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 5.7%) and wins 56.1%.
 
 What is the best build for Diggie?
 

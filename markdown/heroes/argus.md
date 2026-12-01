@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,41% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,45% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-57,4%
+57,5%
 
 Выбор
 
@@ -61,14 +61,14 @@ C
 
 1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **56,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **57,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аргуса[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
@@ -405,7 +405,7 @@ C
 
 ### Кто контрит Аргуса
 
-[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### Кого контрит Аргус
 
@@ -490,7 +490,7 @@ C
 
 Кто контрит Аргуса в MLBB?
 
-За последние 30 дней Аргуса чаще всего обыгрывают Кэрри, Люнокс, Хелкарт, Сабер и Гвиневра.
+За последние 30 дней Аргуса чаще всего обыгрывают Люнокс, Кэрри, Хелкарт, Сабер и Гвиневра.
 
 Как играть за Аргуса?
 
@@ -498,7 +498,7 @@ C
 
 Какой процент побед у Аргуса сейчас?
 
-57,41% в Мифической славе за последние 7 дней и 56,94% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+57,45% в Мифической славе за последние 7 дней и 56,99% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -506,7 +506,7 @@ C
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,4% матчей (бан 0,7%) и выигрывает 57,4%.
+Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,4% матчей (бан 0,7%) и выигрывает 57,5%.
 
 Какая сборка на Аргуса лучшая?
 

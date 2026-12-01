@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 53,21% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 53,16% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -59,19 +59,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -331,7 +331,7 @@ D
 
 ### Кто контрит Алдоса
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Алдос
 
@@ -374,7 +374,7 @@ D
 
 Кто контрит Алдоса в MLBB?
 
-За последние 30 дней Алдоса чаще всего обыгрывают Ксавьер, Уранус, Хелкарт, Икс.Борг и Ханзо.
+За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ксавьер, Хелкарт, Ханзо и Икс.Борг.
 
 Как играть за Алдоса?
 
@@ -382,7 +382,7 @@ D
 
 Какой процент побед у Алдоса сейчас?
 
-53,21% в Мифической славе за последние 7 дней и 52,57% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+53,16% в Мифической славе за последние 7 дней и 52,75% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,32% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -58,6 +58,14 @@ D
 
 -   Преследование
 -   Добивание
+
+### Победы по рангам, 30 дней
+
+1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Наталью[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -336,7 +344,7 @@ D
 
 ### Кого контрит Наталья
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### С кем Наталья выигрывает чаще
 
@@ -377,7 +385,7 @@ D
 
 Какой процент побед у Натальи сейчас?
 
-50,32% в Мифической славе за последние 7 дней и 51,14% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+50,30% в Мифической славе за последние 7 дней и 51,18% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 

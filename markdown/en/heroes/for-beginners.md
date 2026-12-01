@@ -1,6 +1,6 @@
 ---
-title: "MLBB heroes for beginners: ranking for November 2026 | MLBB Boost"
-description: "The best Mobile Legends heroes for beginners for November 2026: easy on the game’s scale and strong in Epic and Legend. A table by role and a list of hard heroes."
+title: "MLBB heroes for beginners: ranking for December 2026 | MLBB Boost"
+description: "The best Mobile Legends heroes for beginners for December 2026: easy on the game’s scale and strong in Epic and Legend. A table by role and a list of hard heroes."
 canonical: https://boostmlbb.ru/en/heroes/for-beginners.html
 language: en
 ---
@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB heroes for beginners
 
-34 heroes · Updated 29 November
+34 heroes · Updated 1 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -27,7 +27,7 @@ S
 
 Win, Epic
 
-55.4%
+55.2%
 
 Win, Legend
 
@@ -81,11 +81,11 @@ S
 
 Win, Epic
 
-54.1%
+53.9%
 
 Win, Legend
 
-57.4%
+57.1%
 
 Difficulty
 
@@ -139,7 +139,7 @@ Win, Epic
 
 Win, Legend
 
-54.7%
+54.8%
 
 Difficulty
 
@@ -185,16 +185,16 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
-1.  [![](/images/heroes/masha.webp)Masha55.7%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Masha55.5%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/belerick.webp)Belerick55.3%](https://boostmlbb.ru/en/heroes/belerick.html)
-3.  [![](/images/heroes/minotaur.webp)Minotaur54.4%](https://boostmlbb.ru/en/heroes/minotaur.html)
-4.  [![](/images/heroes/carmilla.webp)Carmilla54.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
+3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
+4.  [![](/images/heroes/carmilla.webp)Carmilla54.2%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
-1.  [![](/images/heroes/masha.webp)Masha55.7%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Masha55.5%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Hilda54.2%](https://boostmlbb.ru/en/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.3%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.4%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Silvanna52.2%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
@@ -203,24 +203,24 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/mage.webp)Easy mages
 
-1.  [![](/images/heroes/valir.webp)Valir54.2%](https://boostmlbb.ru/en/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Valir54.1%](https://boostmlbb.ru/en/heroes/valir.html)
 2.  [![](/images/heroes/gord.webp)Gord52.5%](https://boostmlbb.ru/en/heroes/gord.html)
 3.  [![](/images/heroes/zetian.webp)Zetian51.4%](https://boostmlbb.ru/en/heroes/zetian.html)
 4.  [![](/images/heroes/vale.webp)Vale51.2%](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Easy marksmen
 
-1.  [![](/images/heroes/hanabi.webp)Hanabi54.2%](https://boostmlbb.ru/en/heroes/hanabi.html)
-2.  [![](/images/heroes/obsidia.webp)Obsidia52.2%](https://boostmlbb.ru/en/heroes/obsidia.html)
-3.  [![](/images/heroes/irithel.webp)Irithel51.1%](https://boostmlbb.ru/en/heroes/irithel.html)
+1.  [![](/images/heroes/hanabi.webp)Hanabi54.3%](https://boostmlbb.ru/en/heroes/hanabi.html)
+2.  [![](/images/heroes/obsidia.webp)Obsidia52.1%](https://boostmlbb.ru/en/heroes/obsidia.html)
+3.  [![](/images/heroes/irithel.webp)Irithel51.0%](https://boostmlbb.ru/en/heroes/irithel.html)
 4.  [![](/images/heroes/layla.webp)Layla50.5%](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel56.1%](https://boostmlbb.ru/en/heroes/marcel.html)
-2.  [![](/images/heroes/floryn.webp)Floryn55.1%](https://boostmlbb.ru/en/heroes/floryn.html)
-3.  [![](/images/heroes/minotaur.webp)Minotaur54.4%](https://boostmlbb.ru/en/heroes/minotaur.html)
-4.  [![](/images/heroes/carmilla.webp)Carmilla54.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
+1.  [![](/images/heroes/marcel.webp)Marcel56.0%](https://boostmlbb.ru/en/heroes/marcel.html)
+2.  [![](/images/heroes/floryn.webp)Floryn55.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
+4.  [![](/images/heroes/carmilla.webp)Carmilla54.2%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Easy and strong heroes
 
@@ -244,7 +244,7 @@ support
 
 30
 
-55.4%
+55.2%
 
 56.7%
 
@@ -256,9 +256,9 @@ tank, fighter
 
 30
 
-54.1%
+53.9%
 
-57.4%
+57.1%
 
 0.5%
 
@@ -270,7 +270,7 @@ tank
 
 55.9%
 
-54.7%
+54.8%
 
 1.7%
 
@@ -284,7 +284,7 @@ support
 
 54.5%
 
-0.9%
+1.0%
 
 [![](/images/heroes/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
@@ -298,18 +298,6 @@ tank, support
 
 1.0%
 
-[![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
-
-tank, support
-
-10
-
-54.1%
-
-54.5%
-
-1.3%
-
 [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 marksman
@@ -318,9 +306,21 @@ marksman
 
 54.4%
 
-54.0%
+54.1%
 
 2.4%
+
+[![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
+
+tank, support
+
+10
+
+54.0%
+
+54.5%
+
+1.3%
 
 [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -328,9 +328,9 @@ tank, fighter
 
 10
 
-54.9%
+54.8%
 
-53.5%
+53.6%
 
 0.6%
 
@@ -352,7 +352,7 @@ support
 
 30
 
-53.9%
+54.0%
 
 53.4%
 
@@ -366,7 +366,7 @@ fighter
 
 53.8%
 
-52.9%
+53.0%
 
 0.6%
 
@@ -376,7 +376,7 @@ mage
 
 30
 
-52.4%
+52.5%
 
 52.6%
 
@@ -400,9 +400,9 @@ marksman
 
 30
 
-51.7%
+51.6%
 
-52.6%
+52.5%
 
 2.1%
 
@@ -412,9 +412,9 @@ fighter
 
 20
 
-51.4%
+51.2%
 
-52.1%
+52.0%
 
 0.7%
 
@@ -474,7 +474,7 @@ support
 
 51.0%
 
-51.5%
+51.4%
 
 0.2%
 
@@ -490,18 +490,6 @@ mage
 
 0.5%
 
-[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
-
-marksman
-
-30
-
-50.2%
-
-52.0%
-
-0.4%
-
 [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 
 fighter
@@ -514,15 +502,27 @@ fighter
 
 0.3%
 
+[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+
+marksman
+
+30
+
+50.1%
+
+51.9%
+
+0.4%
+
 [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 fighter
 
 30
 
-50.5%
+50.3%
 
-51.0%
+50.9%
 
 0.8%
 
@@ -536,7 +536,7 @@ marksman
 
 50.3%
 
-1.9%
+1.8%
 
 [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
@@ -544,9 +544,9 @@ marksman
 
 30
 
-50.3%
+50.2%
 
-50.5%
+50.6%
 
 0.3%
 
@@ -556,7 +556,7 @@ fighter
 
 30
 
-50.1%
+50.0%
 
 50.4%
 
@@ -568,7 +568,7 @@ fighter
 
 20
 
-50.0%
+49.9%
 
 50.0%
 
@@ -604,7 +604,7 @@ marksman
 
 30
 
-49.3%
+49.4%
 
 50.0%
 
@@ -618,7 +618,7 @@ fighter
 
 50.2%
 
-49.0%
+49.1%
 
 1.3%
 
@@ -644,7 +644,7 @@ assassin
 
 49.9%
 
-1.0%
+1.1%
 
 ## Which roles are easier
 

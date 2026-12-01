@@ -58,6 +58,14 @@ Mythical Glory, 7 days
 -   Push
 -   Damage
 
+### Win rate by rank, 30 days
+
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Lylia[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
@@ -416,7 +424,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.66% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 29 November 2026.
+47.66% at Mythical Glory over the last 7 days and 49.03% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Lylia play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Циклоп MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,04% побед, тир D."
+description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,07% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cyclops.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,0%
+51,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,7%
+0,6%
 
 Мифическая слава, 7 дней
 
@@ -58,11 +58,19 @@ D
 -   Урон
 -   Контроль
 
+### Победы по рангам, 30 дней
+
+1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Циклопа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
@@ -288,7 +296,7 @@ D
 
 ### Кто контрит Циклопа
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Циклоп
 
@@ -327,7 +335,7 @@ D
 
 Кто контрит Циклопа в MLBB?
 
-За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Марсель, Ванван, Джой и Матильда.
+За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Марсель, Джой и Матильда.
 
 Как играть за Циклопа?
 
@@ -335,7 +343,7 @@ D
 
 Какой процент побед у Циклопа сейчас?
 
-51,04% в Мифической славе за последние 7 дней и 51,74% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+51,07% в Мифической славе за последние 7 дней и 51,76% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 
@@ -343,7 +351,7 @@ D
 
 Стоит ли брать Циклопа в текущей мете?
 
-Тир D, 87-е место из 133 героев и 21-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,7%) и выигрывает 51,0%.
+Тир D, 87-е место из 133 героев и 21-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,6%) и выигрывает 51,1%.
 
 Какая сборка на Циклопа лучшая?
 

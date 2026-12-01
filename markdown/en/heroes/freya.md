@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.08% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.12% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-12.1%
+12.3%
 
 Mythical Glory, 7 days
 
@@ -60,17 +60,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.6%**![](/images/ranks/Epic.webp)Epic
-2.  **47.8%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **47.9%**![](/images/ranks/Legend.webp)Legend
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -418,7 +418,7 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 ### Who counters Freya
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ### Who Freya counters
 
@@ -477,7 +477,7 @@ There, she would find all the answers she sought, and she would protect her home
 
 Who counters Freya in MLBB?
 
-Over the last 30 days the toughest opponents are Masha, Yve, Lolita, Ling and Kagura.
+Over the last 30 days the toughest opponents are Masha, Yve, Ling, Lolita and Kagura.
 
 How do you play Freya?
 
@@ -485,7 +485,7 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-52.08% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 29 November 2026.
+52.12% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Freya play?
 
@@ -493,7 +493,7 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 12.1%) and wins 52.1%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 25.5% of matches (banned in 12.3%) and wins 52.1%.
 
 What is the best build for Freya?
 

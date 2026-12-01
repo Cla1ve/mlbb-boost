@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.69% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.66% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.8%
+5.9%
 
 Mythical Glory, 7 days
 
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Finisher
 -   Burst
+
+### Win rate by rank, 30 days
+
+1.  **47.5%**![](/images/ranks/Epic.webp)Epic
+2.  **47.9%**![](/images/ranks/Legend.webp)Legend
+3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lesley[All counters](https://boostmlbb.ru/#draft)
 
@@ -367,7 +375,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.69% at Mythical Glory over the last 7 days and 48.35% across all ranks over 30 days, as of 29 November 2026.
+48.66% at Mythical Glory over the last 7 days and 48.34% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Lesley play?
 
@@ -375,7 +383,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 5.8%) and wins 48.7%.
+Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 26.7% of matches (banned in 5.9%) and wins 48.7%.
 
 What is the best build for Lesley?
 

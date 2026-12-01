@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.15% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.29% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.1%
+49.3%
 
 Pick rate
 
@@ -58,13 +58,21 @@ Mythical Glory, 7 days
 -   Control
 -   Burst
 
+### Win rate by rank, 30 days
+
+1.  **53.6%**![](/images/ranks/Epic.webp)Epic
+2.  **53.1%**![](/images/ranks/Legend.webp)Legend
+3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 -   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -375,7 +383,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Popol and Kupa
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Who Popol and Kupa counters
 
@@ -444,7 +452,7 @@ They travelled the frozen land and together, began a new chapter of adventure.
 
 Who counters Popol and Kupa in MLBB?
 
-Over the last 30 days the toughest opponents are Jawhead, Harley, Chang'e, Zilong and Lesley.
+Over the last 30 days the toughest opponents are Jawhead, Harley, Chang'e, Lesley and Zilong.
 
 How do you play Popol and Kupa?
 
@@ -452,7 +460,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. St
 
 What is Popol and Kupa’s win rate right now?
 
-49.15% at Mythical Glory over the last 7 days and 51.25% across all ranks over 30 days, as of 29 November 2026.
+49.29% at Mythical Glory over the last 7 days and 50.97% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -460,7 +468,7 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #120 of 133 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.5%) and wins 49.1%.
+Tier D, #120 of 133 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.5%) and wins 49.3%.
 
 What is the best build for Popol and Kupa?
 

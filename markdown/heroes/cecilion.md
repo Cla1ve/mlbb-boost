@@ -58,12 +58,20 @@ C
 -   Поук
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Сесилиона[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -336,7 +344,7 @@ C
 
 ### Кто контрит Сесилиона
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Сесилион выигрывает чаще
 
@@ -393,7 +401,7 @@ C
 
 Кто контрит Сесилиона в MLBB?
 
-За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фовиус, Фредрин и Хилос.
+За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фредрин, Фовиус и Хилос.
 
 Как играть за Сесилиона?
 
@@ -401,7 +409,7 @@ C
 
 Какой процент побед у Сесилиона сейчас?
 
-50,56% в Мифической славе за последние 7 дней и 50,79% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+50,56% в Мифической славе за последние 7 дней и 50,74% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 

@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.56% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.58% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#116**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#115**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#29**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#26**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -59,11 +59,19 @@ Mythical Glory, 7 days
 -   Guard
 -   Charge
 
+### Win rate by rank, 30 days
+
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
+2.  **48.8%**![](/images/ranks/Legend.webp)Legend
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
@@ -330,7 +338,7 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who counters Faramis
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 ### Who Faramis counters
 
@@ -407,7 +415,7 @@ This time, it was his turn to pull Vexana out of the misery she was in.
 
 Who counters Faramis in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Sun, Wanwan, Ling and Karina.
+Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Karina.
 
 How do you play Faramis?
 
@@ -415,7 +423,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.56% at Mythical Glory over the last 7 days and 50.62% across all ranks over 30 days, as of 29 November 2026.
+50.58% at Mythical Glory over the last 7 days and 50.55% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Faramis play?
 
@@ -423,7 +431,7 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #116 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.4%) and wins 50.6%.
+Tier D, #115 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.4%) and wins 50.6%.
 
 What is the best build for Faramis?
 

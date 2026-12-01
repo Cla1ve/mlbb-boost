@@ -1,6 +1,6 @@
 ---
 title: "Фрейя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,08% побед, тир S."
+description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,12% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/freya.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-12,1%
+12,3%
 
 Мифическая слава, 7 дней
 
@@ -60,17 +60,17 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -418,7 +418,7 @@ S
 
 ### Кто контрит Фрейю
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ### Кого контрит Фрейя
 
@@ -477,7 +477,7 @@ S
 
 Кто контрит Фрейю в MLBB?
 
-За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Лолита, Линг и Кагура.
+За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Линг, Лолита и Кагура.
 
 Как играть за Фрейю?
 
@@ -485,7 +485,7 @@ S
 
 Какой процент побед у Фрейи сейчас?
 
-52,08% в Мифической славе за последние 7 дней и 49,84% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+52,12% в Мифической славе за последние 7 дней и 49,98% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Фрейи?
 
@@ -493,7 +493,7 @@ S
 
 Стоит ли брать Фрейю в текущей мете?
 
-Тир S, 5-е место из 133 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,1% игр; в Мифической славе за 7 дней герой попадает в драфт 25,3% матчей (бан 12,1%) и выигрывает 52,1%.
+Тир S, 5-е место из 133 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,1% игр; в Мифической славе за 7 дней герой попадает в драфт 25,5% матчей (бан 12,3%) и выигрывает 52,1%.
 
 Какая сборка на Фрейю лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кармилла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,21% побед, тир S."
+description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,24% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/carmilla.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-37,3%
+37,1%
 
 Мифическая слава, 7 дней
 
@@ -60,18 +60,18 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кармиллу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -339,7 +339,7 @@ S
 
 ### Кто контрит Кармиллу
 
-[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кармилла
 
@@ -396,7 +396,7 @@ S
 
 Кто контрит Кармиллу в MLBB?
 
-За последние 30 дней Кармиллу чаще всего обыгрывают Пополь и Купа, Чип, Джонсон, Хильда и Глу.
+За последние 30 дней Кармиллу чаще всего обыгрывают Пополь и Купа, Чип, Хильда, Джонсон и Глу.
 
 Как играть за Кармиллу?
 
@@ -404,7 +404,7 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-52,21% в Мифической славе за последние 7 дней и 53,10% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+52,24% в Мифической славе за последние 7 дней и 53,05% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Кармиллы?
 
@@ -412,7 +412,7 @@ S
 
 Стоит ли брать Кармиллу в текущей мете?
 
-Тир S, 7-е место из 133 героев и 2-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 66,3% игр; в Мифической славе за 7 дней герой попадает в драфт 53,4% матчей (бан 37,3%) и выигрывает 52,2%.
+Тир S, 7-е место из 133 героев и 2-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 66,3% игр; в Мифической славе за 7 дней герой попадает в драфт 53,2% матчей (бан 37,1%) и выигрывает 52,2%.
 
 Какая сборка на Кармиллу лучшая?
 

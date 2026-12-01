@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 49.99% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 49.97% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Chase
 -   Burst
+
+### Win rate by rank, 30 days
+
+1.  **51.7%**![](/images/ranks/Epic.webp)Epic
+2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Leomord[All counters](https://boostmlbb.ru/#draft)
 
@@ -432,7 +440,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Even thro
 
 What is Leomord’s win rate right now?
 
-49.99% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 29 November 2026.
+49.97% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Leomord play?
 
@@ -440,7 +448,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.2%) and wins 50.0%.
+Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.2%) and wins 50.0%.
 
 What is the best build for Leomord?
 

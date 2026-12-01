@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.04% win rate, tier D."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.07% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.0%
+51.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.6%
 
 Mythical Glory, 7 days
 
@@ -58,11 +58,19 @@ Mythical Glory, 7 days
 -   Damage
 -   Control
 
+### Win rate by rank, 30 days
+
+1.  **52.2%**![](/images/ranks/Epic.webp)Epic
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Cyclops[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
@@ -288,7 +296,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Cyclops
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Cyclops counters
 
@@ -327,7 +335,7 @@ One day, during one of Cyclops's space travels, he arrived at the Land of Dawn a
 
 Who counters Cyclops in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Marcel, Wanwan, Joy and Mathilda.
+Over the last 30 days the toughest opponents are Natalia, Wanwan, Marcel, Joy and Mathilda.
 
 How do you play Cyclops?
 
@@ -335,7 +343,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.04% at Mythical Glory over the last 7 days and 51.74% across all ranks over 30 days, as of 29 November 2026.
+51.07% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -343,7 +351,7 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #87 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.7%) and wins 51.0%.
+Tier D, #87 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.6%) and wins 51.1%.
 
 What is the best build for Cyclops?
 

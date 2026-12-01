@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.66% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.65% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.7%
+53.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-14.6%
+14.8%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Saber[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -394,7 +394,7 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 ### Who counters Saber
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Saber counters
 
@@ -463,7 +463,7 @@ In the years that followed, Laboratory 1718 never gave up their pursuit of what 
 
 Who counters Saber in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Nolan, Natalia, Lunox and Yve.
+Over the last 30 days the toughest opponents are Ling, Nolan, Natalia, Lunox and Valentina.
 
 How do you play Saber?
 
@@ -471,7 +471,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.66% at Mythical Glory over the last 7 days and 51.34% across all ranks over 30 days, as of 29 November 2026.
+53.65% at Mythical Glory over the last 7 days and 51.37% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Saber play?
 
@@ -479,7 +479,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #54 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 23.5% of matches (banned in 14.6%) and wins 53.7%.
+Tier C, #54 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 23.9% of matches (banned in 14.8%) and wins 53.6%.
 
 What is the best build for Saber?
 

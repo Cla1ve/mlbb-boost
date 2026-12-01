@@ -1,6 +1,6 @@
 ---
 title: "Броуди MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 49,91% побед, тир B."
+description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 49,93% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
 ---
@@ -56,6 +56,14 @@ B
 
 -   Разрушительный урон
 -   Добивание
+
+### Победы по рангам, 30 дней
+
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Броуди[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -385,10 +393,6 @@ B
 
 [![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
-### Кого контрит Броуди
-
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
-
 ### С кем Броуди выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -490,7 +494,7 @@ B
 
 Какой процент побед у Броуди сейчас?
 
-49,91% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+49,93% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Броуди?
 

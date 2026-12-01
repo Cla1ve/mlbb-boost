@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.63% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.61% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#43**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#42**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#12**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -58,13 +58,21 @@ Mythical Glory, 7 days
 -   Chase
 -   Control
 
+### Win rate by rank, 30 days
+
+1.  **45.5%**![](/images/ranks/Epic.webp)Epic
+2.  **45.3%**![](/images/ranks/Legend.webp)Legend
+3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Chou[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -356,7 +364,7 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 
 ### Who counters Chou
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Chou
 
@@ -391,7 +399,7 @@ One day, Chou rescued a mystic monk under pursuit by his captors and took him ba
 
 Who counters Chou in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Fanny, Beatrix, Ixia and Benedetta.
+Over the last 30 days the toughest opponents are X.Borg, Fanny, Beatrix, Ixia and Natalia.
 
 How do you play Chou?
 
@@ -399,7 +407,7 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.63% at Mythical Glory over the last 7 days and 45.05% across all ranks over 30 days, as of 29 November 2026.
+44.61% at Mythical Glory over the last 7 days and 45.02% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Chou play?
 
@@ -407,7 +415,7 @@ Fighter, played in the EXP Lane or on roam. In professional games the hero also 
 
 Is Chou strong in the current meta?
 
-Tier B, #43 of 133 heroes and #15 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 1.9%) and wins 44.6%.
+Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 1.9%) and wins 44.6%.
 
 What is the best build for Chou?
 

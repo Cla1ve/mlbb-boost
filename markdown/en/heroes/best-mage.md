@@ -1,6 +1,6 @@
 ---
-title: "Best MLBB mages: ranking for November 2026 | MLBB Boost"
-description: "Ranking of mages in Mobile Legends for November 2026: win, pick and ban rates, pro drafts, common builds and counters. Esmeralda, Zhuxin and Alice lead."
+title: "Best MLBB mages: ranking for December 2026 | MLBB Boost"
+description: "Ranking of mages in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Esmeralda, Zhuxin and Alice lead."
 canonical: https://boostmlbb.ru/en/heroes/best-mage.html
 language: en
 ---
@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mages
 
-32 heroes · Updated 29 November
+32 heroes · Updated 1 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.4% of them. The list has 32 heroes, 8 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.8% of Mythical Glory games over 7 days and is banned in 1.4% of them. The list has 32 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-46.7%
+46.8%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-8.2%
+8.1%
 
 [
 
@@ -203,7 +203,7 @@ Pro
 
 S
 
-46.7%
+46.8%
 
 0.9%
 
@@ -235,7 +235,7 @@ A
 
 0.9%
 
-8.2%
+8.1%
 
 57.1%
 
@@ -277,7 +277,7 @@ A
 
 1.4%
 
-3.3%
+3.2%
 
 36.2%
 
@@ -291,7 +291,7 @@ A
 
 1.8%
 
-3.2%
+3.3%
 
 30.0%
 
@@ -317,7 +317,7 @@ B
 
 53.4%
 
-1.3%
+1.4%
 
 4.5%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-51.3%
+51.2%
 
 0.1%
 
@@ -385,7 +385,7 @@ B
 
 C
 
-53.1%
+53.0%
 
 1.9%
 
@@ -413,9 +413,9 @@ C
 
 C
 
-48.3%
+48.4%
 
-1.1%
+1.2%
 
 2.0%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50.5%
+50.6%
 
 1.1%
 
@@ -471,7 +471,7 @@ D
 
 48.5%
 
-1.1%
+1.0%
 
 0.4%
 
@@ -483,11 +483,11 @@ D
 
 D
 
-51.0%
+51.1%
 
 0.8%
 
-0.7%
+0.6%
 
 0.0%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-51.8%
+51.7%
 
 0.3%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-46.2%
+46.3%
 
 0.4%
 
@@ -661,8 +661,8 @@ The three core items of every hero’s most common build. Spell: Flicker on 22 a
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/valir.webp)Valir54.3%](https://boostmlbb.ru/en/heroes/valir.html)
-2.  [![](/images/heroes/zhask.webp)Zhask53.3%](https://boostmlbb.ru/en/heroes/zhask.html)
-3.  [![](/images/heroes/gord.webp)Gord52.8%](https://boostmlbb.ru/en/heroes/gord.html)
+2.  [![](/images/heroes/zhask.webp)Zhask53.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+3.  [![](/images/heroes/gord.webp)Gord52.7%](https://boostmlbb.ru/en/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Zetian52.1%](https://boostmlbb.ru/en/heroes/zetian.html)
 6.  [![](/images/heroes/bane.webp)Bane51.5%](https://boostmlbb.ru/en/heroes/bane.html)
@@ -686,7 +686,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.7% win rate, banned in 1.4% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 29 November 2026.
+Esmeralda: tier S, 46.8% win rate, banned in 1.4% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 1 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -694,11 +694,11 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (32.6%), Alice (8.2%) and Valir (4.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (32.6%), Alice (8.1%) and Valir (4.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 
-32 of 133 heroes as of 29 November 2026. The list has every hero with the Mage role.
+32 of 133 heroes as of 1 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 

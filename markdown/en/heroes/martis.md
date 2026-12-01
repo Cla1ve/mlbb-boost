@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.44% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Finisher
 -   Charge
+
+### Win rate by rank, 30 days
+
+1.  **46.6%**![](/images/ranks/Epic.webp)Epic
+2.  **46.6%**![](/images/ranks/Legend.webp)Legend
+3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Martis[All counters](https://boostmlbb.ru/#draft)
 
@@ -287,7 +295,7 @@ Increased Martis's damage in the mid-to-late game.
 
 ### Who Martis counters
 
-[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Martis
 
@@ -330,7 +338,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Stronge
 
 What is Martis’s win rate right now?
 
-47.44% at Mythical Glory over the last 7 days and 47.19% across all ranks over 30 days, as of 29 November 2026.
+47.43% at Mythical Glory over the last 7 days and 47.19% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Martis play?
 

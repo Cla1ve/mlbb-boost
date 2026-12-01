@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,55% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,57% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,5%
+51,6%
 
 Выбор
 
@@ -56,6 +56,14 @@ C
 
 -   Добивание
 -   Урон
+
+### Победы по рангам, 30 дней
+
+1.  **54,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -377,7 +385,7 @@ C
 
 ### Кого контрит Ханаби
 
-[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Ханаби выигрывает чаще
 
@@ -470,7 +478,7 @@ C
 
 Какой процент побед у Ханаби сейчас?
 
-51,55% в Мифической славе за последние 7 дней и 52,77% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+51,57% в Мифической славе за последние 7 дней и 52,80% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -478,7 +486,7 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,1% матчей (бан 1,7%) и выигрывает 51,5%.
+Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,2% матчей (бан 1,7%) и выигрывает 51,6%.
 
 Какая сборка на Ханаби лучшая?
 

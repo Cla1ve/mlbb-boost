@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.90% win rate, tier C."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.91% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.7%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lunox[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -376,7 +376,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Lunox
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ### Who Lunox counters
 
@@ -417,7 +417,7 @@ One day, a sound whispered to her and told her to balance the two powers with he
 
 Who counters Lunox in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Kaja, Wanwan, Esmeralda and Karina.
+Over the last 30 days the toughest opponents are Gloo, Kaja, Wanwan, Karina and Esmeralda.
 
 How do you play Lunox?
 
@@ -425,7 +425,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.90% at Mythical Glory over the last 7 days and 51.29% across all ranks over 30 days, as of 29 November 2026.
+51.91% at Mythical Glory over the last 7 days and 51.46% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Lunox play?
 

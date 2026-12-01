@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№71**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№72**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№19**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -58,13 +58,21 @@ D
 -   Защита
 -   Инициатор
 
+### Победы по рангам, 30 дней
+
+1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **46,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Хилоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -314,7 +322,7 @@ D
 
 ### Кто контрит Хилоса
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Хилос
 
@@ -353,7 +361,7 @@ D
 
 Кто контрит Хилоса в MLBB?
 
-За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Инь, Зилонг, Нана и Вэйл.
+За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Зилонг, Вэйл, Нана и Сильвана.
 
 Как играть за Хилоса?
 
@@ -361,7 +369,7 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-46,96% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+46,96% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -369,7 +377,7 @@ D
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 71-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,0%.
+Тир D, 72-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,0%.
 
 Какая сборка на Хилоса лучшая?
 

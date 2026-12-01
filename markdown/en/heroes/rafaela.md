@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.49% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.55% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.5%
+8.4%
 
 Mythical Glory, 7 days
 
@@ -61,15 +61,15 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.5%**![](/images/ranks/Legend.webp)Legend
+2.  **54.4%**![](/images/ranks/Legend.webp)Legend
 3.  **55.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Rafaela[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
@@ -360,7 +360,7 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 ### Who counters Rafaela
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Who Rafaela counters
 
@@ -441,7 +441,7 @@ Time passes, never to return. No matter human or angel, none can turn back the h
 
 Who counters Rafaela in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Valir, Marcel, Hylos and Cici.
+Over the last 30 days the toughest opponents are Valir, Natalia, Marcel, Hylos and Cici.
 
 How do you play Rafaela?
 
@@ -449,7 +449,7 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.49% at Mythical Glory over the last 7 days and 54.24% across all ranks over 30 days, as of 29 November 2026.
+53.55% at Mythical Glory over the last 7 days and 54.16% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Rafaela play?
 
@@ -457,7 +457,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Rafaela strong in the current meta?
 
-Tier B, #40 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 8.5%) and wins 53.5%.
+Tier B, #40 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 8.4%) and wins 53.5%.
 
 What is the best build for Rafaela?
 

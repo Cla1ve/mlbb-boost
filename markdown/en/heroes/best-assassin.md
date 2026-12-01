@@ -1,6 +1,6 @@
 ---
-title: "Best MLBB assassins: ranking for November 2026 | MLBB Boost"
-description: "Ranking of assassins in Mobile Legends for November 2026: win, pick and ban rates, pro drafts, common builds and counters. Hirara, Nolan and Paquito lead."
+title: "Best MLBB assassins: ranking for December 2026 | MLBB Boost"
+description: "Ranking of assassins in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Hirara, Nolan and Paquito lead."
 canonical: https://boostmlbb.ru/en/heroes/best-assassin.html
 language: en
 ---
@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB assassins
 
-29 heroes · Updated 29 November
+29 heroes · Updated 1 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-43.1%
+43.6%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-10.0%
+9.8%
 
 [
 
@@ -221,7 +221,7 @@ S
 
 2.3%
 
-43.1%
+43.6%
 
 76.3%
 
@@ -235,7 +235,7 @@ S
 
 1.4%
 
-10.0%
+9.8%
 
 67.6%
 
@@ -249,7 +249,7 @@ A
 
 1.4%
 
-3.3%
+3.2%
 
 36.2%
 
@@ -263,7 +263,7 @@ A
 
 0.8%
 
-1.6%
+1.7%
 
 43.1%
 
@@ -291,7 +291,7 @@ B
 
 0.9%
 
-3.1%
+3.2%
 
 19.4%
 
@@ -315,11 +315,11 @@ B
 
 C
 
-53.7%
+53.6%
 
 0.9%
 
-14.6%
+14.8%
 
 3.4%
 
@@ -333,7 +333,7 @@ C
 
 2.1%
 
-5.8%
+5.9%
 
 2.1%
 
@@ -385,11 +385,11 @@ C
 
 D
 
-48.9%
+48.7%
 
 0.9%
 
-5.5%
+5.8%
 
 0.1%
 
@@ -399,7 +399,7 @@ D
 
 D
 
-48.9%
+49.0%
 
 1.2%
 
@@ -441,7 +441,7 @@ D
 
 D
 
-49.2%
+49.1%
 
 0.8%
 
@@ -535,20 +535,6 @@ D
 
 25
 
-[![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
-
-D
-
-49.4%
-
-0.4%
-
-0.1%
-
-0.0%
-
-26
-
 [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 D
@@ -560,6 +546,20 @@ D
 0.5%
 
 —
+
+26
+
+[![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+
+D
+
+49.4%
+
+0.4%
+
+0.1%
+
+0.0%
 
 27
 
@@ -595,7 +595,7 @@ D
 
 D
 
-44.8%
+44.9%
 
 0.3%
 
@@ -618,9 +618,9 @@ The three core items of every hero’s most common build. Spell: Retribution on 
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/ling.webp)Ling53.4%](https://boostmlbb.ru/en/heroes/ling.html)
-2.  [![](/images/heroes/benedetta.webp)Benedetta52.7%](https://boostmlbb.ru/en/heroes/benedetta.html)
-3.  [![](/images/heroes/natalia.webp)Natalia52.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+1.  [![](/images/heroes/ling.webp)Ling53.5%](https://boostmlbb.ru/en/heroes/ling.html)
+2.  [![](/images/heroes/benedetta.webp)Benedetta52.8%](https://boostmlbb.ru/en/heroes/benedetta.html)
+3.  [![](/images/heroes/natalia.webp)Natalia52.1%](https://boostmlbb.ru/en/heroes/natalia.html)
 4.  [![](/images/heroes/hanzo.webp)Hanzo50.7%](https://boostmlbb.ru/en/heroes/hanzo.html)
 5.  [![](/images/heroes/saber.webp)Saber50.5%](https://boostmlbb.ru/en/heroes/saber.html)
 6.  [![](/images/heroes/kadita.webp)Kadita50.3%](https://boostmlbb.ru/en/heroes/kadita.html)
@@ -631,10 +631,10 @@ How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/x-borg.webp)X.Borg15 of 29](https://boostmlbb.ru/en/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Natalia7 of 29](https://boostmlbb.ru/en/heroes/natalia.html)
-3.  [![](/images/heroes/yve.webp)Yve6 of 29](https://boostmlbb.ru/en/heroes/yve.html)
-4.  [![](/images/heroes/atlas.webp)Atlas5 of 29](https://boostmlbb.ru/en/heroes/atlas.html)
-5.  [![](/images/heroes/diggie.webp)Diggie5 of 29](https://boostmlbb.ru/en/heroes/diggie.html)
-6.  [![](/images/heroes/ixia.webp)Ixia5 of 29](https://boostmlbb.ru/en/heroes/ixia.html)
+3.  [![](/images/heroes/atlas.webp)Atlas5 of 29](https://boostmlbb.ru/en/heroes/atlas.html)
+4.  [![](/images/heroes/ixia.webp)Ixia5 of 29](https://boostmlbb.ru/en/heroes/ixia.html)
+5.  [![](/images/heroes/yve.webp)Yve5 of 29](https://boostmlbb.ru/en/heroes/yve.html)
+6.  [![](/images/heroes/benedetta.webp)Benedetta4 of 29](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -644,7 +644,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Hirara: tier S, 49.5% win rate, banned in 84.2% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 29 November 2026.
+Hirara: tier S, 49.5% win rate, banned in 84.2% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 1 December 2026.
 
 Which of the assassins should a beginner pick?
 
@@ -652,11 +652,11 @@ Zilong, Saber and Alucard are the easiest to play: their difficulty on the in-ga
 
 Which assassins get banned most?
 
-Hirara (84.2%), Nolan (43.1%) and Saber (14.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (84.2%), Nolan (43.6%) and Saber (14.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many assassins are there in Mobile Legends?
 
-29 of 133 heroes as of 29 November 2026. The list has every hero with the Assassin role.
+29 of 133 heroes as of 1 December 2026. The list has every hero with the Assassin role.
 
 Which items do assassins build most often?
 

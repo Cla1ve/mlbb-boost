@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 48.99% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.01% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.8%
+7.6%
 
 Mythical Glory, 7 days
 
@@ -58,13 +58,21 @@ Mythical Glory, 7 days
 -   Crowd Control
 -   Initiator
 
+### Win rate by rank, 30 days
+
+1.  **55.2%**![](/images/ranks/Epic.webp)Epic
+2.  **54.2%**![](/images/ranks/Legend.webp)Legend
+3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -370,7 +378,7 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who counters Atlas
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Atlas counters
 
@@ -423,7 +431,7 @@ Now, Atlas has not only a hard armor, but also a plan. He will break the Injunct
 
 Who counters Atlas in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Lolita, Johnson and Estes.
+Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Lolita, Estes and Johnson.
 
 How do you play Atlas?
 
@@ -431,7 +439,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Even th
 
 What is Atlas’s win rate right now?
 
-48.99% at Mythical Glory over the last 7 days and 50.94% across all ranks over 30 days, as of 29 November 2026.
+49.01% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Atlas play?
 
@@ -439,7 +447,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 17.6% of matches (banned in 7.8%) and wins 49.0%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 17.3% of matches (banned in 7.6%) and wins 49.0%.
 
 What is the best build for Atlas?
 

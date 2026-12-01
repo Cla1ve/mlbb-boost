@@ -1,6 +1,6 @@
 ---
-title: "Лучшие мидеры MLBB: рейтинг на ноябрь 2026 | MLBB Boost"
-description: "Рейтинг мидеров Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Чжусинь, Кимми и Эйдора."
+title: "Лучшие мидеры MLBB: рейтинг на декабрь 2026 | MLBB Boost"
+description: "Рейтинг мидеров Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Чжусинь, Кимми и Эйдора."
 canonical: https://boostmlbb.ru/heroes/best-mid.html
 language: ru
 ---
@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-31 герой · Обновлено 29 ноября
+31 герой · Обновлено 1 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -249,7 +249,7 @@ A
 
 1,4%
 
-3,3%
+3,2%
 
 36,2%
 
@@ -263,7 +263,7 @@ A
 
 1,8%
 
-3,2%
+3,3%
 
 30,0%
 
@@ -289,7 +289,7 @@ B
 
 53,4%
 
-1,3%
+1,4%
 
 4,5%
 
@@ -315,11 +315,11 @@ B
 
 B
 
-52,6%
+52,7%
 
 0,6%
 
-33,3%
+33,6%
 
 9,3%
 
@@ -333,7 +333,7 @@ B
 
 0,8%
 
-8,5%
+8,4%
 
 14,7%
 
@@ -357,7 +357,7 @@ C
 
 B
 
-51,3%
+51,2%
 
 0,1%
 
@@ -375,7 +375,7 @@ C
 
 1,9%
 
-11,2%
+11,3%
 
 3,1%
 
@@ -385,7 +385,7 @@ C
 
 C
 
-53,1%
+53,0%
 
 1,9%
 
@@ -399,9 +399,9 @@ C
 
 C
 
-48,3%
+48,4%
 
-1,1%
+1,2%
 
 2,0%
 
@@ -427,7 +427,7 @@ C
 
 D
 
-48,9%
+49,0%
 
 1,2%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50,5%
+50,6%
 
 1,1%
 
@@ -471,7 +471,7 @@ D
 
 48,5%
 
-1,1%
+1,0%
 
 0,4%
 
@@ -483,11 +483,11 @@ D
 
 D
 
-51,0%
+51,1%
 
 0,8%
 
-0,7%
+0,6%
 
 0,0%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-51,8%
+51,7%
 
 0,3%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-46,2%
+46,3%
 
 0,4%
 
@@ -646,10 +646,10 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/rafaela.webp)Рафаэль54,8%](https://boostmlbb.ru/heroes/rafaela.html)
+1.  [![](/images/heroes/rafaela.webp)Рафаэль54,7%](https://boostmlbb.ru/heroes/rafaela.html)
 2.  [![](/images/heroes/valir.webp)Валир54,3%](https://boostmlbb.ru/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Заск53,3%](https://boostmlbb.ru/heroes/zhask.html)
-4.  [![](/images/heroes/gord.webp)Горд52,8%](https://boostmlbb.ru/heroes/gord.html)
+3.  [![](/images/heroes/zhask.webp)Заск53,4%](https://boostmlbb.ru/heroes/zhask.html)
+4.  [![](/images/heroes/gord.webp)Горд52,7%](https://boostmlbb.ru/heroes/gord.html)
 5.  [![](/images/heroes/cyclops.webp)Циклоп52,4%](https://boostmlbb.ru/heroes/cyclops.html)
 6.  [![](/images/heroes/zetian.webp)Цзэтянь52,1%](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -672,7 +672,7 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,6% побед, бан в 0,5% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 29 ноября 2026 года.
+Чжусинь: тир A, 49,6% побед, бан в 0,5% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 1 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
@@ -680,11 +680,11 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (33,3%), Эйдора (32,6%) и Ангела (11,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (33,6%), Эйдора (32,6%) и Ангела (11,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 
-31 из 133 героев на 29 ноября 2026 года. В списке все, кто играет на средней линии по данным игры.
+31 из 133 героев на 1 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 

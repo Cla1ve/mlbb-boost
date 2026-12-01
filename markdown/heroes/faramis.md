@@ -1,6 +1,6 @@
 ---
 title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,56% побед, тир D."
+description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,58% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№116**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№115**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№27**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№29**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 -   [**№26**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
@@ -59,11 +59,19 @@ D
 -   Защита
 -   Рывок
 
+### Победы по рангам, 30 дней
+
+1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
@@ -330,7 +338,7 @@ D
 
 ### Кто контрит Фарамиса
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ### Кого контрит Фарамис
 
@@ -407,7 +415,7 @@ D
 
 Кто контрит Фарамиса в MLBB?
 
-За последние 30 дней Фарамиса чаще всего обыгрывают Глу, Сан, Ванван, Линг и Карина.
+За последние 30 дней Фарамиса чаще всего обыгрывают Глу, Ванван, Сан, Линг и Карина.
 
 Как играть за Фарамиса?
 
@@ -415,7 +423,7 @@ D
 
 Какой процент побед у Фарамиса сейчас?
 
-50,56% в Мифической славе за последние 7 дней и 50,62% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+50,58% в Мифической славе за последние 7 дней и 50,55% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 
@@ -423,7 +431,7 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 116-е место из 133 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,4%) и выигрывает 50,6%.
+Тир D, 115-е место из 133 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,4%) и выигрывает 50,6%.
 
 Какая сборка на Фарамиса лучшая?
 

@@ -195,6 +195,34 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+V
+
+Booster
+
+VlapTzy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 173⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 193⭐
+
+Классный чувак, быстро и без лишних вопросов выполнил, очень советую.
+
+HeroЛюнокс
+
+Time16ч 26м после оплаты
+
+1 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2324)
+
 D
 
 Booster
@@ -250,34 +278,6 @@ Time12ч 33м после оплаты
 26 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2300)
-
-K
-
-Booster
-
-Kris
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 120⭐
-
-Лучшая, быстро и качественно, спасибо ещё раз)
-
-HeroОбсидия
-
-Time5ч 2м после оплаты
-
-25 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2297)
 
 ## What your hero costs
 

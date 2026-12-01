@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.21% win rate, tier D."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.14% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.2%
+48.1%
 
 Pick rate
 
@@ -58,13 +58,21 @@ Mythical Glory, 7 days
 -   Support
 -   Crowd Control
 
+### Win rate by rank, 30 days
+
+1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+2.  **47.1%**![](/images/ranks/Legend.webp)Legend
+3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Chip[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -340,7 +348,7 @@ Increased the hero's survivability to adapt to the Roaming hero attribute adjust
 
 ### Who counters Chip
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Chip counters
 
@@ -417,7 +425,7 @@ Although it will only reply that it's off duty.
 
 Who counters Chip in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Zilong, Selena, Mathilda and Valentina.
+Over the last 30 days the toughest opponents are Helcurt, Zilong, Valentina, Selena and Mathilda.
 
 How do you play Chip?
 
@@ -425,7 +433,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Stronger 
 
 What is Chip’s win rate right now?
 
-48.21% at Mythical Glory over the last 7 days and 47.64% across all ranks over 30 days, as of 29 November 2026.
+48.14% at Mythical Glory over the last 7 days and 47.66% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Chip play?
 
@@ -433,7 +441,7 @@ Tank and support, played on roam.
 
 Is Chip strong in the current meta?
 
-Tier D, #119 of 133 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.2%) and wins 48.2%.
+Tier D, #119 of 133 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.2%) and wins 48.1%.
 
 What is the best build for Chip?
 

@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.97% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.95% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Charge
 -   Burst
+
+### Win rate by rank, 30 days
+
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Badang[All counters](https://boostmlbb.ru/#draft)
 
@@ -339,7 +347,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-49.97% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 29 November 2026.
+49.95% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Badang play?
 

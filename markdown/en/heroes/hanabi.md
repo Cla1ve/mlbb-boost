@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.55% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.57% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.5%
+51.6%
 
 Pick rate
 
@@ -56,6 +56,14 @@ Mythical Glory, 7 days
 
 -   Finisher
 -   Damage
+
+### Win rate by rank, 30 days
+
+1.  **54.4%**![](/images/ranks/Epic.webp)Epic
+2.  **54.1%**![](/images/ranks/Legend.webp)Legend
+3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
 
@@ -377,7 +385,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Hanabi counters
 
-[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Best teammates for Hanabi
 
@@ -470,7 +478,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-51.55% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 29 November 2026.
+51.57% at Mythical Glory over the last 7 days and 52.80% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -478,7 +486,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.1% of matches (banned in 1.7%) and wins 51.5%.
+Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.2% of matches (banned in 1.7%) and wins 51.6%.
 
 What is the best build for Hanabi?
 

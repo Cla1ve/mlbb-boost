@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,336**reviews on Telegram
+**1,341**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -152,27 +152,25 @@ Verified booster
 
 Client rating
 
-On a hero
+Standard
 
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 62⭐
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 70⭐
 
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 72⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
 
-спасибо 🫶🫶🫶
+Freedom dive
 
-HeroКагура
+Time22ч 18м после оплаты
 
-Time4ч 51м после оплаты
+1 December 2026
 
-30 November 2026
+[Open review](https://t.me/Cla1ve_boost/2328)
 
-[Open review](https://t.me/Cla1ve_boost/2317)
-
-Z
+I
 
 Booster
 
-Zwihsk
+Izy
 
 Verified booster
 
@@ -180,19 +178,19 @@ Verified booster
 
 Client rating
 
-Role
+Standard
 
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 102⭐
 
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 285⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
 
-Я очень доволен бустеров выполнил свою работу, сделал самый большой старик за все время моих заказов чему я благодарен, всем советую
+Рекомендую Хорошо выполнил работу Без сомнений
 
-Time12д 14ч 20м после оплаты
+Time1д 15ч 42м после оплаты
 
-29 November 2026
+1 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2316)
+[Open review](https://t.me/Cla1ve_boost/2327)
 
 K
 

@@ -1,6 +1,6 @@
 ---
 title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 48,99% побед, тир S."
+description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 49,01% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-7,8%
+7,6%
 
 Мифическая слава, 7 дней
 
@@ -58,13 +58,21 @@ S
 -   Массовый контроль
 -   Инициатор
 
+### Победы по рангам, 30 дней
+
+1.  **55,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -370,7 +378,7 @@ S
 
 ### Кто контрит Атласа
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Атлас
 
@@ -423,7 +431,7 @@ S
 
 Кто контрит Атласа в MLBB?
 
-За последние 30 дней Атласа чаще всего обыгрывают Лейла, Пополь и Купа, Лолита, Джонсон и Эстес.
+За последние 30 дней Атласа чаще всего обыгрывают Лейла, Пополь и Купа, Лолита, Эстес и Джонсон.
 
 Как играть за Атласа?
 
@@ -431,7 +439,7 @@ S
 
 Какой процент побед у Атласа сейчас?
 
-48,99% в Мифической славе за последние 7 дней и 50,94% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+49,01% в Мифической славе за последние 7 дней и 50,80% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -439,7 +447,7 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 8-е место из 133 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 17,6% матчей (бан 7,8%) и выигрывает 49,0%.
+Тир S, 8-е место из 133 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 17,3% матчей (бан 7,6%) и выигрывает 49,0%.
 
 Какая сборка на Атласа лучшая?
 

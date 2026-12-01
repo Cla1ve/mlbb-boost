@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,44% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -57,6 +57,14 @@ D
 
 -   Добивание
 -   Рывок
+
+### Победы по рангам, 30 дней
+
+1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **47,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мартиса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -287,7 +295,7 @@ D
 
 ### Кого контрит Мартис
 
-[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Мартис выигрывает чаще
 
@@ -330,7 +338,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-47,44% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+47,43% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 

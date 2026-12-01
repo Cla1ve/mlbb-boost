@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.81% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.85% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.8%
+44.9%
 
 Pick rate
 
@@ -58,13 +58,21 @@ Mythical Glory, 7 days
 -   Chase
 -   Damage
 
+### Win rate by rank, 30 days
+
+1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+2.  **46.8%**![](/images/ranks/Legend.webp)Legend
+3.  **46.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Zilong[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -329,7 +337,7 @@ Improved Zilong's early and mid game combat ability.
 
 ### Who counters Zilong
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ### Who Zilong counters
 
@@ -386,7 +394,7 @@ Driven mad by ambition, Yu Zhong was banished by the Great Dragon. However, he u
 
 Who counters Zilong in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Cici, Diggie, Xavier and Fanny.
+Over the last 30 days the toughest opponents are X.Borg, Cici, Diggie, Fanny and Xavier.
 
 How do you play Zilong?
 
@@ -394,7 +402,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-44.81% at Mythical Glory over the last 7 days and 46.26% across all ranks over 30 days, as of 29 November 2026.
+44.85% at Mythical Glory over the last 7 days and 46.26% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Zilong play?
 
@@ -402,7 +410,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.3%) and wins 44.8%.
+Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.3%) and wins 44.9%.
 
 What is the best build for Zilong?
 

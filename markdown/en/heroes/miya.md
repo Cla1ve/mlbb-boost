@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 49.98% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 49.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -56,6 +56,14 @@ Mythical Glory, 7 days
 
 -   Finisher
 -   Damage
+
+### Win rate by rank, 30 days
+
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Miya[All counters](https://boostmlbb.ru/#draft)
 
@@ -557,7 +565,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-49.98% at Mythical Glory over the last 7 days and 49.66% across all ranks over 30 days, as of 29 November 2026.
+49.96% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Miya play?
 

@@ -1,6 +1,6 @@
 ---
-title: "Лучшие лесники MLBB: рейтинг на ноябрь 2026 | MLBB Boost"
-description: "Рейтинг лесников Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Хирара, Нолан и Аулус."
+title: "Лучшие лесники MLBB: рейтинг на декабрь 2026 | MLBB Boost"
+description: "Рейтинг лесников Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Хирара, Нолан и Аулус."
 canonical: https://boostmlbb.ru/heroes/best-jungle.html
 language: ru
 ---
@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие лесники MLBB
 
-37 героев · Обновлено 29 ноября
+37 героев · Обновлено 1 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-43,1%
+43,6%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-15,2%
+14,3%
 
 [
 
@@ -221,7 +221,7 @@ S
 
 2,3%
 
-43,1%
+43,6%
 
 76,3%
 
@@ -235,7 +235,7 @@ S
 
 0,7%
 
-15,2%
+14,3%
 
 72,4%
 
@@ -249,7 +249,7 @@ S
 
 1,4%
 
-10,0%
+9,8%
 
 67,6%
 
@@ -263,7 +263,7 @@ A
 
 0,9%
 
-8,2%
+8,1%
 
 57,1%
 
@@ -277,7 +277,7 @@ A
 
 0,8%
 
-1,6%
+1,7%
 
 43,1%
 
@@ -305,7 +305,7 @@ B
 
 1,5%
 
-60,3%
+60,6%
 
 0,1%
 
@@ -331,9 +331,9 @@ C
 
 50,8%
 
-0,9%
+0,8%
 
-26,3%
+25,4%
 
 7,9%
 
@@ -343,11 +343,11 @@ C
 
 C
 
-53,7%
+53,6%
 
 0,9%
 
-14,6%
+14,8%
 
 3,4%
 
@@ -413,15 +413,29 @@ D
 
 D
 
-48,9%
+48,7%
 
 0,9%
 
-5,5%
+5,8%
 
 0,1%
 
 17
+
+[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+
+D
+
+49,0%
+
+1,2%
+
+1,9%
+
+0,1%
+
+18
 
 [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
@@ -435,27 +449,13 @@ C
 
 6,7%
 
-18
-
-[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
-
-D
-
-48,9%
-
-1,2%
-
-1,9%
-
-0,1%
-
 19
 
 [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 D
 
-48,0%
+47,9%
 
 0,8%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-49,2%
+49,1%
 
 0,8%
 
@@ -605,20 +605,6 @@ D
 
 30
 
-[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
-
-D
-
-49,4%
-
-0,4%
-
-0,1%
-
-0,0%
-
-31
-
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 D
@@ -631,19 +617,33 @@ D
 
 —
 
-32
+31
 
 [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 D
 
-45,9%
+46,0%
 
 0,1%
 
 0,1%
 
 1,0%
+
+32
+
+[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+
+D
+
+49,4%
+
+0,4%
+
+0,1%
+
+0,0%
 
 33
 
@@ -665,7 +665,7 @@ D
 
 D
 
-49,1%
+49,3%
 
 0,3%
 
@@ -707,7 +707,7 @@ D
 
 D
 
-45,0%
+45,1%
 
 0,3%
 
@@ -730,12 +730,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/ling.webp)Линг53,4%](https://boostmlbb.ru/heroes/ling.html)
-2.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-3.  [![](/images/heroes/aulus.webp)Аулус52,6%](https://boostmlbb.ru/heroes/aulus.html)
-4.  [![](/images/heroes/natalia.webp)Наталья52,0%](https://boostmlbb.ru/heroes/natalia.html)
+1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
+2.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+3.  [![](/images/heroes/aulus.webp)Аулус52,5%](https://boostmlbb.ru/heroes/aulus.html)
+4.  [![](/images/heroes/natalia.webp)Наталья52,1%](https://boostmlbb.ru/heroes/natalia.html)
 5.  [![](/images/heroes/bane.webp)Бэйн51,5%](https://boostmlbb.ru/heroes/bane.html)
-6.  [![](/images/heroes/lukas.webp)Лукас51,1%](https://boostmlbb.ru/heroes/lukas.html)
+6.  [![](/images/heroes/lukas.webp)Лукас50,9%](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Кто обыгрывает лесников
 
@@ -744,9 +744,9 @@ D
 1.  [![](/images/heroes/x-borg.webp)Икс.Борг10 из 37](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья9 из 37](https://boostmlbb.ru/heroes/natalia.html)
 3.  [![](/images/heroes/saber.webp)Сабер8 из 37](https://boostmlbb.ru/heroes/saber.html)
-4.  [![](/images/heroes/yve.webp)Ив7 из 37](https://boostmlbb.ru/heroes/yve.html)
+4.  [![](/images/heroes/yve.webp)Ив6 из 37](https://boostmlbb.ru/heroes/yve.html)
 5.  [![](/images/heroes/alice.webp)Алиса5 из 37](https://boostmlbb.ru/heroes/alice.html)
-6.  [![](/images/heroes/diggie.webp)Дигги5 из 37](https://boostmlbb.ru/heroes/diggie.html)
+6.  [![](/images/heroes/gloo.webp)Глу5 из 37](https://boostmlbb.ru/heroes/gloo.html)
 
 **Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
@@ -756,7 +756,7 @@ D
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 49,5% побед, бан в 84,2% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 29 ноября 2026 года.
+Хирара: тир S, 49,5% побед, бан в 84,2% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 1 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -764,11 +764,11 @@ D
 
 Каких лесников чаще всего банят?
 
-Хирара (84,2%), Сан (60,3%) и Нолан (43,1%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (84,2%), Сан (60,6%) и Нолан (43,6%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько лесников в Mobile Legends?
 
-37 из 133 героев на 29 ноября 2026 года. В списке все, кто играет в лесу по данным игры.
+37 из 133 героев на 1 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
 
 Какие предметы чаще всего собирают на лесниках?
 

@@ -58,12 +58,20 @@ C
 -   Рывок
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -378,7 +386,7 @@ C
 
 ### Кто контрит Арлотта
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Кого контрит Арлотт
 
@@ -485,7 +493,7 @@ C
 
 Кто контрит Арлотта в MLBB?
 
-За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Чжусинь, Натан и Кимми.
+За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Натан, Чжусинь и Кимми.
 
 Как играть за Арлотта?
 
@@ -493,7 +501,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-48,00% в Мифической славе за последние 7 дней и 47,46% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+48,00% в Мифической славе за последние 7 дней и 47,48% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -501,7 +509,7 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 60-е место из 133 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,0%) и выигрывает 48,0%.
+Тир C, 60-е место из 133 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 1,0%) и выигрывает 48,0%.
 
 Какая сборка на Арлотта лучшая?
 

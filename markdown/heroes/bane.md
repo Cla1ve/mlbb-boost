@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,52% побед, тир D."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,47% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -71,8 +71,8 @@ D
 
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -301,7 +301,7 @@ D
 
 ### Кто контрит Бэйна
 
-[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Бэйн
 
@@ -364,7 +364,7 @@ D
 
 Кто контрит Бэйна в MLBB?
 
-За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Баксий, Хуфра, Одетта и Белерик.
+За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Баксий, Одетта, Хуфра и Белерик.
 
 Как играть за Бэйна?
 
@@ -372,7 +372,7 @@ D
 
 Какой процент побед у Бэйна сейчас?
 
-51,52% в Мифической славе за последние 7 дней и 51,60% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+51,47% в Мифической славе за последние 7 дней и 51,58% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 
@@ -380,7 +380,7 @@ D
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир D, 111-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,5%.
+Тир D, 111-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,1%) и выигрывает 51,5%.
 
 Какая сборка на Бэйна лучшая?
 

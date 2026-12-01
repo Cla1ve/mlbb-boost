@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.01% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-1.0%
+1.1%
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#64**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -56,6 +56,14 @@ Mythical Glory, 7 days
 
 -   Burst
 -   Finisher
+
+### Win rate by rank, 30 days
+
+1.  **43.2%**![](/images/ranks/Epic.webp)Epic
+2.  **41.7%**![](/images/ranks/Legend.webp)Legend
+3.  **41.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
 
@@ -366,7 +374,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.01% at Mythical Glory over the last 7 days and 42.92% across all ranks over 30 days, as of 29 November 2026.
+44.02% at Mythical Glory over the last 7 days and 42.90% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Granger play?
 
@@ -374,7 +382,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #66 of 133 heroes and #13 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 1.0%) and wins 44.0%.
+Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 1.1%) and wins 44.0%.
 
 What is the best build for Granger?
 

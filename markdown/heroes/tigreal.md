@@ -1,6 +1,6 @@
 ---
 title: "Тигрил MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,16% побед, тир D."
+description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,14% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/tigreal.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,2%
+45,1%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-5,2%
+5,3%
 
 Мифическая слава, 7 дней
 
--   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№23**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -56,6 +56,14 @@ D
 -   Сложность**10**
 
 -   Массовый контроль
+
+### Победы по рангам, 30 дней
+
+1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тигрила[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -306,7 +314,7 @@ D
 
 ### Кого контрит Тигрил
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ### С кем Тигрил выигрывает чаще
 
@@ -363,7 +371,7 @@ D
 
 Какой процент побед у Тигрила сейчас?
 
-45,16% в Мифической славе за последние 7 дней и 45,35% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+45,14% в Мифической славе за последние 7 дней и 45,39% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Тигрила?
 
@@ -371,7 +379,7 @@ D
 
 Стоит ли брать Тигрила в текущей мете?
 
-Тир D, 99-е место из 133 героев и 17-е среди танков. В турнирах за последний месяц Тигрила берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 22,0% матчей (бан 5,2%) и выигрывает 45,2%.
+Тир D, 98-е место из 133 героев и 17-е среди танков. В турнирах за последний месяц Тигрила берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 22,2% матчей (бан 5,3%) и выигрывает 45,1%.
 
 Какая сборка на Тигрила лучшая?
 

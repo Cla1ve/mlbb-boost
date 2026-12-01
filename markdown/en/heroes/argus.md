@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.41% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.45% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-57.4%
+57.5%
 
 Pick rate
 
@@ -61,14 +61,14 @@ Mythical Glory, 7 days
 
 1.  **55.4%**![](/images/ranks/Epic.webp)Epic
 2.  **56.7%**![](/images/ranks/Legend.webp)Legend
-3.  **57.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **56.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **57.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Argus[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
@@ -405,7 +405,7 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who counters Argus
 
-[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ### Who Argus counters
 
@@ -490,7 +490,7 @@ Now, he’s Argus: the only Dark Angel in this world.
 
 Who counters Argus in MLBB?
 
-Over the last 30 days the toughest opponents are Karrie, Lunox, Helcurt, Saber and Guinevere.
+Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Saber and Guinevere.
 
 How do you play Argus?
 
@@ -498,7 +498,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.41% at Mythical Glory over the last 7 days and 56.94% across all ranks over 30 days, as of 29 November 2026.
+57.45% at Mythical Glory over the last 7 days and 56.99% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Argus play?
 
@@ -506,7 +506,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 0.7%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 0.7%) and wins 57.5%.
 
 What is the best build for Argus?
 

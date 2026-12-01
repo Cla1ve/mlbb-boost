@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 43.05% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 43.03% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.6%
+1.7%
 
 Mythical Glory, 7 days
 
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Chase
 -   Finisher
+
+### Win rate by rank, 30 days
+
+1.  **45.1%**![](/images/ranks/Epic.webp)Epic
+2.  **43.4%**![](/images/ranks/Legend.webp)Legend
+3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **42.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
@@ -428,7 +436,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-43.05% at Mythical Glory over the last 7 days and 42.79% across all ranks over 30 days, as of 29 November 2026.
+43.03% at Mythical Glory over the last 7 days and 42.83% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Fanny play?
 
@@ -436,7 +444,7 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 1.6%) and wins 43.0%.
+Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 1.7%) and wins 43.0%.
 
 What is the best build for Fanny?
 

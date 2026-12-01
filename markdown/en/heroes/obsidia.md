@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.46% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.42% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.5%
+52.4%
 
 Pick rate
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.6%**![](/images/ranks/Legend.webp)Legend
+1.  **51.6%**![](/images/ranks/Epic.webp)Epic
+2.  **52.5%**![](/images/ranks/Legend.webp)Legend
 3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -506,7 +506,7 @@ Level "Phantom Shadowmeld" first and take the ultimate whenever it is available.
 
 What is Obsidia’s win rate right now?
 
-52.46% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 29 November 2026.
+52.42% at Mythical Glory over the last 7 days and 53.01% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -514,7 +514,7 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.3% of matches (banned in 66.3%) and wins 52.5%.
+Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.2% of matches (banned in 66.3%) and wins 52.4%.
 
 What is the best build for Obsidia?
 

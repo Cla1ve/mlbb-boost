@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 48.85% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 48.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.9%
+48.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.5%
+5.8%
 
 Mythical Glory, 7 days
 
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Finisher
 -   Magic Damage
+
+### Win rate by rank, 30 days
+
+1.  **50.3%**![](/images/ranks/Epic.webp)Epic
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karina[All counters](https://boostmlbb.ru/#draft)
 
@@ -372,7 +380,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-48.85% at Mythical Glory over the last 7 days and 48.88% across all ranks over 30 days, as of 29 November 2026.
+48.74% at Mythical Glory over the last 7 days and 48.95% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Karina play?
 
@@ -380,7 +388,7 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #69 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.5% of matches (banned in 5.5%) and wins 48.9%.
+Tier D, #69 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 5.8%) and wins 48.7%.
 
 What is the best build for Karina?
 

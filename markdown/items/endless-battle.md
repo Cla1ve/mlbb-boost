@@ -62,8 +62,8 @@ Endless Battle
 -   [![](/images/heroes/aldous.webp)Алдос59,2%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/martis.webp)Мартис51,2%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн53,0%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
 -   [![](/images/heroes/yin.webp)Инь57,7%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот49,8%](https://boostmlbb.ru/heroes/lancelot.html#build)
 
 ## История

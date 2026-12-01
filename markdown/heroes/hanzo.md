@@ -58,6 +58,14 @@ D
 -   Поук
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
@@ -384,7 +392,7 @@ D
 
 ### Кого контрит Ханзо
 
-[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Ханзо выигрывает чаще
 
@@ -463,7 +471,7 @@ D
 
 Какой процент побед у Ханзо сейчас?
 
-49,25% в Мифической славе за последние 7 дней и 49,89% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+49,25% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 

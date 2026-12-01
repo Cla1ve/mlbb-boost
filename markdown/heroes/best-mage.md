@@ -1,6 +1,6 @@
 ---
-title: "Лучшие маги MLBB: рейтинг на ноябрь 2026 | MLBB Boost"
-description: "Рейтинг магов Mobile Legends на ноябрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Эсмеральда, Чжусинь и Алиса."
+title: "Лучшие маги MLBB: рейтинг на декабрь 2026 | MLBB Boost"
+description: "Рейтинг магов Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Эсмеральда, Чжусинь и Алиса."
 canonical: https://boostmlbb.ru/heroes/best-mage.html
 language: ru
 ---
@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие маги MLBB
 
-32 героя · Обновлено 29 ноября
+32 героя · Обновлено 1 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди магов сейчас лидируют Эсмеральда, Чжусинь и Алиса. Эсмеральда: 46,7% побед и бан в 1,4% матчей Мифической славы за 7 дней. В списке 32 героя, из них 8 в тире S или A.
+Среди магов сейчас лидируют Эсмеральда, Чжусинь и Алиса. Эсмеральда: 46,8% побед и бан в 1,4% матчей Мифической славы за 7 дней. В списке 32 героя, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-46,7%
+46,8%
 
 Выбор
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-8,2%
+8,1%
 
 [
 
@@ -203,7 +203,7 @@ A
 
 S
 
-46,7%
+46,8%
 
 0,9%
 
@@ -235,7 +235,7 @@ A
 
 0,9%
 
-8,2%
+8,1%
 
 57,1%
 
@@ -277,7 +277,7 @@ A
 
 1,4%
 
-3,3%
+3,2%
 
 36,2%
 
@@ -291,7 +291,7 @@ A
 
 1,8%
 
-3,2%
+3,3%
 
 30,0%
 
@@ -317,7 +317,7 @@ B
 
 53,4%
 
-1,3%
+1,4%
 
 4,5%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-51,3%
+51,2%
 
 0,1%
 
@@ -385,7 +385,7 @@ B
 
 C
 
-53,1%
+53,0%
 
 1,9%
 
@@ -413,9 +413,9 @@ C
 
 C
 
-48,3%
+48,4%
 
-1,1%
+1,2%
 
 2,0%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50,5%
+50,6%
 
 1,1%
 
@@ -471,7 +471,7 @@ D
 
 48,5%
 
-1,1%
+1,0%
 
 0,4%
 
@@ -483,11 +483,11 @@ D
 
 D
 
-51,0%
+51,1%
 
 0,8%
 
-0,7%
+0,6%
 
 0,0%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-51,8%
+51,7%
 
 0,3%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-46,2%
+46,3%
 
 0,4%
 
@@ -661,8 +661,8 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/valir.webp)Валир54,3%](https://boostmlbb.ru/heroes/valir.html)
-2.  [![](/images/heroes/zhask.webp)Заск53,3%](https://boostmlbb.ru/heroes/zhask.html)
-3.  [![](/images/heroes/gord.webp)Горд52,8%](https://boostmlbb.ru/heroes/gord.html)
+2.  [![](/images/heroes/zhask.webp)Заск53,4%](https://boostmlbb.ru/heroes/zhask.html)
+3.  [![](/images/heroes/gord.webp)Горд52,7%](https://boostmlbb.ru/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Циклоп52,4%](https://boostmlbb.ru/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Цзэтянь52,1%](https://boostmlbb.ru/heroes/zetian.html)
 6.  [![](/images/heroes/bane.webp)Бэйн51,5%](https://boostmlbb.ru/heroes/bane.html)
@@ -686,7 +686,7 @@ D
 
 Кто лучший маг в MLBB сейчас?
 
-Эсмеральда: тир S, 46,7% побед, бан в 1,4% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 29 ноября 2026 года.
+Эсмеральда: тир S, 46,8% побед, бан в 1,4% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 1 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -694,11 +694,11 @@ D
 
 Каких магов чаще всего банят?
 
-Эйдора (32,6%), Алиса (8,2%) и Валир (4,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эйдора (32,6%), Алиса (8,1%) и Валир (4,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 
-32 из 133 героев на 29 ноября 2026 года. В списке все герои роли «Маг».
+32 из 133 героев на 1 декабря 2026 года. В списке все герои роли «Маг».
 
 Какие предметы чаще всего собирают на магах?
 

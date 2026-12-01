@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.44% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.41% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#113**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#112**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#27**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Guard
 -   Crowd Control
+
+### Win rate by rank, 30 days
+
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Akai[All counters](https://boostmlbb.ru/#draft)
 
@@ -440,7 +448,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.44% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 29 November 2026.
+49.41% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Akai play?
 
@@ -448,7 +456,7 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #113 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.7%) and wins 49.4%.
+Tier D, #112 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.7%) and wins 49.4%.
 
 What is the best build for Akai?
 

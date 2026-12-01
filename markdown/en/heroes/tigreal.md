@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.16% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.14% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.2%
+45.1%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-5.2%
+5.3%
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#23**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -56,6 +56,14 @@ Mythical Glory, 7 days
 -   Difficulty**10**
 
 -   Crowd Control
+
+### Win rate by rank, 30 days
+
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **46.3%**![](/images/ranks/Legend.webp)Legend
+3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Tigreal[All counters](https://boostmlbb.ru/#draft)
 
@@ -306,7 +314,7 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 ### Who Tigreal counters
 
-[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
+[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ### Best teammates for Tigreal
 
@@ -363,7 +371,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.16% at Mythical Glory over the last 7 days and 45.35% across all ranks over 30 days, as of 29 November 2026.
+45.14% at Mythical Glory over the last 7 days and 45.39% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -371,7 +379,7 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #99 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.0% of matches (banned in 5.2%) and wins 45.2%.
+Tier D, #98 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.2% of matches (banned in 5.3%) and wins 45.1%.
 
 What is the best build for Tigreal?
 

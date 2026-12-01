@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 49.91% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 49.93% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -56,6 +56,14 @@ Mythical Glory, 7 days
 
 -   Burst
 -   Finisher
+
+### Win rate by rank, 30 days
+
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Brody[All counters](https://boostmlbb.ru/#draft)
 
@@ -385,10 +393,6 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 [![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
-### Who Brody counters
-
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
 ### Best teammates for Brody
 
 Win rate gain with this hero on the team, 30 days.
@@ -490,7 +494,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-49.91% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 29 November 2026.
+49.93% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Brody play?
 

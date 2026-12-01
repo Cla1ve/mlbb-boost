@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.61% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.62% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -57,6 +57,14 @@ Mythical Glory, 7 days
 
 -   Charge
 -   Burst
+
+### Win rate by rank, 30 days
+
+1.  **47.5%**![](/images/ranks/Epic.webp)Epic
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Jawhead[All counters](https://boostmlbb.ru/#draft)
 
@@ -338,7 +346,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.61% at Mythical Glory over the last 7 days and 47.92% across all ranks over 30 days, as of 29 November 2026.
+47.62% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Jawhead play?
 

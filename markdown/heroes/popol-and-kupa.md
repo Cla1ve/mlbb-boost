@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 49,15% побед, тир D."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 49,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,1%
+49,3%
 
 Выбор
 
@@ -58,13 +58,21 @@ D
 -   Контроль
 -   Разрушительный урон
 
+### Победы по рангам, 30 дней
+
+1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -375,7 +383,7 @@ D
 
 ### Кто контрит Пополя и Купу
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Кого контрит Пополь и Купа
 
@@ -444,7 +452,7 @@ D
 
 Кто контрит Пополя и Купу в MLBB?
 
-За последние 30 дней Пополя и Купу чаще всего обыгрывают Кусака, Харли, Чан'Э, Зилонг и Лесли.
+За последние 30 дней Пополя и Купу чаще всего обыгрывают Кусака, Харли, Чан'Э, Лесли и Зилонг.
 
 Как играть за Пополя и Купу?
 
@@ -452,7 +460,7 @@ D
 
 Какой процент побед у Пополя и Купы сейчас?
 
-49,15% в Мифической славе за последние 7 дней и 51,25% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+49,29% в Мифической славе за последние 7 дней и 50,97% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -460,7 +468,7 @@ D
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир D, 120-е место из 133 героев и 21-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,5%) и выигрывает 49,1%.
+Тир D, 120-е место из 133 героев и 21-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,5%) и выигрывает 49,3%.
 
 Какая сборка на Пополя и Купу лучшая?
 

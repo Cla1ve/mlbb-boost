@@ -58,6 +58,14 @@ Mythical Glory, 7 days
 -   Chase
 -   Burst
 
+### Win rate by rank, 30 days
+
+1.  **45.5%**![](/images/ranks/Epic.webp)Epic
+2.  **44.2%**![](/images/ranks/Legend.webp)Legend
+3.  **43.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **42.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
@@ -383,7 +391,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-42.21% at Mythical Glory over the last 7 days and 43.02% across all ranks over 30 days, as of 29 November 2026.
+42.21% at Mythical Glory over the last 7 days and 42.99% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Lancelot play?
 

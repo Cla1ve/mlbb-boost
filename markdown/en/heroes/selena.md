@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.2%
 
 Mythical Glory, 7 days
 
@@ -58,6 +58,14 @@ Mythical Glory, 7 days
 
 -   Initiator
 -   Finisher
+
+### Win rate by rank, 30 days
+
+1.  **50.7%**![](/images/ranks/Epic.webp)Epic
+2.  **49.3%**![](/images/ranks/Legend.webp)Legend
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Selena[All counters](https://boostmlbb.ru/#draft)
 
@@ -375,7 +383,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Stron
 
 What is Selena’s win rate right now?
 
-48.36% at Mythical Glory over the last 7 days and 48.50% across all ranks over 30 days, as of 29 November 2026.
+48.36% at Mythical Glory over the last 7 days and 48.56% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Selena play?
 
@@ -383,7 +391,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 3.3%) and wins 48.4%.
+Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 3.2%) and wins 48.4%.
 
 What is the best build for Selena?
 

@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.41% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.40% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#112**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#30**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#25**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#117**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,6 +58,14 @@ Mythical Glory, 7 days
 
 -   Chase
 -   Damage
+
+### Win rate by rank, 30 days
+
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alucard[All counters](https://boostmlbb.ru/#draft)
 
@@ -354,7 +362,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-49.41% at Mythical Glory over the last 7 days and 49.02% across all ranks over 30 days, as of 29 November 2026.
+49.40% at Mythical Glory over the last 7 days and 49.06% across all ranks over 30 days, as of 1 December 2026.
 
 What role and lane does Alucard play?
 
@@ -362,7 +370,7 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #112 of 133 heroes and #39 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.1%) and wins 49.4%.
+Tier D, #117 of 133 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.1%) and wins 49.4%.
 
 What is the best build for Alucard?
 

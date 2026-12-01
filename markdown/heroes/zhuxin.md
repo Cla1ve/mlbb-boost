@@ -58,6 +58,14 @@ A
 -   Урон
 -   Массовый контроль
 
+### Победы по рангам, 30 дней
+
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
@@ -353,7 +361,7 @@ A
 
 ### Кого контрит Чжусинь
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### С кем Чжусинь выигрывает чаще
 
@@ -448,7 +456,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,64% в Мифической славе за последние 7 дней и 49,35% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+49,64% в Мифической славе за последние 7 дней и 49,29% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 

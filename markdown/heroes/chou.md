@@ -1,6 +1,6 @@
 ---
 title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,63% побед, тир B."
+description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,61% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
 ---
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№42**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№12**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -58,13 +58,21 @@ B
 -   Преследование
 -   Контроль
 
+### Победы по рангам, 30 дней
+
+1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+
 ### Кто контрит Чу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -356,7 +364,7 @@ B
 
 ### Кто контрит Чу
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Чу выигрывает чаще
 
@@ -391,7 +399,7 @@ B
 
 Кто контрит Чу в MLBB?
 
-За последние 30 дней Чу чаще всего обыгрывают Икс.Борг, Фанни, Беатрис, Иксия и Бенедетта.
+За последние 30 дней Чу чаще всего обыгрывают Икс.Борг, Фанни, Беатрис, Иксия и Наталья.
 
 Как играть за Чу?
 
@@ -399,7 +407,7 @@ B
 
 Какой процент побед у Чу сейчас?
 
-44,63% в Мифической славе за последние 7 дней и 45,05% на всех рангах за 30 дней, данные на 29 ноября 2026 года.
+44,61% в Мифической славе за последние 7 дней и 45,02% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
 
 Какая роль и линия у Чу?
 
@@ -407,7 +415,7 @@ B
 
 Стоит ли брать Чу в текущей мете?
 
-Тир B, 43-е место из 133 героев и 15-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 16,1% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 1,9%) и выигрывает 44,6%.
+Тир B, 42-е место из 133 героев и 14-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 16,1% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 1,9%) и выигрывает 44,6%.
 
 Какая сборка на Чу лучшая?
 
