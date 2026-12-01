@@ -170,7 +170,11 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
   // "ноябрь 2026" / "November 2026": the month of the statistics, for the meta title.
   const MONTHS_RU_NOM = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
   const persons = n => `${n} ${n % 10 === 1 && n % 100 !== 11 ? 'персонаж' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'персонажа' : 'персонажей'}`;
-  const metaMonth = lang => lang === 'en' ? `${MONTHS_EN[month - 1]} ${year}` : `${MONTHS_RU_NOM[month - 1]} ${year}`;
+  // The tier is recounted daily from tournaments (pro-meta.json), while MOONTON's ranked stats can stay a few days old:
+  // the title takes the month of the fresher of the two (Moscow date), so on 1 December it no longer says "ноябрь".
+  const proDay = data.proUpdated ? new Date(Date.parse(data.proUpdated) + 3 * 3600e3).toISOString().slice(0, 10) : '';
+  const [metaYear, metaMon] = dayOf(proDay > statsStamp.slice(0, 10) ? proDay : statsStamp);
+  const metaMonth = lang => lang === 'en' ? `${MONTHS_EN[metaMon - 1]} ${metaYear}` : `${MONTHS_RU_NOM[metaMon - 1]} ${metaYear}`;
   const shortDate = lang => lang === 'en' ? `${day} ${MONTHS_EN[month - 1]}` : `${day} ${MONTHS_RU[month - 1]}`;
   const statsDay = statsStamp.slice(0, 10);
   const updated = statsDay > UPDATED ? statsDay : UPDATED;

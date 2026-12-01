@@ -1,13 +1,13 @@
 ---
-title: "MLBB tier list and meta for November 2026: all 133 heroes | MLBB Boost"
-description: "Mobile Legends meta for November 2026: who gets picked and banned at tournaments and in Mythical Glory. Tier list of all 133 heroes by lane, who moved this week, builds and counters."
+title: "MLBB tier list and meta for December 2026: all 133 heroes | MLBB Boost"
+description: "Mobile Legends meta for December 2026: who gets picked and banned at tournaments and in Mythical Glory. Tier list of all 133 heroes by lane, who moved this week, builds and counters."
 canonical: https://boostmlbb.ru/en/heroes/
 language: en
 ---
 
 # MLBB tier list and meta
 
-Meta for November 2026 · 133 heroes · Updated 29 November
+Meta for December 2026 · 133 heroes · Updated 29 November
 
 Find a hero
 

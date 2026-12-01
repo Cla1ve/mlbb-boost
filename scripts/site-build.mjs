@@ -34,7 +34,7 @@ const config = JSON.parse(await read('content/seo-pages.json'));
 const heroesData = JSON.parse(await read('content/heroes.json'));
 // Professional draft statistics (scripts/pro-meta.mjs) feed the tier calculation; the pages still build without them.
 const proMeta = await read('content/pro-meta.json').then(JSON.parse).catch(() => null);
-if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[hero.slug]; heroesData.heroes.proGames = proMeta.games; }
+if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[hero.slug]; heroesData.heroes.proGames = proMeta.games; heroesData.proUpdated = proMeta.updated; }
 // Tiers keep a margin at the edges against the previous day's snapshot (scripts/tier-history.mjs).
 {
   const history = await read('content/tier-history.json').then(JSON.parse).catch(() => null);
