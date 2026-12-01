@@ -156,3 +156,15 @@
 .nickname-guide__icon { display: grid; place-items: center; width: 40px; font-size: 1.4rem; }
 .nickname-guide__rank { width: 40px; height: 40px; object-fit: contain; }
 @media (max-width: 720px) { .nickname-guide { grid-template-columns: minmax(0, 1fr); } }
+
+/* The price card stands out like the price blocks elsewhere: green frame, teal ground, a real button (01.12.2026). */
+.nickname-guide a[data-rank-offer] { grid-template-columns: 40px minmax(0, 1fr) auto; border-color: var(--j-accent); background: #0e2c2c; }
+.nickname-guide a[data-rank-offer]:is(:hover, :focus-visible) { border-color: var(--j-accent); background: #113534; }
+.nickname-guide a[data-rank-offer] strong { color: #fff; }
+.nickname-guide a[data-rank-offer] small { color: #c3d0dc; }
+.nickname-guide__btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 10px; background: var(--j-accent); color: var(--j-accent-ink); font-size: .9375rem; font-weight: 650; white-space: nowrap; }
+.nickname-guide a[data-rank-offer]:hover .nickname-guide__btn { background: #5cf0b6; }
+@media (max-width: 720px) {
+  .nickname-guide a[data-rank-offer] { grid-template-columns: 40px minmax(0, 1fr); }
+  .nickname-guide__btn { grid-column: 1 / -1; width: 100%; }
+}

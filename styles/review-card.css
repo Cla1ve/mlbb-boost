@@ -565,3 +565,7 @@
 }
 .review-card.rc-static { opacity: 1; transform: none; }
 .review-card.rc-static:hover { transform: translateY(-3px); }
+
+/* Rank icon before the rank name (01.12.2026). */
+.rc-route-rank .rc-rank-icon { flex: none; width: 24px; height: 24px; margin-right: 6px; object-fit: contain; vertical-align: middle; }
+.rc-route-rank:has(.rc-rank-icon) { display: inline-flex; align-items: center; }

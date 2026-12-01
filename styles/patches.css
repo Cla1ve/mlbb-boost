@@ -270,3 +270,13 @@ a.pt-who:hover b, .pt-who b a:hover { color: var(--arena-accent); }
   .pt-server-card:hover, .pt-row-link:hover, .pt-pager a:hover, .pt-verdict a:hover, .pt-catch__list a:hover { transform: none; }
   .pt-server-card:hover .pt-server-card__art img { transform: none; }
 }
+
+/* Phones: heroes in two even columns instead of one chip per row (01.12.2026). */
+@media (max-width: 640px) {
+  .pt-verdict ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .pt-verdict a { display: grid; grid-template-columns: 36px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 8px; row-gap: 0; align-items: center; width: 100%; min-width: 0; padding: 4px 10px 4px 4px; border-radius: 14px; box-sizing: border-box; }
+  .pt-verdict a img { grid-row: 1 / 3; }
+  .pt-verdict a span { min-width: 0; font-size: .875rem; line-height: 1.2; overflow-wrap: anywhere; }
+  .pt-verdict a small { line-height: 1.2; }
+  .pt-verdict a.pt-jump { grid-column: 1 / -1; }
+}

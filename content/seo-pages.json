@@ -73,16 +73,12 @@
   },
   "blocks": {
     "index.html": {
-      "ru": "<section class=\"order-guide\" aria-labelledby=\"how-to-order\"><div class=\"container\"><div class=\"order-guide-header\"><div><span class=\"order-guide-label\">НАЧАТЬ ЗАКАЗ</span><h2 id=\"how-to-order\">Как заказать буст</h2><p>Выберите формат, узнайте цену и согласуйте удобное время.</p></div></div><ol class=\"order-steps\"><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-gamepad\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">01</span></div><h3>Выберите формат</h3><p>Буст ранга, пати, роль или герой — найдите услугу под вашу цель.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-calculator\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">02</span></div><h3>Узнайте стоимость</h3><p>Укажите текущий и желаемый ранги. Калькулятор покажет сумму заказа.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-paper-plane\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">03</span></div><h3>Оформите заказ</h3><p>Откройте Telegram-бота, согласуйте заказ и удобное время начала.</p></li></ol><div class=\"order-guide-footer\" data-rank-offer=\"home\"><a href=\"/order.html\">Рассчитать стоимость буста<i class=\"fas fa-arrow-right\" aria-hidden=\"true\"></i></a><a class=\"order-guide-bot\" href=\"https://t.me/cla1ve_boost_bot?start=site\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"fab fa-telegram\" aria-hidden=\"true\"></i>Открыть Telegram-бота</a></div></div></section>",
-      "en": "<section class=\"order-guide\" aria-labelledby=\"how-to-order\"><div class=\"container\"><div class=\"order-guide-header\"><div><span class=\"order-guide-label\">GET STARTED</span><h2 id=\"how-to-order\">How to order a boost</h2><p>Choose a format, check the price and arrange a convenient time.</p></div></div><ol class=\"order-steps\"><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-gamepad\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">01</span></div><h3>Choose your format</h3><p>Rank boost, party play, a preferred role or hero. Find the option that suits your goal.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-calculator\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">02</span></div><h3>Check the price</h3><p>Enter your current and target ranks. The calculator will show your order estimate.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-paper-plane\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">03</span></div><h3>Place your order</h3><p>Open the Telegram bot to arrange your order and confirm the start time.</p></li></ol><div class=\"order-guide-footer\" data-rank-offer=\"home\"><a href=\"/en/order.html\">Calculate boost price<i class=\"fas fa-arrow-right\" aria-hidden=\"true\"></i></a><a class=\"order-guide-bot\" href=\"https://t.me/Cla1ve\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"fab fa-telegram\" aria-hidden=\"true\"></i>Message us on Telegram</a></div></div></section>"
+      "ru": "<section class=\"order-guide\" aria-labelledby=\"how-to-order\"><div class=\"container\"><div class=\"order-guide-header\"><div><span class=\"order-guide-label\">НАЧАТЬ ЗАКАЗ</span><h2 id=\"how-to-order\">Как заказать буст</h2><p>Выберите формат, узнайте цену и согласуйте удобное время.</p></div></div><ol class=\"order-steps\"><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-gamepad\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">01</span></div><h3>Выберите формат</h3><p>Буст ранга, пати, роль или герой — найдите услугу под вашу цель.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-calculator\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">02</span></div><h3>Узнайте стоимость</h3><p>Укажите текущий и желаемый ранги. Калькулятор покажет сумму заказа.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-paper-plane\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">03</span></div><h3>Оформите заказ</h3><p>Откройте Telegram-бота, согласуйте заказ и удобное время начала.</p></li></ol><div class=\"order-guide-footer\" data-rank-offer=\"home\"><a href=\"/order.html\"><i class=\"fas fa-calculator\" aria-hidden=\"true\"></i>Рассчитать стоимость буста</a><a class=\"order-guide-bot\" href=\"https://t.me/cla1ve_boost_bot?start=site\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"fab fa-telegram\" aria-hidden=\"true\"></i>Открыть Telegram-бота</a></div></div></section>",
+      "en": "<section class=\"order-guide\" aria-labelledby=\"how-to-order\"><div class=\"container\"><div class=\"order-guide-header\"><div><span class=\"order-guide-label\">GET STARTED</span><h2 id=\"how-to-order\">How to order a boost</h2><p>Choose a format, check the price and arrange a convenient time.</p></div></div><ol class=\"order-steps\"><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-gamepad\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">01</span></div><h3>Choose your format</h3><p>Rank boost, party play, a preferred role or hero. Find the option that suits your goal.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-calculator\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">02</span></div><h3>Check the price</h3><p>Enter your current and target ranks. The calculator will show your order estimate.</p></li><li><div class=\"order-step-top\"><span class=\"order-step-icon\"><i class=\"fas fa-paper-plane\" aria-hidden=\"true\"></i></span><span class=\"order-step-number\" aria-hidden=\"true\">03</span></div><h3>Place your order</h3><p>Open the Telegram bot to arrange your order and confirm the start time.</p></li></ol><div class=\"order-guide-footer\" data-rank-offer=\"home\"><a href=\"/en/order.html\"><i class=\"fas fa-calculator\" aria-hidden=\"true\"></i>Calculate boost price</a><a class=\"order-guide-bot\" href=\"https://t.me/Cla1ve\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"fab fa-telegram\" aria-hidden=\"true\"></i>Message us on Telegram</a></div></div></section>"
     },
     "about.html": {
       "ru": "<section class=\"seo-section about-numbers\" aria-labelledby=\"about-numbers\"><div class=\"container\"><span class=\"guide-hub__label\">Сервис в цифрах</span><h2 id=\"about-numbers\">BOOST MLBB с ноября 2025 года</h2><p class=\"lp-intro\">Цифры из Telegram-бота, через который проходят все заказы, на 22 ноября 2026 года.</p><div class=\"num-grid\"><div class=\"num-tile\"><i class=\"fas fa-trophy\" aria-hidden=\"true\"></i><strong>2 289</strong><span>заказов выполнено</span></div><div class=\"num-tile\"><i class=\"fas fa-sync-alt\" aria-hidden=\"true\"></i><strong>62%</strong><span>клиентов заказывают снова: 217 из 348</span></div><div class=\"num-tile\"><i class=\"fas fa-headset\" aria-hidden=\"true\"></i><strong>47</strong><span>бустеров работали за последние 90 дней</span></div><div class=\"num-tile\"><i class=\"fas fa-star\" aria-hidden=\"true\"></i><strong>{{reviewCount}}</strong><span>отзывов в Telegram-канале</span></div></div><h3 class=\"num-subtitle\">Как это устроено</h3><div class=\"num-steps\"><div class=\"num-step\"><i class=\"fas fa-robot\" aria-hidden=\"true\"></i><div><strong>Заказ через бота</strong><span>Цену, бустера и время начала бот согласует до оплаты. Оплата тоже проходит в боте.</span></div></div><div class=\"num-step\"><i class=\"fas fa-chart-line\" aria-hidden=\"true\"></i><div><strong>Ход буста виден</strong><span>Ранг можно смотреть в боте после каждой игры, не спрашивая бустера.</span></div></div><div class=\"num-step\"><i class=\"fas fa-comment-dots\" aria-hidden=\"true\"></i><div><strong>Отзыв после каждого заказа</strong><span>Клиент оценивает бустера, отзыв публикуется в канале со ссылкой на заказ.</span></div></div><div class=\"num-step\"><i class=\"fas fa-file-contract\" aria-hidden=\"true\"></i><div><strong>Работаем как ИП</strong><span>Реквизиты, оферта и политика возврата — в разделе документов.</span></div></div></div></div></section>",
       "en": "<section class=\"seo-section about-numbers\" aria-labelledby=\"about-numbers\"><div class=\"container\"><span class=\"guide-hub__label\">The service in numbers</span><h2 id=\"about-numbers\">BOOST MLBB since November 2025</h2><p class=\"lp-intro\">Figures from the Telegram bot that handles every order, as of 22 November 2026.</p><div class=\"num-grid\"><div class=\"num-tile\"><i class=\"fas fa-trophy\" aria-hidden=\"true\"></i><strong>2,289</strong><span>orders completed</span></div><div class=\"num-tile\"><i class=\"fas fa-sync-alt\" aria-hidden=\"true\"></i><strong>62%</strong><span>of clients order again: 217 of 348</span></div><div class=\"num-tile\"><i class=\"fas fa-headset\" aria-hidden=\"true\"></i><strong>47</strong><span>boosters worked in the last 90 days</span></div><div class=\"num-tile\"><i class=\"fas fa-star\" aria-hidden=\"true\"></i><strong>{{reviewCount}}</strong><span>reviews in the Telegram channel</span></div></div><h3 class=\"num-subtitle\">How it works</h3><div class=\"num-steps\"><div class=\"num-step\"><i class=\"fas fa-robot\" aria-hidden=\"true\"></i><div><strong>Orders through the bot</strong><span>The bot agrees the price, booster and start time before payment. Payment happens in the bot too.</span></div></div><div class=\"num-step\"><i class=\"fas fa-chart-line\" aria-hidden=\"true\"></i><div><strong>Progress you can see</strong><span>Check the rank in the bot after every game without asking the booster.</span></div></div><div class=\"num-step\"><i class=\"fas fa-comment-dots\" aria-hidden=\"true\"></i><div><strong>A review after every order</strong><span>The client rates the booster and the review is posted in the channel with a link to the order.</span></div></div><div class=\"num-step\"><i class=\"fas fa-file-contract\" aria-hidden=\"true\"></i><div><strong>A registered business</strong><span>Company details, the offer and the refund policy are in the documents section.</span></div></div></div></div></section>"
-    },
-    "services.html": {
-      "ru": "<section class=\"seo-section\" aria-labelledby=\"formats-compare\"><div class=\"container\"><span class=\"guide-hub__label\">Сравнение</span><h2 id=\"formats-compare\">Какой формат буста выбрать</h2><div class=\"seo-table-wrap\"><table class=\"seo-table\"><thead><tr><th scope=\"col\">Формат</th><th scope=\"col\">Кто играет</th><th scope=\"col\">Вход в аккаунт</th><th scope=\"col\">Цена за звезду</th><th scope=\"col\">Кому подходит</th></tr></thead><tbody><tr><th scope=\"row\">Обычный</th><td>Бустер</td><td>Нужен</td><td>от {{stdFrom}}</td><td>Нужен только ранг, быстро и дешевле всего</td></tr><tr><th scope=\"row\">На роли</th><td>Бустер на вашей роли</td><td>Нужен</td><td>от {{roleFrom}}</td><td>Не хотите портить статистику роли</td></tr><tr><th scope=\"row\">На герое</th><td>Бустер одним героем</td><td>Нужен</td><td>от {{heroFrom}}</td><td>Нужен рейтинг (ММР) конкретного героя</td></tr><tr><th scope=\"row\">В пати</th><td>Вы вместе с бустером</td><td>Не нужен</td><td>от {{partyFrom}}</td><td>Хотите играть сами и не передавать аккаунт</td></tr></tbody></table></div></div></section>",
-      "en": "<section class=\"seo-section\" aria-labelledby=\"formats-compare\"><div class=\"container\"><span class=\"guide-hub__label\">Comparison</span><h2 id=\"formats-compare\">Which boost format to choose</h2><div class=\"seo-table-wrap\"><table class=\"seo-table\"><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Who plays</th><th scope=\"col\">Account login</th><th scope=\"col\">Price per star</th><th scope=\"col\">Best for</th></tr></thead><tbody><tr><th scope=\"row\">Account</th><td>The booster</td><td>Needed</td><td>from {{stdFrom}}</td><td>Only the rank matters, fastest and cheapest</td></tr><tr><th scope=\"row\">Role</th><td>The booster on your role</td><td>Needed</td><td>from {{roleFrom}}</td><td>Keeping your role statistics clean</td></tr><tr><th scope=\"row\">Hero</th><td>The booster on one hero</td><td>Needed</td><td>from {{heroFrom}}</td><td>Raising a specific hero’s rating (MMR)</td></tr><tr><th scope=\"row\">Party</th><td>You with the booster</td><td>Not needed</td><td>from {{partyFrom}}</td><td>Playing yourself without sharing the account</td></tr></tbody></table></div></div></section>"
     }
   },
   "guides": [
@@ -457,7 +453,7 @@
             "Сборки на героев MLBB",
             "Предметы, эмблемы и заклинания из рейтинга",
             "/news/mlbb-builds-2026/",
-            "icon:fa-shield-alt",
+            "items:blade-of-despair,dominance-ice",
             "Гайд"
           ],
           [
@@ -478,7 +474,7 @@
             "Аккаунт Mobile Legends",
             "Как привязать, сменить и восстановить",
             "/news/mlbb-account-bind-recover/",
-            "icon:fa-user-shield",
+            "hero:miya",
             "Гайд"
           ]
         ]
@@ -507,7 +503,7 @@
             "MLBB hero builds",
             "Items, emblems and spells from ranked",
             "/news/mlbb-builds-2026/",
-            "icon:fa-shield-alt",
+            "items:blade-of-despair,dominance-ice",
             "Guide"
           ],
           [
@@ -528,7 +524,7 @@
             "Mobile Legends account",
             "How to bind, switch and recover it",
             "/news/mlbb-account-bind-recover/",
-            "icon:fa-user-shield",
+            "hero:miya",
             "Guide"
           ]
         ]
@@ -693,14 +689,14 @@
             "Куда вводить промокоды",
             "Официальная форма и почему код не работает",
             "/news/mlbb-redeem-codes-guide/",
-            "fa:fa-gift",
+            "hero:layla",
             "Гайд"
           ],
           [
             "Аккаунт Mobile Legends",
             "Как привязать, сменить и восстановить",
             "/news/mlbb-account-bind-recover/",
-            "icon:fa-user-shield",
+            "hero:miya",
             "Гайд"
           ]
         ]
@@ -729,14 +725,14 @@
             "Where to redeem codes",
             "The official form and why a code fails",
             "/news/mlbb-redeem-codes-guide/",
-            "fa:fa-gift",
+            "hero:layla",
             "Guide"
           ],
           [
             "Mobile Legends account",
             "How to bind, switch and recover it",
             "/news/mlbb-account-bind-recover/",
-            "icon:fa-user-shield",
+            "hero:miya",
             "Guide"
           ]
         ]

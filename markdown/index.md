@@ -89,7 +89,7 @@ VPN защита, никаких банов за всю историю рабо�
 
 [Все отзывы](https://boostmlbb.ru/reviews.html)
 
- [![Карточка M8: Бангкок → Стамбул, декабрь 2026 и январь 2027, призовой фонд $1 000 000](/images/news/m8-istanbul-world-road.jpg)
+ [![Грейнджер в облике «Восходящий гром» из серии M7, надпись M8, даты 17 декабря — 23 января, призовой фонд $1 000 000 и команды Team Spirit, Team Yandex, Aurevia Team](/images/news/m8-istanbul-world-road.jpg)
 
 ## M8 по MLBB: расписание, сетка и результаты
 
@@ -140,4 +140,4 @@ VPN защита, никаких банов за всю историю рабо�
 
 Что меняется в сезоне, как устроены ранги и сколько стоит буст.
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Гайд**Как поднять ранг соло**Сколько матчей до Мифика и герои для каждой линии](https://boostmlbb.ru/news/mlbb-rank-up-solo/)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Legend.webp)Статья**Конец 42 сезона**Ожидаемая дата и куда упадёт ранг](https://boostmlbb.ru/news/mlbb-season-end-rank-reset/)[Гайд**Сборки на героев MLBB**Предметы, эмблемы и заклинания из рейтинга](https://boostmlbb.ru/news/mlbb-builds-2026/)[![](/images/heroes/masha.webp)Тир-лист**Тир-лист MLBB**Обновляется каждый день: 133 героя, роли и контрпики](https://boostmlbb.ru/heroes/)[![](/images/heroes/hirara.webp)Мета**Кого банить в MLBB**Самые забаненные и самые опасные герои](https://boostmlbb.ru/news/mlbb-who-to-ban/)[Гайд**Аккаунт Mobile Legends**Как привязать, сменить и восстановить](https://boostmlbb.ru/news/mlbb-account-bind-recover/)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Гайд**Как поднять ранг соло**Сколько матчей до Мифика и герои для каждой линии](https://boostmlbb.ru/news/mlbb-rank-up-solo/)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Legend.webp)Статья**Конец 42 сезона**Ожидаемая дата и куда упадёт ранг](https://boostmlbb.ru/news/mlbb-season-end-rank-reset/)[![](/images/mlbb/items/3008.webp)![](/images/mlbb/items/3206.webp)Гайд**Сборки на героев MLBB**Предметы, эмблемы и заклинания из рейтинга](https://boostmlbb.ru/news/mlbb-builds-2026/)[![](/images/heroes/masha.webp)Тир-лист**Тир-лист MLBB**Обновляется каждый день: 133 героя, роли и контрпики](https://boostmlbb.ru/heroes/)[![](/images/heroes/hirara.webp)Мета**Кого банить в MLBB**Самые забаненные и самые опасные герои](https://boostmlbb.ru/news/mlbb-who-to-ban/)[![](/images/heroes/miya.webp)Гайд**Аккаунт Mobile Legends**Как привязать, сменить и восстановить](https://boostmlbb.ru/news/mlbb-account-bind-recover/)

@@ -195,11 +195,11 @@ body:has(.arena-profile) { overflow-x: clip; overflow-y: visible; }
 .arena-lore-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 8px 24px; border-radius: 8px; color: #04271b; background: var(--arena-accent); text-decoration: none; font-weight: 600; }
 .arena-lore small { display: block; margin: -16px 0 0; color: var(--muted); font-size: .9375rem; }
 .arena-lore-official { color: var(--soft); font-size: 1rem; text-underline-offset: 4px; }
-.hero-cta { display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; margin: 48px 0 0; padding: 32px; border: 1px solid var(--arena-accent); border-radius: 12px; background: #0e2c2c; }
+.hero-cta { display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; margin: 48px 0 0; padding: 32px; border: 1px solid var(--arena-accent, #00ff9d); border-radius: 12px; background: #0e2c2c; }
 .hero-cta div { display: grid; gap: 8px; }
 .hero-cta strong { font-family: var(--display); font-size: clamp(1.375rem, 3vw, 1.75rem); font-weight: 650; line-height: 1.2; letter-spacing: -.01em; color: #fff; text-wrap: balance; }
-.hero-cta span { color: var(--soft); font-size: 1.0625rem; }
-.hero-cta .calc-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 32px; border-radius: 10px; background: var(--arena-accent); color: #04271b; font-size: 1.0625rem; font-weight: 650; white-space: nowrap; text-decoration: none; transition: background-color .15s; }
+.hero-cta span { color: var(--soft, #c3d0dc); font-size: 1.0625rem; }
+.hero-cta .calc-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 32px; border-radius: 10px; background: var(--arena-accent, #00ff9d); color: #04271b; font-size: 1.0625rem; font-weight: 650; white-space: nowrap; text-decoration: none; transition: background-color .15s; }
 .hero-cta .calc-btn:hover, .hero-cta .calc-btn:focus-visible { background: #5cf0b6; }
 .atlas .seo-faq { margin-top: 48px; }
 .atlas .seo-faq h2 { margin: 0 0 16px; font-size: 1.5rem; font-weight: 600; letter-spacing: -.02em; }
@@ -631,3 +631,15 @@ a.kit__item:hover span, a.kit__item:focus-visible span { color: var(--arena-acce
 
 /* A lane the pros play the hero in besides the official ones (Freya in the gold lane): same chip, quieter note. */
 .sheet__tag--pro small { margin-left: 6px; font-size: .78em; font-weight: 500; color: var(--muted, #8fa3b8); }
+
+/* Phone fixes (01.12.2026): pro build icons keep their size on their own row; build tabs wrap long labels. */
+.pro__items li, .pro__items img { flex: none; }
+@media (max-width: 640px) {
+  .pro { grid-template-columns: minmax(0, 1fr) auto; }
+  .pro__items { grid-column: 1 / -1; flex-wrap: wrap; gap: 6px; }
+  .pro__items img { width: 40px; height: 40px; }
+  .pro__emblem { grid-column: 1 / -1; justify-self: start; }
+  .build-switch { display: flex; flex-wrap: wrap; }
+  .build-switch button { flex: 1 1 140px; flex-direction: column; gap: 2px; padding: 8px 10px; white-space: normal; line-height: 1.25; text-align: center; }
+  .build-switch button small { margin-left: 0; }
+}

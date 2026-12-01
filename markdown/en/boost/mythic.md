@@ -154,9 +154,9 @@ Client rating
 
 On a hero
 
-StartМифическая слава, 62⭐
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 62⭐
 
-TargetМифическая слава, 72⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 72⭐
 
 спасибо 🫶🫶🫶
 
@@ -182,9 +182,9 @@ Client rating
 
 Role
 
-StartМифический бессмертный, 170⭐
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
 
-TargetМифический бессмертный, 285⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 285⭐
 
 Я очень доволен бустеров выполнил свою работу, сделал самый большой старик за все время моих заказов чему я благодарен, всем советую
 
@@ -208,9 +208,9 @@ Client rating
 
 Role
 
-StartЭпик I, 1⭐
+Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
 
-TargetМифик, 10⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 10⭐
 
 От души, быстро и качественно всё сделал :3
 

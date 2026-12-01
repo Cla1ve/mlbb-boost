@@ -451,6 +451,36 @@
     return any ? box : null;
   }
 
+  // Иконка ранга перед названием: «Мифическая честь, 44⭐» -> значок Чести + текст.
+  var RANK_ICONS = [
+    ['Мифический бессмертный', 'Mythical_Immortal'], ['Mythical Immortal', 'Mythical_Immortal'],
+    ['Мифическая слава', 'Mythical_Glory'], ['Mythical Glory', 'Mythical_Glory'],
+    ['Мифическая честь', 'Mythical_Honor'], ['Mythical Honor', 'Mythical_Honor'],
+    ['Мифическая калибровка', 'Mythic'], ['Мифик', 'Mythic'], ['Mythic', 'Mythic'],
+    ['Легенда', 'Legend'], ['Legend', 'Legend'], ['Эпик', 'Epic'], ['Epic', 'Epic'],
+    ['Грандмастер', 'Grandmaster'], ['Grandmaster', 'Grandmaster'], ['Мастер', 'Master'], ['Master', 'Master'],
+    ['Элита', 'Elite'], ['Elite', 'Elite'], ['Воин', 'Warrior'], ['Warrior', 'Warrior']
+  ];
+  function rankIcon(text) {
+    var clean = String(text || '').trim();
+    for (var i = 0; i < RANK_ICONS.length; i++) {
+      if (clean.indexOf(RANK_ICONS[i][0]) === 0) {
+        var img = document.createElement('img');
+        img.className = 'rc-rank-icon'; img.src = '/images/ranks/' + RANK_ICONS[i][1] + '.webp';
+        img.width = 24; img.height = 24; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+        return img;
+      }
+    }
+    return null;
+  }
+  function routeRank(raw) {
+    var span = el('span', 'rc-route-rank');
+    var img = rankIcon(raw);
+    if (img) span.appendChild(img);
+    span.appendChild(document.createTextNode(localizeRank(raw) || '—'));
+    return span;
+  }
+
   // Заметный блок «Старт -> Цель»
   function buildRoute(r) {
     if (r.is_legacy || (!r.rank_from && !r.rank_to)) return null;
@@ -458,7 +488,7 @@
 
     var from = el('div', 'rc-route-col');
     from.appendChild(el('span', 'rc-route-cap', L('routeFrom')));
-    from.appendChild(el('span', 'rc-route-rank', localizeRank(r.rank_from) || '—'));
+    from.appendChild(routeRank(r.rank_from));
     route.appendChild(from);
 
     var arrow = el('div', 'rc-route-arrow');
@@ -467,7 +497,7 @@
 
     var to = el('div', 'rc-route-col rc-route-col--to');
     to.appendChild(el('span', 'rc-route-cap', L('routeTo')));
-    to.appendChild(el('span', 'rc-route-rank', localizeRank(r.rank_to) || '—'));
+    to.appendChild(routeRank(r.rank_to));
     route.appendChild(to);
 
     return route;

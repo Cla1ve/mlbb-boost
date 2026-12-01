@@ -108,3 +108,14 @@
   .ehero-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .etable th, .etable td { padding: 10px 12px; }
 }
+
+/* Phones: lane table rows become blocks, heroes get the full width instead of a clipped third column (01.12.2026). */
+@media (max-width: 640px) {
+  .etable--lanes thead { display: none; }
+  .etable--lanes, .etable--lanes tbody, .etable--lanes tr { display: block; width: 100%; }
+  .etable--lanes tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; padding: 12px 14px; border-top: 1px solid var(--j-line); }
+  .etable--lanes tbody tr:first-child { border-top: 0; }
+  .etable--lanes th, .etable--lanes td { display: block; padding: 0; border: 0; }
+  .etable--lanes td:nth-child(2) { align-self: center; color: var(--j-muted); }
+  .etable--lanes td:nth-child(3) { grid-column: 1 / -1; }
+}

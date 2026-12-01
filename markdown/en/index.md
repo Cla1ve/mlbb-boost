@@ -89,7 +89,7 @@ Read real reviews from our clients
 
 [All reviews](https://boostmlbb.ru/en/reviews.html)
 
- [![M8 card: Bangkok to Istanbul, December 2026 and January 2027, $1,000,000 prize pool](/images/news/m8-istanbul-world-road.jpg)
+ [![Granger in the M7 Thunder Ascendant skin, the M8 title, December 17 to January 23, a $1,000,000 prize pool and Team Spirit, Team Yandex, Aurevia Team](/images/news/m8-istanbul-world-road-en.jpg)
 
 ## M8 MLBB: schedule, bracket and results
 
@@ -140,4 +140,4 @@ Useful
 
 What changes this season, how ranks work and what a boost costs.
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Guide**Rank up solo**How many matches Mythic takes and heroes for every lane](https://boostmlbb.ru/en/news/mlbb-rank-up-solo/)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Legend.webp)Article**Season 42 end**Expected date and where your rank drops](https://boostmlbb.ru/en/news/mlbb-season-end-rank-reset/)[Guide**MLBB hero builds**Items, emblems and spells from ranked](https://boostmlbb.ru/en/news/mlbb-builds-2026/)[![](/images/heroes/masha.webp)Tier list**MLBB tier list**Updated daily: 133 heroes, roles and counters](https://boostmlbb.ru/en/heroes/)[![](/images/heroes/hirara.webp)Meta**Who to ban in MLBB**The most banned and the most dangerous heroes](https://boostmlbb.ru/en/news/mlbb-who-to-ban/)[Guide**Mobile Legends account**How to bind, switch and recover it](https://boostmlbb.ru/en/news/mlbb-account-bind-recover/)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Guide**Rank up solo**How many matches Mythic takes and heroes for every lane](https://boostmlbb.ru/en/news/mlbb-rank-up-solo/)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Legend.webp)Article**Season 42 end**Expected date and where your rank drops](https://boostmlbb.ru/en/news/mlbb-season-end-rank-reset/)[![](/images/mlbb/items/3008.webp)![](/images/mlbb/items/3206.webp)Guide**MLBB hero builds**Items, emblems and spells from ranked](https://boostmlbb.ru/en/news/mlbb-builds-2026/)[![](/images/heroes/masha.webp)Tier list**MLBB tier list**Updated daily: 133 heroes, roles and counters](https://boostmlbb.ru/en/heroes/)[![](/images/heroes/hirara.webp)Meta**Who to ban in MLBB**The most banned and the most dangerous heroes](https://boostmlbb.ru/en/news/mlbb-who-to-ban/)[![](/images/heroes/miya.webp)Guide**Mobile Legends account**How to bind, switch and recover it](https://boostmlbb.ru/en/news/mlbb-account-bind-recover/)

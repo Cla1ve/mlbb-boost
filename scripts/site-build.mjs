@@ -46,8 +46,9 @@ const HOME_NEWS_SLUG = 'msc-2026-playoff-schedule';
 // from the article the section replaced. Set HOME_PIN = null to return to HOME_NEWS_SLUG.
 const HOME_PIN = {
   href: '/m8/', cover: 'm8-istanbul-world-road',
-  ru: { title: 'M8 по MLBB: расписание, сетка и результаты', excerpt: 'Чемпионат мира с 17 декабря по 23 января, призовой фонд $1 000 000. Team Spirit, Team Yandex и Aurevia Team — время матчей по Москве.', action: 'Открыть раздел' },
-  en: { title: 'M8 MLBB: schedule, bracket and results', excerpt: 'The world championship runs from December 17 to January 23 with a $1,000,000 prize pool. Groups, Swiss stage, playoffs and team rosters.', action: 'Open the section' }
+  // Own covers per language (images/news/m8-istanbul-world-road[-en]-*.webp): Granger's M7 skin art, M8 dates and the CIS teams.
+  ru: { title: 'M8 по MLBB: расписание, сетка и результаты', excerpt: 'Чемпионат мира с 17 декабря по 23 января, призовой фонд $1 000 000. Team Spirit, Team Yandex и Aurevia Team — время матчей по Москве.', action: 'Открыть раздел', alt: 'Грейнджер в облике «Восходящий гром» из серии M7, надпись M8, даты 17 декабря — 23 января, призовой фонд $1 000 000 и команды Team Spirit, Team Yandex, Aurevia Team' },
+  en: { title: 'M8 MLBB: schedule, bracket and results', excerpt: 'The world championship runs from December 17 to January 23 with a $1,000,000 prize pool. Groups, Swiss stage, playoffs and team rosters.', action: 'Open the section', alt: 'Granger in the M7 Thunder Ascendant skin, the M8 title, December 17 to January 23, a $1,000,000 prize pool and Team Spirit, Team Yandex, Aurevia Team' }
 };
 const newsPosts = JSON.parse(await read('content/news/posts.json')).posts.filter(post => post.status === 'published');
 // Builds, skills and teammates (scripts/heroes-academy.mjs); pages still build without it.
@@ -272,6 +273,9 @@ function avatarGradient(seed) {
   for (let i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) % 360;
   return `linear-gradient(135deg, hsl(${h},70%,46%), hsl(${(h + 42) % 360},72%,38%))`;
 }
+// Rank icon before a rank written as text ("Мифическая честь, 44⭐"), the same set as js/reviews.js.
+const RANK_TEXT_ICONS = [['Мифический бессмертный', 'Mythical_Immortal'], ['Мифическая слава', 'Mythical_Glory'], ['Мифическая честь', 'Mythical_Honor'], ['Мифическая калибровка', 'Mythic'], ['Мифик', 'Mythic'], ['Легенда', 'Legend'], ['Эпик', 'Epic'], ['Грандмастер', 'Grandmaster'], ['Мастер', 'Master'], ['Элита', 'Elite'], ['Воин', 'Warrior']];
+const rankTextIcon = text => { const hit = RANK_TEXT_ICONS.find(([name]) => String(text || '').trim().startsWith(name)); return hit ? `<img class="rc-rank-icon" src="/images/ranks/${hit[1]}.webp" width="24" height="24" alt="" loading="lazy" decoding="async">` : ''; };
 function reviewCard(r, lang) {
   const en = lang === 'en';
   const rating = Math.max(0, Math.min(5, r.rating));
@@ -279,7 +283,7 @@ function reviewCard(r, lang) {
   const name = String(r.booster || '').trim();
   const param = (icon, label, value) => `<div class="rc-param"><i class="fas ${icon}" aria-hidden="true"></i><div class="rc-param-body"><span class="rc-param-label">${label}</span><span class="rc-param-value" lang="ru">${escape(value)}</span></div></div>`;
   const params = [r.hero ? param('fa-user-ninja', en ? 'Hero' : 'Герой', r.hero) : '', r.duration ? param('fa-clock', en ? 'Time' : 'Срок', r.duration) : ''].join('');
-  const route = r.rankFrom && r.rankTo ? `<div class="rc-route"><div class="rc-route-col"><span class="rc-route-cap">${en ? 'Start' : 'Старт'}</span><span class="rc-route-rank" lang="ru">${escape(r.rankFrom)}</span></div><div class="rc-route-arrow" aria-hidden="true"><i class="fas fa-arrow-right-long"></i></div><div class="rc-route-col rc-route-col--to"><span class="rc-route-cap">${en ? 'Target' : 'Цель'}</span><span class="rc-route-rank" lang="ru">${escape(r.rankTo)}</span></div></div>` : '';
+  const route = r.rankFrom && r.rankTo ? `<div class="rc-route"><div class="rc-route-col"><span class="rc-route-cap">${en ? 'Start' : 'Старт'}</span><span class="rc-route-rank">${rankTextIcon(r.rankFrom)}<span lang="ru">${escape(r.rankFrom)}</span></span></div><div class="rc-route-arrow" aria-hidden="true"><i class="fas fa-arrow-right-long"></i></div><div class="rc-route-col rc-route-col--to"><span class="rc-route-cap">${en ? 'Target' : 'Цель'}</span><span class="rc-route-rank">${rankTextIcon(r.rankTo)}<span lang="ru">${escape(r.rankTo)}</span></span></div></div>` : '';
   return `<article class="review-card rc-static">`
     + `<div class="rc-head"><div class="rc-booster"><div class="rc-avatar" style="background: ${avatarGradient(name)}" aria-hidden="true"><span lang="ru">${escape(name ? name.charAt(0).toUpperCase() : '?')}</span><span class="rc-avatar-check"><i class="fas fa-check"></i></span></div>`
     + `<div class="rc-booster-meta"><span class="rc-role-tag"><i class="fas fa-headset" aria-hidden="true"></i><span>${en ? 'Booster' : 'Бустер'}</span></span><div class="reviewer-name" lang="ru">${escape(name || (en ? 'Booster' : 'Бустер'))}</div><div class="rc-booster-sub"><i class="fas fa-circle-check" aria-hidden="true"></i><span>${en ? 'Verified booster' : 'Проверенный бустер'}</span></div></div></div>`
@@ -301,6 +305,8 @@ function hubVisual(spec) {
   if (kind === 'rank') return rankImg(value, 'hub-tile__rank');
   if (kind === 'ranks') return value.split(',').map(name => rankImg(name, 'hub-tile__rank hub-tile__rank--pair')).join('');
   if (kind === 'hero') return heroImg(value, 'hub-tile__hero');
+  // Real item icons (two overlap like a rank pair): "items:blade-of-despair,dominance-ice".
+  if (kind === 'items') return value.split(',').map(slug => { const item = itemsData.items.find(row => row.slug === slug); return item ? `<img class="hub-tile__rank hub-tile__rank--pair hub-tile__item" src="/images/mlbb/items/${item.id}.webp" width="64" height="64" alt="" loading="lazy" decoding="async">` : ''; }).join('');
   return `<i class="fas ${value}" aria-hidden="true"></i>`;
 }
 function guideHub(hub, lang) {
@@ -343,7 +349,7 @@ function guideArticle(guide, lang) {
   const crumbs = guide.crumb ? [localized(guide.crumb[0], lang), en ? guide.crumb[2] : guide.crumb[1]] : [localized('/services.html', lang), en ? 'Services' : 'Услуги'];
   const faqHTML = faq.length ? `<section class="seo-faq" aria-labelledby="faq-${guide.file.replace(/\W+/g, '-')}"><h2 id="faq-${guide.file.replace(/\W+/g, '-')}">${en ? 'Frequently asked questions' : 'Частые вопросы'}</h2>${faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>` : '';
   if (guide.kind === 'glossary') return guide.render(lang);
-  if (guide.kind === 'tool') return `<article class="news-page nickname-page"><header class="container nickname-intro"><h1>${guide[lang][0].split(' | ')[0]}</h1><p>${guide[lang][1]}</p></header>${renderNickTool(lang)}<aside class="container nickname-guide" aria-label="${en ? 'Next steps' : 'Что дальше'}"><a href="${localized('/news/mlbb-change-nickname/', lang)}"><span class="nickname-guide__icon" aria-hidden="true">📖</span><span><strong>${en ? 'How to change your nickname in MLBB' : 'Как сменить ник в MLBB'}</strong><small>${en ? 'Where to find the rename option and what a Rename Card costs' : 'Где сменить имя и сколько стоит карта смены ника'}</small></span></a><a href="${localized('/order.html', lang)}?type=standard" data-rank-offer="nickname-results"><img class="nickname-guide__rank" src="/images/ranks/Mythical_Immortal.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><span><strong>${en ? 'How much does a rank boost cost?' : 'Сколько стоит поднять ранг?'}</strong><small>${en ? 'Pick your current rank and target, the price shows up on the site' : 'Укажите текущий ранг и цель, цена появится на сайте'}</small></span></a></aside></article>`;
+  if (guide.kind === 'tool') return `<article class="news-page nickname-page"><header class="container nickname-intro"><h1>${guide[lang][0].split(' | ')[0]}</h1><p>${guide[lang][1]}</p></header>${renderNickTool(lang)}<aside class="container nickname-guide" aria-label="${en ? 'Next steps' : 'Что дальше'}"><a href="${localized('/news/mlbb-change-nickname/', lang)}"><span class="nickname-guide__icon" aria-hidden="true">📖</span><span><strong>${en ? 'How to change your nickname in MLBB' : 'Как сменить ник в MLBB'}</strong><small>${en ? 'Where to find the rename option and what a Rename Card costs' : 'Где сменить имя и сколько стоит карта смены ника'}</small></span></a><a href="${localized('/order.html', lang)}?type=standard" data-rank-offer="nickname-results"><img class="nickname-guide__rank" src="/images/ranks/Mythical_Immortal.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><span><strong>${en ? 'How much does a rank boost cost?' : 'Сколько стоит поднять ранг?'}</strong><small>${en ? 'Pick your current rank and target, the price shows up on the site' : 'Укажите текущий ранг и цель, цена появится на сайте'}</small></span><span class="nickname-guide__btn">${en ? 'Calculate price' : 'Рассчитать цену'}</span></a></aside></article>`;
   if (guide.kind === 'hero') {
     const head = guide[lang][4];
     const profile = Boolean(head.portrait);
@@ -476,9 +482,10 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
         const copy = HOME_PIN[lang];
         card.setAttribute('href', localized(HOME_PIN.href, lang));
         const source = card.querySelector('source');
-        if (source) { source.setAttribute('srcset', coverPost.hero.webpSrcset); source.removeAttribute('data-news-en-srcset'); }
+        const coverName = lang === 'en' ? `${HOME_PIN.cover}-en` : HOME_PIN.cover;
+        if (source) { source.setAttribute('srcset', [768, 1200, 1600].map(w => `/images/news/${coverName}-${w}.webp ${w}w`).join(', ')); source.removeAttribute('data-news-en-srcset'); }
         const img = card.querySelector('img');
-        if (img) { img.setAttribute('src', coverPost.hero.src); img.setAttribute('alt', lang === 'en' ? (coverPost.translations.en.hero?.alt || coverPost.hero.alt) : coverPost.hero.alt); img.setAttribute('style', `object-position: ${coverPost.hero.focalPoint || '50% 50%'}`); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
+        if (img) { img.setAttribute('src', `/images/news/${coverName}.jpg`); img.setAttribute('alt', copy.alt); img.setAttribute('style', `object-position: ${coverPost.hero.focalPoint || '50% 50%'}`); for (const attr of ['data-news-en-src', 'data-news-en-alt']) img.removeAttribute(attr); img.closest('figure')?.setAttribute('data-i18n-skip', ''); }
         const title = card.querySelector('h2'); if (title) { title.textContent = copy.title; title.setAttribute('data-i18n-skip', ''); }
         const text = card.querySelector('.home-news-card__content p'); if (text) { text.textContent = copy.excerpt; text.setAttribute('data-i18n-skip', ''); }
         const action = card.querySelector('.home-news-card__action'); if (action) { action.innerHTML = `${copy.action} <i class="fas fa-arrow-right" aria-hidden="true"></i>`; action.setAttribute('data-i18n-skip', ''); }
@@ -507,7 +514,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const description = metadata?.[1] || (lang === 'en' ? translate(document.querySelector('meta[name="description"]')?.content || '', file) : document.querySelector('meta[name="description"]')?.content || '');
     if (guide) document.querySelector('main').innerHTML = guideArticle(guide, lang);
     if (guide?.kind === 'tool' || guide?.kind === 'glossary') {
-      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=8', ...(guide.kind === 'glossary' ? ['/styles/glossary.css?v=1'] : [])]) {
+      for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=9', ...(guide.kind === 'glossary' ? ['/styles/glossary.css?v=1'] : [])]) {
         const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style);
       }
     }
@@ -596,17 +603,17 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     if (!document.querySelector('.skip-link')) { const skip = document.createElement('a'); skip.className = 'skip-link'; skip.href = '#main-content'; skip.textContent = lang === 'en' ? 'Skip to content' : 'Перейти к содержимому'; document.body.prepend(skip); }
     if (!document.querySelector('link[href*="/styles/seo.css"]')) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/styles/seo.css'; document.head.append(style); }
     if (guideOf(file)?.kind === 'esports') {
-      for (const href of ['/styles/arena.css?v=9', '/styles/heroes.css?v=18', '/styles/m8.css?v=8', '/styles/esports.css?v=1']) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style); }
+      for (const href of ['/styles/arena.css?v=9', '/styles/heroes.css?v=19', '/styles/m8.css?v=8', '/styles/esports.css?v=2']) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style); }
     }
     if (['hero', 'item', 'skin', 'patch'].includes(guideOf(file)?.kind)) {
       const arenaStyle = document.createElement('link'); arenaStyle.rel = 'stylesheet'; arenaStyle.href = '/styles/arena.css?v=9';
       document.head.append(arenaStyle);
-      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=18';
+      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=19';
       document.head.append(heroStyle);
       document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
       if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }
-      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = '/styles/patches.css?v=3'; document.head.append(patchStyle); }
-      if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=3'; document.head.append(itemStyle); }
+      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = '/styles/patches.css?v=4'; document.head.append(patchStyle); }
+      if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=4'; document.head.append(itemStyle); }
       // Skin cards also sit on hero profiles (the Skins tab).
       if (guideOf(file).kind === 'skin' || (guideOf(file).kind === 'hero' && skins)) { const skinStyle = document.createElement('link'); skinStyle.rel = 'stylesheet'; skinStyle.href = '/styles/skins.css?v=3'; document.head.append(skinStyle); }
     }
@@ -617,18 +624,18 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.querySelector('link[rel="stylesheet"]')?.before(font);
     }
     document.querySelector('link[href*="/styles/ui.css"]')?.remove();
-    const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=38'; document.head.append(interfaceStyle);
+    const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=39'; document.head.append(interfaceStyle);
     document.querySelector('script[src*="/js/ui.js"]')?.remove();
     if (['prices.html', 'reviews.html'].includes(file)) {
       const interfaceScript = document.createElement('script'); interfaceScript.src = '/js/ui.js?v=30'; interfaceScript.setAttribute('defer', ''); document.head.append(interfaceScript);
     }
     document.querySelector('link[href*="/styles/review-card.css"]')?.remove();
-    if (document.querySelector('.review-wall')) { const cards = document.createElement('link'); cards.rel = 'stylesheet'; cards.href = '/styles/review-card.css?v=1'; document.head.append(cards); }
+    if (document.querySelector('.review-wall')) { const cards = document.createElement('link'); cards.rel = 'stylesheet'; cards.href = '/styles/review-card.css?v=2'; document.head.append(cards); }
     for (const node of document.querySelectorAll('script[src],link[href*="/styles/seo.css"]')) {
       const attribute = node.tagName === 'SCRIPT' ? 'src' : 'href';
       const asset = new URL(node.getAttribute(attribute), origin);
       if (['/js/main.js', '/js/prices.js', '/js/reviews.js', '/js/consent.js', '/js/calculator.js', '/js/i18n.js', '/js/i18n-seo.js', '/styles/seo.css'].includes(asset.pathname)) {
-        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '37' : asset.pathname === '/styles/seo.css' ? '46' : asset.pathname === '/js/consent.js' ? '36' : asset.pathname === '/js/prices.js' ? '31' : '30');
+        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '37' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '31' : asset.pathname === '/js/consent.js' ? '36' : asset.pathname === '/js/prices.js' ? '31' : '30');
         node.setAttribute(attribute, asset.pathname + asset.search);
       }
     }

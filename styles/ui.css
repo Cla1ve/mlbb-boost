@@ -392,3 +392,6 @@ main [id] { scroll-margin-top:104px; }
   .news-page .news-filters { gap:2px; }
   .news-page .news-filter { padding-inline:8px; font-size:.875rem; }
 }
+
+/* Both order buttons read the same way: icon, then text, centred (01.12.2026). */
+.order-guide-footer a { justify-content:center; gap:10px; }

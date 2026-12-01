@@ -743,9 +743,9 @@ a[href^="tel:"] {
 .calibration-card.hidden, .calibration-progress.hidden,
 #calibration-wins-wrap.hidden { display: none; }
 .calibration-heading { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
-.calibration-heading img { object-fit: contain; }
+.calibration-heading img { flex: none; width: 56px; height: 56px; object-fit: contain; }
 .calibration-heading strong, .calibration-heading span { display: block; }
-.calibration-heading strong { color: #f4dfad; font-size: 1rem; }
+.calibration-heading strong { color: #f4dfad; font-size: 1.0625rem; line-height: 1.3; }
 .calibration-heading span { opacity: .78; font-size: .85rem; }
 .calibration-card label { display: block; margin: 12px 0 8px; font-weight: 600; }
 .calibration-card .rank-select { width: 100%; }

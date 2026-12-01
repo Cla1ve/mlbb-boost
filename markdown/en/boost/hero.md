@@ -209,9 +209,9 @@ Client rating
 
 On a hero
 
-StartМифическая слава, 62⭐
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 62⭐
 
-TargetМифическая слава, 72⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 72⭐
 
 спасибо 🫶🫶🫶
 
@@ -237,9 +237,9 @@ Client rating
 
 On a hero
 
-StartМифическая честь, 26⭐
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 26⭐
 
-TargetМифическая честь, 45⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
 
 Спасибо за буст
 
@@ -265,9 +265,9 @@ Client rating
 
 On a hero
 
-StartМифический бессмертный, 110⭐
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
 
-TargetМифический бессмертный, 120⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 120⭐
 
 Лучшая, быстро и качественно, спасибо ещё раз)
 

@@ -172,3 +172,9 @@ a.recipe__node:hover .recipe__name { color: var(--arena-accent); }
 /* "More items": full rows only — four per row on wide screens, six in two rows on phones. */
 @media (min-width: 741px) { #more .shop-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 740px) { #more .shop-grid > :nth-child(n+7) { display: none; } }
+
+/* Tabs fill their rows on narrow screens: no empty space after the last tab (01.12.2026). */
+@media (max-width: 720px) {
+  .item-tabs { display: flex; flex-wrap: wrap; width: 100%; overflow: visible; }
+  .item-tabs button { flex: 1 1 auto; padding: 0 12px; }
+}

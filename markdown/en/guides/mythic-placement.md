@@ -108,9 +108,9 @@ Client rating
 
 Standard
 
-StartЛегенда II, 3⭐
+Start![](/images/ranks/Legend.webp)Легенда II, 3⭐
 
-TargetМифик, 0⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 
 Отличный бустер быстро бустанул аккаунт
 
@@ -134,9 +134,9 @@ Client rating
 
 On a hero
 
-StartМифик, 9⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 9⭐
 
-TargetМифическая честь, 25⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
 
 очень быстро получилось, бустер приятный человек в общении и по скилу… я бы дал
 
@@ -162,9 +162,9 @@ Client rating
 
 In a party
 
-StartМифик, 20⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
 
-TargetМифическая честь, 25⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
 
 Буст был выполнен быстро и качественно, результатом очень довольна. Выдал три саваги и несколько маньяков, чудесно керрил 5 игр подряд. Очень рекомендую как бустера.
 

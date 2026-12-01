@@ -2428,4 +2428,4 @@ What is joki in MLBB?
 
 Indonesian slang for a paid rank boost where someone plays your account. In the Philippines that player is often called a pilot.
 
-[![](/images/mlbb/filters/jungle.webp)**MLBB beginner guide**Roles, first heroes, modes and ranks in one route](https://boostmlbb.ru/en/news/mlbb-beginner-guide/)[![](/images/ranks/Mythical_Immortal.webp)**How much does a rank boost cost?**Pick your current rank and target, the price shows up on the site](https://boostmlbb.ru/en/order.html?type=standard)
+[![](/images/mlbb/filters/jungle.webp)**MLBB beginner guide**Roles, first heroes, modes and ranks in one route](https://boostmlbb.ru/en/news/mlbb-beginner-guide/)[![](/images/ranks/Mythical_Immortal.webp)**How much does a rank boost cost?**Pick your current rank and target, the price shows up on the siteCalculate price](https://boostmlbb.ru/en/order.html?type=standard)

@@ -137,6 +137,7 @@ button.rising-stage { font: inherit; color: inherit; text-align: left; }
 .hub-tile__rank { width: 48px; height: 48px; object-fit: contain; }
 .hub-tile__rank--pair { width: 34px; height: 34px; margin: 0 -4px; }
 .hub-tile__hero { width: 48px; height: 48px; border-radius: 10px; object-fit: cover; }
+.hub-tile__item { border-radius: 8px; }
 .hub-tile__body { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
 .hub-tile__kind { color: #7dffc4; font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
 .hub-tile strong { font-size: 1rem; line-height: 1.3; }
@@ -331,7 +332,9 @@ a.lp-card::after { content: '→'; position: absolute; right: 18px; top: 50%; tr
   .lp-ptable th:last-child, .lp-ptable td:last-child { padding-right: 10px; }
   .lp-ptable thead th { font-size: .68rem; }
   .lp-ptable tbody th { font-size: .78rem; }
-  .lp-ptable__icons { display: none; }
+  .lp-ptable__rank { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .lp-ptable__icons img { width: 22px; height: 22px; }
+  .lp-ptable__icons img + img { margin-left: -8px; }
 }
 
 /* Hero builds, skills and teammates (2026-11-23, data: MOONTON Academy via Rone Arena API). */
