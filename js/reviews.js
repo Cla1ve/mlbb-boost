@@ -395,7 +395,7 @@
   function writeCache() {
     try {
       localStorage.setItem(CACHE_KEY, JSON.stringify({
-        data: sanitizeReviews(state.all), total: state.all.length, timestamp: Date.now()
+        data: sanitizeReviews(state.all), total: state.all.length, timestamp: Date.now(), complete: Boolean(state.loadedAll || state.fromCache)
       }));
     } catch (e) {}
   }
@@ -997,10 +997,12 @@
     if (state.loadingAll) return;
     state.loadingAll = true;
     var offset = startOffset || 0;
+    var retries = 0;
 
     function step() {
       fetchPage(PAGE_SIZE, offset).then(function (json) {
         if (json.pagination && typeof json.pagination.total === 'number') state.rawTotal = json.pagination.total;
+        retries = 0;
         merge(json.data);
         rebuildFilters();
         if (!state.firstPainted) render();
@@ -1015,12 +1017,15 @@
           writeCache(); updateStats(); startPolling();
         }
       }).catch(function () {
+        // A dropped page is retried; a list that stopped half-way is never treated as complete or cached,
+        // otherwise the header showed 298 reviews and 100% for five minutes.
+        if (retries < 3) { retries++; setTimeout(step, 1500 * retries); return; }
         state.loadingAll = false;
         if (!state.all.length) {
           state.failed = true;
           renderMessage('fas fa-triangle-exclamation', L('errorTitle'), L('errorDesc'), 'error');
         } else {
-          state.loadedAll = true; writeCache(); startPolling();
+          startPolling();
         }
       });
     }
@@ -1109,7 +1114,7 @@
       var cache = readCache();
       if (cache && cache.data.length) {
         merge(cache.data);
-        state.fromCache = true; // the cache is written only after a full load
+        state.fromCache = cache.complete === true; // older caches could hold a list cut short by a failed page
         state.total = state.all.length;
         rebuildFilters();
         render();
