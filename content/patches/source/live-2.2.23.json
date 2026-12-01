@@ -871,10 +871,10 @@
    "ultimate": "Yin Yang Overturn"
   },
   "kaja": {
-   "passive": "Wrath Sanction",
+   "passive": "Wings of Lightning",
    "skill_1": "Ring of Order",
-   "skill_2": "Lightning Bomb",
-   "ultimate": "Divine Judgment"
+   "skill_2": "Soaring Wings",
+   "ultimate": "Divine Binding"
   },
   "karrie": {
    "passive": "Lightwheel Mark",
@@ -896,11 +896,10 @@
    "skill_4": "Order & Chaos"
   },
   "masha": {
-   "passive": "Ancient Strength",
-   "skill_1": "Wild Power",
-   "skill_2": "Howl Shock",
-   "ultimate": "Thunderclap",
-   "skill_4": "Life Recovery"
+   "passive": "Primal Pact",
+   "skill_1": "Feral Swipe",
+   "skill_2": "Claw Strike",
+   "ultimate": "Savage Maul"
   },
   "melissa": {
    "passive": "Doll Buster",
@@ -941,7 +940,7 @@
   "bruno": {
    "passive": "Mecha Legs",
    "skill_1": "Volley Shot",
-   "skill_2": "Flying Tackle",
+   "skill_2": "Slide",
    "ultimate": "Worldie"
   },
   "cici": {

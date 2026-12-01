@@ -534,11 +534,10 @@
    "ultimate": "Eternal Evil"
   },
   "masha": {
-   "passive": "Ancient Strength",
-   "skill_1": "Wild Power",
-   "skill_2": "Howl Shock",
-   "ultimate": "Thunderclap",
-   "skill_4": "Life Recovery"
+   "passive": "Primal Pact",
+   "skill_1": "Feral Swipe",
+   "skill_2": "Claw Strike",
+   "ultimate": "Savage Maul"
   },
   "obsidia": {
    "passive": "Return to Bone",
