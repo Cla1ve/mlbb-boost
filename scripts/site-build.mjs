@@ -643,7 +643,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const attribute = node.tagName === 'SCRIPT' ? 'src' : 'href';
       const asset = new URL(node.getAttribute(attribute), origin);
       if (['/js/main.js', '/js/prices.js', '/js/reviews.js', '/js/consent.js', '/js/calculator.js', '/js/i18n.js', '/js/i18n-seo.js', '/styles/seo.css'].includes(asset.pathname)) {
-        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '37' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '31' : asset.pathname === '/js/consent.js' ? '36' : asset.pathname === '/js/prices.js' ? '31' : '30');
+        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '37' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '32' : asset.pathname === '/js/consent.js' ? '36' : asset.pathname === '/js/prices.js' ? '31' : '30');
         node.setAttribute(attribute, asset.pathname + asset.search);
       }
     }

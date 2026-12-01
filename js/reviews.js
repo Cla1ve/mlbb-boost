@@ -755,6 +755,9 @@
   }
 
   function updateStats() {
+    // Reviews arrive page by page: until the whole list (or the full cache) is here, the header keeps the numbers the
+    // build wrote into the page, instead of dropping 1336 to 198 and counting the share of good ratings on a sample.
+    if (!state.loadedAll && !state.fromCache) return;
     var total = state.all.length;
     state.total = total;
     if (statCount) statCount.textContent = String(total);
@@ -1106,6 +1109,7 @@
       var cache = readCache();
       if (cache && cache.data.length) {
         merge(cache.data);
+        state.fromCache = true; // the cache is written only after a full load
         state.total = state.all.length;
         rebuildFilters();
         render();
